@@ -4,7 +4,7 @@
 
 | Code | Indicator (same as in 04) | Definition | Source and tool | Frequency | Responsible | Disaggregation |
 |---|---|---|---|---|---|---|
-| 1a | Solar electricity generated, kWh | output of the 5 kW system from connection to the last reading | separate generation meter | monthly, months 7–12 | meter readers, coordinator | month |
+| 1a | Solar electricity generated, kWh | output of the 5 kW system from connection to the last reading | separate generation meter | monthly, from connection to month 12 | meter readers, coordinator | month |
 | 1b | Electricity saved, kWh | corrected use before the work minus actual use, solar electricity included | bills, billing meter, two-channel logger | monthly, months 7–12 | coordinator, verifier | month; lighting and other uses |
 | 1c | Heating energy saved, kWh | corrected use before the work minus use now; full heating months only | gas, heat or electricity meter, temperature loggers | monthly in the heating season | coordinator, verifier | month |
 | 1d | CO2 avoided, tonnes | calculated from 1a–1c with official emission factors | calculation sheet | month 12 | verifier | electricity, heating |

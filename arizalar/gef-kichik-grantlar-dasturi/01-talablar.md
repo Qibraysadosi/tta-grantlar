@@ -75,8 +75,8 @@ Sanalar — bizning taklif. Keyingi tanlov ham may oyida e'lon qilinadi degani t
 
 | Qachon | Nima qilasiz |
 |---|---|
-| Yanvar | Ustavni tekshirasiz va yuqoridagi uch yo'ldan birini tanlaysiz. Tepadagi izni ochib ko'rasiz |
-| Fevral | Bitta asosiy va bitta zaxira bino tanlaysiz: egasi bilan gaplashasiz, 24 oylik elektr va gaz hisobini olasiz |
+| Yanvar | Ustavni tekshirasiz va yuqoridagi uch yo'ldan birini tanlaysiz. Tepadagi izni ochib ko'rasiz. Dasturdan O'zbekistonda oldin qo'llangan energiya loyihalari ro'yxatini so'raysiz (03, 2-bo'lim) |
+| Fevral | Bitta mahalladan asosiy va zaxira bino tanlaysiz: ikkalasining egasi bilan gaplashasiz, 24 oylik elektr va gaz hisobini olasiz. Texnik hamkorlikka kamida uch tashkilotni solishtirasiz: bajargan auditlari va quyosh tizimlari, mutaxassislari, soat narxi |
 | Mart | Texnik hamkordan imzolangan xat: trenerlar va nazoratchi nomi, ikkita namoyish paneli va invertorni vaqtincha berishi, 10 foizlik chegarani tasdiqlashi. Hamkor tom va simlarni birinchi marta ko'radi |
 | Aprel | Mahalla yig'ilishi va bayonnoma; uchta narx taklifi; quyosh unumi va emissiya koeffitsientining rasmiy manbasi; ichki siyosatlarni tasdiqlash |
 | 1-maydan | [UNDP O'zbekiston yangiliklarini][elon] haftada ikki marta ko'rasiz |

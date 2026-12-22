@@ -15,12 +15,12 @@
 | 8 | «Hamkorlik maydoni»: yakuniy hisobot yoki qabul dalolatnomasi | ixtiyoriy, lekin tajribaning yagona dalili | nusxa | noma'lum | sizda yoki bo'linmada |
 | 9 | Tasdiqlangan ichki siyosatlar: moliya, xarid, manfaatlar to'qnashuvi, himoya | ixtiyoriy | o'zbekcha | loyiha bor, tasdiqlanmagan | `tashkilot/siyosatlar/` |
 | | **Bino va jamoa** | | | | |
-| 10 | Bino egasining yozma roziligi: audit, ishlar, o'quvchilar kirishi, natijani e'lon qilish, kamida 5 yil texnik xizmat | kutiladi | imzo va muhr bilan | noma'lum: bino tanlanmagan | bino egasi |
-| 11 | Oxirgi 24 oylik elektr va gaz hisobi | texnik ilova; boshlang'ich ko'rsatkich uchun shart | jadval va nusxa | noma'lum: bino tanlanmagan | bino egasi |
+| 10 | Asosiy va zaxira bino (bitta mahalladan) egasining yozma roziligi: audit, ishlar, o'quvchilar kirishi, natijani e'lon qilish, kamida 5 yil texnik xizmat | kutiladi | imzo va muhr bilan | noma'lum: bino tanlanmagan | bino egasi |
+| 11 | Ikkala binoning oxirgi 24 oylik elektr va gaz hisobi | texnik ilova; boshlang'ich ko'rsatkich uchun shart | jadval va nusxa | noma'lum: bino tanlanmagan | bino egasi |
 | 12 | Mahalla yig'ilishi bayonnomasi va qatnashchilar soni | kutiladi | o'zbekcha, ismlar ro'yxati repoga qo'yilmaydi | noma'lum: yig'ilish haqida yozuv yo'q | mahalla |
 | 13 | Bepul o'quv xonasi haqida xat; egasi ulash to'lovi va sim ta'mirini to'lashga rozi bo'lsa, shu ham yoziladi | o'z hissaning isboti | imzo bilan | noma'lum: bino tanlanmagan | bino egasi |
 | | **Texnik ilovalar** | | | | |
-| 14 | Texnik hamkor xati: trenerlar, nazorat, tajriba ro'yxati, namoyish panellari, 10 foizlik tejash chegarasi | kutiladi | imzo va muhr bilan | noma'lum: hamkor tanlanmagan | texnik hamkor |
+| 14 | Texnik hamkor xati: trenerlar, nazorat, tajriba ro'yxati, namoyish panellari, 10 foizlik tejash chegarasi; kamida uch tashkilotni solishtirish varag'i | kutiladi | imzo va muhr bilan | noma'lum: hamkor tanlanmagan | texnik hamkor |
 | 15 | Kompaniya va elektrikning litsenziya yoki ruxsatnomasi | kutiladi | nusxa | noma'lum; qaysi hujjat shartligi [TEKSHIRILSIN] | texnik hamkor, kompaniya |
 | 16 | Tom va simlarning dastlabki ko'rigi | texnik ilova | 1 bet, rasm bilan | noma'lum: bino tanlanmagan | texnik hamkor |
 | 17 | 5 kVt tizim sxemasi va hisoblangan ishlab chiqarish | texnik ilova | rasmiy quyosh ma'lumoti asosida | noma'lum: hamkor tanlanmagan | texnik hamkor |

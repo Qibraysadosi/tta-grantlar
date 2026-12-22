@@ -13,14 +13,14 @@
 
 ## 1. The problem
 
-Renewable sources supplied 31% of the electricity generated in Uzbekistan in October 2026; the plan for 2030 is 54% [1]. Each kilowatt-hour (kWh) that a building saves, or makes on its own roof, still eases demand on a grid that runs mostly on other sources. In a building that a community shares, one monthly bill gives the total but does not show whether lamps, windows or heating are to blame. We found no published figures for such buildings, so the project will begin by measuring one.
+Renewable sources supplied 31% of the electricity generated in Uzbekistan in October 2026; the plan for 2030 is 54% [1]. Each kilowatt-hour (kWh) that a building saves, or makes on its own roof, still eases demand on a grid that runs mostly on other sources. In a building that a community shares, one monthly bill does not show whether lamps, windows or heating are to blame. We found no published figures for such buildings, so we will begin by measuring one.
 
-Young women are left out of work and study far more often than young men. A 2024 World Bank report, which does not state the data year, puts the share of people aged 15–25 who were not in work, education or training at 42% for women and 8.8% for men [2].
+A 2024 World Bank report, which does not state the data year, puts the share of people aged 15–25 who were not in work, education or training at 42% for women and 8.8% for men [2].
 
 ## 2. Who we will work with
 
-- **24 trainees**, all adults who live nearby: at least 12 women and at least 12 people aged 18–30. Four places will be held for people with disabilities. Twelve trainees will form the installation group and need an electrical course or two years' experience. Twelve will form the audit group and need no electrical background. An open call and an entry test will decide who joins.
-- **A committee of nine**, at least five of them women, which will rank the measures and watch over the work.
+- **24 trainees**, adults who live nearby or, if too few apply, in the same district: at least 12 women and at least 12 people aged 18–30. Four places will be held for people with disabilities. Twelve trainees will form the installation group. They need an electrical course or two years' experience; up to four places may go to women without it, for work that involves no wiring. Twelve will form the audit group and need no electrical background. They will join through an open call and an entry test.
+- **A committee of nine**, at least five of them women, which will rank the measures.
 - **36 homes** in the same mahalla (neighbourhood). Families on the state Social Registry will have priority.
 - **One building** that is open to the community, has its own meter and 24 months of bills, and whose owner agrees in writing.
 
@@ -29,7 +29,7 @@ Young women are left out of work and study far more often than young men. A 2024
 1. **Agree and measure (months 1–5).** We will sign an agreement with the owner, collect bills, have the roof, wiring and ventilation checked and install meters.
 2. **Train (months 2–6).** Each trainee will have 80 academic hours of classes and ten days of practice. The safety module will come first, and nobody will handle tools before passing its test. An independent assessor will hold the final test.
 3. **Audit and decide (months 4–5).** The audit group will examine the building with an energy specialist. A community meeting will choose the measures, and the target in kWh will be signed before the work starts.
-4. **Do the work (months 4–6).** Trainees will replace lamps, fit sensors and seal windows under a licensed electrician. A licensed company will install and connect a 5 kW solar system. If it cannot be connected, a reserve list of energy-saving measures will replace it.
+4. **Buy and do the work (months 3–6).** Trainees will replace lamps, fit sensors and seal windows under a licensed electrician. A licensed company will install and connect a 5 kW solar system. If it cannot be connected, a reserve list of energy-saving measures will replace it.
 5. **Check homes (months 5–8).** Six pairs, always with an energy specialist, will check 36 homes and leave each family LED lamps and a list of measures. Draught strip will be given only where there is no gas or solid-fuel heater.
 6. **Read, publish, hand over (months 7–12).** Residents will read the meters every month and publish the results. An outside verifier will check them.
 
@@ -43,13 +43,13 @@ Young women are left out of work and study far more often than young men. A 2024
 | Homes that carry out one more measure | 18 of 36 |
 | Serious injuries; unauthorised connections | 0; 0 |
 
-The measures on the audit list must save at least 10% of the energy the building uses in a year, solar output not counted. This floor is our own proposal, and the technical partner must confirm it. The targets will be written in kWh in month 5. We give no kWh or CO2 figure today, because the building is not confirmed and two official values are missing: [TEKSHIRILSIN: solar yield for the site; emission factors for Uzbekistan]. The formula is simple: CO2 avoided = metered kWh × emission factor.
+The measures on the audit list must save at least 10% of the energy the building uses in a year, solar output not counted. This floor is our own proposal, and the technical partner must confirm it. The targets will be written in kWh in month 5. We give no kWh or CO2 figure today, because the building is not confirmed and two official values are missing: [TEKSHIRILSIN: solar yield for the site; emission factors for Uzbekistan]. CO2 avoided = metered kWh × emission factor.
 
 ## 5. Who will deliver it
 
 UZTIRA is a non-governmental, non-profit association, registered in 2021 and re-registered in 2022. In August 2026 its Tashkent region branch won a state social order of UZS 340 million (about USD 28,200) to set up a coworking centre for NGOs in Nurafshon; one of eight applications was supported [3]. Charter clause that covers this theme: [EGASI TO'LDIRADI: exact wording].
 
-UZTIRA has no earlier environmental project to show. A technical partner will provide the trainers and supervise the technical work: [EGASI TO'LDIRADI: organisation with experience in energy audits and solar systems, signed letter]. We will not apply without this letter, the owner's written consent and the minutes of a community meeting: [EGASI TO'LDIRADI: date and number of people].
+UZTIRA has no earlier environmental project to show. A technical partner, chosen from at least three, will provide the trainers and supervise the technical work: [EGASI TO'LDIRADI: organisation with experience in energy audits and solar systems, signed letter]. We will not apply without this letter, the owner's written consent and the minutes of a community meeting: [EGASI TO'LDIRADI: date and number of people].
 
 UZTIRA's chair runs or is linked to training centres that teach electrical installation, among other subjects. They will receive no grant money, their graduates will have no priority, and the chair will not be paid.
 
@@ -70,7 +70,7 @@ Our own contribution of USD 5,558 will be volunteer work, a classroom and unpaid
 
 ## 7. After the grant
 
-The owner will keep the solar system and will sign, before anything is bought, an agreement to pay for a yearly check for at least five years. Two residents and the caretaker will go on reading the meters. A guide in Uzbek, with formulas and checklists, will be free on uztira.uz, and the measuring instruments will be lent to other mahallas and NGOs.
+The owner will keep the solar system and will sign, before anything is bought, an agreement to pay for a yearly check for at least five years. Two residents and the caretaker will keep reading the meters. A guide in Uzbek, with formulas and checklists, will be free on uztira.uz, and the measuring instruments will be lent to other mahallas and NGOs.
 
 ## Sources
 
