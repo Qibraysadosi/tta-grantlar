@@ -49,19 +49,19 @@ F02-02,F02,1,AQSh elchixonasi Toshkent: Public Diplomacy small grants (yillik da
 F02-03,F02,2,AQSh elchixonasi: Ambassadors Fund for Cultural Preservation,navbatda,,,sayt client_error qaytardi (2026-12-22)
 F02-04,F02,1,AQSh: English Access Scholarship Program (O'zbekistonda ijrochi tashkilot),yozildi,aqsh-english-access-dasturi,https://simpler.grants.gov/opportunity/7199f441-d2cd-4677-9d8c-aea7ed451f60,
 F02-05,F02,1,Buyuk Britaniya elchixonasi Toshkent: loyihalar jamg'armasi,yozildi,buyuk-britaniya-elchixonasi-loyiha-grantlari,https://www.gov.uk/government/news/british-embassy-tashkent-invites-applications-for-grants,
-F02-06,F02,1,Germaniya elchixonasi Toshkent: kichik loyihalar (Kleinstprojekte),jarayonda,,,sayt client_error qaytardi (2026-12-22)
-F02-07,F02,1,Shveytsariya elchixonasi: Small Actions / madaniyat va fuqarolik jamiyati,jarayonda,,,yangi manzil: schweiz-usbekistan.eda.admin.ch; hamkorlik dasturi 2026-2029 PDF deza.eda.admin.ch da
-F02-08,F02,1,Fransiya elchixonasi: PISCCA / FSPI fuqarolik jamiyati jamg'armasi,jarayonda,,,uz.ambafrance.org — ochib ko'rilmadi
+F02-06,F02,1,Germaniya elchixonasi Toshkent: kichik loyihalar (Kleinstprojekte),yozildi,fondlar/germaniya-elchixonasi-kichik-loyihalar.md,,sayt client_error qaytardi (2026-12-22)
+F02-07,F02,1,Shveytsariya elchixonasi: Small Actions / madaniyat va fuqarolik jamiyati,yozildi,fondlar/shveytsariya-kichik-loyihalar.md,,yangi manzil: schweiz-usbekistan.eda.admin.ch; hamkorlik dasturi 2026-2029 PDF deza.eda.admin.ch da
+F02-08,F02,1,Fransiya elchixonasi: PISCCA / FSPI fuqarolik jamiyati jamg'armasi,yozildi,fondlar/fransiya-elchixonasi-piscca.md,,uz.ambafrance.org — ochib ko'rilmadi
 F02-09,F02,1,Niderlandiya: Human Rights Fund va Matra (Markaziy Osiyo),yozildi,niderlandiya-inson-huquqlari-jamgarmasi,https://www.netherlandsandyou.nl/web/kazakhstan/human-rights,
-F02-10,F02,1,Kanada: Canada Fund for Local Initiatives (O'zbekiston),jarayonda,,,
-F02-11,F02,1,Avstraliya: Direct Aid Program (O'zbekiston),jarayonda,,,
+F02-10,F02,1,Kanada: Canada Fund for Local Initiatives (O'zbekiston),yozildi,fondlar/kanada-cfli.md,,
+F02-11,F02,1,Avstraliya: Direct Aid Program (O'zbekiston),navbatda,,,DFAT sahifasi xato berdi; iz: turkey.embassy.gov.au Development_cooperat
 F02-12,F02,3,Yangi Zelandiya: Embassy / Head of Mission Fund,navbatda,,,
 F02-13,F02,1,Polsha elchixonasi Toshkent: kichik grantlar (Polska pomoc),yozildi,polsha-polska-pomoc,https://www.gov.pl/web/uzbekistan/z2,soatlik-0359 yozgan
 F02-14,F02,1,Chexiya elchixonasi Toshkent: kichik mahalliy loyihalar,yozildi,chexiya-elchixonasi-kichik-loyihalar,https://mzv.gov.cz/tashkent/ru/novosti/mlp_3.html,soatlik-0359 yozgan
 F02-15,F02,1,Chexiya: Transition Promotion Programme,navbatda,,,
 F02-16,F02,1,Slovakiya: SlovakAid mikrograntlari,yozildi,slovakaid-mikrograntlar,https://slovakaid.sk/en/microgrants/,soatlik-0359 yozgan
 F02-17,F02,2,Vengriya: Hungary Helps va elchixona grantlari,navbatda,,,
-F02-18,F02,1,Finlandiya: Fund for Local Cooperation (Markaziy Osiyo),jarayonda,,,
+F02-18,F02,1,Finlandiya: Fund for Local Cooperation (Markaziy Osiyo),yozildi,fondlar/finlandiya-mahalliy-hamkorlik-fondi.md,,
 F02-19,F02,2,Norvegiya: Markaziy Osiyo uchun elchixona jamg'armasi,navbatda,,,
 F02-20,F02,1,Latviya: taraqqiyot hamkorligi grantlari (O'zbekiston),navbatda,,,
 F02-21,F02,1,Litva: Development Cooperation and Democracy Promotion Programme,navbatda,,,
@@ -72,10 +72,10 @@ F02-25,F02,1,Italiya: AICS Toshkent ofisi,navbatda,,,
 F02-26,F02,3,Ispaniya: AECID,navbatda,,,
 F02-27,F02,3,Avstriya: Austrian Development Agency,navbatda,,,
 F02-28,F02,2,Isroil: MASHAV va elchixona,navbatda,,,
-F02-29,F02,1,Koreya Respublikasi elchixonasi Toshkent: kichik loyihalar,jarayonda,,,
+F02-29,F02,1,Koreya Respublikasi elchixonasi Toshkent: kichik loyihalar,navbatda,,,iz: mofa.go.kr TIV xabari seq=377477
 F02-30,F02,2,Turkiya elchixonasi Toshkent,navbatda,,,
 F02-31,F02,2,Xitoy elchixonasi Toshkent,navbatda,,,
-F02-32,F02,1,Hindiston elchixonasi: High Impact Community Development Projects,jarayonda,,,
+F02-32,F02,1,Hindiston elchixonasi: High Impact Community Development Projects,yozildi,fondlar/hindiston-hicdp.md,,
 F02-33,F02,3,Malayziya: Malaysian Technical Cooperation Programme,navbatda,,,
 F02-34,F02,3,Indoneziya: Indonesian AID,navbatda,,,
 F02-35,F02,3,Quvayt elchixonasi,navbatda,,,
@@ -495,3 +495,8 @@ F02-46,F02,1,AQSh: Alumni Engagement Innovation Fund (AEIF) 2026,navbatda,,,
 F04-44,F04,1,"Yevropa Ittifoqi: korrupsiyaga qarshi tashabbuslar uchun kichik grantlar (O'zbekiston, 2026)",navbatda,,https://www.eeas.europa.eu/delegations/uzbekistan/small-grants-competition-anti-corruption-initiatives-among-civil-society-institutions_en,"vakolatxona sayti qidiruvida ko'rindi (2026-04-13), ochilmagan"
 F04-45,F04,2,British Council: English and Inclusion Partnerships grants,navbatda,,,"qidiruvda ko'rindi, ochilmagan; O'zbekiston kirishi noma'lum"
 F06-41,F06,1,Islom taraqqiyot banki: Local Civil Society Grant,navbatda,,,"Tadamon o'rganilganda risolasi ko'rindi, ochilmagan"
+F02-47,F02,1,"Fransiya: FID (Fund for Innovation in Development), tayyorlov bosqichi 50 000 yevrogacha",navbatda,,,
+F03-43,F03,1,UNDP/GEF SGP: Call for Project Proposals from NGOs (undp.org/node/609711) — davlati va muddati tekshirilsin,navbatda,,,
+F03-44,F03,1,UNDP O'zbekiston: Low Value Grants Programme (call for applications),navbatda,,,
+F04-46,F04,1,"Yevropa Ittifoqi: korrupsiyaga qarshi kichik grantlar tanlovi (eeas.europa.eu, O'zbekiston)",navbatda,,,
+F03-45,F03,2,GEF SGP CSO Challenge Program (IUCN),navbatda,,,
