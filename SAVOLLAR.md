@@ -123,3 +123,13 @@ Tayyor shakllar bor: kovorking natijalari, jamoa ma'lumoti, markaz xati, bayonno
 - Nega kerak: [AEIF tanlovi](fondlar/aqsh-aeif-bitiruvchilar-fondi.md) 5 000–35 000 dollar beradi. Arizani faqat shunday bitiruvchilar beradi, assotsiatsiya esa sherik bo'lib, grantni o'z nomiga olishi mumkin.
 - Hozirgi taxmin: noma'lum; ariza to'plami javobingizdan keyin yoziladi. Ism yozmang, «bor» yoki «yo'q» yetadi.
 - Javob:
+
+### 22. «Ayollar daftari» granti uchun qaysi mahallani tanlaymiz va ishlashga rozi uch ayol bormi?
+- Nega kerak: davlat jamg'armasi bitta mahallada kamida uch ayolga ish beradigan loyihaga 26,4 mln so'mgacha beradi, muddat amalda 29-yanvar ([shartlar](imkoniyatlar/2027-01-31-ayollar-daftari-loyiha-granti.md)). Mahalla nomini ariza matniga qo'yish kerak; ayollarning ismini bu yerga yozmang.
+- Hozirgi taxmin: hamkor markazlarning sartaroshlik yoki vizaj kursini bitirgan ayollar, mahalla nomi `[EGASI TO'LDIRADI]`.
+- Javob:
+
+### 23. Vakansiyalar portalini xalqaro mukofotga kim topshiradi: markazmi yoki assotsiatsiya?
+- Nega kerak: WSIS mukofoti (12-mart) sertifikatni loyiha egasiga beradi, portal esa markazniki ([xulosa](arizalar/wsis-mukofotlari/00-xulosa-uz.md)).
+- Hozirgi taxmin: markazning o'zi topshiradi, assotsiatsiya hamkor deb yoziladi.
+- Javob:
