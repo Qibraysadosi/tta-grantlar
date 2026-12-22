@@ -12,23 +12,21 @@
 
 ## 1. Bu hujjat nima uchun kerak
 
-Hamkor o'quv markazlarining kurs va to'garaklarida ishsizlar, Ijtimoiy reyestrdagi fuqarolar, nogironligi bor yoshlar va maktab o'quvchilari o'qiydi. Shu odamlar bilan loyiha qilinganda UZTIRA (keyingi o'rinlarda — assotsiatsiya) ham ularning sog'lig'i, moddiy ahvoli va farzandlari haqida ma'lumot oladi. Bunday ro'yxat tarqalib ketsa, odam kamsitilishi yoki firibgarga aldanishi mumkin.
+Hamkor o'quv markazlarining kurs va to'garaklarida ishsizlar, Ijtimoiy reyestrdagi fuqarolar, nogironligi bor yoshlar va maktab o'quvchilari o'qiydi. Shu odamlar bilan loyiha qilinganda UZTIRA (keyingi o'rinlarda — assotsiatsiya) ham ularning sog'lig'i, moddiy ahvoli va farzandlari haqida ma'lumot oladi. Bunday ro'yxat tarqalsa, odam kamsitilishi yoki firibgarga aldanishi mumkin.
 
-Siyosat nima yig'ilishini, uni kim ko'rishini, qachon o'chirilishini va sizib chiqsa nima qilinishini belgilaydi.
+Siyosat nima yig'ilishi, kim ko'rishi, qachon o'chirilishi va sizib chiqsa nima qilinishini belgilaydi.
 
 Asosiy qonun — «Shaxsga doir ma'lumotlar to'g'risida»gi Qonun [TEKSHIRILSIN]. Xodimlar ma'lumotiga Mehnat kodeksi ham tegishli [TEKSHIRILSIN]. Qonun yoki grant shartnomasi qattiqroq talab qo'ysa, o'sha bajariladi.
 
 ## 2. Kimlarga tegishli
 
-Siyosat shaxsiy ma'lumot bilan ishlaydigan har bir odam uchun majburiy: Boshqaruv organi a'zolari, Rais, xodimlar, ko'ngillilar, jalb qilingan o'qituvchi va mutaxassislar, hamkor va pudratchilarning odamlari. Hujjatda ular **vakil** deyiladi. Qoidalar vakilning shaxsiy telefonida ham amal qiladi.
+Siyosat shaxsiy ma'lumot bilan ishlaydigan har kim uchun majburiy: Boshqaruv organi a'zolari, Rais, xodimlar, ko'ngillilar, jalb qilingan o'qituvchi va mutaxassislar, hamkor va pudratchilarning odamlari. Hujjatda ular **vakil** deyiladi. Qoidalar vakilning shaxsiy telefonida ham amal qiladi.
 
 **Qatnashchi** — assotsiatsiya yoki hamkorining kursi, to'garagi, tadbiri yoki yordamidan foydalanadigan odam.
 
 ## 3. Asosiy tushunchalar
 
-Misollar o'ylab topilgan.
-
-| Tushuncha | Ma'nosi | Misol |
+| Tushuncha | Ma'nosi | Misol (o'ylab topilgan) |
 |---|---|---|
 | Shaxsiy ma'lumot | aniq odamni tanitadigan yoki topishga yordam beradigan har qanday ma'lumot | ism, telefon, manzil, surat, ovoz, pasport raqami |
 | Nozik ma'lumot | tarqalsa, odam kamsitilishi yoki zarar ko'rishi mumkin bo'lgan ma'lumot; bola haqidagi har qanday ma'lumot ham nozik hisoblanadi | nogironlik, tashxis, Ijtimoiy reyestrda turish |
@@ -53,24 +51,24 @@ Jadvalda yo'q ma'lumotni so'rash yoki ma'lumotni jadvalda yo'q odamga ko'rsatish
 
 Sog'liq va ijtimoiy holat ismli ro'yxatda turmaydi: alohida fayl yoki daftarda, qatnashchi raqami bilan yuritiladi.
 
-Hozirgi holat: [EGASI TO'LDIRADI: shaxsiy ma'lumot qaysi jadval, papka va guruhlarda turibdi; uztira.uz da ariza shakli bormi, javoblar qayerga tushadi].
+Hozirgi holat: [EGASI TO'LDIRADI: shaxsiy ma'lumot qaysi jadval, papka va guruhlarda turibdi; saytda ariza shakli bormi, arizalar qayerga tushadi].
 
 ### 4.2. Yig'ish va rozilik
 
 - **Faqat keragi.** Ish yoki hisobot uchun shart bo'lmagan savol shakldan olib tashlanadi.
 - **Yozma rozilik.** Ma'lumot olishdan oldin 1-ilova imzolanadi, har maqsadga alohida belgi qo'yiladi. Saytda 6-ilova turadi; varaq kursga yozilganda imzolanadi. Elektron rozilik yetadimi va rozilik qachon shart emas — [TEKSHIRILSIN].
-- **Bola.** 2-ilovani ota-ona yoki vasiy imzolaydi; bolaning o'ziga ham sodda tilda tushuntiriladi.
+- **Bola.** 2-ilovani ota-ona yoki vasiy imzolaydi; bolaga ham sodda tilda tushuntiriladi.
 - **Hujjat ko'riladi, nusxa olinmaydi.** Vakil pasport yoki ma'lumotnomani ko'rib, «ko'rildi» deb belgi qo'yadi. Nusxa faqat qonun yoki shartnoma talab qilsa olinadi, asosi 3-ilovaga yoziladi.
 - **Davomat varag'i.** Unda faqat ism, guruh yoki tashkilot va imzo bo'ladi (taklif).
 - **Rad etish.** Qo'shimcha maqsadga (xabarnoma, surat, boshqa tashkilotga berish) rozi bo'lmagan odam ham kursga olinadi. Surat va video roziligi — `05-bolalar-va-zaif-guruhlar-himoyasi.md` da.
 
 ### 4.3. Tarqatmaslik
 
-- **Messenjer.** Telegram yoki boshqa guruhga ro'yxat, telefon raqamlari va hujjat suratini tashlash, birovning nogironligi yoki moddiy ahvolini yozish taqiqlanadi. Guruhga umumiy e'lon qo'yiladi, shaxsiy javob odamning o'ziga yoziladi.
+- **Messenjer.** Telegram yoki boshqa guruhga ro'yxat, telefon raqamlari va hujjat suratini tashlash, birovning nogironligi yoki moddiy ahvoli haqida yozish taqiqlanadi. Guruhga faqat umumiy e'lon qo'yiladi.
 - **Ochiq jadval.** Shaxsiy ma'lumot turgan jadvalda «havolasi bor har kim ko'radi» sozlamasi taqiqlanadi.
-- **Donor.** Hisobotga faqat umumlashtirilgan raqam yoziladi. 5 kishidan kichik guruh (taklif) «5 dan kam» deb ko'rsatiladi, aks holda odam tanilib qoladi. Donor tekshiruvchisi ro'yxatni ofisda ko'radi; shartnoma nusxa talab qilsa, sog'liq va ijtimoiy holat yopiladi.
+- **Donor.** Hisobotga faqat umumlashtirilgan raqam yoziladi. 5 kishidan kichik guruh (taklif) «5 dan kam» deb ko'rsatiladi, aks holda odam taniladi. Donor tekshiruvchisi ro'yxatni ofisda ko'radi; shartnoma nusxa talab qilsa, sog'liq va ijtimoiy holat yopiladi.
 - **Davlat idorasi.** Ma'lumot faqat yozma, asosi ko'rsatilgan so'rovga, so'ralgan hajmda beriladi; tartibi — [TEKSHIRILSIN].
-- **Reklama va sun'iy intellekt.** Telefon raqami reklama tizimi yoki ommaviy xabar dasturiga faqat odam shunga rozi bo'lsa yuklanadi. Ismli va nozik ma'lumot sun'iy intellekt xizmatiga yuklanmaydi.
+- **Reklama va sun'iy intellekt.** Telefon raqami reklama tizimi yoki ommaviy xabar dasturiga faqat odam rozi bo'lsa yuklanadi. Ismli va nozik ma'lumot sun'iy intellekt xizmatiga yuklanmaydi.
 
 ### 4.4. Amaliy xavfsizlik
 
@@ -86,9 +84,9 @@ Hozirgi holat: [EGASI TO'LDIRADI: shaxsiy ma'lumot qaysi jadval, papka va guruhl
 
 ### 4.5. Hamkor va xizmatlar
 
-- **Hamkor.** Ma'lumot yozma kelishuv bilan beriladi: nima va nega beriladi, kim ko'radi, qachon o'chiriladi. Hamkor sizib chiqish haqida 24 soat ichida (taklif) xabar beradi.
-- **Rais bilan bog'liq markaz** ham alohida tashkilot: ro'yxatlar aralashtirilmaydi, kelishuvsiz u yoqdan-bu yoqqa o'tmaydi.
-- **Bulut va shakl yig'uvchi dasturlar.** Ulashdan oldin Ma'lumotlar mas'uli to'rt narsani tekshirib, 3-ilovaga yozadi: server qaysi davlatda, ma'lumotni kim ko'radi, uni butunlay o'chirib bo'ladimi, ikki bosqichli kirish bormi. Hozirgi xizmatlar: [EGASI TO'LDIRADI: bulut, shakl va sayt serveri nomi, hisob kimning nomida].
+- **Hamkor.** Ma'lumot yozma kelishuv bilan beriladi. Unda nima, nega berilishi, kim ko'rishi va qachon o'chirilishi yoziladi. Hamkor sizib chiqish haqida 24 soat ichida (taklif) xabar beradi.
+- **Rais bilan bog'liq markaz** ham alohida tashkilot: ro'yxatlar aralashtirilmaydi, kelishuvsiz berilmaydi.
+- **Bulut va shakl yig'uvchi dasturlar.** Ulashdan oldin Ma'lumotlar mas'uli tekshirib, 3-ilovaga yozadi: server qaysi davlatda, ma'lumotni kim ko'radi, uni butunlay o'chirib bo'ladimi, ikki bosqichli kirish bormi. Hozirgi xizmatlar: [EGASI TO'LDIRADI: bulut, shakl va sayt serveri nomi, hisob kimning nomida].
 - **Chet eldagi server.** O'zbekistonda fuqarolar ma'lumotini saqlash joyi bo'yicha alohida talab bor-yo'qligi — [TEKSHIRILSIN]. Yurist javob berguncha nozik ma'lumot, jumladan bolalar ro'yxati, chet eldagi xizmatga yuklanmaydi (taklif).
 
 ## 5. Tartib: kim, nima qiladi, qancha vaqtda
@@ -104,7 +102,7 @@ Hozirgi holat: [EGASI TO'LDIRADI: shaxsiy ma'lumot qaysi jadval, papka va guruhl
 
 ### 5.2. Odamning huquqlari
 
-Har kim o'zi haqidagi ma'lumotni ko'rishi, tuzattirishi, o'chirtirishi va roziligini qaytarib olishi mumkin. Bola nomidan ota-ona yoki vasiy so'raydi; zarar aynan undan kelayotgani gumon qilinsa, avval Himoya mas'uli bilan maslahatlashiladi. So'rov bepul, murojaat uchun: [EGASI TO'LDIRADI: telefon, e-mail].
+Har kim o'zi haqidagi ma'lumotni ko'rishi, tuzattirishi, o'chirtirishi va roziligini qaytarib olishi mumkin. Bola nomidan ota-ona yoki vasiy so'raydi; zarar aynan undan kelayotgani gumon qilinsa, avval Himoya mas'uli bilan maslahatlashiladi. So'rov bepul; murojaat: [EGASI TO'LDIRADI: telefon, e-mail].
 
 | Ma'lumotlar mas'uli nima qiladi | Muddat (taklif) |
 |---|---|
@@ -112,7 +110,7 @@ Har kim o'zi haqidagi ma'lumotni ko'rishi, tuzattirishi, o'chirtirishi va rozili
 | Ma'lumot qayerda turganini 3-ilovadan topadi va dastlabki ko'rib chiqadi | 10 ish kuni |
 | Nusxa beradi, tuzatadi yoki o'chiradi va yakuniy javob yozadi | 30 kalendar kun; cho'zilsa, sababi yozma aytiladi |
 
-Qonun, grant shartnomasi yoki tugallanmagan tekshiruv uchun kerakli hujjat o'chirilmaydi, lekin boshqa maqsadda ishlatilmaydi; sababi odamga yozma aytiladi. Javobdan norozi odam `08-shikoyatlarni-korib-chiqish.md` dagi kanalga murojaat qiladi.
+Qonun, grant shartnomasi yoki tugallanmagan tekshiruv uchun kerakli hujjat o'chirilmaydi, lekin boshqa maqsadda ishlatilmaydi; odamga sababi aytiladi. Javobdan norozi odam `08-shikoyatlarni-korib-chiqish.md` dagi kanalga murojaat qiladi.
 
 ### 5.3. Sizib chiqish: birinchi 24 soat
 
@@ -124,7 +122,7 @@ Vaqt hodisa bilingan paytdan sanaladi; soatlar — taklif.
 | 1 soatgacha | Ma'lumotlar mas'uli | tarqalishni to'xtatadi: havolani yopadi, xabarni o'chirtiradi, parolni almashtiradi, yo'qolgan telefonni masofadan bloklaydi |
 | 4 soatgacha | Ma'lumotlar mas'uli, Loyiha rahbari | nima, necha kishiniki, kim ko'rganini aniqlaydi, xavfni baholaydi va 5-ilovaga yozadi |
 | Shu kunning o'zida, eng kechi 24 soat | Ma'lumotlar mas'uli | bola yoki zaif holatdagi odamga xavf bo'lsa, Himoya mas'uliga aytadi |
-| 24 soatgacha | Loyiha rahbari | o'rta va yuqori xavfda odamning o'ziga (bola bo'lsa — ota-ona yoki vasiyga) yozadi: nima bo'ldi, biz nima qildik, siz nima qiling, kimga murojaat qilasiz |
+| 24 soatgacha | Loyiha rahbari | o'rta va yuqori xavfda odamning o'ziga (bola bo'lsa — ota-ona yoki vasiyga) yozadi: nima bo'ldi, nima qildik, endi nima qilish kerak, kimga murojaat qilinadi |
 | Grant shartnomasidagi muddatda; ko'rsatilmagan bo'lsa — darhol | Rais | xavf darajasiga qarab (5-ilova) donorga va Boshqaruv organiga ismlarsiz xabar beradi |
 
 Davlat organiga xabar berish shartmi, qaysi organga va qancha vaqtda — [TEKSHIRILSIN]. Dastlabki ko'rib chiqish — 10 ish kuni, yakuniy xulosa — 30 kalendar kun (taklif). Ma'lumotlar mas'uli yo'q kunlarda xabarni qabul qiladi: [EGASI TO'LDIRADI: o'rnini bosuvchi kim].
@@ -139,15 +137,15 @@ Davlat organiga xabar berish shartmi, qaysi organga va qancha vaqtda — [TEKSHI
 | Loyiha rahbari | rozilik va ro'yxatlarni yig'adi, hamkor kelishuvini tekshiradi |
 | Moliya mas'uli | xodim va to'lov hujjatlarini saqlaydi |
 | Himoya mas'uli | bola yoki zaif holatdagi odamga xavf bo'lsa, qatnashadi |
-| Halollik mas'uli | umumiy kanalga kelgan xabarni 24 soat ichida (taklif) Ma'lumotlar mas'uliga uzatadi |
+| Halollik mas'uli | umumiy kanaldan Ma'lumotlar mas'uliga uzatadi: sizib chiqish xabarini darhol, qolganini 24 soat ichida (taklif) |
 
 Bir kishi bir necha rolni olishi mumkin, lekin o'zi haqidagi xabarni ko'rib chiqmaydi.
 
 ## 7. Qoida buzilganda
 
-- Xatosini darhol aytgan vakil jazolanmaydi, unga qoida qayta tushuntiriladi.
+- Xatosini darhol aytgan vakil jazolanmaydi.
 - Ma'lumotni qasddan tarqatish, sotish, shaxsiy maqsadda ishlatish yoki hodisani yashirish — og'ir qoidabuzarlik. Ruxsat darhol yopiladi, munosabat tugatilishi mumkin. Xodimga chora Mehnat kodeksiga muvofiq qo'llanadi [TEKSHIRILSIN].
-- Hamkor kelishuvni buzsa, unga ma'lumot berish to'xtatiladi va berilgani o'chirilganiga yozma tasdiq olinadi.
+- Hamkor kelishuvni buzsa, ma'lumot berish to'xtatiladi, berilgani o'chirilganiga yozma tasdiq olinadi.
 - Xabar Ma'lumotlar mas'uli haqida bo'lsa — Raisga, Rais haqida bo'lsa — Boshqaruv organiga beriladi. Umumiy kanal — `08-shikoyatlarni-korib-chiqish.md` da.
 
 ## 8. Yozuvlar va saqlash
@@ -279,12 +277,12 @@ Parol bu yerga yozilmaydi.
 | 5 | | | | ☐ | | |
 | 6 | | | | ☐ | | |
 
-| Choraklik tekshiruv (taklif): sana | Ortiqcha ruxsat topildimi, yopildimi | Ma'lumotlar mas'uli imzosi |
-|---|---|---|
-| | | |
-| | | |
-| | | |
-| | | |
+| Choraklik tekshiruv (taklif) | Sana | Ortiqcha ruxsat topildimi, yopildimi | Ma'lumotlar mas'uli imzosi |
+|---|---|---|---|
+| 1-chorak | | | |
+| 2-chorak | | | |
+| 3-chorak | | | |
+| 4-chorak | | | |
 
 **Vakil ketgan kuni to'ldiriladi**
 
@@ -349,9 +347,9 @@ Katak oldindan belgilab qo'yilmaydi. Sayt ko'p tilli, shuning uchun matn har til
 | Sog'liq va ijtimoiy holatni alohida yuritish | bitta daftar va qulflanadigan javon yetadi |
 | Ro'yxatni Telegramda yubormaslik | guruhga ism o'rniga ariza raqami yoziladi yoki har kimga alohida javob beriladi |
 | Alohida mas'ul yo'q | rolni boshqa vazifa bilan birga olib borsa bo'ladi; dasturchi bo'lishi shart emas |
-| Choraklik tekshiruv | ruxsat berilgan odamlar kam bo'lsa, 4-ilovani ko'rib chiqish yetadi |
+| Choraklik tekshiruv | har jadval va guruhning a'zolari 4-ilova bilan solishtiriladi, begonasi chiqariladi |
 
-**Siz bilan bog'liq markazlar.** Markaz ro'yxatini assotsiatsiya loyihasida «o'zimizniki» deb ishlatmang: donor odamlar shunga rozi bo'lganini so'raydi.
+**Siz bilan bog'liq markazlar.** Markaz ro'yxatini assotsiatsiya loyihasida «o'zimizniki» deb ishlatmang: donor «Odamlar bunga rozi bo'lganmi?» deb so'raydi.
 
 **Sayt matni rost bo'lsin.** Ariza boshqa dastur yoki hamkor markazga tushsa, buni 6-ilovadagi matnda ayting.
 
