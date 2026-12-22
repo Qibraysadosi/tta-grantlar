@@ -463,8 +463,9 @@ def umumiy_matn_tekshir(h: Hisobot) -> None:
                 h.xato(f, f"to'ldirilmagan shablon joyi: {q.group(0)[:60]}")
             if "[STATISTIKA" in matn:
                 h.ogoh(f, f"to'ldirilmagan statistika joyi: {matn.count('[STATISTIKA')} ta")
+            havolasiz = re.sub(r"https?://[^\s)\"'>]+", " ", matn)  # maqola raqami JShShIR deb olinmasin
             for naqsh, nima in SHAXSIY:
-                if naqsh.search(matn):
+                if naqsh.search(havolasiz):
                     h.ogoh(f, f"shaxsiy ma'lumot bo'lishi mumkin: {nima}")
             for havola in re.findall(r"\]\(([^)\s]+)\)", matn):
                 if re.match(r"^(https?:|mailto:|#)", havola) or "<" in havola:

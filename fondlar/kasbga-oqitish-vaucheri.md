@@ -1,0 +1,86 @@
+---
+nomi: "Kasb va xorijiy tilga o'qitish vaucheri"
+nomi_asl: "Vaucher asosida kasb va xorijiy tillarga o'qitish tizimi (Vazirlar Mahkamasining 2025-yil 20-avgustdagi 527-son qarori)"
+toifa: F01
+turi: subsidiya
+mamlakat: "O'zbekiston"
+sayt: "https://lex.uz/docs/-7694451"
+yonalishlar: [kasbiy-talim, ishsizlar]
+geografiya_mos: ha
+ariza_beruvchi_mos: sherik-bilan
+grant_min: null
+grant_max: null
+valyuta: null
+hamkor_moliya: null
+muddat_turi: doimiy
+keyingi_muddat: null
+ariza_tili: [noaniq]
+ariza_usuli: "o'quv markazi reyestrga hududiy boshqarma orqali kiradi; fuqaro vaucherni ecosys.mehnat.uz, tuman bo'limi yoki hokim yordamchisi orqali so'raydi"
+royxatdan_otish: "hamkor o'quv markazi uchun: ecosys.mehnat.uz dagi elektron reyestr"
+manbalar:
+  - "https://lex.uz/docs/-7694451"
+tekshirilgan: 2026-12-22
+ishonch: orta
+moslik_bali: 77
+mehnat_hajmi: orta
+holat: yangi
+konsepsiyalar: [K01, K03, K10]
+---
+
+## Qisqacha
+
+Davlat ishsiz odamga bepul o'qish uchun vaucher beradi, kurs haqini esa o'quv markaziga to'laydi. Asos — Vazirlar Mahkamasining 2025-yil 20-avgustdagi [527-son qarori](https://lex.uz/docs/-7694451), mas'ul — Kambag'allikni qisqartirish va bandlik vazirligi. Qaror amalda, 2026-yil yanvar va may oylarida o'zgartirilgan.
+
+## Kim ariza bera oladi
+
+- **Vaucherni odam oladi:** ishsiz, shu jumladan Ijtimoiy reyestrdagi oilaning ishsiz a'zosi, yoki rasmiy daromadi yo'q ish qidiruvchi. Huquq skoring (ball) bilan aniqlanadi (10–11-bandlar), yashash hududi cheklanmaydi (12-band). Bepul o'qish bir marta beriladi, vaucher 3 oy ichida faollashtiriladi (14-band).
+- **Pulni ta'lim tashkiloti oladi:** davlat yoki nodavlat. Nodavlat markaz litsenziya yoki xabardor qilish tartibida ishlashi va reyestrga kirishi kerak (3-, 4-, 8-bandlar). «Nodavlat notijorat tashkiloti» (NNT) iborasi qarorda yo'q.
+
+**Mahalliy NNT uchun xulosa: sherik bilan**, reyestrdagi o'quv markazi orqali.
+
+## Nimani moliyalashtiradi va qancha
+
+- **Qoplaydi:** o'quv kursi xarajatini (22-band). Pul — Bandlikka ko'maklashish davlat jamg'armasidan.
+- **Summa qarorda yo'q.** Har yo'nalishning eng yuqori narxini vazirlik ishchi guruhi soat, guruh hajmi, o'qituvchi haqi va saqlash xarajatiga qarab belgilaydi (19-band).
+- **Video va onlayn:** nazariya videodarsda bo'lsa, narx 50 foiz kamayadi; to'liq onlayn kursda onlayn soatning yarmi to'lanadi (20–21-bandlar).
+- **Qoplanmaydigan xarajatlar** ro'yxati qarorda yo'q.
+
+## Qanday ariza beriladi
+
+1. Markaz hududiy boshqarmaga hujjat beradi: bino (kadastr yoki ijara), litsenziya yoki xabarnoma, kurslar, o'qituvchilar, sinf suratlari, sig'im (2-ilova). Ariza 15 ish kunigacha ko'riladi (7–8-bandlar).
+2. Guruh to'lib, elektron shartnoma tuzilgach, narxning 50 foizi kursdan oldin to'lanadi (24-band).
+3. Qolgan 50 foizi yakuniy imtihondan o'tgan tinglovchi uchun, so'rovnomadan keyin 5 ish kunida keladi (23-, 27-bandlar).
+
+Qabul muddati ko'rsatilmagan.
+
+## Mintaqada oldin kimni qo'llab-quvvatlagan
+
+Tizim 2025-yil 1-fevraldan Samarqand viloyati va Toshkent shahrida sinalgan (qarorning 1-bandi). O'qiganlar va ishga joylashganlar soni topilmadi.
+
+## UZTIRA uchun
+
+Reyestrga hamkor o'quv markazi kiradi, pulni ham u oladi. Hamkor markazlar shu yo'ldan foydalanadi ([faktlar](../tashkilot/faktlar.yaml)). Assotsiatsiya K01, K03 va K10 da vaucher to'lamaydigan yordamga alohida grant so'raydi, kurs narxini unga yozmaydi.
+
+| Mezon | Ball | Dalil |
+|---|---|---|
+| Mavzu mosligi (30) | 29 | Ishsizlarni kasbga o'qitish — dasturning o'zi |
+| Ariza beruvchi mosligi (20) | 9 | Faqat ta'lim tashkiloti; hamkor markaz orqali |
+| Geografiya (15) | 15 | O'zbekiston |
+| Grant hajmi (10) | 5 | Narx chegarasi qarorda yo'q |
+| Muddat qulayligi (10) | 9 | Qabul muddati ko'rsatilmagan |
+| Yutish ehtimoli (10) | 7 | Reyestrga shart bo'yicha kiriladi, tushum tinglovchilar soniga bog'liq |
+| Ariza mehnati (5) | 3 | Bino, o'qituvchi, litsenziya hujjatlari |
+| **Jami** | **77** | |
+
+## Xavf va cheklovlar
+
+Markaz zimmasidagi shartlar:
+
+- imtihonda 71 ball to'plamagan tinglovchi uchun ikkinchi 50 foiz to'lanmaydi, birinchisi markazda qoladi (28-, 32-bandlar);
+- darslarning yarmidan ko'pini sababsiz qoldirgan tinglovchi chetlatiladi, u uchun olingan 50 foiz qaytariladi (29-band);
+- soxta ma'lumot, o'tilmagan dars yoki litsenziyasizlikda pul qaytariladi, bo'lmasa sud orqali undiriladi (33–34-bandlar);
+- sifatsiz o'qitgan markaz reyestrdan chiqariladi (9-band).
+
+Bitiruvchini ishga joylash markaz majburiyati sifatida ko'rinmadi. Uch tomonlama shartnomada kamida 6 oy ish bilan ta'minlashni ish beruvchi oladi (17-band).
+
+Aniqlash kerak: har yo'nalishning amaldagi eng yuqori narxi; yo'lkira yoki bola qarovi qoplanishi; tinglovchidan qo'shimcha haq olish mumkinligi.
