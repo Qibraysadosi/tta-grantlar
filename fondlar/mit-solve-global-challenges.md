@@ -19,8 +19,9 @@ ariza_usuli: "onlayn, solve.mit.edu sayti orqali"
 royxatdan_otish: null
 manbalar:
   - "https://solve.mit.edu/challenges/2027-global-learning-challenge"
+  - "https://solve.mit.edu/how-to-apply"
 tekshirilgan: 2026-12-22
-ishonch: orta
+ishonch: past
 moslik_bali: 67
 mehnat_hajmi: orta
 holat: yangi
@@ -54,7 +55,7 @@ Sayt hisobicha, bir jamoaga o'rtacha 40 000 dollar atrofida to'g'ri keladi. Yana
 
 ## Qanday ariza beriladi
 
-Ariza onlayn, savollar ro'yxati oldindan PDF shaklida beriladi. 2027-yil davri jadvali ([tanlov sahifasi](https://solve.mit.edu/challenges/2027-global-learning-challenge)):
+Ariza onlayn, savollar ro'yxati oldindan PDF shaklida beriladi. Ixtiyoriy savollarning ham ko'piga javob berganlarning tanlanish ehtimoli yuqoriroq ([ariza berish sahifasi](https://solve.mit.edu/how-to-apply)). 2027-yil davri jadvali ([tanlov sahifasi](https://solve.mit.edu/challenges/2027-global-learning-challenge)):
 
 | Bosqich | Sana |
 |---|---|
@@ -89,5 +90,6 @@ K08 (o'zbek tilida ochiq onlayn kasb kurslari) eng yaqin: tanlov sekin internetd
 - **Mahsulot kerak, kurs emas.** Oddiy o'quv kursi texnologik yechim hisoblanmasligi mumkin.
 - **Natijamiz noma'lum.** UZTIRAning tayyor, o'lchangan natijasi hozir ma'lum emas; platforma hamkor markazlarniki.
 - **Safar.** G'oliblar aprelda Kembrijga, sentabrda Nyu-Yorkka to'rt kundan boradi (ikkalasi AQShda). Yo'l xarajatini kim to'lashi yozilmagan.
+- **Shartlar to'liq tasdiqlanmagan.** Kim ariza bera olishi, mamlakat cheklovi va summalar tanlov sahifasining to'liq matnidan hali qayta tekshirilmagan, shuning uchun ishonch past.
 
-Aniqlash kerak: keyingi davr sanasi; 75 000, 100 000 va 150 000 dollarlik mukofot jami summami yoki har bir jamoagami; O'zbekiston jamoasiga cheklov bormi va ariza tili (qarash joyi — [ariza berish sahifasi](https://solve.mit.edu/how-to-apply)); safar xarajati; bandlikka yaqinroq bo'lishi mumkin bo'lgan [Economic Prosperity tanlovi](https://solve.mit.edu/challenges/2027-global-economic-prosperity-challenge) shartlari.
+Aniqlash kerak: keyingi davr sanasi; 75 000, 100 000 va 150 000 dollarlik mukofot jami summami yoki har bir jamoagami; O'zbekiston jamoasiga cheklov bormi va ariza tili (qarash joyi — [Become a Solver](https://solve.mit.edu/innovators/become-a-solver) va [foydalanish shartlari](https://solve.mit.edu/terms-of-service) sahifalari); safar xarajati; bandlikka yaqinroq [Economic Prosperity tanlovi](https://solve.mit.edu/challenges/2027-global-economic-prosperity-challenge) shartlari.

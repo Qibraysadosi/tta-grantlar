@@ -83,7 +83,8 @@ Eng yaqini — K06 (sun'iy intellekt savodxonligi), chunki tashkilotda sun'iy in
 
 ## Xavf va cheklovlar
 
-- **Pul bo'lmasligi mumkin.** Hamkorlik shakli grant va'da qilmaydi.
+- **Pul bo'lmasligi mumkin.** Hamkorlik shakli grant va'da qilmaydi, hamkorlik bo'limi esa ICESCOning o'ziga qo'shimcha mablag' jalb qilishni vazifa deb yozgan ([hamkorlik bo'limi](https://icesco.org/en/partnerships-and-international-cooperation)).
 - **NNTning o'rni noma'lum.** 355 hamkor orasida mahalliy NNT bor-yo'qligi bu sahifalarda ko'rsatilmagan.
+- **Shakl eskirgan bo'lishi mumkin.** Uning sahifasi oxirgi marta 2023-yil 13-iyunda, hamkorlik bo'limi 2025-yil 28-yanvarda o'zgargan.
 
 Aniqlash kerak: O'zbekiston a'zo davlatlar ro'yxatida bormi; NNT hamkor bo'la oladimi; O'zbekistondagi milliy komissiya yoki vazirlik roziligi kerakmi; mukofot yoki tanlovlar alohida e'lon qilinadimi; shakl tili va hujjatlari.

@@ -19,6 +19,7 @@ ariza_usuli: null
 royxatdan_otish: null
 manbalar:
   - "https://www.eurasia.org/what-we-do/"
+  - "https://www.eurasia.org/business-opportunities/"
 tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 54
@@ -33,7 +34,7 @@ Eurasia Foundation yoshlar va yetakchilik, fuqarolik ishtiroki, ijtimoiy tadbirk
 
 ## Kim ariza bera oladi
 
-Mahalliy tashkilotlar uchun grant ham, ularga qo'yiladigan talablar ham yozilmagan. Saytda «Become a Partner» (hamkor bo'lish) va «Business Opportunities» bo'limlari bor, lekin shartlari bu sahifada yo'q ([rasmiy sahifa](https://www.eurasia.org/what-we-do/)).
+Mahalliy tashkilotlar uchun grant ham, ularga qo'yiladigan talablar ham yozilmagan ([rasmiy sahifa](https://www.eurasia.org/what-we-do/)). «Business Opportunities» bo'limi grant uchun emas: u yerda tashkilotning o'zi xizmat va tovar sotib olish e'lonlarini beradi, hozir unda birorta e'lon ko'rinmaydi ([e'lonlar sahifasi](https://www.eurasia.org/business-opportunities/)).
 
 **Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.** Sharoit Plus misolidan ko'rinadigan yo'l — Eurasia Foundation loyihasining O'zbekistondagi hamkori bo'lish. Hamkordan nima so'ralishi yozilmagan.
 
@@ -51,7 +52,7 @@ Mahalliy tashkilotga beriladigan summa, davomiylik, o'z hissasi va qoplanmaydiga
 
 ## Qanday ariza beriladi
 
-Ochiq tanlov, ariza shakli, tili va muddati e'lon qilinmagan. Ehtimoliy yo'l — «Become a Partner» bo'limi orqali hamkorlik taklifi; bu qadam egasining qarori bilan qilinadi.
+Ko'rilgan ikki rasmiy sahifada ochiq tanlov, ariza shakli, tili va muddati yo'q. Ehtimoliy yo'l — «Become a Partner» (hamkor bo'lish) bo'limi orqali hamkorlik taklifi; bu qadam egasining qarori bilan qilinadi.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -68,14 +69,14 @@ Eng yaqini — K02 (nogironligi bor yoshlar uchun raqamli ko'nikmalar): Eurasia 
 | Geografiya (15) | 8 | O'zbekistonda oldingi loyiha bor, hozirgi ishi ko'rsatilmagan |
 | Grant hajmi (10) | 5 | Mahalliy tashkilotlar uchun hajm e'lon qilinmagan |
 | Muddat qulayligi (10) | 3 | Muddat va tanlov noaniq |
-| Yutish ehtimoli (10) | 3 | Ochiq tanlov yo'q, hamkorlik kelishuv bilan |
+| Yutish ehtimoli (10) | 3 | Ochiq tanlov ko'rinmadi, hamkorlik kelishuv bilan |
 | Ariza mehnati (5) | 3 | Shakl noma'lum; qisqa taklif bilan boshlanadi, deb olindi |
 | **Jami** | **54** | |
 
 ## Xavf va cheklovlar
 
 - **Hozirgi ishi noma'lum.** O'zbekistondagi loyihaning sanasi yo'q, joriy loyihalarning mamlakati ko'rsatilmagan.
-- **Tanlov yo'q.** Yo'l, ehtimol, hamkorlik muzokaralari orqali o'tadi, bu esa ko'p vaqt oladi (bizning bahomiz).
+- **Ochiq tanlov ko'rinmadi.** Yo'l, ehtimol, hamkorlik muzokaralari orqali o'tadi, bu esa ko'p vaqt oladi (bizning bahomiz).
 - **Ayrim yo'nalishlari nozik.** Matbuot va davlat boshqaruvi loyihalari davlat buyurtmasi bilan ishlaydigan tashkilot uchun qaltis bo'lishi mumkin (bizning bahomiz); bizga yoshlar va nogironlik mavzusi yaqin.
 
-Aniqlash kerak: «Social Innovation in Central Asia» loyihasi davom etayaptimi; O'zbekistondagi hozirgi loyihalar; mahalliy tashkilotlarga kichik grant beriladimi va qancha; hamkorga talablar; ariza tili va muddati.
+Aniqlash kerak: «Social Innovation in Central Asia» davom etayaptimi, O'zbekistonda hozir qaysi loyihalar bor ([loyihalar ro'yxati](https://www.eurasia.org/what-we-do/projects/)); Sharoit Plus pul olganmi yoki boshqa yordammi va qancha ([maqola](https://www.eurasia.org/success-stories/ngo-helps-pioneer-disability-inclusive-employment-in-uzbekistan/)); hamkorga talablar ([Become a Partner](https://www.eurasia.org/work-with-us/become-a-partner/)); tashkilotning o'zi qaysi mamlakatda va puli qayerdan.

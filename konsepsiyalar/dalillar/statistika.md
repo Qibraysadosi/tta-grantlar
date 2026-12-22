@@ -2,13 +2,13 @@
 
 Yangilandi: 2026-12-22. O'n ikkita konsepsiya va grant arizalarining «Muammo» bo'limi uchun.
 
-Mustaqil tekshirildi: 2026-12-22 (64 satrdan 43 tasining raqami o'zgarishsiz tasdiqlandi, 14 tasi tuzatildi, 7 tasi arizaga yozilmaydi).
+Mustaqil tekshirildi: 2026-12-22 (64 satrdan 43 tasining raqami o'zgarishsiz tasdiqlandi, 15 tasi tuzatildi, 6 tasi arizaga yozilmaydi; S65 shu tekshiruvda topilib, keyin qo'shildi).
 
 ## Qanday ishlatiladi
 
-Konsepsiya yoki arizada har raqam yonida manba, yil va havola yoziladi; S01 kabi bank kodi matnda ko'rsatilmaydi. Raqam ta'rifi bilan ko'chiriladi: yosh oralig'i va usuli (rasmiy hisob, so'rov yoki XMT modeli) tushib qolmasin, jadval ostidagi «Diqqat» ham o'qilsin. ETF hujjati boshqa tashkilotlar raqamini keltiradi, shuning uchun asl manba ham aytiladi: «XMT modeli, ETF hujjati orqali, 2026». «eski: YYYY» belgisi bor raqam faqat yangisi topilmasa ishlatiladi, «reja» belgisi bor raqam esa natija deb yozilmaydi. «Arizaga yozilmaydi» jadvalidagi yetti raqam konsepsiya va arizaga kirmaydi.
+Konsepsiya yoki arizada har raqam yonida manba, yil va havola yoziladi; S01 kabi bank kodi matnda ko'rsatilmaydi. Raqam ta'rifi bilan ko'chiriladi: yosh oralig'i va usuli (rasmiy hisob, so'rov yoki XMT modeli) tushib qolmasin, jadval ostidagi «Diqqat» ham o'qilsin. ETF hujjati boshqa tashkilotlar raqamini keltiradi, shuning uchun asl manba ham aytiladi: «XMT modeli, ETF hujjati orqali, 2026». «eski: YYYY» belgisi bor raqam faqat yangisi topilmasa ishlatiladi, «reja» belgisi bor raqam esa natija deb yozilmaydi. «Arizaga yozilmaydi» jadvalidagi olti raqam konsepsiya va arizaga kirmaydi.
 
-Qisqartmalar: XMT — Xalqaro mehnat tashkiloti; ETF — Yevropa ta'lim jamg'armasi; Bandlik vazirligi — Kambag'allikni qisqartirish va bandlik vazirligi; NEET — ishlamaydigan va o'qimaydigan yoshlar; UNDP — BMT Taraqqiyot dasturi; YaIM — yalpi ichki mahsulot; MVt, GVt — megavatt, gigavatt; «mintaqa» — Yevropa va Markaziy Osiyo o'rtachasi.
+Qisqartmalar: XMT — Xalqaro mehnat tashkiloti; ETF — Yevropa ta'lim jamg'armasi; Bandlik vazirligi — Kambag'allikni qisqartirish va bandlik vazirligi; NEET — ishlamaydigan va o'qimaydigan yoshlar; UNDP — BMT Taraqqiyot dasturi; «gender hisoboti» — Jahon bankining «Uzbekistan Country Gender Assessment» hisoboti, 2024; YaIM — yalpi ichki mahsulot; MVt, GVt — megavatt, gigavatt; «mintaqa» — Yevropa va Markaziy Osiyo o'rtachasi.
 
 Atamalar:
 
@@ -25,18 +25,18 @@ Atamalar:
 |---|---|
 | K01 kasbga o'qitish va ish | S13, S18, S01, S43, S44, S46 |
 | K02 nogironligi bor yoshlar | S21, S23, S24, S03, S49 |
-| K03 ayollar | S27, S02, S29, S31 |
+| K03 ayollar | S27, S11, S02, S29, S31 |
 | K04 «Hamkorlik maydoni» | S61, S64 |
 | K05 malakani tan olish | S33, S34, S37, S43 |
 | K06 sun'iy intellekt savodxonligi | S49, S51, S50, S64 |
 | K07 qaytgan migrantlar | S38, S39, S41, S42 |
-| K08 onlayn kurslar | S49, S44 |
+| K08 onlayn kurslar | S49, S44, S11 |
 | K09 bolalar to'garaklari | S13, S23, S49, S52, S53 |
 | K10 «Hamkorlik markazi» | S44, S43, S45, S18 |
 | K11 yashil ko'nikmalar | S54, S55, S57, S59, S60 |
-| K12 yoshlar bandligi | S03, S08, S12, S64 |
+| K12 yoshlar bandligi | S03, S08, S11, S12, S64 |
 
-**Eslatma.** Umumiy ishsizlik va kambag'allik kamaymoqda (S01, S13): ularni «o'smoqda» deb yozmang. Ehtiyoj aniqroq ko'rinadigan joylar — ayollar (S27: ishchi kuchidagi ishtiroki 41,2 %, jami aholida 57,5 %; S02: ishsizligi 6,6 %, jami 4,6 %), norasmiylik (S34), korxonalarda o'qitish kamligi (S44).
+**Eslatma.** Umumiy ishsizlik va kambag'allik kamaymoqda (S01, S13): ularni «o'smoqda» deb yozmang. Ehtiyoj aniqroq ko'rinadigan joylar — ayollar (S27: ishchi kuchidagi ishtiroki 41,2 %, jami aholida 57,5 %; S02: ishsizligi 6,6 %, jami 4,6 %; S11: 15–25 yoshda ishlamaydigan, o'qimaydigan va kasb o'rganmaydiganlar 42 %, erkaklarda 8,8 %), norasmiylik (S34), korxonalarda o'qitish kamligi (S44).
 
 ## 1. Ishsizlik
 
@@ -44,20 +44,24 @@ Atamalar:
 |---|---|---|---|---|
 | S01 | Ishsizlik darajasi, jami; ishchi kuchiga nisbatan, XMT modeli | 4,6 %; 2025 (2020-yilda 5,3 % — S02 manbasida) | [Jahon banki, «World Development Indicators», 2026](https://data.worldbank.org/country/uzbekistan) · 2026-12-22 | K01, K10, K12 |
 | S02 | Ayollar ishsizligi, XMT modeli | 6,6 %; 2025 (2020-yilda 7,7 %) | [ETF, «Active Labour Market Measures for Youth», 2026, 4-bet](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf) · 2026-12-22 | K01, K03 |
+| S65 | Ayollar ishsizligi, milliy hisob (davlat statistikasi), Jahon bankining gender hisoboti orqali | 13,3 %; **eski: 2021** | [Jahon banki, «Uzbekistan Country Gender Assessment», 2024, 54-betdagi jadval](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf) · 2026-12-22 | K01, K03 |
 | S03 | Yoshlar ishsizligi, 15–24 yosh, XMT modeli | 11,4 %; 2025 (2020-yilda 12,8 %) | [ETF, «Active Labour Market Measures for Youth», 2026, 4-bet](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf) · 2026-12-22 | K02, K12 |
 | S06 | Davlat rejasi: kambag'allik va ishsizlik darajasini tushirish | 4,5 % gacha; 2026 (reja; kambag'allik bo'yicha eskirgan: S15 da avgustga kelib 3,9 %) | [Prezident Murojaatnomasi, hukumat portalida 2026-01-10 da e'lon qilingan](https://digital.gov.uz/en/miit/news/view/118635) · 2026-12-22 | K01, K10, K12 |
 | S07 | Davlat rejasi: doimiy ish bilan ta'minlanadigan fuqarolar | 1 mln kishi; 2026 (reja) | [Prezident Murojaatnomasi, hukumat portalida 2026-01-10 da e'lon qilingan](https://digital.gov.uz/en/miit/news/view/118635) · 2026-12-22 | K01, K12 |
 
-**Diqqat.** XMT modeli — davlatlarni solishtirish uchun hisoblangan baho, u milliy hisobdan farq qilishi mumkin. Statistika qo'mitasining o'z ishsizlik darajasi topilmadi (oxirgi bo'lim, 1-band). S06 ning kambag'allik qismi eskirgan (S15 ga qarang); yangi reja — 2026-yil oxirigacha yana 230 ming oilani kambag'allikdan chiqarish ([Bandlik vazirligi, 2026-09-15](https://gov.uz/en/bv/news/view/220326)). S06 dagi ishsizlik rejasi qaysi hisob bo'yicha ekani sahifada yo'q: S01 bilan yonma-yon qo'ymang.
+**Diqqat.** XMT modeli — davlatlarni solishtirish uchun hisoblangan baho, u milliy hisobdan farq qilishi mumkin. S65 — milliy hisob, S02 — XMT modeli (u 2020-yil uchun 7,7 % beradi): usuli ham, yili ham boshqa, shuning uchun ularni bitta gapda solishtirmang va «13,3 dan 6,6 foizga tushdi» deb yozmang. 2025-yilgi milliy ishsizlik darajasi topilmadi (oxirgi bo'lim, 1-band). S06 ning kambag'allik qismi eskirgan (S15 ga qarang); yangi reja — 2026-yil oxirigacha yana 230 ming oilani kambag'allikdan chiqarish ([Bandlik vazirligi, 2026-09-15](https://gov.uz/en/bv/news/view/220326)). S06 dagi ishsizlik rejasi qaysi hisob bo'yicha ekani sahifada yo'q: S01 bilan yonma-yon qo'ymang.
 
 ## 2. Ishlamaydigan va o'qimaydigan yoshlar (NEET)
 
 | Kod | Ko'rsatkich va ta'rifi | Qiymat va davr | Manba · ochilgan sana | Konsepsiya |
 |---|---|---|---|---|
 | S08 | NEET ulushi, 15–24 yosh; xalqaro taqqoslanadigan bazalar asosida | 15 %; 2024 (2019-yilda 17 %) | [Jahon banki, «Human Capital Complementary Indicators», 2025](https://thedocs.worldbank.org/en/doc/1fdac37811cb70ef6b825eca207e7e93-0140012025/original/Uzbekistan.pdf) · 2026-12-22 | K03, K12 |
+| S11 | NEET ulushi, 15–25 yosh, ayollar va erkaklar; Jahon banki xodimlarining uy xo'jaliklari byudjeti so'rovi bo'yicha hisobi | 42 % va 8,8 %; hisobot 2024-yil, ma'lumot yili gapda aytilmagan | [Jahon banki, «Uzbekistan Country Gender Assessment», 2024, 3- va 49-bandlar](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf) · 2026-12-22 | K03, K08, K12 |
 | S12 | Yoshlarning ishchi kuchidagi ishtiroki, 15–24 yosh, XMT modeli | 37,5 %; 2025 (2020-yilda 35,6 %) | [ETF, «Active Labour Market Measures for Youth», 2026, 4-bet](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf) · 2026-12-22 | K12 |
 
-**Diqqat.** S08 — xalqaro bazadagi baho, 15–24 yosh: matnda usuli ham, yosh oralig'i ham yozilsin. Unda ayollar va erkaklar alohida berilmagan: ular orasidagi farq haqida raqam yozmang.
+**Diqqat.** S08 — xalqaro bazadagi baho, 15–24 yosh: matnda usuli ham, yosh oralig'i ham yozilsin. Unda ayollar va erkaklar alohida berilmagan: farq kerak bo'lsa — S11, lekin u boshqa usulda hisoblangan: S08 bilan solishtirmang, ikkalasini bitta gapga qo'ymang (S11 dan o'rtacha taxminan 25 % chiqadi, S08 da — 15 %; 25 % — hisob, ikki guruh teng deb olingan). S11 ning ma'lumot yili gapda yo'q: o'sha so'rovga tayangan boshqa raqamlar 2022-yilniki, lekin S11 ni «2022-yilda» deb yozmang.
+
+**S11 uchun tayyor gap** (K03, K08, K12; K12 da 18–30 yosh so'ralgan, lekin gapdagi 15–25 yosh o'zgartirilmaydi): Jahon bankining 2024-yilgi hisobotiga ko'ra (ma'lumot yili aytilmagan), 15–25 yoshli ayollarning 42 foizi, erkaklarning esa 8,8 foizi ishlamaydi, o'qimaydi va kasb o'rganmaydi ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
 
 ## 3. Kambag'allik va ijtimoiy himoya
 
@@ -93,12 +97,12 @@ Atamalar:
 |---|---|---|---|---|
 | S27 | Ayollarning ishchi kuchidagi ishtiroki, XMT modeli; yosh oralig'i ETF hujjatida yozilmagan (taxmin: 15 yosh va katta) | 41,2 %; 2025 (2020-yilda 39,1 %). Jami aholi — 57,5 % | [ETF, «Active Labour Market Measures for Youth», 2026, 4-bet](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf) · 2026-12-22 | K03 |
 | S28 | Ayollarning ishchi kuchidagi ishtiroki, 25 yosh va katta; xalqaro bazalar asosida | 43 %; 2024 (2019-yilda 44 %) | [Jahon banki, «Human Capital Complementary Indicators», 2025](https://thedocs.worldbank.org/en/doc/1fdac37811cb70ef6b825eca207e7e93-0140012025/original/Uzbekistan.pdf) · 2026-12-22 | K03 |
-| S29 | Ish haqi farqi: ayollar erkaklardan kam oladi; Jahon bankining 2024-yilgi gender hisoboti | 34 % (dunyo o'rtachasi 20 %); ma'lumot yili 2022 (asl hisobot bo'yicha: [konsepsiya-raqamlari.md](konsepsiya-raqamlari.md), K03-3) | [ETF, «Active Labour Market Measures for Youth», 2026, 5-bet](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf) · 2026-12-22 | K03 |
+| S29 | Ish haqi farqi: ayollar erkaklardan kam oladi; Jahon bankining 2024-yilgi gender hisoboti | 34 % (dunyo o'rtachasi 20 %); ma'lumot yili 2022 (asl hisobotdan tasdiqlangan) | [Jahon banki, «Uzbekistan Country Gender Assessment», 2024, 3- va 51-bandlar](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf); [ETF, «Active Labour Market Measures for Youth», 2026, 5-bet](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf) · 2026-12-22 | K03 |
 | S30 | Ish haqi farqi, tarmoq va malakadan qat'i nazar; Jahon bankining 2026-yilgi hisoboti | 35–40 %; ma'lumot yili aytilmagan | [Bandlik vazirligi, Jahon banki hisoboti haqida, 2026-09-22](https://gov.uz/en/bv/news/view/222944) · 2026-12-22 | K03 |
 | S31 | Korxonalarning doimiy, to'liq stavkadagi xodimlari orasida ayollar | 28,6 %; 2024 (mintaqada 35,9 %) | [Jahon banki, «Enterprise Surveys: Uzbekistan 2024», 2025](https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uzbekistan-2024.pdf) · 2026-12-22 | K03 |
 | S32 | Rahbari ayol korxonalar; egalari orasida ayol bor korxonalar | 12,3 % va 28,9 %; 2024 (mintaqada 17,3 % va 34,4 %) | [Jahon banki, «Enterprise Surveys: Uzbekistan 2024», 2025](https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uzbekistan-2024.pdf) · 2026-12-22 | K03 |
 
-**Diqqat.** S28 — 25 yosh va katta. S27 ning yosh oralig'i ETF hujjatida yozilmagan: arizadan oldin Jahon banki yoki XMT ko'rsatkichining nomidan tasdiqlansin. S29 va S30 — Jahon bankining ikki xil hisobotidan: bittasini tanlang va hisobot yilini yozing. S29 dagi 2022-yil hali mustaqil tekshirilmagan: arizadan oldin asl hisobotdan tasdiqlang (betlari K03-3 da). Ayollar ishsizligi — S02. S31 va S32 hamma korxonalar haqida emas: so'rov kimni qamragani 8-bo'limda.
+**Diqqat.** S28 — 25 yosh va katta. S27 ning yosh oralig'i na ETF hujjatida, na Jahon bankining gender hisobotida yozilgan: Jahon banki yoki XMT ko'rsatkichining nomidan tasdiqlanmaguncha arizada yosh yozilmaydi, «manbada aytilmagan» deyiladi. S29 va S30 — Jahon bankining ikki xil hisobotidan: bittasini tanlang va hisobot yilini yozing. S29 dagi 2022-yil asl hisobotdan tasdiqlangan (3- va 51-bandlar). Ayollar ishsizligi — S02 va S65 (farqi 1-bo'limda). S31 va S32 hamma korxonalar haqida emas: so'rov kimni qamragani 8-bo'limda.
 
 ## 6. Norasmiy iqtisodiyot
 
@@ -107,9 +111,9 @@ Atamalar:
 | S33 | Rasmiy sektorda ishlovchilar soni va besh yillik maqsad | 8,5 mln kishi; Murojaatnomadagi joriy son, 2025-yil. Maqsad — besh yilda 14 mln (reja) | [Prezident Murojaatnomasi, hukumat portalida 2026-01-10 da e'lon qilingan](https://digital.gov.uz/en/miit/news/view/118635) · 2026-12-22 | K01, K05 |
 | S34 | Kuzatilmaydigan iqtisodiyot, YaIMga nisbatan; Statistika qo'mitasi hisobi | 33,3 %, shundan norasmiy sektor 25,6 %, yashirin iqtisodiyot 7,7 %; 2025-yil yanvar–sentabr, dastlabki hisob | [ETF, «Active Labour Market Measures for Youth», 2026, 3-bet](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf) · 2026-12-22 | K01, K05 |
 | S36 | Norasmiy raqobatchiga duch keladigan korxonalar | 16,9 %; 2024 (mintaqada 27,8 %) | [Jahon banki, «Enterprise Surveys: Uzbekistan 2024», 2025](https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uzbekistan-2024.pdf) · 2026-12-22 | K05 |
-| S37 | 30 yoshgacha ishlovchilar orasida o'zini o'zi band qilganlar; ko'pi — oila ishida yordamchi | yarmi (aniq foizi berilmagan); UNDP, «Informal Employment in Uzbekistan», 2025, ETF hujjati orqali | [ETF, «Active Labour Market Measures for Youth», 2026, 5-bet](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf) · 2026-12-22 | K05, K12 |
+| S37 | 30 yoshgacha ishlovchilar orasida o'zini o'zi band qilganlar; ko'pi, ehtimol, oila ishida yordamchi | yarmidan ko'pi (aniq foizi berilmagan); ma'lumot yili aytilmagan, hisobot 2025-yil | [UNDP, «Informal Employment in Uzbekistan», 2025, 14–15-bet](https://www.undp.org/sites/g/files/zskgke326/files/2025-10/report_informal_economy_eng.pdf) · 2026-12-22 | K05, K12 |
 
-**Diqqat.** Bu raqamlarning hech biri norasmiy bandlik ulushi emas: S34 — YaIMdagi ulush, uni «ishlovchilarning ulushi» deb yozmang. S33 ning yolg'iz o'zi norasmiylikni ko'rsatmaydi: yonida jami bandlar soni kerak, u bankda yo'q. S36 mintaqadagidan past (16,9 % va 27,8 %): u norasmiylik muammosini kuchaytirmaydi; so'rov kimni qamragani — 8-bo'limda. S37 da 2025 — hisobot yili, ma'lumot yili UNDP hisobotidan aniqlansin. Norasmiy bandlik ulushi — [konsepsiya-raqamlari.md](konsepsiya-raqamlari.md), K05-1. Malakani tan olish tizimi raqamlari topilmadi.
+**Diqqat.** Bu raqamlarning hech biri norasmiy bandlik ulushi emas: S34 — YaIMdagi ulush, uni «ishlovchilarning ulushi» deb yozmang. S33 ning yolg'iz o'zi norasmiylikni ko'rsatmaydi: yonida jami bandlar soni kerak, u bankda yo'q. S36 mintaqadagidan past (16,9 % va 27,8 %): u norasmiylik muammosini kuchaytirmaydi; so'rov kimni qamragani — 8-bo'limda. S37 da 2025 — hisobot yili; ma'lumot yili hisobotda ham aytilmagan, keyingi gap Jahon bankining 2021-yilgi hujjatiga tayanadi: raqam eski bo'lishi mumkin. ETF hujjati uni «yarmi» deb keltirgan, bu yerda asl hisobotdagi «yarmidan ko'pi» olindi. Norasmiy bandlik ulushi — [konsepsiya-raqamlari.md](konsepsiya-raqamlari.md), K05-1. Malakani tan olish tizimi raqamlari topilmadi.
 
 ## 7. Mehnat migratsiyasi
 
@@ -196,19 +200,18 @@ Atamalar:
 
 ## Arizaga yozilmaydi
 
-Bu yetti raqam konsepsiya va arizaga kirmaydi: yili, ta'rifi yoki asl manbasi noma'lum. Ular o'chirilmadi: yetishmagan ma'lumot asl hujjatdan topilsa, satr o'z bo'limiga qaytariladi. Havolalar — «Manbalar», 5-band (ETF hujjati) va 11-band (Murojaatnoma).
+Bu olti raqam konsepsiya va arizaga kirmaydi: yili, ta'rifi yoki asl manbasi noma'lum. Ular o'chirilmadi: yetishmagan ma'lumot asl hujjatdan topilsa, satr o'z bo'limiga qaytariladi (S11 shunday qaytdi). Havolalar — «Manbalar», 5-band (ETF hujjati) va 11-band (Murojaatnoma).
 
 | Kod | Ko'rsatkich | Nega yozilmaydi | O'rniga |
 |---|---|---|---|
-| S04 | Yosh ayollar va yosh erkaklar ishsizligi: 15,5 % va 10 % (ETF hujjati, 5-bet) | Ma'lumot yili va yosh oralig'i yo'q, qaysi hisobotdan olingani aniq emas | S02 va S03 |
+| S04 | Yosh ayollar va yosh erkaklar ishsizligi: 15,5 % va 10 % (ETF hujjati, 5-bet) | Ma'lumot yili va yosh oralig'i yo'q; Jahon bankining gender hisoboti matnida bu sonlar yo'q, asl manbasi noma'lum | S02 va S03 |
 | S05 | Ishsiz yoshlar soni: 342 ming kishi, 2024 (ETF hujjati, 5-bet) | Asl manbasi ham, yosh oralig'i ham ko'rsatilmagan | S03 |
-| S09 | NEET ulushi, 16–24 yosh: 24 % (ETF hujjati, 5-bet; Jahon bankining so'rovga asoslangan hisoboti) | So'rov yili yo'q | S08 |
-| S10 | NEET ulushi, 16–29 yosh: 26,4 % (ETF hujjati, 5-bet) | Tekshirib bo'lmadi: shu son turgan gap ko'rilmadi, so'rov yili ham yo'q | S08 |
-| S11 | NEET ulushi, yosh ayollar va yosh erkaklar: 42 % va 8,8 % (ETF hujjati, 5-bet) | Ma'lumot yili va yosh oralig'i yo'q | NEET uchun S08 (ayol va erkakka ajratilmagan), ayollar uchun S27 va S02 |
+| S09 | NEET ulushi, 16–24 yosh: 24 % (ETF hujjati, 5-bet; Jahon bankining so'rovga asoslangan hisoboti) | So'rov yili yo'q; gender hisobotining matnida bu son yo'q | S08; ayollar va erkaklar alohida kerak bo'lsa — S11 |
+| S10 | NEET ulushi, 16–29 yosh: 26,4 % (ETF hujjati, 5-bet) | Tekshirib bo'lmadi: shu son turgan gap ko'rilmadi, so'rov yili ham yo'q; gender hisobotining matnida ham yo'q | S08; ayollar va erkaklar alohida kerak bo'lsa — S11 |
 | S35 | «Nazoratsiz iqtisodiyot» ulushi: 45–50 % dan 28 % gacha tushgan (Murojaatnoma) | Ta'rifi, usuli va yili sahifada yo'q; gap yashirin iqtisodiyot haqida, bandlik haqida emas; S34 bilan solishtirib bo'lmaydi | S34 |
 | S62 | «Yoshlar mehnat guzari» bandlik markazlari va «Yosh tadbirkorlar» kovorking markazlari: 125 ta va 19 ta (ETF hujjati, 7-bet) | Yili yo'q, asos qilib 2018-yil 27-iyundagi farmon ko'rsatilgan: son eski bo'lishi mumkin | Aynan o'rnini bosadigani yo'q; K04 uchun S61 va S64 |
 
-S04, S09, S10 va S11 ETF hujjatining bitta xatboshisida turadi. Uning izohida ikki manba birga berilgan: Telegramdagi post va Jahon bankining «Uzbekistan Country Gender Assessment» hisoboti (2024); qaysi son qaysi manbadan ekani ko'rinmaydi. Yil va yosh oralig'i avval shu hisobotdan izlanadi: havolasi — [konsepsiya-raqamlari.md](konsepsiya-raqamlari.md), «Yangi manbalar», 1-band. Topilsa, manba sifatida o'sha hisobot yoziladi.
+S04, S09 va S10 ETF hujjatining bitta xatboshisida turadi. Uning izohida ikki manba birga berilgan: Telegramdagi post va Jahon bankining «Uzbekistan Country Gender Assessment» hisoboti (2024); qaysi son qaysi manbadan ekani ko'rinmaydi. Hisobotning matni to'liq o'qildi («Manbalar», 12-band): bu uch ko'rsatkich unda yo'q, shu hisobotdan izlash tugadi (rasm ichidagi yozuv o'qish vositasiga ko'rinmagan bo'lishi mumkin). Shu xatboshidagi S11 va S29 esa hisobotda topildi va o'z bo'limlarida turadi.
 
 ## Manbalar
 
@@ -225,15 +228,17 @@ Konsepsiyaning «Manbalar» bo'limiga shu ko'rinishda ko'chiriladi. Hammasi 2026
 9. Kambag'allikni qisqartirish va bandlik vazirligi. «Poverty Rate Falls to 3.9%», hukumat portali, 2026-09-15. https://gov.uz/en/bv/news/view/220326
 10. Energetika vazirligi. «President Holds Dialogue with Investors on Accelerating Reforms in the Energy Sector», hukumat portali, 2026-10-16. https://gov.uz/en/minenergy/news/view/234440
 11. O'zbekiston Respublikasi Prezidentining Oliy Majlis va xalqqa Murojaatnomasi, hukumat portalida 2026-01-10 da e'lon qilingan. https://digital.gov.uz/en/miit/news/view/118635 (matn 2025-yilni «bu yil» deb ataydi, demak Murojaatnoma 2025-yilda aytilgan; aniq kuni sahifada yo'q, president.uz da tekshirilsin. Raqamlar matndagi qisqa parchalardan olindi: arizadan oldin gapni to'liq o'qing)
+12. Jahon banki. «Uzbekistan Country Gender Assessment», 2024. https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf (matni to'liq o'qildi)
+13. BMT Taraqqiyot dasturi (UNDP) va Iqtisodiy tadqiqotlar va islohotlar markazi. «Informal Employment in Uzbekistan», 2025. https://www.undp.org/sites/g/files/zskgke326/files/2025-10/report_informal_economy_eng.pdf (taxminan 39-betgacha o'qildi)
 
 ## Topilmagan ko'rsatkichlar: qayerdan izlash mumkin
 
 Bu havolalar qidiruvda ko'rindi, lekin ochilmagan: ular hali manba emas. Topilmaguncha konsepsiyada bu joylar raqamsiz yoziladi.
 
-1. **Ishsizlik darajasi va ishsizlar soni, milliy hisob (jami, ayollar, yoshlar)** — K01, K03, K12. Milliy statistika qo'mitasining ochiq bazasi: [ayollar ishsizligi darajasi](https://siat.stat.uz/data/2817/), [ishsiz ayollar soni](https://siat.stat.uz/data/4156/); qo'mitaning mehnat bozori press-relizi.
+1. **Ishsizlik darajasi va ishsizlar soni, milliy hisob (jami, ayollar, yoshlar)** — K01, K03, K12. Ayollar bo'yicha 2021-yilgi son bor (S65); o'sha jadval hududlarga ham bo'lingan, lekin Toshkent satri ko'rilmagan. Yangisi: Milliy statistika qo'mitasining ochiq bazasi: [ayollar ishsizligi darajasi](https://siat.stat.uz/data/2817/), [ishsiz ayollar soni](https://siat.stat.uz/data/4156/); qo'mitaning mehnat bozori press-relizi.
 2. **Ijtimoiy reyestrdagi oilalar soni va yordam qamrovi** — K01, K09. Ijtimoiy himoya milliy agentligi; Jahon bankining «Uzbekistan Poverty and Equity Assessment» hisoboti (2026-yil sentabr).
 3. **Nogironligi bor shaxslar bandligi, 18–30 yosh kesimi** — K02. Milliy statistika qo'mitasi, Bandlik vazirligi, UNICEF va BMT Taraqqiyot dasturi (UNDP) tadqiqotlari.
-4. **Norasmiy bandlik sohalar bo'yicha** — K01, K05. Umumiy ulushi topilgan: [konsepsiya-raqamlari.md](konsepsiya-raqamlari.md), K05-1. [UNDP, «Informal Employment in Uzbekistan»](https://www.undp.org/node/549611), 35-betdan keyingi qismi; Jahon bankining 2-banddagi hisoboti; Milliy statistika qo'mitasi bazasi.
+4. **Norasmiy bandlik sohalar bo'yicha** — K01, K05. Umumiy ulushi topilgan: [konsepsiya-raqamlari.md](konsepsiya-raqamlari.md), K05-1. [UNDP, «Informal Employment in Uzbekistan»](https://www.undp.org/node/549611), 39-betdan keyingi qismi; Jahon bankining 2-banddagi hisoboti; Milliy statistika qo'mitasi bazasi. Hali ishlatilmaydi: UNDP hisobotining 21-betida xususiy sektorda yollanib ishlaydigan ayollarning 61 foizi rasmiy shartnomasiz deyilgan, yili va asl manbasi ko'rilmagan (K03 va K05 ga mos).
 5. **Malakani tan olish: baholash markazlari va berilgan sertifikatlar soni** — K05, K10. Bandlik vazirligi; [ETF, O'zbekiston hisoboti, 2026, rus tilida](https://www.etf.europa.eu/sites/default/files/2026-07/Country_Report_Uzbekistan_Final_RU.pdf); [Osiyo taraqqiyot banki, «Skills Development in Uzbekistan»](https://www.adb.org/sites/default/files/institutional-document/859636/skills-development-uzbekistan-sector-assessment.pdf).
 6. **Xorijdagi migrantlarning 2025–2026-yilgi soni, qaytganlar soni** — K07. Migratsiya agentligi, Xalqaro migratsiya tashkiloti (IOM).
 7. **Raqamli ko'nikmalar darajasi; internet shahar va qishloqda, ayol va erkaklarda** — K06, K08, K09. Xalqaro elektraloqa ittifoqi (ITU), UNICEF uy xo'jaliklari so'rovi (MICS).
@@ -241,3 +246,4 @@ Bu havolalar qidiruvda ko'rindi, lekin ochilmagan: ular hali manba emas. Topilma
 9. **Ro'yxatdan o'tgan nodavlat notijorat tashkilotlari soni** — K04. Adliya vazirligi.
 10. **Vaucher bilan o'qiganlar va ishga joylashganlar soni** — K01, K10. Bandlik vazirligi.
 11. **Pul o'tkazmalari, 2025-yil jami, dollarda** — K07. Markaziy bankning to'lov balansi sharhi.
+12. **S27 ning yosh oralig'i va S11 ning so'rov yili** — K03, K08, K12. Birinchisi — Jahon bankining shu ko'rsatkich sahifasi, ikkinchisi — gender hisobotining 49-bandi va 16-izohi.
