@@ -21,9 +21,10 @@ manbalar:
   - "https://simpler.grants.gov/opportunity/56b7b6cb-46a0-4f3a-924d-bf6839674dfc"
 tekshirilgan: 2026-12-22
 ishonch: past
-moslik_bali: 64
+moslik_bali: 61
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K06, K12]
 ---
 
@@ -46,9 +47,9 @@ NNT, tahlil markazi va ta'lim muassasasi loyihani bitiruvchilar bilan birga baja
 
 ## Nimani moliyalashtiradi va qancha
 
-- **Hajm:** 5 000–35 000 dollar (taxminan 60–422 mln so'm). Sahifada kutilayotgan mablag' 35 000 dollar, grantlar soni 2 ta deb turibdi. O'z hissasi so'ralmagan.
+- **Hajm:** 5 000–35 000 dollar (taxminan 60–422 mln so'm). Sahifada kutilayotgan mablag' 35 000 dollar, grantlar soni 2 ta deb turibdi. Jami shu summa ikki grantga bo'linsa, bittasi o'rtacha 17 500 dollar (xulosa). O'z hissasi so'ralmagan.
 - **Mavzular:** biznes, energetika va savdo; texnologiya, sun'iy intellekt va innovatsiya; ta'lim, madaniyat, sport va turizm.
-- **Qo'shimcha shart:** 2026-yilda loyiha AQSh mustaqilligining 250 yilligi («Freedom 250») bilan bog'lanishi kerak edi.
+- **Qo'shimcha shart:** 2026-yilda loyiha AQSh mustaqilligining 250 yilligi («Freedom 250») bilan bog'lanishi kerak edi. Loyiha AQShga chet el investitsiyasi va sayyohlarni jalb qilishga xizmat qilishi ham kutilgan.
 - **Misollar:** texnologiya bo'yicha o'quv mashg'ulotlari, xakaton, madaniy festival.
 
 Loyiha davri va qoplanmaydigan xarajatlar sahifada yo'q.
@@ -65,25 +66,25 @@ Topilmadi: sahifada g'oliblar ko'rsatilmagan.
 
 ## UZTIRA uchun
 
-Eng yaqini — K06 (sun'iy intellekt savodxonligi): mavzu nomma-nom bor, kichik varianti 14 400 dollar (TAXMINIY) va chegaraga sig'adi. K12 (yoshlar bandligi va tadbirkorligi) — zaxira.
+Eng yaqini — K06 (sun'iy intellekt savodxonligi): mavzu nomma-nom bor, kichik varianti 14 400 dollar (TAXMINIY) va chegaraga sig'adi. Eng qiyin joyi — AQShga investitsiya va sayyoh jalb qilish sharti: bu K06 ning maqsadi emas. K12 (yoshlar bandligi va tadbirkorligi) — zaxira.
 
 Hamma narsa bitta savolga bog'liq: [EGASI TO'LDIRADI: jamoa, a'zolar yoki hamkorlar orasida AQSh almashinuv dasturini bitirgan kamida ikki kishi bormi].
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 23 | Sun'iy intellekt, innovatsiya va ta'lim nomma-nom; 2026-yilda AQSh yubileyiga bog'lash shart edi |
+| Mavzu mosligi (30) | 20 | Sun'iy intellekt va ta'lim nomma-nom, lekin 2026-yilda AQSh yubileyi hamda AQShga investitsiya va sayyoh jalb qilish sharti bilan |
 | Ariza beruvchi mosligi (20) | 8 | Faqat bitiruvchilar ariza beradi, NNT sherik va grant oluvchi bo'la oladi |
 | Geografiya (15) | 15 | Tanlov aynan O'zbekiston uchun |
 | Grant hajmi (10) | 10 | 5 000–35 000 dollar |
 | Muddat qulayligi (10) | 2 | 2026-yilgi qabul yopilgan, keyingisi noma'lum |
 | Yutish ehtimoli (10) | 4 | Mamlakat ichidagi tanlov, lekin faqat 2 ta grant kutilgan |
 | Ariza mehnati (5) | 2 | Taklif, byudjet, federal shakllar, monitoring rejasi |
-| **Jami** | **64** | |
+| **Jami** | **61** | |
 
 ## Xavf va cheklovlar
 
 - **Bitiruvchisiz yo'l yo'q.** Tashkilotning o'z tajribasi bu shartning o'rnini bosmaydi.
-- **Mavzu yildan yilga o'zgarishi mumkin.** Yubiley sharti 2026-yilga xos edi (xulosa).
+- **Mavzu yildan yilga o'zgarishi mumkin.** Yubiley sharti 2026-yilga xos edi (xulosa); investitsiya va sayyohlar haqidagi shart qaytadimi — noma'lum.
 - **Xorijiy mablag' tartibi.** Grant tashkilot nomiga kelsa, yiliga 44 mln so'mdan (3 600 dollarcha) ko'pi adliya organi bilan oldindan kelishiladi ([tartib](../huquqiy/xorijiy-mablag-tartibi.md)).
 
 Aniqlash kerak: 2027-yilda tanlov bo'ladimi va qaysi oyda; ariza tili va topshirish usuli; sherik tashkilotdan SAM.gov ro'yxati so'raladimi; loyiha davri; oldingi g'oliblar.

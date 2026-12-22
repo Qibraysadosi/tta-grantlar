@@ -24,7 +24,8 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 43
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: []
 ---
 
@@ -47,7 +48,7 @@ Ko'rilgan e'lonlar grant emas: pul YXHT buyurtma qilgan ishga to'lanadi. 2026-yi
 
 ## Qanday ariza beriladi
 
-1. Xarid e'lonlari [procurement.osce.org](https://procurement.osce.org/tenders) da chiqadi: tender, narx so'rovi yoki taklif so'rovi shaklida. «Grant» degan bo'lim yo'q.
+1. Xarid e'lonlari [procurement.osce.org](https://procurement.osce.org/tenders) da chiqadi: tender, narx so'rovi yoki taklif so'rovi shaklida. «Grant» degan bo'lim yo'q. Saytda xarid rejalari, arxiv, tuzilgan shartnomalar va yetkazib beruvchini ro'yxatga olish bo'limlari ham bor.
 2. Ijrochi hamkor tanlovi Birlashgan Millatlar Tashkilotining xaridlar portalida (UNGM) topilgan. Shuning uchun ikkala sayt kuzatiladi.
 3. Muddat qisqa: video e'loni 8 kun (8–16-sentabr), ijrochi hamkor tanlovi 22 kun ochiq turgan.
 
@@ -59,7 +60,7 @@ Topilmadi.
 
 ## UZTIRA uchun
 
-Hozir mos konsepsiya yo'q. Ma'lum bo'lgan yagona ijrochi hamkor tanlovi davlat ma'lumotlarini boshqarishga oid edi, assotsiatsiyaning ma'lum ishlari orasida bunday tajriba yo'q. Portallarni oyda bir marta ko'rish yetadi: yoshlar, ayollar yoki migrantlar bo'yicha hamkor qidirilsa, yozuv qayta baholanadi.
+Hozir mos konsepsiya yo'q. Ma'lum bo'lgan yagona ijrochi hamkor tanlovi davlat ma'lumotlarini boshqarishga oid edi, assotsiatsiyaning ma'lum ishlari orasida bunday tajriba yo'q. Portallarni, jumladan xarid rejalarini, oyda bir marta ko'rish yetadi: yoshlar, ayollar yoki migrantlar bo'yicha hamkor qidirilsa, yozuv qayta baholanadi.
 
 | Mezon | Ball | Dalil |
 |---|---|---|

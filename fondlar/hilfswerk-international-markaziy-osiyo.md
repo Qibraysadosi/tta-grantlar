@@ -23,26 +23,27 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 42
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K12]
 ---
 
 ## Qisqacha
 
-Hilfswerk International — Avstriyaning xalqaro yordam tashkiloti. 2001-yilda Tojikistonda ofis ochgan, 2008-yildan ishini mintaqaga kengaytirgan, keyinroq O'zbekiston ham qo'shilgan ([hamkorlar sahifasi](https://www.hilfswerk.tj/en/network-en/)). Asosiy mavzusi — oziq-ovqat sifati, agrobiznes va eksport.
+Hilfswerk International — Avstriyaning xalqaro yordam tashkiloti. 2001-yilda Tojikistonda ish boshlagan, 2008-yildan ishini mintaqaga kengaytirgan, keyinroq O'zbekiston ham qo'shilgan ([hamkorlar sahifasi](https://www.hilfswerk.tj/en/network-en/)). Asosiy mavzusi — oziq-ovqat sifati, agrobiznes va eksport.
 
 **Grant yoki tanlov e'loni sahifada yo'q.** O'zbekistonlik hamkorlar qatnashgan oxirgi loyiha 2024-yilda tugagan. Shu sababli ishonch past.
 
 ## Kim ariza bera oladi
 
-Ariza tartibi va hamkorga talab yozilmagan, faqat 12 davlatdan 40 ga yaqin hamkor ro'yxati bor ([ro'yxat](https://www.hilfswerk.tj/en/network-en/)). Unda universitetlar va tarmoq uyushmalari ko'p.
+Ariza tartibi va hamkorga talab yozilmagan, faqat 12 davlatdan 40 dan ortiq hamkor ro'yxati bor ([ro'yxat](https://www.hilfswerk.tj/en/network-en/)). Unda universitetlar va tarmoq uyushmalari ko'p.
 
 **Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.** O'zbekistondan bitta uyushma hamkor bo'lgan, lekin u qanday tanlangani va pul olgani ko'rsatilmagan.
 
 ## Nimani moliyalashtiradi va qancha
 
 - **Mavzular:** oziq-ovqat xavfsizligi va sifati, eksport, agrobiznes klasterlari, mahsulot nomini kelib chiqqan joyi bilan himoyalash (geografik ko'rsatkich), ta'lim bilan biznes aloqasi, oliy ta'limni yangilash, yoshlar tadbirkorligi.
-- **Yo'q mavzular:** kasb-hunar ta'limi, nogironlik, ayollar uchun alohida dastur tilga olinmagan.
+- **Yo'q mavzular:** kasb-hunar ta'limi dasturi, nogironlik va ayollar; kasbiy ko'nikmalar faqat umumiy tarzda aytilgan.
 - **Summa, o'z hissa, donorlar:** yozilmagan.
 
 Eng yangi loyiha — EMPATY (2026–2028). Ro'yxatda uning hamkorlari faqat Qirg'izistondan ([ro'yxat](https://www.hilfswerk.tj/en/network-en/)).

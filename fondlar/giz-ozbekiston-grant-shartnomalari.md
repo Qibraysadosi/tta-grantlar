@@ -1,6 +1,6 @@
 ---
-nomi: "GIZ O'zbekiston: mahalliy hamkorlar bilan grant shartnomalari"
-nomi_asl: "GIZ in Uzbekistan: grant agreements with non-German recipients"
+nomi: "GIZ: Germaniyadan tashqaridagi oluvchilar bilan grant shartnomasi (O'zbekiston uchun tanlov ko'rinmadi)"
+nomi_asl: "Grant agreements with non-German recipients, GIZ"
 toifa: F04
 turi: grant
 mamlakat: "Germaniya"
@@ -22,9 +22,10 @@ manbalar:
   - "https://www.giz.de/en/regions/asia/uzbekistan"
 tekshirilgan: 2026-12-22
 ishonch: past
-moslik_bali: 59
+moslik_bali: 56
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K01]
 ---
 
@@ -32,7 +33,7 @@ konsepsiyalar: [K01]
 
 Germaniya xalqaro hamkorlik jamiyati (GIZ) Germaniya vazirliklari topshirig'i bilan ishlaydi. O'zbekistonda 1992-yildan beri bor: ofisi Toshkentda, Nukus va Termizda ham ish olib boradi. Ishlaridan biri — kasb-hunar ta'limi islohoti ([O'zbekiston sahifasi](https://www.giz.de/en/regions/asia/uzbekistan)).
 
-GIZdan pul oluvchilar orasida mahalliy ijrochi hamkorlar ham bor, ya'ni yo'l qoidada ko'zda tutilgan ([moliyalash sahifasi](https://www.giz.de/en/partner/funding)). **Lekin ikkala sahifada ham ochiq tanlov yo'q**, hamkor qanday tanlanishi ham yozilmagan. Shu sababli ishonch past.
+GIZdan pul oluvchilar orasida mahalliy ijrochi hamkorlar ham bor, ya'ni yo'l qoidada ko'zda tutilgan ([moliyalash sahifasi](https://www.giz.de/en/partner/funding)). **Lekin ikkala sahifada ham ochiq tanlov yo'q**, O'zbekistonda shunday shartnoma tuzilgani ham, hamkor qanday tanlanishi ham yozilmagan. Shu sababli ishonch past.
 
 ## Kim ariza bera oladi
 
@@ -48,7 +49,7 @@ Oluvchilar qatorida mahalliy ijrochi hamkorlar, jamoat foydasiga ishlaydigan nem
 
 ## Nimani moliyalashtiradi va qancha
 
-O'zbekiston sahifasida kasb-hunar ta'limi islohoti va infratuzilmasi zaif hududlarda yangi ish o'rinlari tilga olingan. Fuqarolik jamiyati, migratsiya, ayollar va raqamli ko'nikmalar u yerda yo'q ([sahifa](https://www.giz.de/en/regions/asia/uzbekistan)).
+O'zbekiston sahifasidagi ustuvor sohalar — barqaror iqtisodiy rivojlanish, sog'liqni saqlash va yaxshi boshqaruv. Kasb-hunar ta'limi ular qatorida emas, islohotga yordam sifatida aytilgan. Infratuzilmasi zaif hududlarda yangi ish o'rinlari ham tilga olingan. Fuqarolik jamiyati, migratsiya, ayollar va raqamli ko'nikmalar u yerda yo'q ([sahifa](https://www.giz.de/en/regions/asia/uzbekistan)).
 
 - **Hajm, davr, o'z hissa:** yozilmagan.
 - **Qoidalar:** Germaniya soliq kodeksining jamoat foydasi haqidagi talablari va Yevropa Ittifoqining davlat yordami qoidalari.
@@ -65,18 +66,18 @@ Topilmadi: O'zbekiston sahifasida mahalliy hamkorlar nomi yo'q.
 
 ## UZTIRA uchun
 
-Eng yaqini — K01 (kasbga o'qitish va ishga joylashtirish), chunki GIZ O'zbekistonda aynan kasb ta'limi bilan shug'ullanadi. O'qitish tajribasi assotsiatsiyaning o'zida emas, hamkor o'quv markazlarida: taklifda buni ochiq yozish kerak.
+Eng yaqini — K01 (kasbga o'qitish va ishga joylashtirish): GIZ O'zbekistonda kasb ta'limi islohotiga yordam beradi, lekin bu soha uning ustuvorlari qatorida emas. O'qitish tajribasi assotsiatsiyaning o'zida emas, hamkor o'quv markazlarida: taklifda buni ochiq yozish kerak.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 24 | Kasb ta'limiga bevosita; ish o'rinlari faqat umumiy maqsad |
+| Mavzu mosligi (30) | 21 | Kasb ta'limi islohoti bor, lekin uchta ustuvor soha qatorida emas |
 | Ariza beruvchi mosligi (20) | 9 | Mahalliy ijrochi hamkorlar oluvchi bo'la oladi, tanlash sharti yozilmagan |
 | Geografiya (15) | 14 | GIZ O'zbekistonda ishlaydi; grant qoidasi esa umumiy |
 | Grant hajmi (10) | 5 | E'lon qilinmagan |
 | Muddat qulayligi (10) | 3 | Qabul va muddat yo'q |
 | Yutish ehtimoli (10) | 2 | Ochiq tanlov yo'q; oldindan yaroqlilik tekshiruvi bor |
 | Ariza mehnati (5) | 2 | Hujjatlar noma'lum, ehtiyot bahosi |
-| **Jami** | **59** | |
+| **Jami** | **56** | |
 
 ## Xavf va cheklovlar
 
@@ -84,4 +85,4 @@ Eng yaqini — K01 (kasbga o'qitish va ishga joylashtirish), chunki GIZ O'zbekis
 - **NNTlar ko'rinmaydi.** O'zbekiston sahifasida hamkor sifatida davlat idoralari, nemis va xalqaro tashkilotlar, xususiy sektor aytilgan.
 - **Tekshiruvga tayyorlik.** Moliyaviy hujjat so'ralishi mumkin (taxmin): [EGASI TO'LDIRADI: yillik byudjet va moliyaviy hisobotlar].
 
-Aniqlash kerak: O'zbekistondagi kasb ta'limi loyihalarining muddati va mahalliy hamkorlari; shu paytgacha NNTlarga grant berilganmi; GIZ saytidagi «Economic empowerment of women through training, qualification, and employment» tanlovi qaysi davlat uchun va ochiqmi; [xorijiy mablag' tartibi](../huquqiy/xorijiy-mablag-tartibi.md) (yurist).
+Aniqlash kerak: O'zbekistondagi kasb ta'limi loyihalarining muddati va mahalliy hamkorlari; shu paytgacha NNTlarga grant berilganmi; [xorijiy mablag' tartibi](../huquqiy/xorijiy-mablag-tartibi.md) (yurist).

@@ -7,99 +7,84 @@
 ## A qism. Assotsiatsiya beradigan loyiha
 
 | | |
-|---|---|
+|---|------------|
 | Kim beradi | O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA), nodavlat notijorat tashkilot |
 | Qayerda | Toshkent viloyati, Nurafshon shahri, [EGASI TO'LDIRADI: mahalla nomi] |
-| Nima ochiladi | uch ish joyli ayollar saloni: ikki sartarosh, bitta vizaj va qosh ustasi |
+| Nima ochiladi | uch ish joyli ayollar saloni: ikkitasi sartaroshlik, bittasi qosh va vizaj |
 | So'raladigan pul | 26 268 000 so'm — TAXMINIY |
 | Muddat | 6 oy, keyin 12-oyda yana bir tekshiruv. Oylar pul tushgan oydan sanaladi |
-
-**Qisqasi.** Kambag'al oiladagi, doimiy ishi yo'q uch ayolga o'z mahallasida jihozlangan ish joyi ochiladi. Ular usta bilan 40 soat amaliyot o'tadi, keyin haftasiga kamida 25 soatdan ishlaydi. 6-oyga borib har biriga oyiga taxminan 1,76 mln so'm sof daromad qolishi kutiladi.
+| Kutilgan natija | kambag'al oiladagi uch ayol haftasiga kamida 25 soat ishlaydi, 6-oydan har biriga oyiga o'rtacha 1,76 mln so'm sof daromad qoladi |
 
 ### 1. Kambag'al oiladagi ayollarga doimiy ish
 
-Mahallada: [EGASI TO'LDIRADI: ishsiz ayollar va «Ayollar daftari»ga kiritilganlar soni, faoldan, sanasi bilan].
-
-Mamlakatda 2025-yilda ishsizlik umuman 4,6 foiz, ayollar orasida 6,6 foiz bo'lgan (Xalqaro mehnat tashkiloti hisobi: [Jahon banki][wdi], [Yevropa ta'lim jamg'armasi][etf]). Mehnatga layoqatli yoshdagi, lekin ishlamayotgan ayollarning taxminan 75 foizi buning sababi uy ishi va parvarish ekanini aytgan ([Jahon banki, 2024][gender]; 2022-yilgi so'rov). Loyiha shu sababga javob beradi: ish joyi ayolning o'z mahallasida, ish soati bog'cha va maktab vaqtiga qarab tanlanadi.
+Mahallada: [EGASI TO'LDIRADI: ishsiz ayollar va «Ayollar daftari»ga kiritilganlar soni, faoldan, sanasi bilan]. Mamlakatda 2025-yilda ishsizlik umuman 4,6 foiz, ayollar orasida 6,6 foiz bo'lgan (Xalqaro mehnat tashkiloti hisobi: [Jahon banki][wdi], [Yevropa ta'lim jamg'armasi][etf]). Mehnatga layoqatli yoshdagi, lekin ishlamayotgan ayollarning taxminan 75 foizi sabab qilib uy ishi va parvarishni aytgan ([Jahon banki, 2024][gender]; 2022-yilgi so'rov). Shuning uchun ish joyi ayolning o'z mahallasida bo'ladi, ish soati bog'cha va maktab vaqtiga qarab tanlanadi.
 
 **Kimlar ishlaydi.** Uch ayol: ikkitasi sartaroshlikni biladi, uchinchisining kasbi yo'q. [EGASI TO'LDIRADI: har biri haqida bitta qator — oilasining ahvoli, bolalari, kasbni qayerda o'rgangani, qancha ishlagani; ism faqat qog'oz nusxada].
 
-**Qanday tanlanadi.** Ayollarni xotin-qizlar faoli va assotsiatsiya vakili birga tanlaydi. To'rt shart bor: shu mahallada yashaydi, oilasi kambag'al, doimiy ishi yo'q, haftasiga kamida 25 soat ishlashga rozi. Birinchi navbat — bola qarayotgan, chet eldan qaytgan va nogironligi bor ayollarga. Yana ikki ayol zaxirada turadi: kim ketsa, o'rni 30 kunda to'ldiriladi. Tanlangan ayol faolga, assotsiatsiya xodimiga yoki raisga qarindosh bo'lsa, komissiyaga ochiq aytiladi.
+**Qanday tanlanadi.** Xotin-qizlar faoli va assotsiatsiya vakili birga tanlaydi. Shart to'rtta: shu mahallada yashaydi, oilasi kambag'al (faol tasdiqlaydi), doimiy ishi yo'q, haftasiga 25 soat ishlashga rozi. Birinchi navbat — bola qarayotgan, chet eldan qaytgan va nogironligi bor ayollarga. Yana ikki ayol zaxirada turadi: kim ketsa, o'rni 30 kunda to'ldiriladi. Faolga, assotsiatsiya xodimiga yoki raisga qarindoshlik bo'lsa, ochiq aytiladi.
 
-**Ish rasmiy bo'ladi.** Har ayolda hujjat bo'ladi: mehnat shartnomasi yoki o'zini o'zi band qilgan shaxs sifatidagi yozuv. [EGASI TO'LDIRADI: tuman bo'limi tan oladigan bittasi qoldiriladi]. Ish joylari kamida 12 oy saqlanadi, bu muddatni o'zimiz belgiladik.
+**Ish rasmiy bo'ladi:** mehnat shartnomasi yoki o'zini o'zi band qilgan shaxs sifatidagi yozuv bilan. [EGASI TO'LDIRADI: tuman bo'limi tan oladigan bittasi qoldiriladi]. Ish joylari kamida 12 oy saqlanadi, bu muddatni o'zimiz belgiladik.
 
 ### 2. Bor jihoz va mablag'
 
 - **Xona:** [EGASI TO'LDIRADI: manzili, maydoni, kimniki; 12 oy bepul berishga yozma rozilik; suv, elektr va zinasiz kirish bormi].
 - **Ayollarning o'z jihozi:** [EGASI TO'LDIRADI: kimda nima bor]. Bor narsa smetadan chiqariladi.
-- **Assotsiatsiya hissasi:** xarid, hisobot va 12 oylik kuzatuv haqsiz. Pul hissasi yo'q, buni ochiq aytamiz.
+- **Assotsiatsiya hissasi:** xarid, hisobot va 12 oylik kuzatuv haqsiz. Pul hissasi yo'q.
 
-| Grantga nima olinadi | So'm (TAXMINIY) |
-|---|---|
-| Uch ish joyi, umumiy jihoz, o'rnatish | 17 500 000 |
-| Xavfsizlik va zinasiz kirish | 2 100 000 |
-| Salon ishlaydigan dastlabki uch oy xomashyosi | 3 168 000 |
-| Usta bilan 40 soat amaliyot | 3 150 000 |
-| Lavha, narxlar taxtasi, varaqalar | 350 000 |
-| **Jami** | **26 268 000** |
-
-To'liq smeta ilovada. Ijara, ish haqi va assotsiatsiya xarajati so'ralmaydi.
+**Grantga olinadi (so'm, TAXMINIY):** uch ish joyi, umumiy jihoz va o'rnatish — 17 500 000; xavfsizlik va zinasiz kirish — 2 100 000; salonning dastlabki uch oyiga xomashyo — 3 168 000; usta bilan 40 soat amaliyot — 3 150 000; lavha, narxlar taxtasi, varaqalar — 350 000. **Jami 26 268 000.** Ijara, ish haqi va assotsiatsiya xarajati so'ralmaydi. To'liq smeta ilovada.
 
 ### 3. Mahalla ixtisosi va daromad
 
-**Ixtisos.** [EGASI TO'LDIRADI: mahalla ixtisosi va salon unga qanday bog'lanishi, hokim yordamchisidan].
+- **Ixtisos:** [EGASI TO'LDIRADI: mahalla ixtisosi va salon unga qanday bog'lanishi, hokim yordamchisidan].
+- **Nega salon:** mijoz shu mahallada yashaydi va qayta-qayta keladi, uch ish joyi esa berilgan pulga sig'adi. Yaqin atrofda: [EGASI TO'LDIRADI: 1 km ichidagi ayollar salonlari soni, soch kesish va qosh narxi].
 
-**Nega salon.** Mijoz shu mahallada yashaydi va qayta-qayta keladi, uch ish joyi esa berilgan pulga sig'adi. Yaqin atrofda: [EGASI TO'LDIRADI: 1 km ichidagi ayollar salonlari soni, soch kesish va qosh narxi].
+| Bir ayolga o'rtacha, so'm (TAXMINIY, soliqdan oldin) | 3–5-oylar | 6-oydan |
+|------------|----|----|
+| Kuniga mijoz | 2 | 3 |
+| Kunlik tushum: mijoz × 40 000 | 80 000 | 120 000 |
+| Xomashyo: mijoz × 8 000 | loyihadan | 24 000 |
+| Elektr, suv, asbobni yangilash | 9 100 | 15 900 |
+| **Bir kunda qoladi** | **70 900** | **80 100** |
+| **Bir oyda qoladi, 22 ish kuni** | **1 560 000** | **1 762 000** |
 
-**Bir ayolning daromadi, so'm (TAXMINIY, soliqdan oldin)**
+Kasbi yo'q ayolda boshida kamroq bo'lishi mumkin. Xona bepul deb olingan: ijara oyiga 900 000 so'm bo'lsa, har ayolda 300 000 so'm kam qoladi.
 
-| | 3–5-oylar | 6-oydan (reja) | Yaxshi holat |
-|---|---|---|---|
-| Kuniga mijoz | 2 | 3 | 5 |
-| Kunlik tushum, o'rtacha narx 40 000 | 80 000 | 120 000 | 200 000 |
-| Xomashyo, bir mijozga 8 000 | loyihadan | 24 000 | 40 000 |
-| Svet, suv, asbobni yangilash | 9 100 | 15 900 | 15 900 |
-| **Bir kunda qoladi** | **70 900** | **80 100** | **144 100** |
-| **Bir oyda qoladi, 22 ish kuni** | **1 560 000** | **1 762 000** | **3 170 000** |
-
-Xona bepul deb olingan. Ijara oyiga 900 000 so'm bo'lsa, har ayolda 300 000 so'm kam qoladi.
-
-**Mijoz yetadimi.** Rejaga oyiga 198 tashrif kerak: 3 ayol × 3 mijoz × 22 kun. Buni topshirishdan oldin tekshiramiz: uch ayolning har biri 10 qo'shnidan so'raydi. Hisob oddiy: 1 000 xonadonli mahallada har 10 qo'shnidan 4 tasi «oyiga bir marta kelaman» desa va ularning yarmi kelsa, 200 tashrif bo'ladi. Natija: [EGASI TO'LDIRADI: 30 qo'shnidan nechtasi «ha» degani, mahalladagi xonadonlar soni].
+**Mijoz yetadimi.** Oyiga 198 tashrif kerak: 3 ayol × 3 mijoz × 22 kun. Buni qo'shnilar so'rovi ko'rsatadi: uch ayolning har biri 10 xonadondan so'raydi. Masalan, 1 000 xonadonli mahallada har 10 qo'shnidan 4 tasi «oyiga bir marta kelaman» desa va yarmi kelsa, 200 tashrif bo'ladi. Natija: [EGASI TO'LDIRADI: 30 xonadondan nechtasi «ha» degani, mahalladagi xonadonlar soni].
 
 ### 4. Tashabbuskor tajribasi
 
-- **Davlat puli bilan ishlash.** Assotsiatsiya 2021-yilda ro'yxatdan, 2022-yilda qayta ro'yxatdan o'tgan. Uning Toshkent viloyati bo'linmasi 2026-yilda davlat ijtimoiy buyurtmasini yutgan: Nurafshonda umumiy ish joyi (kovorking) markazi, 340 000 000 so'm, 8 arizadan bittasi ([rasmiy sahifa][t118]). Markazning ochilish marosimi 29-sentabrda bo'lgan. [EGASI TO'LDIRADI: hisobot qabul qilinganmi, sanasi].
-- **Ayollar bandligi — biz uchun yangi ish.** Shuning uchun bitta salon va uch ayoldan boshlaymiz.
-- **Usta.** Ayollarga shu kasbda kamida besh yil ishlagan mustaqil usta o'rgatadi: [EGASI TO'LDIRADI: tajribasi, yozma roziligi].
-- **Mas'ul.** [EGASI TO'LDIRADI: loyiha mas'ulining lavozimi va tajribasi]. U loyihadan haq olmaydi.
-- **Bog'liqlik.** Assotsiatsiya raisi ayrim o'quv markazlariga rahbarlik qiladi yoki ular bilan bog'liq. Bu markazlar ishsizlarni davlat vaucheri hisobidan o'qitadi, kasblar orasida sartaroshlik va vizaj ham bor. Loyihadan ularga pul o'tmaydi. Ayolning qaysi markazda o'qigani tanlashda hisobga olinmaydi. Ayollarni, ustani va do'konni tanlashda rais qatnashmaydi.
+- **Davlat puli bilan ishlash.** Assotsiatsiya 2021-yilda ro'yxatdan, 2022-yilda qayta ro'yxatdan o'tgan. 2026-yilda uning Toshkent viloyati bo'linmasi 340 000 000 so'mlik davlat ijtimoiy buyurtmasini 8 ariza ichidan yutgan ([rasmiy sahifa][t118]): bu Nurafshondagi umumiy ish joyi (kovorking) markazi, ochilish marosimi 29-sentabrda bo'lgan. [EGASI TO'LDIRADI: hisobot qabul qilinganmi, sanasi].
+- **Ayollar bandligi — biz uchun yangi ish,** shuning uchun bitta salondan boshlaymiz.
+- **Usta:** shu kasbda kamida besh yil ishlagan mustaqil usta jalb qilinadi. [EGASI TO'LDIRADI: tajribasi, yozma roziligi].
+- **Mas'ul:** [EGASI TO'LDIRADI: lavozimi va tajribasi]. Loyihadan haq olmaydi.
+- **Bog'liqlik.** Assotsiatsiya raisi ayrim o'quv markazlariga rahbarlik qiladi yoki ular bilan bog'liq. Bu markazlar davlat vaucheri hisobidan sartaroshlik va vizajga ham o'qitadi. Loyihadan ularga pul o'tmaydi, ayolning qayerda o'qigani tanlashda hisobga olinmaydi. Ayollar, usta va do'konni tanlashda rais qatnashmaydi.
 
 ### 5. Mehnat sharoiti va haq
 
-- **Vaqt.** Haftasiga 5 kun, kuniga 5 soat, navbat bilan. Navbatni ayollar o'zlari kelishadi.
-- **Haq.** Assotsiatsiya salondan foyda olmaydi: xarajatdan qolgan pul to'liq ayollarniki. Narxlar taxtada ochiq turadi.
-- **Xavfsizlik.** Asbob har mijozdan keyin zararsizlantiriladi. O't o'chirgich va birinchi yordam qutisi bo'ladi, bo'yoqlar yopiq javonda turadi.
-- **Hammaga qulay kirish.** Nogironligi bor usta va mijoz uchun ko'chma rampa va tutqich olinadi (1 000 000 so'm).
-- **Shikoyat.** Salonda murojaat qutisi turadi, uni faol va mas'ul birga ochadi.
+- **Vaqt:** haftasiga 5 kun, kuniga 5 soat. Navbatni ayollar o'zlari kelishadi.
+- **Haq:** assotsiatsiya salondan foyda olmaydi, xarajatdan qolgan pul to'liq ayollarniki. 6-oydan bir soat ishga taxminan 16 000 so'm to'g'ri keladi.
+- **Xavfsizlik:** asbob har mijozdan keyin zararsizlantiriladi, bo'yoqlar yopiq javonda turadi, o't o'chirgich va birinchi yordam qutisi bo'ladi.
+- **Qulay kirish:** nogironligi bor ishchi va mijoz uchun rampa va tutqich olinadi (1 000 000 so'm).
+- **Shikoyat:** salondagi murojaat qutisini faol va mas'ul birga ochadi.
 
 ### 6. O'rgatish imkoni
 
-Kasbi yo'q ayol ham ishga olinadi. Salon ochilishidan oldin uchala ayol usta bilan 10 kun, kuniga 4 soatdan mashq qiladi: soch kesish va bo'yash, qosh va vizaj, asbobni tozalash, narx qo'yish, kirim-chiqim daftari. Oxirgi kuni har biri usta oldida uch kishiga xizmat ko'rsatadi. Keyin kasbi yo'q ayol ikki sartarosh yonida ishlab, oddiy xizmatdan boshlaydi.
+Kasbi yo'q ayol ham ishga olinadi. Salon ochilishidan oldin uchala ayol usta bilan 10 kun, kuniga 4 soatdan mashq qiladi: soch kesish va bo'yash, qosh va vizaj, asbobni tozalash, narx qo'yish, kirim-chiqim daftari. Oxirgi kuni har biri usta oldida uch kishiga xizmat ko'rsatadi. Keyin kasbi yo'q ayol ikki sartarosh yonida oddiy xizmatdan boshlaydi.
 
-Bu kasb kursi emas. Uzoqroq o'qish kerak bo'lsa, ayol davlat vaucheri bilan, o'zi tanlagan markazda alohida o'qiydi. U bu smetaga kirmaydi.
+Bu kasb kursi emas: kurs kerak bo'lsa, ayol davlat vaucheri bilan alohida o'qiydi.
 
 ### 7. Kutilgan natija va undan keyin
 
-| Natija (TAXMINIY) | Qachon | Qanday tekshiriladi |
-|---|---|---|
+| Natija | Qachon | Qanday tekshiriladi |
+|--------------|----|--------|
 | 3 ayol amaliyotni tugatadi va rasmiy ish boshlaydi | 2-oy oxiri | sinov varag'i, ish hujjati |
 | Salonga oyiga 132 mijoz keladi | 3–5-oylar | mijozlar daftari |
-| Oyiga 198 mijoz, har ayolga taxminan 1,76 mln so'm sof daromad | 6-oy | mijozlar va kirim-chiqim daftari |
-| 3 ish joyi band, boshlagan ayollarning kamida 2 nafari ishlayapti | 12-oy, loyiha tugaganidan 6 oy keyin | faol va mas'ul joyida ko'radi |
+| Oyiga 198 mijoz, har ayolga o'rtacha 1,76 mln so'm | 6-oy | mijozlar va kirim-chiqim daftari |
+| Loyihadan 6 oy keyin 3 ish joyi band, boshlagan ayollarning kamida 2 nafari ishlayapti | 12-oy | faol va mas'ul joyida ko'radi |
 
-**Mijoz kam kelsa.** 3-oy oxirida kuniga ikkitadan kam bo'lsa, narx, ish vaqti va e'lon qayta ko'riladi. Ustalar buyurtma bilan uyga ham boradi.
+**Mijoz kam kelsa.** 3-oy oxirida kuniga ikkitadan kam bo'lsa, narx, vaqt va e'lon qayta ko'riladi, ustalar buyurtma bilan ayol mijozlarning uyiga ham boradi.
 
-**Pul tugagach.** Xomashyo, svet va suv salon tushumidan to'lanadi. Har ayol oyiga 150 000 so'mni asbobni yangilashga ajratadi. Assotsiatsiya 6-oygacha har oy keladi, 12-oyda natijani faol bilan birga ko'rib, komissiyaga bir betlik xat beradi. Jihoz mahallada qoladi: 12 oydan keyin ishlayotgan ayollarga o'tkaziladi [TEKSHIRILSIN: o'tkazish tartibi, yuristdan].
+**Pul tugagach.** Xomashyo, elektr va suv tushumdan to'lanadi, har ayol oyiga 150 000 so'mni asbobni yangilashga ajratadi. Assotsiatsiya 6-oygacha har oy keladi, 12-oyda faol bilan tekshirib, komissiyaga bir betlik xat beradi. Jihoz mahallada qoladi, 12 oydan keyin ishlayotgan ayollarga o'tkaziladi [TEKSHIRILSIN: tartibi, yuristdan].
 
 ## B qism. Ayolning o'zi beradigan loyiha: namuna
 
@@ -114,15 +99,15 @@ Bo'sh shakllar 09-faylda. Quyida — ularni qanday to'ldirish namunasi.
 **Loyiha nomi:** Uyimdagi ayollar saloni: uch ayolga ish
 
 1. **Kimga ish beraman.** 31 yoshdaman, ikki bolam bor, doimiy ishim yo'q, oilamiz kambag'al oilalar ro'yxatida. Yonimga shu mahalladan ikki ayol olaman. Biri uch yil uyida sartaroshlik qilgan. Ikkinchisi chet eldan qaytgan, kasbi yo'q. Haftasiga besh kun, kuniga besh soat ishlaymiz. Ishimiz rasmiy bo'ladi, hujjatini tuman bo'limi aytganidek qilamiz.
-2. **Nimam bor.** Uyimda eshigi alohida, 18 kvadrat metrli xona bor. Suv va svet ulangan, suv isitgichim ham bor.
+2. **Nimam bor.** Uyimda eshigi alohida, 18 kvadrat metrli xona bor. Suv va elektr ulangan, suv isitgichim ham bor.
 3. **Mijoz va daromad.** Mahallamiz xizmat ko'rsatishga ixtisoslashgan, 1 000 xonadon bor. Eng yaqin ayollar saloni 2 km narida. 10 qo'shnidan so'radim, 5 tasi «oyiga bir marta kelaman» dedi. Yarmi kelsa, 250 tashrif bo'ladi, bizga 198 tasi yetadi. Har birimizga kuniga uchtadan mijoz kelsa, oyiga taxminan 1,76 mln so'm qoladi.
 4. **Tajribam.** Sartaroshlik kursini 2026-yilda davlat vaucheri bilan bitirganman, guvohnomam bor. Olti oydan beri qo'shnilarga xizmat qilaman.
-5. **Sharoit va haq.** Har kim o'z mijozining pulini o'zi oladi, svet va suvni uchga bo'lamiz. Asbobni har mijozdan keyin zararsizlantiramiz. Eshik oldiga rampa qo'yamiz.
+5. **Sharoit va haq.** Har kim o'z mijozining pulini o'zi oladi, elektr va suv haqini uchga bo'lamiz. Asbobni har mijozdan keyin zararsizlantiramiz. Eshik oldiga rampa qo'yamiz.
 6. **Kimni o'rgataman.** Kasbi yo'q ayolga qosh va vizajni o'rgatamiz: avval usta bilan 40 soat, keyin yonimizda ishlaydi.
 
 **Nima kerak.** Pul emas, jihoz, xomashyo va usta xizmati, jami 25 268 000 so'mlik (TAXMINIY). Suv isitgich ro'yxatda yo'q, u o'zimda bor.
 
-**Kutilgan natija.** Ikki oyda salon ochiladi va uch ayol rasmiy ish boshlaydi. Olti oyda salonga oyiga 198 mijoz keladi. Bir yildan keyin ham uch ish joyi band bo'ladi.
+**Kutilgan natija.** Ikki oyda salon ochiladi va uch ayol rasmiy ish boshlaydi. Oltinchi oyda salonga 198 mijoz keladi. Bir yildan keyin ham uch ish joyi band bo'ladi.
 
 ## Manbalar
 

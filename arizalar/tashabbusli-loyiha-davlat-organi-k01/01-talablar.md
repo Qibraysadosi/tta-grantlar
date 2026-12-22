@@ -25,10 +25,11 @@ Vazirlik «pul boshqarmada» deb javob bersa, 03-faylda faqat 3- va 7-maydon, 1.
 |---|---|---|
 | [135-son nizom][n135], 30⁵-band | tashabbusli loyiha organning byudjetdan tashqari mablag'idan to'lanadi, boshqa manba aytilmagan | vazirlikda shunday bo'sh mablag' borligini |
 | [117-son qaror][n117], 2016-04-20 | Bandlikka ko'maklashish davlat jamg'armasi nizomi; lex.uz tasnifida «Budjetdan tashqari jamg'armalar» bo'limida turadi | tashabbusli loyihaga berilishini |
-| [203-son qaror][n203], 2022-04-20 | shu jamg'arma hisobidan nogironligi bor shaxslarni qo'llab-quvvatlaydigan NNTlarga ijtimoiy buyurtma berish nazarda tutilgan | boshqa mavzuga ham berilishini, 2027-yilda pul borligini |
+| [203-son qaror][n203], 2022-04-20, 3-band | shu jamg'arma hisobidan nogironligi bor odamlar bilan ishlaydigan NNTlarga ijtimoiy buyurtma: 200 BHM, hozir 88 mln so'm; bitta buyurtma yoki jami ekani aytilmagan | boshqa mavzuga ham berilishini, 2027-yilda pul borligini. Bu taklifga asos qilib olinmadi: mavzusi kengroq, summasi katta |
+| [Buyurtmalar ro'yxati][buyurtmalar], 2026 | 15/4-tanlov: qishloq ayollarini kasbga o'qitish, buyurtmachi — vazirlik, 1 500 mln so'm, 18 ariza | tashabbusli loyihaga pul borligini: u Jamoat fondi tanlovi orqali o'tgan |
 | [Vaucher qarori][vaucher] | kurs puli ham shu jamg'armadan to'lanadi | — |
 
-117- va 203-son qarorlar 2026-12-22 da qidiruvda ko'rilgan, to'liq matni o'qilmagan [TEKSHIRILSIN]. Bu — hujjat bayoni, huquqiy xulosa emas. **Vazirlik yozma javob bermaguncha pul bor deb hisoblanmaydi.**
+117-son qaror 2026-12-22 da faqat qidiruvda ko'rilgan [TEKSHIRILSIN]. 203-son qarorning 3-bandi [fond yozuvidan](../../fondlar/bandlik-jamgarmasi-nogironlik-buyurtmasi.md) olindi, u hali mustaqil tekshirilmagan. Bu — hujjat bayoni, huquqiy xulosa emas. **Vazirlik yozma javob bermaguncha pul bor deb hisoblanmaydi.**
 
 ## Kim ariza bera oladi va biz mosmizmi
 
@@ -96,18 +97,18 @@ Taklif matnida 05, 04, 06, 07, 08 va 09-fayllar 1–6-ilova deb atalgan. 02 — 
 
 30⁴-band: organ ustuvorligiga moslik; muammo dolzarbligi; yechimning ilmiy asosi, samarasi va o'ziga xosligi; xarajat asosi; tashkilot qobiliyati. Har biri 1–5 ball, og'irligi ko'rsatilmagan. O'tish uchun 25 dan kamida 21 kerak, 75 ballik ichki chegara bu yerda yetmaydi.
 
-**Yozuvchining o'z bahosi (kengashniki emas)**
+**Mezonlar bo'yicha hisob: yozuvchi va 1-mustaqil baholovchi hozirgi holatga bir xil ball qo'ygan (kengashniki emas)**
 
 | Mezon | Hozir | Nega | Hujjatlar bilan | Nima qo'shadi |
 |---|---|---|---|---|
 | Organ ustuvorligi | 4 | mavzu vazirlik dasturi, lekin uning o'zi bunday xizmatni so'raganiga hujjat yo'q | 5 | vazirlik javobi, ikki bo'lim xati |
 | Muammo | 3 | bo'shliq qaror matnidan ko'rinadi, Toshkent shahri bo'yicha son yo'q | 4 | vaucher sonlari |
 | Ilmiy asos, samara | 4 | xalqaro sharh bor, O'zbekiston bo'yicha dalil yo'q | 4 | o'zgarmaydi |
-| Xarajat asosi | 3 | hisob to'liq, narxlar taxmin | 4–5 | narx takliflari, ish haqi solishtirmasi |
-| Tashkilot qobiliyati | 2 | davlat buyurtmasi bor, bandlik tajribasi va jamoa ko'rsatilmagan; 2 ball «ijobiy» sanalmasligi mumkin | 3–4 | jamoa, qabul qilingan hisobot, tajribali hamkor |
-| **Jami** | **16 (64 foiz)** | | **20–22 (80–88 foiz)** | |
+| Xarajat asosi | 3 | hisob to'liq, narxlar taxmin | 4 | narx takliflari, ish haqi solishtirmasi |
+| Tashkilot qobiliyati | 2 | davlat buyurtmasi bor, bandlik tajribasi va jamoa ko'rsatilmagan; 2 ball «ijobiy» sanalmasligi mumkin | 3; hamkor bilan 4 | jamoa, qabul qilingan hisobot, tajribali hamkor |
+| **Jami** | **16 (64 foiz)** | | **20 (80 foiz); hamkor bilan 21 (84 foiz)** | |
 
-Xulosa: hamma hujjat kelsa ham, natija chegarada. 21 dan ishonchli oshish uchun bandlik tajribasi bor hamkor yoki maslahatchi kerak.
+Xulosa: hujjatlarning o'zi yetmaydi, 20 ball o'tish chegarasidan past. Bandlik tajribasi bor hamkor yoki maslahatchi bilan 21 chiqadi, zaxira baribir yo'q.
 
 **3-mezon bo'yicha qolgan ish.** Dalil bitta sharhga tayanadi: [J-PAL, 2023][jpal]. Undagi tadqiqotlarning o'zi o'qilmagan. Topshirishdan oldin ish topishda yordam haqida yana bitta mustaqil sharh o'qilsa, dalil kuchayadi [TEKSHIRILSIN].
 
@@ -122,7 +123,7 @@ Manba: [527-son qaror, 2025-08-20][vaucher], [vaucher yozuvi](../../fondlar/kasb
 | 14 | bepul o'qish bir marta; vaucher 3 oyda faollashtiriladi | 2.1 |
 | 17 | uch tomonlama shartnomada ish beruvchi kamida 6 oy ish bilan ta'minlaydi | 1.1, 2.1 |
 | 22–28, 32 | kurs xarajati; 50 foiz boshida, 50 foiz imtihondan keyin; 71 ball | 2.1 |
-| 29 | darslarning yarmidan ko'pini sababsiz qoldirgan chetlatiladi | 1.3 |
+| 29 | darslarning yarmidan ko'pini sababsiz qoldirgan chetlatiladi, u uchun olingan 50 foiz qaytariladi | 1.3, 2.1, 5.4 |
 
 Yo'lkira va bola qarovi qoplanishi matnda aniqlanmagan: shu sababli 05 dagi B1 va B2 satrlari shartli.
 
@@ -143,6 +144,7 @@ Yo'lkira va bola qarovi qoplanishi matnda aniqlanmagan: shu sababli 05 dagi B1 v
 5. Oldindan to'lovga chegara bormi.
 6. Loyihaning davom etgani (3-ilova, 5-mezon) qaysi hujjat bilan tasdiqlanadi.
 7. Vazirlik tizimida qatnashchining rasmiy ishini roziligi bilan tasdiqlash tartibi.
+8. Bo'lim xodimi vaucher egasiga kursdan keyin qanday yordam beradi; eng ko'p o'qilgan kasblar.
 
 ## Yuristga savollar
 
@@ -152,6 +154,7 @@ Yo'lkira va bola qarovi qoplanishi matnda aniqlanmagan: shu sababli 05 dagi B1 v
 4. Rais vaucher oladigan markazlar bilan bog'liq bo'lsa, vazirlik bilan shartnomaga qo'shimcha talab bormi?
 5. Yo'lkira va bola qarovi pulidan soliq ushlanadimi; shartnoma puli maqsadli mablag'mi yoki xizmat haqimi (buxgalter bilan)?
 6. Hamshiralik va elektromontyorlikda qisqa kursdan keyin ishlashga alohida ruxsat kerakmi?
+7. Shartnoma 3-oyda to'xtatilsa, yakuniy baho va 50 foizlik qaytarish qanday qo'llanadi (03, 4.4-band)?
 
 ## Yozuvchining taxminlari
 
@@ -159,11 +162,13 @@ Yo'lkira va bola qarovi qoplanishi matnda aniqlanmagan: shu sababli 05 dagi B1 v
 - Qamrov 80 kishi. [K01 konsepsiyasining](../../konsepsiyalar/K01-bepul-kasb-va-ishga-joylashtirish.md) kichik variantida 40 kishi edi; bolalar xonasi, asbob to'plami va ustoz haqi olib tashlangani uchun shu pulga ko'proq odamga xizmat qilinadi.
 - Kurs 3 oy, 60 dars kuni; boshlaganlarning 75 foizi tugatadi, bitiruvchilarning 40 foizi ishga joylashadi (konsepsiyadagi foizlar).
 - Vazirlik rais bilan bog'liq markazlarga e'tiroz qilsa, zaxira yo'l — ularni qatnashchiga ko'rsatiladigan ro'yxatdan chiqarish. Bunga rozi bo'lish-bo'lmaslikni egasi oldindan hal qilsin; 03 da bu yozilmagan.
-- Bola qarovi — kuniga 20 000 so'm: [narx jadvalida](../../shablonlar/narxlar.md) yo'q, N17 dan hisoblangan.
+- Qaror chegarasi (3.2-band: 10 va 20 foiz punkt) — taklif: 10 foiz punktda bitta qo'shimcha odamga 41 mln, 20 da 20,5 mln so'm tushadi.
+- Vazirlikka bitta taklif beriladi: shu yoki nogironligi bor yoshlar haqidagi kichigi (88 mln so'mgacha, 203-son qaror, 3-band), uning to'plami alohida yozilyapti. Vazirlik «faqat 3-band doirasida» desa, shunisi topshiriladi.
 - [K04 taklifi](../tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) ham topshirilsa, bir xodimning vaqti ikki byudjetda jami bir stavkadan oshmaydi, vazirlik va hokimlikka ikkala taklif haqida aytiladi.
 
 [n135]: https://lex.uz/uz/docs/-3568990
 [vaucher]: https://lex.uz/docs/-7694451
 [n117]: https://lex.uz/acts/-2935534
 [n203]: https://lex.uz/docs/-5972535
+[buyurtmalar]: https://ngo.gov.uz/contests/social-orders
 [jpal]: https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes

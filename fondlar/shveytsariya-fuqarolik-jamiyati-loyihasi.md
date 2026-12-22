@@ -21,9 +21,10 @@ manbalar:
   - "https://www.eda.admin.ch/content/dam/countries/countries-content/uzbekistan/en/CSO.pdf"
 tekshirilgan: 2026-12-22
 ishonch: past
-moslik_bali: 61
+moslik_bali: 59
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K04, K02]
 ---
 
@@ -57,7 +58,7 @@ Qabul, shakl, til va muddat yo'q. Aloqa uchun Shveytsariyaning Toshkentdagi elch
 
 Hozirgi koalitsiyalarning yetakchilari, summalarsiz ([loyiha bayoni](https://www.eda.admin.ch/content/dam/countries/countries-content/uzbekistan/en/CSO.pdf)):
 
-- Toshkent viloyati — nogironligi bor tadbirkor ayollarning hududiy assotsiatsiyasi (inglizcha nomidan tarjima);
+- Toshkent viloyati — nogironligi bor tadbirkor ayollarning viloyat assotsiatsiyasi (tarjima; hujjatdagi inglizcha nomi: Tashkent Regional Association of Business Women with Disabilities);
 - Surxondaryo — «TASKIN»;
 - Qashqadaryo — «UMID»;
 - Xorazm — «Istiqbol» ayollar markazi.
@@ -68,7 +69,7 @@ Boshqa hamkorlar: Adliya vazirligi, mahalliy hokimiyatlar, «Yuksalish» harakat
 
 Eng yaqini — K04 («Hamkorlik maydoni»ni kengaytirish): kovorking ham, koalitsiya ham Toshkent viloyatida. Markaz ishlashda davom etsa, uni koalitsiya uchun yig'ilish va o'quv joyi sifatida taklif qilish mumkin (taxminiy g'oya). Viloyatdagi yetakchi tashkilot K02 (nogironligi bor yoshlar) uchun ham mumkin bo'lgan hamkor.
 
-Ball mavzu va hudud hisobiga yuqori; u pul yo'li borligini bildirmaydi.
+Ball asosan mavzu va hudud hisobiga yig'ilgan; u pul yo'li borligini bildirmaydi.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
@@ -77,9 +78,9 @@ Ball mavzu va hudud hisobiga yuqori; u pul yo'li borligini bildirmaydi.
 | Geografiya (15) | 15 | Aynan O'zbekistonda, Toshkent viloyati ham bor |
 | Grant hajmi (10) | 5 | NNT uchun summa e'lon qilinmagan |
 | Muddat qulayligi (10) | 3 | Qabul muddati yo'q; loyiha 2028-yilgacha |
-| Yutish ehtimoli (10) | 2 | Ochiq tanlov yo'q, koalitsiyalar tuzib bo'lingan |
-| Ariza mehnati (5) | 3 | Rasmiy shakl yo'q; qisqa hamkorlik taklifi yetishi mumkin (taxmin) |
-| **Jami** | **61** | |
+| Yutish ehtimoli (10) | 1 | Ochiq tanlov ham, NNTga pul berilishi ham yo'q; koalitsiyalar tuzib bo'lingan |
+| Ariza mehnati (5) | 2 | Hujjatlar noma'lum, ehtiyot bahosi |
+| **Jami** | **59** | |
 
 ## Xavf va cheklovlar
 

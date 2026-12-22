@@ -15,7 +15,7 @@ hamkor_moliya: "2022-yilgi tanlovda kamida 10 foiz; hozirgi shart noma'lum"
 muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [en, lt]
-ariza_usuli: "onlayn, Litvaning Markaziy loyihalarni boshqarish agentligi (CPVA) orqali"
+ariza_usuli: "onlayn (2022–2024-yillarda Submittable tizimi; hozirgisi noma'lum)"
 royxatdan_otish: null
 manbalar:
   - "https://ltaid.urm.lt/en/projects/calls-for-proposals/178"
@@ -24,7 +24,8 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 42
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K08, K06]
 ---
 
@@ -39,26 +40,26 @@ Litva turli davlatlardagi taraqqiyot loyihalariga tanlov orqali grant beradi. O'
 - Litva va chet el yuridik shaxslari, boshqa tashkilotlar, jismoniy shaxslar;
 - loyiha davlatidan sherik shart, demokratiyani qo'llab-quvvatlash ishlaridan tashqari.
 
-Demak, o'shanda O'zbekiston tashkiloti ham ariza bera olgan (xulosa). 2026-yilda aniq bir davlatga bog'lanmagan tanlov bitta edi: rivojlanayotgan davlatlar bilan biznes hamkorligi. Uni Litva kompaniyasi boshqaradi; Litva nodavlat notijorat tashkiloti (NNT) faqat biznes bilan birga, tijorat yo'nalishida qatnashadi.
+Demak, o'shanda O'zbekiston tashkiloti ham ariza bera olgan (xulosa). 2026-yilda aniq bir davlatga bog'lanmagan tanlov bitta edi: rivojlanayotgan davlatlar bilan biznes hamkorligi. U bizga tegishli emas: loyihani Litva kompaniyasi boshqaradi, birinchi bosqich arizasi litva tilida. Litva nodavlat notijorat tashkiloti (NNT) unda faqat biznes bilan birga, tijorat yo'nalishida qatnashadi.
 
 **Mahalliy NNT uchun xulosa: noaniq.**
 
 ## Nimani moliyalashtiradi va qancha
 
-| Shart | 2022-yil, O'zbekiston mavzusi bilan | 2026-yil, biznes hamkorligi |
-|---|---|---|
-| Mavzu | O'zbekiston ta'lim tizimini raqamlashtirish | Litva va rivojlanayotgan davlat kompaniyalarining birgalikdagi loyihasi |
-| Jami | 800 000 yevro, hamma mavzuga | 600 000 yevrogacha |
-| Bitta loyihaga | 20 000–100 000 yevro | 300 000 yevrogacha |
-| O'z hissasi | kamida 10 foiz | kichik va o'rta biznesda kamida 30 foiz, yirikda 50 foiz |
-| Davomiyligi | 12 oygacha, 50 000 yevrodan oshsa 24 oygacha | 4–24 oy |
-| Qabul tugagan | 2022-yil 17-oktabr | 2026-yil 10-sentabr |
+| Shart | 2022-yil, O'zbekiston mavzusi bilan |
+|---|---|
+| Mavzu | O'zbekiston ta'lim tizimini raqamlashtirish |
+| Jami | 800 000 yevro, hamma mavzuga |
+| Bitta loyihaga | 20 000–100 000 yevro |
+| O'z hissasi | kamida 10 foiz |
+| Davomiyligi | 12 oygacha, 50 000 yevrodan oshsa 24 oygacha |
+| Qabul tugagan | 2022-yil 17-oktabr |
 
 2022-yilda ma'muriy xarajat 10 foizdan oshmasligi kerak edi. 2023-yilgi tanlov 28-aprelda yopilgan, mavzusi — O'zbekiston ta'lim tizimini mustahkamlash; summasi ro'yxatda yo'q.
 
 ## Qanday ariza beriladi
 
-Arizani CPVA onlayn qabul qiladi, tili — litva yoki ingliz (2022–2024-yillardagi tanlovlar). Har tanlovda davlat va vazifa alohida tavsifda (concept) yoziladi, ariza shunga moslanadi.
+2022–2024-yillardagi tanlovlarda ariza onlayn, Submittable tizimida topshirilgan, tili — litva yoki ingliz. 2026-yilgi Ukraina bolalari tanlovida esa Litvaning Markaziy loyihalarni boshqarish agentligi (CPVA) tizimi ko'rsatilgan. Har tanlovda davlat va vazifa alohida tavsifda (concept) yoziladi, ariza shunga moslanadi.
 
 Boshqa yo'l ham bor: Litvaning Falastindagi vakolatxonasi 2025- va 2026-yillarda o'z tanlovini o'tkazgan, unda mahalliy tashkilotlar ham ariza bera olgan (2026-yilda jami 40 000 yevrogacha). O'zbekiston uchun bunday tanlov ro'yxatda ko'rinmadi ([ro'yxat](https://ltaid.urm.lt/en/projects/calls-for-proposals/178)).
 
@@ -86,8 +87,8 @@ O'zbekiston mavzusi qaytsa, eng yaqini — K08 (o'zbek tilidagi ochiq onlayn kur
 
 ## Xavf va cheklovlar
 
-- **O'zbekiston ro'yxatdan tushgan bo'lishi mumkin.** Saytdagi O'zbekiston bo'yicha hamkorlik strategiyasi 2022–2025-yillarga tegishli, yangisi ko'rinmadi.
+- **O'zbekiston ro'yxatdan tushgan bo'lishi mumkin.** 2024-yildan beri birorta tanlovda uning nomi ko'rinmadi.
 - **Shartlar eski.** 2022-yilgi summa va foizlarga tayanib byudjet tuzib bo'lmaydi.
 - **Xorijiy mablag' tartibi.** Bitta manbadan yiliga 44 mln so'mdan ko'p olish adliya organi bilan oldindan kelishiladi ([tartib](../huquqiy/xorijiy-mablag-tartibi.md)).
 
-Aniqlash kerak: O'zbekiston uchun 2025-yildan keyingi strategiya bormi; 2027-yilgi tanlov mavzulari va sanasi; O'zbekiston uchun mas'ul Litva elchixonasi kichik loyihalar tanlovini o'tkazadimi.
+Aniqlash kerak: O'zbekiston bo'yicha amaldagi hamkorlik strategiyasi bormi; 2027-yilgi tanlov mavzulari va sanasi; ariza hozir qaysi onlayn tizimda topshiriladi; O'zbekiston uchun mas'ul Litva elchixonasi kichik loyihalar tanlovini o'tkazadimi.

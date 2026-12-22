@@ -23,10 +23,11 @@ Taklifga 6-ilova. 1–6-qatorlar nizomning 30³-bandidan, qolgani bahoni oshirad
 | 17 | Kovorking markazi natijalari | ixtiyoriy | 1–2 bet | noma'lum | [natijalar shakli](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
 | 18 | Ochilish marosimi (2026-yil 29-sentabr) dalili: surat yoki matbuot havolasi | ixtiyoriy | suratdagilar roziligi bilan | noma'lum | egasida |
 | 19 | Ichki tartib hujjatlari | ixtiyoriy | tasdiqlangan nusxa | loyihasi bor, tasdiqlanmagan | [siyosatlar](../../tashkilot/siyosatlar/README.md) |
+| 20 | Bandlik tajribasi bor hamkor yoki maslahatchining yozma roziligi | ixtiyoriy; usiz 5-mezon yetmaydi (01) | imzolangan | hali olinmagan | egasi topadi |
 
 ## Markaz tanlash varag'i: namuna
 
-Taklifning 3.4-bandidagi varaq shu ko'rinishda bo'ladi. Uni har qatnashchi o'zi imzolaydi.
+Taklifning 3.4-bandidagi varaq shu ko'rinishda bo'ladi. Uni har qatnashchi o'zi imzolaydi. Oxirgi satrda kamida ikki markazda «yo'q» turishi kerak.
 
 | Savol | 1-markaz | 2-markaz | 3-markaz |
 |---|---|---|---|

@@ -74,7 +74,7 @@ Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
 - [!] G6-10 — ariza to'plami: Kanada mahalliy tashabbuslar jamg'armasi (K03; 72 ball; matn tayyor, egasi ma'lumoti va zo'ravonlik bo'yicha hamkor kerak)
 - [!] G6-11 — ariza to'plami: Fransiya FID, sinovga tayyorlov granti (K08; 68 ball; matn tayyor, ilmiy hamkor va egasi ma'lumoti kerak)
 - [!] G6-12 — ariza to'plami: WSIS mukofotlari 2027 (raqamli loyiha, 12-martgacha; 64 ball; matn tayyor, sanalgan natija va egasi qarori kerak)
-- [ ] G6-13 — ariza to'plami: Yevropa Ittifoqi va UNDP, korrupsiyaga qarshi kichik grant
+- [ ] G6-13 — ariza to'plami: Yevropa Ittifoqi va UNDP, korrupsiyaga qarshi kichik grant (1-baho 66, tuzatildi, 2-baho kutilyapti)
 - [!] G6-14 — ariza to'plami: Awesome Foundation, nogironlik bo'limi (K02 dan bir bo'lak; qabul har oyning 1–10-kunlari; 72 ball; matn tayyor, eshitmaydigan rahbar va hamkor kerak)
 - [ ] G6-15 — ariza to'plami: tashabbusli loyiha, bandlik vazirligiga (K01)
 - [ ] G6-16 — ariza to'plami: Latviya taraqqiyot hamkorligi tanlovi, sherik sifatida (K06)

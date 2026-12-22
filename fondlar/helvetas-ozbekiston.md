@@ -21,15 +21,16 @@ manbalar:
   - "https://helvetas.org/en/switzerland/what-we-do/where-we-work/partner-countries/uzbekistan"
 tekshirilgan: 2026-12-22
 ishonch: past
-moslik_bali: 57
+moslik_bali: 56
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K01, K12]
 ---
 
 ## Qisqacha
 
-Helvetas — Shveytsariyaning taraqqiyot tashkiloti. O'zbekiston sahifasida ikki loyihasi turibdi: VET4UZ (kasb ta'limi islohoti) va Farg'ona vodiysining uch hududida turizmni rivojlantirish ([sahifa](https://helvetas.org/en/switzerland/what-we-do/where-we-work/partner-countries/uzbekistan)). Mamlakatdagi ishiga Shveytsariya taraqqiyot va hamkorlik agentligi (SDC) ham pul qo'shadi.
+Helvetas — Shveytsariyaning taraqqiyot tashkiloti. O'zbekiston sahifasida ikki loyiha kartasi turibdi: «Vocational Education on a Moving Ground» (kasb ta'limi; matndagi VET4UZ shu bo'lishi mumkin, xulosa) va Farg'ona vodiysining uch hududida turizmni rivojlantirish ([sahifa](https://helvetas.org/en/switzerland/what-we-do/where-we-work/partner-countries/uzbekistan)). Mamlakatdagi ishiga Shveytsariya taraqqiyot va hamkorlik agentligi (SDC) ham pul qo'shadi.
 
 **Bu grant dasturi emas:** mahalliy tashkilotga mablag' berilishi, tanlov yoki hamkor qidiruvi sahifada yo'q. Shu sababli ishonch past.
 
@@ -41,7 +42,7 @@ Ariza tartibi ham, hamkorga talab ham yozilmagan. Sahifa davlat idoralari bilan 
 
 ## Nimani moliyalashtiradi va qancha
 
-- **VET4UZ:** davom etayotgan kasb ta'limi islohotiga yordam; maqsad — yoshlar ish topa oladigan bo'lishi.
+- **VET4UZ:** davom etayotgan kasb ta'limi islohotiga yordam; maqsad — yoshlar ish topa oladigan bo'lishi. Trening, so'rov va tavsiyalar orqali ishlaydi; diqqat — o'qitilgan va ish beruvchi so'ragan ko'nikma orasidagi farqda va ish joyida o'qitishda.
 - **Turizm:** Farg'ona vodiysidagi uch hudud.
 - **Summa, davr, ijrochilar:** ikkala loyiha uchun ham ko'rsatilmagan.
 
@@ -57,7 +58,7 @@ Topilmadi: O'zbekistondagi mahalliy hamkorlar nomi sahifada yo'q.
 
 ## UZTIRA uchun
 
-Mavzusi K01 (kasbga o'qitish va ishga joylashtirish) va K12 (yoshlar bandligi) bilan bir xil. Lekin VET4UZ islohotga yordam beradi, unda NNT uchun o'rin ko'rinmaydi. Real yo'l — pul kutish emas, tajriba almashish yoki loyihada mahalliy ijrochi bo'lish mumkinligini so'rash (taxmin).
+Mavzusi K01 (kasbga o'qitish va ishga joylashtirish) va K12 (yoshlar bandligi) bilan bir xil; K01 bilan umumiy joyi — ish beruvchi so'ragan ko'nikma va ish joyida o'qitish. Lekin VET4UZ islohotga yordam beradi, unda NNT uchun o'rin ko'rinmaydi. Real yo'l — pul kutish emas, tajriba almashish yoki loyihada mahalliy ijrochi bo'lish mumkinligini so'rash (taxmin).
 
 Ball mavzu va geografiya hisobiga yig'ilgan; pul yo'li borligini bildirmaydi.
 
@@ -69,8 +70,8 @@ Ball mavzu va geografiya hisobiga yig'ilgan; pul yo'li borligini bildirmaydi.
 | Grant hajmi (10) | 5 | E'lon qilinmagan |
 | Muddat qulayligi (10) | 3 | Qabul va muddat yo'q |
 | Yutish ehtimoli (10) | 1 | Tanlov ham, NNT hamkor namunasi ham ko'rinmadi |
-| Ariza mehnati (5) | 3 | Rasmiy shakl yo'q; qisqa hamkorlik taklifi yetishi mumkin (taxmin) |
-| **Jami** | **57** | |
+| Ariza mehnati (5) | 2 | Hujjatlar noma'lum, ehtiyot bahosi |
+| **Jami** | **56** | |
 
 ## Xavf va cheklovlar
 

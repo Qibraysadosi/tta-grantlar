@@ -57,7 +57,7 @@ NNT — nodavlat notijorat tashkilot.
 
 **12. Yevropa Ittifoqi, fuqarolik jamiyati tanlovi.** Hozir ochiq eng katta tanlov. Yetakchi emas, sherik bo'lish tavsiya etiladi: bitta grant hajmi tajribamizdan ancha katta. 8-yanvargacha yetakchi topilmasa, keyingi yilga tayyorlanamiz. [Tanlov yozuvi](../imkoniyatlar/2027-01-29-yevropa-ittifoqi-fuqarolik-jamiyati.md)
 
-**13. Latviya taraqqiyot hamkorligi tanlovi.** Arizani Latviya tashkiloti beradi, lekin loyiha davlatidan sherik bo'lishi shart, O'zbekiston ro'yxatda bor. Birinchi qadam — yanvarda uch Latviya tashkilotiga taklif xati, matni tayyor. 5-fevralgacha yozma rozilik bo'lmasa, 2027-yil o'tkazib yuboriladi. [Yozuv](../fondlar/latviya-taraqqiyot-hamkorligi-grantlari.md)
+**13. Latviya taraqqiyot hamkorligi tanlovi.** Arizani Latviya tashkiloti beradi, lekin loyiha davlatidan sherik bo'lishi shart, O'zbekiston ro'yxatda bor. Birinchi qadam — yanvarda Baltic Education and Development Centre uyushmasiga taklif xati: u O'zbekistonda kasb ta'limi loyihasini allaqachon olib boryapti. 5-fevralgacha yozma rozilik bo'lmasa, 2027-yil o'tkazib yuboriladi. [Yozuv](../fondlar/latviya-taraqqiyot-hamkorligi-grantlari.md)
 
 **14. Awesome Foundation, nogironlik bo'limi.** Istalgan davlatdan ariza olinadi, shakli qisqa. Lekin raqobat kuchli: 2026-yil mayigacha taxminan 120 arizadan bittasi pul olgan. Matn tayyor, asosiy rejamiz — fevral. To'siq: nogironligi bor odamlar boshqaradigan loyiha ustun turadi, bunday hamkor hali yo'q. Foydasi pulda emas: katta loyihalarga kerak hamkorni kichik ishda sinab ko'ramiz. [Yozuv](../fondlar/awesome-foundation.md)
 

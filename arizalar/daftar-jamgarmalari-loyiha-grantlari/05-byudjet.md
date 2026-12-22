@@ -7,7 +7,7 @@
 - **Nimaga mumkin:** ish o'rni ochish, ishlab chiqarishni kengaytirish, xomashyo, ishga olingan ayollarni o'qitish ([nizom](https://lex.uz/docs/-5932671)). O'z hissa talabi ko'rinmadi.
 
 | Kod | Nima | Birlik | Miqdor | Narxi, so'm | Jami, so'm | Asos | Belgi |
-|---|---|---|---|---|---|---|---|
+|----|----------------------|---------|-------|----------|----------|-------|----------|
 | A1 | Sartarosh ish joyi to'plami | to'plam | 2 | 5 000 000 | 10 000 000 | N40 | TAXMINIY |
 | A2 | Vizaj va qosh asboblari | to'plam | 1 | 1 200 000 | 1 200 000 | N13 | TAXMINIY |
 | A3 | Vizaj kreslosi va yoritgichli oyna | to'plam | 1 | 1 800 000 | 1 800 000 | taxmin | TAXMINIY |
@@ -33,7 +33,7 @@
 | E. Mijoz topish | 350 000 | 1,3 |
 | **Jami** | **26 268 000** | **100** |
 
-Bitta ish joyiga 8 756 000 so'm to'g'ri keladi (÷ 3). Bu ayolning rejadagi besh oylik sof daromadiga teng (8 756 000 ÷ 1 762 000).
+Bitta ish joyiga 8 756 000 so'm to'g'ri keladi (÷ 3). Bu — bir ayolning rejadagi taxminan besh oylik sof daromadi (8 756 000 ÷ 1 762 000).
 
 ## Nega aynan shu kasb
 
@@ -51,8 +51,10 @@ Hamkor markazlar yo'nalishlari ichidan uch savol bilan tanlandi: pulga sig'adimi
 1. **Narx asosi.** N kodlar — [narxlar.md](../../shablonlar/narxlar.md) dagi taxminlar, «taxmin» — shu smeta uchun qo'yilgan son. Tasdig'i: [EGASI TO'LDIRADI: A1–B3 satrlariga uchta do'kon narxi; assotsiatsiya raisi va xodimlariga bog'liq do'kon olinmaydi].
 2. **A1 tarkibi, bitta to'plam:** kreslo 1 600 000, oyna va stol 1 100 000, fen 500 000, soch dazmoli 350 000, mashinka 450 000, qaychi, taroq, yopinchiq, sochiq va chiroq 1 000 000. Jami 5 000 000 so'm.
 3. **Xomashyo:** bo'yoq, shampun, bir martalik buyumlar, zararsizlantirish vositasi. Bir mijozga 8 000 so'm — o'rtacha narxning beshdan biri. 6-oydan uni ayollar tushumdan oladi.
-4. **Usta** o'quv markazida ishlamaydi, kamida ikki nomzoddan tanlanadi.
+4. **Usta** rais bilan bog'liq o'quv markazlarida ishlamaydi, kamida ikki nomzoddan tanlanadi. Boshqa fayllardagi «40 soat» — akademik soat (45 daqiqadan).
 5. **Narx oshib, chegaradan chiqsa,** shu tartibda qisqaradi: E2, D2, A3 (yoritgichli oyna o'rniga oddiysi). B guruhi qisqarmaydi.
 6. **So'ralmaydi:** ijara, ish haqi, mas'ul va buxgalter haqi, bank xarajati. Nizomdagi maqsadlar ichida assotsiatsiyaning o'z xarajati ko'rinmadi. Ya'ni A yo'l assotsiatsiyaga bepul tushmaydi: olti oylik aloqa va bank xarajatining o'zi 2 400 000 so'm (N42 × 6 oy).
 7. **Rais bilan bog'liq o'quv markazlariga** — 0 so'm. Vaucher bilan o'qish bu smetaga kirmaydi.
-8. **B yo'lda** (ayolning o'zi beradi) ro'yxat va jami shu, faqat narsalar bittalab yozilgan: 09-fayl, 2-shakl. Kunlik daromad hisobi — 03, 3-bo'lim.
+8. **Daromad hisobi** (03, 3-bo'lim) uch taxminga tayanadi. O'rtacha narx 40 000 so'm: uchta yaqin salondan so'raladi. Kuniga 3 mijoz: 5 soatlik ish vaqtining taxminan 60 foizi, bir xizmat bir soat deb olindi. Elektr, suv va tozalik — salonga oyiga 600 000 so'm.
+9. **Haq munosibmi.** Oyiga 110 soat ishga 1 762 000 so'm, ya'ni soatiga taxminan 16 000 so'm. Amaldagi eng kam ish haqi bilan solishtiriladi [TEKSHIRILSIN: miqdori, buxgalterdan].
+10. **B yo'lda** (ayolning o'zi beradi) ro'yxat va jami shu, faqat narsalar bittalab yozilgan: 09-fayl, 2-shakl.

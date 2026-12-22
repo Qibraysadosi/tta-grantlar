@@ -14,7 +14,7 @@ valyuta: null
 hamkor_moliya: "kerak; miqdorini Italiyaning qo'shma qo'mitasi (Comitato Congiunto) belgilaydi, raqam ko'rinmadi"
 muddat_turi: noaniq
 keyingi_muddat: null
-ariza_tili: [noaniq]
+ariza_tili: [it, en, fr, es, pt]
 ariza_usuli: "arizani Italiya ro'yxatidagi tashkilot topshiradi; tanlov bir yoki ikki bosqichli"
 royxatdan_otish: null
 manbalar:
@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 37
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-AICS (Agenzia Italiana per la Cooperazione allo Sviluppo) — Italiyaning taraqqiyot hamkorligi agentligi. Fuqarolik jamiyati tashkilotlarining loyihalariga u tanlov orqali pul beradi, tanlovni agentlikning chet eldagi ofisi ham e'lon qila oladi ([2026-yilgi tartib](https://www.aics.gov.it/wp-content/uploads/2026/09/Procedure-Iniziative-Promosse-e-Affidate_Del.-87-2026_mod-Del.-98-2026.pdf), oxirgi o'zgarish 2026-yil 31-iyulda). **Arizani Italiya ro'yxatidagi tashkilot beradi, mahalliy tashkilot bilan sheriklik esa shart.** Toshkentdagi ofis va O'zbekiston uchun tanlov rasmiy sahifada topilmadi.
+AICS (Agenzia Italiana per la Cooperazione allo Sviluppo) — Italiyaning taraqqiyot hamkorligi agentligi. Fuqarolik jamiyati tashkilotlarining loyihalariga u tanlov orqali pul beradi, tanlovni agentlikning chet eldagi ofisi ham e'lon qila oladi ([2026-yilgi tartib](https://www.aics.gov.it/wp-content/uploads/2026/09/Procedure-Iniziative-Promosse-e-Affidate_Del.-87-2026_mod-Del.-98-2026.pdf), oxirgi o'zgarish 2026-yil 31-iyulda). **Arizani Italiya ro'yxatidagi tashkilot beradi, mahalliy tashkilot bilan sheriklik esa shart.** Hujjatning o'qilgan qismida O'zbekiston ham, Toshkentdagi ofis ham tilga olinmagan; agentlikning chet eldagi ofislari va ochiq tanlovlari sahifasi hali ko'rilmagan.
 
 ## Kim ariza bera oladi
 
@@ -54,7 +55,7 @@ Hujjat umumiy tartibni belgilaydi, unda davlat va mavzular ko'rinmadi. Eng ko'p 
 ## Qanday ariza beriladi
 
 1. Tanlovni AICSning markaziy yoki chet eldagi ofisi chiqaradi. Chet eldagi ofis avval Italiya vakolatxonasi rahbaridan xavfsizlik va siyosiy sharoit bo'yicha fikr oladi.
-2. Hujjatlar bitta tilda bo'ladi: italyan, ingliz, fransuz, ispan yoki portugal.
+2. Hujjatlar bitta tilda bo'ladi: italyan, ingliz, fransuz, ispan yoki portugal. Aniq til har tanlovda belgilanadi (xulosa).
 3. To'liq ariza birdan yoki konsept-notadan keyin so'raladi.
 4. Komissiya ball qo'yadi, o'tish chegarasi e'londa yoziladi.
 
@@ -66,7 +67,7 @@ Topilmadi: hujjatda loyihalar ro'yxati yo'q.
 
 ## UZTIRA uchun
 
-Konsepsiya tanlashga hali asos yo'q: tartibda mavzular yo'q, ular aniq tanlov chiqqanda ma'lum bo'ladi. Foydali tomoni bor: mahalliy sherik majburiy, Italiya tashkiloti O'zbekistonda ishlay olishini aynan u orqali ko'rsatishi mumkin. Ustav, guvohnoma va hisobotlar tayyor tursa, UZTIRA shunday sherik bo'la oladi.
+Konsepsiya tanlashga hali asos yo'q: tartibda mavzular yo'q, ular aniq tanlov chiqqanda ma'lum bo'ladi. Foydali tomoni bor: mahalliy sherik majburiy, Italiya tashkiloti O'zbekistonda ishlay olishini aynan u orqali ko'rsatishi mumkin. Ustav, guvohnoma va hisobotlar tayyor tursa, UZTIRA shunday sherik bo'lishi mumkin: sherikka aniq talablar o'qilgan qismda ko'rinmadi.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
@@ -85,4 +86,4 @@ Konsepsiya tanlashga hali asos yo'q: tartibda mavzular yo'q, ular aniq tanlov ch
 - **Sheriksiz yo'l yo'q.** [EGASI TO'LDIRADI: Italiya tashkilotlari bilan aloqa bormi]
 - **Xorijiy mablag' tartibi.** Bitta manbadan yiliga 44 mln so'mdan ko'p olish adliya organi bilan oldindan kelishiladi ([tartib](../huquqiy/xorijiy-mablag-tartibi.md)).
 
-Aniqlash kerak: AICSning O'zbekiston uchun mas'ul ofisi va uning tanlovlari; ustuvor mavzular; summa va o'z hissasi; O'zbekistonda ishlayotgan Italiya tashkilotlari; tartibning 13.5-banddan keyingi, o'qilmagan qismi.
+Aniqlash kerak: AICSning Toshkentda ofisi bormi yoki O'zbekiston uchun boshqa ofis mas'ulmi, uning tanlovlari; sherikka talablar; ustuvor mavzular; summa va o'z hissasi; O'zbekistonda ishlayotgan Italiya tashkilotlari; tartibning 13.5-banddan keyingi, o'qilmagan qismi.

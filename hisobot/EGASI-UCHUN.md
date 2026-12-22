@@ -36,7 +36,7 @@
 ## Kalendarga yozib qo'ying
 
 15. **Oldingi sanalar:**
-    - 11-yanvar — uch Latviya tashkilotiga [taklif xati](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/10-kuzatuv-xati.md);
+    - 11-yanvar — Latviyadagi Baltic Education and Development Centre uyushmasiga [taklif xati](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/10-kuzatuv-xati.md);
     - yanvardan har hafta — [Kanada jamg'armasi](../fondlar/kanada-cfli.md) sahifasi (o'tgan safar 30-aprelda yopilgan);
     - mart–aprel — guvohnoma va ustavning inglizcha tarjimasi, [SAM.gov ro'yxati](../tashkilot/royxatdan-otish/05-sam-gov.md) (4–8 hafta), Yaponiya elchixonasi bilan maslahat;
     - 30-aprelgacha — [«Yoshlar daftari» granti](../imkoniyatlar/2027-04-30-yoshlar-daftari-loyiha-granti.md);

@@ -12,7 +12,7 @@
 
 ## 1. Muammo
 
-Davlat ishsizga kurs uchun vaucher beradi: bepul o'qish bir marta, uni 3 oyda faollashtirish kerak ([527-son qaror, 2025](https://lex.uz/docs/-7694451)). Imtihondan o'tmagan tinglovchi uchun to'langan birinchi 50 foiz markazda qoladi. Bitiruvchini ishga joylash esa markaz majburiyati sifatida qarorda ko'rinmadi. Bo'shliq kursda emas: undan oldin va keyin.
+Davlat ishsizga kurs uchun vaucher beradi: bepul o'qish bir marta, uni 3 oyda faollashtirish kerak ([527-son qaror, 2025](https://lex.uz/docs/-7694451)). Imtihondan o'tmagan tinglovchi uchun to'langan birinchi 50 foiz markazda qoladi, dars qoldirib chetlatilgan odam uchun esa uni markaz qaytaradi: ikkala holda ham odam kasbsiz qoladi. Bitiruvchini ishga joylash esa markaz majburiyati sifatida qarorda ko'rinmadi. Bo'shliq kursda emas: undan oldin va keyin.
 
 ## 2. Kim bilan ishlanadi
 
@@ -21,7 +21,7 @@ Vaucher olishga haqli 80 ishsiz: avval Ijtimoiy reyestrdagi oilalar a'zolari. Ka
 ## 3. Nima qilinadi
 
 1. Hujjat va vaucher arizasiga yordam beriladi.
-2. Odam kamida uch markazni solishtirib, birini **o'zi** tanlaydi.
+2. Odam kamida uch markazni solishtirib, birini **o'zi** tanlaydi; ulardan kamida ikkitasi assotsiatsiya raisi bilan bog'liq emas.
 3. Kurs davrida har hafta bog'laniladi; muhtojga yo'lkira va bola qarovi uchun yordam.
 4. 12 ish beruvchi 40 ish o'rnini yozma ochadi, bitiruvchi suhbatga olib boriladi.
 5. Ishdagi dastlabki uch oy kuzatiladi.
@@ -29,7 +29,7 @@ Vaucher olishga haqli 80 ishsiz: avval Ijtimoiy reyestrdagi oilalar a'zolari. Ka
 
 ## 4. Nima o'zgaradi
 
-12 oyda 60 kishi kursni tugatadi, 24 nafari hujjatli ishga joylashadi. Uch oyi to'lgan 21 kishidan 16 nafari ishda qoladi. Bitta ishga joylashgan odamga — 10,2 mln so'm. Natija faqat vaucher bilan o'qiganlar bilan solishtiriladi.
+12 oyda 60 kishi kursni tugatadi, 24 nafari hujjatli ishga joylashadi. Uch oyi to'lgan 21 kishidan 16 nafari ishda qoladi. Bitta ishga joylashgan odamga — 10,2 mln so'm, uch oydan keyin ham ishlayotganga 15,4 mln so'm (vaucher puli kirmagan). Natija faqat vaucher bilan o'qiganlarniki bilan solishtiriladi: farq 10 foiz punktdan kam bo'lsa, kengaytirish taklif qilinmaydi.
 
 ## 5. Takror to'lov yo'q
 

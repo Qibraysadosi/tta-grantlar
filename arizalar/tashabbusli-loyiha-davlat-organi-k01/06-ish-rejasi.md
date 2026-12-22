@@ -9,7 +9,7 @@
 | Qadam | Kim | Qancha vaqt |
 |---|---|---|
 | Vazirlikdan mablag', kengash kuni va vaucher sonlari so'raladi | assotsiatsiya rahbari | javob muddati noma'lum |
-| Narx takliflari, nomzodlar, qaytarish manbasi, boshqaruv organi qarori | assotsiatsiya | javob kutilayotganda, taxminan 3 hafta (taxmin) |
+| Narx takliflari, nomzodlar, kamida uch ish beruvchining dastlabki xati, qaytarish manbasi, boshqaruv organi qarori | assotsiatsiya | javob kutilayotganda, taxminan 3 hafta (taxmin) |
 | Taklif vazirlikka topshiriladi | assotsiatsiya rahbari | faqat vazirlik mablag' borligini tasdiqlagach |
 | Jamoatchilik kengashi baholaydi | vazirlik | 10 ish kuni (nizom, 30⁴-band) |
 | Shartnoma tuziladi | vazirlik va assotsiatsiya | 10 ish kuni (31-band) |
@@ -35,7 +35,7 @@ Bu davr xarajati loyihaga yozilmaydi.
 
 | Bosqich | Oy | Isboti |
 |---|---|---|
-| Ikki bo'limda qabul boshlanadi, birinchi 30 suhbat o'tadi | 1 | suhbat varaqlari |
+| Kasblar ro'yxati (ko'pi oltita) e'lon qilinadi, ikki bo'limda qabul boshlanadi, birinchi 30 suhbat o'tadi | 1 | sahifa havolasi, suhbat varaqlari |
 | Birinchi 25 kishi kursni boshlaydi | 2 | markaz tanlash varaqlari, vaucher belgisi |
 | **To'xtash nuqtasi:** 15-sanada kursni boshlaganlar 25 kishidan kam bo'lsa, reja qayta ko'riladi | 3 | chorak hisoboti |
 | Boshlaganlar soni 80 ga yetadi, 40 ish o'rni yozma ochiladi | 4 | tanlash varaqlari, kelishuvlar |
@@ -67,4 +67,4 @@ Tadbirlar bo'lim xonasida yoki ish beruvchida o'tadi, faqat ish beruvchilar uchr
 | Chorshanba, payshanba | ikkinchi bo'limda qabul | markazlardan davomat, bo'limlar bilan ish |
 | Juma | qo'ng'iroqlar, suhbatga birga borish, yozuvlar | sonlarni tekshirish, to'lov hujjatlari |
 
-Tartib taklif, bo'limlar jadvaliga moslanadi. Koordinator 0,75 stavkada, kuniga 6 soat ishlaydi.
+Tartib taklif, bo'limlar jadvaliga moslanadi. Koordinator 0,75 stavkada, kuniga 6 soat ishlaydi. Maslahatchi birinchi to'rt oyda ta'til olmaydi, hujjat yordamini 10 kishilik guruhda boshlaydi: bu — eng band davr (1-ilova).

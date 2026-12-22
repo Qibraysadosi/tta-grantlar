@@ -14,7 +14,7 @@ Qo'llangan qoidalar: nizom chegarasi — 1 000 bazaviy hisoblash miqdori (BHM), 
 | A2 | Maslahatchi, to'liq stavka | oy | 12 | 6 500 000 | 78 000 000 | N09; 1 kishi × 12 oy; 3–7-ishlar | TAXMINIY |
 | A3 | Buxgalter, 0,25 stavka | oy | 12 | 2 000 000 | 24 000 000 | N03: yarim stavka 4 000 000 so'm ÷ 2; 5- va 8-ishlar | TAXMINIY |
 | B1 | Yo'lkira: muhtoj qatnashchiga, kelgan kuni uchun | kishi/kun | 1 440 | 15 000 | 21 600 000 | N15; 24 kishi × 60 dars kuni; 5-ish; shartli satr (1-izoh) | TAXMINIY |
-| B2 | Bola qarovi uchun yordam, kelgan kuni uchun | kishi/kun | 480 | 20 000 | 9 600 000 | N17 dan hisob: 4 500 000 ÷ 10 bola ÷ 21 kun ≈ 21 400, yaxlitlangan; 8 kishi × 60 kun; 5-ish; shartli satr (1-izoh) | TAXMINIY |
+| B2 | Bola qarovi uchun yordam, kelgan kuni uchun | kishi/kun | 480 | 20 000 | 9 600 000 | N50; 8 kishi × 60 kun; 5-ish; shartli satr (1-izoh) | TAXMINIY |
 | B3 | Imo-ishora tili tarjimoni | soat | 40 | 150 000 | 6 000 000 | N08; suhbat 24 soat, ish beruvchi bilan uchrashuv 16 soat; 3-, 4- va 6-ishlar | TAXMINIY |
 | B4 | Yordamchi vosita: quloqchin, klaviatura, dastur | kishi | 6 | 500 000 | 3 000 000 | N29; 5-ish | TAXMINIY |
 | B5 | Sinov kunlarida baxtsiz hodisadan sug'urta | kishi | 45 | 100 000 | 4 500 000 | N35; 60 bitiruvchidan 45 nafari; 6-ish | TAXMINIY |
@@ -59,16 +59,16 @@ Qoldiq hech bir chorakda manfiy emas. Xodim haqi va ma'muriy qismi oyiga 14,7 ml
 | Vazifa | Hisob | Soat |
 |---|---|---|
 | Birinchi suhbat | 110 kishi × 1 soat | 110 |
-| Hujjat va vaucher arizasi | 95 kishi × 3 soat | 285 |
+| Hujjat va vaucher arizasi | 10 guruh × 3 soat + 95 kishi × 1 soat | 125 |
 | Kasb va markaz tanlash suhbati | 90 kishi × 1,5 soat | 135 |
 | Kurs davrida bog'lanish | 80 kishi × 12 hafta × 15 daqiqa | 240 |
 | Rezyume va suhbat mashqi | 60 kishi × 5 soat | 300 |
 | Ish beruvchiga birga borish, rasmiylashtirish | 60 kishi × 4 soat | 240 |
 | Ishdagi dastlabki uch oy | 24 kishi × 3 marta × 1 soat | 72 |
 | Yo'l varaqlari va yozuvlar | 12 oy × 20 soat | 240 |
-| **Jami** | | **1 622** |
+| **Jami** | | **1 462** |
 
-Bir yilda ta'til va bayramlarsiz taxminan 1 750 ish soati bor (taxmin), demak band vaqt — 93 foiz. Bir qatnashchiga o'rtacha 20 soat to'g'ri keladi.
+Bir yilda ta'til va bayramlarsiz taxminan 1 750 ish soati bor (taxmin), demak band vaqt — 84 foiz. Eng band davr — birinchi to'rt oy: suhbat 110, hujjat 125, tanlash 135, kursdagilar bilan aloqa 120, yozuvlar 80 — jami 570 soat, o'rtacha bor vaqtning (583 soat) 98 foizi. Shuning uchun hujjat yordami avval 10 kishilik guruhda, keyin yakka beriladi. Maslahatchi ta'tilni 5-oydan keyin oladi: unda shu to'rt oyda 640 soatga yaqin vaqt bo'ladi, yuk 89 foiz. Bir qatnashchiga o'rtacha 18 soat to'g'ri keladi.
 
 **Koordinator**, soat (taxmin):
 
@@ -82,15 +82,15 @@ Bir yilda ta'til va bayramlarsiz taxminan 1 750 ish soati bor (taxmin), demak ba
 | Boshqarish, xavf, shikoyat | 12 oy × 12 soat | 144 |
 | **Jami** | | **1 296** |
 
-0,75 stavkada yiliga taxminan 1 310 ish soati bor (taxmin). Zaxira kam: tadbirlar soni oshsa, vaqt yetmaydi.
+0,75 stavkada yiliga taxminan 1 310 ish soati bor (taxmin). Zaxira kam: tadbirlar soni oshsa, vaqt yetmaydi. Koordinatorning ham eng band davri — birinchi to'rt oy, shuning uchun kamida uch ish beruvchining dastlabki xati shartnomagacha olinadi (6-ilova, 10-qator).
 
 ## Izohlar
 
 1. **Shartli satrlar: yo'lkira va bola qarovi.** Vaucher narxiga ular kirishi topshirishdan oldin vazirlikdan so'raladi [TEKSHIRILSIN]. Kirsa, B1 va B2 (31 200 000 so'm) ma'muriy ulushi bilan, jami 33 384 000 so'm chiqariladi va taklif 212 502 000 so'm bo'ladi. Bitta odam nafaqa yoki boshqa dasturdan ayni narsani olsa, unga ham to'lanmaydi.
 2. **Nima so'ralmaydi:** kurs haqi, dars materiali, imtihon, sinf va ofis ijarasi, noutbuk, video, audit, raisga haq, ish beruvchi ustoziga haq, asbob to'plami. Audit kerakligini vazirlik aytadi; kerak bo'lsa, narxi alohida kelishiladi.
 3. **Narx takliflari.** Topshirishdan oldin tarjimon, sug'urta, yordamchi vosita, e'lon va mustaqil mutaxassis bo'yicha kamida uchtadan taklif olinadi, xodim haqi shu lavozimlarning bozordagi haqi bilan solishtiriladi: [EGASI TO'LDIRADI: narx takliflari va ish haqi solishtirmasi, manbasi va sanasi; farq qilsa, jadval qayta hisoblanadi].
-4. **Ma'muriy xarajat tarkibi:** aloqa va bank 4 800 000 so'm (N42, 12 oy × 400 000), qolgan 11 286 000 so'm — qatnashchi hujjatlari nusxasi va surati, kantselyariya, xodimlarning shahar ichidagi yo'li.
+4. **Ma'muriy xarajat tarkibi (TAXMINIY):** aloqa va bank — 4 800 000 so'm (N42, 12 oy × 400 000); ikki xodimning shahar ichidagi yo'li — 6 600 000 so'm (2 kishi × 220 ish kuni × 15 000, N15 narxida); qatnashchi hujjatlari nusxasi va surati — 2 200 000 so'm (110 kishi × 20 000, taxmin); kantselyariya va chop etish — 2 486 000 so'm. Jami 16 086 000 so'm. Assotsiatsiyaning boshqa shartnomasi ham bo'lsa, bank xizmati ikkiga bo'linadi.
 5. **Soliq.** Xodim narxlari soliqlar bilan. Yo'lkira va bola qarovi pulidan daromad solig'i ushlanishi va shartnoma puli maqsadli mablag' yoki xizmat haqi ekani buxgalter va yurist bilan aniqlanadi. Jamoat fondi puliga oid soliq chegirmasi bu yerda qo'llanmasligi mumkin.
-6. **Bir odamga xarajat:** (to'g'ridan-to'g'ri + ma'muriy) ÷ kursni boshlaganlar = 245 886 000 ÷ 80 = 3 073 575 so'm; ishga joylashgan bir kishiga ÷ 24 = 10 245 250 so'm.
+6. **Bir odamga xarajat:** (to'g'ridan-to'g'ri + ma'muriy) ÷ kursni boshlaganlar = 245 886 000 ÷ 80 = 3 073 575 so'm; ishga joylashgan bir kishiga ÷ 24 = 10 245 250 so'm; uch oydan keyin ham ishlayotgan bir kishiga ÷ 16 = 15 367 875 so'm. Vaucher puli kirmagan. Loyihasiz ham ish topadiganlar ayirilgan hisob — taklif, 4.2-band.
 7. **Yakuniy to'lov 10 foiz ushlab qolinsa** (24 588 600 so'm), 4-to'lov 24 588 600 so'm bo'ladi va oxirgi chorakda shuncha pul boshqa manbadan kerak bo'ladi (taklif, 4.3- va 4.4-bandlar).
 8. **Boshqa satrga o'tkazish** faqat vazirlikning yozma roziligi bilan. Ortgan pul qaytariladi.

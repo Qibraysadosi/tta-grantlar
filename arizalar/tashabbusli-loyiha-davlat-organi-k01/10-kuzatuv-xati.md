@@ -11,10 +11,11 @@ O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) V
 
 Taklifni topshirishdan oldin quyidagilarga yozma javob berishingizni so'raymiz:
 
-1. 2027-yilda tashabbusli loyihalarga byudjetdan tashqari mablag' bormi va qaysi manbadan, masalan, Bandlikka ko'maklashish davlat jamg'armasidanmi?
+1. 2027-yilda tashabbusli loyihalarga byudjetdan tashqari mablag' bormi va qaysi manbadan, masalan, Bandlikka ko'maklashish davlat jamg'armasidanmi? 203-son qarorning 3-bandidagi buyurtmadan boshqa mavzudagi taklifga ham pul beriladimi?
 2. Vazirlik huzuridagi jamoatchilik kengashi bunday takliflarni qachon ko'radi, taklif qog'ozda yoki elektron topshiriladimi?
 3. Vaucher egasi o'quv markazini o'zi tanlaydimi? Vaucher narxiga uning yo'lkirasi va bola qarovi kiradimi?
-4. Toshkent shahrida 2026-yilda vaucher olgan, kursni tugatgan va ishga kirganlar soni qancha? Ismsiz, jamlangan son yetarli.
+4. Toshkent shahrida 2026-yilda vaucher olgan, kursni tugatgan va ishga kirganlar soni qancha? Ismsiz, jamlangan son yetarli. Qaysi kasblar eng ko'p tanlangan?
+5. Bandlik bo'limlari vaucher egasiga kursdan keyin qanday yordam beradi, bitta xodimga o'rtacha nechta ishsiz to'g'ri keladi?
 
 Assotsiatsiya raisi vaucher bilan o'qitadigan bir nechta o'quv markazi bilan bog'liq. Taklifda bu ochiq yozilgan.
 
@@ -30,7 +31,7 @@ Shohrux Yerjanov, assotsiatsiya raisi
 
 Vaucher ishsizning kurs haqini to'laydi. Taklif vaucher to'lamaydigan ishlar haqida: hujjat, kasb va markaz tanlash, kursni tashlab ketmaslik, ish beruvchiga olib borish, ishdagi dastlabki uch oy. Toshkent shahrining ikki tumanida 80 kishi kursni boshlashi, 24 nafari hujjatli ishga joylashishi rejalashtirilgan. Davlat to'lagan narsaga qayta pul so'ralmaydi, har chorakda bu alohida tekshiriladi.
 
-Ikki holatni ochiq aytamiz. Bandlik — assotsiatsiya uchun yangi yo'nalish; davlat buyurtmasi bo'yicha tajriba uning Toshkent viloyati bo'linmasiniki. Assotsiatsiya raisi bir nechta o'quv markazi bilan bog'liq: bu markazlar loyihadan pul olmaydi, qatnashchi markazni kamida uchta nomdan o'zi tanlaydi, bunday qarorlar raissiz qabul qilinadi.
+Ikki holatni ochiq aytamiz. Bandlik — assotsiatsiya uchun yangi yo'nalish; davlat buyurtmasi bo'yicha tajriba uning Toshkent viloyati bo'linmasiniki. Assotsiatsiya raisi bir nechta o'quv markazi bilan bog'liq: bu markazlar loyihadan pul olmaydi, qatnashchi markazni kamida uchta nomdan o'zi tanlaydi, ulardan kamida ikkitasi rais bilan bog'liq emas, bunday qarorlar raissiz qabul qilinadi. Assotsiatsiya Toshkent viloyati hokimligiga boshqa mavzuda ham taklif tayyorlagan, u taklifning 5.2-bandida aytilgan.
 
 Ilovalar: taklif shakli va asoslash; byudjet; ko'rsatkichlar jadvali; ish rejasi; monitoring rejasi; xavflar ro'yxati; guvohnoma, ustav va soliq qarzi yo'qligi haqida ma'lumotnoma nusxalari.
 
