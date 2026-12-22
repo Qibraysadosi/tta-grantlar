@@ -7,8 +7,11 @@ Arizachi nomi ataylab yozilmagan. Asosiy qoida: **o'qitgan odam natijani sanamay
 | O'qishni boshlaganlar: 110 | ro'yxatga olingan va kamida bitta darsda imzo qo'ygan odam; tashlab ketsa ham hisobda | ro'yxat, davomat | har dars | loyiha rahbari | jins, yosh, nogironlik, tuman |
 | Kursni tugatganlar: 88 | darslarning kamida 80 foiziga kelgan va yakuniy topshiriqdan kamida 60 ball olgan odam | davomat, topshiriq | kurs oxiri | loyiha rahbari, tekshiruvchi | shu |
 | Bali oshganlar: 70 foiz (88 kishidan 62 nafari) | yakuniy bali boshlang'ichidan kamida 20 ball yuqori odam ÷ ikkala topshiriqni bajarganlar; ularning soni ham yoziladi | kirish va yakuniy topshiriq | kurs boshi va oxiri | tekshiruvchi baholaydi | shu |
-| Uch oydan keyin ishlatadiganlar: 44 | oxirgi oyda o'rganganini haftada kamida bir marta ishlatgan bitiruvchi ÷ hamma bitiruvchilar | telefon so'rovi, o'z javobi | kursdan uch oy keyin | loyiha rahbari | shu |
+| Xavfsizlik ko'nikmasi: 62 | besh namunadan (xabar, rasm, ovoz) kamida to'rttasini to'g'ri ajratgan bitiruvchi ÷ hamma bitiruvchilar | yakuniy topshiriq, 5-mezon | kurs oxiri | tekshiruvchi baholaydi | shu |
+| Amaliy hujjat: 64 yosh | o'zi tekshirgan rezyume yoki ish xatini topshirgan yosh | yakuniy topshiriq | kurs oxiri | tekshiruvchi | jins, nogironlik, tuman |
+| Uch oydan keyin ishlatadiganlar: 44 | oxirgi oyda o'rganganini haftada kamida bir marta ishlatgan bitiruvchi ÷ hamma bitiruvchilar | telefon so'rovi, o'z javobi | kursdan uch oy keyin | tekshiruvchi; loyiha rahbari aloqa ro'yxatini beradi | shu |
 | O'qitilgan hamkasblar: 60 | 6 soatlik darsning hammasida imzo qo'ygan o'qituvchi | davomat, tanlab qo'ng'iroq | 5–6-oy | o'qituvchi yig'adi, trener bittasida qatnashadi | jins, tuman |
+| Hamkasblar bilimi: 42 | dars oxirida 5 savoldan kamida 4 tasiga to'g'ri javob bergan hamkasb ÷ 60 | savol varag'i | 5–6-oy | trener tekshiradi, tekshiruvchi tanlab ko'radi | jins, tuman |
 | SI qoidasini qabul qilgan NNTlar: 6 | rahbari tasdiqlagan bir betlik qoidasi bor tashkilot | qoida nusxasi | 5–7-oy | loyiha rahbari | tuman |
 | Ochiq material: 3 to'plam, 16 video | litsenziya belgisi bilan internetda ochiq turgan material | havola, sana | 6-oy | loyiha rahbari | til, taglavha bor-yo'qligi |
 | Tarqatilgan yo'riqnoma: 2 000 | qabul qiluvchi imzolagan nusxalar | topshirish dalolatnomasi | 6-oy | loyiha rahbari | maktab, tuman, NNT |
@@ -18,16 +21,18 @@ Kuzatuv uchun (maqsad qo'yilmaydi): uyida kompyuter va internet bor qatnashchila
 ## Ma'lumot sifati
 
 - Tekshiruvchi — tashqi tashkilot (B10, 10 kun). Uni boshqaruv organi rahbar ishtirokisiz tasdiqlaydi, haqi natijaga bog'liq emas.
+- Kirish ishi qabul uchun trener kaliti bo'yicha ko'riladi. Natija uchun tekshiruvchi 198 ishni (kirish 110, yakuniy 88) kurs tugagach aralash baholaydi, har biriga 10 daqiqa.
 - U darslarga ogohlantirmay boradi, davomatni xonadagilar bilan solishtiradi, har hisobotdan oldin yozuvlarning 10 foizini, lekin kamida 5 tasini tekshiradi. Bitta xato chiqsa — yana shuncha, ko'proq bo'lsa — hammasi.
 - Bir odam bir marta sanaladi. Boshqa manba to'lagan o'qish qo'shilmaydi.
 - Xato topilsa, son tuzatiladi va sababi yoziladi.
 
 ## Kursdan keyingi so'rov
 
-- 3-oyda tugatgan guruhlar 6-oy oxirida, 4-oyda tugatganlar 7-oy oxirida so'raladi. Uch xil kunda qo'ng'iroq qilinadi.
+- 3-oyda tugatgan guruhlar 6-oy oxirida, 4-oyda tugatganlar 7-oy oxirida so'raladi. Qo'ng'iroqni tashqi tekshiruvchi uch xil kunda qiladi.
 - So'raladi: oxirgi oyda qanchalik tez-tez ishlatdi, nimaga, javobni qanday tekshirdi, kursda nimani o'zgartirish kerak.
 - Kutilgan javob: kamida 70 foiz, ya'ni 88 kishidan 62 nafari. Kam bo'lsa, hisobotda «ma'lumot to'liq emas» deb yoziladi.
 - Javob bermagan odam «ishlatmaydi» deb hisoblanadi va umumiy sondan chiqarilmaydi.
+- Tasodifan tanlangan 10 bitiruvchidan oxirgi oyda SI yordamida qilgan bitta ishini ko'rsatish so'raladi (ixtiyoriy, shaxsiy ma'lumotsiz).
 
 ## Natijadan foydalanish
 

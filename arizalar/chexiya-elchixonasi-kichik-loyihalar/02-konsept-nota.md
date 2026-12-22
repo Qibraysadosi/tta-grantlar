@@ -10,7 +10,7 @@
 | Funder and call | Embassy of the Czech Republic in Tashkent, Small Local Projects (MLP) |
 | Themes | status of women; access to education |
 | Location and duration | [EGASI TO'LDIRADI: city and district], Uzbekistan; 8 months, March to October |
-| Amount requested | CZK 425,264 (about EUR 17,011) — ESTIMATE (TAXMINIY) |
+| Amount requested | CZK 426,406 (about EUR 17,056) — ESTIMATE (TAXMINIY) |
 
 ## 1. The problem
 
@@ -22,30 +22,30 @@ National figures point the same way.
 - About 75% of working-age women who were not working gave housework and care as the reason (same source and survey).
 - In 2025, 41.2% of women were in the labour force, against 57.5% of the whole population ([ETF, 2026][ETF]; International Labour Organization model, age range not stated).
 
-Since 2025 the state has paid for the training of unemployed people through vouchers ([ETF, 2026][ETF]). To our knowledge a voucher covers teaching, but not childcare, travel or tools [TEKSHIRILSIN: voucher rules]. This project pays for what the voucher leaves out.
+Since 2025 the state has paid for the training of unemployed people through vouchers ([ETF, 2026][ETF]). As far as we know a voucher covers the course, but not childcare, travel or tools [TEKSHIRILSIN: voucher rules]. This project would pay for what the voucher leaves out.
 
 ## 2. Who we will work with
 
-Twenty-four women aged 18 or over with a low household income and no regular work, in two groups of 12. The rules are published, and if more women qualify than there are places, names are drawn in public. We do not ask about pregnancy or marital status, and nobody needs a husband's or parent's permission. Two places in each group are held for women who have a disability or care for a child with one.
+Twenty-four women aged 18 or over with a low household income and no regular work, in two groups of 12. The rules will be published. If more women qualify than there are places, places are drawn by number, and no names are read out. We will not ask about pregnancy or marital status, and nobody will need a husband's or parent's permission. Two places in each group are held for women who have a disability or care for a child with one.
 
 ## 3. What we will do
 
-The course takes place at a training centre, the host, which provides two rooms and the teachers.
+The course will take place at a training centre, the host, which is to provide two rooms and the teachers.
 
-1. **Prepare at no cost (March to mid-May).** We obtain the justice authority's agreement to receive foreign funding, collect bids for the equipment and announce the course.
+1. **Prepare at no cost (March to mid-May).** We will obtain the justice authority's agreement to receive foreign funding, collect bids for the equipment and announce the course.
 2. **Equip two rooms (mid-May to mid-June).** One is a children's room with 12 places. The other is a training room for two trades: hairdressing, and smartphone photography and video.
-3. **Teach, with childcare next door (mid-June to late August).** Each group has 120 academic hours over ten weeks, three mornings a week, on alternate days. Two carers look after the children on every class day, and the women receive a travel allowance.
-4. **Help graduates start (late August to mid-September).** A module of 24 academic hours covers prices, a simple ledger, registration as self-employed and finding clients. Each trade then holds a day with real clients.
-5. **Hand over tools.** Each woman trains with her own kit and keeps it if she finishes. A graduate with a one-page start-up plan receives further tools worth up to CZK 3,869. We buy the tools; no cash is paid.
-6. **Follow up.** Four support meetings and a survey take place by 9 October. Calls three and six months after the course are made at our own cost.
+3. **Teach, with childcare next door (mid-June to late August).** Each group will have 120 academic hours over ten weeks, three mornings a week, on alternate days. Two checked and trained carers will look after the children on every class day, and the women will receive a travel allowance.
+4. **Help graduates start (late August to mid-September).** A module of 24 academic hours will cover prices, a simple ledger, registration as self-employed and finding clients. Each trade will then hold a day with real clients.
+5. **Hand over tools.** Each woman will train with her own kit and keep it if she finishes. A graduate with a one-page start-up plan will receive further tools worth up to CZK 3,869. We will buy the tools; no cash is paid.
+6. **Follow up.** Four support meetings and a survey will take place by 9 October. Calls three and six months after the course will be made at our own cost.
 
-State vouchers or the host pay for the teaching. It is not charged to the grant.
+State vouchers or the host are to pay for the teaching. It is not charged to the grant.
 
 ## 4. What will change
 
 | Result | Target | How we will know |
 |---|---|---|
-| Women finish a trade course | 18 of 24 | at least 80% attendance and 60 of 100 points in a test marked with an outside practitioner |
+| Women finish a trade course | 18 of 24 | at least 80% attendance and 71 of 100 points, the pass mark of the state voucher scheme, in a test marked with an outside practitioner |
 | Graduates get their first paid work | 9 of 18 by 9 October | at least three paid orders or a paid job, evidence seen |
 | Graduates are working | 6 of 18, six months after the course | at least 20 hours a week, evidence seen; reported after the grant |
 | The rooms stay in use | at least one intake a year for three years | use agreement, yearly equipment check |
@@ -56,7 +56,7 @@ These are planning targets, not past results.
 
 UZTIRA is a non-governmental, non-profit association, registered in 2021 and re-registered in 2022. In August 2026 its Tashkent region branch won a state social order of UZS 340 million for a coworking centre in Nurafshon, the only one of eight applications supported ([official record][NGO]). That is experience of a publicly funded project, not of training or childcare. Work with women so far: [EGASI TO'LDIRADI: projects with women or childcare; if none, say that this is the first].
 
-**Related party.** Our chair, Shohrux Yerjanov, runs or is linked to training centres that already teach both trades free of charge, and one of them may host the project. The governing body will therefore choose the host by open call and without the chair. The host receives no grant money, UZTIRA remains the owner of the equipment, and an independent reviewer checks it.
+**Related party.** Our chair, Shohrux Yerjanov, runs or is linked to training centres that already teach both trades free of charge, and one of them may bid to host the project. Members of the governing body who have no link to any training centre will choose the host by open call, on published conditions and points. The host will receive no grant money, UZTIRA will own the equipment, and an independent reviewer will check it. Before we sign the application, we will compare our list with the equipment the host already has and ask only for what is missing.
 
 ## 6. Budget at a glance
 
@@ -64,21 +64,21 @@ ESTIMATE (TAXMINIY); the full table is in [file 05](05-byudjet.md).
 
 | Cost group | Total, CZK | Share |
 |---|---|---|
-| A. Children's room: equipment and supplies | 48,067 | 11.3% |
-| B. Training equipment for two trades | 124,586 | 29.3% |
-| C. Tools for the women and learning materials | 136,962 | 32.2% |
+| A. Children's room: equipment and supplies | 34,819 | 8.2% |
+| B. Training equipment for two trades | 124,586 | 29.2% |
+| C. Tools for the women and learning materials | 150,888 | 35.4% |
 | D. Access and outreach | 19,343 | 4.5% |
-| E. Payments to people, travel and insurance (limited to 25%) | 96,306 | 22.6% |
+| E. Payments to and for people: fees, travel, insurance (limited to 25%) | 96,770 | 22.7% |
 | F. Administrative costs (not eligible) | 0 | 0% |
-| **Total** | **425,264** | **100%** |
+| **Total** | **426,406** | **100%** |
 
 ## 7. After the grant
 
-About 69% of the money buys things that will still be in use after 31 October: shared equipment (CZK 183,970) and the graduates' own tools (CZK 111,420).
+About 73% of the money will buy things still in use after 31 October: shared equipment and kits (CZK 197,896) and the graduates' own tools (CZK 111,420).
 
-The shared equipment stays on UZTIRA's books and is lent to the host for at least three years. In return the host pays for upkeep and runs at least one free intake a year for women on low incomes, with the children's room open. If it stops, the equipment moves to another centre.
+The shared equipment will stay on UZTIRA's books and be lent to the host for at least three years. In return the host will pay for upkeep and run at least one free intake a year for women on low incomes, with the children's room open under the same child-safety rules. If it stops, the equipment will move to the runner-up from the open call.
 
-The weak point is childcare, which costs about CZK 73,011 for one intake. We will therefore accept only a host that commits in writing to a smaller service after the grant: one carer at its own cost (about CZK 26,115 for an intake), a member of its staff as the second adult, up to 10 children. No centre has signed this yet.
+The weak point is childcare, which costs about CZK 59,763 for one intake. We will therefore accept only a host that commits in writing to a smaller service after the grant: one carer and the children's insurance at its own cost (about CZK 29,975 for an intake), a checked member of its staff as the second adult, up to 10 children. No centre has signed this yet. Women in later intakes will train with shared kits but will not keep them unless another funder pays.
 
 ## Sources
 

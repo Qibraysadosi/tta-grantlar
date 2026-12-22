@@ -1,20 +1,20 @@
 kod,guruh,satr,birlik,miqdor,birlik_narxi,jami,valyuta,asos,belgi,nisbat_guruhi,manba
-A1,A,"Loyiha rahbari, 0,3 stavka",stavka-oy,2.4,7000000,16800000,UZS,"8 oy × 0,3 stavka; N02",TAXMINIY,30,grant
 A2,A,Trenerlar: darslar va maslahat,akademik soat,150,100000,15000000,UZS,"yoshlar 4 × 24, o'qituvchilar 30, NNT 18, maslahat 6; N06",TAXMINIY,30,grant
-A3,A,Dastur mualliflari: trener va metodist,soat,130,100000,13000000,UZS,"52 noyob dars soati × 2,5 soat; N06",TAXMINIY,30,grant
+A3,A,Dastur mualliflari: trener va metodist,soat,130,100000,13000000,UZS,"52 noyob dars soati × 2,5 soat: dastur, topshiriq va kalit, qabul ishlarini tekshirish; N06",TAXMINIY,30,grant
 A4,A,Trener: video darsni o'qib berish,soat,16,100000,1600000,UZS,16 video × 1 soat; N06,TAXMINIY,30,grant
 A5,A,Hamkasblar darsi: o'qituvchi haqi,akademik soat,36,60000,2160000,UZS,6 o'qituvchi × 6 soat; N05,TAXMINIY,30,grant
 A6,A,Hamkasblar darsi: trener qatnashishi,akademik soat,12,100000,1200000,UZS,6 o'qituvchi × 2 soat; N06,TAXMINIY,30,grant
 B1,B,Kompyuterli o'quv xonasi ijarasi: to'rt tuman,xona-oy,4,6000000,24000000,UZS,"4 tuman × 1 oy, 20 o'rin, internet bilan; N10",TAXMINIY,70,grant
 B2,B,Kompyuterli o'quv xonasi ijarasi: viloyat markazi,xona-oy,2,6000000,12000000,UZS,"o'qituvchi va NNT guruhlari, 1 xona × 2 oy; N10",TAXMINIY,70,grant
-B3,B,"Qatnashchi to'plami: ish daftari, internetsiz fayl, topshiriq varaqlari",kishi,110,250000,27500000,UZS,80 + 15 + 15 kishi; N14,TAXMINIY,70,grant
-B4,B,Hamkasblar uchun bosma to'plam,kishi,60,100000,6000000,UZS,6 × 10 kishi; taxmin (N14 ning 40 foizi: dars 6 soat),TAXMINIY,70,grant
+B3,B,"Qatnashchi to'plami: ish daftari, topshiriq varaqlari, internetsiz fayl uchun fleshka, papka",kishi,110,250000,27500000,UZS,"80 + 15 + 15 kishi; har buyumga ikkita narx taklifi olinadi, hozir N14 — taxmin",TAXMINIY,70,grant
+B4,B,Hamkasblar to'plami: qisqa ish daftari va dars varaqlari,kishi,60,100000,6000000,UZS,"6 × 10 kishi; ikkita narx taklifi olinadi, hozir taxmin",TAXMINIY,70,grant
 B5,B,Video dars: syomka va montaj,video,16,1500000,24000000,UZS,har biri 10 daqiqagacha; N18,TAXMINIY,70,grant
 B6,B,"Cho'ntak yo'riqnoma, 16 bet",nusxa,2000,8000,16000000,UZS,"maktablarga 900, tumanlarga 800, NNTlarga 300; taxmin",TAXMINIY,70,grant
 B7,B,E'lon va targ'ibot,oy,3,3000000,9000000,UZS,"2-, 3- va 6-oy; N21",TAXMINIY,70,grant
-B8,B,"Imo-ishora tarjimoni xizmati, tashqi tashkilotdan",soat,24,150000,3600000,UZS,"bitta guruhning 24 soati, so'rov bo'lsa; N08",TAXMINIY,70,grant
+B8,B,"Imo-ishora tarjimoni xizmati, tashqi tashkilotdan",soat,24,150000,3600000,UZS,"bitta guruhning 24 soati, so'rov bo'lsa; N08",TAXMINIY,30,grant
 B9,B,"Moslashtirish: katta shrift, videoga taglavha va imo-ishora oynasi",to'plam,1,3000000,3000000,UZS,bir marta; taxmin,TAXMINIY,70,grant
-B10,B,"Mustaqil tekshiruv xizmati, tashqi tashkilotdan",kun,10,900000,9000000,UZS,"topshiriqni baholash 3, darsga borish 3, yozuvlarni tekshirish 2, so'rov va xulosa 2 kun; N04",TAXMINIY,70,grant
+B10,B,"Mustaqil tekshiruv xizmati, tashqi tashkilotdan",kun,10,900000,9000000,UZS,"198 ishni baholash 4 (har biriga 10 daqiqa), darsga borish 2, yozuvlarni tekshirish 2, so'rov va xulosa 2 kun; N04",TAXMINIY,30,grant
+A1,A,"Loyiha rahbari, 0,3 stavka",stavka-oy,2.4,7000000,16800000,UZS,"8 oy × 0,3 stavka; N02",TAXMINIY,30,o'z hissa
 O1,O,"Hisobchi, 0,1 stavka",stavka-oy,0.8,8000000,6400000,UZS,"8 oy × 0,1 stavka; N03 (yarim stavka 4 mln)",TAXMINIY,30,o'z hissa
 O2,O,Bank xizmati,oy,8,75000,600000,UZS,8 oy; taxmin,TAXMINIY,30,o'z hissa
 O3,O,Aloqa: qatnashchilarga qo'ng'iroq,oy,8,50000,400000,UZS,8 oy; taxmin,TAXMINIY,30,o'z hissa

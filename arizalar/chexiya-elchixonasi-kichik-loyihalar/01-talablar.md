@@ -31,15 +31,17 @@ Kuzgi qabul keyingi yilning loyihasini moliyalaydi. 2027-yilgi loyihalar uchun q
 | 6 | Bir tashkilotning faqat bitta loyihasi pul oladi | [e'lon][E] | bajarilgan | bitta loyiha tayyorlandi |
 | 7 | Mavzu ro'yxatdagi misollarga yaqin | [e'lon][E] | bajarilgan | ayollarning ahvoli, ta'limga kirish |
 | 8 | Loyiha 31-oktabrgacha tugaydi | [e'lon][E] | bajarilgan | mart–oktabr, oxirgi to'lov 10-oktabrda (06-fayl) |
-| 9 | Natija loyihadan keyin ham saqlanadi | [e'lon][E] | hamkordan kerak | markaz uch yillik majburiyatni va grantdan keyin kamida bitta qarovchi haqini yozma tasdiqlashi kerak (03-fayl, 11-bo'lim) |
+| 9 | Natija loyihadan keyin ham saqlanadi | [e'lon][E] | hamkordan kerak | markaz uch yillik majburiyatni, grantdan keyin bitta qarovchi va bolalar sug'urtasi haqini yozma tasdiqlashi kerak (03-fayl, 11-bo'lim) |
 | 10 | Tajriba yili, audit, chex sherik | talab yozilmagan | — | yangi e'londa qayta qaraladi |
 
 **O'zbekiston tartibi** (elchixona talabi emas, lekin pul kelishidan oldin bajariladi):
 
 | № | Talab | Manba | Holat | Izoh |
 |---|---|---|---|---|
-| 11 | Bitta chet el manbasidan yiliga 44 mln so'mdan ko'p mablag' oldindan adliya organi bilan kelishiladi | [527-son Nizom](https://lex.uz/acts/-6627539), 3- va 8-bandlar | egasidan kerak | summa taxminan 219,9 mln so'm. Shartnomadan birinchi to'lovgacha 45 kun rejalashtirildi ([tartib](../../huquqiy/xorijiy-mablag-tartibi.md), 6-bo'lim) |
+| 11 | Bitta chet el manbasidan yiliga 44 mln so'mdan ko'p mablag' oldindan adliya organi bilan kelishiladi | [527-son Nizom](https://lex.uz/acts/-6627539), 3- va 8-bandlar | egasidan kerak | summa taxminan 220,4 mln so'm. Shartnomadan birinchi to'lovgacha 45 kun rejalashtirildi ([tartib](../../huquqiy/xorijiy-mablag-tartibi.md), 6-bo'lim) |
 | 12 | Bolalar xonasi uchun ruxsat va sanitariya qoidasi | [TEKSHIRILSIN] | noaniq | yurist javobigacha ariza imzolanmaydi (08-fayl, 5-qator) |
+| 13 | Mablag' sarfi haqida har chorakda axborot e'lon qilinadi, loyiha tugagach bir oyda natija portalga yoziladi | [527-son Nizom](https://lex.uz/acts/-6627539), 30- va 31-1-bandlar | egasidan kerak | rejaga kiritildi: birinchisi iyulda, portalga — 30-noyabrgacha (06-fayl) |
+| 14 | Vaucher bir marta, ball bo'yicha beriladi; o'tish bali 71; narxida o'qituvchi haqi va saqlash xarajati hisobga olinadi | [527-son qaror, 2025-yil 20-avgust](https://lex.uz/docs/-7694451), 10-, 11-, 14-, 19-, 28-, 32-bandlar | noaniq | [vaucher yozuvidan](../../fondlar/kasbga-oqitish-vaucheri.md) olindi, yurist tasdiqlaydi. Vaucher qoplagan narsa grantga yozilmaydi (03-fayl, 8-bo'lim, 5-qoida) |
 
 ## Ariza bo'limlari va chegaralar
 
@@ -63,8 +65,8 @@ E'londa bittasi aniq aytilgan: natijaning saqlanib qolishi — hal qiluvchi shar
 
 | Qoida (2026-yilgi qabul) | Bizda, TAXMINIY |
 |---|---|
-| Hajm: 200 000–500 000 chex kronasi | 425 264 krona ≈ 17 011 yevro ≈ 219,9 mln so'm |
-| Gonorar, sutkalik, yashash, yo'l, sug'urta va emlash birga umumiy qiymatning 25 foizigacha | 96 306 krona, ya'ni 22,6 foiz. Ehtiyot uchun odamlarga to'lanadigan hamma pul sanaldi. Faqat qatnashchilarning yo'lkirasi va bolalar sug'urtasi sanalsa — 7,0 foiz |
+| Hajm: 200 000–500 000 chex kronasi | 426 406 krona ≈ 17 056 yevro ≈ 220,4 mln so'm |
+| Gonorar, sutkalik, yashash, yo'l, sug'urta va emlash birga umumiy qiymatning 25 foizigacha | 96 770 krona, ya'ni 22,7 foiz. Bu eng qattiq hisob: odamlarga to'lanadigan hamma pul sanalgan, yegulik satri esa umuman yo'q. Faqat qatnashchilarning yo'lkirasi va bolalar sug'urtasi sanalsa — 7,0 foiz |
 | Ma'muriy xarajat qoplanmaydi | 0 krona; loyiha rahbari, hisobchi va xona grantga yozilmagan |
 | O'z hissasi shart emas, lekin ma'qul ko'riladi | tasdiqlangani yo'q, shuning uchun ko'rsatilmadi. 05-fayldagi «grant qoplamaydigan xarajatlar» yozma tasdiqlansa, o'z hissasi deb yoziladi va ariza kuchayadi |
 | Valyuta | krona. Kronaning kursi [moslik-bali.md](../../shablonlar/moslik-bali.md) da yo'q, shuning uchun fond yozuvidagi nisbat (500 000 krona ≈ 20 000 yevro) va Markaziy bankning yevro kursi (12 923,36 so'm, 2026-12-22) olindi: 1 krona ≈ 516,93 so'm. **TAXMINIY, ariza kuni qayta hisoblanadi** |
@@ -85,10 +87,12 @@ Excel shaklining birorta qismi ko'rilmagan. 03-fayl e'londagi mezonlar va kichik
 
 Bularni yozuvchi tanladi, egasi tasdiqlashi kerak:
 
-- ikki yo'nalish: sartaroshlik va mobilografiya (suhbatda ayollar boshqasini aytsa, B1–B6, C1 va C2 satrlari o'zgaradi);
-- bolalar xonasi 12 o'rinli, kuniga o'rtacha 8 bola;
-- jihoz markazga kamida uch yilga bepul beriladi, markaz grantdan keyin har qabulda bitta qarovchi haqini to'laydi;
-- 12 ta narx (A2–A4, A6, B1–B6, C2, D2) [narxlar.md](../../shablonlar/narxlar.md) da yo'q, ishchi taxmin bilan olindi.
+- ikki yo'nalish: sartaroshlik va mobilografiya (suhbatda ayollar boshqasini aytsa, B1–B6, C1, C2 va C4 satrlari o'zgaradi);
+- bolalar xonasi 12 o'rinli, kuniga o'rtacha 8 bola; yegulik byudjetda yo'q, uni onalar olib keladi;
+- o'tish bali 71, vaucher tizimidagidek ([09-siyosat loyihasida](../../tashkilot/siyosatlar/09-monitoring-va-baholash.md) 60 taklif qilingan);
+- markaz tanlovining besh sharti va ballari (03-fayl, 3.1): bog'liqligi yo'q a'zolar e'londan oldin tasdiqlaydi;
+- jihoz markazga kamida uch yilga bepul beriladi, markaz grantdan keyin har qabulda bitta qarovchi va bolalar sug'urtasi haqini to'laydi;
+- 11 ta narx (A2–A5, B1–B5, C2, D2) [narxlar.md](../../shablonlar/narxlar.md) da yo'q, ishchi taxmin bilan olindi. B6 u yerdagi oddiy telefondan (N36) qimmat: kamerasi yaxshiroq telefon kerak.
 
 [E]: https://mzv.gov.cz/tashkent/ru/novosti/mlp_3.html
 [Y]: https://mzv.gov.cz/tashkent/ru/novosti/index.html

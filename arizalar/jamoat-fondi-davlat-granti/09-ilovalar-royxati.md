@@ -12,7 +12,7 @@ To'ldirilgan hujjatlarni bu repoga yuklamang: u ochiq. Umumiy ro'yxat: [hujjatla
 | 6 | Rahbar va hisobchining OneID hisobi, tashkilot elektron imzosi (ERI) | majburiy (5.1–5.2-band) | elektron | noma'lum | [yo'riqnoma](../../tashkilot/royxatdan-otish/01-ngo-gov-uz.md) |
 | 7 | Davlat ro'yxatidan o'tganlik guvohnomasi | so'ralishi mumkin | nusxa | noma'lum | egasida |
 | 8 | Soliq qarzi yo'qligi haqida ma'lumotnoma | platforma o'zi tekshiradi (5.7-band) | elektron | noma'lum | soliq kabineti |
-| 9 | O'z hissa tasdig'i: bank ma'lumotnomasi yoki kafolat xati | [TEKSHIRILSIN] | o'zbekcha | noma'lum | bank, hisobchi |
+| 9 | O'z hissa tasdig'i (26 300 000 so'm, rahbar va hisobchi haqi ham ichida): bank ma'lumotnomasi yoki kafolat xati | [TEKSHIRILSIN] | o'zbekcha | noma'lum | bank, hisobchi |
 | 10 | «Hamkorlik maydoni» yakunlangani haqida hujjat | ichki, arizadan oldin shart | o'zbekcha | noma'lum | fond va Toshkent viloyati hokimligi |
 | 11 | Yurist javobi: bo'linma maqomi, 5.7- va 8.5-band, kurs o'tish uchun ruxsat | ichki | o'zbekcha | noma'lum | yurist |
 | 12 | Boshqaruv organi bayonnomasi: ariza, o'z hissa, bog'liq tashkilotga to'lov yo'qligi (raissiz ovoz) | ichki | o'zbekcha | noma'lum | tartibi — [02-siyosat loyihasi](../../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md), 4.4-band |
@@ -34,17 +34,17 @@ Elektron shaklning tashkilot qismi uchun. **Loyiha matniga (02–08) ko'chirilma
 | Oldingi davlat loyihasi | «Hamkorlik maydoni», Nurafshon shahridagi «NNT va do'stlik uyi» negizida kovorking markazi. Oluvchi — assotsiatsiyaning Toshkent viloyati bo'linmasi, buyurtmachi — Toshkent viloyati hokimligi, 340 000 000 so'm, 4 oy ([ngo.gov.uz](https://ngo.gov.uz/contests/social-orders/118)). Qaror: 2026-yil 19-avgust, 01-10/90-son. Ochilgan: 2026-yil 29-sentabr |
 | Uning holati | [EGASI TO'LDIRADI: davom etyapti yoki yakunlangan; hisobot topshirilgan va qabul qilingan sana] |
 | Yillik byudjet | [EGASI TO'LDIRADI: oxirgi yil, summa] |
-| Hisobchi | [EGASI TO'LDIRADI: bor-yo'qligi, shtatda yoki shartnoma asosida] |
+| Hisobchi | 03-faylning 5.5-bandida so'ralgan |
 | Soliq raqami, manzil, bank rekvizitlari, telefon | bu yerga yozilmaydi, faqat platformaga kiritiladi |
 
 Ustavdagi maqsad, xodimlar soni va oldingi grantlar 03-faylning 1-bo'limida bir marta so'ralgan.
 
 ## Bog'liq tashkilotlar haqida ma'lumot (fondga beriladi)
 
-> Assotsiatsiya raisi bir nechta o'quv markazini boshqaradi yoki ular bilan bog'liq: [EGASI TO'LDIRADI: markazlarning rasmiy nomi, raisning ulardagi vazifasi]. Bu loyihada ularga to'lov rejalashtirilmagan: 0 so'm. Raisning loyihadan oladigan haqi: [EGASI TO'LDIRADI: «yo'q» yoki miqdori]. Reja o'zgarib, markaz xaridda qatnashmoqchi bo'lsa, fond oldindan yozma xabardor qilinadi, rais muhokama, ovoz berish, imzolash, qabul qilish va to'lovda qatnashmaydi, narx kamida ikki mustaqil taklif bilan solishtiriladi, ishni mustaqil odam qabul qiladi.
+> Assotsiatsiya raisi bir nechta o'quv markazini boshqaradi yoki ular bilan bog'liq: [EGASI TO'LDIRADI: markazlarning rasmiy nomi, raisning ulardagi vazifasi]. Shu markazlar nogironligi bor 18–30 yoshli yoshlarga Vazirlar Mahkamasining 2022-yil 21-iyundagi 341-son qarori asosida sun'iy intellekt kursini ham o'tadi; ro'yxatlar solishtiriladi, bir odam ikki joyda sanalmaydi. Bu loyihada ularga to'lov rejalashtirilmagan: 0 so'm. Raisning loyihadan oladigan haqi: [EGASI TO'LDIRADI: «yo'q» yoki miqdori]. Reja o'zgarib, markaz xaridda qatnashmoqchi bo'lsa, fond oldindan yozma xabardor qilinadi, rais muhokama, ovoz berish, imzolash, qabul qilish va to'lovda qatnashmaydi, narx kamida ikki mustaqil taklif bilan solishtiriladi, ishni mustaqil odam qabul qiladi.
 
 Egasi uchun:
 
 - Davlat xaridlari qonuni buyurtmachi rahbari bilan bog'liq ishtirokchiga yo'l qo'yadimi — [TEKSHIRILSIN], yuristga savol. Shuning uchun asosiy reja — markazlarga to'lovsiz.
 - Markazlarning kurslari arizada assotsiatsiya tajribasi deb yozilmaydi.
-- «Hamkorlik maydoni» xonasi o'qituvchi va NNT guruhlariga bepul berilsa, B2 satri o'z hissaga o'tadi va ulush 12,51 foiz bo'ladi. Buning uchun bino egasining yozma roziligi kerak.
+- «Hamkorlik maydoni» xonasi o'qituvchi va NNT guruhlariga bepul berilsa, B2 satri o'z hissaga o'tadi va o'z va hamkor ulushi 24,70 foiz bo'ladi. Buning uchun bino egasining yozma roziligi kerak.

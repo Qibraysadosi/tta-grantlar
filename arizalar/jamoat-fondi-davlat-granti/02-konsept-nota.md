@@ -5,7 +5,7 @@
 | Arizachi | nodavlat notijorat tashkiloti (NNT). Nomi baholashda yashiriladi, shuning uchun faqat [09-faylda](09-ilovalar-royxati.md) |
 | Fond va tanlov | Jamoat fondi, davlat granti. Tanlov hali e'lon qilinmagan, qabul 2027-yil may–iyunda kutiladi (taxmin) |
 | Joyi va muddati | Toshkent viloyati: to'rt tuman va viloyat markazi; 8 oy |
-| So'raladigan summa | 183 860 000 so'm; o'z hissa 9 500 000 so'm — TAXMINIY |
+| So'raladigan summa | 167 060 000 so'm; o'z hissa 26 300 000 so'm — TAXMINIY |
 
 ## 1. Muammo
 
@@ -41,6 +41,7 @@ Jami 110 kishi, kamida 55 nafari ayol. Har guruhda 2 joy, jami 12 joy nogironlig
 ## 4. Nima o'zgaradi
 
 - 88 kishi kursni tugatadi; ikkala topshiriqni bajarganlarning 70 foizi balini kamida 20 ballga oshiradi.
+- 62 kishi besh namunadan (xabar, rasm, ovoz) kamida to'rttasida firibgarini ajratadi.
 - 44 kishi uch oydan keyin ham o'rganganini haftada kamida bir marta ishlatadi (o'z javobi).
 - 60 hamkasb o'qituvchi o'qitiladi, 6 NNT o'z SI qoidasini qabul qiladi.
 - O'zbek tilidagi 3 to'plam va 16 video dars ochiq litsenziya bilan bepul turadi.
@@ -49,24 +50,24 @@ Ishga joylashish va'da qilinmaydi: kurs qisqa.
 
 ## 5. Kim bajaradi
 
-Arizachi loyihani boshqaradi va hisobot beradi. Hududiy bo'linmasi 2026-yilda davlat ijtimoiy buyurtmasi tanlovida g'olib bo'lgan. SI savodxonligi bo'yicha loyihani arizachi hali o'tkazmagan, shuning uchun trener va metodist ochiq e'lon bilan tanlanadi, natijani tashqi tashkilot tekshiradi. Hududiy davlat idoralaridan qo'llab-quvvatlash xatlari so'raladi.
+Arizachi loyihani boshqaradi va hisobot beradi. Hududiy bo'linmasi davlat ijtimoiy buyurtmasi tanlovida g'olib bo'lgan va loyihani qarordan keyin olti hafta ichida ochgan. SI savodxonligi bo'yicha loyihani arizachi hali o'tkazmagan, shuning uchun trener va metodist ochiq e'lon bilan tanlanadi, natijani tashqi tashkilot tekshiradi. Hududiy davlat idoralaridan qo'llab-quvvatlash xatlari so'raladi.
 
-Arizachi rahbariyati bilan bog'liq tashkilotlarga loyihadan pul to'lanmaydi.
+Arizachi rahbari o'quv markazlarini boshqaradi yoki ular bilan bog'liq. Shu markazlar nogironligi bor yoshlarga Vazirlar Mahkamasining 341-son qarori asosida SI kursini o'tadi. Loyihadan ularga pul to'lanmaydi, ularning o'quvchilari loyihaga olinmaydi.
 
 ## 6. Byudjet qisqacha (TAXMINIY)
 
 | Xarajat guruhi | Summa, so'm | Ulush, foiz |
 |---|---|---|
-| Loyiha rahbari, trener, muallif va o'qituvchi haqi | 49 760 000 | 27,1 |
-| Kompyuterli xona ijarasi | 36 000 000 | 19,6 |
-| O'quv to'plamlari | 33 500 000 | 18,2 |
-| Ochiq material: video va yo'riqnoma | 40 000 000 | 21,8 |
-| E'lon va targ'ibot | 9 000 000 | 4,9 |
-| Moslashtirish: tarjimon, katta shrift, taglavha | 6 600 000 | 3,6 |
-| Mustaqil tekshiruv | 9 000 000 | 4,9 |
-| **Jami grant** | **183 860 000** | **100** |
+| Trener, dastur muallifi va o'qituvchi haqi | 32 960 000 | 19,7 |
+| Kompyuterli xona ijarasi | 36 000 000 | 21,5 |
+| O'quv to'plamlari | 33 500 000 | 20,1 |
+| Ochiq material: video va yo'riqnoma | 40 000 000 | 23,9 |
+| E'lon va targ'ibot | 9 000 000 | 5,4 |
+| Moslashtirish: tarjimon, katta shrift, taglavha | 6 600 000 | 4,0 |
+| Mustaqil tekshiruv | 9 000 000 | 5,4 |
+| **Jami grant** | **167 060 000** | **100** |
 
-30 foizlik guruh (ish haqi va unga teng xarajatlar) — 27,06 foiz, bevosita faoliyat — 72,94 foiz. Trener haqi xavfsiz hisob uchun ish haqiga qo'shilgan. Foizlar yaxlitlangan.
+Cheklangan xarajatlar (30 foizlik guruh) eng qattiq hisobda 27,27 foiz, bevosita faoliyat — 72,73 foiz. Loyiha rahbari va hisobchi haqi, bank va aloqa grantdan so'ralmaydi: ular o'z hissada. Foizlar yaxlitlangan.
 
 ## 7. Grantdan keyin
 

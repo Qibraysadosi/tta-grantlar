@@ -6,7 +6,7 @@ Arizachi nomi ataylab yozilmagan. NNT — nodavlat notijorat tashkiloti. Nizomda
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Tayyorgarlik va xarid | ■ | ■ | | | | | | | | loyiha rahbari, boshqaruv organi |
 | 2 | Dastur va material, olti kishida sinov | ■ | ■ | | | | | | | | trener, metodist |
-| 3 | E'lon, qabul, kirish topshirig'i | | ■ | ■ | | | | | | | loyiha rahbari |
+| 3 | E'lon, qabul, kirish topshirig'i | | ■ | ■ | | | | | | | loyiha rahbari, trener |
 | 4.1 | Yoshlar kursi: 1- va 2-tuman | | | ■ | | | | | | | trenerlar |
 | 4.2 | Yoshlar kursi: 3- va 4-tuman | | | | ■ | | | | | | trenerlar |
 | 5.1 | O'qituvchilar kursi, 5 hafta | | | ■ | ■ | | | | | | trener |
@@ -16,7 +16,7 @@ Arizachi nomi ataylab yozilmagan. NNT — nodavlat notijorat tashkiloti. Nizomda
 | 7.1 | Video darslar | | | | ■ | ■ | ■ | | | | studiya, trener |
 | 7.2 | Yo'riqnoma, materialni joylash va tarqatish | | | | | ■ | ■ | | | | loyiha rahbari |
 | 8.1 | Topshiriqlarni tashqi baholash, darsga borish | | | ■ | ■ | | | | | | tekshiruvchi |
-| 8.2 | Uch oylik so'rov | | | | | | ■ | ■ | | | loyiha rahbari |
+| 8.2 | Uch oylik so'rov | | | | | | ■ | ■ | | | tekshiruvchi; loyiha rahbari aloqa ro'yxatini beradi |
 | 8.3 | Yozuvlarni tekshirish, yakuniy uchrashuv | | | | | | | ■ | ■ | | tekshiruvchi, loyiha rahbari |
 | 8.4 | Yakuniy hisobot | | | | | | | | ■ | ■ | loyiha rahbari, hisobchi |
 
@@ -26,8 +26,8 @@ Arizachi nomi ataylab yozilmagan. NNT — nodavlat notijorat tashkiloti. Nizomda
 
 | Bosqich | Oy | Isboti |
 |---|---|---|
-| Tekshiruvchi tasdiqlandi, birinchi xaridlar e'lon qilindi | 1 | bayonnoma, xarid e'loni |
-| Uch to'plam tayyor, olti kishida sinaldi | 2 | to'plam, sinov yozuvi |
+| Trener va metodist tanlandi, birinchi xaridlar e'lon qilindi | 1 | bayonnoma, xarid e'loni |
+| Tekshiruvchi tasdiqlandi; uch to'plam tayyor, olti kishida sinaldi | 2 | bayonnoma, to'plam, sinov yozuvi |
 | Birinchi ikki tuman natijasi ko'rildi, davom etish qarori | 3 | ballar jadvali, qaror |
 | 110 kishilik olti guruh kursni yakunladi | 4 | davomat, yakuniy topshiriq |
 | 60 hamkasb o'qitildi | 6 | davomat, direktor xati |
@@ -55,7 +55,7 @@ Trener, metodist va hamkasblariga dars o'tadigan o'qituvchilar bilan mehnat yoki
 ## Yakuniy hisobot: 15 kunga ulgurish
 
 1. Har oy: shartnoma, dalolatnoma, hisob-faktura, to'lov hujjati va davomat keyingi oyning 5-ish kunigacha yig'iladi.
-2. 8-oyning o'rtasigacha: hamma to'lov tugaydi.
-3. 8-oyning oxirigacha: tekshiruvchi xulosasi va hisobot qoralamasi tayyor.
+2. 8-oyning o'rtasigacha: tekshiruvchi xulosasi qabul qilinadi, oxirgi oy ish haqidan tashqari hamma to'lov tugaydi.
+3. 8-oyning oxirigacha: hisobot qoralamasi tayyor.
 4. Tugagach 10 kun ichida: rahbar imzosi; 15 kundan kechikmay hisobot platformaga yuklanadi.
 5. Ortgan pul 10 bank ish kunida qaytariladi.

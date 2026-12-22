@@ -10,13 +10,13 @@
 
 Hurmatli fond xodimlari!
 
-O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) «Sun'iy intellekt savodxonligi: yoshlar, o'qituvchilar va NNT xodimlari uchun amaliy kurs» loyihasi bilan davlat granti tanlovida qatnashadi. So'raladigan summa — 183 860 000 so'm, o'z hissamiz — 9 500 000 so'm, muddat — 8 oy.
+O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) «Sun'iy intellekt savodxonligi: yoshlar, o'qituvchilar va NNT xodimlari uchun amaliy kurs» loyihasi bilan davlat granti tanlovida qatnashadi. So'raladigan summa — 167 060 000 so'm, o'z hissamiz — 26 300 000 so'm, muddat — 8 oy.
 
 Sun'iy intellekt yordamchisi xato javobni ham ishonchli ohangda yozadi. Loyiha Toshkent viloyatida 110 kishini bu javobni tekshirishga va shaxsiy ma'lumotni himoya qilishga o'rgatadi: 80 yosh, 15 o'qituvchi va nodavlat notijorat tashkilotlarining 15 xodimi. Rejaga ko'ra 88 kishi kursni tugatadi, 60 o'qituvchi hamkasbidan o'rganadi, 16 video dars va uch o'quv to'plami o'zbek tilida bepul e'lon qilinadi.
 
-Assotsiatsiyaning Toshkent viloyati bo'linmasi 2026-yilda «Hamkorlik maydoni» davlat ijtimoiy buyurtmasi tanlovida g'olib bo'lgan. Sun'iy intellekt savodxonligi — biz uchun yangi yo'nalish, shuning uchun trenerlarni ochiq e'lon bilan tanlaymiz, natijani tashqi tashkilot tekshiradi. Assotsiatsiya raisi bir nechta o'quv markazi bilan bog'liq; loyihadan ularga pul to'lanmaydi, ma'lumot ariza bilan birga beriladi.
+Assotsiatsiyaning Toshkent viloyati bo'linmasi 2026-yilda «Hamkorlik maydoni» davlat ijtimoiy buyurtmasi tanlovida g'olib bo'lgan. Sun'iy intellekt savodxonligi — biz uchun yangi yo'nalish, shuning uchun trenerlarni ochiq e'lon bilan tanlaymiz, natijani tashqi tashkilot tekshiradi. Assotsiatsiya raisi bir nechta o'quv markazini boshqaradi yoki ular bilan bog'liq. Shu markazlar nogironligi bor yoshlarga Vazirlar Mahkamasining 341-son qarori asosida sun'iy intellekt kursini o'tadi. Loyihadan ularga pul to'lanmaydi, to'liq ma'lumot ariza bilan birga beriladi.
 
-Ariza hujjatlari platformaga yuklangan: ustav, balans, asosiy vositalar ro'yxati, qo'llab-quvvatlash va tavsiya xatlari [EGASI TO'LDIRADI: hammasi yuklangach, shu gapni qoldiring].
+Ustav, balans, asosiy vositalar ro'yxati, qo'llab-quvvatlash va tavsiya xatlari ariza bilan birga platforma orqali beriladi.
 
 Hurmat bilan,
 

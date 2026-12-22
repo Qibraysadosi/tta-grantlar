@@ -4,7 +4,7 @@
 
 Rasmiy manba: [davlat granti nizomi][nizom] (Parlament komissiyasining 2025-yil 24-fevraldagi 01-10/3-son qarori), [grantlar ro'yxati][grantlar] · tekshirilgan: 2026-12-22. Shartlar [davlat grantlari tartibi](../../huquqiy/davlat-grantlari-tartibi.md) va [fond yozuvidan](../../fondlar/jamoat-fondi-davlat-granti.md) olindi, bu to'plam uchun saytlar qayta ochilmadi: band raqamlarini arizadan oldin asl matn bilan solishtiring.
 
-Ariza shakli: elektron shakl, faqat ngo.gov.uz kabineti ichida (nizomga 3-ilova).
+Ariza shakli: nizomning 3-ilovasi (ochiq PDF) va ngo.gov.uz kabinetidagi elektron shakl. Kabinet ko'rilmagan. 3-ilova bandlari: [TEKSHIRILSIN: PDF qayta ochilib, quyidagi jadvalga ko'chiriladi].
 
 ## Kim ariza bera oladi va biz mosmizmi
 
@@ -14,12 +14,12 @@ Ariza shakli: elektron shakl, faqat ngo.gov.uz kabineti ichida (nizomga 3-ilova)
 | 2 | O'z bank hisobi va mulki bor | 1.5- va 5.3-band | egasidan kerak | hisob raqamini repoga yozmang |
 | 3 | Tugatilish jarayonida emas | 5.7-band | egasidan kerak | guvohnoma va reyestr holati |
 | 4 | Soliq va majburiy yig'im qarzi yo'q | 5.7-band | egasidan kerak | arizadan bir hafta oldin qayta tekshiring |
-| 5 | Oldingi davlat granti yoki ijtimoiy buyurtma yakunlangan deb topilgan | 5.7-band | noaniq | **birinchi xavf.** «Hamkorlik maydoni»ni assotsiatsiyaning Toshkent viloyati bo'linmasi olgan, muddati 4 oy ([tanlov][t118]). Yakunlangani tasdiqlanmagan. Bo'linma buyurtmasi assotsiatsiyani ham to'sadimi — yuristga savol |
+| 5 | Oldingi davlat granti yoki ijtimoiy buyurtma yakunlangan deb topilgan | 5.7-band | noaniq | **birinchi xavf.** «Hamkorlik maydoni»ni assotsiatsiyaning Toshkent viloyati bo'linmasi olgan, muddati 4 oy ([tanlov][t118]). Yakuniy hisobot muddati 2027-yil 3-yanvar bo'lishi mumkin (taxmin), yakunlangani tasdiqlanmagan. Bo'linma buyurtmasi assotsiatsiyani ham to'sadimi — yuristga savol |
 | 6 | Oldingi majburiyat bajarilgan, fonddan qarz yo'q | 5.7-band | egasidan kerak | — |
-| 7 | Shu mazmundagi loyiha boshqa manba puliga qilinmayapti | 5.7-band | noaniq | [DataCamp arizasi](../datacamp-donates/00-xulosa-uz.md) ham sun'iy intellekt haqida, hali yuborilmagan. Ma'qullansa, ikki loyihaning guruhlari yozma ajratiladi |
+| 7 | Shu mazmundagi loyiha boshqa manba puliga qilinmayapti | 5.7-band | noaniq | Rais bilan bog'liq o'quv markazlari nogironligi bor 18–30 yoshli yoshlarga Vazirlar Mahkamasining 2022-yil 21-iyundagi 341-son qarori asosida sun'iy intellekt kursini o'tadi. Bu boshqa tashkilotlarning ishi, lekin mavzu o'xshash: 5.7-bandga tegadimi — yuristga savol. [DataCamp arizasi](../datacamp-donates/00-xulosa-uz.md) ham shu mavzuda, hali yuborilmagan; ma'qullansa, guruhlar yozma ajratiladi |
 | 8 | Rahbar va hisobchi OneID tizimida, kabinetga elektron raqamli imzo (ERI) bog'langan | 5.1- va 5.2-band | egasidan kerak | [yo'riqnoma](../../tashkilot/royxatdan-otish/01-ngo-gov-uz.md) |
 | 9 | Ustav, balans, asosiy vositalar ro'yxati, qo'llab-quvvatlash va tavsiya xatlari | 5.5-band, 3-ilova | egasidan kerak | 09-fayl |
-| 10 | O'z hissa: so'ralgan summaning 5, 10 yoki 20 foizi | 5.6-band | egasidan kerak | uchala holat 05-faylda |
+| 10 | O'z hissa: so'ralgan summaning 5, 10 yoki 20 foizi | 5.6-band | egasidan kerak | asosiy variant 10 foizlik toifaga tuzildi: 15,74 foiz; boshqa toifalar 05-faylda |
 | 11 | Mavzu tanlov yo'nalishiga mos | 6.3-band | noaniq | 2026-yil 3-tanlovida kiberxavfsizlik va raqamli ko'nikmalar yo'nalishi bor edi ([tanlov][tanlov3]); 2027-yilniki e'lon qilinmagan |
 | 12 | Loyiha ustavga mos | 6.3- va 7.6-band | egasidan kerak | ustav matni bizda yo'q |
 | 13 | Hududiy tanlovga qaysi tashkilotlar kiradi | [TEKSHIRILSIN] | noaniq | viloyat tanlovida bo'linma nomidan berish shartmi — e'londan o'qing |
@@ -35,6 +35,8 @@ Ariza shakli: elektron shakl, faqat ngo.gov.uz kabineti ichida (nizomga 3-ilova)
 | Ish rejasi | noma'lum | 06 |
 | Yuklanadigan hujjatlar | noma'lum | 09 |
 
+Belgi chegarasi chiqsa, shaklga 02 matni qo'yiladi (taxminan 670 so'z), 03 dan esa faqat mezonga javob beradigan joylar olinadi. Avval 5.4, 5.7 va 2.5 qisqaradi; 2.3, 3, 4.3, 4.4 va 5.5 qisqartirilmaydi.
+
 07, 08 va 10-faylni shakl so'ramasa kerak (taxmin): ular loyihani yuritish va savolga javob berish uchun.
 
 **Nom yashiriladi.** Fond arizani tashkilot nomini yashirib baholaydi (6.3-band). Shuning uchun 02–08-fayllarda tashkilot nomi, rais ismi, sayt va oldingi loyiha nomi yo'q. Shaklga ko'chirganda ham qo'shmang.
@@ -48,17 +50,17 @@ Har mezonga 5 ballik tizimda baho qo'yiladi. Guruhlar og'irligi va o'tish bali n
 | Tashkilot | tajriba, imkoniyat, mavzu va ustavga moslik | 03, 1-bo'lim | kuchsiz: bitta davlat buyurtmasi bor, natijasi va ustav matni sizdan kerak |
 | Natija | son va sifat ko'rsatkichi, ijtimoiy ta'sir, maqsadli guruh | 03, 2-bo'lim; 04; 07 | tayyor |
 | Sheriklik | davlat organlari va boshqalar bilan birgalikdagi ish | 03, 3-bo'lim | kuchsiz: xatlar hali yo'q |
-| Byudjet | moddiy baza, kamida 20 foizlik o'z yoki hamkor ulushi, 30/70 nisbat | 03, 4-bo'lim; 05 | nisbat bajarilgan; ulush 5,17 foiz |
+| Byudjet | moddiy baza, kamida 20 foizlik o'z yoki hamkor ulushi, 30/70 nisbat | 03, 4-bo'lim; 05 | nisbat eng qattiq hisobda ham bajarilgan; o'z hissa 15,74 foiz, 20 dan past |
 | Ahamiyat | hududga ta'sir, aniq mexanizm, jamoa, dolzarblik | 03, 5-bo'lim; 06 | tayyor, jamoa va tumanlar sizdan kerak |
 
 ## Byudjet qoidalari
 
 | Qoida | Bizda |
 |---|---|
-| Bitta loyihaga 200 mln so'mgacha; 2026-yilgi hududiy tanlovlarda 54–200 mln | 183 860 000 so'm. Hududiy chegara bundan past bo'lsa, byudjet qayta tuziladi (05, 5-bo'lim) |
-| Ish haqi, jihoz, aloqa, kommunal, safar va bank xarajatlari birga 30 foizdan oshmaydi (7.6-band) | 27,06 foiz; o'z hissa bilan 29,56 foiz. Foiz grantdan yoki to'liq byudjetdan olinishi [TEKSHIRILSIN] |
-| Kamida 70 foizi bevosita loyiha faoliyatiga | 72,94 foiz |
-| O'z hissa: oldin yutmaganlar 5, ikki marta yutganlar kamida 10, uch va undan ko'p marta yutganlar kamida 20 foiz (5.6-band) | uchala holat hisoblandi; bir marta yutganlar uchun foiz [TEKSHIRILSIN] |
+| Bitta loyihaga 200 mln so'mgacha; 2026-yilgi hududiy tanlovlarda 54–200 mln | 167 060 000 so'm. Hududiy chegara past bo'lsa, tumanlar soni qisqaradi: hisobi 05, 5-bo'limda |
+| Ish haqi, jihoz, aloqa, kommunal, safar va bank xarajatlari birga 30 foizdan oshmaydi (7.6-band) | eng qattiq hisobda ham 27,27 foiz (grant ichida). Foiz grantdan yoki to'liq qiymatdan olinishi [TEKSHIRILSIN]: to'liq qiymatdan 29,56, eng qattiq hisobda 36,08 foiz (yechimi 05, 3-bo'limda) |
+| Kamida 70 foizi bevosita loyiha faoliyatiga | 72,73 foiz |
+| O'z hissa: oldin yutmaganlar 5, ikki marta yutganlar kamida 10, uch va undan ko'p marta yutganlar kamida 20 foiz (5.6-band) | 15,74 foiz. Bir marta yutganlar uchun foiz yozilmagan [TEKSHIRILSIN], bo'linma esa bitta buyurtma yutgan: shuning uchun 10 foizdan yuqori olindi |
 | Faqat yangi jihoz olinadi | jihoz sotib olinmaydi |
 | Xarid davlat xaridlari qonuni bo'yicha | xarid rejasi 06-faylda |
 | Smeta moddasini ruxsatsiz 5 foizgacha o'zgartirish mumkin, ish haqini — yo'q | 08, 6-qator |
@@ -70,15 +72,15 @@ Har mezonga 5 ballik tizimda baho qo'yiladi. Guruhlar og'irligi va o'tish bali n
 
 | Vaqt | Ish |
 |---|---|
-| 2027-yil yanvar | «Hamkorlik maydoni» yakuniy hisoboti. Muddati 3-yanvar bo'lishi mumkin (taxmin), aniq sana shartnomada |
+| **2027-yil 3-yanvargacha (taxmin)** | «Hamkorlik maydoni» yakuniy hisoboti. Hisob: 19-avgustdagi qaror, 4 oy va grantdagi kabi 15 kun; aniq sana shartnomada |
 | fevral–mart | buyurtma yakunlangani haqida hujjat, yurist javoblari, OneID va ERI |
-| aprel | hamkor xatlari, balans, narx takliflari, boshqaruv organining raissiz qarori (bog'liq tashkilotlar bo'yicha); 02 va 03 dagi statistikani yangilash |
+| aprel | hamkor xatlari, balans, narx takliflari, boshqaruv organining raissiz qarori (bog'liq tashkilotlar bo'yicha); to'rt tumanda 100 kishilik qisqa so'rov (uyda kompyuter, sun'iy intellektdan foydalanish, javobni tekshirish, firibgar xabar), natijasi 03, 5.1 ga yoziladi; statistika va davlat dasturlari nomini yangilash |
 | 15-maygacha | xohlasangiz, keyingi yil uchun «sun'iy intellekt savodxonligi» yo'nalishini fondga taklif qilish (nizom, 2.2–2.5-bandlar) |
 | may–iyun | e'lonni shu fayl bilan solishtirish, shaklni to'ldirish |
 
 ## Shakl ko'rinmagan joylar
 
-Shaklning ichki maydonlari ko'rilmagan: matn nizomning baholash guruhlari bo'yicha yozilgan. Kabinet ochilganda solishtiring:
+Kabinetdagi maydonlar ko'rilmagan: matn nizomning baholash guruhlari bo'yicha yozilgan. Kabinet ochilganda solishtiring:
 
 1. belgi chegaralari va byudjet jadvalining ustunlari;
 2. o'z hissa pul bo'lishi shartmi yoki mehnat va xona ham hisoblanadimi;
