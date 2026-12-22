@@ -7,7 +7,7 @@
 | CTR: at least 5% | Clicks divided by the number of times the ads were shown, whole account, calendar month | Google Ads | Weekly; closed monthly | Account manager | Campaign, language |
 | Clicks: 400 a month | Clicks on the ads | Google Ads | Weekly | Account manager | Campaign, language |
 | Requests: 20 a month | Conversions: a form sent (workspace, NGO question, volunteering, course), a seminar registration, a tap on the phone number | Google Analytics, imported into Google Ads (set-up: `03`, annex) | Weekly | Account manager | Campaign |
-| Own help: about 6 a month | A visit to the centre, a seminar place, a question the NGO confirms as solved, a volunteer's first task | List of requests | Monthly | Account manager | Campaign |
+| Own help: about 6 a month | A visit to the centre, a seminar place, a question the NGO confirms as solved, a volunteer's first task | List of requests: forms and answered calls (date, topic, result) | Monthly | Account manager | Campaign |
 | Places on partner centres' courses: about 2 a month | The centre confirms that the applicant has started. This is the centre's result, on a separate line | Written note from the centre | Monthly | Account manager | Centre |
 
 **Not counted:** page views, time on the site, a form opened but not sent, our own tests, taps on social media links.
@@ -25,7 +25,7 @@
 
 ## Use, quality and data protection
 
-- **Monthly, 30 minutes.** Compare conversions with the list of requests, count results, send half a page to the chair, with requests that got no answer. Campaign 3 stands on a separate line (clicks, credit used, applications) and goes to the governing body.
+- **Monthly, 30 minutes.** Compare conversions with the list of requests, count results, send half a page to the chair, with requests that got no answer. Whoever answers the phone adds the call to the list. Phone taps without an answered call are shown separately and are not counted in the 40%. Campaign 3 stands on a separate line (clicks, credit used, applications) and goes to the governing body.
 - **Decision rule (proposal).** 100 clicks without a request: rewrite the page. Another 100 without a request: stop the campaign.
 - **To Google.** Answer its surveys; our fund record mentions no other report.
 - **Personal data.** No name, phone number or note on disability in page addresses, event names or Google Ads. The list of requests stays with the association, with one exception: a course application (name and phone number) goes to the centre that teaches the course, only with the applicant's consent ([draft policy](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), annex 6) and after a written data agreement with the centre (annex 7). Before the Analytics tag is installed, it is checked against 4.5 of the same draft by [EGASI TO'LDIRADI: person responsible for data]. The policy is not approved yet, so these rules go into the account manager's written task (`09`, row 11).

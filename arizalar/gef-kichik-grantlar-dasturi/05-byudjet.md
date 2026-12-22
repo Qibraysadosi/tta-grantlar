@@ -1,4 +1,4 @@
-# Budget: Community Energy Team: Measured Energy Savings in a Community Building and 36 Homes
+# Budget: Community Energy Team: Measured Energy Savings in a Community Building and Energy Checks in 36 Homes
 
 > **ESTIMATE — TAXMINIY.** Every figure below is a planning estimate. UZTIRA must confirm it with price quotes before submission.
 
@@ -12,15 +12,15 @@
 | Cost group | Total, USD | Share |
 |---|---|---|
 | A. Personnel | 8,533 | 29% |
-| B. Training and community work | 6,384 | 22% |
+| B. Training and community work | 6,484 | 22% |
 | C. Equipment, materials and work in the building | 11,308 | 38% |
 | D. Verification and legal advice | 1,268 | 4% |
-| E. Administrative costs | 1,925 | 7% |
-| **Requested from SGP** | **29,418** | **100%** |
+| E. Administrative costs | 1,932 | 7% |
+| **Requested from SGP** | **29,525** | **100%** |
 | Own contribution in kind (not part of the grant) | 5,558 | |
-| **Total project value** | **34,976** | |
+| **Total project value** | **35,083** | |
 
-At the rate above the grant is about UZS 355.1 million and the total project value about UZS 422.2 million.
+At the rate above the grant is about UZS 356.4 million and the total project value about UZS 423.5 million.
 
 ## Grant budget
 
@@ -29,41 +29,41 @@ At the rate above the grant is about UZS 355.1 million and the total project val
 | A1 | Project manager, half time | full-time month | 5 | 911.26 | 4,556 | UZS 11,000,000 a month (N01); 50% × 10 months, months 3–12 | TAXMINIY |
 | A2 | Accountant, quarter time | month | 10 | 165.68 | 1,657 | UZS 2,000,000 a month, half of the rate for a half-time post (N03); months 3–12 | TAXMINIY |
 | A3 | Community coordinator, two days a week | full-time month | 4 | 579.90 | 2,320 | UZS 7,000,000 a month (N02); 40% × 10 months, months 3–12 | TAXMINIY |
-| B1 | Trainers and specialists: energy, solar, height safety | hour | 244 | 8.28 | 2,020 | UZS 100,000 an hour (N31); classes 2 groups × 80 = 160, building audit 24, home checks 36, supervision on the roof 24 | TAXMINIY |
+| B1 | Trainers and specialists: energy, solar, height safety | hour | 286 | 8.28 | 2,368 | UZS 100,000 an hour (N31); classes 2 groups × 80 = 160, building audit 24, home visits 36 × 1.5 = 54, height-safety supervision 24, supervising the installer and accepting the work 24 | TAXMINIY |
 | B2 | Licensed electrician: second instructor and site supervisor | hour | 108 | 4.97 | 537 | UZS 60,000 an hour (N05); second instructor in practical classes 48, supervision in the building 10 days × 6 hours = 60 | TAXMINIY |
 | B3 | Training materials, gloves, goggles, helmets | person | 24 | 20.71 | 497 | UZS 250,000 a person (N14) | TAXMINIY |
 | B4 | Travel for trainees who need it | person-day | 360 | 1.24 | 446 | UZS 15,000 a day (N15); up to 12 people × 30 days (20 class days and 10 practice days) | TAXMINIY |
-| B5 | Accident insurance | person | 24 | 8.28 | 199 | UZS 100,000 a person (N35); all practice days, home visits included | TAXMINIY |
+| B5 | Accident insurance | person | 24 | 8.28 | 199 | UZS 100,000 a person (N35); from the first practical class to the end of practice, home visits included | TAXMINIY |
 | B6 | Independent assessor for the practical test | day | 4 | 57.99 | 232 | UZS 700,000 a day (N23); 2 groups × 2 days | TAXMINIY |
 | B7 | Refreshments at community meetings | person | 160 | 2.90 | 464 | UZS 35,000 a person (N16); 4 meetings × 40 people | TAXMINIY |
 | B8 | Sign-language interpreter | hour | 72 | 12.43 | 895 | UZS 150,000 an hour (N08); community meetings 4 × 3 hours = 12, trainees on request 60 | TAXMINIY |
-| B9 | Announcements and printed results | month | 2 | 248.53 | 497 | UZS 3,000,000 a month (N21); printed announcements in month 3, printed results in month 12 | TAXMINIY |
-| B10 | Starter kits for homes | home | 36 | 16.57 | 597 | UZS 200,000 a home, own estimate; LED lamps and draught strip | TAXMINIY |
+| B9 | Printed announcements for the open call | month | 1 | 248.53 | 249 | UZS 3,000,000 a month (N21); month 3; results will be published on the notice board and online | TAXMINIY |
+| B10 | Starter kits for homes | home | 36 | 16.57 | 597 | UZS 200,000 a home, own estimate; LED lamps; draught strip only where sealing is safe | TAXMINIY |
 | C1 | 5 kW solar system, installed and connected by a licensed company | system | 1 | 4,142.11 | 4,142 | UZS 50,000,000 (N34); at least three written quotes | TAXMINIY |
 | C2 | Energy-saving materials and parts for the building | lump sum | 1 | 4,142.11 | 4,142 | UZS 50,000,000, own estimate; planning split in the budget notes, final list from the audit | TAXMINIY |
-| C3 | Meters and loggers | set | 1 | 662.74 | 663 | UZS 8,000,000, own estimate; generation meter, logger on the main line, four temperature loggers | TAXMINIY |
+| C3 | Meters and loggers | set | 1 | 662.74 | 663 | UZS 8,000,000, own estimate; generation meter, two-channel logger (main line and lighting), four temperature loggers | TAXMINIY |
 | C4 | Energy measuring instruments | set | 1 | 828.42 | 828 | UZS 10,000,000 (N33); thermal camera, light meter, clamp meter, plug-in power meters | TAXMINIY |
 | C5 | Fall-protection sets | set | 6 | 124.26 | 746 | UZS 1,500,000 a set (N32); four trainees, the supervisor, one spare for the verifier | TAXMINIY |
 | C6 | Ground-level practice frame and panel covers | set | 1 | 248.53 | 249 | UZS 3,000,000, own estimate; replaces a training stand | TAXMINIY |
-| C7 | Check of the roof and the wiring | check | 1 | 414.21 | 414 | UZS 5,000,000, own estimate; licensed specialists, month 3 | TAXMINIY |
+| C7 | Check of the roof, the wiring and the ventilation | check | 1 | 414.21 | 414 | UZS 5,000,000, own estimate; licensed specialists, month 3; ventilation is checked if there are gas or solid-fuel heaters | TAXMINIY |
 | C8 | Safe disposal of old lamps and waste | lump sum | 1 | 124.26 | 124 | UZS 1,500,000, own estimate; old lamps and other waste, authorised collector | TAXMINIY |
 | D1 | Independent verifier | day | 12 | 74.56 | 895 | UZS 900,000 a day (N04); baseline and target sheet 3, commissioning 2, mid-term check 2, final report 5 | TAXMINIY |
 | D2 | Lawyer | day | 5 | 74.56 | 373 | UZS 900,000 a day (N25); agreement with the owner, connection papers, installer's contract, consent forms | TAXMINIY |
-| E1 | Administrative costs, 7% of direct costs | flat rate | 7% | 27,493.00 | 1,925 | own planning assumption; bank fees, communication, office supplies; a lower SGP limit would apply | TAXMINIY |
+| E1 | Administrative costs, 7% of direct costs | flat rate | 7% | 27,593.00 | 1,932 | own planning assumption; bank fees, communication, office supplies; a lower SGP limit would apply | TAXMINIY |
 
-Direct costs 27,493 + administration 1,925 = **29,418**.
+Direct costs 27,593 + administration 1,932 = **29,525**.
 
 N codes refer to UZTIRA's planning price list of December 2026. "Own estimate" means that the item is not on that list. No price is a market quote yet. The CSV file holds the same grant budget.
 
 ## What the main lines will pay for
 
 - **Solar system (C1).** The planning size is 5 kW. If the audit shows that the building can neither use nor export that much, we will ask SGP to agree to a smaller system and move the balance to C2.
-- **Energy-saving materials (C2).** Planning split: lighting and controls 994; windows, doors and draught-proofing 1,160; heating controls and pipe insulation 1,160; wiring repairs needed for safety 828. The audit list will replace this split. A measure will be paid for only if the audit shows a saving in kWh or if the work cannot be done safely without it. Structural repairs are excluded.
-- **Trainers and specialists (B1).** 244 hours: classes 160; building audit 4 days × 6 hours = 24; first two visits of each of the six pairs, two hours each = 24; checking 36 written sheets, 20 minutes each = 12; height-safety supervision 3 days × 8 hours = 24.
-- **Staff (A1–A3).** Three part-time posts, 29% of the grant. If SGP limits staff costs, the coordinator's and the manager's hours will be cut first, and the number of homes with them.
-- **No training stand.** The panels bought for the building will first be assembled on a low frame on the ground (C6). A separate stand would cost about UZS 45 million (N22).
+- **Energy-saving materials (C2).** Planning split: lighting and controls 994; windows, doors and draught-proofing 1,160; heating controls and pipe insulation 1,160; wiring repairs needed for safety 828. The audit list will replace this split. If the owner agrees to pay for the wiring repairs, that sum will go to energy saving. A measure will be paid for only if the audit shows a saving in kWh or if the work cannot be done safely without it. Structural repairs are excluded. If the solar system cannot be connected, a reserve list of measures worth the same as C1 will replace it, with SGP's consent.
+- **Trainers and specialists (B1).** 286 hours: classes 160; building audit 4 days × 6 hours = 24; an energy specialist at all 36 home visits, 1.5 hours each = 54 (four visits a day, nine days); height-safety supervision 3 days × 8 hours = 24; the technical partner's time for supervising the installer (3 days × 6 hours) and for checking the design output and accepting the work (6 hours) = 24. The partner's work before the grant starts, such as the first look at the roof, cannot be charged to the grant, and its letter must say so.
+- **Staff (A1–A3).** Three part-time posts, 29% of the grant. This is slightly more than the two lines that produce the environmental result (C1 and C2, 28%), because the audit, the training, supervision and measurement take people's time. If SGP wants a larger share for equipment, refreshments (B7) and part of the manager's time will be cut first, and the money will move to C2.
+- **No training stand.** The panels bought for the building will first be assembled on a low frame on the ground (C6). A separate stand would cost about UZS 45 million (N22). If the system is not bought, two demonstration panels and an inverter lent by the technical partner will be used.
 
-Cost per trainee is the whole grant divided by the 24 people who start: USD 1,226. Without group C and its share of administration it is USD 722.
+Cost per trainee is the whole grant divided by the 24 people who start: USD 1,230. Without group C and its share of administration it is USD 726.
 
 ## Own contribution in kind
 
@@ -77,7 +77,10 @@ ESTIMATE (TAXMINIY). UZTIRA pledges no cash, and no other funder is involved. SG
 | K4 | UZTIRA management time, unpaid | day | 24 | 41.42 | 994 | 2 days a month × 12; UZS 500,000 a day (N01 ÷ 22 working days) | [EGASI TO'LDIRADI: confirm that management can give two unpaid days a month] |
 | | **Total** | | | | **5,558** | 19% of the grant requested | not yet confirmed |
 
-The *Hamkorlik maydoni* coworking centre in Nurafshon was set up with state money, so we do not count its rooms or equipment as our contribution.
+- **Practice days (K1)** are counted for all 24 trainees. If only 18 complete them, K1 will be worth USD 2,407 and the total USD 4,756 (16% of the grant). If SGP does not accept practice days at all, USD 2,349 (8%) will remain.
+- **Classroom (K3).** N10 is the price of a furnished room with computers and internet. The owner's letter will set the value of a plain room, and the total will be corrected.
+- **Cash from the owner, not counted.** We will ask the owner to pay the connection fee and the wiring repairs (planned at USD 828).
+- The *Hamkorlik maydoni* coworking centre in Nurafshon was set up with state money, so we do not count its rooms or equipment as our contribution.
 
 ## If prices turn out higher
 
@@ -93,7 +96,7 @@ Without more money, C2 would be cut by the same amount, starting with the measur
 
 ## When the money will be needed
 
-By our plan about 77% of the grant will be needed by the end of month 6, because classes, meters, materials and the solar system all fall in months 3–6. The size of SGP's instalments is not known to us. UZTIRA's ability to pay part of the costs in advance: [EGASI TO'LDIRADI: amount, or "none"].
+By our plan about 78% of the grant will be needed by the end of month 6, because classes, meters, materials and the solar system all fall in months 3–6. The size of SGP's instalments is not known to us. UZTIRA's ability to pay part of the costs in advance: [EGASI TO'LDIRADI: amount, or "none"].
 
 ## Not included
 
@@ -106,6 +109,6 @@ By our plan about 77% of the grant will be needed by the end of month 6, because
 ## Notes
 
 - **Related parties.** No line will go to an organisation linked to the chair. If such a purchase ever became necessary, it would be marked "related party", compared with at least two independent quotes, decided by the governing body without the chair and reported to SGP before anything is signed.
-- **Procurement.** Purchases from UZS 5 million to UZS 50 million will need at least three written quotes. Above UZS 50 million our draft procurement policy requires an open announcement, so the solar system will be announced openly if quotes exceed the plan.
+- **Procurement.** Purchases from UZS 5 million to UZS 50 million will need at least three written quotes. Above UZS 50 million our draft procurement policy requires an open announcement, so the solar system will be announced openly if quotes exceed the plan. The same will apply to materials if the reserve list takes them above that level; the announcement will stay open for at least ten working days.
 - **No double funding.** Nothing already paid for by the state social order or by a state training voucher will be charged to this grant.
-- **State body threshold.** The total value, own contribution included, is below UZS 440 million (about USD 36,451). At that level the justice authority names a state body to assist the project ([Resolution No. 527](https://lex.uz/acts/-6627539), paragraph 22).
+- **State body threshold.** The total value, own contribution included, is below UZS 440 million (about USD 36,451). At that level the justice authority names a state body to assist the project ([Resolution No. 527](https://lex.uz/acts/-6627539), paragraph 22). The margin is small: UZS 16.5 million, about USD 1,368. The connection fee, permits and medical checks are not in the budget yet. If the grant stays at USD 29,525 and our contribution keeps its value in soums, a rate above about UZS 12,630 per dollar would cross the threshold without any new cost. We will recalculate on the day we apply.

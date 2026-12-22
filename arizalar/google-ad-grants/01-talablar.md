@@ -41,7 +41,7 @@ Google talabi emas, lekin kampaniyalar uchun kerak:
 
 | № | Nima kerak | Holat | uztira.uz da shuni tekshiring |
 |---|---|---|---|
-| 18 | To'rttagacha sahifa: kovorking, NNTlarga yo'l-yo'riq, ko'ngillilar, bepul kurslar | noma'lum | qaysi biri bor. NNTlarga yo'l-yo'riq va ko'ngillilar xizmati faktlar.yaml da yo'q: avval xizmatning o'zi borligini tasdiqlang. Kurslar sahifasi boshqaruv organining raissiz qaroridan keyin ochiladi; unda kursni kim o'tishi va markaz siz bilan bog'liqligi yoziladi |
+| 18 | To'rttagacha sahifa: kovorking, NNTlarga yo'l-yo'riq, ko'ngillilar, bepul kurslar | noma'lum | qaysi biri bor. NNTlarga yo'l-yo'riq va ko'ngillilar xizmati faktlar.yaml da yo'q: avval xizmatning o'zi borligini tasdiqlang. Uchala o'z xizmatimiz ham ochiq bo'lmasa, Ad Grants so'rovi to'xtatiladi (08, 13-qator). Kurslar sahifasi boshqaruv organining raissiz qaroridan keyin ochiladi; unda kursni kim o'tishi va markaz siz bilan bog'liqligi yoziladi |
 | 19 | O'zbekcha va ruscha variant | noma'lum | sayt qaysi tillarda, ikkalasida ma'lumot bir xilmi |
 | 20 | Ariza shakli, «rahmat» sahifasi, rozilik matni | noma'lum | ariza ketgach alohida sahifa ochiladimi; shakl ostida rozilik matni bormi ([namuna](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), 6-ilova) |
 
@@ -51,7 +51,7 @@ Google talabi emas, lekin kampaniyalar uchun kerak:
 |---|---|---|---|---|
 | 21 | Bosish ulushi (CTR) butun hisobda har oy kamida 5 foiz; ikki oy ketma-ket kam bo'lsa, hisob vaqtincha o'chiriladi | [siyosat][A] | rejada bor | o'z chegaramiz 6 foiz, haftalik tekshiruv (07). Qoida buzilsa, hisob ogohlantirishsiz ham to'xtatilishi mumkin |
 | 22 | Foydali harakat o'lchanadi va oyiga kamida bir marta bajariladi | [siyosat][A] | rejada bor | ariza shakllari va qo'ng'iroq (07) |
-| 23 | E'lon xizmat hududiga qaratiladi, faqat tashkilot domeniga olib boradi (hamkor markaz sayti yaramaydi), kamida ikkita qo'shimcha havolasi bor | [siyosat][A] | rejada bor | har kampaniyaga hudud, to'rtta havola (03, ilova) |
+| 23 | E'lon xizmat hududiga qaratiladi, faqat tashkilot domeniga olib boradi (hamkor markaz sayti yaramaydi), kamida ikkita qo'shimcha havolasi bor | [siyosat][A] | rejada bor | har kampaniyaga hudud; ikkita doimiy havola, qolgani faqat ochiq sahifalarga (03, ilova) |
 | 24 | Narx avtomatik strategiya bilan belgilanadi, Google so'rovnomalariga javob beriladi | [siyosat][A] | rejada bor | xabarlar har hafta ko'riladi (07) |
 | 25 | Faqat aqlli kampaniya (Smart campaign) yuritilsa, 5 foiz va narx sharti qo'llanmaydi | [siyosat][A] | zaxira yo'l | hisobni yuritadigan odam topilmasa |
 | 26 | Bir so'zli va juda umumiy kalit so'z yo'q; har kampaniyada kamida ikki reklama guruhi; tijorat reklamasi yo'q | umumiy amaliyotdan, tekshiring | rejada bor | 03, ilova. Taqiqlangan e'lonlarning to'liq ro'yxati hali o'qilmagan [TEKSHIRILSIN] |

@@ -18,6 +18,6 @@
 
 **What we bring.** Staff time: about ten hours a week in the first 13 weeks, then three.
 
-**What is still open.** Four things can stop or shrink the plan: Ad Grants has not been confirmed for Uzbekistan; the website has not been checked against Google's ten requirements; Google may not accept ads in Uzbek; too few people may search for our topics.
+**What is still open.** Five things can stop or shrink the plan: Ad Grants has not been confirmed for Uzbekistan; the website has not been checked against Google's ten requirements; Google may not accept ads in Uzbek; too few people may search for our topics; and none of our own services may be open, because the state order for the coworking centre probably ended on 19 December 2026 (assumption). In that last case we will not ask for Ad Grants until one of them is open.
 
 **If the credit ends.** The repaired website, the guides and the request forms stay in use.

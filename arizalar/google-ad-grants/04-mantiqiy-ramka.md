@@ -10,9 +10,9 @@
 | Output 1.1 | The website meets Google's published requirements | Requirements met, out of ten | Unknown: the site has not been checked | 10 before the Ad Grants request | Checklist in `01`, rows 8–17 | The domain belongs to the association |
 | Output 1.2 | The account stays within the rules | CTR of the whole account, every month | 0 (new account) | At least 5%; own alarm line 6% | Google Ads report | Enough people search for these topics (`08`, risk 12) |
 | Output 1.3 | The ads bring visitors | Clicks a month | 0 (new account) | 400 by the third full month of ads | Google Ads report | Ads in Uzbek or Russian are accepted |
-| Activities 1–11 | Check, join, repair, prepare, launch, control: see `06` | — | — | — | Last column of the table in `06` | Ad Grants is available in Uzbekistan |
+| Activities 1–11 | Check, join, repair, prepare, launch, control: see `06` | — | — | — | Last column of the table in `06` | Ad Grants is available in Uzbekistan; at least one of our own services is open (`08`, risk 13) |
 
-- **How the figures connect:** 400 clicks × 5% = 20 requests; 20 × 40% = 8. The two percentages are assumptions, not data; real figures replace them after the first month of ads.
+- **How the figures connect:** 400 clicks × 5% = 20 requests; 20 × 40% = 8. The two percentages are assumptions, not data; real figures replace them after the first month of ads. The 40% is counted from forms and answered calls (`07`).
 - **If not everything works** (TAXMINIY). Assumptions: campaign 3 brings 30% of the clicks and the others share the rest as in the budget split in `03`; Russian ads bring half of all clicks; requests are rounded to whole numbers, results are counted from them and rounded too.
 
 | Third full month of ads | Clicks | Requests (5%) | Results (40%) | Own help | Places on partner centres' courses |

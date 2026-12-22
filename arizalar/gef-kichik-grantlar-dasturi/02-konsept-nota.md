@@ -1,4 +1,4 @@
-# Concept Note: Community Energy Team: Measured Energy Savings in a Community Building and 36 Homes
+# Concept Note: Community Energy Team: Measured Energy Savings in a Community Building and Energy Checks in 36 Homes
 
 > DRAFT, 22 December 2026. No open call had been confirmed on that date. EGASI TO'LDIRADI is Uzbek for "owner to complete", TEKSHIRILSIN for "to be verified".
 
@@ -8,7 +8,7 @@
 | Funder and call | GEF Small Grants Programme (SGP) in Uzbekistan, administered by UNDP; based on the conditions of the [2026 announcement](https://www.undp.org/uzbekistan/news/gef-small-grants-programme-sgp-uzbekistan) |
 | Theme | renewable energy and energy saving |
 | Location and duration | [EGASI TO'LDIRADI: name of the building, mahalla and district]; 12 months |
-| Amount requested | USD 29,418: ESTIMATE (TAXMINIY) |
+| Amount requested | USD 29,525: ESTIMATE (TAXMINIY) |
 | Own contribution | USD 5,558 in kind: ESTIMATE (TAXMINIY), not yet confirmed |
 
 ## 1. The problem
@@ -26,11 +26,11 @@ Young women are left out of work and study far more often than young men. A 2024
 
 ## 3. What we will do
 
-1. **Agree and measure (months 1–5).** We will sign an agreement with the owner, collect bills, have the roof and wiring checked and install meters.
-2. **Train (months 2–6).** Each trainee will have 80 academic hours of classes, a safety test and ten days of practice. An independent assessor will hold the final test.
+1. **Agree and measure (months 1–5).** We will sign an agreement with the owner, collect bills, have the roof, wiring and ventilation checked and install meters.
+2. **Train (months 2–6).** Each trainee will have 80 academic hours of classes and ten days of practice. The safety module will come first, and nobody will handle tools before passing its test. An independent assessor will hold the final test.
 3. **Audit and decide (months 4–5).** The audit group will examine the building with an energy specialist. A community meeting will choose the measures, and the target in kWh will be signed before the work starts.
-4. **Do the work (months 4–6).** Trainees will replace lamps, fit sensors and seal windows under a licensed electrician. A licensed company will install and connect a 5 kW solar system.
-5. **Check homes (months 5–8).** Six pairs will check 36 homes and leave each family a list of measures and a small kit of LED lamps and draught strip.
+4. **Do the work (months 4–6).** Trainees will replace lamps, fit sensors and seal windows under a licensed electrician. A licensed company will install and connect a 5 kW solar system. If it cannot be connected, a reserve list of energy-saving measures will replace it.
+5. **Check homes (months 5–8).** Six pairs, always with an energy specialist, will check 36 homes and leave each family LED lamps and a list of measures. Draught strip will be given only where there is no gas or solid-fuel heater.
 6. **Read, publish, hand over (months 7–12).** Residents will read the meters every month and publish the results. An outside verifier will check them.
 
 ## 4. What will change
@@ -43,7 +43,7 @@ Young women are left out of work and study far more often than young men. A 2024
 | Homes that carry out one more measure | 18 of 36 |
 | Serious injuries; unauthorised connections | 0; 0 |
 
-The targets will be written in kWh in month 5. We give no kWh or CO2 figure today, because the building is not confirmed and two official values are missing: [TEKSHIRILSIN: solar yield for the site; emission factors for Uzbekistan]. The formula is simple: CO2 avoided = metered kWh × emission factor.
+The measures on the audit list must save at least 10% of the energy the building uses in a year, solar output not counted. This floor is our own proposal, and the technical partner must confirm it. The targets will be written in kWh in month 5. We give no kWh or CO2 figure today, because the building is not confirmed and two official values are missing: [TEKSHIRILSIN: solar yield for the site; emission factors for Uzbekistan]. The formula is simple: CO2 avoided = metered kWh × emission factor.
 
 ## 5. Who will deliver it
 
@@ -61,10 +61,10 @@ ESTIMATE (TAXMINIY).
 |---|---|---|
 | Equipment, materials and work in the building | 11,308 | 38% |
 | Personnel, three part-time posts | 8,533 | 29% |
-| Training and community work | 6,384 | 22% |
+| Training and community work | 6,484 | 22% |
 | Verification and legal advice | 1,268 | 4% |
-| Administrative costs | 1,925 | 7% |
-| **Requested from SGP** | **29,418** | **100%** |
+| Administrative costs | 1,932 | 7% |
+| **Requested from SGP** | **29,525** | **100%** |
 
 Our own contribution of USD 5,558 will be volunteer work, a classroom and unpaid management time. UZTIRA pledges no cash.
 

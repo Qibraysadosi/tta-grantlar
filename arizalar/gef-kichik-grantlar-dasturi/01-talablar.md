@@ -16,10 +16,10 @@ Tekshirilmagan bitta iz bor: UNDP saytidagi [«Call for Project Proposals from N
 | 2 | Ustavdagi faoliyat loyiha mavzusiga mos | egasidan kerak | **eng muhim shart**: ustavda ekologiya yoki energiya bormi, noma'lum |
 | 3 | Davlat idorasi va tijorat tuzilmasi qatnasha olmaydi | bajarilgan | loyihani assotsiatsiya bajaradi; bino davlatniki bo'lsa, buni arizada ochiq yozing |
 | 4 | Hudud: butun O'zbekiston | bajarilgan | bino Toshkent viloyati yoki shahridan izlanadi |
-| 5 | Oddiy loyihaga 50 000 dollargacha | bajarilgan | 29 418 dollar (TAXMINIY) |
+| 5 | Oddiy loyihaga 50 000 dollargacha | bajarilgan | 29 525 dollar (TAXMINIY) |
 | 6 | O'z hissa: pul, jihoz, material, ko'ngilli mehnati, yer, bino yoki mutaxassis vaqti; foizi yozilmagan | egasidan kerak | 5 558 dollarlik natura (TAXMINIY), hech biri hali tasdiqlanmagan |
 | 7 | Mavzu: qayta tiklanuvchi energiya va energiyani tejash | bajarilgan | 03, 2-bo'lim |
-| 8 | O'lchanadigan ekologik foyda | noaniq | o'lchash rejasi va formula tayyor (04, 07); ikki rasmiy raqam yetishmaydi: quyosh unumi va emissiya koeffitsienti |
+| 8 | O'lchanadigan ekologik foyda | noaniq | o'lchash rejasi va formula tayyor (04, 07); eng kam chegara — yillik sarfning 10 foizi (o'z taklifimiz, texnik hamkor tasdiqlaydi); ikki rasmiy raqam yetishmaydi: quyosh unumi va emissiya koeffitsienti |
 | 9 | Jamoa ishtiroki | hamkordan kerak | mahalla yig'ilishi bayonnomasi kerak |
 | 10 | Ayollar va yoshlarga alohida e'tibor | bajarilgan | 24 o'rinning kamida yarmi ayollarga, kamida yarmi 18–30 yoshlilarga |
 | 11 | Berilmaydi: tijorat, siyosiy yoki diniy ish; tugagan ish; davlat idorasi o'zi bajaradigan loyiha; ekologik yangiligi va jamoa ishtiroki yo'q oddiy qurilish | bajarilgan | 03, 2-bo'limda ochiq yozilgan |
@@ -56,18 +56,18 @@ Ballar e'lon qilinmagan. Avval hujjatlar va texnik qism tekshiriladi, keyin Mill
 | Dastur ustuvorliklariga moslik | 2 | yaxshi |
 | Tashkilotning bajarish salohiyati | 3 | **zaif**: ko'rsatadigan ekologik loyiha yo'q, texnik hamkor tasdiqlanmagan |
 | Jamoa ishtiroki | 4 | reja yaxshi, dalil yo'q: yig'ilish bayonnomasi kerak |
-| O'lchanadigan ekologik foyda | 5 | usul aniq, kVt·soatdagi raqam yo'q |
+| O'lchanadigan ekologik foyda | 5 | usul aniq, eng kam chegara bor, kVt·soatdagi raqam yo'q |
 | Amaliylik | 6 | o'rta: tarmoqqa ulash tartibi tekshirilmagan |
 | Davomiylik | 7 | o'rta: bino egasining roziligi kerak |
 
 ## Byudjet qoidalari
 
-- **Eng ko'p summa:** 50 000 dollar; so'raymiz: 29 418 dollar (TAXMINIY).
+- **Eng ko'p summa:** 50 000 dollar; so'raymiz: 29 525 dollar (TAXMINIY).
 - **O'z hissa:** majburiy, foizi noma'lum. Bizniki so'ralgan summaning 19 foizi. Yangi tanlovda ko'proq so'ralsa, qaror kerak: pul va'da qilinmagan.
 - **Ma'muriy xarajat va ish haqi chegarasi:** bazadagi yozuvda yo'q. Bizda ma'muriy qism 7 foiz, ish haqi 29 foiz. Chegara past bo'lsa, avval ish haqi qisqaradi.
 - **Loyiha muddati:** noma'lum; 12 oy — bizning taklif.
 - **Valyuta:** AQSh dollari; 1 dollar = 12 071,14 so'm (Markaziy bank, 2026-12-22). To'lov qaysi valyutada va necha bo'lakda kelishi noma'lum.
-- **440 mln so'm chegarasi:** grant va o'z hissa birga 422,2 mln so'm. Loyihaning umumiy qiymati 440 mln so'mga yetsa, adliya organi ko'maklashuvchi davlat tashkilotini belgilaydi ([tartib](../../huquqiy/xorijiy-mablag-tartibi.md), 5-bo'lim). Summani oshirsangiz, shuni hisobga oling.
+- **440 mln so'm chegarasi:** grant va o'z hissa birga 423,5 mln so'm. Loyihaning umumiy qiymati 440 mln so'mga yetsa, adliya organi ko'maklashuvchi davlat tashkilotini belgilaydi ([tartib](../../huquqiy/xorijiy-mablag-tartibi.md), 5-bo'lim). Zaxira 16,5 mln so'm, ulash to'lovi, ruxsat va tibbiy ko'rik esa hali byudjetda yo'q: topshirish kuni qayta hisoblanadi.
 
 ## E'longacha: oyma-oy reja
 
@@ -77,7 +77,7 @@ Sanalar — bizning taklif. Keyingi tanlov ham may oyida e'lon qilinadi degani t
 |---|---|
 | Yanvar | Ustavni tekshirasiz va yuqoridagi uch yo'ldan birini tanlaysiz. Tepadagi izni ochib ko'rasiz |
 | Fevral | Bitta asosiy va bitta zaxira bino tanlaysiz: egasi bilan gaplashasiz, 24 oylik elektr va gaz hisobini olasiz |
-| Mart | Texnik hamkordan imzolangan xat; hamkor tom va simlarni birinchi marta ko'radi |
+| Mart | Texnik hamkordan imzolangan xat: trenerlar va nazoratchi nomi, ikkita namoyish paneli va invertorni vaqtincha berishi, 10 foizlik chegarani tasdiqlashi. Hamkor tom va simlarni birinchi marta ko'radi |
 | Aprel | Mahalla yig'ilishi va bayonnoma; uchta narx taklifi; quyosh unumi va emissiya koeffitsientining rasmiy manbasi; ichki siyosatlarni tasdiqlash |
 | 1-maydan | [UNDP O'zbekiston yangiliklarini][elon] haftada ikki marta ko'rasiz |
 

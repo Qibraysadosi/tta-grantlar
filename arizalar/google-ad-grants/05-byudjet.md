@@ -32,6 +32,7 @@ In practice the full credit is often not used (assumption). With precise keyword
 
 - **Staff time:** weeks 1–13 take 132 hours, about 10 hours a week (B1–B4, B7 and B9: 120 hours, plus 4 weeks × 3 hours). After that, 3 hours a week.
 - B7 and B8 are needed only if guidance for NGOs becomes a real service (`03`, campaign 2). Without them total B is UZS 12,300,000 (about USD 1,019).
+- B9 is our own translation. If a certified one is required, a translator's fee is added.
 - A and B are not added together. A is the value of free advertising; B is work on our side.
 - The seven pages in B2: home, about us with the mission, projects with results, and the four campaign pages.
 - B shows what the plan needs, not a confirmed contribution: [EGASI TO'LDIRADI: who does this work and who pays for it].

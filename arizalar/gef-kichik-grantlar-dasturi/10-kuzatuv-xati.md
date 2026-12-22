@@ -5,11 +5,11 @@
 [EGASI TO'LDIRADI: date]
 
 To: GEF Small Grants Programme in Uzbekistan, UNDP
-Subject: [EGASI TO'LDIRADI: title and reference number of the call]: Community Energy Team: Measured Energy Savings in a Community Building and 36 Homes
+Subject: [EGASI TO'LDIRADI: title and reference number of the call]: Community Energy Team: Measured Energy Savings in a Community Building and Energy Checks in 36 Homes
 
 Dear Sir or Madam,
 
-The Uzbekistan Education and Innovation Development Association (UZTIRA) applies for USD 29,418 (estimate, TAXMINIY) for a 12-month project in [EGASI TO'LDIRADI: building, mahalla and district].
+The Uzbekistan Education and Innovation Development Association (UZTIRA) applies for USD 29,525 (estimate, TAXMINIY) for a 12-month project in [EGASI TO'LDIRADI: building, mahalla and district].
 
 Renewable sources supplied 31% of the electricity generated in Uzbekistan in October 2026 (Ministry of Energy, 16 October 2026). We want to reduce what one community building takes from the grid and to prove the result with meters. Twenty-four residents, at least half of them women and at least half aged 18–30, will audit the building, carry out simple energy-saving work and assist a licensed company that will install a 5 kW solar system. They will also check 36 homes. The target in kilowatt-hours will be fixed before the work starts, and the readings will be published every month.
 

@@ -54,6 +54,8 @@ Google for Nonprofits opens the account; its partner Goodstack confirms the non-
 
 *Paste these answers only when the pages they describe are live on uztira.uz. If the form asks less, the same texts can be used on the website.*
 
+**If none of our own services is open** (coworking centre, guidance for NGOs, volunteering), do not send Part B: the Ad Grants request waits (`08`, risk 13).
+
 **Before pasting, delete whatever is not true on that day:**
 
 - **Courses:** every mention, until the governing body has approved the course page without the chair (annex, campaign 3). Where courses are mentioned, the centres' link to the chair is stated too.
@@ -90,7 +92,11 @@ Google for Nonprofits opens the account; its partner Goodstack confirms the non-
 
 > A free service helps only those who know about it. In 2024, 90% of people in Uzbekistan used the internet (World Bank). Someone who types "free courses for unemployed people" or "NGO annual report" into Google, in Uzbek or in Russian, already knows what they need; our ads would take them straight to the page that answers. We plan up to four small campaigns: the coworking centre, guidance for NGOs, volunteering, and free courses at partner centres run by or linked to our chair. Each one will start only when the service behind it is really open. We will not advertise paid courses, goods, political content or the brand names of partner centres.
 
-*After the search test (`06`, step 1) add one sentence with its result, for example which question had no good answer in Uzbek.*
+*The search test (`06`, step 1) has not been done yet. After it, use the version below. If every phrase had a clear answer in Uzbek, keep the one above: the need is then not confirmed.*
+
+**Long** (693 characters)
+
+> A free service helps only those who know about it. In 2024, 90% of people in Uzbekistan used the internet (World Bank), yet [EGASI TO'LDIRADI: number] of the ten phrases we typed into Google had no clear answer in Uzbek. Someone who types "free courses for unemployed people" or "NGO annual report" already knows what they need; our ads would take them to the page that answers. We plan up to four small campaigns: the coworking centre, guidance for NGOs, volunteering, and free courses at partner centres run by or linked to our chair. Each will start only when the service behind it is open. We will not advertise paid courses, goods, political content or the brand names of partner centres.
 
 ### B4. What should visitors do on your website (conversion)?
 
@@ -134,7 +140,7 @@ Google for Nonprofits opens the account; its partner Goodstack confirms the non-
 |---|---|---|
 | Click-through rate (CTR) of the whole account at least 5% every month; after two months in a row below it, the account is switched off temporarily | fund record | Few, precise keywords; our own alarm line is 6% |
 | A useful action on the site is measured and happens at least once a month | fund record | Forms and phone taps (`07`) |
-| Ads target the service area; at least two extra links (sitelinks) | fund record | Area set for each campaign; four sitelinks |
+| Ads target the service area; at least two extra links (sitelinks) | fund record | Area set for each campaign; two sitelinks that always work (about us, contacts), the others only to live pages |
 | Ads lead only to the association's own domain; a partner centre's website does not qualify | fund record | Every campaign page will be on uztira.uz |
 | Bids are set by an automated strategy; Google's surveys are answered | fund record | "Maximise conversions" from day one (name from general practice, verify) |
 | No one-word or very general keywords | from general practice, verify | At least two words each. Left out: kurslar, grant, kovorking, bepul kurs |
@@ -221,7 +227,7 @@ Google for Nonprofits opens the account; its partner Goodstack confirms the non-
 
 **Starts last, and only if all five are true:**
 
-1. The governing body has decided, without the chair and in signed minutes, that uztira.uz may present these courses, pass on applications and advertise them ([draft policy](../../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md), 4.2 and 4.4): the page and the ads may bring learners, and with them state voucher money, to centres linked to the chair. Until then the page stays offline and answers B1–B6 do not mention the courses.
+1. The governing body has decided, without the chair and in signed minutes, that uztira.uz may present these courses, pass on applications and advertise them. At least two of the voting members are independent: they do not work for these centres, are not paid by them, and are not relatives or subordinates of the chair ([draft policy](../../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md), 3, 4.2 and 4.4). The reason: the page and the ads may bring learners, and with them state voucher money, to centres linked to the chair. Until then the page stays offline and answers B1–B6 do not mention the courses.
 2. uztira.uz has its own page about these courses. It says that partner training centres run by or linked to the chair teach them, who may apply and who pays, and that other centres on the state register accept the voucher too ([voucher record](../../fondlar/kasbga-oqitish-vaucheri.md)), with a link [TEKSHIRILSIN: can the public open the register].
 3. The centres have confirmed in writing that the advertised groups are free for learners and have places.
 4. The association and each centre have signed a data agreement ([draft policy](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), annex 7).
@@ -296,9 +302,10 @@ The ads do not say "free": our facts file does not state it for these courses. A
 |---|---|---|
 | Headline 3 | UZTIRA assotsiatsiyasi (22) | Ассоциация UZTIRA (17) |
 | Sitelink 1 | Biz haqimizda (13) | О нас (5) |
-| Sitelink 2 | Kovorking markazi (17) | О коворкинге (12) |
-| Sitelink 3 | NNTlarga yordam (15) | Помощь ННО (10) |
-| Sitelink 4, after campaign 3 starts | Bepul kurslar (13) | Бесплатные курсы (16) |
+| Sitelink 2 | Aloqa (5) | Контакты (8) |
+| Sitelink 3, only if the centre is open | Kovorking markazi (17) | О коворкинге (12) |
+| Sitelink 4, only if the guidance page is live | NNTlarga yordam (15) | Помощь ННО (10) |
+| Sitelink 5, after campaign 3 starts | Bepul kurslar (13) | Бесплатные курсы (16) |
 
 - A live ad needs at least three headlines and two descriptions (from general practice, verify): headline 3 closes the gap.
 - Excluded words (negative keywords): vakansiya, ish haqi, ijara, sotiladi, pullik, referat, diplom ishi; вакансии, зарплата, аренда, продажа, платные, реферат, дипломная. The weekly check adds more.
