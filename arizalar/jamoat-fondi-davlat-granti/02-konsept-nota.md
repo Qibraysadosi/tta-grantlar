@@ -30,7 +30,7 @@ Jami 110 kishi, kamida 55 nafari ayol. Har guruhda 2 joy, jami 12 joy nogironlig
 ## 3. Nima qilamiz
 
 1. **Tayyorgarlik va xarid** (1–2-oy): tekshiruvchi, xona, chop etish va video xizmati.
-2. **Dastur va material** (1–2-oy): uch o'quv to'plami yoziladi va olti kishida sinaladi.
+2. **Dastur va material** (1–3-oy): uch o'quv to'plami yoziladi va olti kishida sinaladi.
 3. **E'lon va qabul** (2–3-oy): ochiq mezon, kirish topshirig'i.
 4. **Yoshlar kursi** (3–4-oy): to'rt tumanda 24 soatdan; xona mashq uchun ham ochiq.
 5. **O'qituvchilar kursi** (3–4-oy, 30 soat) va **hamkasblar darsi** (5–6-oy): 6 o'qituvchi o'z maktabida 10 hamkasbiga 6 soatdan dars o'tadi.
@@ -52,7 +52,7 @@ Ishga joylashish va'da qilinmaydi: kurs qisqa.
 
 Arizachi loyihani boshqaradi va hisobot beradi. Hududiy bo'linmasi davlat ijtimoiy buyurtmasi tanlovida g'olib bo'lgan va loyihani qarordan keyin olti hafta ichida ochgan. SI savodxonligi bo'yicha loyihani arizachi hali o'tkazmagan, shuning uchun trener va metodist ochiq e'lon bilan tanlanadi, natijani tashqi tashkilot tekshiradi. Hududiy davlat idoralaridan qo'llab-quvvatlash xatlari so'raladi.
 
-Arizachi rahbari o'quv markazlarini boshqaradi yoki ular bilan bog'liq. Shu markazlar nogironligi bor yoshlarga Vazirlar Mahkamasining 341-son qarori asosida SI kursini o'tadi. Loyihadan ularga pul to'lanmaydi, ularning o'quvchilari loyihaga olinmaydi.
+Arizachi rahbari o'quv markazlarini boshqaradi yoki ular bilan bog'liq. Shu markazlar nogironligi bor yoshlarga davlat qarori asosida shunga o'xshash kurs o'tadi. Loyihadan ularga pul to'lanmaydi, ularning o'quvchilari loyihaga olinmaydi.
 
 ## 6. Byudjet qisqacha (TAXMINIY)
 

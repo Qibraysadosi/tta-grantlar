@@ -4,13 +4,13 @@ Eight months, from March (M1) to October (M8). The dates follow the 2026 round: 
 
 | No. | Activity | Mar M1 | Apr M2 | May M3 | Jun M4 | Jul M5 | Aug M6 | Sep M7 | Oct M8 | Responsible |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1.1 | Children's room: fit out, check, run on 72 class days | | | ■ | ■ | ■ | ■ | ■ | | project manager, safeguarding lead |
+| 1.1 | Children's room: fit out, check, run on 72 class days, then on client days and during support meetings | | | ■ | ■ | ■ | ■ | ■ | ■ | project manager, safeguarding lead |
 | 1.2 | Training equipment: specify, tender, buy, register | ■ | ■ | ■ | ■ | | | | | project manager |
 | 1.3 | Outreach, trial sessions, selection | | ■ | ■ | ■ | | | | | project manager |
 | 1.4 | Two trade courses, 120 academic hours each | | | | ■ | ■ | ■ | | | host centre |
 | 2.1 | Learning kits (June); top-ups (September) | | | | ■ | | | ■ | | project manager |
-| 2.2 | Start-up module, two client days | | | | | | ■ | ■ | | practitioners |
-| 2.3 | Four support meetings, survey | | | | | | | ■ | ■ | project manager, practitioners |
+| 2.2 | Start-up module, two client days | | | | | | ■ | ■ | | guest trainers |
+| 2.3 | Four support meetings, survey | | | | | | | ■ | ■ | guest trainers, project manager |
 | 3.1 | Use agreement; joint check of equipment | | ■ | ■ | | | | | ■ | governing body without the chair |
 | 3.2 | Approvals, monitoring, reports | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | project manager, accountant |
 

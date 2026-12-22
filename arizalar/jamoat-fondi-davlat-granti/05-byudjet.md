@@ -23,7 +23,7 @@ NNT — nodavlat notijorat tashkiloti. Valyuta: so'm; kurs ishlatilmagan. N kodl
 | A6 | Hamkasblar darsi: trener qatnashishi | akademik soat | 12 | 100 000 | 1 200 000 | 30 | 6 o'qituvchi × 2 soat; N06 | TAXMINIY |
 | B1 | Kompyuterli o'quv xonasi ijarasi: to'rt tuman | xona-oy | 4 | 6 000 000 | 24 000 000 | 70 | 4 tuman × 1 oy, 20 o'rin, internet bilan; N10 | TAXMINIY |
 | B2 | Kompyuterli o'quv xonasi ijarasi: viloyat markazi | xona-oy | 2 | 6 000 000 | 12 000 000 | 70 | o'qituvchi va NNT guruhlari, 1 xona × 2 oy; N10 | TAXMINIY |
-| B3 | Qatnashchi to'plami: ish daftari, topshiriq varaqlari, internetsiz fayl uchun fleshka, papka | kishi | 110 | 250 000 | 27 500 000 | 70 | 80 + 15 + 15 kishi; har buyumga ikkita narx taklifi olinadi, hozir N14 — taxmin | TAXMINIY |
+| B3 | Qatnashchi to'plami: ish daftari, topshiriq varaqlari, internetsiz fayl uchun fleshka, papka va yozuv anjomi | kishi | 110 | 250 000 | 27 500 000 | 70 | 80 + 15 + 15 kishi; har buyumga ikkita narx taklifi olinadi, hozir N14 — taxmin | TAXMINIY |
 | B4 | Hamkasblar to'plami: qisqa ish daftari va dars varaqlari | kishi | 60 | 100 000 | 6 000 000 | 70 | 6 × 10 kishi; ikkita narx taklifi olinadi, hozir taxmin | TAXMINIY |
 | B5 | Video dars: syomka va montaj | video | 16 | 1 500 000 | 24 000 000 | 70 | har biri 10 daqiqagacha; N18 | TAXMINIY |
 | B6 | Cho'ntak yo'riqnoma, 16 bet | nusxa | 2 000 | 8 000 | 16 000 000 | 70 | maktablarga 900, tumanlarga 800, NNTlarga 300; taxmin | TAXMINIY |
@@ -99,12 +99,12 @@ To'liq qiymat hamma variantda bir xil (193 360 000 so'm): o'z hissa oshsa, so'ra
 
 ## 5. Eslatmalar
 
-- **To'plam narxi** (B3, B4): [EGASI TO'LDIRADI: har buyum narxi, ikkitadan taklif bo'yicha]. B3 da 250 000 o'rniga 150 000 so'm chiqsa, eng qattiq hisob grant ichida 29,19 foiz bo'ladi, chegara saqlanadi. To'liq qiymatdan hisoblansa (uchinchi satr usuli), 31,34 foiz chiqadi, shuning uchun tejalgan pul fond ruxsati bilan boshqa bevosita faoliyatga o'tadi: yo'riqnoma adadi, qo'shimcha mashq kunlari.
-- **Kichikroq chegara** (2026-yilgi hududiy tanlovlarda 54–200 mln so'm). Bitta tuman qisqarsa, so'raladi 153,7 mln, ikkitasi qisqarsa — 140,3 mln so'm; eng qattiq hisob 28,09 va 29,06 foiz. 100 mln so'mlik chegara uchun dastlabki hisob: ikki tuman va o'qituvchilar guruhi (55 kishi), 8 video, 1 300 yo'riqnoma, dastur yozishning 22 soati o'z hissadan — so'raladi 99,4 mln so'm, eng qattiq hisob 29,94 foiz. Uning to'liq jadvali aprelgacha tuziladi.
+- **To'plam narxi** (TAXMINIY, bozor so'rovi emas). B3: ish daftari 100 000 + fleshka 70 000 + topshiriq varaqlari 40 000 + papka va yozuv anjomi 40 000 = 250 000 so'm. B4: qisqa ish daftari 70 000 + dars varaqlari 30 000 = 100 000 so'm. Haqiqiy narx: [EGASI TO'LDIRADI: har buyumga ikkitadan taklif]. B3 da 250 000 o'rniga 150 000 so'm chiqsa, eng qattiq hisob grant ichida 29,19 foiz bo'ladi, chegara saqlanadi. To'liq qiymatdan hisoblansa (uchinchi satr usuli), 31,34 foiz chiqadi, shuning uchun tejalgan pul fond ruxsati bilan boshqa bevosita faoliyatga o'tadi: yo'riqnoma adadi, qo'shimcha mashq kunlari.
+- **Kichikroq chegara** (2026-yilgi hududiy tanlovlarda 54–200 mln so'm). Bitta tuman qisqarsa, so'raladi 153,7 mln, ikkitasi qisqarsa — 140,3 mln so'm; eng qattiq hisob 28,09 va 29,06 foiz. 100 mln so'mlik chegara uchun dastlabki hisob: ikki tuman va o'qituvchilar guruhi (55 kishi), 8 video, 1 300 yo'riqnoma, dastur yozishning 22 soati o'z hissadan, markaz xonasi 1,25 oy, e'lon 2 oy, moslashtirish 2 mln so'm, tekshiruv 6 kun — so'raladi 99,4 mln so'm, eng qattiq hisob 29,94 foiz, zaxira atigi 63 000 so'm. Uning to'liq jadvali aprelgacha tuziladi.
 - **Rahbar haqi** (A1) N02 (koordinator) narxida: loyiha kichik, rahbar koordinator ishini ham qiladi. N01 narxida o'z hissa 9,6 mln so'mga oshadi, grant ichidagi nisbat o'zgarmaydi.
 - **Hamkasblar darsi** (A5): haq faqat maktabdagi ish vaqtidan tashqari darsga to'lanadi, bir soatga ikki marta pul to'lanmaydi.
 - **Narx jadvalida yo'q** (taxmin, takliflar bilan tekshiriladi): B4, B6, B9, O2, O3.
-- **Jihoz** olinmaydi. Kompyuter, internet va kommunal xona ijarasi ichida; fond ularni ajratishni so'rasa, nisbat qayta hisoblanadi [TEKSHIRILSIN].
+- **Jihoz** olinmaydi. Kompyuter, internet va kommunal xona ijarasi ichida. Fond ularni ajratishni so'rasa, ijaraning ko'pi bilan 4 558 000 so'mi (12,7 foizi) cheklangan guruhga sig'adi, undan ko'pi chegarani buzadi [TEKSHIRILSIN].
 - **Yo'l xarajati** byudjetda yo'q, chunki safar 30 foizlik guruhga kiradi. Trenerning tumanga borishi soatlik haq ichida deb olindi (taxmin); o'qituvchi va NNT xodimlari viloyat markaziga o'zi yoki tashkiloti hisobidan keladi.
 - **Soliqlar** A satrlar va O1 ichida deb olindi, buxgalter tasdiqlaydi. 2027-yil 1-oktabrgacha amal qiladigan chegirma qo'shilmagan.
 - **Bir qatnashchiga:** 193 360 000 ÷ 110 = 1 757 818 so'm, shundan grantdan 1 518 727 so'm.

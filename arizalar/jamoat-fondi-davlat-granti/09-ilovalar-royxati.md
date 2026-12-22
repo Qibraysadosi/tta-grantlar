@@ -41,7 +41,7 @@ Ustavdagi maqsad, xodimlar soni va oldingi grantlar 03-faylning 1-bo'limida bir 
 
 ## Bog'liq tashkilotlar haqida ma'lumot (fondga beriladi)
 
-> Assotsiatsiya raisi bir nechta o'quv markazini boshqaradi yoki ular bilan bog'liq: [EGASI TO'LDIRADI: markazlarning rasmiy nomi, raisning ulardagi vazifasi]. Shu markazlar nogironligi bor 18–30 yoshli yoshlarga Vazirlar Mahkamasining 2022-yil 21-iyundagi 341-son qarori asosida sun'iy intellekt kursini ham o'tadi; ro'yxatlar solishtiriladi, bir odam ikki joyda sanalmaydi. Bu loyihada ularga to'lov rejalashtirilmagan: 0 so'm. Raisning loyihadan oladigan haqi: [EGASI TO'LDIRADI: «yo'q» yoki miqdori]. Reja o'zgarib, markaz xaridda qatnashmoqchi bo'lsa, fond oldindan yozma xabardor qilinadi, rais muhokama, ovoz berish, imzolash, qabul qilish va to'lovda qatnashmaydi, narx kamida ikki mustaqil taklif bilan solishtiriladi, ishni mustaqil odam qabul qiladi.
+> Assotsiatsiya raisi bir nechta o'quv markazini boshqaradi yoki ular bilan bog'liq: [EGASI TO'LDIRADI: markazlarning rasmiy nomi, raisning ulardagi vazifasi]. Shu markazlar nogironligi bor 18–30 yoshli yoshlarga Vazirlar Mahkamasining 2022-yil 21-iyundagi 341-son qarori asosida sun'iy intellekt kursini ham o'tadi; shu kursda o'qiyotgan yoki o'qib bo'lgan odam loyihaga olinmaydi: bu qabul varag'ida so'raladi, ro'yxatlar almashilmaydi. Bu loyihada ularga to'lov rejalashtirilmagan: 0 so'm. Raisning loyihadan oladigan haqi: [EGASI TO'LDIRADI: «yo'q» yoki miqdori]. Reja o'zgarib, markaz xaridda qatnashmoqchi bo'lsa, fond oldindan yozma xabardor qilinadi, rais muhokama, ovoz berish, imzolash, qabul qilish va to'lovda qatnashmaydi, narx kamida ikki mustaqil taklif bilan solishtiriladi, ishni mustaqil odam qabul qiladi.
 
 Egasi uchun:
 

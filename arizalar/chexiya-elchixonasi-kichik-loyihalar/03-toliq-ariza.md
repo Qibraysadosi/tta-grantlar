@@ -85,25 +85,19 @@ The research is mixed. A J-PAL review covers 28 randomised studies of vocational
 | Objective | Result | Target | When |
 |---|---|---|---|
 | 1. Make it possible to attend and finish | **Outcome 1:** women finish a trade course | 18 of 24 | mid-September |
-| | Output 1.1: a safe children's room works on all class days | 72 days, 12 places; at least 10 women use it | mid-June to mid-September |
-| | Output 1.2: training places for two trades are equipped | 6 hairdressing workstations, 6 photo and video sets | mid-June |
-| | Output 1.3: women are selected by open rules and start | 24 women, 12 of them in the digital trade; two courses of 120 academic hours | mid-June to late August |
 | 2. Help graduates start to earn | **Outcome 2:** graduates get their first paid work | 9 of 18 | 9 October |
-| | Output 2.1: women have their own tools | 24 kits issued, 18 kept; up to 18 top-ups | June; by 25 September |
-| | Output 2.2: graduates can price, record and find work | 24 academic hours per group, 18 one-page plans, 2 client days | mid-September |
-| | Output 2.3: graduates get support after the course | 4 meetings; at least 14 of 18 answer the survey | 9 October |
 | 3. Keep the rooms in use | **Outcome 3:** the rooms go on serving women on low incomes | at least one intake a year for three years | from November |
-| | Output 3.1: equipment is owned, registered and lent on clear conditions | use agreement signed without the chair; every item registered; about 12 kits in the shared pool | before delivery; joint check in October |
-| | Output 3.2: the cost of childcare is known and shared | one two-page note on uztira.uz | 31 October |
+
+Outputs are in [file 04](04-mantiqiy-ramka.md).
 
 **Why these targets.** They are cautious planning assumptions, not past results. We do not have the partner centres' earlier results, a graduate who does not answer the survey is not counted as working, and some mothers cannot work 20 hours a week. Nine of 18 with first paid work is a low bar on purpose: three paid orders of any size in the four to five weeks after the course. Women can start with the learning kit they already have; a top-up will be ordered as soon as the plan is accepted and arrive by 25 September at the latest. The mixed evidence in section 3 is one more reason not to promise more.
 
 ## 6. Activities and approach
 
-**1.1 Children's room.** We will furnish a room next to the classroom for up to 12 children at a time. UZTIRA will recruit two carers and one stand-in through an open announcement and check them under the child-safety rules in section 9. On all 72 class days the room will open half an hour before class and close half an hour after it. The budget has no food: mothers will bring what their child can eat, and the host will provide drinking water. This is safer for children with allergies, and it can go on after the grant. Age limits will follow the sanitary rules [TEKSHIRILSIN: permit and sanitary rules for a short-stay children's room].
-*Responsible:* project manager, safeguarding lead. *When:* fitted out mid-May to mid-June, open until mid-September. *Output:* 72 class days, at least 10 women using the room.
+**1.1 Children's room.** We will furnish a room next to the classroom for up to 12 children at a time. UZTIRA will recruit two carers and one stand-in through an open announcement and check them under our child-safety rules (section 9). On all 72 class days the room will open half an hour before class and close half an hour after it. The budget has no food: mothers will bring what their child can eat, and the host will provide drinking water and a refrigerator. This is safer for children with allergies, and it can go on after the grant. Age limits will follow the sanitary rules [TEKSHIRILSIN: permit and sanitary rules for a short-stay children's room].
+*Responsible:* project manager, safeguarding lead. *When:* fitted out mid-May to mid-June, open until mid-September, then for four meetings until 9 October. *Output:* 72 class days, at least 10 women using the room.
 
-**1.2 Training equipment.** We will sign this application only after comparing our list with the equipment the host already has. Result: [EGASI TO'LDIRADI: date; what the host has and in what condition; what is missing and why the course needs it]. The budget is to ask only for what is missing: anything the host has comes out, and the budget is rebuilt so that payments to people stay under 25%. In March we will check the list once more. If an item is no longer needed, we will ask the Embassy to let us spend the money on tools for women (lines C1 and C2). If it does not agree, we will cut line E as well. The equipment has to be UZTIRA's own for one more reason: it must be able to move if the host breaks its promises.
+**1.2 Training equipment.** We will sign this application only after comparing our list with the equipment the host already has. Result: [EGASI TO'LDIRADI: date; what the host has and in what condition; what is missing and why the course needs it]. The budget is to ask only for what is missing: anything the host has comes out, and the budget is rebuilt so that payments to people stay under 25%. In March we will check the list once more. If an item is no longer needed, we will ask the Embassy to let us spend the money on tools for women (lines C1 and C2). If it does not agree, we will cut line E as well.
 
 Suppliers will be chosen by open tender or from at least three quotes. The tender will ask for goods already in stock in Uzbekistan, and contracts will be signed only after the grant has arrived. Each item will be labelled, photographed and entered in UZTIRA's asset register.
 *Responsible:* project manager; the reviewer checks delivery. *When:* comparison before the application, bids March to mid-May, delivery by mid-June. *Output:* 6 hairdressing workstations, 2 hair-washing units, 12 training heads, 2 sterilisers, 6 photo and video sets, 4 phones to lend, a ramp and 4 assistive devices.
@@ -114,22 +108,22 @@ Suppliers will be chosen by open tender or from at least three quotes. The tende
 **1.4 Trade courses.** Each group will have 120 academic hours in ten weeks: three mornings a week, four academic hours a morning. The groups will come on alternate days, so one training room and one children's room serve both. The host centre's teachers will teach; vouchers or the host are to pay them. The first class in each trade will cover safe use of tools and chemicals, and asking before touching a client or classmate. The pass mark in the practical test is 71 of 100, the same as in the voucher scheme ([voucher resolution][VOU], paragraphs 28 and 32); one resit is possible during the start-up module. Under that scheme the host receives the second half of the money only for women who pass, so a practitioner from outside the centre will mark the test together with the teacher.
 *Responsible:* host centre; the project manager checks attendance. *When:* mid-June to late August. *Output:* two courses of 120 academic hours.
 
-**2.1 Tools.** Each woman will sign for a learning kit (about CZK 2,321) in the first week and train with it. If she finishes, it will be hers; if she leaves, it returns to a shared pool. Six more kits will be bought for that pool, so that women in later intakes can practise too. A graduate who wants to work for herself will also choose further tools, up to CZK 3,869, from a price list fixed in the tender. UZTIRA will buy them; no cash changes hands. File 05 lists what the kits contain.
+**2.1 Tools.** Each woman will sign for a learning kit (about CZK 2,321) in the first week and train with it. If she finishes, it will be hers; if she leaves, it returns to a shared pool. Six more kits, three for each trade, will be bought for that pool, so that women in later intakes can practise too. A graduate who wants to work for herself will also choose further tools, up to CZK 3,869, from a price list fixed in the tender. UZTIRA will buy them; no cash changes hands. File 05 lists what the kits contain.
 *Responsible:* project manager. *When:* kits in June, top-ups by 25 September. *Output:* 24 kits issued, 18 kept; up to 18 top-ups; 6 kits for the pool.
 
 **2.2 Start-up module and client days.** Working practitioners and a bookkeeping trainer, none of them employed by the host, will teach 24 academic hours per group in two weeks. Topics: setting a price, a simple income ledger, registering as self-employed, finding clients, hygiene, and staying safe when working at home or visiting a client. Each woman will write a one-page start-up plan. Each trade will then hold one client day for the neighbourhood at low prices.
 *Responsible:* guest trainers, project manager. *When:* late August to mid-September. *Output:* 18 plans, 2 client days.
 
-**2.3 Support group and follow-up.** Weekly meetings from mid-September will deal with practical problems: a difficult client, a wrong price, a late payment. The first survey will be on 1–9 October. Calls three and six months after the course, in early December and early March, will be made at UZTIRA's own cost.
-*Responsible:* project manager, guest trainers. *When:* mid-September to 9 October, then December and March. *Output:* 4 meetings by 9 October; at least 14 of 18 graduates answer.
+**2.3 Support group and follow-up.** Guest trainers will lead weekly meetings from mid-September on practical problems: a difficult client, a wrong price, a late payment. The children's room will also be open on the two client days, when the carers are still under contract, and during the four meetings, when the safeguarding lead and the project manager, both checked and trained, will look after the children. No extra fee is needed. Travel to these days will be paid from class days that were not attended; about 90 woman-days are needed. The first survey will be on 1–9 October. Calls three and six months after the course, in early December and early March, will be made at UZTIRA's own cost.
+*Responsible:* guest trainers, project manager. *When:* mid-September to 9 October, then December and March. *Output:* 4 meetings by 9 October; at least 14 of 18 graduates answer.
 
 **3.1 Host centre and use agreement.** The host will be chosen by open call before the application is signed; section 8 says who decides. The call will be on uztira.uz for at least 14 days. To be considered, a centre must have:
 
 - a place in the state voucher register for both trades, or a written promise to pay for the teaching itself;
-- two adjoining rooms free of charge from mid-May to mid-September, with drinking water, one of them with drainage for the hair-washing units;
+- two adjoining rooms free of charge from mid-May to mid-September, and for four short meetings until 9 October, with drinking water and a refrigerator, one of them with drainage for the hair-washing units;
 - a toilet that small children and wheelchair users can use;
 - a list of the equipment it already has, with its condition;
-- written consent to the child-safety rules (section 9) and the loan conditions (section 11).
+- written consent to the child-safety rules (file 08) and the loan conditions (section 11).
 
 Bids that meet all five conditions will be scored on one sheet. Draft weights, 100 points in all: teachers and past results in both trades 30, childcare offered after the grant 30, rooms and access 20, places for women without a voucher 10, distance for the women 10. The weights will be fixed before the call opens. The Embassy can see the scores and the minutes. The use agreement will be signed before any equipment is delivered, and in October UZTIRA and the host will check every item together.
 *Responsible:* members of the governing body without a link to any training centre. *When:* call before the application; agreement by 10 May; joint check by 31 October. *Output:* signed agreement, complete asset register.
@@ -145,19 +139,19 @@ Bids that meet all five conditions will be scored on one sheet. Draft weights, 1
 | Accountant, about quarter-time | separate accounts for the grant, financial documents | not the grant |
 | Safeguarding lead; not the chair | checks carers and room, receives reports of harm | not the grant |
 | Two carers and a stand-in | children's room | grant, line E1 |
-| Guest trainers from outside the host centre: trade practitioners, a bookkeeping trainer and a first-aid instructor | start-up module, marking, support group, first aid for the carers | grant, line E2 |
+| Guest trainers from outside the host centre: trade practitioners, a bookkeeping trainer and a first-aid instructor | start-up module, marking, support group, first aid for everyone who looks after the children | grant, line E2 |
 | Independent reviewer | four checks (section 12) | grant, line E5 |
 | Host training centre | two rooms, teachers, utilities, upkeep of equipment | vouchers and the host |
 
 - Unpaid roles: [EGASI TO'LDIRADI: who fills the first three posts and how their time is paid].
-- Host centre's commitment: [EGASI TO'LDIRADI: letter confirming 24 places on vouchers or at its own cost, two rooms free of charge and the conditions in section 11, including pay for one carer after the grant].
+- Host centre's commitment: [EGASI TO'LDIRADI: letter confirming 24 places on vouchers or at its own cost, two rooms free of charge for four months and the conditions in section 11, including pay for one carer after the grant].
 - Local partners, without payment: [EGASI TO'LDIRADI: mahalla, an organisation that helps women facing violence, an organisation of people with disabilities; attach letters if they have agreed].
 
 ## 8. Related-party disclosure
 
 UZTIRA's chair, Shohrux Yerjanov, runs or is linked to training centres. They already offer free courses in both trades, and state vouchers pay for the training of unemployed people and people on the Social Registry there. One of these centres may therefore bid to host the project. The chosen host and the chair's role in it: [EGASI TO'LDIRADI: name and role; if the host is independent, say so].
 
-**Who decides.** Members of the governing body besides the chair: [EGASI TO'LDIRADI: how many, and how many of them have no link to the chair or to any training centre]. Only members without such a link will decide on the host. If there are fewer than two of them, an outside specialist accepted by the Embassy in writing will join the decision. If the chair also heads the chosen centre, another authorised person will sign for the centre.
+**Who decides.** Members of the governing body besides the chair: [EGASI TO'LDIRADI: how many, and how many of them have no link to the chair or to any training centre; if fewer than two, the outside specialist's name and how they were chosen]. Only members without such a link will decide on the host. If there are fewer than two of them, an outside specialist with no link to the chair or to any training centre will join the decision. The application will name this person and say how they were chosen, so that the Embassy can object before it signs the grant contract. If the chair also heads the chosen centre, another authorised person will sign for the centre.
 
 A linked host would put the chair on both sides of the arrangement. These rules will apply:
 
@@ -165,24 +159,13 @@ A linked host would put the chair on both sides of the arrangement. These rules 
 2. **No grant money for the host.** The grant will pay it no rent and no teaching fees, and will buy nothing from it or from any other organisation linked to the chair. UZTIRA will hire the carers, guest trainers and reviewer itself. The chair will receive no payment from the grant.
 3. **Ownership.** UZTIRA will own the equipment. The use agreement will be approved by the governing body without the chair and signed for UZTIRA by another member. If the host is a linked centre, we will ask for the Embassy's written consent before the equipment moves in.
 4. **Independent check.** The reviewer must work for neither organisation, will visit without notice and will report to the governing body, not to the chair.
-5. **No double payment.** The same women will be on the course list and on the voucher list, so we will compare costs, not names. The ceiling price of a voucher course is set from its hours, group size, teachers' pay and upkeep ([voucher resolution][VOU], paragraph 19). Before the application is signed, and again before any purchase contract, the project manager will set the host's breakdown of that price beside budget lines B1 to B6, C1, C3, C4 and E2; the reviewer will check the comparison in June. Whatever the voucher already covers comes out of the grant, and we will tell the Embassy what was taken out. If the host cannot show a breakdown, we will treat practice materials (C3) and test marking (8 hours of E2) as covered and take them out. The host will state in writing how much voucher income it expects for women in this project: [EGASI TO'LDIRADI: number of places and amount per place]. If the host is a linked centre, the minutes will record this income as a benefit to it.
+5. **No double payment.** The same women will be on the course list and on the voucher list, so we will compare costs, not names. Before the application is signed, and again before the first purchase, the host's breakdown of the voucher price will be set beside our budget lines (file 05), and the reviewer will check it in June. Whatever the voucher covers comes out of the grant, and we will tell the Embassy. Without a breakdown we will treat practice materials (C3) and test marking as covered. Voucher income the host expects from these women: [EGASI TO'LDIRADI: number of places and amount per place]. If the host is a linked centre, the minutes will record it as a benefit to it.
 
 ## 9. Inclusion, gender and safeguarding
 
-**Child-safety rules.** They follow our draft safeguarding policy and are not weaker than it. They bind everyone who works on the project: the carers, the stand-in, the host's teachers, the guest trainers, the reviewer and UZTIRA's own people, the chair included. The host will accept them in writing before the course starts.
+**Child-safety rules.** The full rules are in [file 08](08-xavflar.md) and follow our draft safeguarding policy. In short: everyone who works on the project will be checked, interviewed and trained and will sign our code of conduct before the first day; two checked adults will look after the children from opening to closing, and a trained stand-in will replace an absent carer; a child leaves only with the mother or a person she has named in writing; the mother helps with the toilet; food is labelled and not shared; nobody photographs children without written consent; any sign of harm is reported the same day, and the competent authority is contacted at once if a child has been harmed; the safeguarding lead will visit without notice at least twice a month.
 
-1. **Who may work.** Before the first day each person shows identity and qualification papers, gives two references, is interviewed and signs our code of conduct. Each also signs a declaration that they have not been held liable or dismissed for violence, a sexual offence or harm to a child and are not under investigation; anyone who cannot sign it does not work with us. We will ask for a criminal-record certificate if the law allows it [TEKSHIRILSIN].
-2. **Training.** One hour for everyone on what is forbidden, how to report and where to find help. The carers and the stand-in also train in first aid, allergies and evacuation. The safeguarding lead completes outside training first.
-3. **Two adults.** Two checked adults stay in the room from opening to closing, and no adult is alone with a child behind a closed door. If a carer is absent, the stand-in works and receives that day's pay, so the budget does not change. Without two checked adults the room does not open.
-4. **Toilet and changing.** The mother, who is next door, is called. If she cannot come, two adults help together, never one alone.
-5. **Coming and going.** Every day is recorded. A child leaves only with the mother or a person she has named in writing. Allergies and health needs are written down on the first day.
-6. **Supervision.** The project manager fills in a risk sheet before the course starts, before the room opens and before each client day, and no high risk may remain. The safeguarding lead is present on the first two days and then visits without notice at least twice a month.
-7. **Reporting.** Any sign of harm goes to the safeguarding lead the same day, within 24 hours at the latest. The person under suspicion is kept away from the children and the women until the matter is settled. If a child has been harmed or anyone is in danger, the competent authority is contacted at once; we do not question the child or investigate ourselves. The Embassy is told without names, within the time the contract sets or, if it sets none, at once. A report about the chair or a linked centre is handled without the chair.
-8. **Photographs.** Only with the parent's written consent and if the child does not object; no surname, school, address, health or income details; not on personal phones. If consent is withdrawn, the picture is taken down within three working days.
-
-Contact details for reporting will hang in both rooms and be read out in the first class.
-
-**Disability.** We will ask what a woman or child needs, not what the diagnosis is. If a child needs one-to-one care, a third checked adult will be arranged with the mother and an organisation of people with disabilities before the course starts; the 25% limit leaves room to pay for about one month of such care. The budget has no sign-language interpreter: a full programme would take 144 hours, and the same margin would cover about 33. If a deaf woman is selected, we will look for an interpreter through an organisation of people with disabilities and tell the Embassy before the course starts.
+**Disability.** We will ask what a woman or child needs, not what the diagnosis is. If a child needs one-to-one care, a third checked adult will be arranged with the mother and an organisation of people with disabilities before the course starts. If this person has to be paid, we will ask the Embassy to move one carer-month (CZK 8,705) from the top-ups (line C2); payments to people would then be 24.7%, still under the limit. The budget has no sign-language interpreter: a full programme would take 144 hours, far more than the limit leaves room for. If a deaf woman is selected, we will look for an interpreter through an organisation of people with disabilities and tell the Embassy before the course starts.
 
 **Safety at home.** A course or an income of her own can bring pressure at home. We will not discuss a woman's attendance or earnings with relatives. A report of violence goes to the safeguarding lead the same day, and help is arranged with the woman's consent.
 
@@ -190,13 +173,7 @@ Contact details for reporting will hang in both rooms and be read out in the fir
 
 ## 10. Risks
 
-The full register is in [file 08](08-xavflar.md). The five that matter most:
-
-1. **The grant arrives late.** Approval can take 25 days and may need a second attempt. Nothing before mid-May costs money, and file 06 sets out a shorter plan.
-2. **Teaching or rooms are not confirmed.** We will not submit without the host's written commitment. Teachers' fees cannot be moved into the grant: payments to people would rise to 27.4%, above the limit.
-3. **Women leave the course.** Childcare, travel allowance, a call on the first day of absence, a waiting list for the first week.
-4. **A child is hurt.** The rules in section 9, a safety list before opening, insurance.
-5. **The children's room closes after October.** Only a centre that commits to paying at least one carer can become the host (section 11).
+The full register is in [file 08](08-xavflar.md). Three risks decide the project: the grant arrives after mid-May (file 06 has a shorter plan), no host signs the commitment (then we do not apply), and the children's room closes after October (section 11).
 
 ## 11. Sustainability: what stays after 31 October
 
@@ -210,18 +187,18 @@ The full register is in [file 08](08-xavflar.md). The five that matter most:
 
 - run at least one intake a year for at least 20 women on low incomes, free of charge for them, with the children's room open on class days;
 - pay one carer for that intake and provide a member of its staff as the second adult, for up to 10 children at a time;
-- keep the child-safety rules of section 9: both adults are checked and trained, training is repeated every year, every day is recorded, the safety list is repeated before each intake, each child is insured (about UZS 100,000, ESTIMATE, TAXMINIY), and any incident is reported to UZTIRA's safeguarding lead the same day. If these rules are not kept, the children's room closes until they are;
+- keep the child-safety rules in file 08: both adults are checked and trained, training is repeated every year, every day is recorded, the safety list is repeated before each intake, each child is insured (about UZS 100,000, ESTIMATE, TAXMINIY), and any incident is reported to UZTIRA's safeguarding lead the same day. If these rules are not kept, the children's room closes until they are;
 - repair broken items within 30 days and replace lost ones; the host expects this to cost [EGASI TO'LDIRADI: amount a year];
 - pay for utilities, and not use the equipment for paid courses that displace these groups;
 - open the rooms for a joint check once a year. We will send the result to the Embassy if it wishes.
 
-If the host breaks these conditions or closes, it must return the equipment within ten working days. The governing body will then lend it first to the runner-up from the open call and, if that centre declines, to another independent training centre or a women's organisation, and will inform the Embassy. Everything we buy can be moved, which is why the list has a mobile air conditioner and a portable ramp. The same conditions apply whether the host is linked to the chair or independent. If the grant contract sets its own rules on ownership, those come first.
+If the host breaks these conditions or closes, it must return the equipment within ten working days. The governing body will then lend it first to the runner-up from the open call and, if that centre declines, to another independent training centre or a women's organisation, and will inform the Embassy. The same conditions apply whether the host is linked to the chair or independent. If the grant contract sets its own rules on ownership, those come first.
 
 **Who pays for later intakes.** Vouchers can pay for teaching as long as the scheme continues. Childcare is the weak point. The full service of this project (two carers, supplies, insurance) will cost about CZK 59,763, or UZS 30.9 million, for one intake of 24 women. We do not assume that anyone will go on paying that.
 
-The condition for the host is therefore smaller. One carer for three months and insurance for 20 children cost about CZK 29,975, or UZS 15.5 million: some UZS 0.8 million for each of 20 women. For scale, a 2026 state order for short courses allowed about UZS 5.3 million per learner ([ngo.gov.uz][ORDERS], order No. [TEKSHIRILSIN: number]; our division, 800 million by 150 people). In exchange the host will have the equipment for three years at no charge.
+The condition for the host is therefore smaller. One carer for three months and insurance for 20 children cost about CZK 29,975, or UZS 15.5 million: some UZS 0.8 million for each of 20 women. In exchange the host will have the equipment for three years at no charge.
 
-**What later intakes will not have.** They will offer less than this project. The women will train on the shared equipment and about 12 shared kits: six bought for this purpose and six we expect back from women who leave. As the groups come on alternate days, that is one kit per woman in class. Unless another funder pays, they will not keep a kit or receive a top-up or a travel allowance. A kit to keep and travel for 20 women would cost about CZK 67,300, or UZS 34.8 million (ESTIMATE, TAXMINIY). The start-up workbook will stay free on uztira.uz, and the host's teachers may use it.
+**What later intakes will not have.** They will offer less than this project. The women will train on the shared equipment and about 12 shared kits: six bought for this purpose and six we expect back from women who leave. That is about six kits in each trade, one for every two women in class; they will work in pairs, as they do at the workstations. Unless another funder pays, they will not keep a kit or receive a top-up or a travel allowance. A kit to keep and travel for 20 women would cost about CZK 67,300, or UZS 34.8 million (ESTIMATE, TAXMINIY). The start-up workbook will stay free on uztira.uz, and the host's teachers may use it.
 
 No centre has signed this commitment yet. If none does, we will not submit the application in this form. To move back to the full service, we will send the project's cost note to the regional administration and to the Public Fund for Support of Civil Society Institutions, with a proposal to include childcare in the training they buy.
 
@@ -245,11 +222,7 @@ ESTIMATE (TAXMINIY). The full table is in [file 05](05-byudjet.md).
 | F. Administrative costs | 0 | 0% | not eligible, not requested |
 | **Total** | **426,406** | **100%** | |
 
-**The 25% limit holds even on the strictest reading.** The terms limit fees, per diems, accommodation, travel, insurance and vaccination. It is not clear whether carers, trainers and a reviewer count, so we count them all, and there is no food in the budget that could be read as a per diem: CZK 96,770 ÷ CZK 426,406 = 22.7%. The limit is CZK 106,601. If equipment comes in cheaper, the saving will buy more tools for women, not more fees.
-
-**What the grant will not pay for.** Teaching, rooms, the project manager and the accountant are needed but are not charged to the grant. File 05 lists them with an estimated value. We show no co-funding, because none is confirmed yet.
-
-**Cost per woman.** CZK 17,767 (about EUR 711) for each of the 24 women, or CZK 9,521 without the shared equipment that later intakes will use. The crown amounts will be recalculated on the day of application.
+Everything paid to or for people takes CZK 96,770, or 22.7%, on the strictest count; the limit is CZK 106,601. [File 05](05-byudjet.md) shows the calculation and the costs the grant will not pay for. We show no co-funding, because none is confirmed yet. Cost per woman: CZK 17,767 (about EUR 711).
 
 ## Sources
 
@@ -259,7 +232,7 @@ Opened on 22 December 2026.
 - World Bank, [Uzbekistan Country Gender Assessment][WB], 2024.
 - European Training Foundation (ETF), [Uzbekistan: Active Labour Market Measures for Youth][ETF], 2026.
 - J-PAL, [Vocational and skills training programs to improve labor market outcomes][JPAL], 2023.
-- State social orders, 2026: [list of orders][ORDERS] and [the association's order][NGO], ngo.gov.uz.
+- Official record of the association's state social order, 2026: [ngo.gov.uz][NGO].
 - Cabinet of Ministers of the Republic of Uzbekistan: [Resolution No. 527 of 4 October 2023][R527] on foreign funding and [Resolution No. 527 of 20 August 2025][VOU] on training vouchers. The two happen to have the same number.
 
 [MLP]: https://mzv.gov.cz/tashkent/ru/novosti/mlp_3.html
@@ -267,6 +240,5 @@ Opened on 22 December 2026.
 [ETF]: https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf
 [JPAL]: https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes
 [NGO]: https://ngo.gov.uz/contests/social-orders/118
-[ORDERS]: https://ngo.gov.uz/contests/social-orders
 [R527]: https://lex.uz/acts/-6627539
 [VOU]: https://lex.uz/docs/-7694451

@@ -16,7 +16,7 @@ Ariza shakli: nizomning 3-ilovasi (ochiq PDF) va ngo.gov.uz kabinetidagi elektro
 | 4 | Soliq va majburiy yig'im qarzi yo'q | 5.7-band | egasidan kerak | arizadan bir hafta oldin qayta tekshiring |
 | 5 | Oldingi davlat granti yoki ijtimoiy buyurtma yakunlangan deb topilgan | 5.7-band | noaniq | **birinchi xavf.** «Hamkorlik maydoni»ni assotsiatsiyaning Toshkent viloyati bo'linmasi olgan, muddati 4 oy ([tanlov][t118]). Yakuniy hisobot muddati 2027-yil 3-yanvar bo'lishi mumkin (taxmin), yakunlangani tasdiqlanmagan. Bo'linma buyurtmasi assotsiatsiyani ham to'sadimi — yuristga savol |
 | 6 | Oldingi majburiyat bajarilgan, fonddan qarz yo'q | 5.7-band | egasidan kerak | — |
-| 7 | Shu mazmundagi loyiha boshqa manba puliga qilinmayapti | 5.7-band | noaniq | Rais bilan bog'liq o'quv markazlari nogironligi bor 18–30 yoshli yoshlarga Vazirlar Mahkamasining 2022-yil 21-iyundagi 341-son qarori asosida sun'iy intellekt kursini o'tadi. Bu boshqa tashkilotlarning ishi, lekin mavzu o'xshash: 5.7-bandga tegadimi — yuristga savol. [DataCamp arizasi](../datacamp-donates/00-xulosa-uz.md) ham shu mavzuda, hali yuborilmagan; ma'qullansa, guruhlar yozma ajratiladi |
+| 7 | Shu mazmundagi loyiha boshqa manba puliga qilinmayapti | 5.7-band | noaniq | Rais bilan bog'liq o'quv markazlari nogironligi bor yoshlarga davlat qarori asosida (raqami 09-faylda) sun'iy intellekt kursini o'tadi. Bu boshqa tashkilotlarning ishi, lekin mavzu o'xshash: 5.7-bandga tegadimi — yuristga savol. [DataCamp arizasi](../datacamp-donates/00-xulosa-uz.md) ham shu mavzuda, hali yuborilmagan; ma'qullansa, guruhlar yozma ajratiladi |
 | 8 | Rahbar va hisobchi OneID tizimida, kabinetga elektron raqamli imzo (ERI) bog'langan | 5.1- va 5.2-band | egasidan kerak | [yo'riqnoma](../../tashkilot/royxatdan-otish/01-ngo-gov-uz.md) |
 | 9 | Ustav, balans, asosiy vositalar ro'yxati, qo'llab-quvvatlash va tavsiya xatlari | 5.5-band, 3-ilova | egasidan kerak | 09-fayl |
 | 10 | O'z hissa: so'ralgan summaning 5, 10 yoki 20 foizi | 5.6-band | egasidan kerak | asosiy variant 10 foizlik toifaga tuzildi: 15,74 foiz; boshqa toifalar 05-faylda |
@@ -27,13 +27,13 @@ Ariza shakli: nizomning 3-ilovasi (ochiq PDF) va ngo.gov.uz kabinetidagi elektro
 
 ## Ariza bo'limlari va chegaralar
 
-| Elektron shakl qismi | Chegara (belgi, so'z) | Qaysi faylda |
-|---|---|---|
-| Tashkilot | noma'lum | 09, «Tashkilot ma'lumotlari»; tajriba — 03, 1-bo'lim |
-| Loyiha mazmuni | noma'lum | 03; qisqasi — 02; natijalar — 04 |
-| Byudjet | noma'lum | 05 (.md va .csv) |
-| Ish rejasi | noma'lum | 06 |
-| Yuklanadigan hujjatlar | noma'lum | 09 |
+| 3-ilova qismi | Nima so'raladi (taxmin, baholash mezonlaridan) | Chegara | Javob qayerda |
+|---|---|---|---|
+| Tashkilot | nomi, rekvizitlari, tajribasi, imkoniyati | noma'lum | 09, «Tashkilot ma'lumotlari»; tajriba — 03, 1-bo'lim |
+| Loyiha mazmuni | dolzarblik, maqsadli guruh, natija, sheriklik, mexanizm | noma'lum | 03; qisqasi — 02; natijalar — 04 |
+| Byudjet | moddalar, o'z hissa, 30/70 nisbat | noma'lum | 05, 1- va 2-bo'lim; csv |
+| Ish rejasi | faoliyat, oy, mas'ul | noma'lum | 06 |
+| Yuklanadigan hujjatlar | ustav, balans, asosiy vositalar ro'yxati, xatlar (5.5-band) | noma'lum | 09 |
 
 Belgi chegarasi chiqsa, shaklga 02 matni qo'yiladi (taxminan 670 so'z), 03 dan esa faqat mezonga javob beradigan joylar olinadi. Avval 5.4, 5.7 va 2.5 qisqaradi; 2.3, 3, 4.3, 4.4 va 5.5 qisqartirilmaydi.
 
@@ -73,7 +73,7 @@ Har mezonga 5 ballik tizimda baho qo'yiladi. Guruhlar og'irligi va o'tish bali n
 | Vaqt | Ish |
 |---|---|
 | **2027-yil 3-yanvargacha (taxmin)** | «Hamkorlik maydoni» yakuniy hisoboti. Hisob: 19-avgustdagi qaror, 4 oy va grantdagi kabi 15 kun; aniq sana shartnomada |
-| fevral–mart | buyurtma yakunlangani haqida hujjat, yurist javoblari, OneID va ERI |
+| fevral–mart | buyurtma yakunlangani haqida hujjat, yurist javoblari, OneID va ERI; **fondga besh savol** (matni [10-faylda](10-kuzatuv-xati.md)): egasi o'zi so'raydi, javob yozma olinadi. Mavzusi: ish haqi o'z hissaga kirishi; bitta buyurtma yutganlar uchun foiz; 30 foizlik chegara nimadan olinishi; trener, tekshiruvchi va tarjimon haqining moddasi; ijara ichidagi internet, kommunal va kompyuter |
 | aprel | hamkor xatlari, balans, narx takliflari, boshqaruv organining raissiz qarori (bog'liq tashkilotlar bo'yicha); to'rt tumanda 100 kishilik qisqa so'rov (uyda kompyuter, sun'iy intellektdan foydalanish, javobni tekshirish, firibgar xabar), natijasi 03, 5.1 ga yoziladi; statistika va davlat dasturlari nomini yangilash |
 | 15-maygacha | xohlasangiz, keyingi yil uchun «sun'iy intellekt savodxonligi» yo'nalishini fondga taklif qilish (nizom, 2.2–2.5-bandlar) |
 | may–iyun | e'lonni shu fayl bilan solishtirish, shaklni to'ldirish |
@@ -83,9 +83,8 @@ Har mezonga 5 ballik tizimda baho qo'yiladi. Guruhlar og'irligi va o'tish bali n
 Kabinetdagi maydonlar ko'rilmagan: matn nizomning baholash guruhlari bo'yicha yozilgan. Kabinet ochilganda solishtiring:
 
 1. belgi chegaralari va byudjet jadvalining ustunlari;
-2. o'z hissa pul bo'lishi shartmi yoki mehnat va xona ham hisoblanadimi;
-3. trener haqi qaysi moddaga yoziladi: ish haqimi yoki xizmatmi;
-4. loyihaning eng uzun muddati (bizda 8 oy) va oraliq hisobot.
+2. fondning besh savolga javobi (10-fayl) shakldagi moddalarga mos kelishi;
+3. loyihaning eng uzun muddati (bizda 8 oy) va oraliq hisobot.
 
 [nizom]: https://ngo.gov.uz/assets/contest_files/bcb56cd9-925f-96eb-7409-c746e18579c4_data_lang_.pdf
 [grantlar]: https://ngo.gov.uz/contests/grant

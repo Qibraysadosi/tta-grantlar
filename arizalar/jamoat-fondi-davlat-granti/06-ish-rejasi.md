@@ -5,17 +5,17 @@ Arizachi nomi ataylab yozilmagan. NNT — nodavlat notijorat tashkiloti. Nizomda
 | № | Faoliyat | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | +15 | Mas'ul |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Tayyorgarlik va xarid | ■ | ■ | | | | | | | | loyiha rahbari, boshqaruv organi |
-| 2 | Dastur va material, olti kishida sinov | ■ | ■ | | | | | | | | trener, metodist |
+| 2 | Dastur va material, olti kishida sinov | ■ | ■ | ■ | | | | | | | trener, metodist |
 | 3 | E'lon, qabul, kirish topshirig'i | | ■ | ■ | | | | | | | loyiha rahbari, trener |
 | 4.1 | Yoshlar kursi: 1- va 2-tuman | | | ■ | | | | | | | trenerlar |
-| 4.2 | Yoshlar kursi: 3- va 4-tuman | | | | ■ | | | | | | trenerlar |
+| 4.2 | Yoshlar kursi: 3- va 4-tuman (2–4-hafta) | | | | ■ | | | | | | trenerlar |
 | 5.1 | O'qituvchilar kursi, 5 hafta | | | ■ | ■ | | | | | | trener |
 | 5.2 | Hamkasblar darsi: 6 maktab | | | | | ■ | ■ | | | | o'qituvchilar, trener |
-| 6.1 | NNT xodimlari kursi, 3 hafta | | | | ■ | | | | | | trener |
+| 6.1 | NNT xodimlari kursi, 3 hafta (2–4-hafta) | | | | ■ | | | | | | trener |
 | 6.2 | NNTlarga maslahat, 6 soat | | | | | ■ | | | | | trener |
 | 7.1 | Video darslar | | | | ■ | ■ | ■ | | | | studiya, trener |
 | 7.2 | Yo'riqnoma, materialni joylash va tarqatish | | | | | ■ | ■ | | | | loyiha rahbari |
-| 8.1 | Topshiriqlarni tashqi baholash, darsga borish | | | ■ | ■ | | | | | | tekshiruvchi |
+| 8.1 | Topshiriqlarni tashqi baholash, darsga borish | | | ■ | ■ | ■ | | | | | tekshiruvchi |
 | 8.2 | Uch oylik so'rov | | | | | | ■ | ■ | | | tekshiruvchi; loyiha rahbari aloqa ro'yxatini beradi |
 | 8.3 | Yozuvlarni tekshirish, yakuniy uchrashuv | | | | | | | ■ | ■ | | tekshiruvchi, loyiha rahbari |
 | 8.4 | Yakuniy hisobot | | | | | | | | ■ | ■ | loyiha rahbari, hisobchi |
@@ -27,8 +27,9 @@ Arizachi nomi ataylab yozilmagan. NNT — nodavlat notijorat tashkiloti. Nizomda
 | Bosqich | Oy | Isboti |
 |---|---|---|
 | Trener va metodist tanlandi, birinchi xaridlar e'lon qilindi | 1 | bayonnoma, xarid e'loni |
-| Tekshiruvchi tasdiqlandi; uch to'plam tayyor, olti kishida sinaldi | 2 | bayonnoma, to'plam, sinov yozuvi |
-| Birinchi ikki tuman natijasi ko'rildi, davom etish qarori | 3 | ballar jadvali, qaror |
+| Tekshiruvchi tasdiqlandi; umumiy qism va yoshlar to'plami tayyor, olti kishida sinaldi | 2 | bayonnoma, to'plam, sinov yozuvi |
+| O'qituvchilar to'plami (oy o'rtasi) va NNT to'plami (oy oxiri) tayyor | 3 | to'plamlar |
+| Birinchi ikki tuman ishlari 3 ish kunida baholandi, davom etish qarori | 4, birinchi hafta | ballar jadvali, qaror |
 | 110 kishilik olti guruh kursni yakunladi | 4 | davomat, yakuniy topshiriq |
 | 60 hamkasb o'qitildi | 6 | davomat, direktor xati |
 | 3 to'plam va 16 video e'lon qilindi, 2 000 nusxa tarqatildi | 6 | havola, topshirish dalolatnomasi |
@@ -43,7 +44,7 @@ Davlat xaridlari qonuni bo'yicha o'tkaziladi. Xarid turi va summa chegaralari �
 | Xarid | Satrlar | Summa, so'm | E'lon | Shartnoma |
 |---|---|---|---|---|
 | Kompyuterli xona: to'rt tuman va viloyat markazi | B1, B2 | 36 000 000 | 1-oy | 2-oy |
-| Chop etish: to'plamlar va yo'riqnoma | B3, B4, B6 | 49 500 000 | 2-oy | 2-oy, yo'riqnoma 5-oy |
+| Chop etish: to'plamlar va yo'riqnoma | B3, B4, B6 | 49 500 000 | 1-oy | 2-oy; yetkazish 2-, 3- va 5-oy |
 | Video studiya | B5 | 24 000 000 | 2-oy | 3-oy |
 | E'lon xizmati | B7 | 9 000 000 | 1-oy | 2-oy |
 | Moslashtirish: tarjimon, katta shrift, taglavha | B8, B9 | 6 600 000 | 1-oy | 2-oy |

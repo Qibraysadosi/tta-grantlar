@@ -16,7 +16,7 @@ Arizachi nomi ataylab yozilmagan. Raqamlar 03, 05, 06 va 07-fayl bilan bir xil. 
 | 3-natija | O'zbek tilida ochiq o'quv materiali bor | ochiq litsenziya bilan e'lon qilingan to'plam va video | 0 | 3 to'plam, 16 video dars | sahifa havolasi, litsenziya belgisi | mualliflar ochiq litsenziyaga rozi |
 | 3.1 | Cho'ntak yo'riqnoma tarqatiladi | topshirilgan nusxalar | 0 | 2 000 nusxa: maktablarga 900, tumanlarga 800, NNTlarga 300 | topshirish dalolatnomasi | qabul qiluvchilar tayyor |
 | Faoliyat 1 | Tayyorgarlik va xarid (A1, O1–O3) | — | — | 1–2-oy | bayonnoma, xarid e'loni, shartnomalar | xarid muddati cho'zilmaydi |
-| Faoliyat 2 | Dastur va material, olti kishida sinov (A3) | — | — | 1–2-oy | uch to'plam, sinov yozuvi | trener va metodist topiladi |
+| Faoliyat 2 | Dastur va material, olti kishida sinov (A3) | — | — | 1–3-oy | uch to'plam, sinov yozuvi | trener va metodist topiladi |
 | Faoliyat 3 | E'lon va qabul (A3, B7) | — | — | 2–3-oy | e'lon, ariza va qur'a bayonnomasi | ariza joydan ko'p |
 | Faoliyat 4 | Yoshlar kursi, to'rt tuman (A2, B1, B3, B8, B9) | — | — | 3–4-oy | davomat, dars jurnali | tumanda kompyuterli xona bor |
 | Faoliyat 5 | O'qituvchilar kursi va hamkasblar darsi (A2, A5, A6, B2–B4) | — | — | 3–6-oy | davomat, direktor roziligi | o'quv yili davom etadi |

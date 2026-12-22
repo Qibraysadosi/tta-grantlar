@@ -6,7 +6,7 @@ A5,A,Hamkasblar darsi: o'qituvchi haqi,akademik soat,36,60000,2160000,UZS,6 o'qi
 A6,A,Hamkasblar darsi: trener qatnashishi,akademik soat,12,100000,1200000,UZS,6 o'qituvchi × 2 soat; N06,TAXMINIY,30,grant
 B1,B,Kompyuterli o'quv xonasi ijarasi: to'rt tuman,xona-oy,4,6000000,24000000,UZS,"4 tuman × 1 oy, 20 o'rin, internet bilan; N10",TAXMINIY,70,grant
 B2,B,Kompyuterli o'quv xonasi ijarasi: viloyat markazi,xona-oy,2,6000000,12000000,UZS,"o'qituvchi va NNT guruhlari, 1 xona × 2 oy; N10",TAXMINIY,70,grant
-B3,B,"Qatnashchi to'plami: ish daftari, topshiriq varaqlari, internetsiz fayl uchun fleshka, papka",kishi,110,250000,27500000,UZS,"80 + 15 + 15 kishi; har buyumga ikkita narx taklifi olinadi, hozir N14 — taxmin",TAXMINIY,70,grant
+B3,B,"Qatnashchi to'plami: ish daftari, topshiriq varaqlari, internetsiz fayl uchun fleshka, papka va yozuv anjomi",kishi,110,250000,27500000,UZS,"80 + 15 + 15 kishi; har buyumga ikkita narx taklifi olinadi, hozir N14 — taxmin",TAXMINIY,70,grant
 B4,B,Hamkasblar to'plami: qisqa ish daftari va dars varaqlari,kishi,60,100000,6000000,UZS,"6 × 10 kishi; ikkita narx taklifi olinadi, hozir taxmin",TAXMINIY,70,grant
 B5,B,Video dars: syomka va montaj,video,16,1500000,24000000,UZS,har biri 10 daqiqagacha; N18,TAXMINIY,70,grant
 B6,B,"Cho'ntak yo'riqnoma, 16 bet",nusxa,2000,8000,16000000,UZS,"maktablarga 900, tumanlarga 800, NNTlarga 300; taxmin",TAXMINIY,70,grant

@@ -81,7 +81,7 @@ Toshkent viloyatida yoshlar, o'qituvchilar va NNT xodimlari SI vositasini tekshi
 
 **So'rov.** Har guruhni kursdan uch oy keyin tashqi tekshiruvchi so'raydi, loyiha rahbari faqat aloqa ro'yxatini beradi. Javob bermagan bitiruvchi ham hisobda qoladi.
 
-**To'xtash qoidasi.** 3-oyda ikki yoshlar guruhi o'qiydi. Ulardan bali oshganlar 35 foizga (maqsadning yarmi) yetmasa, dastur tuzatilmaguncha 4-oydagi guruhlar boshlanmaydi.
+**To'xtash qoidasi.** 3-oyda ikki yoshlar guruhi o'qiydi. Ulardan bali oshganlar 35 foizga (maqsadning yarmi) yetmasa, dastur tuzatilmaguncha 4-oydagi guruhlar boshlanmaydi. Buning uchun 3-oy guruhlarining ishlari birinchi bo'lib, 3 ish kunida baholanadi, 4-oy guruhlari esa oyning ikkinchi haftasida boshlanib, shu oyda tugaydi (yoshlarda haftasiga 2–3 dars).
 
 ### 2.5. Ijtimoiy ta'sir va grantdan keyin
 
@@ -140,13 +140,13 @@ Loyiha rahbari, hisobchi, bank va aloqa grantdan so'ralmaydi; jihoz va safar xar
 - bevosita faoliyatga — 121 500 000 so'm, **72,73 foiz**;
 - tekshiruv va tarjima xizmat deb olinsa, 30 foizlik guruh 19,73 foizga tushadi.
 
-Boshqa hisob usullari 05, 3-bo'limda.
+Foiz to'liq qiymatdan (o'z hissa bilan) olinsa, tekshiruv va tarjima xizmat hisoblanganda 29,56 foiz chiqadi.
 
 ### 4.4. O'z hissa
 
 Arizachi 26 300 000 so'm qo'shadi, bu so'ralgan summaning 15,74 foizi: loyiha rahbari haqi 16 800 000, hisobchi haqi 6 400 000, bank va aloqa 1 000 000, yakuniy uchrashuv 2 100 000 so'm. Manbai: [EGASI TO'LDIRADI: pul yoki mehnat, qaysi hisobdan, tasdiqlovchi hujjat].
 
-Arizachining hududiy bo'linmasi bitta ijtimoiy buyurtma yutgan. Nizomda yutmaganlarga 5, ikki marta yutganlarga kamida 10 foiz yozilgan, bir marta yutganlar haqida gap yo'q [TEKSHIRILSIN]. Shuning uchun hissa 10 foizdan yuqori olindi. Boshqa toifalar hisobi — 05, 4-bo'lim.
+Arizachining hududiy bo'linmasi bitta ijtimoiy buyurtma yutgan. Nizomda yutmaganlarga 5, ikki marta yutganlarga kamida 10 foiz yozilgan, bir marta yutganlar haqida gap yo'q [TEKSHIRILSIN]. Shuning uchun hissa 10 foizdan yuqori olindi.
 
 ### 4.5. Xarid va nazorat
 
@@ -164,9 +164,9 @@ Loyiha [TEKSHIRILSIN: aholining raqamli yoki SI ko'nikmasiga oid amaldagi davlat
 - **o'qituvchilar** — uy vazifasini SI yozib berishi mumkin, eski baholash mezoni buni hisobga olmaydi;
 - **NNT xodimlari** — hisobot va tarjimada SI vaqtni tejashi mumkin, lekin SI uydirgan raqam uchun tashkilot javob beradi.
 
-**Mavjud kurslar nega yetmaydi.** [TEKSHIRILSIN: davlat onlayn dasturining nomi, kimga, necha soat, havola] mustaqil o'qishga mo'ljallangan: qurilma, internet va odat kerak. Loyiha uch jihatdan farq qiladi: mashq kompyuterli xonada, trener yonida o'tadi; natija amaliy topshiriq bilan o'lchanadi; o'qituvchi va NNT o'z SI qoidasi bilan chiqadi. Kirish topshirig'idan 60 va undan ko'p ball olganlar shu dasturga yo'naltiriladi. Rahbar bilan bog'liq markazlarning shu mavzudagi kursi 6-bo'limda yozilgan.
+**Mavjud kurslar nega yetmaydi.** Onlayn kursga qurilma, internet va mustaqil o'qish odati kerak; loyiha shular yetishmaydigan odam bilan ishlaydi. Uch farqi bor: mashq kompyuterli xonada, trener yonida o'tadi; natija amaliy topshiriq bilan o'lchanadi; o'qituvchi va NNT o'z SI qoidasi bilan chiqadi. Kirish topshirig'idan 60 va undan ko'p ball olganlar ochiq onlayn kurslarga yo'naltiriladi. Davlatning shu mavzudagi onlayn dasturi: [TEKSHIRILSIN: nomi, kimga, necha soat, havola]. Rahbar bilan bog'liq markazlarning kursi 6-bo'limda yozilgan.
 
-**Bilmaganimiz.** Viloyatda uyida kompyuteri yo'q yoshlar ulushi, o'qituvchi va NNTlar soni bo'yicha rasmiy raqam topmadik. Qabulda har qatnashchidan uyida kompyuter va internet borligi so'raladi, javoblar hisobotda ismsiz beriladi. Arizagacha to'rt tumanda 100 kishilik qisqa so'rov rejalashtirilgan, natijasi shu yerga yoziladi.
+**Bilmaganimiz.** Viloyatda uyida kompyuteri yo'q yoshlar ulushi, o'qituvchi va NNTlar soni bo'yicha rasmiy raqam topmadik. Qabulda har qatnashchidan uyida kompyuter va internet borligi so'raladi, javoblar hisobotda ismsiz beriladi. To'rt tumandagi qisqa so'rov natijasi: [EGASI TO'LDIRADI: necha kishidan so'raldi; uyida kompyuteri yo'qlar, SI javobini tekshirmaydiganlar va firibgar xabar olganlar ulushi].
 
 ### 5.2. Hududga ta'sir
 
@@ -179,7 +179,7 @@ Har tumanda 20 yosh o'qiydi, xona bir oy davomida mashq uchun ham ochiq, 200 nus
 | № | Faoliyat | Nima qilinadi | Kim | Oy | Byudjet |
 |---|---|---|---|---|---|
 | 1 | Tayyorgarlik va xarid | tekshiruvchi tayinlanadi, trener va metodist ochiq e'lon bilan tanlanadi, xaridlar e'lon qilinadi | loyiha rahbari, boshqaruv organi | 1–2 | A1, O1–O3 |
-| 2 | Dastur va material | uch to'plam va topshiriqlar yoziladi, olti kishida sinaladi; shartnomada ochiq litsenziya bandi bo'ladi | trener, metodist | 1–2 | A3 |
+| 2 | Dastur va material | uch to'plam va topshiriqlar yoziladi, olti kishida sinaladi: yoshlar to'plami 2-oyda, qolgan ikkitasi 3-oyda tayyor; shartnomada ochiq litsenziya bandi bo'ladi | trener, metodist | 1–3 | A3 |
 | 3 | E'lon va qabul | ochiq mezon, ariza, qur'a, kirish topshirig'i (trener kalit bo'yicha tekshiradi) | loyiha rahbari, trener, tuman mas'ullari | 2–3 | A3, B7 |
 | 4 | Yoshlar kursi | to'rt guruh, 24 soatdan (8 dars); xona haftada yana 2 kun mashq uchun ochiq, uni xona egasining xodimi ochadi | trenerlar | 3–4 | A2, B1, B3, B8, B9 |
 | 5 | O'qituvchilar kursi va hamkasblar darsi | 30 soat (10 dars, haftada bir kun ikkitadan: 5 marta kelinadi); keyin 6 o'qituvchi 10 hamkasbiga 6 soatdan dars o'tadi, trener 2 soatida qatnashadi; haq faqat ish vaqtidan tashqari darsga, davomat tekshirilgach to'lanadi | trener, o'qituvchilar | 3–6 | A2, A5, A6, B2–B4 |
@@ -233,11 +233,10 @@ To'liq jadval — [08-fayl](08-xavflar.md).
 
 ## 6. Manfaatlar to'qnashuvi
 
-Arizachi rahbari o'quv markazlarini boshqaradi yoki ular bilan bog'liq. Shu markazlar nogironligi bor 18–30 yoshli yoshlarga Vazirlar Mahkamasining 2022-yil 21-iyundagi 341-son qarori asosida SI kursini o'tadi. Mavzu o'xshash, lekin bu — boshqa tashkilotlarning ishi. Shuning uchun:
+Arizachi rahbari o'quv markazlarini boshqaradi yoki ular bilan bog'liq. Shu markazlar nogironligi bor yoshlarga davlat qarori asosida shunga o'xshash kurs o'tadi; qaror raqami va markazlar nomi fondga tashkilot ma'lumotlarida beriladi. Bu — boshqa tashkilotlarning ishi. Shuning uchun:
 
 - markazlarga loyihadan pul to'lanmaydi, ularning ishi arizachi tajribasi deb yozilmaydi;
-- shu kurslarda o'qiyotgan yoki o'qib bo'lgan odam loyihaga olinmaydi va hisobga qo'shilmaydi: bu qabul varag'ida so'raladi;
-- markazlar ro'yxati fondga tashkilot ma'lumotlari bilan birga beriladi.
+- shu kurslarda o'qiyotgan yoki o'qib bo'lgan odam loyihaga olinmaydi va hisobga qo'shilmaydi: bu qabul varag'ida so'raladi.
 
 Arizachi rahbarining loyihadan oladigan haqi: [EGASI TO'LDIRADI: «yo'q» yoki vazifasi va summasi].
 

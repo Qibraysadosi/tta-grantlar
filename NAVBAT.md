@@ -66,8 +66,8 @@ Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
 - [!] G6-02 — ariza to'plami: Yevropa Ittifoqi tanlovi 187607, sherik sifatida (74 ball; matn tayyor, egasi ma'lumoti kerak)
 - [!] G6-03 — ariza to'plami: Google Ad Grants (71 ball; matn tayyor, egasi ma'lumoti kerak)
 - [ ] G6-04 — ariza to'plami: tashabbusli loyiha, Toshkent viloyati hokimligiga (K04)
-- [ ] G6-05 — ariza to'plami: Chexiya elchixonasining kichik loyihalari (K03)
-- [ ] G6-06 — ariza to'plami: Jamoat fondining davlat granti (K06)
+- [!] G6-05 — ariza to'plami: Chexiya elchixonasining kichik loyihalari (K03; 71 ball; matn tayyor, egasi ma'lumoti kerak)
+- [!] G6-06 — ariza to'plami: Jamoat fondining davlat granti (K06; 68 ball; matn tayyor, egasi ma'lumoti kerak)
 - [ ] G6-07 — ariza to'plami: GEF kichik grantlar dasturi (K11)
 - [ ] G6-08 — ariza to'plami: Yaponiya «Kusanone» granti (K02, jihoz)
 - [ ] G6-09 — ariza to'plami: Microsoft notijorat dasturi
