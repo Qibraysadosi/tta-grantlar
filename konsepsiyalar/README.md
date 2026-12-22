@@ -15,7 +15,7 @@ Summa — uch variant: kichik / o'rta / katta, mln so'm (TAXMINIY). 100 mln so'm
 | [K05. Malakani baholash va tan olish](K05-malakani-baholash-va-tan-olish.md) | hujjatsiz ustalar | 224 / 524 / 1 577 | aniq mos fond hali topilmagan |
 | [K06. Sun'iy intellekt savodxonligi](K06-suniy-intellekt-savodxonligi.md) | yoshlar, o'qituvchilar, NNTlar | 173 / 562 / 1 609 | [davlat granti](../fondlar/jamoat-fondi-davlat-granti.md); vositaga — [DataCamp](../fondlar/datacamp-donates.md) |
 | [K07. Qaytgan migrantlar](K07-qaytgan-migrantlarni-qayta-kasbga-oqitish.md) | qaytganlar va oilasi | 332 / 981 / 1 982 | ijtimoiy buyurtma |
-| [K08. Ochiq onlayn kasb kurslari](K08-ozbekcha-ochiq-onlayn-kasb-kurslari.md) | chekka tumanlar | 348 / 932 / 2 681 | aniq mos fond hali topilmagan |
+| [K08. Ochiq onlayn kasb kurslari](K08-ozbekcha-ochiq-onlayn-kasb-kurslari.md) | chekka tumanlar | 348 / 932 / 2 681 | [Fransiya jamg'armasi (FID)](../fondlar/fransiya-fid-innovatsiya-jamgarmasi.md): avval tayyorgarlikka, keyin sinovga (kichik yoki o'rta variant) |
 | [K09. Bolalar to'garaklari](K09-bolalar-uchun-it-va-til-togaraklari.md) | 10–16 yosh | 384 / 742 / 1 833 | [365-son qaror](../fondlar/vm-365-togaraklar.md) (markaz orqali); qolganiga — Chexiya, Yaponiya |
 | [K10. «Hamkorlik markazi» modeli](K10-hamkorlik-markazi-modeli.md) | ishsizlar | 208 / 1 028 / 3 839 | davlat to'lovni yozma tasdiqlasa |
 | [K11. Yashil ko'nikmalar](K11-yashil-ish-orinlari-konikmalari.md) | elektrikchilar | 303 / 603 / 1 501 | [Kanada](../fondlar/kanada-cfli.md), [Schneider jamg'armasi](../fondlar/schneider-electric-foundation.md) (faqat ikki yildan uzun loyihaga), [GEF](../fondlar/gef-kichik-grantlar-dasturi.md) |

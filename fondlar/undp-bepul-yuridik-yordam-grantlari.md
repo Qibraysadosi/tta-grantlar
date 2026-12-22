@@ -30,7 +30,7 @@ konsepsiyalar: []
 
 ## Qisqacha
 
-Dastur muhtoj odamlarga bepul yuridik yordam beradigan nodavlat notijorat tashkilotlarini (NNT) qo'llaydi. Uni Birlashgan Millatlar Tashkilotining Taraqqiyot dasturi (UNDP) qonun ustuvorligi loyihasi doirasida yuritadi, puli Finlandiyadan ([2026-yil natijalari](https://www.undp.org/uzbekistan/press-releases/five-civil-society-organizations-selected-under-the2026-low-value-grants-programme-expand-access-justice-across-uzbekistan)). 2025-yilgi turni UNDP Adliya vazirligi bilan birga o'tkazgan. Oxirgi qabul 2026-yil mart–aprelda bo'lgan, **hozir ochiq tanlov ko'rinmadi**. 2027-yilgi tur haqida e'lon topilmadi.
+Dastur muhtoj odamlarga bepul yuridik yordam beradigan nodavlat notijorat tashkilotlarini (NNT) qo'llaydi. Uni Birlashgan Millatlar Tashkilotining Taraqqiyot dasturi (UNDP) qonun ustuvorligi loyihasi doirasida yuritadi, puli Finlandiyadan ([2025-yilgi e'lon](https://www.undp.org/uzbekistan/news/call-applications-participate-low-value-grants-programme-2025), [2026-yil natijalari](https://www.undp.org/uzbekistan/press-releases/five-civil-society-organizations-selected-under-the2026-low-value-grants-programme-expand-access-justice-across-uzbekistan)). 2025-yilgi turni UNDP Adliya vazirligi bilan birga o'tkazgan. Oxirgi qabul 2026-yil mart–aprelda bo'lgan, **hozir ochiq tanlov ko'rinmadi**. 2027-yilgi tur haqida e'lon topilmadi.
 
 ## Kim ariza bera oladi
 
@@ -48,7 +48,7 @@ Uch xil ish: birlamchi yuridik maslahat, huquqiy savodxonlik tadbirlari, qonunch
 
 | | 2025-yilgi tur | 2026-yilgi tur |
 |---|---|---|
-| Qabul | 2024-yil 17-dekabr – 2025-yil 31-yanvar | mart–aprel |
+| Qabul | 2024-yil 17-dekabrda e'lon qilingan, 2025-yil 31-yanvarda ish kuni oxirida yopilgan | mart–aprel |
 | Bitta grant | 9 900 dollargacha, so'mda | aytilmagan; o'rtacha 20 000 dollarga yaqin (hisob) |
 | Jami | 50 000 dollar | qariyb 100 000 dollar |
 | Natija | ko'rilmadi | 57 arizadan 5 tasi yutgan |
@@ -57,7 +57,7 @@ O'z hissa, davomiylik va qoplanmaydigan xarajatlar ikkala sahifada ham yo'q.
 
 ## Qanday ariza beriladi
 
-2025-yilda UNDP shabloni o'zbek yoki rus tilida to'ldirilib, ilovalari bilan e-pochta orqali yuborilgan ([e'lon](https://www.undp.org/uzbekistan/news/call-applications-participate-low-value-grants-programme-2025)). Baholash mezonlari sahifada yozilmagan. 2026-yilda g'oliblar 7-iyulda e'lon qilingan. Oldingi ikki qabul dekabrda va martda boshlangan, demak, UNDP O'zbekiston yangiliklarini dekabrdan aprelgacha ko'rib turish kerak.
+2025-yilda UNDP shabloni o'zbek yoki rus tilida to'ldirilib, ilovalari bilan e-pochta orqali yuborilgan ([e'lon](https://www.undp.org/uzbekistan/news/call-applications-participate-low-value-grants-programme-2025)). Baholash mezonlari sahifada yozilmagan. 2026-yilda g'oliblar 7-iyulda e'lon qilingan. 2025-yilgi tur 2024-yil dekabrda e'lon qilingan, 2026-yilgi qabul martda boshlangan: demak, UNDP O'zbekiston yangiliklarini dekabrdan aprelgacha ko'rib turish kerak.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 

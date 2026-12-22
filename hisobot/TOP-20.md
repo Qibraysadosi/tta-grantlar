@@ -35,7 +35,7 @@
 
 **3. Davlat ijtimoiy buyurtmasi.** Siz bir marta yutgansiz: tajriba bor. 2026-yilda 29 ta buyurtma chiqqan, orasida ayollarni kasbga o'qitish ham bo'lgan. Hozir ochig'i yo'q, e'lonlar ngo.gov.uz da. Kerak: oldingi buyurtmani vaqtida yopish. [Yozuv](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md)
 
-**4. Fransiya innovatsiya jamg'armasi (FID).** Yil bo'yi ochiq, mahalliy NNT yolg'iz bera oladi, tajriba yili va audit talabi ko'rinmadi. Pul kurs o'tishga emas, yangi yechimni sinashga tayyorlanishga beriladi; keyin 200 000 yevrogacha sinov grantiga yo'l ochiladi. Eng mos g'oya — o'zbekcha onlayn kasb kurslari. To'siq: xarajat samarasi qattiq baholanadi. [Yozuv](../fondlar/fransiya-fid-innovatsiya-jamgarmasi.md)
+**4. Fransiya innovatsiya jamg'armasi (FID).** Yil bo'yi ochiq, mahalliy NNT yolg'iz bera oladi, tajriba yili va audit talabi ko'rinmadi. Pul kurs o'tishga emas, yangi yechimni sinashga tayyorlanishga beriladi; keyin 200 000 yevrogacha sinov grantiga yo'l ochiladi. Eng mos g'oya — o'zbekcha onlayn kasb kurslari. To'siq: xarajat samarasi qattiq baholanadi; ariza shakli va davlatlarning rasmiy ro'yxati hali ochib ko'rilmagan. [Yozuv](../fondlar/fransiya-fid-innovatsiya-jamgarmasi.md)
 
 **5. Davlat granti.** 2025- va 2026-yillarda uch martadan tanlov o'tgan; hududiy tanlovda ariza ancha kam bo'lgan. Ariza tashkilot nomi yashirilgan holda baholanadi. Ish haqi va jihoz kabi xarajatlar 30 foizdan oshmaydi. Kerak: oldingi buyurtma yopilgani, o'z hissa. [Yozuv](../fondlar/jamoat-fondi-davlat-granti.md)
 

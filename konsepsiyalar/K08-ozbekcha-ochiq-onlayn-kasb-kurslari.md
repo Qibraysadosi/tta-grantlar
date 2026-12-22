@@ -167,6 +167,7 @@ Siyosatlar arizadan oldin tasdiqlanishi kerak. [EGASI TO'LDIRADI: platforma qach
 
 | Fond | Nega mos | Qaysi variant |
 |---|---|---|
+| [Fransiya innovatsiyalar jamg'armasi (FID)](../fondlar/fransiya-fid-innovatsiya-jamgarmasi.md) | sinovga tayyorlov granti, 50 000 yevrogacha, yil bo'yi ochiq; kursga emas, sinov arizasini tayyorlashga; O'zbekiston davlatlar ro'yxatining ko'chirmasida bor, arizadan oldin rasmiysi qaraladi | kichikdan oldin |
 | [Google Ad Grants](../fondlar/google-ad-grants.md) | oyiga 10 000 dollarlik bepul e'lon, faqat uztira.uz sahifalariga | hammasi |
 | [MIT Solve](../fondlar/mit-solve-global-challenges.md) | sekin internetga mos yechim so'ralgan, 10 000 dollardan; prototip kerak, 2027-yil davri yopilgan | kichikdan keyin |
 | [YUNESKO mukofoti](../fondlar/unesco-king-hamad-mukofoti.md) | kamida bir yil ishlagan loyihaga 25 000 dollar; ariza Milliy komissiya yoki YUNESKO hamkori orqali | o'rtadan keyin, sherik bilan |
@@ -174,7 +175,7 @@ Siyosatlar arizadan oldin tasdiqlanishi kerak. [EGASI TO'LDIRADI: platforma qach
 | [AWS krediti](../fondlar/aws-nonprofit-kredit.md), [Canva](../fondlar/canva-nonprofits.md) | yiliga 5 000 dollargacha server, O'zbekistonga ochiqligi noaniq; slayd va muqova, assotsiatsiya shakli va davlat buyurtmasi puli to'siq bo'lishi mumkin | hammasi |
 | [Wikimedia](../fondlar/wikimedia-community-fund.md) | ochiq litsenziyali ishga 10 000 dollardan, lekin Wikimedia bilan ishlaydigan tashkilotga; shartlari eski (2023–24) | kichik, sherik bilan |
 
-Loyihani boshlashga pul beradigan aniq mos fond bazada hali yo'q.
+Eng mosi — FID, lekin u kursni darrov boshlashga pul bermaydi. Yo'l ikki qadamli: avval tayyorlov granti, keyin 200 000 yevrogacha sinov grantiga alohida ariza. Sinov grantiga kichik va o'rta variant sig'adi, katta (≈ 207 400 yevro, TAXMINIY) sig'maydi.
 
 ## Manbalar
 
