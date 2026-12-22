@@ -84,7 +84,7 @@ Har ariza uchun alohida tayyorlanadi. Loyiha taklifi, ish va monitoring rejasi a
 | 27 | **OneID**, rahbar va hisobchida — davlat platformasiga kirish uchun | D ([grant][dg]) | har kim o'zi; ro'yxatdan o'tish tartibi [TEKSHIRILSIN] | ☐ |
 | 28 | **Tashkilotning elektron raqamli imzosi** — kabinet va adliya hisoboti uchun | D ([grant][dg]), adliya ([tartib][sh]) | qayerdan va amal muddati [TEKSHIRILSIN]; kaliti faqat rahbarda tursin | ☐ |
 | 29 | **ngo.gov.uz kabineti** — davlat granti va buyurtma arizasi shu yerda topshiriladi | D ([grant][dg], [buyurtma][ib]) | OneID va elektron imzo bilan ochiladi; buyurtma hujjatlari ro'yxati [TEKSHIRILSIN] | ☐ |
-| 30 | **Xorijiy reyestrlar** — donor tashkilotni shu yerda tekshiradi | X ([AQSh][us]: SAM.gov va UEI raqami), P ([Canva][cv], [Google][gg]: Goodstack; [AWS][aws]: TechSoup) | SAM.gov 4–8 hafta olishi mumkin, oldindan boshlang, amal muddati [TEKSHIRILSIN]; qolgani — dastur tanlangach | ☐ |
+| 30 | **Xorijiy reyestrlar** — donor tashkilotni shu yerda tekshiradi | X ([AQSh][us]: SAM.gov va UEI raqami), P ([Canva][cv], [Google][gg]: Goodstack; [AWS][aws]: TechSoup) | SAM.gov 4–8 hafta olishi mumkin, oldindan boshlang, har 365 kunda yangilanadi ([yo'riqnoma](royxatdan-otish/05-sam-gov.md)); qolgani — dastur tanlangach | ☐ |
 | 31 | **Tashkilot e-maili va uztira.uz domeni** — sayt va yozishma tashkilotniki ekanini ko'rsatadi | P ([Google][gg]: domen tashkilotniki bo'lishi kerak) | domen kim nomida ekanini tekshiring; shaxsiy pochta ishlatmang (taklif) | sayt bor; domen egasi ☐ |
 
 ## Tarjima bo'yicha
