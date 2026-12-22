@@ -1,6 +1,9 @@
 # Tashkilot haqida egasi bergan faktlar (TZ.md 2.1-band va 10-bo'lim D-ilova).
 # Ariza va profillarda faqat shu yerdagi narsalar fakt sifatida ishlatiladi.
-# Manba: agar boshqacha yozilmagan bo'lsa — egasi (TZ.md 2.1-band, 2026-12-22).
+# Manba: agar boshqacha yozilmagan bo'lsa — egasi (TZ.md 2.1-band, 2026-12-22). Rasmiy saytdan olingani havolasi bilan alohida belgilangan.
+rasmiy_organlar:   # ngo.gov.uz, 2026-12-22
+  fond: "O'zbekiston Respublikasi Oliy Majlisi huzuridagi Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondi"
+  komissiya: "O'zbekiston Respublikasi Oliy Majlisi huzuridagi Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondi mablag'larini boshqarish bo'yicha Parlament komissiyasi"
 nomi_uz: "O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi"
 qisqa: "UZTIRA"
 nomi_en_ishchi: "Uzbekistan Education and Innovation Development Association"   # ustavdagi yozilishi tasdiqlanishi kerak: SAVOLLAR.md, 1-savol
@@ -22,7 +25,19 @@ yutuqlar:
       - "2026-09-29: ochilish marosimi"
       - "hokimlik va «NNT va do'stlik uyi» bilan kelishuvlar imzolangan"
       - "NNTlardan o'nga yaqin taklif olingan"
-    tasdiqlanishi_kerak: "loyiha aynan UZTIRA nomidanmi (SAVOLLAR.md, 2-savol)"
+    # Quyidagilar rasmiy manbadan (ngo.gov.uz, 2026-12-22 da ochilgan), egasi tasdiqlashi kutilmoqda:
+    rasmiy_yozuv:
+      manba: "https://ngo.gov.uz/contests/social-orders/118"
+      ariza_raqami: "15/23-IB/26-04/5"
+      oluvchi: "O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi Toshkent viloyati bo'linmasi"
+      loyiha_toliq_nomi: "«Hamkorlik maydoni»: «NNT va do'stlik uyi» negizida nodavlat notijorat tashkilotlari, yoshlar va fuqarolik jamiyati institutlari uchun zamonaviy kovorking markazini tashkil etish"
+      ajratilgan_summa: "340 000 000 so'm"
+      muddat: "4 oy"
+      buyurtmachi: "Toshkent viloyati hokimligi"
+      tanlov_davri: "2026-06-22 – 2026-07-22"
+      raqobat: "8 arizadan 1 tasi qo'llab-quvvatlangan"
+      buyurtma_talablari: "jihozlangan ish joylari (bir vaqtda 20 kishi), 40 dan ortiq fuqarolik jamiyati instituti jalb qilinadigan o'quv seminarlari — bu buyurtma talabi, erishilgan natija emas"
+    tasdiqlanishi_kerak: "oluvchi — Toshkent viloyati bo'linmasi: u alohida yuridik shaxsmi (SAVOLLAR.md, 2-savol)"
 # Rais boshqaradigan yoki u bilan bog'liq markazlar. Arizalarda «hamkor ijrochi» deb ko'rsatiladi,
 # assotsiatsiyaning o'z ishi deb yozilmaydi.
 hamkor_oquv_markazlari_faoliyati:

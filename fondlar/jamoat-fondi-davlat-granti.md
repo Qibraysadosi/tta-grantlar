@@ -1,0 +1,99 @@
+---
+nomi: "Jamoat fondi: davlat granti"
+nomi_asl: "Davlat granti — O'zbekiston Respublikasi Oliy Majlisi huzuridagi Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondi"
+toifa: F01
+turi: grant
+mamlakat: "O'zbekiston"
+sayt: "https://ngo.gov.uz/contests/grant"
+yonalishlar: [raqamli, ayollar, yashil, fuqarolik-jamiyati]
+geografiya_mos: ha
+ariza_beruvchi_mos: ha
+grant_min: null
+grant_max: 200000000
+valyuta: UZS
+hamkor_moliya: "so'ralgan summaning 5 foizi (oldin yutmaganlar), kamida 10 foizi (ikki marta yutganlar), kamida 20 foizi (uch va undan ko'p marta yutganlar)"
+muddat_turi: yillik
+keyingi_muddat: null
+ariza_tili: [uz]
+ariza_usuli: "onlayn, ngo.gov.uz yagona elektron platformasi orqali"
+royxatdan_otish: "rahbar va hisobchi OneID tizimida; kabinetga tashkilotning elektron raqamli imzosi (ERI) bog'lanadi"
+manbalar:
+  - "https://ngo.gov.uz/contests/grant"
+  - "https://ngo.gov.uz/contests/grants/144"
+  - "https://ngo.gov.uz/assets/contest_files/bcb56cd9-925f-96eb-7409-c746e18579c4_data_lang_.pdf"
+tekshirilgan: 2026-12-22
+ishonch: yuqori
+moslik_bali: 74
+mehnat_hajmi: orta
+holat: yangi
+konsepsiyalar: [K06, K11, K03]
+---
+
+## Qisqacha
+
+Davlat granti — nodavlat notijorat tashkiloti (NNT) taklif qilgan ijtimoiy loyihaga tanlov asosida beriladigan pul. Uni Oliy Majlis huzuridagi Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondi beradi. G'oliblarni shu fond mablag'larini boshqarish bo'yicha Parlament komissiyasi tanlaydi. Ijtimoiy buyurtmada vazifani davlat organi belgilaydi, subsidiya esa aniq loyihaga bog'lanmaydi.
+
+Dastur ishlayapti: 2025- va 2026-yillarda uch martadan tanlov o'tgan. Hozir ochiq tanlov yo'q ([tanlovlar ro'yxati](https://ngo.gov.uz/contests/grant)).
+
+## Kim ariza bera oladi
+
+Davlat ro'yxatidan o'tgan, o'z bank hisobi va mulki bor NNT, jamoat birlashmasi, mahalla yoki ommaviy axborot vositasi. Tashkilot necha yil ishlagani bo'yicha talab nizomda yo'q ([nizom](https://ngo.gov.uz/assets/contest_files/bcb56cd9-925f-96eb-7409-c746e18579c4_data_lang_.pdf), 2025-yil 24-fevraldagi 01-10/3-son qaror ilovasi).
+
+Platforma arizani avtomatik to'sadi, agar tashkilotda quyidagilardan biri bo'lsa:
+
+- tugatilish jarayoni;
+- soliq yoki majburiy yig'im qarzi;
+- **hali yakunlangan deb topilmagan davlat granti yoki ijtimoiy buyurtma loyihasi**;
+- oldingi davlat ko'magi bo'yicha bajarilmagan majburiyat va fonddan qarz;
+- shu mazmundagi, boshqa manba puliga qilinayotgan loyiha.
+
+**Mahalliy NNT uchun xulosa: bera oladi.**
+
+## Nimani moliyalashtiradi va qancha
+
+Yo'nalishlarni har tanlovda Parlament komissiyasi belgilaydi. 2026-yil 3-tanlovida to'qqizta edi: xotin-qizlar va bolalar huquqlari, kiberxavfsizlik va raqamli ko'nikmalar, jamoatchilik nazorati, zo'ravonlikning oldini olish, bolalar himoyasida matbuot, ekologiya, yashil iqtisodiyot, konstitutsiyaviy savodxonlik, gender tengligi ([3-tanlov](https://ngo.gov.uz/contests/grants/144)). Kasbga o'qitish yo'q edi.
+
+- **Hajm:** bitta loyihaga 200 mln so'mgacha, hududiy tanlovlarda 54–200 mln.
+- **O'z hissa:** 5, 10 yoki 20 foiz, oldin necha marta yutganiga qarab.
+- **Xarajat:** ish haqi, jihoz, aloqa, kommunal, safar va bank xarajatlari birga 30 foizdan oshmaydi. Ishlatilgan jihoz olib bo'lmaydi.
+
+## Qanday ariza beriladi
+
+1. Rahbar va hisobchi OneID tizimidan o'tadi, kabinetga elektron raqamli imzo (ERI) bog'lanadi.
+2. Elektron shakl to'ldiriladi: tashkilot, loyiha mazmuni, byudjet, ish rejasi.
+3. Ustav, balans, asosiy vositalar ro'yxati, qo'llab-quvvatlash va tavsiya xatlari yuklanadi.
+
+Qabul kamida 30 kun. Ariza tashkilot nomi yashirilgan holda baholanadi: tajriba, natija, ijtimoiy sheriklik, byudjet, ijtimoiy ahamiyat. Baholashga 17–22 kun, qarordan keyin shartnomaga 5 va pulga 3 ish kuni berilgan ([nizom](https://ngo.gov.uz/assets/contest_files/bcb56cd9-925f-96eb-7409-c746e18579c4_data_lang_.pdf)).
+
+Qabul davrlari:
+
+- 2025-yil: 1–30-may, 1–30-avgust, 10-oktabr – 9-noyabr;
+- 2026-yil: 22-may – 22-iyun, 22-avgust – 22-sentabr, 22-oktabr – 22-noyabr;
+- 2027-yil: e'lon hali yo'q.
+
+## Mintaqada oldin kimni qo'llab-quvvatlagan
+
+2026-yil 3-tanlovining respublika qismida 360 arizadan 32 tasi yutgan, tanlov mablag'i 5 mlrd so'm ([natijalar](https://ngo.gov.uz/contests/grants/144)).
+
+## UZTIRA uchun
+
+K06 ga raqamli ko'nikmalar yo'nalishi mos, K11 va K03 ga yashil iqtisodiyot va gender tengligi qisman mos. Kasbga o'qitish (K01) uchun [ijtimoiy buyurtma](jamoat-fondi-ijtimoiy-buyurtma.md) yaqinroq. Hududiy tanlovda raqobat kamroq: 2026-yilda Toshkent shahrida 15–25 ariza, respublikada 345–540.
+
+| Mezon | Ball | Dalil |
+|---|---|---|
+| Mavzu mosligi (30) | 22 | Raqamli ko'nikmalarga bevosita, ayollar va yashil ko'nikmalarga qisman |
+| Ariza beruvchi mosligi (20) | 12 | NNT bera oladi, lekin bajarilayotgan ijtimoiy buyurtma arizani to'sadi |
+| Geografiya (15) | 15 | O'zbekiston davlat dasturi |
+| Grant hajmi (10) | 9 | 200 mln so'mgacha — kichik grant |
+| Muddat qulayligi (10) | 8 | Yiliga uch marta; keyingisi may atrofida kutiladi (taxmin) |
+| Yutish ehtimoli (10) | 5 | Ichki tanlov, tajriba yili shart emas; lekin 9 foizi yutgan |
+| Ariza mehnati (5) | 3 | Bitta elektron shakl va besh xil hujjat |
+| **Jami** | **74** | |
+
+## Xavf va cheklovlar
+
+- **Asosiy to'siq.** «Hamkorlik maydoni» buyurtmasini assotsiatsiyaning Toshkent viloyati bo'linmasi bajaryapti ([ngo.gov.uz](https://ngo.gov.uz/contests/social-orders/118)). U yakunlanmaguncha bo'linma nomidan ariza o'tmaydi (nizom, 5.7-band); assotsiatsiyaning o'ziga ham tegadimi — bo'linmaning huquqiy maqomiga bog'liq. 8.5-band esa bir vaqtda boshqa davlat ko'magini ham tilga oladi: yurist aniqlasin.
+- **Qattiq hisobot.** Loyiha tugagach 15 kun ichida topshiriladi; hujjatsiz xarajat qaytariladi.
+- **Shart o'zgaradi.** Yo'nalish va summa har tanlovda yangilanadi.
+
+Aniqlash kerak: bir marta yutganlar uchun o'z hissa foizi; ijtimoiy buyurtma yutug'i hisobga kiradimi; «Hamkorlik maydoni» qachon tugaydi; hududiy tanlovga qaysi NNTlar kiradi; 2027-yil sanalari.

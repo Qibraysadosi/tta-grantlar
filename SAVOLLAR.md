@@ -8,9 +8,10 @@ Repo ochiq turgan paytda bank rekvizitlari va shaxsiy hujjatlarni bu yerga yozma
 - Hozirgi taxmin: «O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi», UZTIRA; inglizcha: Uzbekistan Education and Innovation Development Association.
 - Javob:
 
-### 2. «Hamkorlik maydoni» ijtimoiy buyurtmasi aynan UZTIRA nomidan yutilganmi? Summasi va muddati qanday?
-- Nega kerak: bu — tashkilotning asosiy tajribasi; arizalarda birinchi dalil.
-- Hozirgi taxmin: UZTIRA nomidan; summa va muddat ko'rsatilmaydi.
+### 2. «Hamkorlik maydoni» buyurtmasini assotsiatsiyaning Toshkent viloyati bo'linmasi yutgan. Bo'linma alohida yuridik shaxsmi va loyiha qachon yopiladi?
+- Rasmiy saytdan topildi ([ngo.gov.uz](https://ngo.gov.uz/contests/social-orders/118), 2026-12-22): oluvchi — assotsiatsiyaning Toshkent viloyati bo'linmasi, 340 mln so'm, 4 oy, 8 arizadan bittasi yutgan. To'g'rimi?
+- Nega kerak: davlat granti nizomiga ko'ra, yopilmagan davlat granti yoki ijtimoiy buyurtmasi bor tashkilot yangi grant tanloviga kirita olmaydi. Bo'linma alohida yuridik shaxs bo'lsa, bu cheklov assotsiatsiyaning o'ziga tegmasligi mumkin (yurist bilan aniqlang).
+- Hozirgi taxmin: tajriba assotsiatsiyaniki deb ko'rsatiladi, bo'linma nomi ham aytiladi.
 - Javob:
 
 ### 3. Ustavdagi maqsad va faoliyat yo'nalishlari qanday? (matnini `kirish/` papkasiga tashlasangiz ham bo'ladi)
