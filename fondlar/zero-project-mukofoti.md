@@ -15,7 +15,7 @@ hamkor_moliya: null
 muddat_turi: yillik
 keyingi_muddat: null
 ariza_tili: [noaniq]
-ariza_usuli: "nomzod ko'rsatish; shakli yopilgan sahifada ko'rinmaydi"
+ariza_usuli: "nomzod ko'rsatish; shaklning o'zi qabul sahifasida tavsiflanmagan"
 royxatdan_otish: null
 manbalar:
   - "https://zeroproject.org/research/call-for-nominations-2027"
@@ -42,7 +42,7 @@ Istalgan mamlakatdagi tashkilot nomzod ko'rsata oladi, sohasi va kattaligi farqs
 Pul yo'qligi rasman yozilgan. Tanlanganlar quyidagilarni oladi ([qabul sahifasi](https://zeroproject.org/research/call-for-nominations-2027)):
 
 - Venada, Birlashgan Millatlar Tashkiloti (BMT) idorasida o'tadigan konferensiyada chiqish;
-- yillik hisobot va yechimlar bazasida o'rin;
+- Zero Project hisoboti va yechimlar bazasida o'rin;
 - 10 000 dan ortiq mutaxassis bor tarmoqqa a'zolik.
 
 Safar xarajati va ariza to'lovi haqida gap yo'q.

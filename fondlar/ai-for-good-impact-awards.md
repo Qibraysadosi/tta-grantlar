@@ -44,7 +44,7 @@ Eng kam ish muddati va mamlakat cheklovi yozilmagan.
 
 ## Nimani moliyalashtiradi va qancha
 
-Toifalar uchta: odamlar, sayyora, farovonlik; odatda har birida bitta g'olib. Mavzular orasida ta'lim va raqamli tenglik ham bor. G'olibga sovrin va rasmiy tan olinish, finalchilarga ITUning AI for Good sammitiga ma'ruzachi sifatida taklif beriladi ([mukofot sahifasi](https://aiforgood.itu.int/ai-for-good-impact-awards/)). Safar puli va ariza to'lovi haqida yozilmagan.
+Toifalar uchta: odamlar, sayyora, farovonlik; odatda har birida bitta g'olib. Mavzular orasida ta'lim va raqamli inklyuziya ham bor. G'olibga sovrin va rasmiy tan olinish, finalchilarga ITUning AI for Good sammitiga ma'ruzachi sifatida taklif beriladi ([mukofot sahifasi](https://aiforgood.itu.int/ai-for-good-impact-awards/)). Safar puli va ariza to'lovi haqida yozilmagan.
 
 ## Qanday ariza beriladi
 
@@ -81,7 +81,7 @@ Hozir topshiradigan narsa ko'rinmaydi. SI savodxonligi (K06) va hamkor markazlar
 
 ## Xavf va cheklovlar
 
-- **SI yechimi yo'q.** Kursni «yechim» deb ko'rsatish to'g'ri bo'lmaydi: birinchi saralashdayoq tushib qoladi.
+- **Ishlab turgan SI yechimi ma'lum emas.** Kursni «yechim» deb ko'rsatib bo'lmaydi: mukofot shartiga to'g'ri kelmaydi.
 - **Natija kerak.** UZTIRAning o'lchangan natijasi hozir ma'lum emas.
 - **Eski ma'lumot aralash.** Sahifadagi savol-javob hali 2026-yil shartlarini ko'rsatadi; 15-yanvardan keyin qayta tekshirish kerak.
 

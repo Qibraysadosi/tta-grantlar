@@ -28,7 +28,7 @@ Topilgan ikki xato K08 (yangilash narxi) va K09 (bir bolaga xarajat tarkibi) da 
 **Qoldi:**
 
 1. **341-son qaror o'qilmagan.** Butun byudjet «kursni davlat to'laydi» degan taxminga qurilgan. Davlat tarjimon, internet yoki yo'lkirani ham qoplasa, grant summasi o'zgaradi; qoplamasa, kurs puli yetishmaydi.
-2. **K06 dan farqi yozilmagan** (K06 da ham K02 tilga olinmagan). Aslida takror emas. Tayyor matn: «[K06](K06-suniy-intellekt-savodxonligi.md) dan farqi: u — 18–30 soatlik savodxonlik kursi, ish va'da qilmaydi; bu loyiha nogironligi bor yoshni moslashtirilgan sharoitda birinchi daromadgacha kuzatadi.» K06 ga shuning aksi.
+2. **K06 dan farqi yozilmagan** (K06 da ham K02 tilga olinmagan). Aslida takror emas. Tayyor matn: «[K06](../../konsepsiyalar/K06-suniy-intellekt-savodxonligi.md) dan farqi: u — 18–30 soatlik savodxonlik kursi, ish va'da qilmaydi; bu loyiha nogironligi bor yoshni moslashtirilgan sharoitda birinchi daromadgacha kuzatadi.» K06 ga shuning aksi.
 3. **Tashqi baholash.** Katta variant 137 200 dollar; 09-tartib, 4.8-band 100 000 dollardan katta loyihada tashqi baholashni talab qiladi. 75 kunning nechtasi shunga ketishi yozilmagan (K06 va K08 da yozilgan).
 4. **05-siyosat tilga olinmagan.** Mentor qatnashchi bilan yakkama-yakka ishlaydi. 4.3-banddagi tekshiruv, imzo va trening 4- yoki 9-bo'limga bir gap bilan qo'shilsin.
 5. **Yurist varaqasi byudjetda yo'q.** 9-bo'limda chora sifatida turibdi, N25 satri esa yo'q (1–2 kun, 0,9–1,8 mln so'm).
@@ -82,7 +82,7 @@ Mayda: 1-bo'limda ko'lamni ko'rsatadigan son bitta (internet, 90 foiz); bankdagi
 **Qoldi:**
 
 1. **Yozma rozilik yo'q.** Suratga olish taqiqlangan, olib ketishga ruxsat bor, lekin ota-ona yoki vasiyning shaxsiy ma'lumotga yozma roziligi (06-siyosat, 4.2-band va 2-ilova) aytilmagan.
-2. **Hamkor markaz 05-siyosatni yozma qabul qilishi yo'q** (05-siyosat, 4.7-band). Ikkalasi uchun tayyor matn, 4-bo'lim qoidalariga: «Markaz 05-siyosatni yozma qabul qiladi, bu shartnomaga kiradi. Ota-ona yoki vasiy bola ma'lumotini yig'ishga yozma rozilik beradi, bolaga ham tushuntiriladi ([06-siyosat](../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), 2-ilova).»
+2. **Hamkor markaz 05-siyosatni yozma qabul qilishi yo'q** (05-siyosat, 4.7-band). Ikkalasi uchun tayyor matn, 4-bo'lim qoidalariga: «Markaz 05-siyosatni yozma qabul qiladi, bu shartnomaga kiradi. Ota-ona yoki vasiy bola ma'lumotini yig'ishga yozma rozilik beradi, bolaga ham tushuntiriladi ([06-siyosat](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), 2-ilova).»
 3. **Tashqi baholash.** Katta variant 150 200 dollar, 09-tartib 4.8-band talabi yozilmagan.
 4. **365-son qaror** repodagi boshqa hech bir faylda yo'q: raqamning o'zi ham manbasiz.
 5. **Yengil ovqat, 12 000 so'm** `narxlar.md` da yo'q (N16 — tadbir uchun, 35 000). Taklif: N39.

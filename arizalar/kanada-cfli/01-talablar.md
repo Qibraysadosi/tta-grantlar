@@ -27,7 +27,7 @@ Ayrim boshqa davlatlarda qabul 2026-yil dekabrda ham ochiq edi. Shuning uchun sa
 | 3 | Kamida bitta mavzuga mos: inclusive governance; peace and security; growth that works for everyone; environment and climate action | [e'lon][E] | bajarilgan | «Growth that works for everyone». Ta'lim alohida mavzu emas: matn ayollarning daromadi va ishiga qurilgan, kurs — faqat kirish bosqichi |
 | 4 | Odatda 20 000–60 000, eng ko'pi 100 000 Kanada dollari | [e'lon][E] | bajarilgan | 42 761, TAXMINIY |
 | 5 | Loyiha shartnoma imzolangan kundan fevral oxirigacha | [e'lon][E] | bajarilgan | 7 oy ish, fevralda hisobot (06) |
-| 6 | Ma'muriy xarajat jami summaning 15 foizigacha | [e'lon][E] | bajarilgan | 4,7 foiz; eng qattiq hisobda 14,5 foiz |
+| 6 | Ma'muriy xarajat jami summaning 15 foizigacha | [e'lon][E] | bajarilgan | to'liq summada 4,7 foiz; loyiha rahbarining butun haqi ham sanalsa 14,5 foiz |
 | 7 | Til: ingliz yoki fransuz | [e'lon][E] | bajarilgan | 02–08 va 10 inglizcha |
 | 8 | GCKey hisobi va C@I portalida tashkilot profili | [e'lon][E] | egasidan kerak | qabul ochilgach |
 | 9 | Ariza shakli va byudjet fayli | [e'lon][E] | egasidan kerak | portal ichida, ko'rilmagan |
@@ -40,14 +40,24 @@ Ayrim boshqa davlatlarda qabul 2026-yil dekabrda ham ochiq edi. Shuning uchun sa
 | № | Talab | Manba | Holat | Izoh |
 |---|---|---|---|---|
 | 13 | Bitta manbadan yiliga 44 mln so'mdan ortiq xorijiy mablag' uchun adliya organining oldindan roziligi kerak | [527-son Nizom][N], 3- va 8-bandlar | egasidan kerak | murojaat shartnomadan keyingi birinchi haftada, birinchi to'lovgacha 45 kun ([tartib](../../huquqiy/xorijiy-mablag-tartibi.md), 6-bo'lim) |
-| 14 | Loyihaning umumiy qiymati 440 mln so'mga yetsa, ko'maklashuvchi davlat tashkiloti belgilanadi | [Nizom][N], 22-band | bajarilgan, lekin chegaraga yaqin | grant 358,0 + kutilayotgan hissa 49,2 = 407,2 mln so'm. Vaucher puli ham sanalsa va bir ayolga 2,1 mln so'mdan oshsa, chegaradan o'tiladi [TEKSHIRILSIN] |
+| 14 | Loyihaning umumiy qiymati 440 mln so'mga yetsa, ko'maklashuvchi davlat tashkiloti belgilanadi | [Nizom][N], 22-band | noaniq | vaucher puli sanalmasa 407,2 mln so'm (grant 358,0 + kutilayotgan hissa 49,2). Sanalsa, kishi boshiga 5,3 mln so'mlik narxda taxminan 530 mln. Sanaladimi — yuristga savol [TEKSHIRILSIN]. Tayyor variant: murojaatnomada davlat tashkilotini o'zimiz oldindan taklif qilamiz (05, 06) |
 | 15 | Loyiha maqsadi ustavga zid emas | [Nizom][N], 14- va 18-bandlar | egasidan kerak | zid bo'lsa, rad etiladi; ustav bandi 03, 2-bo'limga yoziladi |
 | 16 | Tadbir haqida 10 kun, chet ellik qatnashsa 20 kun oldin xabar beriladi | [tadbirlar nizomi][T] | egasidan kerak | to'rtta mijozlar kuni uchun 15-oktabrgacha (06); ular «tadbir»ga kiradimi [TEKSHIRILSIN] |
 | 17 | Har chorakda sarf haqida axborot, tugagach bir oyda natija e'lon qilinadi | [Nizom][N], 30- va 31-1-bandlar | egasidan kerak | 06 ga kiritildi |
 | 18 | Bolalar xonasiga ruxsat va sanitariya qoidasi | [TEKSHIRILSIN] | noaniq | javobsiz ariza berilmaydi; muqobili — litsenziyali bog'chada joy |
 | 19 | Ayolga berilgan asbob uning daromadi (moddiy naf) sanaladimi | [TEKSHIRILSIN], [soliq yo'riqnomasi](../../huquqiy/soliq-va-hisobot.md) | noaniq | yurist va hisobchi |
 | 20 | O'zini o'zi band qilgan shaxs sifatida ro'yxatdan o'tish tartibi, solig'i va oila nafaqasiga ta'siri | [TEKSHIRILSIN] | noaniq | ish boshlash modulidan oldin |
-| 21 | Vaucher kimga beriladi va nimani qoplaydi; o'tish bali 71 | [527-son qaror, 2025-yil 20-avgust][V], 10-, 14-, 22-, 28- va 32-bandlar | noaniq | [vaucher yozuvi](../../fondlar/kasbga-oqitish-vaucheri.md) hali mustaqil tekshirilmagan |
+| 21 | Vaucher: ishsiz odamga, avval mos bo'sh ish taklif qilingandan keyin (10- va 11-bandlar), bir marta (14-band) beriladi; kurs xarajatini qoplaydi (22-band); o'tish bali 71 (25-, 28- va 32-bandlar). Uch tomonlama shartnomada ish beruvchi kamida 6 oy ish bilan ta'minlaydi (17-band) | [527-son qaror, 2025-yil 20-avgust][V] | noaniq | narxi va hozir qaysi hududlarda ishlashi noma'lum ([vaucher yozuvi](../../fondlar/kasbga-oqitish-vaucheri.md)). Uydan ish boshlaydigan ayolga bola qarovi, yo'lkira, asbob yoki mijoz haqida qarorda hech narsa topilmadi [TEKSHIRILSIN] |
+
+## To'xtatuvchi shartlar
+
+Shulardan bittasi bajarilmasa ham ariza berilmaydi:
+
+1. markazning imzolangan xati: 28 joy, xonalar, vauchersiz ayollarni o'z hisobidan o'qitish;
+2. zo'ravonlikka uchragan ayollarga yordam beradigan tashkilotning yozma roziligi;
+3. yuristning bolalar xonasi va vaucher bo'yicha javobi (09, 12-qator);
+4. uch siyosat tasdiqlangani va markazni raissiz, bog'liqligi yo'q a'zolar tanlagani;
+5. pul kelguncha ishlatiladigan mablag': 20,6 mln so'm, to'lov 3-sentabrga qolsa 38,4 mln so'm (05).
 
 ## Ariza bo'limlari va chegaralar
 
@@ -73,9 +83,9 @@ Mezonlar va ballar e'lon qilinmagan. Faqat yangicha yondashuv va o'lchanadigan n
 | Qoida (2026-yilgi qabul) | Bizda, TAXMINIY |
 |---|---|
 | Hajm: odatda 20 000–60 000, eng ko'pi 100 000 | 42 761 Kanada dollari ≈ 358,0 mln so'm |
-| Ma'muriy xarajat 15 foizgacha | 2 006 dollar, 4,7 foiz. Loyiha rahbarining butun haqi qo'shilsa — 6 210 dollar, 14,5 foiz. Chegara — 6 414 dollar |
+| Ma'muriy xarajat 15 foizgacha | 2 006 dollar, 4,7 foiz. Loyiha rahbarining butun haqi qo'shilsa — 6 210 dollar, 14,5 foiz; 6 414 dollarlik chegaragacha atigi 204 dollar qoladi. Byudjet qisqartirilsa, bu ulush 15 foizdan oshishi mumkin: chorasi 05 da |
 | Qoplanadi: ish haqi, o'qitish, ijara, uskuna, yo'l, tarjima | satrlarning ko'pi shu turlarga kiradi; bolalar sug'urtasi (D4) va favqulodda yordam (E2) nomma-nom aytilmagan |
-| Qoplanmaydi: transport sotib olish, sovg'a, tashkilotning doimiy xarajati, mikrokredit jamg'armasi, shartnomadan oldingi xarajat | rejada yo'q. Lekin asbob to'plami sovg'a deb tushunilishi mumkin: u UZTIRA hisobida turadi, ayolga faqat elchixonaning yozma roziligi bilan o'tadi (03, 2.2) |
+| Qoplanmaydi: transport sotib olish, sovg'a, tashkilotning doimiy xarajati, mikrokredit jamg'armasi, shartnomadan oldingi xarajat | rejada yo'q. Lekin asbob to'plamlari (12 541 dollar, grantning 29 foizi) sovg'a deb tushunilishi mumkin. Uzoq ishlatiladigan narsa UZTIRA hisobida turadi va vaqtincha beriladi, sarflanadigani alohida lot bo'ladi; shaxsiy to'plam rad etilsa — umumiy asbob zaxirasi (03, 2.2) |
 | O'z hissa: talab yozilmagan | tasdiqlangani yo'q, shuning uchun ko'rsatilmadi; kutilayotgani — 49,2 mln so'm (05) |
 | Rais bilan bog'liq tashkilotlarga | 0 dollar, 0 foiz; himoya choralari 03, 8-bo'limda |
 | Valyuta | Kanada dollari. Kurs tekshiruvdagi nisbatdan: 393,5 mln so'm ≈ 47 000 dollar, ya'ni 1 dollar ≈ 8 372 so'm. **TAXMINIY, ariza kuni qayta hisoblanadi** |
@@ -122,6 +132,7 @@ Quyidagilar — yozuvchining tanlovi. Egasi ularni tasdiqlaydi yoki o'zgartiradi
 
 - 28 ayoldan 21 nafari tugatadi (75 foiz, [K03](../../konsepsiyalar/K03-ayollar-kasb-va-ozini-ozi-band-qilish.md) dagidek), 12 nafari uch oydan keyin daromad topadi;
 - raqamli yo'nalish (mobilografiya va marketing) albatta ochiladi, ikkinchisini — sartaroshlik yoki vizajni — ayollar tanlaydi;
+- «daromad topdi» degani — to'rt haftada kamida to'rtta pullik buyurtma yoki ish. Chegara past (oyiga 160 ming so'm bo'lishi ham mumkin), shuning uchun 12 soni yolg'iz yozilmaydi;
 - daromad maqsadi oyiga 800 ming so'm: K03 dagi hisob misolining yarmi, bozor ma'lumoti emas;
 - asbob ikki bosqichda: 3 mln va 2 mln so'mgacha (N40 ning 60 va 40 foizi);
 - bolalar xonasi 14 o'rinli; noyabr–yanvarda haftasiga uch kun ochiq, ona bu paytda ishga ketishi mumkin;

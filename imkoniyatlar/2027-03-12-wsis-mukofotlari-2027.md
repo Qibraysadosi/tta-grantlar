@@ -58,7 +58,7 @@ WSIS Stocktaking platformasidagi onlayn savolnoma, faqat ingliz tilida, hisob (l
 
 ## Tayyorlik: nima bor, nima yetishmaydi
 
-**Bor:** «Hamkorlik maydoni» kovorking markazi 2026-yil 29-sentabrda ochilgan, muddati 4 oy; mart oyigacha asosiy bosqichi tugashi kutiladi (bizning hisob). Uni assotsiatsiyaning Toshkent viloyati bo'linmasi olgan. Hamkor o'quv markazlarida vakansiyalar portali va nogironligi bor yoshlar uchun sun'iy intellekt kursi bor.
+**Bor:** «Hamkorlik maydoni» kovorking markazi 2026-yil 29-sentabrda ochilgan, muddati 4 oy; mart oyigacha asosiy bosqichi tugashi kutiladi (bizning hisob). Buyurtmani assotsiatsiyaning Toshkent viloyati bo'linmasi olgan. Hamkor o'quv markazlarida vakansiyalar portali va nogironligi bor yoshlar uchun sun'iy intellekt kursi bor.
 
 **Yetishmaydi:** o'lchangan natija va loyihaning raqamli qismi tavsifi. Shuning uchun belgi — «hujjat-yetishmaydi».
 

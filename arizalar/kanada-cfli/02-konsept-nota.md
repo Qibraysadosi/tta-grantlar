@@ -16,7 +16,7 @@
 
 In 2022, 93% of men and 37% of women aged 25 to 34 in Uzbekistan were in work. Asked why, about 75% of the working-age women without a job named housework and care ([World Bank, 2024][WB]; 2022 survey). This decides who shares in growth: poverty fell from 17.0% in 2021 to 5.8% in 2025, and jobs and higher wages account for 9 percentage points of that ([employment ministry on a World Bank report, 2026][POV]).
 
-Since 2025 state vouchers have paid for short courses for unemployed people ([ETF, 2026][ETF]). As far as we know, they stop at the exam [TEKSHIRILSIN]. A newly trained woman still needs childcare, tools, a first client and the confidence to name a price. The project will fill that gap. It is not an education project: the course is the entry step, and vouchers or the host should cover it.
+Since 2025 state vouchers have paid for short courses for unemployed people ([ETF, 2026][ETF]). The rules let an employer promise six months of work, but we found nothing in them on childcare, tools or help for a woman who starts on her own [TEKSHIRILSIN]. The project will fill that gap. It is not an education project: the course is the entry step, covered by vouchers or the host.
 
 ## 2. Who we will work with
 
@@ -24,7 +24,7 @@ We will enrol 28 adult women (18+) from low-income households who have no regula
 
 ## 3. What we will do
 
-1. **Select (July to mid-August).** Applicants will try hairdressing, make-up, and smartphone photo and video with social media marketing. The digital trade will open in any case; they will choose between the other two. Meanwhile the justice authority will review the foreign funding.
+1. **Select (July to mid-August).** Applicants will try hairdressing, make-up, and smartphone photo and video with social media marketing. The digital trade will open in any case; they will choose between the other two.
 2. **Train, with childcare (6 September to 29 October).** The host centre will teach 120 academic hours of the trade. On Fridays guest trainers will cover prices, a ledger, clients, registration as self-employed and safe work. A children's room with checked carers will open on every course day.
 3. **Equip in two steps.** Each graduate will receive a basic tool set (up to CAD 358) and in December will choose further tools (up to CAD 239) from her own ledger. No cash will be paid.
 4. **Find first clients (October to January).** Four client days, visits to 30 small firms, advertising. A paid job counts as much as self-employment.
@@ -40,15 +40,15 @@ We will enrol 28 adult women (18+) from low-income households who have no regula
 | The earnings are worth the effort | 6 keep at least UZS 800,000 a month (about CAD 96) after costs | income bands, compared with August |
 | Women work openly | 8 of 28 | registration as self-employed or a written contract |
 
-These are planning targets, and we guarantee nobody a job. An independent evaluator will interview every woman we report as earning.
+These are planning targets, and we guarantee nobody a job. Four orders can mean as little as UZS 160,000 a month (about CAD 19), so the 12 will always be reported together with the 7 and the 6. An independent evaluator will interview every woman we report as earning.
 
 ## 5. Who will deliver it
 
-UZTIRA is an NGO, a non-profit association registered in 2021 and again in 2022. Its Tashkent region branch received a state social order worth UZS 340 million in August 2026, to set up a coworking centre in Nurafshon; of eight applications, only ours was funded ([record][NGO]). The amount is similar; the work did not involve women's employment or childcare. Our experience with women's projects: [EGASI TO'LDIRADI: what, when, how many women; if none, say so].
+UZTIRA is an NGO, a non-profit association registered in 2021 and again in 2022. Its Tashkent region branch received a state social order worth UZS 340 million in August 2026, to set up a coworking centre in Nurafshon; of eight applications, only the branch's was funded ([record][NGO]). The amount is similar; the work did not involve women's employment or childcare. Our experience with women's projects: [EGASI TO'LDIRADI: what, when, how many women; if none, say so].
 
 **Related party.** Shohrux Yerjanov, our chair, also runs or is linked to training centres. One of these may apply to host the course. Governing body members without such a link will choose the host by open call before we apply. The host and other organizations linked to the chair will receive CAD 0, or 0% of the grant.
 
-**Safety.** Earning money can bring pressure or violence at home. A paid safeguarding lead will talk with each woman in private, handle complaints and arrange help with her consent.
+**Safety.** Earning money can bring pressure or violence at home. A paid safeguarding lead will talk with each woman in private, handle complaints and arrange help with her consent. We will not apply without a partner organization that helps women facing violence.
 
 ## 6. Budget at a glance
 
@@ -67,7 +67,7 @@ ESTIMATE (TAXMINIY); full table in [file 05](05-byudjet.md).
 
 ## 7. After the grant
 
-The women will keep their trade, clients, ledger and, if the Embassy agrees, their tools. The workbook will be free on uztira.uz. Paid mentors, tool sets and childcare will stop without new money. In February we will publish what it cost to bring one woman to paid work and propose that state-funded courses include childcare and start-up support.
+The women will keep their trade, clients, ledger and, if the Embassy agrees, their tools. Paid mentors, tool sets and childcare will stop without new money. In February we will publish what it cost to bring one woman to paid work and propose that state-funded courses include childcare and start-up support.
 
 ## Sources
 

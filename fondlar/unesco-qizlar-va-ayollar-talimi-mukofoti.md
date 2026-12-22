@@ -78,7 +78,7 @@ Mavzusi K03 ga yaqin (kam ta'minlangan ayollar uchun kasb), lekin K03 hali g'oya
 
 ## Xavf va cheklovlar
 
-- **Ikki yillik loyiha yo'q.** Kasb kurslarini hamkor markazlar o'tadi, ularning ayollar bo'yicha o'lchangan natijasi ma'lum emas.
+- **Ikki yillik loyiha tasdiqlanmagan.** Kasb kurslarini hamkor markazlar o'tadi, ularning ayollar bo'yicha o'lchangan natijasi ma'lum emas.
 - **Qaror bizga bog'liq emas.** Hukumat butun mamlakatdan ko'pi bilan uchta nomzod ko'rsatadi.
 - **Tashqi tasdiqqa vaqt kerak.** Milliy komissiya bilan gaplashish e'londan oldin boshlanishi lozim.
 

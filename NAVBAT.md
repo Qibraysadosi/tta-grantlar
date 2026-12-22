@@ -73,8 +73,8 @@ Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
 - [!] G6-09 — ariza to'plami: Microsoft notijorat dasturi (69 ball; matn tayyor, egasi ma'lumoti kerak)
 - [ ] G6-10 — ariza to'plami: Kanada mahalliy tashabbuslar jamg'armasi (K03)
 - [ ] G6-11 — ariza to'plami: Fransiya FID, sinovga tayyorlov granti (K08)
-- [ ] G6-12 — ariza to'plami
-- [ ] G6-13 — ariza to'plami
+- [ ] G6-12 — ariza to'plami: WSIS mukofotlari 2027 (raqamli loyiha, 12-martgacha)
+- [ ] G6-13 — ariza to'plami: Yevropa Ittifoqi va UNDP, korrupsiyaga qarshi kichik grant
 - [ ] G6-14 — ariza to'plami
 - [ ] G6-15 — ariza to'plami
 - [ ] G6-16 — ariza to'plami

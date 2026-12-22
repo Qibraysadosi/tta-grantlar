@@ -27,8 +27,10 @@ The 2026 page was last changed on 8 April and the call closed on 30 April, so th
 | February | Lawyer's answers on the children's room, tools, benefits and vouchers | written answer |
 | February | Three policies approved: safeguarding, conflict of interest, complaints | minutes |
 | February | At least ten women interviewed and the plan corrected | summary without names |
+| February | An organization that helps women facing violence agrees in writing to take our referrals; without it we will not apply | letter |
 | March | Host chosen by open call without the chair; its voucher price compared with our budget | minutes, comparison sheet |
-| March | Quotes for the tool sets; safeguarding lead, evaluator and partner organization agreed | quotes, letters |
+| March | Prices and demand checked with ten working tradeswomen and ten small firms | survey sheet |
+| March | Quotes for the tool sets; safeguarding lead and evaluator agreed; money for the weeks before the first transfer secured (file 05) | quotes, letters, bank statement |
 | when the call opens | Form, budget file, exchange rate and dates updated | — |
 
 ## Week by week
@@ -36,15 +38,15 @@ The 2026 page was last changed on 8 April and the call closed on 30 April, so th
 | Week | Dates | Milestone | Evidence |
 |---|---|---|---|
 | — | 1 July | Agreement signed | agreement |
-| 1 | 5–11 July | Application to the justice authority filed by 9 July; places announced | portal receipt, link |
+| 1 | 5–11 July | Application to the justice authority filed by 9 July, with a state body proposed to assist (file 05); places announced | portal receipt, link |
 | 2 | 12–18 July | First information mornings in mahallas; carers' posts announced | attendance lists |
-| 3 | 19–25 July | Prices and demand checked with ten working tradeswomen and ten small firms | survey sheet |
+| 3 | 19–25 July | Information mornings continue; tender documents for the tool sets drafted | attendance lists, draft |
 | 4 | 26 July–1 August | Women helped to request vouchers; carers interviewed | list of requests, interview notes |
 | 5 | 2–8 August | Trial sessions in three trades; latest date for the justice authority's answer (3 August) | sign-in sheets, reply |
-| 6 | 9–15 August | 28 women and a waiting list selected; private talks with the safeguarding lead; baseline survey | record of the draw, survey file |
-| 7 | 16–22 August | First transfer expected (45 days after signature: 15 August); carers hired | bank statement, contracts |
-| 8 | 23–29 August | Children's room fitted; carers trained; evaluator checks the baseline | delivery notes, training list, note |
-| 9 | 30 August–5 September | Safety check of the room; introduction day; council elected (1 September is a public holiday) | signed risk sheet, minutes |
+| 6 | 9–15 August | 28 women and a waiting list selected; private talks with the safeguarding lead begin; baseline survey | record of the draw, survey file |
+| 7 | 16–22 August | First transfer expected (45 days after signature: 15 August); carers chosen, contracts from 1 September | bank statement, contracts |
+| 8 | 23–29 August | Children's room fitted; evaluator checks the baseline | delivery notes, note |
+| 9 | 30 August–5 September | Carers trained; safety check of the room; private talks finished; introduction day; council elected (1 September is a public holiday) | training list, signed risk sheet, minutes |
 | 10 | 6–12 September | Courses start on 6 September; council settles the tool list; tender opens | sign-in sheets, tender notice |
 | 11 | 13–19 September | Start-up module starts on 17 September | sign-in sheets |
 | 12 | 20–26 September | Tool bids opened, with a council member watching; open call for mentors | bid record, call |
@@ -83,16 +85,19 @@ After the project: result reported on the justice authority's portal by 25 March
 
 The children's room will open half an hour before the morning class and close half an hour after the afternoon class. From 2 November to 29 January it will open on Tuesday, Thursday and Saturday mornings, with a week's break at New Year: 12 weeks × 3 = 36 mornings.
 
+**Client days.** All four fall on Saturdays, when the room is open too. The coordinator will run the event with the mentors. The two carers will be with the children as usual, and the project manager will be the third checked adult in the building.
+
 ## When the money arrives
 
 Foreign money above 100 base calculation units a year from one source (UZS 44 million today) needs, as a rule, the justice authority's consent before it arrives. The request has to be filed at least 20 days ahead; the review takes 15 days and can be extended by up to 10 ([foreign-funding resolution][R527]). We plan 45 days between signature and the first transfer.
 
 | First transfer | What we will do |
 |---|---|
-| by 3 September | the plan above |
-| 4 to 10 September | courses start by 20 September and end by 12 November; the survey moves to 7–12 February and the final report to 25 February |
+| by 22 August | the plan above |
+| 23 August to 3 September | the plan above only if UZTIRA can advance about UZS 38.4 million (CAD 4,587) by the end of August; if it cannot, the next row applies |
+| 4 to 10 September | the children's room is fitted after the transfer; courses start by 20 September and end by 12 November; the survey moves to 7–12 February and the final report to 25 February |
 | 11 September to 8 October | courses start by 18 October and end by 10 December; the final report gives results after two months, and the three-month result follows in mid-March at UZTIRA's own cost |
-| after 8 October | we ask the Embassy in writing to choose: one group of 14 with half the targets, or an extension into the next financial year, which the 2026 terms allowed only with permission |
+| after 8 October | we will ask the Embassy in writing to choose: one group of 14 with half the targets, or an extension into the next financial year, which the 2026 terms allowed only with permission |
 
 In no case will a course start before the children's room is ready.
 

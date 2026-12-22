@@ -78,7 +78,7 @@ UZTIRAning aynan ayollar uchun raqamli dasturi hozir ma'lum emas. Eng yaqin g'oy
 ## Xavf va cheklovlar
 
 - **Ishlab turgan loyiha kerak.** K03 va K06 hozircha g'oya; kasb kurslarini hamkor markazlar o'tadi.
-- **Natijamiz noma'lum.** UZTIRAning o'lchangan natijasi hozir yo'q yoki yig'ilmagan.
+- **Natijamiz noma'lum.** UZTIRAning o'lchangan natijasi hozir ma'lum emas.
 - **Foydasi pul emas.** Tanilish va aloqalar beradi, byudjetni to'ldirmaydi.
 
 Har yili o'tishi rasman yozilmagan: sahifadagi havolalar 2024- va 2026-yil turlarini ko'rsatadi, yillik deb shundan xulosa qilindi.

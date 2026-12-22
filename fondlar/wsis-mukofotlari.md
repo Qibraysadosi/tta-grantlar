@@ -97,7 +97,7 @@ K08 dagi onlayn kurslar platformasi hali ishlab chiqilmoqda. Reja: [ochiq tanlov
 ## Xavf va cheklovlar
 
 - **Raqamli qism shart.** Oddiy kovorking yoki kasb kursining o'zi yetmaydi.
-- **Natijamiz noma'lum.** Markazdan foydalanganlar va o'tgan seminarlar soni hali yo'q, ariza esa sonli natija so'raydi.
+- **Natijamiz noma'lum.** Markazdan foydalanganlar va o'tgan seminarlar soni hali ma'lum emas, ariza esa sonli natija so'raydi.
 - **Ovoz ham kerak.** Beshlikka kirish uchun aprelda tarafdorlar ovoz berishi, buning uchun platformada ro'yxatdan o'tishi lozim.
 - **Markazlar ishi.** Portal yoki kurs tanlansa, egasi ochiq yoziladi va UZTIRAning o'rni yozma kelishiladi.
 
