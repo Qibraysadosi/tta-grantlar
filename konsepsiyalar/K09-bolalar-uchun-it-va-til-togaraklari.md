@@ -1,0 +1,173 @@
+# K09. Ijtimoiy himoyaga muhtoj oilalar farzandlari uchun IT va til to'garaklari
+
+**Bir gapda:** daromadi kam oilalarning 10–16 yoshli farzandlariga axborot texnologiyalari (IT) yoki ingliz tili to'garagi bilan birga yo'lkira, ovqat va vaqtincha noutbuk beramiz; reja — uch boladan ikkitasi to'garakni yil oxirigacha tugatadi va har chorakda o'zi qilgan ishni ko'rsatadi (TAXMINIY).
+
+## 1. Muammo
+
+Hamkor o'quv markazlarida maktab o'quvchilari uchun IT va xorijiy til to'garaklari bor. Ayrim toifadagi o'quvchilarga to'garak haqini davlat to'laydi (Vazirlar Mahkamasining 365-son qarori; toifalar, narx va nimani qoplashi — [TEKSHIRILSIN]). Lekin haqi to'langan to'garakka ham bola kelmasligi mumkin: yo'l puli yo'q, maktabdan och chiqadi, uyida kompyuter yo'q, bino nogironligi bor bolaga mos emas, ota-ona farzandini kimga qoldirishini bilmaydi, IT esa «o'g'il bolalar ishi» deb qaraladi.
+
+Bu — taxmin, arizadan oldin 10 oila bilan suhbatda tekshiriladi. Ko'lami:
+
+- [STATISTIKA: Ijtimoiy reyestrdagi oilalarning 10–16 yoshli farzandlari soni — Ijtimoiy himoya milliy agentligi]
+- [STATISTIKA: 18 yoshgacha nogironligi bor bolalar soni — Milliy statistika qo'mitasi]
+- [STATISTIKA: uyida kompyuter bor xonadonlar ulushi, shahar va qishloq — Milliy statistika qo'mitasi]
+- [STATISTIKA: IT yo'nalishidagi talabalar orasida qizlar ulushi — Milliy statistika qo'mitasi]
+
+## 2. Maqsadli guruh
+
+**Kim.** 10–16 yoshli (taklif) bolalar: daromadi kam yoki Ijtimoiy reyestrdagi oila farzandi, vasiylikdagi yoki nogironligi bor bola. 10–12 va 13–16 yoshlilar alohida o'qiydi.
+
+**Qancha, qayerda.** 48, 96 yoki 240 o'rin (o'rin — bitta bolaning bir o'quv yili); [EGASI TO'LDIRADI: shahar yoki tuman].
+
+**Tanlash.** Mezon e'londa yoziladi, arizani ota-ona yoki vasiy beradi, bolaning xohishi ham so'raladi. Imtihon yo'q, joy yetmasa — qur'a. Har guruhda 2 joy nogironligi bor bolaga, IT guruhlarida kamida yarmi qizlarga ([07-siyosat](../tashkilot/siyosatlar/07-gender-tengligi-va-inklyuziya.md) loyihasi). E'lon va guruh nomida «kam ta'minlangan» so'zi yo'q, hujjatdan nusxa olinmaydi.
+
+**Kim chetda qolishi mumkin:** tushdan keyin o'qiydigan bola (ertalabki guruh ochiladi); reyestrda yo'q oila (yozma bayonoti yetadi, taklif); uka-singlisiga qaraydigan bola (dars kuni oiladan so'raladi).
+
+## 3. Yechim
+
+**To'garak.** 12 bola, haftasiga ikki marta 90 daqiqa, 32 hafta: 64 dars, 128 akademik soat. IT yoki ingliz tilini (taxmin) bola o'zi tanlaydi. Har chorak bitta ko'rsatiladigan ish bilan tugaydi: IT da oddiy o'yin yoki sahifa, tilda rasmli hikoya yoki sahna ko'rinishi. Bola o'zi tushuntirib bergan ish qabul qilinadi, kattalar yoki sun'iy intellekt qilgani sanalmaydi.
+
+| To'siq | Nima qilinadi |
+|---|---|
+| Yo'l | muhtoj bolaning ota-onasiga kelgan kunlari uchun yo'lkira |
+| Ovqat | hammaga bir xil yengil ovqat, allergiya oldindan so'raladi |
+| Kompyuter | noutbuk va internet chorak ishi uchun ikki haftaga uyga beriladi; tasodifan buzilsa, oila to'lamaydi |
+| Nogironlik | tashxis emas, kerakli yordam so'raladi; tarjimon va moslamaga alohida pul |
+| Ishonch | oila binoni oldindan ko'radi, har chorakda uchrashuv |
+| Qizlar IT da | sinov darsi, shu sohada ishlaydigan ayol bilan uchrashuv; dars qorong'i tushguncha tugaydi |
+
+**Xavfsiz internet.** Birinchi ikki haftada 4 soat: kuchli parol, begonaga surat va manzil bermaslik, sun'iy intellektga shaxsiy ma'lumot yozmaslik, qo'rqitishsa, kimga aytish. Qisqasi ota-onalarga ham o'tiladi.
+
+**Keyingi yo'l.** Iyunda eng qiziqqan bolalar (balliga emas, qatnashishi va xohishiga qarab) trener bilan 20 soat kattaroq ish qiladi, keyingi o'qish joyi haqida maslahat oladi. Kattada 24 bola ikkinchi yil ham o'qiydi.
+
+**Davlat puli bilan chegara: bitta guruh — bitta manba.** Davlat dasturiga haqli bola avval o'sha yerga yo'naltiriladi. Davlat to'lagan guruhda o'qituvchi, xona va materialga grantdan 0 so'm; grant faqat davlat bermagan yordamni (yo'lkira, ovqat, noutbuk, moslama) qo'shadi, natijasi alohida satrda turadi.
+
+**Nega ishlashi mumkin.** 90 daqiqada bir bolaga 12 kishilik guruhda 7,5, 20 kishilikda 4,5 daqiqa tegadi. Dalil: [STATISTIKA: to'garakka yo'lkira va ovqat qo'shilganda qatnashish qanchaga o'zgargani — Jahon banki tadqiqoti]. O'z dalilimiz yo'q, shuning uchun kichikdan boshlash ma'qul.
+
+## 4. Faoliyatlar
+
+| № | Nima | Kim | Qachon (kichik) |
+|---|---|---|---|
+| 1 | Shartnoma, bino ko'rigi, xavfni baholash, xodimlar tekshiruvi va treningi | loyiha rahbari, Himoya mas'uli | avgust |
+| 2 | Qabul: maktab, mahalla, ota-onalar tashkiloti orqali; davlat ro'yxati bilan solishtirish | koordinator | avgust–sentabr |
+| 3 | To'garak: 2 IT va 2 til guruhi | hamkor markaz, koordinator har darsda | sentabr–may |
+| 4 | Noutbukni navbat bilan berish, ish ko'rsatish kuni, ota-ona uchrashuvi | koordinator, o'qituvchi | har chorakda |
+| 5 | Keyingi yo'l: 12 bola, 20 soat | trener | iyun |
+| 6 | Ogohlantirmay tashrif, til sinovi, ishlarni baholash | mustaqil tekshiruvchi | yil davomida |
+
+### Bolalar xavfsizligi qoidalari
+
+Asosi — [05-siyosat](../tashkilot/siyosatlar/05-bolalar-va-zaif-guruhlar-himoyasi.md) loyihasi. U tasdiqlanib, Himoya mas'uli tayinlanmaguncha dars boshlanmaydi.
+
+1. **Xodim va markaz o'qituvchisi** avval hujjat va ikki tavsiya beradi, suhbat va 1 soatlik treningdan o'tadi, xulq-atvor qoidalariga imzo qo'yadi. Ungacha bolalar bilan ishlamaydi.
+2. **Dars paytida** binoda kamida ikki katta odam bo'ladi, eshik ochiq turadi. Hech kim, mehmon ham, bola bilan yopiq xonada yoki mashinada yolg'iz qolmaydi.
+3. **Kelish va ketish** belgilanadi. Bolani faqat ota-ona yozib bergan odam olib ketadi, o'zi ketishiga ham yozma ruxsat kerak. Kelmasa, 15 daqiqada (taklif) oilasiga qo'ng'iroq qilinadi.
+4. **Yozishma** faqat ota-ona yoki ikkinchi xodim bor guruhda; shaxsiy yozishma taqiqlanadi.
+5. **Bolaning surati, ismi va tashxisi hech qayerda ko'rsatilmaydi:** e'lon, sayt, hisobot va ko'rgazmada, ota-ona rozi bo'lsa ham (05-siyosatdan qattiqroq). Ish yonida raqam turadi, ko'rsatish kuni suratga olinmaydi.
+6. **Zarar yoki shubha** haqida xodim shu kuni, eng kechi 24 soatda Himoya mas'uliga aytadi, o'zi tergov qilmaydi; hayotga xavf bo'lsa, darhol favqulodda xizmatni chaqiradi. Gap Rais yoki markaz haqida bo'lsa, qaror Raissiz qabul qilinadi. Bolalarga kimga aytish birinchi darsda tushuntiriladi.
+7. **Noutbukda** zararli sahifalar to'siladi, hisob bola ismiga ochilmaydi, qaytgach shaxsiy fayllar o'chiriladi.
+
+## 5. Natijalar va ko'rsatkichlar
+
+Hammasi — TAXMINIY reja. Olimpiada va sertifikat ko'rsatkich emas: ular faqat kuchli bolani ko'rsatadi.
+
+| Natija | Ko'rsatkich | Maqsad (kichik / o'rta / katta) | Qanday o'lchanadi |
+|---|---|---|---|
+| Qatnashadi | boshlaganlar | 48 / 96 / 240 | imzo |
+| | davomat | 75 foiz | imzolar ÷ (boshlaganlar × darslar) |
+| Tugatadi | darslarning 80 foiziga kelib, kamida uch chorak ishini topshirganlar | 32 / 64 / 160 | davomat, ishlar ro'yxati |
+| Ish qiladi | qabul qilingan chorak ishlari | 144 / 288 / 720 | bola mustaqil baholovchiga tushuntiradi |
+| Til o'rganadi | bali kamida 20 ballga oshganlar | ikkala sinovni topshirganlarning 60 foizi | yil boshi va oxirida qiyinligi teng sinov |
+| Qizlar IT da | IT guruhini tugatganlar orasida qizlar | kamida yarmi | ro'yxat |
+| Oila ishonadi | chorak uchrashuviga kelgan oilalar | 60 foiz | imzo |
+| Bola himoyada | xavf bo'lsa, kimga aytishni biladiganlar | 90 foiz | ismsiz so'rov |
+
+Ta'riflar [09-tartib](../tashkilot/siyosatlar/09-monitoring-va-baholash.md) loyihasidan, faqat yakuniy sinov o'rniga chorak ishlari olindi (donorga aytiladi). Markaz natijani sanamaydi. Himoya xabarlari soniga maqsad qo'yilmaydi: u yashirishga undaydi.
+
+**Nega uchdan ikki (taxmin).** Kasallik, ko'chish va uy ishi sababli har uchinchi bola 80 foizga yetmaydi deb oldik. Davomat ikki oy 60 foizdan past bo'lsa, vaqt va joy qayta ko'riladi. Kichikda maqsadning 80 foizi bajarilsa, o'rtaga o'tiladi.
+
+## 6. Uch xil hajm
+
+| Variant | Muddat | Qamrov | Taxminiy byudjet darajasi |
+|---|---|---|---|
+| Kichik | 11 oy, to'liq o'quv yili | 48 bola, 4 guruh | TAXMINIY: 384,2 mln so'm ≈ 31 800 AQSh dollari |
+| O'rta | 12 oy | 96 bola, 8 guruh | TAXMINIY: 742,4 mln so'm ≈ 61 500 dollar |
+| Katta | 23 oy, ikki o'quv yili | 240 o'rin, 216 bola; 8, keyin 12 guruh | TAXMINIY: 1 812,7 mln so'm ≈ 150 200 dollar |
+
+Hisob: TAXMINIY, mln so'm, miqdor → summa. Narxlar — [narxlar.md](../shablonlar/narxlar.md), 1 dollar = 12 071 so'm (Markaziy bank, 2026-12-22).
+
+| Satr: birlik narxi | Kichik | O'rta | Katta |
+|---|---|---|---|
+| Loyiha rahbari (N01): 11/oy | 5,5 → 60,5 | 6 → 66 | 23 → 253 |
+| Koordinator (N02): 7/oy | 5,5 → 38,5 | 12 → 84 | 28 → 196 |
+| Buxgalter (N03): 4/oy | 5,5 → 22 | 12 → 48 | 23 → 92 |
+| IT treneri (N06): 0,1/soat | 284 → 28,4 | 568 → 56,8 | 1 420 → 142 |
+| Til o'qituvchisi (N07): 0,07/soat | 248 → 17,36 | 496 → 34,72 | 1 240 → 86,8 |
+| Xona (N10): 6/oy | 5 → 30 | 10 → 60 | 25 → 150 |
+| Material va sarf (N14): 0,25/bola | 48 → 12 | 96 → 24 | 240 → 60 |
+| Yo'lkira (N15): 0,015/kun | 1 536 → 23,04 | 3 072 → 46,08 | 7 680 → 115,2 |
+| Yengil ovqat (taxmin): 0,012/kun | 3 072 → 36,86 | 6 144 → 73,73 | 15 360 → 184,32 |
+| Noutbuk (N11): 6,5 | 6 → 39 | 12 → 78 | 18 → 117 |
+| Uy interneti (N28): 0,1/oy | 54 → 5,4 | 108 → 10,8 | 270 → 27 |
+| Uchrashuvda choy (N16): 0,035/kishi | 192 → 6,72 | 384 → 13,44 | 960 → 33,6 |
+| Himoya mas'uli + tekshiruvchi (N04 narxida): 0,9/kun | 5 + 14 → 17,1 | 10 + 28 → 34,2 | 25 + 80 → 94,5 |
+| E'lon (N21): 3/oy | 1 → 3 | 2 → 6 | 4 → 12 |
+| Audit (N20): 25 | — | 1 → 25 | 2 → 50 |
+| Moslashtirish, 5 foiz | 19,2 | 33,04 | 80,67 |
+| Ma'muriy, 7 foiz | 25,14 | 48,57 | 118,59 |
+| **Jami** | **384,2** | **742,4** | **1 812,7** |
+| **Bir bolaga, bir o'quv yili** | **8 (663 dollar)** | **7,73 (641)** | **7,55 (626)** |
+
+- Kichikda rahbar va koordinator yarim, buxgalter chorak stavkada, xona yarim kunga; o'rtada rahbar yarim stavkada.
+- Kattada ikkinchi yili yana bir joy: koordinator yarim stavkada, xona yarim kunga, 10 oy.
+- IT guruhiga 128 soat, til guruhiga 124 va IT trenerining 4 soati, iyunga 20 / 40 / 100 soat.
+- Yo'lkira bolalarning yarmiga, ovqat hammaga, 64 kun; noutbuk 8 bolaga bitta, chorakda yarmiga yetadi.
+- Moslashtirish bitta guruh tarjimonidan kam emas (128 soat × 0,15, N08): kichikda shu summa.
+
+**Bir bolaga** = jami ÷ o'rinlar. Kichikda 2,71 mln — bolaning o'ziga (yo'lkira, ovqat, noutbuk, moslashtirish), 1,83 mln — o'qitish, 1,22 mln — koordinator, himoya, nazorat, 2,24 mln — boshqaruv. Hamma guruhni davlat to'lasa, grantdan 295,7 / 556,4 / 1 347,8 mln so'm so'raladi.
+
+## 7. Tashkilotning tayyorligi
+
+**Bor.** Hamkor markazlarning to'garaklari (ularning ishi, assotsiatsiyaniki emas). Toshkent viloyati bo'linmasi yutgan davlat buyurtmasi — kovorking (umumiy ish joyi), bolalar loyihasi emas.
+
+**Yetishmaydi.** Assotsiatsiyaning bolalar bilan ishlash tajribasi haqida ma'lumot yo'q: yangi yo'nalish, hamkor kerak — maktab, nogironligi bor bolalar ota-onalari tashkiloti, bolalar himoyasi mutaxassisi, mustaqil o'quv markazi. [EGASI TO'LDIRADI: to'garaklarda nechta bola bor, haqini kim to'laydi, binoga aravachada kirish mumkinmi].
+
+**Manfaatlar to'qnashuvi.** Darslarni Rais bilan bog'liq markaz o'tsa, unga o'qituvchi, xona va material uchun 87,8 / 175,5 / 351 mln so'm, byudjetning 23 / 24 / 19 foizi o'tadi (kattada to'rt guruh mustaqil markazda). Davlat to'laydigan bolalar kelsa, markaz undan ham foyda ko'radi. Himoya ([02-siyosat](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) loyihasi, 4.4-band):
+
+- bularning hammasi arizada yoziladi, hamkorni Boshqaruv organi Raissiz tasdiqlaydi;
+- narx kamida ikkita mustaqil taklif bilan solishtiriladi;
+- shartnoma va to'lovni Raisga bog'liq bo'lmagan a'zo tasdiqlaydi, pul mustaqil tekshiruvchi darslarni qabul qilgach o'tadi;
+- koordinator markazda ishlamaydi; noutbuk, ovqat va yo'lkira markazdan o'tmaydi;
+- bolalarga markazning pullik kursi taklif qilinmaydi.
+
+## 8. Barqarorlik
+
+- **Davom etadi:** davlat dasturi ishlasa, haqli bolalar o'sha yerda o'qiydi; noutbuklar (donor rozi bo'lsa) keyingi guruhlarga, dars rejalari uztira.uz saytiga o'tadi.
+- **O'zini qoplamaydi:** yo'lkira, ovqat, koordinator — 48 bolaga yiliga 98,4 mln so'm (≈ 8 200 dollar). Hokimlik yoki homiy kerak, kelishilmagan.
+- **Bola yarim yo'lda qolmaydi:** o'quv yili puli to'liq tasdiqlangach boshlanadi.
+
+## 9. Xavflar
+
+| Xavf | Ehtimoli | Ta'siri | Nima qilamiz |
+|---|---|---|---|
+| Bola zarar ko'radi yoki kamsitiladi | o'rta | yuqori | 4-bo'limdagi qoidalar, Himoya mas'uli har chorakda boradi |
+| Bir xarajatni davlat ham, grant ham to'laydi | o'rta | yuqori | ro'yxatlar har to'lovdan oldin solishtiriladi |
+| Bola tashlab ketadi | yuqori | o'rta | ikki dars kelmasa, oiladan sababi so'raladi |
+| Xorijiy pul sentabrgacha kelmaydi | o'rta | yuqori | [45 kun zaxira](../huquqiy/xorijiy-mablag-tartibi.md); pul kelmaguncha qabul e'lon qilinmaydi |
+| To'garakka litsenziya, yo'lkira va ovqatga soliq kerak bo'ladi | noma'lum | yuqori | yurist va buxgalter arizadan oldin aniqlaydi [TEKSHIRILSIN] |
+
+## 10. Mos fondlar
+
+| Fond | Nega mos | Qaysi variant |
+|---|---|---|
+| [Chexiya elchixonasi](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md) | ta'limga kirish mavzusi; 8–20 ming yevro, haq va yo'l 25 foizgacha, davri mart–oktabr; hozir yopiq | o'rtaning jihoz va materiali |
+| [«Kusanone»](../fondlar/yaponiya-elchixonasi-kusanone.md) | ta'lim jihozi; ish haqi va ovqat qoplanishi noma'lum | faqat jihoz: kattada 117 mln so'm, odatdagi grantidan kam |
+| [Dubai Cares](../fondlar/dubai-cares.md) | qizlar ta'limi, texnologiya; hajmi va O'zbekistonga berishi noma'lum | o'rta, katta |
+| [HundrED](../fondlar/hundred-global-collection.md) | pul emas, tan olinish; 1000 dan ortiq bola kerak | hech biri (ko'pi 216 bola) |
+
+Butun loyihani qoplashi aniq fond bazada yo'q. [Davlat granti](../fondlar/jamoat-fondi-davlat-granti.md)da 2026-yilda raqamli ko'nikmalar yo'nalishi bor edi: xavfsiz internet qismi mos kelishi mumkin.
+
+## Manbalar
+
+- [faktlar.yaml](../tashkilot/faktlar.yaml), [narxlar.md](../shablonlar/narxlar.md), bazadagi fond yozuvlari: 2026-12-22.
+- Statistika va 365-son qaror havolasi ariza oldidan qo'shiladi.
