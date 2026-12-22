@@ -14,7 +14,7 @@ Bu yerdagi hamma ariza — **loyiha**: hech biri hech qayerga yuborilmagan. Byud
 
 <!-- RAQAMLAR:BOSHI -->
 
-- Fond yozuvlari: **108** (mos-emas: 18, tekshirildi: 68, yangi: 15, yopiq: 7)
+- Fond yozuvlari: **112** (mos-emas: 19, tekshirildi: 68, yangi: 18, yopiq: 7)
 - Ochiq tanlovlar (oldinda): **4**
 - Konsepsiyalar: **12** / 12
 - Ariza loyihalari: **11** (75 balldan o'tgan: 0)
@@ -31,7 +31,7 @@ Bu yerdagi hamma ariza — **loyiha**: hech biri hech qayerga yuborilmagan. Byud
 | F07 | Xususiy fondlar | 9 |
 | F08 | Korporativ va texnologik | 15 |
 | F09 | Ixtisoslashgan fondlar | 10 |
-| F10 | Mukofot va tanlovlar | 7 |
+| F10 | Mukofot va tanlovlar | 11 |
 | F11 | Konsorsiumlar | 3 |
 
 <!-- RAQAMLAR:OXIRI -->
