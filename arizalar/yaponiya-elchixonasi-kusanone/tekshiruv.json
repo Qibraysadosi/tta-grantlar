@@ -1,0 +1,103 @@
+{
+  "ball": 60,
+  "hukm": "otmadi",
+  "mezonlar": {"moslik": 16, "muammo": 5, "yondashuv": 12, "salohiyat": 5, "tasir": 8, "byudjet": 6, "monitoring": 4, "shakl": 4},
+  "majburiy": {"faktlar": true, "statistika": true, "byudjet_belgisi": true, "shakl": true},
+  "kuchli_tomonlar": [
+    "Grantga faqat jihoz va xonani moslash yozilgan: 23 satrning birortasida ish haqi, ijara, joriy xarajat yoki sarf materiali yo'q. Grantdan tashqarida nima qolishi summasi bilan ochiq (kurs — guruhga 12 mln so'm, xona — yiliga 41,0–49,9 mln, boshqaruv — 57,6 mln) va «tasdiqlanmagan» deb yozilgan.",
+    "Rais bilan bog'liqlik konsept-nota, to'liq ariza, xavf jadvali va ikkala xatda ochiq; grant qiymatining 96 foizi bog'liq binoda turishi ham aytilgan. Oltita himoya chorasi bor: qaror va imzo raissiz, elchixonaning yozma roziligi, bog'liq tashkilotdan xarid yo'q.",
+    "Jihoz egasi aniq — UZTIRA balansi. Besh yillik xarajat yilma-yil hisoblangan, grantning 86 foizi ko'chiriladigan narsa, joy egasi shartni buzsa, jihoz boshqa joyga o'tadi, binoda qolgan ish uchun yiliga 563 dollar qaytariladi.",
+    "Byudjet skript bilan tekshirildi: 23 satrda kurs, ko'paytma, guruh va umumiy jami to'g'ri, md va csv bir xil, 26 587 dollar hamma faylda bir xil. Narxlarning 72,4 foizi o'z taxmini ekani va bitta ham narx taklifi yo'qligi 05 da yashirilmagan.",
+    "Nogironligi bor uch sinovchi jihozni buyurtmadan oldin sinaydi, jihozni rad etishi va xonani ochtirmasligi mumkin: bu maslahat emas, haqiqiy vakolat.",
+    "Kuzatuv rejasi aniq: ta'riflar, ogohlantirmay tekshiruv, 1-, 2- va 5-yildan keyin elchixonaga hisobot, 5 dan kichik guruh sonini yashirish. Ish topish va'da qilinmagan.",
+    "Asosiy to'siq (ikki yillik tajriba va audit, Zimbabvedagi qoida misolida) yashirilmagan; ariza berish-bermaslikni hal qiladigan olti xavf alohida ajratilgan."
+  ],
+  "zaif_tomonlar": [
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "6-bo'lim: 2.1-band, birinchi shart (107-qator) va 1.4-band (103-qator)",
+      "muammo": "Xonadan xavfsiz chiqish kafolatlanmagan. (1) Joy sharti «ground floor or a lift»: lift yong'inda ishlatilmaydi, tok o'chganda to'xtaydi, so'ralgan batareya (1 988 dollar) esa faqat kompyuterlar uchun — aravachadagi odam yuqori qavatda qolib ketadi. (2) Hal qiluvchi to'rt bandga stol va yo'lak (varaqda 5-band), ekran o'quvchining o'zbekcha o'qishi (11-band) va favqulodda chiqish (14-band) kirmagan: ulardan ikkitasi bajarilmasa ham xona «4 of 4, 13 of 15» bilan ochiladi. (3) Binoning kirish eshigi shartda ham, byudjetda ham yo'q (D3 — faqat xona eshigi). (4) Bitta hojatxona moslanadi, u ayol va erkakka umumiymi — yozilmagan.",
+      "tavsiya": "107-qator o'rniga: «- the ground floor, with a step-free way out that does not depend on a lift, because a lift stops in a fire and in a power cut; an entrance door that a wheelchair can pass; a room of about 45 m² (own estimate) for which the engineer has drawn the layout of all eleven desks; and a toilet on the same floor that can be adapted, locks from inside and is open to both women and men;». 103-qatorning oxirgi gapi o'rniga: «Of the 15 points in our draft checklist, seven are critical for this room: entrance, doors, ground floor, desks and aisles, toilet, a screen reader that reads Uzbek, and a tested way out with a named helper. Before the open call the engineer will add a measurement to each physical point: door width, ramp slope, turning space [TEKSHIRILSIN: building code].» So'ng «4 of 4» → «7 of 7»: 02 (39-qator), 03 (68- va 196-qatorlar), 04 (8-qator), 06 (33-qator), 07 (7-qator, bandlar ro'yxati bilan). 04, 8-qatordagi boshlang'ich «0 of 4; 0 of 15» → «[EGASI TO'LDIRADI: result for the chosen building before the works]»: birinchi qavat sharti boshidan bajarilgan bo'ladi, nol noto'g'ri. 05 va csv, D4: «Fire alarm with flashing lights in the room, corridor and toilet, extinguisher, call button in the toilet»; narx taklifi shunga so'raladi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "8-bo'lim: «What a linked centre would gain» (136-qator) va «Independent alternative» (147-qator); 6-bo'lim, 105-qator",
+      "muammo": "Bog'liqlik ochiq aytilgan, lekin ikki joy ishontirmaydi. (1) Bog'liq markazda nima qolishi yozilmagan: 211,2 mln so'mdan trener (48,0) va xona (43,4–49,9) ayrilsa, yiliga 113–120 mln so'mgacha qoladi. (2) Mustaqil muqobil qog'ozda qolgan: joy egasi yiliga 41,0–49,9 mln so'mni o'z daromadidan to'lashi shart, kutubxona yoki NNT esa kursdan pul olmaydi. Demak ochiq tanlov sharti amalda davlat to'lovi oladigan markazga, avvalo raisga bog'liq markazga mos; e'lon ham faqat uztira.uz da.",
+      "tavsiya": "136-qatorning oxirgi gapi o'rniga (sonlar 7-kamchilik tuzatilgandan keyingi holatda): «From that it would pay the trainers (about UZS 48.0 million) and the room (UZS 47.6 to 54.1 million), so up to about UZS 116 million a year could be left. A linked host will spend what is left only on this room: sign-language interpreting, open practice and repairs. Once a year it will show the Embassy the state payments it received for courses here and what they were spent on.» 147-qator oxiriga: «An independent host will not pay for other people's courses: whoever teaches will pay it a quarter of that year's running costs for each group, at most UZS 13.5 million (54.1 ÷ 4), out of state payments of up to UZS 52.8 million for a group of eight (8 × 2.2 × 3).» 105-qator: «on uztira.uz» → «on uztira.uz, through the district administration and through organisations of people with disabilities; if only linked centres reply, the Embassy will be told before a choice is made». Bu — majburiyat, avval egasi ma'qullaydi. 01 dagi 7-savolga qo'shiladi: kurs o'tuvchidan xona xarajati uchun pul olish mumkinmi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "7-bo'lim, rollar ro'yxati (120–125-qatorlar); 2-bo'lim, 19-qator",
+      "muammo": "Eng katta bo'shliq — nogironligi bor odamlar bilan ish tajribasi ko'rsatilmagan. Uni yopadigan hamkor (nogironligi bor shaxslar tashkiloti) 7-bo'limda umuman yo'q, vazifalari 6- va 12-bo'lim, 07 va 08 ga sochilgan. Yagona dalil — ijtimoiy buyurtma — viloyat bo'linmasiniki; bo'linma alohida yuridik shaxsmi, matnda aytilmagan (faktlar.yaml da tasdiq kutilmoqda).",
+      "tavsiya": "7-bo'lim ro'yxatining boshiga: «- **Partner: an organisation of people with disabilities,** [EGASI TO'LDIRADI: name, years of work, similar projects, letter]: names the three testers, may refuse a device or the opening, tells people about the room, runs one session a week and sends a yearly inspector. It brings the experience in this field that UZTIRA does not have.» 19-qatorda «([official record][NGO])» dan keyingi nuqtadan so'ng: «[EGASI TO'LDIRADI: whether the branch is a separate legal entity; if it is, this is the branch's record, not the applicant's].»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "3-bo'lim, «What exists» (33-qator) va «What is missing» (35-qator); shu xato 125-, 134- va 142-qatorlarda ham bor",
+      "muammo": "341-son qaror noto'g'ri bayon qilingan. «Each chooses a licensed training centre» — matnda ta'lim faoliyatini yuritishga huquqi bor nodavlat ta'lim tashkiloti deyilgan, litsenziya shart qilib yozilmagan (1-ilova, 2- va 16-bandlar). Qarorda ikkinchi subsidiya ham bor — asbob-uskuna uchun, bir odam ikkitasidan bittasini oladi; ariza uni aytmasdan davlat «assistive devices» ga to'lamaydi deydi. 500 o'rin ariza kelgan tartibda to'lishi ham yozilmagan, bu esa talab xavfini oshiradi.",
+      "tavsiya": "33-qator: «each chooses a licensed training centre ([text][R341])» → «each chooses a non-state training provider that has the right to teach the course, and places are given in the order of applications until the 500 are taken ([text][R341])». 35-qatorning birinchi gapi o'rniga: «As far as we have read, the state payment covers tuition, travel and accommodation. The same resolution has a second subsidy, for tools and equipment for one person, and nobody can receive both [TEKSHIRILSIN: what it may buy]. Neither adapts a building or equips a shared room.» 125-qator: «a licensed centre» → «with the right to teach these courses»; 134-qator: «licence» → «the document that gives the right to teach»; 142-qator: «any licensed centre» → «any provider with the right to teach»; 08 (11-qator): «other licensed providers» → «other providers with the right to teach». 02 (16-qator) va 10 (50-qator): «assistive devices» → «the equipment of a shared room». 01 (58-qator): «Kursni litsenziyali markaz o'tadi» → «Kursni ta'lim faoliyatiga huquqi bor nodavlat tashkilot o'tadi»; 09 (17-qator): «litsenziyasi» → «o'qitish huquqini tasdiqlovchi hujjati»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "12-bo'lim, 198-qator; shu maqsad 04 (27-qator), 06 (35-qator) va 07 (17-qator) da ham bor",
+      "muammo": "«12-oygacha birinchi guruhda kamida 8 o'quvchi» maqsadi ko'p hollarda bajarilmaydi. Davlat o'rniga ariza 10-yanvardan olinadi, javob 15 ish kunida. Elchixona shartnomalarni oktabr–martda imzolagan: oktabr–yanvarda imzolansa, 12-oy fevraldan oldin tugaydi, faqat fevral–mart shartnomasida ulguriladi. Oldingi yanvarda olingan o'rinni ushlab turish ham qiyin: yozuvda 90 kunlik shart bor (asl matnda ko'rilsin). 06 ning o'zi (56-qator) guruh kutib qolishini aytadi, maqsad esa o'zgarmagan.",
+      "tavsiya": "198-qatordagi «By month 12 …» gapi o'rniga: «By month 12 we expect to report the opening and at least 8 people who have come three times or more, for open practice or a course. A state-paid group can have started by then only if the grant contract is signed in February or March, because applications for state-paid places open on 10 January.» 04, 06 va 07 da: «at least 8 users who have come three times or more (open practice or course)». 06, 56-qator oxiriga: «If the contract is signed between October and January, the training provider will either pay for a first group itself or start it in February, after the project has ended: [EGASI TO'LDIRADI: which].»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "4-bo'lim, jadvaldan keyingi xatboshi (55-qator); 07, ko'rsatkichlar jadvali",
+      "muammo": "Foydalanuvchi hisobi to'g'ri (10 × 3 × 80% + 12 = 36; 10 × 4 × 80% + 20 = 52), lekin xona sig'imi bilan solishtirilmagan. 1-yili 160 kun × 2 seans × 10 o'rin = 3 200 o'rin-seans, kurs 960 tasini (30%) oladi; 2-yildan 4 000 tadan 1 280 tasini (32%). Ochiq mashqqa 1 200 o'rin-seans ajratilgan, reja esa 20 kishi. Donor «xona yarmidan ko'p bo'sh, nega 10 o'rin?» deb so'raydi. Uch marta kelgan odam 40 kun o'qigan bilan bir xil sanalishi ham buni yashiradi.",
+      "tavsiya": "55-qatordan keyin yangi xatboshi: «The room can offer 3,200 session places in year 1 (160 days × 2 sessions × 10) and 4,000 in each later year. Courses at 80% will use 960 and 1,280 of them. Open practice will therefore be open to every adult with a disability, with priority for those aged 18 to 30, and free sessions will be offered to organisations of people with disabilities. We aim to fill at least 35% of all session places in year 1 and 45% from year 2.» 07 jadvaliga qator: «Session places filled: at least 35% in year 1, 45% in years 2 and 5 | places used ÷ (days open × 2 sessions × 10) | sign-in register | monthly | room assistant | course or open practice». Hisob: (960 + 12 kishi × 15 kelish) ÷ 3 200 = 36%; (1 280 + 20 × 26) ÷ 4 000 = 45%. Egasi kattalarga ham ochishga rozi bo'lsa, 02 (22-qator), 03 (48-qator) va 07 dagi «Users» ta'rifi (12-qator) ham moslanadi, yosh guruhiga «31 and over» qo'shiladi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "6-bo'lim, 109- va 112-qatorlar; 11-bo'lim jadvali (181–184-qatorlar); 05, 101-qator",
+      "muammo": "Yordamchi soati yetmaydi. Xona haftasiga 30 soat ochiq (10 seans × 3 soat), yordamchi 10 soatga hisoblangan. Trenersiz to'rt seansning o'zi (ochiq mashq 3, tashkilotlar 1) 12 soat. Kursda har xil yordamchi vosita ishlatadigan o'n kishiga bitta trener qoladi, 9-bo'lim esa har seansda evakuatsiyaga yordam beradigan odam bo'lishini va'da qiladi.",
+      "tavsiya": "109-qator: «a room assistant for ten hours a week» → «a room assistant for twelve hours a week, to cover the four sessions without a trainer». 112-qator oxiriga: «In course sessions the training provider will name a second adult who helps the learners and leads the way out in an emergency.» Hisob: 12 ÷ 40 × 7,0 mln = oyiga 2,1 mln, yiliga 25,2 mln so'm (hozir 21,0). Yangi sonlar, mln so'm: yordamchi besh yilga 105.0 → 126.0; 39.0 → 43.2 (195.0 → 216.0); yillik jami 43.8 / 46.2 / 52.7 → 48.0 / 50.4 / 56.9; besh yil 248.1 → 269.1 (22,293 dollar); joy egasi 41.0–49.9 → 45.2–54.1; loyihaning kengaytirilgan qiymati 425.5 → 426.5. Joylari: 01 (55-, 94-qatorlar), 02 (72-qator), 03 (8-, 11-, 13-bo'limlar), 05 (100–109-, 124-qatorlar), 08 (15-qator)."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "3-bo'lim, «What we still have to find out» (39–42-qatorlar)",
+      "muammo": "Bitta tumanda yetarli odam bormi — ko'rsatilmagan. Davlat bir odamga bir marta to'laydi, demak besh yilda 152 xil o'quvchi kerak (19 guruh × 8). Tumandagi 18–30 yoshli nogironligi borlar soni so'ralmagan ham, egasidan kerak deb belgilanmagan ham; 10 ta suhbat buni isbotlamaydi.",
+      "tavsiya": "42-qatordan keyin: «3. ask the district social services how many registered people with disabilities aged 18 to 30 live there: [EGASI TO'LDIRADI: number, source, date]. The state pays for one course per person, so over five years we need about 152 different learners (19 groups × 8). If the district has too few, we will choose a larger one or invite learners from the neighbouring districts.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "6-bo'lim, 85-qator; 9-bo'lim, «What the room cannot do» (155-qator)",
+      "muammo": "Eshitmaydigan odam uchun taglavha va'da qilingan (35- va 94-qatorlar), lekin uni nima yoki kim yozishi, o'zbekchada ishlashi aytilmagan, byudjetda ham dasturi yo'q. Eshitish tizimi faqat qisman eshitadiganlarga yordam beradi. Imo-ishora tarjimoni (kursga 18 mln so'mgacha) hech kimning zimmasida emas. Hozirgi matn bo'yicha eshitmaydigan odam bu xonada kursni o'qiy olmaydi.",
+      "tavsiya": "85-qator: «including how well a screen reader reads Uzbek» → «including how well a screen reader reads Uzbek and whether live captions in Uzbek are good enough to follow a lesson». 155-qator o'rniga: «**What the room cannot do.** It will not replace a sign-language interpreter, and the hearing system helps only people who have some hearing. An interpreter for a whole course would cost up to UZS 18 million and is not in the request. The agreement with the training provider will say who pays for one before the first group is announced, so that no deaf learner is turned away for this reason: [EGASI TO'LDIRADI: who pays].»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "13-bo'lim, 202- va 214-qatorlar; 05, 122-qator",
+      "muammo": "Narxlar taxminligi 05 da ochiq, asosiy matnda esa ulushi aytilmagan; qolgan uch narx ham o'z ro'yxatimizdagi taxmin. 214-qatordagi «45.1% … what an ordinary computer room does not have» oshirilgan: C guruhida 11 ta oddiy stul (1 089 dollar) bor. Narx oshsa, zaxira atigi 6,7 foiz — hamma narx taxmin bo'lganda bu kam. Bozor narxi bu baholashda tekshirilmadi; ayniqsa B1 litsenziyasi (9 mln so'm) va D1 rampa balandligi noma'lum.",
+      "tavsiya": "202-qator o'rniga: «ESTIMATE (TAXMINIY). No supplier has been asked for a price yet. Our own guesses make up 20 of the 23 lines (72.4% of the request); the other three come from our internal list of estimates. Two quotes for each line will replace them before the application. Full table: [file 05](05-byudjet.md).» 214-qatorning birinchi gapi o'rniga: «Groups B and D and the accessible desks (C1, C2), USD 10,901 or 41.0% of the request, pay for what an ordinary computer room does not have.» 05, 122-qator oxiriga: «If quotes are still higher, we will ask the Embassy to accept eight places instead of ten: a fixed place costs USD 1,026, so two save USD 2,052, and the whole reserve becomes USD 3,833 (14.4%).» 02, 56-qator: «No supplier has been asked for a price yet; two price quotes are still to be collected for every line.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "3-bo'lim, «Why this programme» (44-qator); 02, 1-bo'lim oxiri",
+      "muammo": "Dastur nomining o'zagi — «human security», ariza esa uni bir marta ham izohlamaydi: faqat oldingi oluvchilarga o'xshashlik aytilgan. Donor mavzuga moslikni o'zi topishi kerak bo'ladi.",
+      "tavsiya": "44-qator oxiriga: «The programme is about human security, which we understand as the safety, dignity and independence of each person. Here it means that people can enter, use the toilet and leave in an emergency without being carried, can study without someone else reading the screen to them, and have a real say, because testers with disabilities can refuse to let the room open [TEKSHIRILSIN: the Embassy's own wording].» 02, 16-qatordan keyin qisqasi: «For us, human security here means that a person with a disability can enter, learn and leave safely, without being carried.»"
+    },
+    {
+      "fayl": "10-kuzatuv-xati.md",
+      "joy": "1-xat, savollar (19–26-qatorlar)",
+      "muammo": "08-fayl 16-xavfni (elchixona yetkazib berilgandan keyin to'lasa, pul yo'q) ariza berish-bermaslikni hal qiladigan oltitadan biri deydi va javobni maslahatdan kutadi, birinchi xatda esa bu savol yo'q. Narx takliflari soni va jihozni saqlash muddati ham so'ralmagan.",
+      "tavsiya": "19-qator: «on four points» → «on five points». 24-qatordan keyin: «5. whether the grant is paid before delivery, after it or directly to suppliers, how many price quotes are needed for each item, and for how many years the equipment must be kept.» 26-qator: «The last point concerns me directly.» → «The fourth point concerns me directly.»"
+    }
+  ],
+  "egasidan_kerak": [
+    "1. Nogironligi bor shaxslar tashkilotining hamkorlik xati: nomi, shu sohadagi yillari, o'xshash loyihalari; yoki UZTIRAning o'z tajribasi — nima, qachon, necha kishi (03, 2-, 6-, 7-bo'lim). Salohiyat +3.",
+    "2. Oxirgi ikki yillik moliyaviy hisobot, audit bor-yo'qligi, xodimlar soni, oldingi grantlar; loyiha rahbari va buxgalter kim, tajribasi qancha (03, 2- va 7-bo'lim). Salohiyat +2.",
+    "3. «Hamkorlik maydoni» natijasi: o'rnatilgan ish joyi va jihoz, foydalanganlar soni, yakuniy hisobot qabul qilinganmi; viloyat bo'linmasi alohida yuridik shaxsmi (03, 2-bo'lim). Salohiyat +1.",
+    "4. Joy: shahar, tuman, manzil; bino egasining ishlarga yozma roziligi; joy beradigan tashkilotning besh yillik xati (elektr, internet, yordamchi, ta'mir); muhandis ko'rigi (03, 1-, 6-, 7-, 11-bo'lim). Yondashuv +1, ta'sir +1.",
+    "5. Boshqaruv organi: raisdan tashqari necha a'zo bor, nechtasi markazlarga bog'liq emas; rais qaysi markazda kim va markazning o'qitish huquqi hujjati; siyosatlar tasdiqlanadigan sana (03, 8- va 9-bo'lim). Yondashuv +1.",
+    "6. Ehtiyoj dalili: hozirgi kurs xonalarining 15 bandli tekshiruvi, kamida 10 yosh bilan suhbat natijasi, tumandagi 18–30 yoshli nogironligi borlar soni (03, 3-bo'lim). Muammo +3.",
+    "7. Har byudjet satriga sanasi bor ikkita narx taklifi, kamida 12 ta xat (05). Byudjet +2.",
+    "8. Grantdan tashqari xarajatni kim to'laydi va qaysi hujjat isbotlaydi: kurs, boshqaruv 57,6 mln so'm, sug'urta yiliga 2,8 mln, imo-ishora tarjimoni kursga 18 mln gacha; elchixona keyin to'lasa, oldindan to'lash manbasi (03, 9-, 11-, 13-bo'lim; 08, 16-qator). Ta'sir +1.",
+    "9. Elchixona javoblari (01 dagi 12 savol): qabul bormi, shakl va til, ikki yillik tajriba va audit shartmi, bog'liq markazda jihoz tursa bo'ladimi. Moslik +1.",
+    "UMUMIY HISOB: hozir 60 → faqat matn tuzatilsa 70 → faqat egasi ma'lumoti to'ldirilsa 76 → ikkalasi 86. Matndan: moslik +1, muammo +1, yondashuv +3, ta'sir +2, byudjet +1, monitoring +1, shakl +1. Shart: elchixona ikki yillik tajriba va auditni talab qilsa, 1- va 2-bandlarsiz ball qancha bo'lsa ham ariza o'tmaydi."
+  ],
+  "tekshirilgan": "2026-12-22",
+  "urinish": 1
+}
