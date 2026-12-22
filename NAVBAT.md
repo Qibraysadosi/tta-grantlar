@@ -50,15 +50,15 @@ Tartib yuqoridan pastga; bir bosqich ichidagi bandlar parallel bajariladi. Band 
 - [x] G5-01 — profillar: o'zbek, ingliz, rus (1 betlik va 3 betlik)
 - [ ] G5-02 — tashkilot/tayyorlik-bahosi.md
 - [ ] G5-03 — tashkilot/hujjatlar-royxati.md
-- [ ] G5-04 — siyosat hujjati loyihasi: korrupsiya va firibgarlikka qarshi siyosat
-- [ ] G5-05 — siyosat hujjati loyihasi: manfaatlar to'qnashuvi
-- [ ] G5-06 — siyosat hujjati loyihasi: xaridlar tartibi
-- [ ] G5-07 — siyosat hujjati loyihasi: moliyaviy boshqaruv tartibi
-- [ ] G5-08 — siyosat hujjati loyihasi: bolalar va zaif guruhlarni himoya qilish
-- [ ] G5-09 — siyosat hujjati loyihasi: shaxsiy ma'lumotlarni himoya qilish
-- [ ] G5-10 — siyosat hujjati loyihasi: gender tengligi va inklyuziya
-- [ ] G5-11 — siyosat hujjati loyihasi: shikoyatlarni ko'rib chiqish
-- [ ] G5-12 — siyosat hujjati loyihasi: monitoring va baholash
+- [x] G5-04 — siyosat hujjati loyihasi: korrupsiya va firibgarlikka qarshi siyosat
+- [x] G5-05 — siyosat hujjati loyihasi: manfaatlar to'qnashuvi
+- [x] G5-06 — siyosat hujjati loyihasi: xaridlar tartibi
+- [x] G5-07 — siyosat hujjati loyihasi: moliyaviy boshqaruv tartibi
+- [x] G5-08 — siyosat hujjati loyihasi: bolalar va zaif guruhlarni himoya qilish
+- [x] G5-09 — siyosat hujjati loyihasi: shaxsiy ma'lumotlarni himoya qilish
+- [x] G5-10 — siyosat hujjati loyihasi: gender tengligi va inklyuziya
+- [x] G5-11 — siyosat hujjati loyihasi: shikoyatlarni ko'rib chiqish
+- [x] G5-12 — siyosat hujjati loyihasi: monitoring va baholash
 
 ## G6 — ariza loyihalari (eng mos 30 ta imkoniyat)
 Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.

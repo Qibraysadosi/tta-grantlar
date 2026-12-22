@@ -16,12 +16,12 @@ Assotsiatsiyada manfaatlar to'qnashuvi oldindan ma'lum: Rais bir nechta o'quv ma
 
 Asosiy qoida: **to'qnashuv — ayb emas, uni yashirish — qoidabuzarlik.** Manfaat ochiq aytiladi, qarorni esa manfaatdor bo'lmagan odam qabul qiladi.
 
-Qonun yoki grant shartnomasi qattiqroq talab qo'ysa, o'sha amal qiladi. Qonunlar: «Manfaatlar to'qnashuvi to'g'risida»gi qonun [TEKSHIRILSIN], «Nodavlat notijorat tashkilotlari to'g'risida»gi qonun [TEKSHIRILSIN].
+Qonun yoki grant shartnomasi qattiqroq talab qo'ysa, o'sha amal qiladi. Qonunlar: «Manfaatlar to'qnashuvi to'g'risida»gi Qonun [TEKSHIRILSIN], «Nodavlat notijorat tashkilotlari to'g'risida»gi Qonun [TEKSHIRILSIN].
 
 ## 2. Kimlarga tegishli
 
 - Rais va Boshqaruv organi a'zolari;
-- barcha xodimlar (Toshkent viloyati bo'linmasidagilar ham), shartnoma asosidagi trener va ekspertlar;
+- barcha xodimlar (Toshkent viloyati bo'linmasidagilar ham), shartnoma asosidagi o'qituvchi va mutaxassislar;
 - xarid, tanlov yoki qatnashchilar ro'yxati bilan ishlaydigan ko'ngillilar.
 
 Hamkor ijrochi va yetkazib beruvchilar assotsiatsiyadagi odamlar bilan bog'liqligini shartnomadan oldin yozma aytadi.
@@ -35,7 +35,7 @@ Hamkor ijrochi va yetkazib beruvchilar assotsiatsiyadagi odamlar bilan bog'liqli
 | Haqiqiy to'qnashuv | Odam hozir o'z manfaatiga tegadigan qarorda qatnashyapti | Loyiha rahbari noutbuk tanlayapti, takliflardan biri — ukasining firmasidan |
 | Ehtimoliy to'qnashuv | Manfaat bor, unga tegadigan qaror esa hali oldinda | Xodimning turmush o'rtog'i bosmaxona ochdi, keyingi loyihada qo'llanma chop etiladi |
 | Tashqaridan shunday ko'rinadigan to'qnashuv | Qaror xolis, lekin chetdan qaragan odam shubhalanishi mumkin | Halol o'tgan tanlovda Raisning sobiq kursdoshi yutdi |
-| Yaqin qarindosh | Turmush o'rtog'i, ota-ona, farzand, aka-uka, opa-singil, ularning turmush o'rtoqlari va farzandlari (kelin, kuyov, jiyan, nabira), amaki, tog'a, amma, xola, turmush o'rtog'ining shunday qarindoshlari, bir uyda yashaydiganlar (taklif; qonundagi ta'rif — [TEKSHIRILSIN]) | Moliya mas'ulining opasi loyihada trener bo'lmoqchi |
+| Yaqin qarindosh | Turmush o'rtog'i, ota-ona, farzand, aka-uka, opa-singil, ularning turmush o'rtoqlari va farzandlari (kelin, kuyov, jiyan, nabira), amaki, tog'a, amma, xola, turmush o'rtog'ining shunday qarindoshlari, bir uyda yashaydiganlar (taklif; qonundagi ta'rif — [TEKSHIRILSIN]) | Moliya mas'ulining opasi loyihada o'qituvchi bo'lmoqchi |
 | Bog'liq tashkilot | Assotsiatsiyadagi odam yoki uning yaqin qarindoshi rahbar, ta'sischi yoki ulushdor bo'lgan yoxud hujjatda yozilmasa ham amalda boshqaradigan tashkilot — hozir yoki oxirgi 2 yilda (taklif). Assotsiatsiyadagi odam ishlaydigan yoki haq oladigan tashkilot ham bog'liq. Qarindoshi oddiy xodim bo'lsa — faqat u shu bitimga ta'sir qila olsa | Rais bilan bog'liq o'quv markazi loyihada kurs o'tmoqchi |
 | Hamkor ijrochi | Arizada nomi va byudjeti ko'rsatilgan, loyihaning bir qismini bajaradigan va natijasi uchun javob beradigan tashkilot; faqat haqiqiy xarajati qoplanadi, foyda qo'shilmaydi (taklif). Narx qo'yib tovar yoki xizmat sotadigan tashkilot — yetkazib beruvchi, unga `03-xaridlar-tartibi.md` to'liq qo'llanadi | Markaz kursni birga rejalab o'tadi — hamkor ijrochi; xonasini ijaraga beradi — yetkazib beruvchi |
 | Mustaqil odam, mustaqil narx taklifi | Odam bog'liq tashkilotda ishlamaydi, undan haq olmaydi, manfaatdor odamga qarindosh emas va bo'ysunmaydi. Narx ham shunday aloqasi yo'q tashkilotdan olinadi | Rais bilan bog'liq ikki markazning narxlari bir-biriga mustaqil emas |
@@ -90,7 +90,7 @@ Rais bilan bog'liq tashkilotga pul berishni Rais hal qilmaydi va donor buni oldi
 | 3 | Arizadan oldin | Hamkorni, unga beriladigan summani va ulushini tasdiqlash | Boshqaruv organi, Raissiz | bayonnoma |
 | 4 | Arizaning o'zida | Bog'liqlikni donorga ochiq aytish | Loyiha rahbari yozadi, Halollik mas'uli tekshiradi | 5-ilova |
 | 5 | Shartnomadan oldin | Shartlarni tekshirish; narx o'zgargan yoki endi solishtirilgan bo'lsa, masala Boshqaruv organiga qaytadi | Halollik mas'uli | 4-ilova, 3-qism |
-| 6 | Shartnoma paytida | Assotsiatsiya nomidan imzolash | Belgilangan a'zo: Boshqaruv organi tanlagan, bog'liq bo'lmagan a'zo (taklif; `04-moliyaviy-boshqaruv.md`) | alohida yozma shartnoma |
+| 6 | Shartnoma paytida | Assotsiatsiya nomidan imzolash | Belgilangan a'zo (taklif; ta'rifi — `04-moliyaviy-boshqaruv.md` da) | alohida yozma shartnoma |
 | 7 | Ijro paytida | Ish va xarajat bo'yicha alohida hisobot berish | bog'liq tashkilot | hisobot va xarajat hujjatlari |
 | 8 | Ijro paytida | Ishni qabul qilish | Boshqaruv organi nomidan — u tayinlagan mustaqil odam (taklif) | dalolatnoma |
 | 9 | Har qabuldan keyin | Shu bosqich uchun to'lov | Loyiha rahbari so'raydi, belgilangan a'zo tasdiqlaydi, 50 mln so'mdan yuqorisiga (taklif) Boshqaruv organi qarori ham kerak, Moliya mas'uli o'tkazadi | to'lov hujjati |
@@ -99,7 +99,7 @@ Rais assotsiatsiya tomonidan bu qadamlarning birortasini bajarmaydi. Bankda unin
 
 - **Imzo.** Bir odam ikkala tomondan imzo qo'ymaydi. Rais markazning ham rahbari bo'lsa, markaz nomidan ham boshqa vakolatli odam imzolaydi (taklif).
 - **Shartnoma.** Har loyihaga alohida tuziladi, majburiy bandlari — 4-ilovadagi 11-shartda.
-- **Qabul qilish.** Kursni `09-monitoring-va-baholash.md` dagi mustaqil tekshiruvchi qabul qiladi: darsga kamida bir marta ogohlantirmay boradi, har to'lovdan oldin davomatni tekshiradi va qatnashchilarning 10 foizi, lekin kamida 5 kishi bilan gaplashadi (taklif).
+- **Qabul qilish.** Kursni mustaqil tekshiruvchi qabul qiladi: darsga ogohlantirmay boradi, har to'lovdan oldin yozuvlarni tanlab tekshiradi (`09-monitoring-va-baholash.md`, 4.5-band).
 - **Ulush.** Bog'liq tashkilotlarga loyiha byudjetining 30 foizidan ko'pi (taklif) rejalashtirilsa, sababi bayonnomada va arizada alohida yoziladi; 50 foizidan ko'piga (taklif) donorning yozma roziligi kerak.
 - **Rollar.** Rais yoki uning yaqin qarindoshi Loyiha rahbari bo'lsa yoxud Loyiha rahbari, Moliya mas'uli yoki Halollik mas'uli shu tashkilotda ham ishlasa, uning qadamlarini Boshqaruv organi tayinlagan boshqa odam bajaradi.
 - **Haq va yollash.** Rais va u bilan bog'liq tashkilot bir loyihadan pul olsa, Raisga haq faqat bir tomondan to'lanadi; miqdorini Boshqaruv organi tasdiqlaydi, u arizada yoziladi. Shu tashkilot xodimi loyihaga shaxsan yollansa, mezon oldindan yoziladi, qarorni Boshqaruv organi Raissiz qabul qiladi.
@@ -115,7 +115,7 @@ Boshqaruv organi a'zosi bilan bog'liq tashkilotda ham shu tartib ishlaydi: o'sha
 
 | Turi | Kim topshiradi | Qachon |
 |---|---|---|
-| Yillik (1-ilova) | Rais, Boshqaruv organi a'zolari, barcha xodimlar, 6-bo'limdagi rolni shartnoma bilan bajaradiganlar (masalan, tashqi buxgalter); trener va ekspertlar — faqat ish boshlaganda | siyosat tasdiqlangach 10 ish kuni ichida, ish boshlaganda va har yili 31-yanvargacha (taklif) |
+| Yillik (1-ilova) | Rais, Boshqaruv organi a'zolari, barcha xodimlar, 6-bo'limdagi rolni shartnoma bilan bajaradiganlar (masalan, tashqi buxgalter); o'qituvchi va mutaxassislar — faqat ish boshlaganda | siyosat tasdiqlangach 10 ish kuni ichida, ish boshlaganda va har yili 31-yanvargacha (taklif) |
 | Holat bo'yicha (2-ilova) | 2-bo'limdagi har bir odam | manfaat ma'lum bo'lgach 3 ish kuni ichida (taklif) va albatta qarordan oldin |
 
 Rais yillik deklaratsiyada o'zi bilan bog'liq hamma tashkilotni sanaydi, uni Boshqaruv organi ko'radi. Yangi hamkor va yetkazib beruvchini Halollik mas'uli shartnomadan oldin shu ro'yxat bilan solishtiradi. Ro'yxatdagi tashkilot bilan shartnomada 2-ilova shart emas, 4-ilova yetadi.
@@ -127,7 +127,7 @@ Rais yillik deklaratsiyada o'zi bilan bog'liq hamma tashkilotni sanaydi, uni Bos
 | Xabar | Halollik mas'uli 2-ilovani oladi va olganini tasdiqlaydi | Boshqaruv organini ham xabardor qiladi | 3 ish kuni |
 | Baholash | Halollik mas'uli manfaat hajmini, qarorga ta'sirini, donor qoidasini ko'radi va tavsiya yozadi | Tavsiya Boshqaruv organiga beriladi | 10 ish kuni |
 | Qaror | Rais qaror qiladi | Boshqaruv organi Raissiz qaror qiladi | xabardan boshlab 30 kalendar kun; cho'zilsa, sababi yozma aytiladi |
-| Yozuv | Halollik mas'uli reyestrga yozadi, odamga javob beradi; to'qnashuv grant puliga tegishli bo'lsa, Rais donorga shartnomadagi muddatda, muddat ko'rsatilmagan bo'lsa — darhol yozadi | Bayonnoma ham ilova qilinadi, donorga Boshqaruv organi yozadi | qaror kuni |
+| Yozuv | Halollik mas'uli reyestrga yozadi, odamga javob beradi; to'qnashuv grant puliga tegishli bo'lsa, Rais donorga shartnomadagi muddatda, muddat ko'rsatilmagan bo'lsa — darhol yozadi | Bayonnoma ham ilova qilinadi, donorga belgilangan a'zo yozadi | qaror kuni |
 
 «Raisga tegishli» — Raisning o'zi, yaqin qarindoshi yoki u bilan bog'liq tashkilot qatnashgan ish. Boshqaruv organi a'zosiga tegishli ish ham shunday, o'sha a'zosiz ko'riladi. Halollik mas'uliga tegishli ishni baholashni Boshqaruv organi boshqa odamga topshiradi.
 
@@ -139,7 +139,8 @@ Qaror to'rt xil: to'qnashuv yo'q (odam ishga qaytadi); ruxsat; shart bilan ruxsa
 |---|---|
 | Boshqaruv organi | Siyosatni tasdiqlaydi; Raisga va o'z a'zolariga tegishli ishlarni ko'radi |
 | Rais | O'zi bilan bog'liq tashkilotlar ro'yxatini beradi; qolgan holatlar bo'yicha qaror qiladi |
-| Halollik mas'uli | Deklaratsiyalarni yig'adi, baholaydi, reyestr yuritadi, maslahat beradi. Rais bo'lmaydi; Loyiha rahbari yoki Moliya mas'uli ham bo'lmaydi (taklif) |
+| Belgilangan a'zo | Raisga tegishli ishda shartnomaga imzo qo'yadi, to'lovni tasdiqlaydi, donorga yozadi |
+| Halollik mas'uli | Deklaratsiyalarni yig'adi, baholaydi, reyestr yuritadi, maslahat beradi. Rais bo'lmaydi; Loyiha rahbari, Moliya mas'uli yoki belgilangan a'zo ham bo'lmaydi (taklif) |
 | Moliya mas'uli | Narxlarni solishtiradi; 4-ilova to'liq bo'lmasa, to'lovni o'tkazmaydi |
 | Loyiha rahbari | Hamkorni tanlash asosini va arizadagi oshkor qilish matnini yozadi |
 
@@ -160,13 +161,13 @@ Grant puliga tegishli bo'lsa, donorga 5.2-banddagi tartibda xabar beriladi. Firi
 
 Halollik mas'uli deklaratsiyalar, reyestr, tekshiruv varaqlari va bayonnoma nusxalarini saqlaydi. Narx takliflari, shartnoma, dalolatnoma va to'lov hujjatlari Moliya mas'ulida turadi.
 
-Muddat — grant shartnomasidagi, lekin loyiha yoki ish yopilgach kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN].
+Saqlash muddati: grant shartnomasidagi muddat, lekin loyiha yoki ish yopilgan yil tugagach kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN].
 
 Deklaratsiyani faqat Halollik mas'uli va shu ish bo'yicha qaror qiladiganlar ko'radi. Donor yoki auditorga so'rovi bo'yicha 4-ilova va bog'liq tashkilotlar bilan shartnomalar ro'yxati beriladi. Shaxsiy ma'lumotlar `06-shaxsiy-malumotlar-himoyasi.md` bo'yicha himoya qilinadi.
 
 ## 9. Ko'rib chiqish va yangilash
 
-Siyosat yiliga kamida bir marta (taklif), shuningdek ustav, qonun yoki donor talabi o'zgarganda ko'rib chiqiladi. Halollik mas'uli yil yakunida Boshqaruv organiga bir betlik ma'lumot beradi (01-siyosatdagi yillik ma'lumot bilan birga): nechta deklaratsiya tushgan, qanday qarorlar chiqqan, bog'liq tashkilotlarga qancha pul berilgan. O'zgartirishni Boshqaruv organi tasdiqlaydi; 2-bo'limdagilar yangi matn bilan imzo qo'yib tanishadi.
+Siyosat yiliga kamida bir marta (taklif), shuningdek ustav, qonun yoki donor talabi o'zgarganda ko'rib chiqiladi. Halollik mas'uli yil yakunida Boshqaruv organiga bir betlik ma'lumot beradi (01-siyosatdagisi bilan birga): nechta deklaratsiya tushgan, qanday qarorlar chiqqan, bog'liq tashkilotlarga qancha pul berilgan. O'zgartirishni Boshqaruv organi tasdiqlaydi; 2-bo'limdagilar yangi matn bilan imzo qo'yib tanishadi.
 
 ## Ilovalar
 
@@ -312,7 +313,7 @@ Bog'liq tashkilot narxi eng arzon mustaqil narxdan yuqori bo'lsa, sababi: ______
 | 8 | Boshqaruv organi (xodimga tegishli ishda — Rais) hamkor, summa va ulushni tasdiqlagan, manfaatdor odam muhokama va ovoz berishdan chiqib turgan | ☐ | ☐ | |
 | 9 | Assotsiatsiya nomidan imzolaydigan odam bog'liq emas va yozma vakolati bor | ☐ | ☐ | |
 | 10 | Hech kim ikkala tomondan imzo qo'ymaydi | ☐ | ☐ | |
-| 11 | Shartnomada ish hajmi, natija, narx, to'lov bosqichlari, muddat, hisobot, assotsiatsiya va donorning tekshirish huquqi, pulni qaytarish sharti hamda korrupsiya, bolalar himoyasi va shaxsiy ma'lumot siyosatlariga (01, 05, 06) rioya qilish bandi bor; hamkor ijrochida 04-tartibning 8-ilovasidagi shartlar ham bor | ☐ | ☐ | |
+| 11 | Shartnomada ish hajmi, natija, narx, to'lov bosqichlari, muddat, hisobot, assotsiatsiya va donorning tekshirish huquqi, pulni qaytarish sharti hamda 01- va 05–09-hujjatlarga rioya qilish bandi bor; hamkor ijrochida 04-tartibning 8-ilovasidagi shartlar ham bor | ☐ | ☐ | |
 | 12 | Ishni qabul qiladigan mustaqil odam tayinlangan | ☐ | ☐ | |
 | 13 | To'lovni so'ragan odam uni tasdiqlamaydi, tasdiqlagan odam buxgalteriya yozuvini yuritmaydi | ☐ | ☐ | |
 | 14 | Reyestrga yozilgan (3-ilova) | ☐ | ☐ | |
@@ -373,4 +374,4 @@ Holatlar o'ylab topilgan, o'ng ustundagi qoida esa majburiy.
 - **Imzo huquqi faqat Raisda bo'lsa.** Boshqa a'zoga vakolat berish yo'lini va bir odam ikki tomon nomidan bitim tuzishi haqidagi qoidani yurist bilan aniqlang: Fuqarolik kodeksi [TEKSHIRILSIN].
 - **Mustaqil qabul qiluvchi topish qiyin.** Hamkorligingiz yo'q tashkilot vakili yoki mutaxassisni bir martalik shartnoma bilan chaqiring. «Siz bizni, biz sizni tekshiramiz» degan kelishuv xolis hisoblanmaydi.
 
-**Boshlash uchun yetarli:** tasdiqlangan siyosat, tayinlangan Halollik mas'uli, Rais va a'zolar to'ldirgan 1-ilova. Siyosat tasdiqlanmaguncha arizada «siyosatimiz bor» deb yozmang. To'ldirilgan blankalarni ochiq repoga yoki saytga qo'ymang.
+**Boshlash uchun yetarli:** tasdiqlangan siyosat, tayinlangan Halollik mas'uli va belgilangan a'zo, Rais va a'zolar to'ldirgan 1-ilova. Siyosat tasdiqlanmaguncha arizada «siyosatimiz bor» deb yozmang. To'ldirilgan blankalarni ochiq repoga yoki saytga qo'ymang.

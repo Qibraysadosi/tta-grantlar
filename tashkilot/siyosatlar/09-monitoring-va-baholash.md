@@ -12,15 +12,15 @@
 
 ## 1. Bu hujjat nima uchun kerak
 
-Donor odatda to'rt narsani so'raydi: necha kishi o'qidi, nechtasi tugatdi, nechtasi ishga joylashdi va buni qanday isbotlaysiz. Har loyiha bu savollarga bir xil ta'rif va isbot bilan javob beradi.
+Donor odatda necha kishi o'qigani, tugatgani, ishga joylashgani va buning isbotini so'raydi. Har loyiha bu savollarga bir xil ta'rif va isbot bilan javob beradi.
 
-Loyiha kurslarini hamkor o'quv markazlari (keyingi o'rinlarda — markaz), jumladan Rais bilan bog'liqlari o'tishi mumkin. Markaz o'z natijasini o'zi sanasa, bunday songa ishonish qiyin. Asosiy qoida: **o'qitgan tomon natijani sanamaydi, sonni mustaqil odam tekshiradi, isboti ko'rilmagan odam «ishga joylashgan» deb yozilmaydi.**
+Loyiha kurslarini hamkor o'quv markazlari (keyingi o'rinlarda — markaz), jumladan Rais bilan bog'liqlari o'tishi mumkin. Asosiy qoida: **o'qitgan tomon natijani sanamaydi, sonni mustaqil odam tekshiradi, isboti ko'rilmagan odam «ishga joylashgan» deb yozilmaydi.**
 
 Grant shartnomasida boshqa ta'rif yoki qattiqroq talab bo'lsa, o'sha amal qiladi.
 
 ## 2. Kimlarga tegishli
 
-- Boshqaruv organi a'zolari, Rais, xodimlar, ko'ngillilar;
+- Boshqaruv organi a'zolari, Rais, xodimlar (Toshkent viloyati bo'linmasida ham), ko'ngillilar;
 - o'qituvchilar va hamkor ijrochilar, jumladan markazlar.
 
 Tartib kurs, to'garak, tadbir va kovorkingga qo'llanadi. Hozirgi holat: [EGASI TO'LDIRADI: qatnashchi, davomat, bitiruvchi va kovorking hisobi kimda, qayerda].
@@ -47,7 +47,7 @@ Boshlang'ich qiymat ro'yxatga olishda o'lchanadi: kim ishlayotgani va boshlang'i
 
 - **Markaz** ro'yxat, davomat va sinov varaqlarining aslini beradi. Natijani sanamaydi, bitiruvchilardan so'rov o'tkazmaydi.
 - **Loyiha rahbari** sanaydi va hisobot yozadi. U markazda ishlasa, Raisning o'zi yoki yaqin qarindoshi bo'lsa, bu ishni Boshqaruv organi tayinlagan boshqa odam bajaradi.
-- **Mustaqil tekshiruvchi** sonlarni tasdiqlaydi (4.5-band): [EGASI TO'LDIRADI: kim]. Uni birinchi kursdan oldin Boshqaruv organi Raissiz, shartnoma asosida tayinlaydi. Haqini Rais emas, belgilangan a'zo (`04-moliyaviy-boshqaruv.md`) tasdiqlaydi; miqdori natijaga bog'liq emas. Kim mustaqil ekani — `02-manfaatlar-toqnashuvi.md` da; o'zaro tekshiruvga kelishgan tashkilot vakili mustaqil hisoblanmaydi.
+- **Mustaqil tekshiruvchi** sonlarni tasdiqlaydi (4.5-band): [EGASI TO'LDIRADI: kim]. Uni birinchi kursdan oldin Boshqaruv organi Raissiz tayinlaydi. Shartnomani Rais emas, belgilangan a'zo (`04-moliyaviy-boshqaruv.md`) imzolaydi, haqni ham u tasdiqlaydi; haq natijaga bog'liq emas. Kim mustaqil ekani — `02-manfaatlar-toqnashuvi.md` da; o'zaro tekshiruvga kelishgan tashkilot vakili mustaqil hisoblanmaydi.
 - **Rais** donor hisobotini imzolaydi, lekin sonni o'zgartirmaydi: e'tirozi bo'lsa, qayta tekshirishni yozma so'raydi.
 
 Tekshiruvchi xulosasini bevosita Boshqaruv organiga beradi, u donor hisobotiga ham ilova qilinadi. Hali tekshirilmagan son yonida shunday deb yoziladi.
@@ -79,12 +79,12 @@ Ariza paytida bitta varaqli monitoring rejasi tuziladi (1-ilova). Jadvaldan eng 
 
 Shartlardan biri bajarilmasa yoki noma'lum bo'lsa, odam alohida satrda «ishlayapti» deb, sababi bilan ko'rsatiladi. Qonundagi ta'rif: «Aholi bandligi to'g'risida»gi Qonun [TEKSHIRILSIN].
 
-«Hamkorlik maydoni» talabi: [EGASI TO'LDIRADI: ijtimoiy buyurtma shartnomasidagi ko'rsatkichlar, hisobot shakli, muddati].
+«Hamkorlik maydoni» (buyurtma oluvchisi — Toshkent viloyati bo'linmasi) talabi: [EGASI TO'LDIRADI: ijtimoiy buyurtma shartnomasidagi ko'rsatkichlar, hisobot shakli, muddati].
 
 ### 4.3. Ma'lumot yig'ish
 
 - **Ro'yxatga olish.** 2-ilova to'ldiriladi, har odamga doimiy raqam beriladi. Rozilik `06-shaxsiy-malumotlar-himoyasi.md` bo'yicha olinadi.
-- **Davomat.** Qatnashchi har kelganda o'zi imzo qo'yadi (3-ilova). Birov uchun yoki orqa sana bilan imzo qo'yish taqiqlanadi. Varaqqa kurs nomi emas, guruh raqami yoziladi: nomidan odamning nogironligi yoki ijtimoiy holati bilinishi mumkin.
+- **Davomat.** Qatnashchi har kelganda o'zi imzo qo'yadi (3-ilova). Birov uchun yoki orqa sana bilan imzo qo'yish taqiqlanadi. Varaqqa kurs nomi emas, guruh raqami yoziladi (06-siyosat, 4.1-band).
 - **Sinov.** Savollar va mezon kursdan oldin yoziladi, kurs boshida va oxirida qiyinligi bir xil sinov o'tkaziladi. Yakuniysini markazda ishlamaydigan yana bir kishi baholaydi; topilmasa, mustaqil tekshiruvchi tanlab qayta baholaydi (taklif).
 - **Kursdan keyin.** So'rovga rozi bitiruvchiga uch xil kunda (taklif) qo'ng'iroq qilib ko'riladi (4-ilova). Javob bermagan yoki rozi bo'lmagan bitiruvchi **«ishga joylashgan» deb yozilmaydi, lekin bitiruvchilar sonidan ham chiqarilmaydi**.
 
@@ -166,15 +166,15 @@ Qaror songa bog'lanadi (1-ilova), masalan (taklif): ishga joylashganlar maqsadni
 
 Bexosdan qilgan xatosini aytgan odam jazolanmaydi: son tuzatiladi, sababi yoziladi. Hisobot yuborilgan bo'lsa, 10 ish kunida (taklif) donorga ham aytiladi.
 
-O'qimagan odamni yozish, soxta imzo, sonni oshirish, yomon natijani yashirish, bitiruvchiga javobni o'rgatish — ataylab buzish. Xabar `08-shikoyatlarni-korib-chiqish.md` dagi kanalga beriladi, tekshirish va donorga aytish — `01-korrupsiya-va-firibgarlikka-qarshi.md` bo'yicha. Rais yoki markazga tegishli ishni Boshqaruv organi ko'radi.
+O'qimagan odamni yozish, soxta imzo, sonni oshirish, yomon natijani yashirish, bitiruvchiga javobni o'rgatish — ataylab buzish. Xabar `08-shikoyatlarni-korib-chiqish.md` dagi kanalga beriladi, tekshirish va donorga aytish — `01-korrupsiya-va-firibgarlikka-qarshi.md` bo'yicha. Raisga yoki u bilan bog'liq markazga tegishli ishda qarorni Boshqaruv organi Raissiz qabul qiladi.
 
 Markaz varaqlarni bermasa yoki tekshiruvga yo'l qo'ymasa, navbatdagi to'lov to'xtatib turiladi (shartnomaga yoziladi).
 
 ## 8. Yozuvlar va saqlash
 
-Varaqlarning asli markazda emas, assotsiatsiyada turadi: [EGASI TO'LDIRADI: qaysi xona, javon, jadval yoki dastur]. Ularni Loyiha rahbari, tekshiruv varaqlarini Boshqaruv organi saqlaydi. Loyiha tugagach, hujjatlar Ma'lumotlar mas'uliga o'tadi.
+Varaqlarning asli markazda emas, assotsiatsiyada turadi: [EGASI TO'LDIRADI: qaysi xona, javon, jadval yoki dastur]. Ularni Loyiha rahbari, tekshiruv varaqlarini Boshqaruv organi saqlaydi. Loyiha yopilgach, hujjatlar Ma'lumotlar mas'uliga o'tadi (06-siyosat).
 
-Muddat — grant shartnomasidagi, lekin loyiha yopilgach (donor yakuniy hisobotni qabul qilgach) kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN]. 2-ilovaning B qismi nozik ma'lumot, u qisqaroq saqlanadi (06-siyosat).
+Saqlash muddati: grant shartnomasidagi muddat, lekin loyiha yoki ish yopilgan yil tugagach kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN]. 2-ilovaning B qismi nozik ma'lumot, u qisqaroq saqlanadi (06-siyosat).
 
 ## 9. Ko'rib chiqish va yangilash
 
@@ -260,7 +260,7 @@ Kurs oxirida to'ldiriladi:
 | Shu o'qish haqini davlat vaucheri yoki boshqa tashkilot ham to'layaptimi | ☐ yo'q ☐ ha, kim: |
 | Oldin yoki hozir assotsiatsiya yoki hamkorining boshqa kursida o'qiganmi | ☐ yo'q ☐ ha, qaysi, haqini kim to'lagan: |
 
-Javoblar ismsiz hisobot uchun va bir o'qishga ikki marta pul olinmasligi uchun so'raladi. Shu maqsad rozilik varag'ida ham yoziladi (06-siyosat, 1-ilova).
+Javoblar ismsiz hisobot uchun va bir o'qishga ikki marta pul olinmasligi uchun so'raladi. Shu maqsadlar rozilik varag'ida ham bor (06-siyosat: 1-ilova, 1- va 7-qator; bola uchun 2-ilova, 1- va 6-qator).
 
 ### 3-ilova. Davomat varag'i
 
@@ -303,16 +303,16 @@ Hisoblash:
 |---|---|---|
 | | ☐ kovorking ☐ tadbir, nomi: | |
 
-Kovorkingda har ish kuniga, tadbirda har tadbirga bitta varaq ochiladi. Kovorking varag'iga faqat ish o'rnidan foydalanganlar yoziladi. Tadbir nomi qatnashchining nogironligi yoki ijtimoiy holatini bildirsa, o'rniga raqam qo'yiladi.
+Kovorkingda har ish kuniga, tadbirda har tadbirga bitta varaq ochiladi. Kovorking varag'iga faqat ish o'rnidan foydalanganlar yoziladi. Tadbir nomi qatnashchining nogironligi yoki ijtimoiy holatini bildirsa, o'rniga raqam qo'yiladi. Nogironlik bu varaqda so'ralmaydi. Varaq boshiga yoziladi: «Ma'lumotingiz faqat qatnashganlarni sanash uchun kerak, hisobotda ismingiz chiqmaydi. Rozi bo'lsangiz, imzo qo'ying». Bola uchun 06-siyosatning 2-ilovasi kerak.
 
-| № | Ism va familiya | Tashkilot yoki «yakka» | Imzo |
-|---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
-| 6 | | | |
+| № | Ism va familiya | Tashkilot yoki «yakka» | Ayol / erkak | Yosh: 18 gacha, 18–30, 31+ | Imzo |
+|---|---|---|---|---|---|
+| 1 | | | | | |
+| 2 | | | | | |
+| 3 | | | | | |
+| 4 | | | | | |
+| 5 | | | | | |
+| 6 | | | | | |
 
 Hisoblash:
 
@@ -337,7 +337,7 @@ O'quv rejasidagi darslar soni kurs boshlanishidan oldin yoziladi va keyin o'zgar
 |---|---|---|---|
 | | | ☐ 3 oylik ☐ 6 oylik | 1) 2) 3) |
 
-Avval gaplashayotgan odam bitiruvchining o'zi ekanini aniqlang, boshqa odamga kurs haqida aytmang. Keyin o'qib bering: «Men UZTIRA assotsiatsiyasidanman. Kursdan keyin qo'ng'iroq qilishimizga rozi bo'lgan edingiz. Besh daqiqa vaqtingiz bormi? Istamagan savolga javob bermasangiz ham bo'ladi. Javobingiz sertifikatingizga ta'sir qilmaydi, hisobotda ismingiz yozilmaydi. Javoblarni tekshirish uchun yana bir kishi qo'ng'iroq qilishi mumkin». Savol yoki shikoyat uchun aloqani ham ayting: [EGASI TO'LDIRADI: telefon, 08-siyosatdagi bilan bir xil].
+Avval gaplashayotgan odam bitiruvchining o'zi ekanini aniqlang, boshqa odamga kurs haqida aytmang. Keyin o'qib bering: «Men UZTIRA assotsiatsiyasidanman. Kursdan keyin qo'ng'iroq qilishimizga rozi bo'lgan edingiz. Besh daqiqa vaqtingiz bormi? Istamagan savolga javob bermasangiz ham bo'ladi. Javobingiz sertifikatingizga ta'sir qilmaydi, hisobotda ismingiz yozilmaydi. Javoblarni tekshirish uchun yana bir kishi qo'ng'iroq qilishi mumkin». Savol yoki shikoyat uchun aloqani ham ayting: [EGASI TO'LDIRADI: telefon, 08-tartibdagi bilan bir xil].
 
 | № | Savol | Javob |
 |---|---|---|
@@ -489,7 +489,7 @@ MISOL (1-satr): kurslarda 40 va 35 kishi o'qigan, 5 nafari ikkalasida ham bor. B
 
 **To'ldiring.** Tasdiq ma'lumoti, Loyiha rahbari, mustaqil tekshiruvchi, hozirgi hisob holati, «Hamkorlik maydoni» shartnomasidagi talablar, saqlash joyi, so'rovnomadagi aloqa. Repo ochiq: to'ldirilgan blankalarni bu yerga qo'ymang.
 
-**Moslang.** «Taklif» yozilgan sonlarni o'zgartirsa bo'ladi, lekin loyiha boshlanishidan oldin; tasdiqlashda bu so'z o'chiriladi. Avval uchtasini hal qiling: 80 foiz davomat; haftasiga 20 soat va kamida bir oy ishlash; 10 foiz tekshiruv. Yosh guruhlari 07-siyosatda, 5 kishilik chegara 06, 07 va 08-siyosatlarda, 10 foiz tekshiruv 02-siyosatda ham bor: o'zgartirsangiz, hammasida birga o'zgartiring. Nogironligi bor yoshlar loyihasida 20 soatni kamaytirish mumkin: ular uchun kam soatli ish ham natija, lekin buni donor bilan oldindan kelishing. Tekshirish belgisi qo'yilgan joylarni yurist ko'radi.
+**Moslang.** «Taklif» yozilgan sonlarni o'zgartirsa bo'ladi, lekin loyiha boshlanishidan oldin; tasdiqlashda bu so'z o'chiriladi. Avval uchtasini hal qiling: 80 foiz davomat; haftasiga 20 soat va kamida bir oy ishlash; 10 foiz tekshiruv. Yosh guruhlari 07-siyosatda, 5 kishilik chegara 06-, 07- va 08-hujjatlarda ham bor: o'zgartirsangiz, hammasida birga o'zgartiring. Nogironligi bor yoshlar loyihasida 20 soatni kamaytirish mumkin: ular uchun kam soatli ish ham natija, lekin buni donor bilan oldindan kelishing. Tekshirish belgisi qo'yilgan joylarni yurist ko'radi.
 
 **Byudjet.** 3–7 foiz qo'ng'iroqlar, mustaqil tekshiruvchi haqi va baholashga ketadi. MISOL: 60 000 dollarlik loyihada bu 1 800–4 200 dollar.
 
@@ -508,4 +508,4 @@ MISOL (1-satr): kurslarda 40 va 35 kishi o'qigan, 5 nafari ikkalasida ham bor. B
 | Hujjat ko'rsatishdan tortinish | nusxa olinmasligini va maosh so'ralmasligini oldindan ayting |
 | Choraklik yig'ilish | oylik hisobot muhokamasi bilan birga o'tkazing |
 
-**Birga tasdiqlang.** Tartib 01–08-hujjatlarga tayanadi. U tasdiqlanib, 1–4-ilovalar kamida bitta kursda ishlatilmaguncha arizada «monitoring tizimimiz bor» deb yozmang.
+**Birga tasdiqlang.** Navbati va qadamlari — [README](README.md) da. Tartib tasdiqlanib, 1–4-ilovalar kamida bitta kursda ishlatilmaguncha arizada «monitoring tizimimiz bor» deb yozmang.

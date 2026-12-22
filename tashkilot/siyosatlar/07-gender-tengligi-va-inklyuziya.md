@@ -14,7 +14,7 @@
 
 Bir xil e'lon va dars hammaga bir xil imkoniyat bermaydi. Bolasini qoldirishga joyi yo'q ona kechki kursga kela olmaydi, aravachada yuradigan odam zinapoyali binoga kira olmaydi. Hujjat shunday to'siqlarni oldindan topish va kamaytirish tartibini belgilaydi.
 
-UZTIRAning (keyingi o'rinlarda — assotsiatsiya) o'z loyihasi — nodavlat notijorat tashkilotlar (NNT) va yoshlar uchun kovorking (umumiy ish joyi). Kurs va to'garaklarni hamkor o'quv markazlari o'tkazadi, ularda ishsizlar, Ijtimoiy reyestrdagi fuqarolar, nogironligi bor 18–30 yoshli yoshlar va maktab o'quvchilari o'qiydi. Siyosat assotsiatsiya loyihasi doirasida ikkalasiga ham tegishli.
+UZTIRAning (keyingi o'rinlarda — assotsiatsiya) o'z loyihasi — «Hamkorlik maydoni»: nodavlat notijorat tashkilotlar (NNT) va yoshlar uchun kovorking (umumiy ish joyi), davlat buyurtmasini Toshkent viloyati bo'linmasi olgan. Kurs va to'garaklarni hamkor o'quv markazlari o'tkazadi, ularda ishsizlar, Ijtimoiy reyestrdagi fuqarolar, nogironligi bor 18–30 yoshli yoshlar va maktab o'quvchilari o'qiydi. Siyosat assotsiatsiya loyihasi doirasida ikkalasiga ham tegishli.
 
 Asosiy qonunlar: «Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar kafolatlari to'g'risida» [TEKSHIRILSIN]; «Nogironligi bo'lgan shaxslarning huquqlari to'g'risida» [TEKSHIRILSIN]; «Xotin-qizlarni tazyiq va zo'ravonlikdan himoya qilish to'g'risida» [TEKSHIRILSIN]; Mehnat kodeksi [TEKSHIRILSIN]. Qonun yoki grant shartnomasi qattiqroq talab qo'ysa, o'sha amal qiladi.
 
@@ -22,7 +22,7 @@ Asosiy qonunlar: «Xotin-qizlar va erkaklar uchun teng huquq hamda imkoniyatlar 
 
 Qoidalar Boshqaruv organi a'zolari, Rais, xodimlar (Toshkent viloyati bo'linmasida ham), ko'ngillilar, o'qituvchilar va hamkor tashkilotlarning loyihadagi odamlari (hujjatda — **vakil**) uchun majburiy; bu hamkor shartnomasiga ham yoziladi.
 
-**Qatnashchi** — assotsiatsiya yoki hamkorining kursi, to'garagi, tadbiri yoki kovorkingidan foydalanadigan yoki unga ariza bergan odam.
+**Qatnashchi** — assotsiatsiya yoki hamkorining kursi, to'garagi, tadbiri, kovorkingi yoki yordamidan foydalanadigan odam; bu yerda ariza bergan odam ham.
 
 ## 3. Asosiy tushunchalar
 
@@ -54,7 +54,7 @@ Loyiha rahbari byudjet tuzishdan oldin kamida uch nafar bo'lajak qatnashchi (tak
 | **Oila ruxsati.** Oilasi o'qishiga qarshi ayol yoki qiz | katta yoshli ayoldan eri yoki ota-onasining ruxsatini so'rash taqiqlanadi; ochiq darsga bolalarning ota-onasi va ayol tanlagan yaqinlari chaqiriladi | ochiq dars, bosma varaqa |
 | **Qurilma va internet.** Uyida kompyuteri yoki interneti yo'q odam | topshiriq sinfda bajariladi, qurilma vaqtincha beriladi, material telefonda ochiladi | qurilma, internet paketi |
 | **Bino kirishi.** Aravacha yoki tayoq bilan yuradigan odam, homilador ayol, keksalar | joy 2-ilova bo'yicha ko'riladi, mos kelmasa, boshqasi topiladi | ko'chma pandus, xona ijarasi |
-| **Xavfsizlik.** Kech qaytishdan yoki bezovtalikdan qo'rqadigan ayol yoki qiz | dars qorong'i tushguncha tugaydi, birinchi darsda shikoyat e'loni o'qiladi (08-hujjat, 4-ilova) | qo'shimcha guruh, yo'lkira |
+| **Xavfsizlik.** Kech qaytishdan yoki bezovtalikdan qo'rqadigan ayol yoki qiz | dars qorong'i tushguncha tugaydi, birinchi darsda shikoyat e'loni o'qiladi (08-tartib, 4-ilova) | qo'shimcha guruh, yo'lkira |
 | **Til.** Rus yoki qoraqalpoq tilida so'zlashadigan odam | matn sodda yoziladi, tarjima qilinadi, og'zaki ham tushuntiriladi | tarjima, chop etish |
 
 ### 4.3. Qatnashchilarni tanlash
@@ -104,7 +104,7 @@ Baholash mezoni hammaga bir xil qoladi.
 - **Ishga olish.** E'londa jins, yosh va tashqi ko'rinish talabi yozilmaydi. Nomzodlarga bir xil savol beriladi, suhbatga kerakli sharoit ham so'raladi.
 - **Haq.** Bir xil ishga ayol va erkak bir xil haq oladi. Moliya mas'uli yiliga bir marta (taklif) solishtiradi, asossiz farqni Rais tuzatadi.
 - **Moslashuvchan vaqt.** Bola parvarishi yoki sog'liq sababli boshqa ish soati yoki masofadan ishlash so'ralsa, Rais 10 ish kunida (taklif) sababi bilan yozma javob beradi. Nogironligi bor xodim ham 3-ilova bo'yicha qulay sharoit so'rashi mumkin.
-- **Jinsiy bezovtalik** — istalmagan jinsiy gap, hazil, xabar, tegish yoki undash. Xodimga ham, qatnashchiga ham nisbatan, kim qilganidan qat'i nazar taqiqlanadi, har xabar ko'riladi, «hazil edi» degan izoh qabul qilinmaydi. Xabar Himoya mas'uliga beriladi (08-tartib, 5.2-band; `05-bolalar-va-zaif-guruhlar-himoyasi.md`).
+- **Jinsiy bezovtalik** (ta'rifi — `05-bolalar-va-zaif-guruhlar-himoyasi.md` da) xodimga ham, qatnashchiga ham nisbatan, kim qilganidan qat'i nazar taqiqlanadi; har xabar ko'riladi (7-bo'lim).
 - **Tanishtirish.** Bu hujjat 05-siyosatdagi treningda o'tiladi.
 
 ### 4.7. E'lon va materiallar
@@ -113,7 +113,7 @@ E'lon, surat va video 5-ilovadagi majburiy qoidalar bo'yicha tayyorlanadi.
 
 ### 4.8. Ma'lumot
 
-- Odam sanaladigan har ko'rsatkich jins, yosh, nogironlik va hudud bo'yicha ajratiladi (4-ilova, `09-monitoring-va-baholash.md`). Guruhlar natijasi 10 foiz punktidan ko'p (taklif; masalan, ayollarda 60, erkaklarda 75 foiz) farq qilsa, sababi so'raladi va 4.2-banddagi chora ko'riladi.
+- Odam sanaladigan har ko'rsatkich jins, yosh, nogironlik va hudud bo'yicha ajratiladi (4-ilova, `09-monitoring-va-baholash.md`). Guruhlar natijasi 10 foiz punktidan (taklif) ko'p farq qilsa, sababi so'raladi va 4.2-banddagi chora ko'riladi.
 - Nogironlik haqidagi savol ixtiyoriy; oldin nega so'ralayotgani va kim ko'rishi aytiladi: «Ko'rish (ko'zoynak bilan ham), eshitish (apparat bilan ham), yurish, eslab qolish, o'ziga qarash (yuvinish, kiyinish) yoki muloqotda katta qiyinchiligingiz bormi? Javobingiz qabulga ta'sir qilmaydi» (xalqaro namunaga moslashtirilgan) [TEKSHIRILSIN]. Javoblar: «ha», «yo'q», «javob bermayman».
 - Savolga rozilik alohida belgilanadi (06-siyosat: 1-ilova, 7-qator; bolada — 2-ilova, 6-qator). Javob ismli ro'yxatga yozilmaydi, 5 kishidan kichik guruh (taklif) hisobotda «5 dan kam» deb ko'rsatiladi.
 - Nogironlikni ko'rinishga qarab yozish va guruh oldida aytish taqiqlanadi.
@@ -127,7 +127,7 @@ E'lon, surat va video 5-ilovadagi majburiy qoidalar bo'yicha tayyorlanadi.
 | 3. Qabul | Loyiha rahbari | e'lon chiqaradi, oxirida ulushni hisoblaydi (4.3-band) | kamida 10 ish kuni; darsdan kamida 10 ish kuni oldin tugaydi |
 | 4. So'rov | Loyiha rahbari | moslashtirish so'rovi olinganini tasdiqlaydi, yechim topadi | 3 ish kuni; yechim — 10 ish kuni, dars boshlanishigacha; dars davomida — darhol vaqtincha yechim |
 | 5. Kuzatish | Loyiha rahbari | sharoit yetarliligini, ketib qolganlardan sababini so'raydi | birinchi hafta oxirida, keyin har oy |
-| 6. Yakun | Loyiha rahbari | 4-ilovani Raisga topshiradi | loyiha tugagach 10 ish kuni; «Ishga joylashdi» satri — 6 oylik so'rovdan keyin |
+| 6. Yakun | Loyiha rahbari | 4-ilovani Raisga topshiradi | donor hisoboti qoralamasigacha, eng kechi loyiha tugagach 10 ish kuni; «Ishga joylashdi» satri — 6 oylik so'rovdan keyin |
 
 ## 6. Rollar va mas'uliyat
 
@@ -143,8 +143,8 @@ E'lon, surat va video 5-ilovadagi majburiy qoidalar bo'yicha tayyorlanadi.
 
 ## 7. Qoida buzilganda
 
-- Kamsitish, haqorat yoki moslashtirish rad etilgani haqidagi shikoyat `08-shikoyatlarni-korib-chiqish.md` dagi kanal va muddatlarda ko'riladi, qasos olish taqiqlanadi. Rais, uning qarori yoki u bilan bog'liq hamkor haqida bo'lsa, qarorni Boshqaruv organi qabul qiladi.
-- Jinsiy bezovtalik, zo'ravonlik, bola yoki zaif holatdagi odamga tahdid haqida Himoya mas'uliga shu kunning o'zida, eng kechi 24 soatda (taklif) xabar beriladi.
+- Kamsitish, haqorat yoki moslashtirish rad etilgani haqidagi shikoyat `08-shikoyatlarni-korib-chiqish.md` dagi kanal va muddatlarda ko'riladi, o'ch olish taqiqlanadi. Rais, uning qarori yoki u bilan bog'liq hamkor haqida bo'lsa, qarorni Boshqaruv organi Raissiz qabul qiladi.
+- Jinsiy bezovtalik, zo'ravonlik, bola yoki zaif holatdagi odamga tahdid haqida Himoya mas'uliga shu kunning o'zida, eng kechi 24 soatda (taklif) xabar beriladi (08-tartib, 5.2-band).
 - Avval odamning holati tuzatiladi: joyi qaytariladi, sharoit yaratiladi, uzr so'raladi.
 - Bilmay aytilgan noto'g'ri so'z tushuntiriladi. Takroriy yoki qasddan buzilishga chora — ogohlantirishdan munosabatni tugatishgacha, xodimga Mehnat kodeksi bo'yicha [TEKSHIRILSIN]. Kamchilikni tuzatmagan hamkor bilan ish to'xtatiladi.
 
@@ -156,7 +156,7 @@ E'lon, surat va video 5-ilovadagi majburiy qoidalar bo'yicha tayyorlanadi.
 | 3-ilova (ism o'rniga qatnashchi raqami) | Loyiha rahbari | Ma'lumotlar mas'uli; o'qituvchi — faqat kerakli sharoitni; Rais yoki belgilangan a'zo — rad etish masalasida |
 | Haqlarni solishtirish natijasi | Moliya mas'uli | Rais, Boshqaruv organi |
 
-Saqlash muddati: grant shartnomasidagi muddat, lekin loyiha yoki ish yopilgach kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN]. 3-ilovaga 06-siyosatdagi qisqaroq muddat qo'llanadi.
+Saqlash muddati: grant shartnomasidagi muddat, lekin loyiha yoki ish yopilgan yil tugagach kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN]. 3-ilovaga 06-siyosatdagi qisqaroq muddat qo'llanadi.
 
 ## 9. Ko'rib chiqish va yangilash
 
@@ -192,7 +192,7 @@ Blankalarni chop etib yoki elektron nusxada to'ldirish mumkin. 4-ilova varaqning
 | 13 | E'lon kerakli tillarda va kamida uch kanalda (taklif) chiqadimi? | ☐ | ☐ | |
 | 14 | Hamkor va o'qituvchilar shu siyosat bilan tanishtirilganmi? | ☐ | ☐ | |
 | 15 | Ko'rsatkichlar jins, yosh, nogironlik va hudud bo'yicha ajratiladimi? | ☐ | ☐ | |
-| 16 | Kech qaytish va jinsiy bezovtalik xavfi kamaytirilganmi, shikoyat e'loni osiladimi (08-hujjat, 4-ilova)? | ☐ | ☐ | |
+| 16 | Kech qaytish va jinsiy bezovtalik xavfi kamaytirilganmi, shikoyat e'loni osiladimi (08-tartib, 4-ilova)? | ☐ | ☐ | |
 
 | Vazifa | Ism | Imzo | Sana |
 |---|---|---|---|
@@ -267,7 +267,7 @@ So'rov yuborish uchun aloqa: [EGASI TO'LDIRADI: telefon va e-mail]
 | Yechim aytildi (10 ish kuni, dars boshlanishigacha, taklif) | |
 | Bajarib bo'lmasa: sababi va taklif qilingan muqobil | |
 | Rad etish qarori: Rais (6-bo'limdagi hollarda — belgilangan a'zo), sana, imzo | |
-| Norozi bo'lsa, qayerga murojaat qilishi aytildi (08-hujjat) | ☐ ha |
+| Norozi bo'lsa, qayerga murojaat qilishi aytildi (08-tartib) | ☐ ha |
 | Birinchi hafta oxirida so'raldi: sharoit yetarlimi | ☐ ha ☐ yo'q, nima o'zgartirildi: |
 | Loyiha rahbari: sana, imzo | |
 
@@ -275,7 +275,7 @@ So'rov yuborish uchun aloqa: [EGASI TO'LDIRADI: telefon va e-mail]
 
 Loyiha: ____________ Davri: ____________ To'ldirdi, sana: ____________
 
-*Ichki jadval, ismlar yozilmaydi; hisobotga 5 dan kichik son «5 dan kam» deb o'tkaziladi (taklif). Yosh guruhlari ham taklif. Ta'riflar 09-hujjatda. Tekshirish: ayol + erkak = jami; uchta yosh guruhi yig'indisi = jami; 3-, 4- va 5-satr 09-hujjatning 5-ilovasidagi choraklik jadvalga mos. Loyihada yo'q satrga chiziqcha qo'yiladi. Kovorking va tadbirda nogironlik davomat varag'ida so'ralmaydi: bu kataklar faqat ismsiz so'rov o'tkazilsa to'ldiriladi.*
+*Ichki jadval, ismlar yozilmaydi; hisobotga 5 dan kichik son «5 dan kam» deb o'tkaziladi (taklif). Yosh guruhlari ham taklif. Ta'riflar 09-tartibda. Tekshirish: ayol + erkak = jami; uchta yosh guruhi yig'indisi = jami; 3-, 4- va 5-satr 09-tartibning 5-ilovasidagi choraklik jadvalga mos. Loyihada yo'q satrga chiziqcha qo'yiladi. Kovorking va tadbirda nogironlik davomat varag'ida so'ralmaydi: bu kataklar faqat ismsiz so'rov o'tkazilsa to'ldiriladi.*
 
 **A qism. Bosqichlar bo'yicha**
 
@@ -348,9 +348,9 @@ Ayollar ulushi = ayol ÷ jami × 100.
 | Moslanmagan bino | birinchi qavatdagi xona, ko'chma pandus yoki boshqa tashkilot xonasi |
 | Bola qarovi | xarajatsiz yo'li — darsni bog'cha va maktab soatiga qo'yish |
 | Mos surat yo'qligi | chizma ishlatish; begona yoki yasama suratni o'z qatnashchingiz deb ko'rsatmaslik |
-| Blankalar ko'pligi | 2-ilova har binoga bir marta to'ldiriladi, 05-siyosatdagi 4-ilovaning bino va to'siq satrlariga «2-ilova, sana» deb yoziladi, 4-ilova uchun sonlarning ko'pi 09-hujjatdagi choraklik jadvalda tayyor bo'ladi |
+| Blankalar ko'pligi | 2-ilova har binoga bir marta to'ldiriladi, 05-siyosatdagi 4-ilovaning bino va to'siq satrlariga «07-siyosat, 2-ilova, sana» deb yoziladi, 4-ilova uchun sonlarning ko'pi 09-tartibdagi choraklik jadvalda tayyor bo'ladi |
 | Nogironligi bor qatnashchi kam | hisobotda kurslar emas, butun loyiha bo'yicha jamlash, aks holda hamma joyda «5 dan kam» chiqadi |
 
 **Rostini yozing.** Bino hali moslanmagan bo'lsa, arizada «hamma uchun qulay» demang: nima bor, nima yo'q va qachon tuzatilishini yozing. Ulush to'lmasa ham raqamni yashirmang, sababi va chorasini ko'rsating.
 
-**Birga tasdiqlang.** Bu siyosat 04, 05, 06, 08 va 09-hujjatlarga tayanadi. Tasdiqlanmaguncha arizada u «amalda» deb yozilmaydi.
+**Birga tasdiqlang.** Navbati va qadamlari — [README](README.md) da. Tasdiqlanmaguncha arizada u «amalda» deb yozilmaydi.

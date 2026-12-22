@@ -18,7 +18,7 @@ Grant va davlat mablag'i — assotsiatsiyaga ishonib topshirilgan pul. Har xarid
 
 Boshqaruv organi a'zolari, Rais, xodimlar, ko'ngillilar va assotsiatsiya yoki uning Toshkent viloyati bo'linmasi nomidan xarid qiladigan har bir kishiga, pul manbai qanday bo'lishidan qat'i nazar.
 
-Ish haqi, soliq, davlat boji, kommunal va bank to'lovlari xarid emas. Hamkor ijrochiga (ta'rifi — `02-manfaatlar-toqnashuvi.md` da) mablag' ham xarid emas: unga donor qoidasi, 02-hujjat va `04-moliyaviy-boshqaruv.md` (8-ilova) qo'llanadi. Xaridni chetlab o'tish uchun yetkazib beruvchini «hamkor» deb atash taqiqlanadi.
+Ish haqi, soliq, davlat boji, kommunal va bank to'lovlari xarid emas. Hamkor ijrochiga (ta'rifi — `02-manfaatlar-toqnashuvi.md` da) mablag' ham xarid emas: unga donor qoidasi, 02-siyosat va `04-moliyaviy-boshqaruv.md` (8-ilova) qo'llanadi. Xaridni chetlab o'tish uchun yetkazib beruvchini «hamkor» deb atash taqiqlanadi.
 
 **Davlat mablag'i.** Ijtimoiy buyurtma, davlat granti yoki subsidiya hisobidan xaridga alohida qoidalar qo'llanishi mumkin, jumladan «Davlat xaridlari to'g'risida»gi Qonun [TEKSHIRILSIN]. Bunday xariddan oldin Moliya mas'uli mablag' shartnomasini o'qiydi va yurist bilan maslahatlashadi.
 
@@ -101,10 +101,10 @@ Umumiy tartib — `02-manfaatlar-toqnashuvi.md` da. Rais boshqaradigan yoki u bi
 ### 4.8. Uskuna va jihozlar
 
 - Jihoz 5-ilova bo'yicha qabul qilinadi: seriya raqami yoziladi, suratga olinadi.
-- Unga inventar raqami yopishtiriladi, masalan «UZ-2027-001» (taklif), va `04-moliyaviy-boshqaruv.md` dagi mol-mulk reyestriga yoziladi. Reyestr va yillik sanash qoidasi — o'sha hujjatning 4.9-bandida.
+- Unga inventar raqami yopishtiriladi, masalan «UZ-2027-001» (taklif), va mol-mulk reyestriga yoziladi (`04-moliyaviy-boshqaruv.md`, 4.9-band).
 - Donor belgisi grant shartnomasi talab qilsa, donor bergan namunada qo'yiladi.
 - Loyiha tugagach, jihoz kimda qolishi grant shartnomasidan aniqlanadi. Donorning yozma javobisiz uni sotish, berish yoki hisobdan chiqarish taqiqlanadi. Boshqaruv organi qaror qiladi, jihoz dalolatnoma bilan topshiriladi.
-- Jihoz hamkor markazda tursa, vaqtincha foydalanish shartnomasi tuziladi, egasi assotsiatsiya bo'lib qoladi. Rais bilan bog'liq markazga berish (vaqtincha ham) 02-hujjatning 4.4-bandi bo'yicha, donor jihozi bo'lsa — donorning yozma roziligi bilan hal qilinadi.
+- Jihoz hamkor markazda tursa, vaqtincha foydalanish shartnomasi tuziladi, egasi assotsiatsiya bo'lib qoladi. Rais bilan bog'liq markazga berish (vaqtincha ham) 02-siyosatning 4.4-bandi bo'yicha, donor jihozi bo'lsa — donorning yozma roziligi bilan hal qilinadi.
 
 ## 5. Tartib: kim, nima qiladi, qancha vaqtda
 
@@ -117,9 +117,9 @@ Jadvaldagi muddatlar — ko'pi bilan, 3-qadamda — kamida.
 | 1 | So'rov | so'rov to'ldiriladi (1-ilova), byudjet qoldig'i va usul (4.3-band) tekshiriladi | so'raydi — Loyiha rahbari, tekshiradi — Moliya mas'uli, tasdiqlaydi — Rais | 2 ish kuni |
 | 2 | Texnik topshiriq | talab va baholash mezoni narx so'roviga yoziladi (7-ilova) | Loyiha rahbari | 3 ish kuni |
 | 3 | Takliflar yig'ish | hammaga bir xil so'rov va muddat beriladi | Loyiha rahbari | 5 ish kuni, katta xaridda 10 |
-| 4 | Solishtirish | jadval (2-ilova), katta xaridda bayonnoma (3-ilova) tuziladi; Moliya mas'uli kamida bitta taklif egasiga ochiq manbadan topilgan raqam orqali qo'ng'iroq qiladi; tanlanayotgan yetkazib beruvchi `01-korrupsiya-va-firibgarlikka-qarshi.md` bo'yicha tekshiriladi | Loyiha rahbari yoki komissiya, tekshiradi — Moliya mas'uli (katta xaridda — belgilangan a'zo) | 3 ish kuni |
+| 4 | Solishtirish | jadval (2-ilova), katta xaridda bayonnoma (3-ilova) tuziladi; Moliya mas'uli kamida bitta taklif egasiga ochiq manbadan topilgan raqam orqali qo'ng'iroq qiladi; tanlanayotgan yetkazib beruvchi `01-korrupsiya-va-firibgarlikka-qarshi.md` ning 4.3-bandi bo'yicha tekshiriladi | Loyiha rahbari yoki komissiya, tekshiradi — Moliya mas'uli (katta xaridda — belgilangan a'zo) | 3 ish kuni |
 | 5 | Qaror | g'olib va sababi tasdiqlanadi, qolganlarga natija va e'tiroz kanali (`08-shikoyatlarni-korib-chiqish.md`) aytiladi | Rais (u so'ragan xaridda — belgilangan a'zo; 4.6- va 4.7-bandlarda aytilgan hollarda — Boshqaruv organi) | 2 ish kuni |
-| 6 | Shartnoma | narx, muddat, kafolat, qabul va to'lov sharti, kechikish jarimasi, bekor qilish sharti, 01-hujjatga (kerak bo'lsa, 05 va 06 ga ham) amal qilish, donor va auditorga hujjat ko'rsatish majburiyati yoziladi | Loyiha rahbari, ko'rib chiqadi — Moliya mas'uli, imzolaydi — Rais (unga tegishli xaridda — belgilangan a'zo) | 3 ish kuni; katta xaridda e'tiroz uchun natijadan keyin kamida 5, ko'pi bilan 8 ish kuni |
+| 6 | Shartnoma | narx, muddat, kafolat, qabul va to'lov sharti, kechikish jarimasi, bekor qilish sharti, 01-siyosatga (kerak bo'lsa, 05 va 06 ga ham) amal qilish, donor va auditorga hujjat ko'rsatish majburiyati yoziladi | Loyiha rahbari, ko'rib chiqadi — Moliya mas'uli, imzolaydi — Rais (unga tegishli xaridda — belgilangan a'zo) | 3 ish kuni; katta xaridda e'tiroz uchun natijadan keyin kamida 5, ko'pi bilan 8 ish kuni |
 | 7 | Qabul qilish | son va sifat tekshiriladi (5-ilova) | so'rovda ko'rsatilgan qabul qiluvchi | yetkazilgach 2 ish kuni |
 | 8 | To'lov | hujjatlar bir-biriga mosligi tekshiriladi, `04-moliyaviy-boshqaruv.md` bo'yicha to'lanadi | tasdiqlaydi — Rais (u so'ragan yoki unga tegishli xaridda — belgilangan a'zo), to'laydi — Moliya mas'uli | shartnoma bo'yicha |
 | 9 | Hujjatlarni yig'ish | papka to'ldiriladi (8-bo'lim) | Loyiha rahbari, tekshiradi — Moliya mas'uli | to'lovdan keyin 5 ish kuni |
@@ -127,7 +127,7 @@ Jadvaldagi muddatlar — ko'pi bilan, 3-qadamda — kamida.
 Yengillashtirilgan tartib:
 
 - **kichik xaridda** 2–5-qadamlar kerak emas; bog'liq tashkilotdan xaridda esa hammasi bajariladi (4.7-band);
-- **naqd mayda xaridga** (04-hujjat, 4.4-band) bitta blanka yetadi: to'lov so'rovi 1-ilova o'rnini ham bosadi, qabulga chekdagi imzo kifoya;
+- **naqd mayda xaridga** (04-tartib, 4.4-band) bitta blanka yetadi: to'lov so'rovi 1-ilova o'rnini ham bosadi, qabulga chekdagi imzo kifoya;
 - **doimiy mayda narsalarga** oyiga bitta (taklif) so'rov yoziladi, lekin 4.4-band amal qiladi;
 - **xizmat, ta'mirlash, ijara va mutaxassisga** yozma shartnoma har doim kerak; ikki tomon imzolagan bajarilgan ish dalolatnomasi 5-ilova o'rnini bosadi.
 
@@ -140,23 +140,23 @@ Yengillashtirilgan tartib:
 | Rais | so'rov, g'olib va to'lovni tasdiqlaydi, shartnomani imzolaydi |
 | Moliya mas'uli | byudjet, usul va hujjatlarni tekshiradi, to'laydi, xaridlar reyestrini (8-ilova) yuritadi |
 | Loyiha rahbari | reja, texnik topshiriq, narx takliflari va papka uchun javob beradi |
-| Halollik mas'uli | bog'liqlik va buzilish haqidagi xabarni qabul qiladi; Rais bu rolni olmaydi, Loyiha rahbari va Moliya mas'uli ham (taklif) |
+| Halollik mas'uli | yetkazib beruvchini bog'liq tashkilotlar ro'yxati bilan solishtiradi, bog'liqlik va buzilish haqidagi xabarni oladi; bu rolni kim ololmasligi — 01-siyosat, 6-bo'lim |
 
-**Vazifalarni ajratish.** So'ragan, tasdiqlagan va qabul qilgan — uch xil kishi. To'lovni tasdiqlagan kishi buxgalteriya yozuvini yuritmaydi. Rais so'ragan xaridni belgilangan a'zo tasdiqlaydi; Moliya mas'uli so'ragan xaridda uning tekshiruvini Rais bajaradi.
+**Vazifalarni ajratish.** So'ragan, tasdiqlagan va qabul qilgan — uch xil kishi. To'lovni tasdiqlagan kishi buxgalteriya yozuvini yuritmaydi. Moliya mas'uli so'ragan xaridda uning tekshiruvini Rais bajaradi.
 
 Odam yetmasa:
 
-- **ikki kishi** — so'ragan o'zi tasdiqlamaydi, tasdiqlagan o'zi qabul qilmaydi. So'ragan kishi qabul ham qilsa, surat ilova qilinadi va belgilangan a'zo bunday xaridlarning hammasini oylik nazoratda ko'radi (04-hujjat, 6-bo'lim);
+- **ikki kishi** — so'ragan o'zi tasdiqlamaydi, tasdiqlagan o'zi qabul qilmaydi. So'ragan kishi qabul ham qilsa, surat ilova qilinadi va belgilangan a'zo bunday xaridlarning hammasini oylik nazoratda ko'radi (04-tartib, 6-bo'lim);
 - **bir kishi** — xarid boshlanmaydi, ikkinchi imzoga belgilangan a'zo jalb qilinadi.
 
 ## 7. Qoida buzilganda
 
 Buzilish: sun'iy bo'laklash, soxta yoki kelishilgan narx taklifi, orqa sanali hujjat, raqobatchi narxini aytish, bog'liqlikni yashirish, yetkazib beruvchidan sovg'a olish, tasdiqsiz xarid.
 
-- Xabar Halollik mas'uliga beriladi; kanal va muddatlar — `08-shikoyatlarni-korib-chiqish.md` da. Ish Raisga tegishli bo'lsa, Boshqaruv organi ko'radi.
+- Xabar Halollik mas'uliga beriladi; kanal va muddatlar — `08-shikoyatlarni-korib-chiqish.md` da. Ish Raisga tegishli bo'lsa, qarorni Boshqaruv organi Raissiz qabul qiladi.
 - Tekshiruv tugaguncha shartnoma va to'lov to'xtatib turiladi.
 - Firibgarlik gumoni donorga ham bildiriladi, muddati — `01-korrupsiya-va-firibgarlikka-qarshi.md` da.
-- Buzilish tasdiqlansa, xarid bekor qilinadi yoki qayta o'tkaziladi. Aybdorga chora — 01-hujjatning 7-bo'limi bo'yicha, xodimga — Mehnat kodeksi [TEKSHIRILSIN] tartibida.
+- Buzilish tasdiqlansa, xarid bekor qilinadi yoki qayta o'tkaziladi. Aybdorga chora — 01-siyosatning 7-bo'limi bo'yicha, xodimga — Mehnat kodeksi [TEKSHIRILSIN] tartibida.
 
 Bexosdan qilingan xato yozma izoh bilan tuzatiladi.
 
@@ -166,21 +166,21 @@ O'rta va katta xaridning har biriga raqamlangan papka ochiladi, kichiklari bitta
 
 | Hujjat | Kichik | O'rta | Katta |
 |---|---|---|---|
-| Tasdiqlangan so'rov (1-ilova) | ha; naqd mayda xaridda 04-hujjatning 1-ilovasi | ha | ha |
+| Tasdiqlangan so'rov (1-ilova) | ha; naqd mayda xaridda 04-tartibning 1-ilovasi | ha | ha |
 | Narx so'rovi, texnik topshiriq bilan (7-ilova) | — | ha | ha |
 | Ochiq e'lon nusxasi | — | — | ha |
 | Narx takliflari | — | kamida uchta | hammasi |
 | Solishtirish jadvali (2-ilova) | — | ha | ha |
 | Komissiya bayonnomasi (3-ilova) | — | — | ha |
 | Yagona manba usulida — asoslama (4-ilova), kelgan takliflar ham saqlanadi | — | ha | ha |
-| Yetkazib beruvchi tekshiruvi (01-hujjat bo'yicha) | — | ha | ha |
+| Yetkazib beruvchi tekshiruvi (01-siyosat bo'yicha) | — | ha | ha |
 | Shartnoma | xizmat, ish, ijara, mutaxassis | ha | ha |
 | Chek yoki hisobvaraq-faktura, to'lov hujjati | ha | ha | ha |
 | Qabul dalolatnomasi (5-ilova) | ha; naqd mayda xaridda chekka imzo | ha | ha |
 
-Bog'liq tashkilotdan xaridda, kichik bo'lsa ham, uchta narx taklifi va 02-hujjatdagi tekshiruv varag'i qo'shiladi.
+Bog'liq tashkilotdan xaridda, kichik bo'lsa ham, uchta narx taklifi va 02-siyosatdagi tekshiruv varag'i qo'shiladi.
 
-Hujjatlar grant shartnomasidagi muddatda, lekin loyiha yopilgach (donor yakuniy hisobotni qabul qilgach) kamida 5 yil (taklif) saqlanadi; qonundagi eng kam muddat — [TEKSHIRILSIN]. Shaxsiy ma'lumotlar `06-shaxsiy-malumotlar-himoyasi.md` bo'yicha himoyalanadi.
+Saqlash muddati: grant shartnomasidagi muddat, lekin loyiha yoki ish yopilgan yil tugagach kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN]. Shaxsiy ma'lumotlar `06-shaxsiy-malumotlar-himoyasi.md` bo'yicha himoyalanadi.
 
 ## 9. Ko'rib chiqish va yangilash
 
@@ -245,7 +245,9 @@ Valyutadagi narx qaysi kurs va sana bo'yicha so'mga o'girildi: ____________
 
 Moliya mas'uli qo'ng'iroq qilib tekshirgan taklif (qaysi, qachon, raqam qayerdan topildi): ____________
 
-Tanlanayotgan yetkazib beruvchi 01-hujjat bo'yicha tekshirildi (sana, natija): ____________
+Tanlanayotgan yetkazib beruvchi 01-siyosat bo'yicha tekshirildi (sana, natija): ____________
+
+Bog'liq tashkilotlar ro'yxati bilan solishtirildi — 02-siyosat, 5.1-band (Halollik mas'uli: natija, sana, imzo): ____________
 
 Tanlangan yetkazib beruvchi va sababi: ________________________________________
 
@@ -309,7 +311,8 @@ Tasdiqladi (Rais, belgilangan a'zo yoki Boshqaruv organi — 5-bo'lim): ________
 | Holat tavsifi va ilova qilingan dalillar | |
 | Boshqa yetkazib beruvchilar nega to'g'ri kelmaydi | |
 | Narxning bozorga mosligi qanday tekshirildi | |
-| Yetkazib beruvchi 01-hujjat bo'yicha tekshirildi (sana, natija) | |
+| Yetkazib beruvchi 01-siyosat bo'yicha tekshirildi (sana, natija) | |
+| Bog'liq tashkilotlar ro'yxati bilan solishtirildi (Halollik mas'uli: natija, sana, imzo) | |
 | Yetkazib beruvchi bilan bog'liqlik | ☐ yo'q ☐ bor — bu usul qo'llanmaydi (4.7-band) |
 | Donor roziligi | ☐ talab qilinmaydi ☐ olindi (xat sanasi): |
 
@@ -410,4 +413,4 @@ Moliya mas'uli yuritadi. Oxirgi ustun sun'iy bo'laklashni ko'rsatadi (4.4-band).
 - **Donor odatda so'raydi:** tasdiqlangan tartib, xarid rejasi va reyestri, narx takliflari, bog'liqlik bildirishi, qabul dalolatnomalari.
 - **Eng nozik joy:** siz bilan bog'liq o'quv markazlaridan xarid va ularga jihoz berish. 4.7- va 4.8-bandlarni `02-manfaatlar-toqnashuvi.md` bilan birga o'qing.
 - **Qiyin joy — odam kamligi.** Loyiha rahbari so'raydi, siz tasdiqlaysiz, Moliya mas'uli (tashqi buxgalter ham bo'ladi) tekshiradi va to'laydi, qabulni yana bir xodim yoki ko'ngilli qiladi. Loyihani o'zingiz boshqarsangiz, belgilangan a'zo tasdiqlaydi. Komissiyaga tashqi mutaxassisni bir martaga chaqirish mumkin.
-- Bu tartib 01, 02, 04, 05, 06 va 08-hujjatlarga havola qiladi — ularni birga tasdiqlang.
+- **Birga tasdiqlang:** bu tartib 01-, 02- va 04-hujjatlarsiz ishlamaydi. Navbati va qadamlari — [README](README.md) da.

@@ -12,7 +12,7 @@
 
 ## 1. Bu hujjat nima uchun kerak
 
-Hujjat assotsiatsiya puli qanday rejalashtirilishi, sarflanishi, yozib borilishi va u haqda qanday hisobot berilishini belgilaydi. Maqsad — har to'lov bo'yicha uch savolga hujjat bilan javob berish: kim so'radi, kim ruxsat berdi, pul nimaga ketdi.
+Hujjat assotsiatsiya pulini rejalashtirish, sarflash, yozib borish va hisobot berish tartibini belgilaydi. Har to'lovda uch savolga hujjat javob beradi: kim so'radi, kim ruxsat berdi, pul nimaga ketdi.
 
 Qonun talabi har doim ustun. Grant shartnomasida bu yerdagidan qattiqroq talab bo'lsa, o'sha bajariladi.
 
@@ -24,12 +24,12 @@ Pul qaysi manbadan kelgani farq qilmaydi: grant, ijtimoiy buyurtma, homiylik yok
 
 ## 3. Asosiy tushunchalar
 
-- **Donor** — maqsadli mablag' bergan tomon: fond, davlat organi yoki homiy.
+- **Donor** — loyihaga pul bergan har qanday tomon: fond, davlat organi yoki homiy.
 - **Loyiha kodi** — har mablag' manbasiga (o'z mablag'iga ham) beriladigan qisqa belgi; shu manbaga tegishli har hujjatga yoziladi.
 - **Bevosita xarajat** — faqat bitta loyiha uchun qilingan xarajat.
 - **Umumiy (ma'muriy) xarajat** — bir nechta loyihaga xizmat qiladigan xarajat: ijara, aloqa, buxgalteriya.
 - **Avans** — xodimga oldindan beriladigan, keyin hujjatlar bilan yopiladigan pul; **oldindan to'lov** — yetkazib beruvchiga shunday pul.
-- **Belgilangan a'zo** — oylik nazorat va Raisga tegishli to'lovlar uchun Boshqaruv organi tanlagan, Rais bilan bog'liq bo'lmagan a'zo: [EGASI TO'LDIRADI: kim; Moliya mas'uli ham, Halollik mas'uli ham emas]. Raisga tegishli shartnomaga ham shu a'zo imzo qo'yadi (`02-manfaatlar-toqnashuvi.md`, 4.4-band).
+- **Belgilangan a'zo** — Boshqaruv organi Raissiz tanlagan, Rais bilan bog'liq bo'lmagan a'zo: [EGASI TO'LDIRADI: kim; Moliya, Halollik va Himoya mas'uli emas]. Raisga tegishli ishda qarorni Boshqaruv organi qabul qiladi, imzo, to'lov, donorga xabar va shoshilinch chora esa shu a'zoda (02-siyosat, 4.4-band; 05-siyosat, 5.2-band; 06-siyosat, 5.3-band). Oylik nazorat ham unda (6-bo'lim).
 
 ## 4. Qoidalar
 
@@ -76,7 +76,7 @@ Har to'lovga 1-ilova va 8-ilovada sanalgan hujjatlar qo'shiladi.
 
 - Haq faqat yozma shartnoma bo'yicha to'lanadi (Mehnat kodeksi [TEKSHIRILSIN]). Raisning haqini Boshqaruv organi belgilaydi.
 - Xodim ish vaqti varag'ini (4-ilova) kunma-kun to'ldiradi, boshqa tashkilotda haq olib ishlagan soatini ham yozadi va keyingi oyning 2-ish kunigacha (taklif) topshiradi. Loyiha soatlarini Loyiha rahbari, umumiy ish soatlarini va Loyiha rahbarining varag'ini Rais, Raisning varag'ini belgilangan a'zo tasdiqlaydi.
-- Bir nechta loyihada ishlagan xodimning haqi rejadagi foiz bo'yicha emas, haqiqiy soat bo'yicha bo'linadi: ulush = loyihadagi soat ÷ jami soat. MISOL: 160 soatdan 96 tasi A loyihasiga, 40 tasi B loyihasiga, 24 tasi umumiy ishga ketsa, ulushlar 60, 25 va 15 foiz; oxirgisi umumiy xarajatga qo'shiladi.
+- Bir nechta loyihada ishlagan xodimning haqi rejadagi foiz bo'yicha emas, haqiqiy soat bo'yicha bo'linadi: ulush = loyihadagi soat ÷ jami soat (misol — 4-ilovada). Umumiy ish ulushi umumiy xarajatga qo'shiladi.
 - Soliq va majburiy to'lovlar haq bilan birga hisoblanadi va shu ulushlar bo'yicha bo'linadi (Soliq kodeksi [TEKSHIRILSIN]).
 
 ### 4.7. Umumiy xarajatlarni loyihalarga taqsimlash
@@ -131,7 +131,7 @@ Donor puliga yozilmaydi:
 
 Istisnolar:
 
-- Rais so'ragan yoki unga tegishli to'lovni (haqi, safari, avansi, o'zi boshqaradigan loyiha xarajati, yaqin qarindoshiga yoki u bilan bog'liq tashkilotga, jumladan hamkor o'quv markaziga to'lov) belgilangan a'zo tasdiqlaydi (`02-manfaatlar-toqnashuvi.md`).
+- Rais so'ragan yoki unga tegishli to'lovni (haqi, safari, avansi, o'zi boshqaradigan loyiha xarajati, yaqin qarindoshiga yoki u bilan bog'liq tashkilotga, jumladan hamkor o'quv markaziga to'lov) va mustaqil tekshiruvchining haqini (09-tartib, 4.1-band) belgilangan a'zo tasdiqlaydi.
 - 50 mln so'mdan yuqori to'lovga (taklif) belgilangan a'zo ikkinchi imzoni qo'yadi; Rais so'ragan yoki unga tegishli bo'lsa, Boshqaruv organi qarori kerak.
 - Moliya mas'uli so'ragan to'lovda 2-bosqichni Rais bajaradi.
 
@@ -151,7 +151,7 @@ Loyiha byudjetini Loyiha rahbari, qolganini Moliya mas'uli tayyorlaydi.
 | Donorga moliyaviy hisobot | Rais | shartnomadagi muddat; qoralamasi undan 10 ish kuni, muddat 30 kundan qisqa bo'lsa — 5 ish kuni oldin |
 | Yillik moliyaviy hisobot | Boshqaruv organi | qonundagi muddat [TEKSHIRILSIN] |
 
-Donor hisobotidagi har summa buxgalteriya yozuviga teng bo'lishi kerak. Yillik hisobot talablari: «Buxgalteriya hisobi to'g'risida»gi qonun [TEKSHIRILSIN], «Nodavlat notijorat tashkilotlari to'g'risida»gi qonun [TEKSHIRILSIN].
+Donor hisobotidagi har summa buxgalteriya yozuviga teng bo'lishi kerak. Yillik hisobot talablari: «Buxgalteriya hisobi to'g'risida»gi Qonun [TEKSHIRILSIN], «Nodavlat notijorat tashkilotlari to'g'risida»gi Qonun [TEKSHIRILSIN].
 
 ### 5.3. Oylik yopish
 
@@ -159,7 +159,7 @@ Moliya mas'uli har oyni 7-ilovadagi tekshiruv varag'i bo'yicha yopadi. Yopilgan 
 
 ### 5.4. Audit
 
-Tashqi audit kerak bo'lishi mumkin: grant shartnomasi yoki qonun talab qilsa («Auditorlik faoliyati to'g'risida»gi qonun [TEKSHIRILSIN]), jiddiy qoidabuzarlik aniqlansa yoki Boshqaruv organi qaror qilsa. Donor ruxsat bersa, audit narxi loyiha byudjetiga oldindan qo'shiladi. Auditorni Boshqaruv organi tanlaydi, kamchiliklarni tuzatish rejasini 30 kalendar kun ichida (taklif) tasdiqlaydi va bajarilishini kuzatadi.
+Tashqi audit kerak bo'lishi mumkin: grant shartnomasi yoki qonun talab qilsa («Auditorlik faoliyati to'g'risida»gi Qonun [TEKSHIRILSIN]), jiddiy qoidabuzarlik aniqlansa yoki Boshqaruv organi qaror qilsa. Donor ruxsat bersa, audit narxi loyiha byudjetiga oldindan qo'shiladi. Auditorni Boshqaruv organi tanlaydi, kamchiliklarni tuzatish rejasini 30 kalendar kun ichida (taklif) tasdiqlaydi va bajarilishini kuzatadi.
 
 ## 6. Rollar va mas'uliyat
 
@@ -169,7 +169,7 @@ Tashqi audit kerak bo'lishi mumkin: grant shartnomasi yoki qonun talab qilsa («
 | Rais | to'lovlarni tasdiqlaydi, donor hisobotini imzolaydi | o'zi so'ragan to'lovni tasdiqlay olmaydi; buxgalteriya yozuvini yurita olmaydi |
 | Moliya mas'uli | hujjatlarni tekshiradi, to'lovni tayyorlaydi, buxgalteriya va hisobotni yuritadi | to'lovni tasdiqlay olmaydi |
 | Loyiha rahbari | to'lov so'raydi, loyiha byudjetini kuzatadi, ish vaqti varaqlarini tasdiqlaydi | o'z so'rovini tasdiqlay olmaydi |
-| Halollik mas'uli | firibgarlik haqidagi xabarlarni qabul qiladi | Rais bo'la olmaydi; Loyiha rahbari va Moliya mas'uli ham bo'lmaydi (taklif) |
+| Halollik mas'uli | firibgarlik haqidagi xabarlarni qabul qiladi | Rais bo'la olmaydi; Loyiha rahbari, Moliya mas'uli yoki belgilangan a'zo ham bo'lmaydi (taklif) |
 
 Bir kishi bir necha rolni olishi mumkin, lekin bu cheklovlar saqlanadi. Yo'q kunlarda o'rnini bosadi: [EGASI TO'LDIRADI: Rais, Moliya mas'uli va belgilangan a'zo o'rniga kim; Raisning o'rnini Moliya mas'uli bosmaydi].
 
@@ -183,14 +183,13 @@ Quyidagi nazorat doim ishlaydi va odam yetmagan joyni ham to'ldiradi:
 
 1. Xato shu kuni (taklif) Moliya mas'uliga yoki Raisga aytiladi.
 2. Qoidaga zid sarflangan summa donor hisobiga o'z mablag'idan qaytariladi. Uni aybdordan undirish tartibi — Mehnat kodeksi [TEKSHIRILSIN].
-3. Firibgarlik gumoni bo'lsa, to'lov to'xtatiladi va Halollik mas'uliga xabar beriladi (`01-korrupsiya-va-firibgarlikka-qarshi.md`). Xabar kanali va ko'rib chiqish muddatlari — `08-shikoyatlarni-korib-chiqish.md` da.
-4. Bunday gumon haqida donorga shartnomadagi muddatda xabar beriladi; muddat yozilmagan bo'lsa — darhol (taklif).
-5. Ish Raisga tegishli bo'lsa, uni Boshqaruv organi ko'radi.
+3. Firibgarlik gumoni bo'lsa, to'lov to'xtatiladi va Halollik mas'uliga xabar beriladi (kanal — `08-shikoyatlarni-korib-chiqish.md` da). Donorga shartnomadagi muddatda, u yozilmagan bo'lsa — darhol (taklif) aytiladi (`01-korrupsiya-va-firibgarlikka-qarshi.md`).
+4. Ish Raisga tegishli bo'lsa, qarorni Boshqaruv organi Raissiz qabul qiladi.
 
 ## 8. Yozuvlar va saqlash
 
 - Har loyihaga alohida papka: shartnoma, byudjet va o'zgarishlari, to'lov va ish vaqti hujjatlari, hisobotlar, donor bilan yozishmalar.
-- Saqlash muddati: grant shartnomasidagi muddat, lekin loyiha yopilgach (donor yakuniy hisobotni qabul qilgach) kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN].
+- Saqlash muddati: grant shartnomasidagi muddat, lekin loyiha yoki ish yopilgan yil tugagach kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN]. Loyiha donor yakuniy hisobotni qabul qilganda yopiladi.
 - Joyi: [EGASI TO'LDIRADI: buxgalteriya qaysi dastur yoki jadvalda yuritiladi, qog'oz va elektron hujjatlar qayerda saqlanadi].
 - Shaxsiy ma'lumot bor hujjatlar `06-shaxsiy-malumotlar-himoyasi.md` bo'yicha saqlanadi.
 
@@ -219,7 +218,7 @@ Moliya mas'uli hujjatni yiliga kamida bir marta ko'rib chiqadi. Qonun, donor tal
 |---|---|---|---|---|
 | 1. So'radi | Loyiha rahbari yoki boshqa xodim | | | |
 | 2. Tekshirdi; satrdagi qoldiq: | Moliya mas'uli (o'zi so'ragan bo'lsa — Rais) | | | |
-| 3. Tasdiqladi | Rais (u so'ragan yoki unga tegishli bo'lsa — belgilangan a'zo) | | | |
+| 3. Tasdiqladi | Rais (u so'ragan, unga tegishli yoki mustaqil tekshiruvchiga to'lov bo'lsa — belgilangan a'zo) | | | |
 | 3a. Ikkinchi imzo: 50 mln so'mdan yuqori bo'lsa (taklif) | belgilangan a'zo (Rais so'ragan yoki unga tegishli bo'lsa — Boshqaruv organi qarori raqami) | | | |
 | 4. To'landi va yozildi; to'lov hujjati va yozuv raqami: | Moliya mas'uli; naqd bo'lsa — kassani yuritadigan kishi ham | | | |
 
@@ -274,7 +273,7 @@ Hisoblash: qoldiq = oldingi qoldiq + kirim − chiqim.
 |---|---|---|---|---|
 | | | | | |
 
-Har kuni ishlangan soat yoziladi. Loyiha ikkitadan ko'p bo'lsa, ustun qo'shiladi.
+Har kuni ishlangan soat yoziladi. Loyiha ikkitadan ko'p bo'lsa, ustun qo'shiladi. MISOL (o'ylab topilgan): 160 soatdan 96 tasi A loyihasiga, 40 tasi B loyihasiga, 24 tasi umumiy ishga ketsa, ulushlar 60, 25 va 15 foiz.
 
 | Kun | 1-loyiha | 2-loyiha | Umumiy ish | Jami | Kun | 1-loyiha | 2-loyiha | Umumiy ish | Jami |
 |---|---|---|---|---|---|---|---|---|---|
@@ -396,8 +395,8 @@ Har kuni ishlangan soat yoziladi. Loyiha ikkitadan ko'p bo'lsa, ustun qo'shiladi
 | Mehnat haqi | shartnoma, ish vaqti varag'i, hisob-kitob qaydnomasi |
 | Qatnashchiga yo'lkira, bola qarovi yoki stipendiya | tasdiqlangan mezon va ro'yxat, davomat, imzoli qaydnoma yoki bank o'tkazmalari ro'yxati |
 | Safar | safar buyrug'i (maqsad, joy, kunlar), yo'l chiptalari, mehmonxona hujjati, safar hisoboti |
-| Tadbir | dastur, ishtirokchilarning imzoli ro'yxati, joy va ovqat uchun hisobvaraq-faktura, tadbir hisoboti |
-| Hamkor ijrochiga pul | shartnoma, byudjet, ish hisoboti, qabul dalolatnomasi, xarajat hujjatlari nusxasi; bog'liq tashkilotda — 02-hujjatning to'ldirilgan 4-ilovasi |
+| Tadbir | dastur, qatnashchilarning imzoli ro'yxati (09-tartib, 3-ilova), joy va ovqat uchun hisobvaraq-faktura, tadbir hisoboti |
+| Hamkor ijrochiga pul | shartnoma, byudjet, ish hisoboti, qabul dalolatnomasi, xarajat hujjatlari nusxasi; bog'liq tashkilotda — 02-siyosatning to'ldirilgan 4-ilovasi |
 
 **Oldindan to'lov** faqat shartnomada yozilgan bo'lsa beriladi. Chipta, mehmonxona va ijarada to'liq summa ham mumkin. Bog'liq tashkilotga oldindan to'lanmaydi. Hisobvaraq-faktura va dalolatnoma narsa yetkazilgach yoki ish bajarilgach 3 ish kuni ichida (taklif) qo'shiladi.
 
@@ -406,7 +405,8 @@ Har kuni ishlangan soat yoziladi. Loyiha ikkitadan ko'p bo'lsa, ustun qo'shiladi
 1. donorning grant shartnomasidagi talablari hamkorga ham tegishli;
 2. grant puli alohida hisobda yuritiladi, sarflanmagani qaytariladi;
 3. asl hujjatlar assotsiatsiya, donor va auditorga ko'rsatiladi, Moliya mas'uli ularni har chorakda (taklif) joyida ko'radi;
-4. hisobot berilmasa yoki tekshiruvga yo'l qo'yilmasa, keyingi to'lov to'xtatiladi.
+4. hisobot berilmasa yoki tekshiruvga yo'l qo'yilmasa, keyingi to'lov to'xtatiladi;
+5. hamkor 01- va 05–09-hujjatlarga rioya qiladi, bog'liqligini yozma aytadi (02-siyosat).
 
 ### 9-ilova. Umumiy xarajatni taqsimlash misoli
 
@@ -426,8 +426,7 @@ MISOL (raqamlar o'ylab topilgan): oydagi umumiy xarajat — 8 mln so'm. Qimmat j
 - **To'ldiriladi:** 7 ta «EGASI TO'LDIRADI» belgisi. Repo ochiq: hisobvaraq raqami va shaxsiy ma'lumotni yozmang, to'ldirilgan nusxani yopiq joyda saqlang.
 - **Moslanadi:** «taklif» yozilgan hamma son. «TEKSHIRILSIN» joylarini buxgalter va yurist bilan aniqlang.
 - **Donor odatda so'raydi:** tasdiqlangan tartib, grantning alohida hisobi, to'lov hujjatlari, ish vaqti varaqlari, jihozlar reyestri, oxirgi moliyaviy hisobot, audit xulosasi (bo'lsa).
-- **Eng qiyin joyi — vazifalarni ajratish.** Eng kam tarkib — uch kishi: biri so'raydi va yozuv yuritadi, ikkinchisi tasdiqlaydi, belgilangan a'zo har oy tekshiradi.
+- **Eng qiyin joyi — vazifalarni ajratish.** Eng kam tarkib — to'rt kishi, siz bilan bog'liq markaz qatnashsa — besh kishi (02-siyosat, 4.4-band). Kim qaysi rolni olishi — [README](README.md) da.
 - **Yengillashtirish:** buxgalteriyani shartnoma bilan tashqi mutaxassisga bering; naqd puldan voz keching (3-ilova kerak bo'lmaydi); ustavda taftish komissiyasi bo'lsa, oylik nazoratni unga topshiring.
 - **Bo'linma:** Toshkent viloyati bo'linmasi alohida yuridik shaxs bo'lsa, uning hisobi va hisoboti qanday yuritilishini yurist va buxgalter bilan aniqlang.
-- **Xorijiy mablag':** tartibi bo'yicha yo'riqnoma `huquqiy/xorijiy-mablag-tartibi.md` da tayyorlanadi.
-- **Alohida e'tibor:** siz bilan bog'liq hamkor o'quv markazlariga to'lovni donorga ariza bosqichida ochiq yozing va Boshqaruv organi qarorini oldindan oling.
+- **Xorijiy mablag', soliq va hisobot:** yo'riqnomalar — `huquqiy/xorijiy-mablag-tartibi.md` va `huquqiy/soliq-va-hisobot.md` da; mustaqil tekshiruvdan hali o'tmagan.

@@ -24,11 +24,11 @@ Avval bizga kelish shart emas: odam davlat idorasiga, sudga yoki donorga ham mur
 
 - qatnashchi — assotsiatsiya yoki hamkorining kursi, to'garagi, tadbiri, kovorkingi yoki yordamidan foydalanadigan odam (bola ham, ota-onasidan so'ramay);
 - ota-ona, vasiy yoki qatnashchi tanlagan yordamchi;
-- xodim, trener, ko'ngilli, kursga yoki ishga olinmagan nomzod;
+- xodim, o'qituvchi, ko'ngilli, kursga yoki ishga olinmagan nomzod;
 - hamkor, yetkazib beruvchi (tanlovda yutqazgani ham), donor;
 - guvoh va boshqa har kim.
 
-**Qoidalarni bajarishi shart** (hujjatda ular — **vakil**): Boshqaruv organi a'zolari, Rais, xodimlar (Toshkent viloyati bo'linmasida ham), trenerlar, ko'ngillilar, loyihadagi hamkorning odamlari. Vakil firibgarlik yoki odamga zarar haqida xabar berishi shart. Hamkor loyihaga oid shikoyatni o'zi yopib qo'ymaydi, eng kechi keyingi ish kuni (taklif) assotsiatsiyaga uzatadi, e'lonni (4-ilova) xonasiga osadi, o'ch olmaydi; bu shartnomaga yoziladi.
+**Qoidalarni bajarishi shart** (hujjatda ular — **vakil**): Boshqaruv organi a'zolari, Rais, xodimlar (Toshkent viloyati bo'linmasida ham), o'qituvchilar, ko'ngillilar, loyihadagi hamkorning odamlari. Vakil firibgarlik yoki odamga zarar haqida xabar berishi shart. Hamkor loyihaga oid shikoyatni o'zi yopib qo'ymaydi, eng kechi keyingi ish kuni (taklif) assotsiatsiyaga uzatadi, e'lonni (4-ilova) xonasiga osadi, o'ch olmaydi; bu shartnomaga yoziladi.
 
 ## 3. Asosiy tushunchalar
 
@@ -98,7 +98,7 @@ Ismsiz murojaat ham boshqalari kabi ko'riladi; qayta so'rab bo'lmagani uchun san
 
 **Himoya choralari** odam bilan kelishib tanlanadi:
 
-- boshqa guruh yoki trenerga o'tkazish, imtihonni boshqa odam olishi;
+- boshqa guruh yoki o'qituvchiga o'tkazish, imtihonni boshqa odam olishi;
 - shikoyat qilingan vakilni bu odamga rahbarlik qilish va uni baholashdan vaqtincha chetlatish;
 - javobdan 1 va 3 oy keyin (taklif) bosim bor-yo'qligini so'rash.
 
@@ -157,16 +157,16 @@ Javobda tashqi yo'llar ham aytiladi (1-bo'lim). Qaysi masala qaysi idoraga tegis
 | Himoya mas'uli | odam xavfsizligi haqidagi xabarlarni alohida yuritadi |
 | Ma'lumotlar mas'uli | shaxsiy ma'lumot haqidagi murojaatni ko'radi, reyestr maxfiyligini tekshiradi |
 | Loyiha rahbari | xizmat sifatiga oid murojaatni hal qiladi, e'lonni osadi, tushuntiradi |
-| Moliya mas'uli | tekshiruvga hujjat beradi, shubhali to'lovni to'xtatib turadi; gumon uning o'zi haqida bo'lsa, o'rnida Rais yoki belgilangan a'zo ishlaydi (01-siyosat, 5.3-band) |
+| Moliya mas'uli | tekshiruvga hujjat beradi, shubhali to'lovni to'xtatib turadi (gumon uning o'zi haqida bo'lsa — 01-siyosat, 5.3-band) |
 
-Bir kishi bir necha rolni olishi mumkin, lekin Halollik mas'uli va Himoya mas'uli Rais bo'lmaydi, Halollik mas'uli Loyiha rahbari yoki Moliya mas'uli ham bo'lmaydi (taklif). Halollik mas'uli yo'q kunlarda uning o'rnini bosadi: [EGASI TO'LDIRADI: kim; Rais emas]. Imkon bo'lsa, biri ayol, biri erkak bo'ladi: odam kimga aytishni tanlaydi.
+Bir kishi bir necha rolni olishi mumkin, lekin Halollik mas'uli va Himoya mas'uli Rais bo'lmaydi, Halollik mas'uli Loyiha rahbari, Moliya mas'uli yoki belgilangan a'zo ham bo'lmaydi (taklif). Halollik mas'uli yo'q kunlarda uning o'rnini bosadi: [EGASI TO'LDIRADI: kim; Rais emas]. Imkon bo'lsa, biri ayol, biri erkak bo'ladi: odam kimga aytishni tanlaydi.
 
 ## 7. Qoida buzilganda
 
 Buzilish: murojaatni olmaslik, yashirish, yo'qotish, ismni oshkor qilish, o'ch olish, o'zi haqidagi ishda qatnashish, javobni sababsiz kechiktirish, bila turib yolg'on xabar berish.
 
 - O'ch olish haqidagi xabar navbatsiz ko'riladi. Tasdiqlansa, zarar tiklanadi: odam kursga yoki ishga qaytariladi, ushlab qolingan haq yoki sertifikat beriladi.
-- Xodimga chora — ogohlantirishdan mehnat shartnomasini bekor qilishgacha, Mehnat kodeksi [TEKSHIRILSIN] bo'yicha. Trener, ko'ngilli yoki hamkor bilan kelishuv bekor qilinishi mumkin, qatnashchi ogohlantiriladi.
+- Xodimga chora — ogohlantirishdan mehnat shartnomasini bekor qilishgacha, Mehnat kodeksi [TEKSHIRILSIN] bo'yicha. O'qituvchi, ko'ngilli yoki hamkor bilan kelishuv bekor qilinishi mumkin, qatnashchi ogohlantiriladi.
 
 ## 8. Yozuvlar va saqlash
 
@@ -177,7 +177,7 @@ Buzilish: murojaatni olmaslik, yashirish, yo'qotish, ismni oshkor qilish, o'ch o
 | Himoya xabarlari | Himoya mas'uli, alohida | 05-siyosat bo'yicha |
 | Rais, Halollik mas'uli yoki Boshqaruv organi a'zosi haqidagi ish | ishni ko'rayotgan odam (4.2-band), alohida | Boshqaruv organi, shu odamsiz |
 
-Qog'oz qulflanadigan javonda, fayl parolli papkada turadi. Murojaat mazmuni messenjer guruhiga va ochiq jadvalga yozilmaydi (`06-shaxsiy-malumotlar-himoyasi.md`). Saqlash muddati: grant shartnomasidagi muddat, lekin loyiha yoki ish yopilgach kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN].
+Qog'oz qulflanadigan javonda, fayl parolli papkada turadi. Murojaat mazmuni messenjer guruhiga va ochiq jadvalga yozilmaydi (`06-shaxsiy-malumotlar-himoyasi.md`). Saqlash muddati: grant shartnomasidagi muddat, lekin loyiha yoki ish yopilgan yil tugagach kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN].
 
 ## 9. Ko'rib chiqish va yangilash
 
@@ -185,11 +185,11 @@ Qog'oz qulflanadigan javonda, fayl parolli papkada turadi. Murojaat mazmuni mess
 
 Keyin «Siz aytdingiz — biz o'zgartirdik» degan e'lon xonalarga va uztira.uz saytiga qo'yiladi: ism, guruh va aniq hodisasiz, 5 dan kichik son (taklif) «5 dan kam» deb.
 
-Tartib yiliga kamida bir marta (taklif), og'ir hodisadan keyin, qonun yoki donor talabi o'zgarganda ko'rib chiqiladi. O'zgarishni Boshqaruv organi tasdiqlaydi, vakillar imzo qo'yib tanishadi va 05-siyosatdagi treningda 5-ilovani to'ldirib mashq qiladi.
+Tartib yiliga kamida bir marta (taklif), og'ir hodisadan keyin, qonun yoki donor talabi o'zgarganda ko'rib chiqiladi. O'zgarishni Boshqaruv organi tasdiqlaydi, vakillar imzo qo'yib tanishadi. 5-ilovani to'ldirish mashqi 05-siyosatdagi treningda o'tadi.
 
 ## Ilovalar
 
-Blankalar chop etib to'ldiriladi, 2-ilova varaqning eniga. To'ldirilgan nusxada shaxsiy ma'lumot bo'ladi, uni ochiq joyga qo'ymang. Firibgarlik xabari 01-siyosatdagi 3-ilovada kelsa ham qabul qilinadi, ikkinchi shakl so'ralmaydi.
+Blankalar chop etib to'ldiriladi, 2-ilova varaqning eniga. To'ldirilgan nusxada shaxsiy ma'lumot bo'ladi, uni ochiq joyga qo'ymang.
 
 ### 1-ilova. Murojaat shakli
 
@@ -202,6 +202,7 @@ Blankalar chop etib to'ldiriladi, 2-ilova varaqning eniga. To'ldirilgan nusxada 
 | Kim yoki nima haqida? | |
 | Hozir kimdir xavf ostidami? | ☐ yo'q ☐ ha: shaklni kutmang, hoziroq xodimga ayting |
 | Kim ko'rgan yoki qanday hujjat bor? | |
+| Gap pul yoki xarid haqida bo'lsa: qaysi loyiha, taxminan qancha, hozir ham davom etyaptimi? | |
 | Nima qilinishini xohlaysiz? | |
 | Siz kimsiz? | ☐ qatnashchi ☐ ota-ona yoki vasiy ☐ xodim ☐ ko'ngilli ☐ hamkor ☐ yetkazib beruvchi ☐ donor ☐ boshqa |
 | Ismingiz va aloqa (ixtiyoriy) | ☐ ismsiz qolaman |
@@ -286,7 +287,7 @@ Ismsiz ham bo'ladi: to'rtta raqam tanlab qo'shing, natijani telefonda sana va sh
 
 Shikoyat uchun sizni kursdan chiqarishmaydi va jazolashmaydi. Yozish yoki gapirish qiyin bo'lsa, yordam beramiz.
 
-3 ish kunida (taklif) xabaringizni olganimizni, 30 kunda (taklif) natijasini aytamiz. Rozi bo'lmasangiz, qayta ko'rishni so'rang. Davlat idorasiga, sudga yoki donorga ham murojaat qilishingiz mumkin: [EGASI TO'LDIRADI: donorning shikoyat manzili].
+3 ish kunida (taklif) xabaringizni olganimizni, 30 kalendar kunda (taklif) natijasini aytamiz. Rozi bo'lmasangiz, qayta ko'rishni so'rang. Davlat idorasiga, sudga yoki donorga ham murojaat qilishingiz mumkin: [EGASI TO'LDIRADI: donorning shikoyat manzili].
 
 **Sizga yoki bolaga xavf bo'lsa yoki kimdir noo'rin tegsa, kutmang:**
 
@@ -336,7 +337,7 @@ Bahslashmang, baho bermang, natijani va'da qilmang. Boshlashdan oldin ayting: «
 
 ## Tashkilot rahbari uchun eslatma (tasdiqlashdan oldin olib tashlanadi)
 
-**Moslang.** «Taklif» yozilgan son va muddatlarni o'zgartirish mumkin, tasdiqlangach bu so'z o'chiriladi (e'londa ham). 3 ish kuni, 10 ish kuni va 30 kalendar kun boshqa siyosatlarda ham bor: o'zgartirsangiz, hammasida birga o'zgartiring. Qolgan sakkizta hujjat shu kanalga tayanadi, ularni birga tasdiqlang.
+**Moslang.** «Taklif» yozilgan son va muddatlarni o'zgartirish mumkin, tasdiqlangach bu so'z o'chiriladi (e'londa ham). 3 ish kuni, 10 ish kuni va 30 kalendar kun boshqa siyosatlarda ham bor: o'zgartirsangiz, hammasida birga o'zgartiring. Qolgan sakkizta hujjat shu kanalga tayanadi; tasdiqlash navbati — [README](README.md) da.
 
 **To'ldiring.** Tasdiq ma'lumoti, Halollik mas'uli va uning o'rnini bosuvchi, ishlayotgan kanallar, belgilangan a'zoning aloqasi; e'londa (4-ilova) — Himoya mas'uli, favqulodda xizmat raqami va donorning shikoyat manzili. Repo ochiq: telefon raqamlarini bu faylga emas, chop etiladigan nusxaga yozing.
 

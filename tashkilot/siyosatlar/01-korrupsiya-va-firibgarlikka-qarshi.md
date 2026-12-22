@@ -30,8 +30,8 @@ Siyosat «Korrupsiyaga qarshi kurashish to'g'risida»gi Qonun [TEKSHIRILSIN] va 
 | Pora | Qaror yoki xizmat evaziga pul, sovg'a yoki boshqa foyda berish, va'da qilish, so'rash yoki olish. | Yetkazib beruvchi noutbuklar shartnomasi uchun Loyiha rahbariga summadan ulush va'da qiladi. |
 | Firibgarlik | Foyda olish uchun ataylab yolg'on ma'lumot berish yoki haqiqatni yashirish. | Hamkor markazdagi kursga 14 kishi kelgan, hisobotda 25 kishi ko'rsatilgan. |
 | Mablag'ni o'zlashtirish | Ishonib topshirilgan pul yoki mol-mulkni o'ziga olish. | Kurs uchun olingan noutbuk «buzildi» deb hisobdan chiqariladi va xodimning uyida qoladi. |
-| Tamagirlik | O'z vakolatidan foydalanib, odamdan pul yoki sovg'a talab qilish. | Trener bepul kurs qatnashchisiga «sertifikatning haqi bor» deydi. |
-| Tanish-bilishchilik | Mezonga emas, qarindoshlik yoki tanishlikka qarab qaror qilish. | Trenerlikka talabga mos nomzod emas, Loyiha rahbarining jiyani olinadi. |
+| Tamagirlik | O'z vakolatidan foydalanib, odamdan pul yoki sovg'a talab qilish. | O'qituvchi bepul kurs qatnashchisiga «sertifikatning haqi bor» deydi. |
+| Tanish-bilishchilik | Mezonga emas, qarindoshlik yoki tanishlikka qarab qaror qilish. | O'qituvchilikka talabga mos nomzod emas, Loyiha rahbarining jiyani olinadi. |
 | Ishni tezlatish uchun to'lov | Baribir bajarilishi shart bo'lgan xizmatni tezlatish uchun norasmiy pul berish (kvitansiyali rasmiy tezkor xizmat haqi bunga kirmaydi). | Ijara hujjati tez chiqsin deb davlat xodimiga «choy puli» beriladi. |
 
 «Donor» — loyihaga pul bergan har qanday tomon, shu jumladan davlat organi.
@@ -72,12 +72,12 @@ Loyiha rahbari shartnomadan oldin har bir hamkorni va 5 mln so'm yoki undan qimm
 |---|---|
 | Ro'yxatdan o'tgani | guvohnoma nusxasi olinadi, nomi davlatning ochiq reyestri bilan solishtiriladi (qaysi reyestr — [TEKSHIRILSIN]) |
 | Rahbari va ta'sischisi | kimligi va imzo qo'yish huquqi hujjatdan ko'riladi |
-| Manfaatlar to'qnashuvi | UZTIRAdagi kim bilan qarindosh, sherik yoki hamkasb ekani haqida ikki tomon yozma javob beradi |
-| Xalqaro sanksiyalar | tashkilot, rahbar va ta'sischi nomi Birlashgan Millatlar Tashkiloti, Yevropa Ittifoqi, Amerika Qo'shma Shtatlari va donor aytgan ro'yxatlardan lotincha turli yozilishi bilan (masalan, Xasanov, Khasanov, Hasanov) qidiriladi, sanali ekran surati saqlanadi |
+| Manfaatlar to'qnashuvi | UZTIRAdagi kim bilan qarindosh, sherik yoki hamkasb ekani haqida ikki tomon yozma javob beradi, Halollik mas'uli ro'yxat bilan solishtiradi (02-siyosat, 5.1-band) |
+| Xalqaro sanksiyalar | tashkilot, rahbar va ta'sischi nomi Birlashgan Millatlar Tashkiloti, Yevropa Ittifoqi, Amerika Qo'shma Shtatlari va donor aytgan ro'yxatlardan lotincha turli yozilishi bilan (Xasanov, Khasanov, Hasanov) qidiriladi, sanali ekran surati saqlanadi |
 
 Ism ro'yxatdagiga o'xshasa, shartnoma to'xtatib turiladi. Halollik mas'uli tug'ilgan yil va mamlakatni solishtiradi; shubha qolsa, donordan yozma so'raydi. Moslik tasdiqlansa, shartnoma tuzilmaydi, pul o'tkazilmaydi va donorga shu kuni yoziladi.
 
-Rais bilan bog'liq hamkor yoki yetkazib beruvchini tanlash va ishini qabul qilishni Boshqaruv organi hal qiladi ([Manfaatlar to'qnashuvi siyosati](02-manfaatlar-toqnashuvi.md)).
+Rais bilan bog'liq hamkor va yetkazib beruvchi [Manfaatlar to'qnashuvi siyosati](02-manfaatlar-toqnashuvi.md)ning 4.4-bandidagi qadamlardan ham o'tadi.
 
 ## 5. Tartib: kim, nima qiladi, qancha vaqtda
 
@@ -92,13 +92,13 @@ Rais bilan bog'liq hamkor yoki yetkazib beruvchini tanlash va ishini qabul qilis
 
 ### 5.2. Xabar berish
 
-2-bo'limdagi har bir kishi shubha haqida darhol xabar berishi kerak, qatnashchilar va boshqalar ham xabar berishi mumkin. Isbot shart emas, bilganini aytish yetarli (3-ilova). Xabar bergan kishi o'zi tekshirmaydi va gumon qilingan odamni ogohlantirmaydi.
+2-bo'limdagi har kishi shubha haqida darhol xabar berishi kerak, qatnashchilar va boshqalar ham berishi mumkin. Isbot shart emas. Xabar bergan kishi o'zi tekshirmaydi va gumon qilingan odamni ogohlantirmaydi.
 
-- **Ichki kanal bitta:** [Shikoyat va murojaatlarni ko'rib chiqish tartibi](08-shikoyatlarni-korib-chiqish.md). Xabarni Halollik mas'uli qabul qiladi; gap uning o'zi yoki Rais haqida bo'lsa — Boshqaruv organi a'zosi (aloqasi o'sha tartibning 4.2-bandida).
+- **Ichki kanal va shakl bitta:** [Shikoyat va murojaatlarni ko'rib chiqish tartibi](08-shikoyatlarni-korib-chiqish.md)ning 4.3-bandi va 1-ilovasi. Xabarni Halollik mas'uli qabul qiladi; gap uning o'zi yoki Rais haqida bo'lsa — belgilangan a'zo (08-tartib, 4.2-band).
 - **Tashqi yo'l ham ochiq:** donorga yoki davlat idorasiga bevosita aytish mumkin, buning uchun hech kim jazolanmaydi.
 - **Anonim xabar** ham ko'riladi (08-tartib, 4.4-band).
-- **Xabar bergan odam himoya qilinadi.** Uning ismini faqat ishni ko'rayotganlar biladi. Uni ishdan yoki kursdan chetlatish, haqini kamaytirish, qo'rqitish taqiqlanadi. Xabar tasdiqlanmasa ham, vijdonan bergan odam jazolanmaydi. Bila turib yolg'on xabar berish taqiqlanadi.
-- **Odamga xavf bo'lsa** (bola, zaif shaxs, jinsiy «xizmat» talabi), shu kunning o'zida, eng kechi 24 soatda (taklif) Himoya mas'uliga ham aytiladi: [Bolalar va zaif guruhlarni himoya qilish siyosati](05-bolalar-va-zaif-guruhlar-himoyasi.md).
+- **Xabar bergan odam himoya qilinadi** (08-tartib, 4.5-band): ismini faqat ishni ko'rayotganlar biladi, uni ishdan yoki kursdan chetlatish, haqini kamaytirish, qo'rqitish taqiqlanadi. Vijdonan berilgan xabar tasdiqlanmasa ham, jazo yo'q.
+- **Odamga xavf bo'lsa** (bola, zaif holatdagi odam, jinsiy «xizmat» talabi), shu kunning o'zida, eng kechi 24 soatda (taklif) Himoya mas'uliga ham aytiladi: [Bolalar va zaif guruhlarni himoya qilish siyosati](05-bolalar-va-zaif-guruhlar-himoyasi.md).
 
 ### 5.3. Tekshirish bosqichlari
 
@@ -106,7 +106,7 @@ Muddatlar xabar olingan kundan hisoblanadi.
 
 | Bosqich | Kim | Nima qiladi | Qancha vaqtda (taklif) |
 |---|---|---|---|
-| 1. Saqlash | Halollik mas'uli, Moliya mas'uli | xabarni raqamlaydi, dalillarni saqlaydi, shubhali to'lovni to'xtatib turadi; kerak bo'lsa, gumon qilingan kishining pul, hujjat va jihozga ruxsatini vaqtincha yopadi (bu jazo emas) | darhol |
+| 1. Saqlash | Halollik mas'uli, Moliya mas'uli | xabarni raqamlaydi (3-ilova), dalillarni saqlaydi, shubhali to'lovni to'xtatib turadi; kerak bo'lsa, gumon qilingan kishining pul, hujjat va jihozga ruxsatini vaqtincha yopadi (bu jazo emas) | darhol |
 | 2. Tasdiq | Halollik mas'uli | xabar bergan odamga olinganini bildiradi | 3 ish kuni |
 | 3. Dastlabki ko'rib chiqish | Halollik mas'uli | asos bor-yo'qligini aniqlaydi, Raisga tekshirish yoki yopishni yozma taklif qiladi | 10 ish kuni |
 | 4. Donorga xabar | Rais | donor puliga tegishli gumonni yozma bildiradi | grant shartnomasidagi muddatda; ko'rsatilmagan bo'lsa, darhol |
@@ -114,9 +114,9 @@ Muddatlar xabar olingan kundan hisoblanadi.
 | 6. Qaror | Rais | xulosa bo'yicha chora belgilaydi (7-bo'lim) | yakuniy javobgacha |
 | 7. Yakuniy javob | Halollik mas'uli | xabar bergan odamga javob beradi, qayta ko'rish yo'lini aytadi (08-tartib), nazoratdagi kamchilikni yozadi | 30 kalendar kun; cho'zilsa, sababi yozma aytiladi |
 
-**Ish Raisga, Boshqaruv organi a'zosiga yoki ular bilan bog'liq hamkorga tegishli bo'lsa**, 3–6-bosqichlarda Raisning o'rnida Boshqaruv organi ishlaydi. Aloqador kishi tushuntirish beradi, lekin tekshiruvchini tanlamaydi va qarorda qatnashmaydi. Qolgan a'zolar kvorumga yetmasa, 02-siyosatning 4.2-bandi qo'llanadi.
+**Ish Raisga, Boshqaruv organi a'zosiga yoki ular bilan bog'liq hamkorga tegishli bo'lsa**, 3-, 5- va 6-bosqichda Raisning o'rnida Boshqaruv organi ishlaydi, donorga belgilangan a'zo (04-tartib) yozadi. Aloqador kishi tushuntirish beradi, lekin tekshiruvchini tanlamaydi va qarorda qatnashmaydi. Kvorum yetmasa — 02-siyosat, 4.2-band.
 
-Hech kim o'zi aloqador ishni ko'rmaydi. Gumon Moliya mas'uli haqida bo'lsa, 1-bosqichda uning o'rnida Rais yoki belgilangan a'zo (04-tartib) ishlaydi. Halollik mas'uli haqidagi ishni Boshqaruv organi boshqa kishiga topshiradi.
+Hech kim o'zi aloqador ishni ko'rmaydi: gumon Moliya mas'uli haqida bo'lsa, 1-bosqichda uning o'rnida Rais yoki belgilangan a'zo ishlaydi. Halollik mas'uli haqidagi ishni Boshqaruv organi boshqa kishiga topshiradi.
 
 ### 5.4. Dalillar va donorga xabar
 
@@ -135,14 +135,14 @@ Donorning auditori va tekshiruvchisiga hujjatlar ko'rsatiladi, odamlar bilan suh
 | Halollik mas'uli | xabarlarni qabul qiladi, sovg'alar va murojaatlar (08-tartib) reyestrlarini yuritadi, Boshqaruv organiga bevosita murojaat qila oladi |
 | Moliya mas'uli | hujjati to'liq bo'lmagan to'lovni o'tkazmaydi, xarajat ikki donorga yozilmaganini tekshiradi |
 | Loyiha rahbari | hamkor va yetkazib beruvchilarni tekshiradi, xavf varag'ini to'ldiradi |
-| Himoya mas'uli | bola yoki zaif shaxsga zarar yetgan ishda qatnashadi |
+| Himoya mas'uli | odamga zarar yetgan ishda qatnashadi (05-siyosat) |
 | Ma'lumotlar mas'uli | ismlar bor yozuvlar maxfiy saqlanishini tekshiradi |
 
 Rollar alohida lavozim emas, Boshqaruv organi ularni odamlarga biriktiradi. Bir kishi bir necha rolni olishi mumkin, lekin:
 
 - to'lovni so'ragan kishi uni o'zi tasdiqlamaydi;
 - to'lovni tasdiqlagan kishi buxgalteriya yozuvini o'zi yuritmaydi;
-- Halollik mas'uli va Himoya mas'uli Rais bo'lmaydi;
+- Halollik va Himoya mas'uli Rais bo'lmaydi, belgilangan a'zo ham emas (taklif);
 - Halollik mas'uli Loyiha rahbari yoki Moliya mas'uli ham bo'lmaydi (taklif).
 
 ## 7. Qoida buzilganda
@@ -153,7 +153,7 @@ Chora tanlashda qoida ataylab buzilgani, zarar hajmi, takrorlangani va kishining
 |---|---|
 | Xodim | intizomiy choradan mehnat shartnomasini bekor qilishgacha, Mehnat kodeksi [TEKSHIRILSIN] tartibida |
 | Rais yoki Boshqaruv organi a'zosi | vazifasidan chetlatish: [EGASI TO'LDIRADI: ustavdagi chetlatish tartibi] |
-| Trener, konsultant, ko'ngilli | shartnoma yoki kelishuvni bekor qilish |
+| O'qituvchi, mutaxassis, ko'ngilli | shartnoma yoki kelishuvni bekor qilish |
 | Hamkor, yetkazib beruvchi | shartnomani bekor qilish, 3 yil (taklif) yangi shartnoma tuzmaslik |
 
 Zarar hamma holatda qaytariladi: qatnashchidan olingan pul qatnashchiga, noto'g'ri sarflangan grant puli esa UZTIRAning o'z mablag'idan, donor bilan kelishilgan tartibda. Jinoyat belgisi aniqlansa, qaror qabul qilgan tomon (Rais yoki Boshqaruv organi) 3 ish kuni ichida (taklif) hujjatlarni vakolatli davlat organiga beradi (qaysi organga va qanday tartibda — [TEKSHIRILSIN]).
@@ -166,13 +166,13 @@ Zarar hamma holatda qaytariladi: qatnashchidan olingan pul qatnashchiga, noto'g'
 | Xabarlar, tekshiruv hujjatlari, qarorlar (3-ilova) | Halollik mas'uli; faqat ishni ko'rayotganlar ochadi |
 | Loyiha xavf varag'i (4-ilova) | Loyiha rahbari, nusxasi Halollik mas'ulida |
 
-Saqlash muddati — grant shartnomasidagi muddat, lekin loyiha yoki ish yopilgach kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN]. Ismlar bor yozuvlar ochiq papka, sayt yoki umumiy guruhga qo'yilmaydi ([Shaxsiy ma'lumotlarni himoya qilish siyosati](06-shaxsiy-malumotlar-himoyasi.md)).
+Saqlash muddati: grant shartnomasidagi muddat, lekin loyiha yoki ish yopilgan yil tugagach kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN]. Ismlar bor yozuvlar ochiq papka, sayt yoki umumiy guruhga qo'yilmaydi ([Shaxsiy ma'lumotlarni himoya qilish siyosati](06-shaxsiy-malumotlar-himoyasi.md)).
 
 ## 9. Ko'rib chiqish va yangilash
 
 Halollik mas'uli yiliga kamida bir marta (taklif) Boshqaruv organiga yozma ma'lumot beradi: nechta xabar tushgan, nechtasi tasdiqlangan, qancha zarar qaytarilgan, qaysi qoidani o'zgartirish kerak. Ismlar yozilmaydi.
 
-Firibgarlik tasdiqlansa yoki qonun yoxud donor talabi o'zgarsa, siyosat muddatidan oldin ko'rib chiqiladi. O'zgarishni Boshqaruv organi tasdiqlaydi, keyin hamma 1-ilovani qayta imzolaydi.
+Firibgarlik tasdiqlansa yoki qonun yoxud donor talabi o'zgarsa, siyosat oldinroq ko'riladi. O'zgarishni Boshqaruv organi tasdiqlaydi, keyin hamma 1-ilovani qayta imzolaydi.
 
 ## Ilovalar
 
@@ -187,7 +187,7 @@ Imzo qo'yish bilan men:
 3. shubha paydo bo'lsa, belgilangan kanal orqali darhol xabar beraman;
 4. manfaatlar to'qnashuvi bo'lsa, uni [Manfaatlar to'qnashuvi siyosati](02-manfaatlar-toqnashuvi.md) bo'yicha yozma ma'lum qilaman.
 
-| № | Familiya, ism, sharif (F.I.Sh.) | Kim sifatida (a'zo, xodim, trener, ko'ngilli, hamkor vakili) | Siyosat versiyasi | Sana | Imzo |
+| № | Familiya, ism, sharif (F.I.Sh.) | Kim sifatida (a'zo, xodim, o'qituvchi, ko'ngilli, hamkor vakili) | Siyosat versiyasi | Sana | Imzo |
 |---|---|---|---|---|---|
 | 1 | | | | | |
 | 2 | | | | | |
@@ -212,31 +212,17 @@ Yuritadi: Halollik mas'uli. Olingan, berilgan va rad etilgan sovg'a hamda mehmon
 | 5 | | | | | | |
 | 6 | | | | | | |
 
-### 3-ilova. Firibgarlik gumoni haqida xabar shakli
+### 3-ilova. Firibgarlik ishi varag'i
 
-Bilmagan savolingizni bo'sh qoldiring. Shaklni [Shikoyat va murojaatlarni ko'rib chiqish tartibi](08-shikoyatlarni-korib-chiqish.md)da ko'rsatilgan kanal orqali bering.
-
-**A qismi. Xabar bergan kishi to'ldiradi**
-
-| Savol | Javob |
-|---|---|
-| Nima bo'ldi? O'z so'zingiz bilan yozing | |
-| Qachon va qayerda bo'ldi, hozir ham davom etyaptimi? | |
-| Qaysi loyiha, kurs yoki xaridga tegishli? | |
-| Kimlar aloqador? | |
-| Summa yoki zarar taxminan qancha? | |
-| Buni qayerdan bilasiz? | ☐ o'zim ko'rdim ☐ hujjatda ko'rdim ☐ birov aytdi |
-| Qanday dalil bor va u qayerda turibdi? | |
-| Shoshilinch xavf bormi? | ☐ pul to'lanmoqda ☐ hujjat yo'qolishi mumkin ☐ odam xavf ostida ☐ yo'q |
-| Bundan yana kim xabardor? | |
-| Ismingiz va siz bilan bog'lanish yo'li (ixtiyoriy) | ☐ anonim qolaman |
-| Sana | |
-
-**B qismi. Ishni yuritayotgan kishi to'ldiradi** (qavsdagi muddatlar — taklif, 5.3-band)
+Xabar bergan odam 08-tartibning 1-ilovasini to'ldiradi yoki og'zaki aytadi. Bu varaqni ishni yuritayotgan kishi to'ldiradi; xabar bergan odamning ismi yozilmaydi. Qavsdagi muddatlar — taklif (5.3-band).
 
 | Band | Yozuv |
 |---|---|
 | Xabar raqami, olingan sana va usul | |
+| Nima bo'lgan, qachon, hozir ham davom etyaptimi | |
+| Qaysi loyiha, kurs yoki xarid; kimlar aloqador | |
+| Taxminiy summa yoki zarar | |
+| Qanday dalil bor, u qayerda turibdi, yana kim xabardor | |
 | Dalillar saqlandi, shubhali to'lov (kerak bo'lsa, gumon qilingan kishining ruxsati ham) to'xtatildi | ☐ ha, sana: ☐ kerak emas |
 | Himoya mas'uliga aytish kerakmi (24 soat) | ☐ yo'q ☐ ha, sana va soat: |
 | Raisga, Boshqaruv organi a'zosiga yoki ular bilan bog'liq hamkorga tegishlimi | ☐ yo'q ☐ ha, Boshqaruv organiga berildi, sana: |
@@ -268,8 +254,8 @@ Baho: past — nazorat ishlayapti; o'rta — nazorat bor, lekin har doim emas; y
 | 3 | Bir xarajat ikki donorga yoziladi | | qatnashchilar ro'yxati boshqa loyiha va vaucher ro'yxati bilan solishtiriladi; chekka loyiha nomi yoziladi | | |
 | 4 | Xaridda kelishib olish yoki bo'laklash | | loyiha uchun xarid rejasi; Moliya mas'uli kamida bitta taklif egasiga qo'ng'iroq qilib tekshiradi (03-tartib) | | |
 | 5 | Hamkor yoki yetkazib beruvchi UZTIRAdagi odam bilan bog'liq | | yozma javob olinadi; Raisga tegishlisini Boshqaruv organi tasdiqlaydi | | |
-| 6 | Trener yoki xodim tanishlik bilan olinadi | | mezon oldindan yoziladi; kamida ikki kishi baholaydi | | |
-| 7 | Trener soati oshirib yoziladi | | dars jadvali, davomat va to'lov hujjati solishtiriladi | | |
+| 6 | O'qituvchi yoki xodim tanishlik bilan olinadi | | mezon oldindan yoziladi; kamida ikki kishi baholaydi | | |
+| 7 | O'qituvchi soati oshirib yoziladi | | dars jadvali, davomat va to'lov hujjati solishtiriladi | | |
 | 8 | Naqd pul nazoratsiz sarflanadi | | to'lov bank orqali; naqd sarfda har safar chek va tasdiq | | |
 | 9 | Jihoz yo'qoladi yoki shaxsiy ishda ishlatiladi | | inventar raqami, topshirish dalolatnomasi, yiliga bir marta sanash | | |
 | 10 | Ruxsatnoma yoki ijara uchun norasmiy pul so'raladi | | hujjatni oldindan so'rash; rasmiy tarif va kvitansiyani saqlash | | |
@@ -329,7 +315,7 @@ To'lov va hujjatda:
 
 **Nimani to'ldirish kerak.** Uch joy: boshqaruv organining nomi va bayonnomasi; Halollik mas'uli kimligi; ustavdagi chetlatish tartibi (7-bo'lim). «Tekshirilsin» belgilarini yurist bilan aniqlang. To'ldirilgan blankalarni bu repoga yuklamang, u ochiq.
 
-**Birga tasdiqlang.** Xabar kanali [08-tartib](08-shikoyatlarni-korib-chiqish.md)da, Raisga tegishli ishlar tartibi [02-siyosat](02-manfaatlar-toqnashuvi.md)da belgilanadi, ularsiz bu hujjat ishlamaydi.
+**Birga tasdiqlang.** Xabar kanali [08-tartib](08-shikoyatlarni-korib-chiqish.md)da, Raisga tegishli ishlar tartibi [02-siyosat](02-manfaatlar-toqnashuvi.md)da belgilanadi, ularsiz bu hujjat ishlamaydi. Navbati va qadamlari — [README](README.md) da.
 
 **Donor odatda nimani so'raydi.** Tasdiqlangan siyosat va bayonnoma, imzolangan 1-ilovalar, sanksiya tekshiruvi natijasi, oldin firibgarlik holati bo'lgan-bo'lmagani haqida yozma javob.
 

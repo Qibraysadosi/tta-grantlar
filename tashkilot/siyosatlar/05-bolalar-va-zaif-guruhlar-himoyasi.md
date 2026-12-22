@@ -24,9 +24,9 @@ Qoidalar quyidagilar uchun majburiy (hujjatda ular — **vakil**):
 
 - Boshqaruv organi a'zolari, Rais va xodimlar (Toshkent viloyati bo'linmasida ham);
 - ko'ngillilar, amaliyotchilar, jalb qilingan o'qituvchi va mutaxassislar;
-- assotsiatsiya loyihasida ishlaydigan hamkor tashkilot va pudratchilarning odamlari.
+- assotsiatsiya loyihasida ishlaydigan hamkor va yetkazib beruvchilarning odamlari.
 
-**Qatnashchi** — assotsiatsiya yoki hamkorining kursi, to'garagi, tadbiri, kovorkingi yoki yordamidan foydalanadigan har bir bola, ayol yoki erkak.
+**Qatnashchi** — assotsiatsiya yoki hamkorining kursi, to'garagi, tadbiri, kovorkingi yoki yordamidan foydalanadigan odam (bola ham).
 
 Qoidalar safarda, internetda va ishdan tashqari vaqtda ham amal qiladi.
 
@@ -63,7 +63,7 @@ To'liq qoidalar 1-ilovada, ular majburiy: har bir vakil ish boshlashdan oldin o'
 - o'zi o'qitayotgan, baholayotgan, yordam berayotgan yoki loyihasini boshqarayotgan qatnashchi bilan jinsiy munosabat;
 - qatnashchi, xodim yoki ko'ngillini jinsiy bezovta qilish;
 - qatnashchini urish, haqorat qilish yoki unga qasddan boshqa zarar yetkazish;
-- zarar haqidagi xabarni yashirish, «o'zaro kelishib olish»ni taklif qilish, xabar bergan odamdan qasos olish.
+- zarar haqidagi xabarni yashirish, «o'zaro kelishib olish»ni taklif qilish, xabar bergan odamdan o'ch olish.
 
 ### 4.3. Xavfsiz ishga olish
 
@@ -101,13 +101,13 @@ Chop etilmaydi:
 
 ### 4.7. Hamkor tashkilotlarga talab
 
-Hamkor ish boshlashdan oldin shu siyosatni yozma qabul qiladi yoki o'zining teng kuchli qoidalarini ko'rsatadi: xulq-atvor, jinsiy ekspluatatsiya, zo'ravonlik va bezovtalik taqiqi, ishga olishdagi tekshiruv, xabar kanali, qasosdan himoya. Talab shartnomaga yoziladi, bajarilishini Himoya mas'uli har loyihada kamida bir marta (taklif) joyiga borib tekshiradi. Hamkor himoyaga oid xabarni 24 soat ichida (taklif) Himoya mas'uliga ham yetkazadi.
+Hamkor ish boshlashdan oldin shu siyosatni yozma qabul qiladi yoki o'zining teng kuchli qoidalarini ko'rsatadi: xulq-atvor, jinsiy ekspluatatsiya, zo'ravonlik va bezovtalik taqiqi, ishga olishdagi tekshiruv, xabar kanali, o'ch olishdan himoya. Talab shartnomaga yoziladi, bajarilishini Himoya mas'uli har loyihada kamida bir marta (taklif) joyiga borib tekshiradi. Hamkor himoyaga oid xabarni 24 soat ichida (taklif) Himoya mas'uliga ham yetkazadi.
 
 ## 5. Tartib: kim, nima qiladi, qancha vaqtda
 
 ### 5.1. Qadamlar
 
-Vakil zararni ko'rsa, eshitsa yoki shubha qilsa, uni kim yetkazganidan qat'i nazar xabar berishi shart; isbot talab qilinmaydi. Qatnashchi, ota-ona, xodim yoki boshqa odam Himoya mas'uliga yoki umumiy kanalga (`08-shikoyatlarni-korib-chiqish.md`) murojaat qiladi, ismsiz ham mumkin; aloqa joylari har o'quv xonasida osilib turadi (5-ilova).
+Vakil zararni ko'rsa, eshitsa yoki shubha qilsa, uni kim yetkazganidan qat'i nazar xabar berishi shart; isbot talab qilinmaydi. Qatnashchi, ota-ona, xodim yoki boshqa odam Himoya mas'uliga yoki umumiy kanalga (`08-shikoyatlarni-korib-chiqish.md`) murojaat qiladi, ismsiz ham mumkin; aloqa joylari har o'quv xonasi, kovorking va tadbirda osilib turadi (5-ilova).
 
 | Qadam | Kim | Nima qiladi | Muddat (taklif) |
 |---|---|---|---|
@@ -124,7 +124,7 @@ Vakil zararni ko'rsa, eshitsa yoki shubha qilsa, uni kim yetkazganidan qat'i naz
 
 ### 5.2. Xolislik va chegara
 
-**Xolislik.** Xabar Himoya mas'uli haqida bo'lsa, ishni Rais, ish Raisga ham tegishli bo'lsa — belgilangan a'zo (`04-moliyaviy-boshqaruv.md`) yuritadi: [EGASI TO'LDIRADI: telefoni; Himoya mas'uli emas]. Rais yoki u bilan bog'liq hamkor tashkilot (jumladan uning o'qituvchisi) haqida bo'lsa, 1–6-qadam odatdagidek, kechiktirmay bajariladi; Raisning o'rnida 7–8-qadamni belgilangan a'zo bajaradi, qarorni Boshqaruv organi Raissiz qabul qiladi. Raisga faqat o'qituvchini darsdan ajratish uchun zarur gap aytiladi; gumon Raisning o'ziga tushsa, ichki ko'rib chiqishgacha hech narsa aytilmaydi (`02-manfaatlar-toqnashuvi.md`).
+**Xolislik.** Xabar Himoya mas'uli haqida bo'lsa, ishni Rais, ish Raisga ham tegishli bo'lsa — belgilangan a'zo (`04-moliyaviy-boshqaruv.md`) yuritadi. Rais yoki u bilan bog'liq hamkor (jumladan uning o'qituvchisi) haqida bo'lsa, 1–6-qadam odatdagidek, kechiktirmay bajariladi; donorga belgilangan a'zo xabar beradi, 8-qadamdagi odamni ham u tayinlaydi, qarorni Boshqaruv organi Raissiz qabul qiladi. Raisga faqat o'qituvchini darsdan ajratish uchun zarur gap aytiladi; gumon Raisning o'ziga tushsa, ichki ko'rib chiqishgacha hech narsa aytilmaydi (`02-manfaatlar-toqnashuvi.md`).
 
 **O'zimiz tergov qilmaymiz.** Vakil dalil yig'maydi, jabrlangan odamni qayta so'roq qilmaydi, uni gumon qilinayotgan odam bilan yuzlashtirmaydi va yarashtirmaydi. Jinoyat alomatini vakolatli idora tekshiradi; u ish boshlagan bo'lsa, ichki ko'rib chiqish avval u bilan kelishiladi.
 
@@ -144,10 +144,10 @@ Bola jabrlangan yoki xavf ostida bo'lsa, vakolatli idoraga murojaat qilinadi. Ot
 |---|---|
 | Boshqaruv organi | siyosatni tasdiqlaydi, Himoya mas'ulini tayinlaydi, yillik hisobotni ko'radi, Raisga tegishli ishda qaror qiladi |
 | Rais | ijro va mablag' uchun javobgar, chorani belgilaydi, donorga xabar beradi |
-| Himoya mas'uli | xabarlarni qabul qiladi, yordamga yo'naltiradi, tashqi idoraga murojaat qiladi, reyestr yuritadi, trening o'tkazadi, hamkorni tekshiradi; Boshqaruv organiga bevosita murojaat qila oladi; Rais bo'lmaydi |
+| Himoya mas'uli | xabarlarni qabul qiladi, yordamga yo'naltiradi, tashqi idoraga murojaat qiladi, reyestr yuritadi, trening o'tkazadi, hamkorni tekshiradi; Boshqaruv organiga bevosita murojaat qila oladi; Rais ham, belgilangan a'zo ham bo'lmaydi |
 | Loyiha rahbari | xavfni baholaydi; ishga olish, rozilik va hamkor shartnomasini nazorat qiladi; 5-ilovani osadi, tushuntiradi |
 | Ma'lumotlar mas'uli | yozuv va suratlar maxfiyligini tekshiradi |
-| Halollik mas'uli | umumiy kanalga tushgan himoya xabarini 24 soat ichida (taklif) Himoya mas'uliga uzatadi; gap Himoya mas'ulining o'zi haqida bo'lsa — Raisga, ish Raisga ham tegishli bo'lsa — belgilangan a'zoga |
+| Halollik mas'uli | umumiy kanalga tushgan himoya xabarini 24 soat ichida (taklif) Himoya mas'uliga uzatadi; Himoya mas'uli haqidagisini — 5.2-band bo'yicha |
 
 Himoya mas'uli yo'q kunlarda uning o'rnini bosadi: [EGASI TO'LDIRADI: kim; Rais emas].
 
@@ -157,7 +157,7 @@ Himoya mas'uli yo'q kunlarda uning o'rnini bosadi: [EGASI TO'LDIRADI: kim; Rais 
 - Jinsiy ekspluatatsiya, jinsiy zo'ravonlik yoki bolaga qasddan zarar yetkazish tasdiqlansa, vakil bilan munosabat tugatiladi. Vakolatli idoraga murojaat qilish uchun tasdiq kutilmaydi.
 - Jinsiy bezovtalikka chora og'irligiga qarab tanlanadi, takrorlansa, munosabat tugatiladi. Holat zo'ravonlik ta'rifiga ham mos kelsa, zo'ravonlik deb ko'riladi.
 - Vaqtincha ajratish jazo emas: gumon qilinayotgan odamning ham maxfiyligi saqlanadi va tushuntirishi eshitiladi.
-- Yaxshi niyat bilan berilgan xabar tasdiqlanmasa, uni bergan odam jazolanmaydi.
+- Vijdonan berilgan xabar tasdiqlanmasa, uni bergan odam jazolanmaydi.
 - Xodimga chora Mehnat kodeksiga [TEKSHIRILSIN], Rais va Boshqaruv organi a'zosiga ustavga muvofiq qo'llaniladi. Hamkor talabni bajarmasa va tuzatmasa, hamkorlik to'xtatiladi.
 
 ## 8. Yozuvlar va saqlash
@@ -168,7 +168,7 @@ Himoya mas'uli yo'q kunlarda uning o'rnini bosadi: [EGASI TO'LDIRADI: kim; Rais 
 | 1- va 7-ilova, trening ro'yxati (6B-ilova) | Loyiha rahbari | Rais, Himoya mas'uli |
 | Rozilik (2-ilova) va xavf varaqlari (4-ilova) | Loyiha rahbari | Himoya mas'uli, Ma'lumotlar mas'uli |
 
-Himoya xabarlari alohida — qulflanadigan javonda yoki parolli papkada turadi, messenjerda yuborilmaydi. Saqlash muddati: grant shartnomasidagi muddat, lekin loyiha yoki ish yopilgach kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN]. Istisno: ishga olinmagan nomzodning yozuvlari — 3 oy (taklif); bolaga oid ish — kamida u 18 yoshga to'lguncha (taklif). Qolgani — `06-shaxsiy-malumotlar-himoyasi.md` da.
+Himoya xabarlari alohida — qulflanadigan javonda yoki parolli papkada turadi, messenjerda yuborilmaydi. Saqlash muddati: grant shartnomasidagi muddat, lekin loyiha yoki ish yopilgan yil tugagach kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN]. Istisno: ishga olinmagan nomzodning yozuvlari — 3 oy (taklif); bolaga oid ish — kamida u 18 yoshga to'lguncha (taklif). Qolgani — `06-shaxsiy-malumotlar-himoyasi.md` da.
 
 ## 9. Ko'rib chiqish va yangilash
 
@@ -358,7 +358,7 @@ Yuritadi: Himoya mas'uli. Ism va odamni tanitadigan tafsilot yozilmaydi. Muddatl
 
 #### 6B. Trening ro'yxati
 
-Yuritadi: Loyiha rahbari. Mavzu: nima taqiqlanadi, qanday xabar beriladi, yordam qayerda. 06-siyosatdagi mashg'ulot va 07-siyosat bilan tanishtirish ham shu ro'yxatga yoziladi.
+Yuritadi: Loyiha rahbari. Mavzu: nima taqiqlanadi, qanday xabar beriladi, yordam qayerda. 06-siyosatdagi mashg'ulot, 08-tartibning 5-ilovasini to'ldirish mashqi, 07-siyosat va boshqa hujjatlar bilan tanishtirish ham shu ro'yxatga yoziladi.
 
 | № | Sana, mavzu | Vakil: ism, vazifasi | Kim o'tkazdi | 1-ilova imzolangan sana | Vakil imzosi |
 |---|---|---|---|---|---|
@@ -395,7 +395,7 @@ Bolalar yoki zaif holatdagi qatnashchilar bilan ishlaydigan har nomzodga bitta t
 
 **Moslang.** «Taklif» deb yozilgan son va muddatlarni imkoniyatingizga qarab o'zgartiring: donor qoida yozilganini emas, bajarilishini tekshiradi. Tasdiqlashda «(taklif)» so'zini o'chiring. Himoya mas'uli qilib Rais bo'lmagan, odamlar ishonib gapiradigan kishini tanlang; xabarni ayolga ham, erkakka ham aytish imkoni bo'lgani yaxshi.
 
-**To'ldiring.** Tasdiq ma'lumoti, Himoya mas'uli va uning o'rnini bosuvchi, belgilangan a'zoning telefoni va tashqi idoralar (5-bo'lim), aloqa joylari (2- va 5-ilova). Tekshirish belgisi qo'yilgan joylarni yurist ko'radi. Repo ochiq: to'ldirilgan blankalarni bu yerga qo'ymang.
+**To'ldiring.** Tasdiq ma'lumoti, Himoya mas'uli va uning o'rnini bosuvchi (6-bo'lim), tashqi idoralar (5.3-band), aloqa joylari (2- va 5-ilova). Tekshirish belgisi qo'yilgan joylarni yurist ko'radi. Repo ochiq: to'ldirilgan blankalarni bu yerga qo'ymang.
 
 **Donor odatda so'raydi:** tasdiqlangan siyosat va bayonnoma, imzolangan 1-ilovalar, trening ro'yxati, mas'ul odam, xabar kanali, hamkorlarga qo'yilgan talab. Birlashgan Millatlar Tashkiloti (BMT) agentliklari PSEA bo'yicha alohida baholash o'tkazishi mumkin: siyosat, shartnomadagi band, ishga olishdagi tekshiruv, trening, xabar kanali, yordamga yo'naltirish, ichki ko'rib chiqish, ko'rilgan chora. Ta'riflarning BMTnikiga mosligi va har donorning aniq talabi — [TEKSHIRILSIN].
 
@@ -404,7 +404,7 @@ Bolalar yoki zaif holatdagi qatnashchilar bilan ishlaydigan har nomzodga bitta t
 | Qiyin joy | Yengil yo'li |
 |---|---|
 | Doim ikki katta odam | ochiq eshik va shu qavatda navbatchi; ota-onalar navbatchiligi |
-| Mustaqil Himoya mas'uli | Boshqaruv organi a'zosi yoki tashqi ko'ngilli mutaxassis. Halollik mas'uli bilan bir kishi bo'lishi ham mumkin: unda 5-ilovaga u haqidagi xabar uchun belgilangan a'zoning telefoni yoziladi |
+| Mustaqil Himoya mas'uli | Boshqaruv organi a'zosi (belgilangan a'zodan boshqa) yoki tashqi ko'ngilli mutaxassis. Halollik mas'uli bilan bir kishi bo'lishi ham mumkin: unda 5-ilovaga u haqidagi xabar uchun belgilangan a'zoning telefoni yoziladi |
 | Himoya mas'ulining treningi | donor yoki BMT agentligining bepul onlayn kursi bor-yo'qligini bilish [TEKSHIRILSIN] |
 | Ichki ko'rib chiqadigan odam | siz bilan hamkorligi yo'q mutaxassis bilan oldindan kelishib qo'yish, kerak bo'lganda bir martalik shartnoma |
 | Blankalar ko'pligi | 1- va 7-ilova har odamga bir marta, 4-ilova doimiy to'garakka yiliga bir marta, 3- va 6A-ilova faqat xabar kelganda to'ldiriladi |
