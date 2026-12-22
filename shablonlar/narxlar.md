@@ -15,19 +15,24 @@ Kurs: 1 AQSh dollari = 12 071 so'm (Markaziy bank, 2026-12-22; `moslik-bali.md`)
 | N07 | Ingliz tili o'qituvchisi | akademik soat | 70 000 | 5,8 | taxmin |
 | N08 | Imo-ishora tili tarjimoni | soat | 150 000 | 12,4 | taxmin |
 | N09 | Ish topishga yordamchi maslahatchi | oy | 6 500 000 | 538 | taxmin |
-| N10 | O'quv xonasi, jihozi bilan (20 o'rin) | oy | 6 000 000 | 497 | taxmin |
+| N10 | O'quv xonasi: mebel, kompyuter va internet bilan (20 o'rin) | oy | 6 000 000 | 497 | taxmin |
 | N11 | Noutbuk (o'quv uchun) | dona | 6 500 000 | 538 | taxmin |
 | N12 | Proyektor yoki interaktiv ekran | dona | 9 000 000 | 746 | taxmin |
 | N13 | Kasb amaliyoti to'plami (elektromontyor, sartarosh, vizaj) | tinglovchi | 1 200 000 | 99 | taxmin |
 | N14 | O'quv materiali va sarf | tinglovchi | 250 000 | 21 | taxmin |
 | N15 | Yo'lkira (ehtiyojmand qatnashchi) | kun | 15 000 | 1,2 | taxmin |
 | N16 | Choy va yengil ovqat (tadbir) | kishi/kun | 35 000 | 2,9 | taxmin |
-| N17 | Bola qarovi (kurs paytida, 10 bolagacha) | oy | 4 500 000 | 373 | taxmin |
+| N17 | Bola qarovi: bitta qarovchi, 10 bolagacha, kurs paytida | oy | 4 500 000 | 373 | taxmin |
 | N18 | Video dars tayyorlash (syomka, montaj) | 10 daqiqa | 1 500 000 | 124 | taxmin |
 | N19 | Malakani baholash (bitta nomzod, materiali bilan) | kishi | 450 000 | 37 | taxmin |
 | N20 | Tashqi audit (kichik loyiha) | loyiha | 25 000 000 | 2 071 | taxmin |
 | N21 | E'lon va targ'ibot | oy | 3 000 000 | 249 | taxmin |
 | N22 | Quyosh paneli o'quv stendi | dona | 45 000 000 | 3 728 | taxmin |
+| N23 | Kasb eksperti (baholash varag'i, portfel) | kun | 700 000 | 58 | taxmin |
+| N24 | Pullik sun'iy intellekt obunasi (bepul muqobili bo'lmasa) | o'rin/oy | 250 000 | 21 | taxmin |
+| N25 | Yurist maslahati | kun | 900 000 | 75 | taxmin |
+| N26 | Kovorking: aloqa, kommunal, tozalash (20 o'rin) | oy | 3 000 000 | 249 | taxmin |
+| N27 | Bolalar xonasini jihozlash | xona, bir marta | 5 000 000 | 414 | taxmin |
 
 ## Qoidalar
 
