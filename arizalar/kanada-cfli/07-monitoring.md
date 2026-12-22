@@ -9,10 +9,10 @@
 | Earning: 12 of 28 | in the four weeks before the survey, at least four paid orders or a paid job; orders from client days, the project or close relatives do not count | interview; ledger, messages, payment record or employer's confirmation seen | last week of January | coordinator, then evaluator | age group, disability, trade |
 | Working at least 20 hours a week: 7 of the 12 | average over the same four weeks | ledger or contract | last week of January | coordinator, then evaluator | trade |
 | Keeping at least UZS 800,000 a month: 6 of the 12 | what is left over the same four weeks after materials, travel, advertising and rent; asked in bands | ledger, interview | last week of January | coordinator, then evaluator | trade |
-| Median income band of all 28 women: no target | the middle value for all 28, with anyone we cannot reach counted as zero; it will be printed beside the three figures above, and the 12 will never be reported alone | interview | August and last week of January | coordinator, then evaluator | trade |
+| All 28 women by income: no target | how many had none, how many kept less than UZS 800,000 and how many kept that or more over the four weeks; anyone we cannot reach counts as none; printed beside the three figures above, and the 12 will never be reported alone | interview | August and last week of January | coordinator, then evaluator | trade |
 | Still earning after six months: 10 of 28 | same definition as "earning" | telephone | late April | coordinator or a volunteer, at UZTIRA's cost | trade |
 | Plans: 21; ledgers kept: 16 of 21 | a price list with a one-page plan; entries in at least 8 of the 12 mentoring weeks | plan, mentor's sheet | October; weekly | mentors | trade |
-| Tools: 21 basic sets, up to 21 second purchases, 18 of 21 basic sets in use | in use: the woman worked with it in the last two weeks and the mentor or evaluator saw it | user forms, asset register, mentor's sheet | October, December, January | project manager | trade |
+| Tools on loan: 21 basic sets, up to 21 further sets, 18 of 21 basic sets in use | in use: the woman worked with it in the last two weeks and the mentor or evaluator saw it | loan forms, asset register, mentor's sheet | October, December, January | project manager | trade |
 | Clients and employers: 4 client days, 30 firms, 10 offers | an offer is a job, a chair to rent or an order, made to a graduate by name | contact log | weekly from October | coordinator | trade |
 | Mentoring: 168 hours; 17 of 21 graduates | took part in at least 9 of the 12 weeks | mentor's sheet | weekly | coordinator | trade |
 | Registered or with a written contract: 8 of 28 | registration as self-employed, or a signed work or service contract, seen after the legal advice | clinic register, copy not kept | January | lawyer, coordinator | trade |
@@ -29,7 +29,7 @@
 | last week of January, three months after the course | all 28, including those who left | the same, and also clients, costs, tools, registration, what helped and what did not |
 | late April, by phone, after the grant | all 28 | whether she works, hours, income band, reasons if not |
 
-The monthly income bands are: none; up to UZS 400,000; up to 800,000; up to 1.6 million; more. The question on who decides has no target, because the August answers will be the first information we have. We will report the change whichever way it goes. Only the safeguarding lead will ask about safety at home, in private and never as part of a survey.
+The monthly income bands are: none; below UZS 400,000; 400,000 to below 800,000; 800,000 to below 1.6 million; 1.6 million or more. The report will group them as none, below UZS 800,000, and UZS 800,000 or more. The question on who decides has no target, because the August answers will be the first information we have. We will report the change whichever way it goes. Only the safeguarding lead will ask about safety at home, in private and never as part of a survey.
 
 ## Independent evaluator
 
@@ -39,7 +39,7 @@ The monthly income bands are: none; up to UZS 400,000; up to 800,000; up to 1.6 
 |---|---|---|
 | late August | 3 | repeats the baseline interview with 8 women; compares the enrolment list with the selection rules |
 | 27 September to 3 October | 2 | unannounced visit: attendance, two checked carers in the children's room, complaint boxes |
-| early November | 2 | marked tests of 7 graduates; signatures and serial numbers for all 21 basic sets |
+| early November | 2 | marked tests of 7 graduates; loan forms and serial numbers of all 21 basic sets |
 | 24 January to 5 February | 6 | interviews every woman reported as earning and 5 of the others, chosen by lot, with no project staff in the room |
 | February | 2 | note that sets out any difference from our figures |
 
@@ -79,4 +79,4 @@ The published terms say nothing about reports, so the agreement will come first.
 - Nothing will be recorded until a woman has signed a consent form. She may refuse photographs and publicity and still keep her place.
 - Survey forms will carry codes. The list of names will be locked away separately, and no lists will be sent by messenger.
 - Safeguarding records will stay with the safeguarding lead.
-- The Embassy will receive totals only. Any group of fewer than five women will be shown as "fewer than 5" unless the figure is a target.
+- The Embassy will receive totals only. Any group of fewer than five women will be shown as "fewer than 5", except in the targets and the three income groups, which will be printed without any other detail.

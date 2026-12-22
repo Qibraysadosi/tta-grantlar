@@ -1,0 +1,85 @@
+# Ilovalar ro'yxati va ma'muriy shakl
+
+To'ldirilgan hujjat, manzil, telefon va bank ma'lumotini bu repoga yuklamang: u ochiq. Umumiy ro'yxat: [hujjatlar-royxati.md](../../tashkilot/hujjatlar-royxati.md).
+
+## A qism. Ilovalar
+
+| № | Hujjat | Talab (majburiy / ixtiyoriy) | Til va shakl | Holat | Qayerdan olinadi |
+|---|---|---|---|---|---|
+| 1 | Loyiha arizasi (nizomning 1-ilovasi) | majburiy | o'zbekcha, Word, tashkilot nomisiz | matn tayyor | 03-fayl, 1–11-bo'limlar |
+| 2 | Ma'muriy shakl (2-ilova) | majburiy | o'zbekcha, Word, imzo bilan | yarim tayyor | shu faylning B qismi |
+| 3 | Ustav | so'ralganda yoki shartnoma oldidan (nizom, 7.2-band) | nusxa | noma'lum | egasida |
+| 4 | Davlat ro'yxatidan o'tganlik guvohnomasi | shu | nusxa | noma'lum | egasida |
+| 5 | Hisobvaraq haqida bank ma'lumotnomasi | shu | bank blankida | noma'lum | hisobchi |
+| 6 | Rahbar shaxsini tasdiqlovchi hujjat nusxasi | shu | faqat tashkilotchiga beriladi | noma'lum | rahbar |
+| 7 | To'rt siyosat va tasdiqlash bayonnomasi | so'ralmagan; 03 va 08 shunga tayanadi | o'zbekcha | loyiha, tasdiqlanmagan | [siyosatlar](../../tashkilot/siyosatlar/README.md), [bayonnoma namunasi](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md) |
+| 8 | Adliya boshqarmasining fikri | ixtiyoriy | xat | noma'lum | egasi so'raydi |
+| 9 | Jamoa ma'lumoti: koordinator, ekspert, yurist, buxgalter | ichki, B2 va B4 uchun | bir odam — bir bet | noma'lum | [shakl](../../tashkilot/namunalar/06-jamoa-malumoti.md) |
+| 10 | «Hamkorlik maydoni» natijalari | ichki, B3 uchun | son va isboti | noma'lum | [shakl](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
+| 11 | 10 ta NNT so'rovi jadvali | ichki, 03 ning 2.1-bandi uchun | ismsiz | hali o'tkazilmagan | 07-fayl, 5-bo'lim |
+| 12 | Narx takliflari: ekspert, yurist, sahifa, video, taxta | ichki | ekspert va yuristga uchtadan, qolganiga ikkitadan | yo'q | sotuvchilar |
+| 13 | Yurist javobi: ustavga moslik; UNDP puli kelishuvdan ozodmi | ichki | yozma | noma'lum | yurist |
+
+## B qism. Ma'muriy shakl
+
+**Alohida faylga ko'chiriladi, loyiha arizasiga (03) qo'shilmaydi.** Tartibi nizomning 2-ilovasi bo'yicha.
+
+### 1. Umumiy ma'lumot
+
+| Maydon | Javob |
+|---|---|
+| Tashkilot nomi | O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA), nodavlat notijorat tashkilot (NNT) |
+| Hudud va yuridik manzil | [EGASI TO'LDIRADI: guvohnomadagi hudud; manzil faqat yuboriladigan nusxada] |
+| Ro'yxatdan o'tgan | 2021-yil; qayta ro'yxatdan — 2022-yil |
+| Aloqa | uztira.uz; e-pochta va telefon faqat yuboriladigan nusxada |
+
+### 2. Rahbariyat va tuzilma
+
+| Maydon | Javob |
+|---|---|
+| Rahbar | Shohrux Yerjanov, rais |
+| Loyiha bo'yicha aloqa shaxsi | koordinator: [EGASI TO'LDIRADI: lavozimi, necha yil tajribasi, yuritgan loyihasi] |
+| Tuzilma | [EGASI TO'LDIRADI: xodimlar soni va lavozimlari; boshqaruv organida necha kishi, nechtasi raisga bog'liq emas] |
+| Ekspert va yurist | tashqaridan, ochiq e'lon bilan olinadi. Nomzodlar: [EGASI TO'LDIRADI: korrupsiyaga qarshi yoki ichki nazorat ishidagi tajribasi, dastlabki roziligi bormi] |
+
+Vazifalar: koordinator tashkilotlar bilan ishlaydi, sanaydi va hisobot yozadi; ekspert qoidalarni qisqartiradi va mashg'ulot o'tadi; yurist har NNTning matnini tekshiradi; buxgalter grant hisobini alohida yuritadi; mustaqil kuzatuvchi natijani tekshiradi. Rais umumiy javobgar, grantdan haq olmaydi.
+
+### 3. Tajriba
+
+| Maydon | Javob |
+|---|---|
+| Asosiy faoliyat | [EGASI TO'LDIRADI: ustavdagi maqsadlar; loyiha mavzusiga mos band raqami va matni] |
+| Loyiha tajribasi | Assotsiatsiyaning Toshkent viloyati bo'linmasi 2026-yilda «Hamkorlik maydoni» davlat ijtimoiy buyurtmasini yutgan: Nurafshon shahridagi «NNT va do'stlik uyi» negizida NNTlar va yoshlar uchun kovorking markazi. Buyurtmachi — Toshkent viloyati hokimligi, summasi 340 000 000 so'm, muddati 4 oy, 8 arizadan bittasi qo'llab-quvvatlangan ([rasmiy yozuv][t118]). Qaror 2026-yil 19-avgustda chiqqan (01-10/90-son), markaz 29-sentabrda ochilgan. Hokimlik va «NNT va do'stlik uyi» bilan kelishuvlar imzolangan, NNTlardan o'nga yaqin taklif olingan |
+| Shu loyihaning natijasi | [EGASI TO'LDIRADI: tugagan sana, yakuniy hisobot qabul qilinganmi, foydalangan NNT va odamlar soni, seminarlar soni] |
+| Korrupsiyaga qarshi tajriba | Shu mavzudagi loyiha: [EGASI TO'LDIRADI: nomi va yili yoki «bu — birinchi loyihamiz»]. Tayyorgarlik: ichki tartib bo'yicha to'qqizta siyosat loyihasi yozilgan. Boshqaruv organi tasdiqlagani: [EGASI TO'LDIRADI: bayonnoma sanasi yoki «hali tasdiqlanmagan»] |
+
+### 4. Moliyaviy ma'lumot
+
+| Maydon | Javob |
+|---|---|
+| Buxgalter | [EGASI TO'LDIRADI: shtatdami yoki shartnoma bilanmi, necha yil tajribasi, NNT yoki grant hisobini yuritganmi] |
+| Grant boshqarish tajribasi | bo'linmaning yuqoridagi 340 000 000 so'mlik davlat buyurtmasi. Boshqa mablag'lar: [EGASI TO'LDIRADI: grant nomi, summasi, yili yoki «bo'lmagan»; oxirgi ikki yilgi yillik byudjet] |
+| Pul nazorati | to'lovni koordinator so'raydi, rais tasdiqlaydi, buxgalter o'tkazadi; grant uchun alohida hisob yuritiladi |
+
+### 5. Hamkorlar
+
+Loyihadan pul oladigan hamkor yo'q. Viloyat adliya boshqarmasidan fikr so'raladi, hali kelishuv emas.
+
+**Bog'liqlik haqida.** Assotsiatsiya raisi bir nechta o'quv markazini boshqaradi yoki ular bilan bog'liq: [EGASI TO'LDIRADI: raisga yoki yaqin qarindoshiga tegishli hamma tashkilotlar ro'yxati, raisning ulardagi vazifasi]. Ular bu loyihada qatnashmaydi va pul olmaydi: 0 so'm. Raisga tegishli masala chiqsa, qarorni boshqaruv organi raissiz qabul qiladi.
+
+### 6. Tasdiq
+
+| Maydon | Javob |
+|---|---|
+| Ariza beruvchi | Shohrux Yerjanov, rais |
+| Tashkilot tugatilmayapti va sud jarayonida emas | [EGASI TO'LDIRADI: tasdiqlang yoki holatni yozing] |
+| Imzo va sana | yuboriladigan nusxada |
+
+## C qism. Egasi uchun eslatma
+
+- **Kim nomidan.** Ariza assotsiatsiyaning o'zidan beriladi (tavsiya). Buyurtmani esa bo'linma yutgan, shuning uchun B3 da shunday yozilgan. Bo'linma maqomi — [2-savol](../../SAVOLLAR.md).
+- **Takror bo'lmasin.** [Hokimlikka taklif](../tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) ham 10 ta NNTning ichki tartibini tasdiqlashni ko'zda tutadi. Ikkalasi ham qabul qilinsa, NNTlar ro'yxati va yurist soatlari yozma ajratiladi. «Hamkorlik maydoni» seminarlari bu byudjetga yozilmagan.
+- **So'rov.** 07-faylning 5-bo'limidagi qo'ng'iroqni sizga taklif bergan NNTlardan boshlang: ular o'nga yaqin.
+- **Zal.** Kovorking markazi 2027-yilda ishlab tursa, 35 kishi sig'sa va zinasiz kirilsa, mashg'ulot bepul o'tadi: 05-faylning 4-bo'limidagi «Zal» bandi.
+
+[t118]: https://ngo.gov.uz/contests/social-orders/118

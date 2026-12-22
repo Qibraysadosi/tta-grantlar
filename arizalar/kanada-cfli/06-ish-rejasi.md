@@ -10,7 +10,7 @@ Activities will run for seven months, July to January. February is for reports o
 | 1.2 | Children's room | | ■ | ■ | ■ | ■ | ■ | ■ | | safeguarding lead |
 | 1.3 | Trade courses | | | ■ | ■ | | | | | host |
 | 2.1 | Start-up module | | | ■ | ■ | | | | | guest trainers |
-| 2.2 | Tools in two steps: list, tender, handover | | | ■ | ■ | | ■ | | | project manager |
+| 2.2 | Tools on loan in two steps: list, tender, loan | | | ■ | ■ | | ■ | | | project manager |
 | 2.3 | First clients and employers | | | | ■ | ■ | ■ | ■ | | coordinator |
 | 2.4 | Mentoring | | | | | ■ | ■ | ■ | | mentors |
 | 3.1 | Participants' council and complaints | | | ■ | ■ | ■ | ■ | ■ | | project manager, safeguarding lead |
@@ -22,16 +22,19 @@ Activities will run for seven months, July to January. February is for reports o
 
 The 2026 page was last changed on 8 April and the call closed on 30 April, so the next one may leave only a few weeks. These steps should be finished by the end of March 2027.
 
-| By | Step | Evidence |
-|---|---|---|
-| February | Lawyer's answers on the children's room, tools, benefits and vouchers | written answer |
-| February | Three policies approved: safeguarding, conflict of interest, complaints | minutes |
-| February | At least ten women interviewed and the plan corrected | summary without names |
-| February | An organization that helps women facing violence agrees in writing to take our referrals; without it we will not apply | letter |
-| March | Host chosen by open call without the chair; its voucher price compared with our budget | minutes, comparison sheet |
-| March | Prices and demand checked with ten working tradeswomen and ten small firms | survey sheet |
-| March | Quotes for the tool sets; safeguarding lead and evaluator agreed; money for the weeks before the first transfer secured (file 05) | quotes, letters, bank statement |
-| when the call opens | Form, budget file, exchange rate and dates updated | — |
+| By | Step | Condition for applying | Evidence |
+|---|---|---|---|
+| February | At least ten women interviewed and the plan corrected | — | summary without names |
+| February | An organization that helps women facing violence agrees in writing to take our referrals | 2 | letter |
+| February | Lawyer's written answers on the children's room and vouchers, and also on tools, benefits and pay after the transfer | 3 | written answer |
+| February | Three policies approved: safeguarding, conflict of interest, complaints | 4 | minutes |
+| March | Host chosen by open call without the chair; its voucher price compared with our budget; letter signed | 1 | minutes, comparison sheet, letter |
+| March | UZS 20.6 million for pay before the first transfer, or the lawyer's answer that pay may follow it (file 05) | 5 | bank statement or written answer |
+| March | Prices and demand checked with ten working tradeswomen and ten small firms | — | survey sheet |
+| March | Quotes for the tool sets; safeguarding lead and evaluator agreed | — | quotes, letters |
+| when the call opens | Form, budget file, exchange rate and dates updated | — | — |
+
+The numbers refer to the five conditions in [file 08](08-xavflar.md). We will not apply until all five are met.
 
 ## Week by week
 
@@ -43,7 +46,7 @@ The 2026 page was last changed on 8 April and the call closed on 30 April, so th
 | 3 | 19–25 July | Information mornings continue; tender documents for the tool sets drafted | attendance lists, draft |
 | 4 | 26 July–1 August | Women helped to request vouchers; carers interviewed | list of requests, interview notes |
 | 5 | 2–8 August | Trial sessions in three trades; latest date for the justice authority's answer (3 August) | sign-in sheets, reply |
-| 6 | 9–15 August | 28 women and a waiting list selected; private talks with the safeguarding lead begin; baseline survey | record of the draw, survey file |
+| 6 | 9–15 August | 28 women and a waiting list selected; private talks with the safeguarding lead begin; baseline survey; three-party voucher contract raised with the host and the employment office | record of the draw, survey file |
 | 7 | 16–22 August | First transfer expected (45 days after signature: 15 August); carers chosen, contracts from 1 September | bank statement, contracts |
 | 8 | 23–29 August | Children's room fitted; evaluator checks the baseline | delivery notes, note |
 | 9 | 30 August–5 September | Carers trained; safety check of the room; private talks finished; introduction day; council elected (1 September is a public holiday) | training list, signed risk sheet, minutes |
@@ -54,21 +57,21 @@ The 2026 page was last changed on 8 April and the call closed on 30 April, so th
 | 14 | 4–10 October | Third-quarter information on the grant published; visits to firms begin | link, contact log |
 | 15 | 11–17 October | Mentors chosen; client days notified to the justice authority by 15 October; legal clinic opens | receipt, clinic register |
 | 16 | 18–24 October | Basic sets delivered and checked; mentors briefed | delivery notes, asset register |
-| 17 | 25–31 October | Tests on 27 October, resits on 28 October; plans presented, basic sets handed over and course closed on 29 October | marked tests, user forms |
+| 17 | 25–31 October | Tests on 27 October, resits on 28 October; plans presented, basic sets lent out and course closed on 29 October | marked tests, loan forms |
 | 18 | 1–7 November | Mentoring starts; children's room changes to three mornings a week; client day 1 on 6 November | mentors' sheets, register |
 | 19 | 8–14 November | Client day 2 on 13 November; evaluator checks tests and sets | contact log, note |
 | 20 | 15–21 November | Client day 3 on 20 November; one-page note to the Embassy | note |
 | 21 | 22–28 November | Client day 4 on 27 November | contact log |
 | 22 | 29 November–5 December | First ledger review; each woman chooses further tools | order forms |
 | 23 | 6–12 December | Further tools ordered by 10 December (8 December is a public holiday) | orders |
-| 24 | 13–19 December | Further tools handed over by 18 December | user forms |
+| 24 | 13–19 December | Further tools lent out by 18 December | loan forms |
 | 25 | 20–26 December | Extra meeting for every graduate who has had no paid order | mentors' sheets |
 | 26 | 27 December–2 January | Break | — |
 | 27 | 3–9 January | Mentoring resumes; fourth-quarter information published | sheets, link |
 | 28 | 10–16 January | Second ledger review; last round of calls to firms | mentors' sheets, contact log |
 | 29 | 17–23 January | Survey questions tested with the council; last council meeting | minutes |
 | 30 | 24–30 January | Survey three months after the course; last mentoring and children's room day on 29 January | survey file |
-| 31 | 31 January–6 February | Tools handed over or lent on, as the Embassy has decided; evaluator finishes | forms, evaluator's note |
+| 31 | 31 January–6 February | Loans continued, or tools transferred if the Embassy has agreed in writing; evaluator finishes | forms, evaluator's note |
 | 32–34 | 7–25 February | Cost note published; final reports sent by 18 February; project closed by 25 February | link, reports |
 
 After the project: result reported on the justice authority's portal by 25 March; calls six months after the course in late April, at UZTIRA's own cost.
@@ -83,9 +86,9 @@ After the project: result reported on the justice authority's portal by 25 March
 | Start-up module: Fridays 17 and 24 September, 8, 15, 22 and 29 October | 6 days × 4 academic hours = 24 | 6 days × 4 academic hours = 24 |
 | Course days in all | 37 | 37 |
 
-The children's room will open half an hour before the morning class and close half an hour after the afternoon class. From 2 November to 29 January it will open on Tuesday, Thursday and Saturday mornings, with a week's break at New Year: 12 weeks × 3 = 36 mornings.
+The children's room will open half an hour before the morning class and close half an hour after the afternoon class. From 2 November to 29 January it will open on Tuesday, Thursday and Saturday mornings, about four hours each, with a week's break at New Year: 12 weeks × 3 = 36 mornings.
 
-**Client days.** All four fall on Saturdays, when the room is open too. The coordinator will run the event with the mentors. The two carers will be with the children as usual, and the project manager will be the third checked adult in the building.
+**Client days.** All four fall on Saturdays, when the room is open too. The coordinator will run the event with the mentors. The three carers will be with the children as usual; if one is away, the project manager will stand in.
 
 ## When the money arrives
 

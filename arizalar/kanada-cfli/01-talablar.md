@@ -45,19 +45,20 @@ Ayrim boshqa davlatlarda qabul 2026-yil dekabrda ham ochiq edi. Shuning uchun sa
 | 16 | Tadbir haqida 10 kun, chet ellik qatnashsa 20 kun oldin xabar beriladi | [tadbirlar nizomi][T] | egasidan kerak | to'rtta mijozlar kuni uchun 15-oktabrgacha (06); ular «tadbir»ga kiradimi [TEKSHIRILSIN] |
 | 17 | Har chorakda sarf haqida axborot, tugagach bir oyda natija e'lon qilinadi | [Nizom][N], 30- va 31-1-bandlar | egasidan kerak | 06 ga kiritildi |
 | 18 | Bolalar xonasiga ruxsat va sanitariya qoidasi | [TEKSHIRILSIN] | noaniq | javobsiz ariza berilmaydi; muqobili — litsenziyali bog'chada joy |
-| 19 | Ayolga berilgan asbob uning daromadi (moddiy naf) sanaladimi | [TEKSHIRILSIN], [soliq yo'riqnomasi](../../huquqiy/soliq-va-hisobot.md) | noaniq | yurist va hisobchi |
+| 19 | Ayolga vaqtincha berilgan yoki keyin o'tkazilgan asbob uning daromadi (moddiy naf) sanaladimi | [TEKSHIRILSIN], [soliq yo'riqnomasi](../../huquqiy/soliq-va-hisobot.md) | noaniq | yurist va hisobchi |
 | 20 | O'zini o'zi band qilgan shaxs sifatida ro'yxatdan o'tish tartibi, solig'i va oila nafaqasiga ta'siri | [TEKSHIRILSIN] | noaniq | ish boshlash modulidan oldin |
 | 21 | Vaucher: ishsiz odamga, avval mos bo'sh ish taklif qilingandan keyin (10- va 11-bandlar), bir marta (14-band) beriladi; kurs xarajatini qoplaydi (22-band); o'tish bali 71 (25-, 28- va 32-bandlar). Uch tomonlama shartnomada ish beruvchi kamida 6 oy ish bilan ta'minlaydi (17-band) | [527-son qaror, 2025-yil 20-avgust][V] | noaniq | narxi va hozir qaysi hududlarda ishlashi noma'lum ([vaucher yozuvi](../../fondlar/kasbga-oqitish-vaucheri.md)). Uydan ish boshlaydigan ayolga bola qarovi, yo'lkira, asbob yoki mijoz haqida qarorda hech narsa topilmadi [TEKSHIRILSIN] |
+| 22 | Nogironligi bor 14–30 yoshlilarga davlat subsidiyasi: kurs, yo'l va asbob-uskuna; ariza har yili 10-yanvardan | [341-son qaror, 2022-yil 21-iyun](https://lex.uz/docs/6076304) | noaniq | bir narsaga ikki marta to'lanmaydi: subsidiya qoplagani grantdan chiqadi (05). Asbob-uskuna kimga berilishi [TEKSHIRILSIN] ([subsidiya yozuvi](../../fondlar/vm-341-nogironligi-bor-yoshlar.md)) |
 
-## To'xtatuvchi shartlar
+## Ariza bermaslik shartlari
 
-Shulardan bittasi bajarilmasa ham ariza berilmaydi:
+Shu beshtasi bajarilmaguncha ariza berilmaydi. Ro'yxat 03 (10-bo'lim), 06 va 08 dagi bilan bir xil:
 
-1. markazning imzolangan xati: 28 joy, xonalar, vauchersiz ayollarni o'z hisobidan o'qitish;
-2. zo'ravonlikka uchragan ayollarga yordam beradigan tashkilotning yozma roziligi;
-3. yuristning bolalar xonasi va vaucher bo'yicha javobi (09, 12-qator);
-4. uch siyosat tasdiqlangani va markazni raissiz, bog'liqligi yo'q a'zolar tanlagani;
-5. pul kelguncha ishlatiladigan mablag': 20,6 mln so'm, to'lov 3-sentabrga qolsa 38,4 mln so'm (05).
+1. markazning imzolangan xati (28 joy, xonalar, vauchersiz ayollar); markazni raissiz, bog'liqligi yo'q a'zolar tanlaydi — mart oxirigacha;
+2. zo'ravonlikka uchragan ayollarga yordam beradigan tashkilotning yozma roziligi — fevral oxirigacha;
+3. yuristning bolalar xonasi va vaucher bo'yicha yozma javobi (09, 12-qator) — fevral oxirigacha;
+4. uch siyosatning tasdiqlangani (himoya, manfaatlar to'qnashuvi, shikoyat) — fevral oxirigacha;
+5. pul kelguncha ishlatiladigan 20,6 mln so'm yoki yuristning «haqni birinchi to'lovdan keyin berish mumkin» degan yozma javobi (05) — mart oxirigacha. 38,4 mln so'm shart emas: u bo'lmasa, kechikkan to'lovda kurs keyinroq boshlanadi (06).
 
 ## Ariza bo'limlari va chegaralar
 
@@ -88,7 +89,7 @@ Mezonlar va ballar e'lon qilinmagan. Faqat yangicha yondashuv va o'lchanadigan n
 | Qoplanmaydi: transport sotib olish, sovg'a, tashkilotning doimiy xarajati, mikrokredit jamg'armasi, shartnomadan oldingi xarajat | rejada yo'q. Lekin asbob to'plamlari (12 541 dollar, grantning 29 foizi) sovg'a deb tushunilishi mumkin. Uzoq ishlatiladigan narsa UZTIRA hisobida turadi va vaqtincha beriladi, sarflanadigani alohida lot bo'ladi; shaxsiy to'plam rad etilsa — umumiy asbob zaxirasi (03, 2.2) |
 | O'z hissa: talab yozilmagan | tasdiqlangani yo'q, shuning uchun ko'rsatilmadi; kutilayotgani — 49,2 mln so'm (05) |
 | Rais bilan bog'liq tashkilotlarga | 0 dollar, 0 foiz; himoya choralari 03, 8-bo'limda |
-| Valyuta | Kanada dollari. Kurs tekshiruvdagi nisbatdan: 393,5 mln so'm ≈ 47 000 dollar, ya'ni 1 dollar ≈ 8 372 so'm. **TAXMINIY, ariza kuni qayta hisoblanadi** |
+| Valyuta | Kanada dollari. Hozir ishchi kurs: 1 dollar ≈ 8 372 so'm, **TAXMINIY**; ariza kuni Markaziy bank kursi va sanasi yoziladi, byudjet qayta hisoblanadi (05) |
 
 Kurs haqi (taxminan 14,4 mln so'm) grantdan so'ralmaydi. Uni vaucher yoki markaz qoplashi kerak, ariza matnida shunday yozilgan.
 
@@ -121,7 +122,7 @@ Ariza shakli ham, byudjet fayli ham ko'rilmagan. Matn e'londagi shartlarga va ki
 
 1. bo'limlar tartibi va belgi chegaralari;
 2. byudjet guruhlari; loyiha rahbari ma'muriy xarajatga kiradimi;
-3. asbobni ayollarga berish mumkinmi (elchixonadan yozma so'raladi);
+3. asbobni ayollarga vaqtincha berish va keyin o'tkazish mumkinmi (elchixonadan yozma so'raladi);
 4. pul oldindan, bo'lib yoki xarajatdan keyin to'lanadimi;
 5. audit va hisobot talabi;
 6. ayollar bilan maslahatlashuv haqidagi savol.
@@ -132,9 +133,9 @@ Quyidagilar — yozuvchining tanlovi. Egasi ularni tasdiqlaydi yoki o'zgartiradi
 
 - 28 ayoldan 21 nafari tugatadi (75 foiz, [K03](../../konsepsiyalar/K03-ayollar-kasb-va-ozini-ozi-band-qilish.md) dagidek), 12 nafari uch oydan keyin daromad topadi;
 - raqamli yo'nalish (mobilografiya va marketing) albatta ochiladi, ikkinchisini — sartaroshlik yoki vizajni — ayollar tanlaydi;
-- «daromad topdi» degani — to'rt haftada kamida to'rtta pullik buyurtma yoki ish. Chegara past (oyiga 160 ming so'm bo'lishi ham mumkin), shuning uchun 12 soni yolg'iz yozilmaydi;
+- «daromad topdi» degani — to'rt haftada kamida to'rtta pullik buyurtma yoki ish. Chegara past (oyiga 160 ming so'm bo'lishi ham mumkin), shuning uchun 12 soni yolg'iz yozilmaydi: yonida 7, 6 va 28 ayolning daromad bo'yicha uch guruhi turadi;
 - daromad maqsadi oyiga 800 ming so'm: K03 dagi hisob misolining yarmi, bozor ma'lumoti emas;
-- asbob ikki bosqichda: 3 mln va 2 mln so'mgacha (N40 ning 60 va 40 foizi);
+- asbob ikki bosqichda vaqtincha beriladi: 3 mln va 2 mln so'mgacha (N40 ning 60 va 40 foizi);
 - bolalar xonasi 14 o'rinli; noyabr–yanvarda haftasiga uch kun ochiq, ona bu paytda ishga ketishi mumkin;
 - loyiha rahbari haftada ikki kun ishlaydi, Himoya mas'uli haq oladi, ikkalasi ham rais emas;
 - olti oylik qo'ng'iroq (aprel oxiri) UZTIRA hisobidan;

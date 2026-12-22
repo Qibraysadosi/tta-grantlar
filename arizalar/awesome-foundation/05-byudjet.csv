@@ -1,0 +1,10 @@
+code,group,line,unit,qty,unit_cost,total,currency,basis,mark
+A1,A,Deaf project lead,hour,18,8.3,149.4,USD,"Price list N06, UZS 100,000: the same rate as the AI trainer. Planning 4, filming 6, test meeting 2, approvals and coordination 5, follow-up 1",ESTIMATE (TAXMINIY)
+A2,A,"Two deaf presenters, 14 hours each",hour,28,8.3,232.4,USD,"N06, same rate. Planning 2 people × 4 = 8; 5 hours for each of 4 lessons (script 2, rehearsal 1, filming 1.5, checking the edit 0.5) = 20",ESTIMATE (TAXMINIY)
+A3,A,"Eight deaf testers, one two-hour meeting",person,8,8.3,66.4,USD,"Estimate, UZS 100,000 with travel: two hours at the average wage (UZS 7.1 million a month ÷ 168 hours; Central Bank, first half of 2026) plus N15",ESTIMATE (TAXMINIY)
+B1,B,Sign-language interpreter,hour,14,12.4,173.6,USD,"N08, UZS 150,000. Planning 4, filming 6, test meeting 2, subtitle text 2",ESTIMATE (TAXMINIY)
+C1,C,"Filming, editing and subtitles",finished minute,16,12.4,198.4,USD,"N18, UZS 1,500,000 for 10 minutes. 4 lessons × 4 minutes on average",ESTIMATE (TAXMINIY)
+C2,C,"AI trainer: shows the tools, checks the facts",hour,4,8.3,33.2,USD,"N06, UZS 100,000. One hour for each lesson",ESTIMATE (TAXMINIY)
+D1,D,Local travel for the lead and presenters,person-day,15,1.2,18.0,USD,"N15, UZS 15,000. Lead 5 days, presenters 4 days each, 2 spare days for a re-shoot",ESTIMATE (TAXMINIY)
+D2,D,"Social tax on fees, 12%",lump sum,1,78.6,78.6,USD,"12% × 655.0 (lines A1, A2, A3, B1 and C2)",ESTIMATE (TAXMINIY)
+D3,D,Bank charges and exchange rate,lump sum,1,50.0,50.0,USD,Estimate. N42 gives about $33 a month for bank and communication; the rest is for a change in the exchange rate,ESTIMATE (TAXMINIY)
