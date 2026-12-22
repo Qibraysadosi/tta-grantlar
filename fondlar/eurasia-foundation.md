@@ -1,0 +1,81 @@
+---
+nomi: "Eurasia Foundation: yoshlar, nogironligi bor odamlar va fuqarolik ishtiroki dasturlari"
+nomi_asl: "Eurasia Foundation"
+toifa: F07
+turi: sheriklik
+mamlakat: null
+sayt: "https://www.eurasia.org/what-we-do/"
+yonalishlar: [nogironlik, yoshlar, fuqarolik-jamiyati]
+geografiya_mos: noaniq
+ariza_beruvchi_mos: noaniq
+grant_min: null
+grant_max: null
+valyuta: null
+hamkor_moliya: null
+muddat_turi: noaniq
+keyingi_muddat: null
+ariza_tili: [noaniq]
+ariza_usuli: null
+royxatdan_otish: null
+manbalar:
+  - "https://www.eurasia.org/what-we-do/"
+tekshirilgan: 2026-12-22
+ishonch: past
+moslik_bali: 54
+mehnat_hajmi: orta
+holat: yangi
+konsepsiyalar: [K02, K12]
+---
+
+## Qisqacha
+
+Eurasia Foundation yoshlar va yetakchilik, fuqarolik ishtiroki, ijtimoiy tadbirkorlik, mustaqil matbuot va shaffof boshqaruv bo'yicha loyihalar yuritadi. Yoshlar, nogironligi bor odamlar va iqtisodiy jihatdan zaif guruhlarni jalb qilish — uning tamoyillaridan biri ([«What We Do» sahifasi](https://www.eurasia.org/what-we-do/)). O'zbekistonda u nogironligi bor odamlar bandligi bilan shug'ullanadigan Sharoit Plus tashkilotini qo'llagan. **Sahifada mahalliy tashkilotlar uchun ochiq tanlov yoki kichik grant ko'rsatilmagan.**
+
+## Kim ariza bera oladi
+
+Mahalliy tashkilotlar uchun grant ham, ularga qo'yiladigan talablar ham yozilmagan. Saytda «Become a Partner» (hamkor bo'lish) va «Business Opportunities» bo'limlari bor, lekin shartlari bu sahifada yo'q ([rasmiy sahifa](https://www.eurasia.org/what-we-do/)).
+
+**Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.** Sharoit Plus misolidan ko'rinadigan yo'l — Eurasia Foundation loyihasining O'zbekistondagi hamkori bo'lish. Hamkordan nima so'ralishi yozilmagan.
+
+## Nimani moliyalashtiradi va qancha
+
+Asosiy loyihalar sifatida uchtasi ko'rsatilgan, ularning qaysi mamlakatda ekani yozilmagan ([rasmiy sahifa](https://www.eurasia.org/what-we-do/)):
+
+| Loyiha | Davri | Hajmi |
+|---|---|---|
+| UK DIGIT: raqamlashtirish va shaffoflik | 2025-yildan | 15,8 mln funt sterling |
+| Kalicki nomidagi dastur: fuqarolik jamiyati yetakchilari uchun | 2026-yildan | ko'rsatilmagan |
+| Diia va raqamli hamyon sinovi | 2025–2026 | 398 000 yevro, olti oy |
+
+Mahalliy tashkilotga beriladigan summa, davomiylik, o'z hissasi va qoplanmaydigan xarajatlar ko'rsatilmagan.
+
+## Qanday ariza beriladi
+
+Ochiq tanlov, ariza shakli, tili va muddati e'lon qilinmagan. Ehtimoliy yo'l — «Become a Partner» bo'limi orqali hamkorlik taklifi; bu qadam egasining qarori bilan qilinadi.
+
+## Mintaqada oldin kimni qo'llab-quvvatlagan
+
+**Sharoit Plus, O'zbekiston** — nogironligi bor odamlar bandligi, «Social Innovation in Central Asia» (Markaziy Osiyoda ijtimoiy innovatsiya) loyihasi orqali. Yili va summasi ko'rsatilmagan ([rasmiy sahifa](https://www.eurasia.org/what-we-do/)).
+
+## UZTIRA uchun
+
+Eng yaqini — K02 (nogironligi bor yoshlar uchun raqamli ko'nikmalar): Eurasia Foundation O'zbekistonda nogironligi bor odamlar bandligini qo'llagan. Hamkor o'quv markazlari ham nogironligi bor 18–30 yoshli yoshlar uchun sun'iy intellekt va ingliz tili kurslarini o'tkazadi. K12 (yoshlar bandligi va tadbirkorligi) ham mos: yoshlar va ijtimoiy tadbirkorlik sahifadagi mavzular orasida bor.
+
+| Mezon | Ball | Dalil |
+|---|---|---|
+| Mavzu mosligi (30) | 26 | Yoshlar va nogironligi bor odamlar tamoyilda bevosita aytilgan; ijtimoiy tadbirkorlik ham bor |
+| Ariza beruvchi mosligi (20) | 6 | Shart yozilmagan; ko'rinadigan yo'l — loyiha hamkori |
+| Geografiya (15) | 8 | O'zbekistonda oldingi loyiha bor, hozirgi ishi ko'rsatilmagan |
+| Grant hajmi (10) | 5 | Mahalliy tashkilotlar uchun hajm e'lon qilinmagan |
+| Muddat qulayligi (10) | 3 | Muddat va tanlov noaniq |
+| Yutish ehtimoli (10) | 3 | Ochiq tanlov yo'q, hamkorlik kelishuv bilan |
+| Ariza mehnati (5) | 3 | Shakl noma'lum; qisqa taklif bilan boshlanadi, deb olindi |
+| **Jami** | **54** | |
+
+## Xavf va cheklovlar
+
+- **Hozirgi ishi noma'lum.** O'zbekistondagi loyihaning sanasi yo'q, joriy loyihalarning mamlakati ko'rsatilmagan.
+- **Tanlov yo'q.** Yo'l, ehtimol, hamkorlik muzokaralari orqali o'tadi, bu esa ko'p vaqt oladi (bizning bahomiz).
+- **Ayrim yo'nalishlari nozik.** Matbuot va davlat boshqaruvi loyihalari davlat buyurtmasi bilan ishlaydigan tashkilot uchun qaltis bo'lishi mumkin (bizning bahomiz); bizga yoshlar va nogironlik mavzusi yaqin.
+
+Aniqlash kerak: «Social Innovation in Central Asia» loyihasi davom etayaptimi; O'zbekistondagi hozirgi loyihalar; mahalliy tashkilotlarga kichik grant beriladimi va qancha; hamkorga talablar; ariza tili va muddati.
