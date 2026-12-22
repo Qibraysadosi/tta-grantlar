@@ -54,6 +54,18 @@ Hududiy bo'linmalar o'z tanlovini o'tkazadi va o'sha ro'yxatda e'lon qiladi: 202
 
 Vazirlik va idoralar har yili o'z tanlovini ham o'tkazadi ([PF-124, 7-band][pf124]). U davlat xaridlari portalida muddat tugashidan 12–30 ish kuni oldin e'lon qilinadi (20-band), bitta buyurtma 6 000 BHMdan (hozir 2,64 mlrd so'm) oshmaydi ([135-son nizom, 41-band][vm135]). Muddati o'tgan soliq qarzi bor, bankrotlikka tushgan yoki insofsiz ijrochilar reyestridagi tashkilot bu tanlovga qo'yilmaydi (21-band).
 
+Amalda bu e'lonlar ko'pincha idoraning o'z saytida turadi. Ko'rilganlari (2026-12-22):
+
+| Idora | Oxirgi ko'rilgan qabul | Hajm | Yozuv |
+|---|---|---|---|
+| Oliy ta'lim, fan va innovatsiyalar vazirligi | 2025-yil 1-oktabrgacha | bitta buyurtma 2,64 mlrd so'mgacha (nizom chegarasi) | [ochish](../fondlar/oliy-talim-vazirligi-nnt-buyurtmasi.md) |
+| Energetika vazirligi | 2025-yil 10-iyun – 10-iyul | yozilmagan | [ochish](../fondlar/energetika-vazirligi-nnt-buyurtmasi.md) |
+| Sanoat, radiatsiya va yadro xavfsizligi qo'mitasi | 2026-yil 20-yanvar – 20-dekabr | 33 mln so'm | [ochish](../fondlar/sanoat-xavfsizligi-qomitasi-nnt-buyurtmasi.md) |
+| Favqulodda vaziyatlar vazirligi | 2024-yil 19-dekabr – 2025-yil 15-yanvar | 10 mln so'm | [ochish](../fondlar/favqulodda-vaziyatlar-vazirligi-nnt-buyurtmasi.md) |
+| Adliya vazirligi | 2024-yil 22-iyul – 10-avgust | 50 mln so'm | [ochish](../fondlar/adliya-vazirligi-nnt-buyurtmasi.md) |
+
+Sanalar har idorada har xil: saytlarini yanvar, iyun va sentabrda bir martadan ko'rib chiqish kifoya (taklif).
+
 ## Grantga ariza: qadamlar va hujjatlar
 
 1. Rahbar va hisobchi OneID tizimidan o'tadi, kabinetga tashkilotning elektron raqamli imzosi (ERI) bog'lanadi (5.1–5.2-bandlar).

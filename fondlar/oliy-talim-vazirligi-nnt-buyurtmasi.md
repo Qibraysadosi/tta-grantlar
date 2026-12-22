@@ -29,7 +29,7 @@ konsepsiyalar: [K06, K02]
 
 ## Qisqacha
 
-Vazirlik ijtimoiy ahamiyatga ega ishlarni nodavlat notijorat tashkilotlariga (NNT) o'zining byudjetdan tashqari mablag'i hisobidan topshiradi. Tartib vazirlikning o'z [nizomida](https://api-portal.gov.uz/uploads/7/2025/09/10/91945e02-8709-d859-7623-dd5f9eb45232_media_23666.pdf) yozilgan: 347-son buyruq, 2025-yil 10-sentabr. Vazirlik saytidagi 2025-yilgi [tanlov e'loni](https://gov.uz/oz/edu/news/view/103644) 2026-12-22 da ochilmadi: mavzusi, summasi va sanalari tasdiqlanmagan, shu sababli ishonch past. 2027-yil uchun e'lon ko'rinmadi.
+Vazirlik ijtimoiy ahamiyatga ega ishlarni nodavlat notijorat tashkilotlariga (NNT) o'zining byudjetdan tashqari mablag'i hisobidan topshiradi. Tartib vazirlikning o'z [nizomida](https://api-portal.gov.uz/uploads/7/2025/09/10/91945e02-8709-d859-7623-dd5f9eb45232_media_23666.pdf) yozilgan: 347-son buyruq, 2025-yil 10-sentabr. Vazirlik saytidagi [tanlov e'loni](https://gov.uz/oz/edu/news/view/103644) 2025-yil 15-sentabrda chiqqan, loyihalar 1-oktabrgacha olingan; faqat qidiruvda chiqqan parchasi ko'rildi, mavzusi va summasi tasdiqlanmagan, shu sababli ishonch past. 2026- va 2027-yil uchun e'lon ko'rinmadi.
 
 ## Kim ariza bera oladi
 
