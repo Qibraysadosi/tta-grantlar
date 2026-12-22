@@ -15,14 +15,14 @@ hamkor_moliya: null
 muddat_turi: yillik
 keyingi_muddat: 2027-01-31
 ariza_tili: [noaniq]
-ariza_usuli: "loyiha mahalladagi mas'ulga beriladi: xotin-qizlar faoli, ijtimoiy xodim yoki yoshlar yetakchisi; qog'ozda yoki elektron ekani yozilmagan"
+ariza_usuli: "loyiha mahalladagi mas'ulga beriladi (xotin-qizlar faoli, ijtimoiy xodim yoki yoshlar yetakchisi); 2026-yilda uni elektron platformaga faol kiritgan"
 royxatdan_otish: null
 manbalar:
   - "https://lex.uz/docs/-7645251"
   - "https://lex.uz/docs/-5932671"
 tekshirilgan: 2026-12-22
 ishonch: orta
-moslik_bali: 76
+moslik_bali: 78
 mehnat_hajmi: past
 holat: yangi
 konsepsiyalar: [K03, K12, K01]
@@ -32,11 +32,11 @@ konsepsiyalar: [K03, K12, K01]
 
 Uch davlat jamg'armasi har yili mahalla loyihalariga kichik grant berishi belgilangan. Loyiha kamida uch ayol, yosh yoki ijtimoiy himoyaga muhtoj odamni ish bilan ta'minlashi kerak. Har mahallada bitta g'olib bo'ladi, unga 26,4 mln so'mgacha tegadi ([462-son qaror](https://lex.uz/docs/-7645251)).
 
-Tartib amalda: tugash sanasi yo'q, «Ayollar daftari» nizomining [joriy matnida](https://lex.uz/docs/-5932671) grant shartlari o'zgarmagan. Faqat qonun matni o'qilgan: sanalar nizomdan, 2027-yil uchun alohida e'lon bor-yo'qligi tekshirilmagan.
+Tartib amalda: tugash sanasi yo'q, «Ayollar daftari» nizomining [joriy matnida](https://lex.uz/docs/-5932671) grant shartlari o'zgarmagan. **2026-yilda ayollar tanlovi o'tgan:** uni Oila va xotin-qizlar qo'mitasi e'lon qilgan, elektron platformaga 25 mingdan ortiq loyiha tushgan, g'oliblar 8-mart arafasida aytilishi rejalashtirilgan ([O'zbekiston milliy axborot agentligi, 2026-yil fevral](https://uza.uz/oz/posts/opa-singillarimiz-doimo-izzat-va-ehtiromda_824002)). 2027-yil uchun alohida e'lon ko'rilmadi, sanalar nizomdan.
 
 ## Kim ariza bera oladi
 
-Uchala jamg'armada oluvchilar bir xil yozilgan: «jismoniy shaxslar va nodavlat tashkilotlar». «Nodavlat notijorat tashkiloti» (NNT) iborasi yo'q, «nodavlat tashkilot» ta'rifi ham o'qilgan qismda ko'rinmadi. NNTni chetda qoldiradigan shart, tashkilot yoshi yoki hujjatlariga talab ham uchramadi.
+Uchala jamg'armada oluvchilar bir xil yozilgan: «jismoniy shaxslar va nodavlat tashkilotlar»; loyihani jismoniy yoki yuridik shaxs beradi ([462-son qaror](https://lex.uz/docs/-7645251)). «Nodavlat notijorat tashkiloti» (NNT) iborasi yo'q, «nodavlat tashkilot» ta'rifi ham o'qilgan qismda ko'rinmadi. NNTni chetda qoldiradigan shart, tashkilot yoshi yoki hujjatlariga talab ham uchramadi.
 
 **Mahalliy NNT uchun xulosa: bera oladi** (matnni so'zma-so'z o'qiganda). Loyiha yozishdan oldin buni tuman komissiyasi tasdiqlasin.
 
@@ -79,13 +79,13 @@ Hamkor markazga alohida iz: «Yoshlar daftari» kambag'al oiladagi 14–30 yoshl
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 26 | Ayollar, yoshlar va muhtoj odamlar bandligi; kurs emas, ish o'rni |
-| Ariza beruvchi mosligi (20) | 13 | «Nodavlat tashkilotlar» deyilgan, NNT alohida aytilmagan |
+| Ariza beruvchi mosligi (20) | 14 | «Nodavlat tashkilotlar», yuridik shaxs deyilgan; NNT alohida aytilmagan |
 | Geografiya (15) | 15 | O'zbekistonning har bir mahallasi |
 | Grant hajmi (10) | 6 | 26,4 mln so'mgacha, ≈ 2 190 dollar |
 | Muddat qulayligi (10) | 6 | Har yili; eng yaqini 40 kundan keyin, yoshlarniki aprelda |
-| Yutish ehtimoli (10) | 6 | Raqobat bitta mahalla ichida; jamg'armada pul borligi noma'lum |
+| Yutish ehtimoli (10) | 7 | Raqobat bitta mahalla ichida; 2026-yilda tanlov haqiqatan o'tgan |
 | Ariza mehnati (5) | 4 | Loyiha tavsifi va smeta |
-| **Jami** | **76** | |
+| **Jami** | **78** | |
 
 ## Xavf va cheklovlar
 
@@ -94,4 +94,4 @@ Hamkor markazga alohida iz: «Yoshlar daftari» kambag'al oiladagi 14–30 yoshl
 - **«Saxovat va ko'mak» o'zgargan.** Hokimliklar qoldiq pulni 2025-yil 15-oktabrgacha «Agentlik» boshqarmalariga o'tkazishi belgilangan (462-son qaror, 3-band); bizning o'qishimizcha, bu — Ijtimoiy himoya milliy agentligi.
 - **Qayta tekshirish.** Ayollar bo'yicha sanalar ikkala qarorda solishtirildi. Yoshlar va muhtojlar bo'yicha shartlar bir marta o'qildi: topshirishdan oldin asl matnga qarang.
 
-Aniqlash kerak: NNT «nodavlat tashkilot»ga kirishi (yurist); 60 BHM bitta loyiha uchun ekani; ish o'rni necha oy saqlanishi; bitta tashkilot bir nechta mahallada qatnasha olishi; tumanda 2027-yil puli; ariza shakli va tili; 2026-yil g'oliblari.
+Aniqlash kerak: NNT «nodavlat tashkilot»ga kirishi (yurist); 60 BHM bitta loyiha uchun ekani; ish o'rni necha oy saqlanishi; bitta tashkilot bir nechta mahallada qatnasha olishi; tumanda 2027-yil puli; ariza shakli va tili; 2026-yil g'oliblari orasida NNT bor-yo'qligi.

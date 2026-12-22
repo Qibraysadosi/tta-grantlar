@@ -12,11 +12,11 @@ elon: "https://lex.uz/docs/-5932671"
 tekshirilgan: 2026-12-22
 tayyorlik: hujjat-yetishmaydi
 holat: ochiq
-moslik_bali: 75
+moslik_bali: 77
 konsepsiyalar: [K03]
 ---
 
-**Muddat qonundan: 2027-yil uchun alohida e'lon bor-yo'qligi hali tekshirilmagan.** Shartlar «Ayollar daftari» nizomining amaldagi matnidan ([145-son qaror, 2-ilova](https://lex.uz/docs/-5932671)); [462-son qaror](https://lex.uz/docs/-7645251) bilan solishtirildi, bir xil.
+**2026-yilda bu tanlov o'tgan: 25 mingdan ortiq loyiha tushgan ([milliy axborot agentligi](https://uza.uz/oz/posts/opa-singillarimiz-doimo-izzat-va-ehtiromda_824002)). 2027-yil uchun alohida e'lon hali ko'rilmadi.** Muddat va shartlar «Ayollar daftari» nizomining amaldagi matnidan ([145-son qaror, 2-ilova](https://lex.uz/docs/-5932671)); [462-son qaror](https://lex.uz/docs/-7645251) bilan solishtirildi, bir xil.
 
 ## Shartlar
 
@@ -49,7 +49,7 @@ Ishsiz ayollar (ayniqsa qishloqda bola qarayotganlar), chet eldan qaytganlar va 
 
 ## Ariza shakli
 
-Loyiha mahalladagi xotin-qizlar faoliga beriladi. «Mahalla yettiligi» 20-fevralgacha ko'rib, uchta eng yaxshisini tuman komissiyasiga yuboradi. Komissiya 8-martgacha har mahalladan bitta g'olibni tanlaydi, natija 8-martda aytiladi. Tayyor shakl va elektron portal ko'rinmadi.
+Loyiha mahalladagi xotin-qizlar faoliga beriladi. «Mahalla yettiligi» 20-fevralgacha ko'rib, uchta eng yaxshisini tuman komissiyasiga yuboradi. Komissiya 8-martgacha har mahalladan bitta g'olibni tanlaydi, natija 8-martda aytiladi. 2026-yilda loyihalarni elektron platformaga faolning o'zi kiritgan; tayyor shakl ko'rinmadi.
 
 ## Tayyorlik: nima bor, nima yetishmaydi
 
@@ -66,4 +66,4 @@ Taklif etiladigan jadval (sanalar bizniki):
 | 2027-yil 20-yanvar | Smeta: ish joyi, jihoz, xomashyo; har narxga asos |
 | 2027-yil 29-yanvar | Topshiradi, qabul qilingani haqida belgi oladi |
 
-Ball fond yozuvidagidan bir ball kam (75): muddatga 40 kun qolgan, «Muddat qulayligi» 6 emas, 5.
+Ball fond yozuvidagidan bir ball kam (77): muddatga 40 kun qolgan, «Muddat qulayligi» 6 emas, 5.

@@ -8,10 +8,10 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 84 | [DataCamp Donates: notijorat tashkilotlarga bepul o'quv litsenziyasi](datacamp-donates.md) | F08 | in-kind | ha | — | doimiy | tekshirildi |
 | 82 | [Jamoat fondi: davlat ijtimoiy buyurtmasi](jamoat-fondi-ijtimoiy-buyurtma.md) | F01 | ijtimoiy-buyurtma | ha | 340 000 000–2 000 000 000 UZS | yillik | tekshirildi |
 | 82 | [Kanada: mahalliy tashabbuslar jamg'armasi (CFLI), Markaziy Osiyo](kanada-cfli.md) | F02 | grant | ha | 100 000 CAD | yillik | tekshirildi |
+| 78 | [«Ayollar daftari», «Yoshlar daftari» va «Saxovat va ko'mak»: kamida uch ish o'rni uchun kichik grant](daftar-jamgarmalari-loyiha-grantlari.md) | F01 | grant | ha | 26 400 000 UZS | 2027-01-31 | yangi |
 | 78 | [Google Ad Grants: notijorat tashkilotlar uchun bepul qidiruv reklamasi](google-ad-grants.md) | F08 | in-kind | ha | 10 000 USD | doimiy | tekshirildi |
 | 78 | [Nogironligi bor yoshlarga o'qish subsidiyasi (341-son qaror)](vm-341-nogironligi-bor-yoshlar.md) | F01 | subsidiya | sherik-bilan | — | yillik | tekshirildi |
 | 77 | [Kasb va xorijiy tilga o'qitish vaucheri](kasbga-oqitish-vaucheri.md) | F01 | subsidiya | sherik-bilan | — | doimiy | tekshirildi |
-| 76 | [«Ayollar daftari», «Yoshlar daftari» va «Saxovat va ko'mak»: kamida uch ish o'rni uchun kichik grant](daftar-jamgarmalari-loyiha-grantlari.md) | F01 | grant | ha | 26 400 000 UZS | 2027-01-31 | yangi |
 | 76 | [Ijtimoiy reyestrdagi o'quvchilar uchun to'garaklar (365-son qaror)](vm-365-togaraklar.md) | F01 | subsidiya | sherik-bilan | — | doimiy | tekshirildi |
 | 74 | [Jamoat fondi: davlat granti](jamoat-fondi-davlat-granti.md) | F01 | grant | ha | 200 000 000 UZS | yillik | tekshirildi |
 | 74 | [OpenAI: notijorat tashkilotlarga ChatGPT chegirmasi va bepul OpenAI Academy](openai-notijorat.md) | F08 | in-kind | ha | — | doimiy | tekshirildi |

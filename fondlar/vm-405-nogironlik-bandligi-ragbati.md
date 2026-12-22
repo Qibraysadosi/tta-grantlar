@@ -46,7 +46,7 @@ Qaror amalda, oxirgi o'zgarish 2026-yil oktabrda kiritilgan. Mas'ul — Ijtimoiy
 | Kim oladi | Nima uchun | Qancha |
 |---|---|---|
 | Tadbirkor yoki xususiy bandlik tashkiloti | odam 3 oy uzluksiz rasmiy ishlasa, oyligi eng kam oylikning kamida 2 baravari bo'lsa | har odamga bir marta, eng kam oylikning 3 baravari; jami 500 mln so'mgacha |
-| Tadbirkor | surdotarjimon, psixolog yoki hamroh yollasa | oyiga 8, 10 yoki 5 BHM: 3,52; 4,4 yoki 2,2 mln so'm; jami 50 mln so'mgacha |
+| Tadbirkor | I–II guruh xodimlari uchun surdotarjimon, psixolog yoki hamroh yollasa | oyiga 8, 10 yoki 5 BHM: 3,52; 4,4 yoki 2,2 mln so'm; jami 50 mln so'mgacha |
 | NNT | shu xizmatlardan birini tadbirkorning xodimlariga ko'rsatsa | buyurtma narxi yuqoridagi miqdorlardan hisoblanadi; tadbirkorga subsidiya berilmaydi |
 
 Asos: qarorning 1- va 4-bandlari, nizomning 18-bandi, 3- va 5-ilovalar. BHM — bazaviy hisoblash miqdori, 440 000 so'm ([hisob](../huquqiy/xorijiy-mablag-tartibi.md)).

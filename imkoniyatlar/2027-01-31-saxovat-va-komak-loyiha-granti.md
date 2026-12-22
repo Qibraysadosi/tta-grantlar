@@ -12,7 +12,7 @@ elon: "https://lex.uz/docs/-7645251"
 tekshirilgan: 2026-12-22
 tayyorlik: hujjat-yetishmaydi
 holat: noaniq
-moslik_bali: 74
+moslik_bali: 75
 konsepsiyalar: [K01, K02]
 ---
 
@@ -55,4 +55,4 @@ Loyiha mahalladagi ijtimoiy xodimga beriladi. «Mahalla yettiligi» fevral oxiri
 | 2027-yil 20-yanvar | Uch odam bilan kelishuv va smeta tayyor |
 | 2027-yil 29-yanvar | Topshiradi |
 
-Ball fond yozuvidagidan ikki ball kam (74): muddatga 40 kun qolgan (6 emas, 5), jamg'arma holati noaniq, shuning uchun «Yutish ehtimoli» 6 emas, 5.
+Ball fond yozuvidagidan uch ball kam (75): muddatga 40 kun qolgan (6 emas, 5), jamg'arma holati noaniq, shuning uchun «Yutish ehtimoli» 7 emas, 5.

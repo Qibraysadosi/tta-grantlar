@@ -12,7 +12,7 @@ elon: "https://lex.uz/docs/-7645251"
 tekshirilgan: 2026-12-22
 tayyorlik: hujjat-yetishmaydi
 holat: noaniq
-moslik_bali: 79
+moslik_bali: 81
 konsepsiyalar: [K12]
 ---
 
@@ -54,4 +54,4 @@ Loyiha mahalla yoshlar yetakchisiga beriladi. «Mahalla yettiligi» may oxirigac
 | 2027-yil 15-aprel | Tavsif va smeta tayyor |
 | 2027-yil 28-aprel | Topshiradi |
 
-Ball fond yozuvidagidan uch ball ko'p (79): muddatga 129 kun bor, «Muddat qulayligi» 6 emas, 9.
+Ball fond yozuvidagidan uch ball ko'p (81): muddatga 129 kun bor, «Muddat qulayligi» 6 emas, 9.

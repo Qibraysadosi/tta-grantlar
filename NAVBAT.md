@@ -78,7 +78,7 @@ Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
 - [ ] G6-14 — ariza to'plami: Awesome Foundation, nogironlik bo'limi (K02 dan bir bo'lak; qabul 1–10-yanvar)
 - [ ] G6-15 — ariza to'plami: tashabbusli loyiha, bandlik vazirligiga (K01)
 - [ ] G6-16 — ariza to'plami: Latviya taraqqiyot hamkorligi tanlovi, sherik sifatida (K06)
-- [ ] G6-17 — ariza to'plami
+- [ ] G6-17 — ariza to'plami: «Ayollar daftari» jamg'armasi granti, uch ayolga ish o'rni (29-yanvargacha)
 - [ ] G6-18 — ariza to'plami
 - [ ] G6-19 — ariza to'plami
 - [ ] G6-20 — ariza to'plami
