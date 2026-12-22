@@ -33,6 +33,8 @@ Kurs: 1 AQSh dollari = 12 071 so'm (Markaziy bank, 2026-12-22; `moslik-bali.md`)
 | N25 | Yurist maslahati | kun | 900 000 | 75 | taxmin |
 | N26 | Kovorking: aloqa, kommunal, tozalash (20 o'rin) | oy | 3 000 000 | 249 | taxmin |
 | N27 | Bolalar xonasini jihozlash | xona, bir marta | 5 000 000 | 414 | taxmin |
+| N28 | Uy interneti (qatnashchi uchun) | qatnashchi/oy | 100 000 | 8,3 | taxmin |
+| N29 | Yordamchi vosita (quloqchin, klaviatura, dastur va hokazo) | qatnashchi | 500 000 | 41 | taxmin |
 
 ## Qoidalar
 

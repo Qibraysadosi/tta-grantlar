@@ -13,3 +13,9 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - G5-01: profillar (uch tilda) yozildi, mustaqil tekshirildi, tuzatildi.
 - G5-04…12: 9 ta siyosat hujjati yozildi va mustaqil tekshirildi (jami 90 ga yaqin kamchilik); 01–04 va 09 tuzatildi, 05–08 tuzatilmoqda. Keyingi siklda bitta muvofiqlashtiruvchi to'qqizala hujjatni birga ko'radi.
 - Veb-so'rovlar: 20 ta.
+
+## 2026-12-22 03:22–04:28 UTC · asosiy (2-sikl)
+- G1-01, G1-02, G1-03 yozildi (rasmiy matnlar asosida: 527-son nizom, Soliq kodeksi, davlat granti nizomi); mustaqil tekshiruv keyingi siklda. Ijtimoiy buyurtma nizomi hali o'qilmagan (brauzer ruxsati kerak).
+- G2: F02 dan 4 ta, F08 dan 6 ta yozuv; Kusanone va Google Ad Grants yozuvlari yangilandi. Ochilmagan saytlar `holat/nomzodlar.csv` da izohi bilan.
+- G4: K01–K06 yozildi, K07–K12 yozilyapti (statistikasiz). G5-03 yozildi. Siyosat hujjatlari 05–09 tuzatildi, muvofiqlashtiruvchi ishlayapti.
+- Markaziy bank kursi 2026-12-22: 1 AQSh dollari = 12 071,14 so'm.

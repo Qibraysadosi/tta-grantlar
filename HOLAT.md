@@ -1,10 +1,10 @@
 # HOLAT — UZTIRA grant va donorlar
-Yangilandi: 2026-12-22 09:01 (Toshkent) · Ishchi: asosiy
+Yangilandi: 2026-12-22 09:23 (Toshkent) · Ishchi: asosiy + soatlik-0359
 
 ## Bir qarashda
 - Bajarildi: 3 / 78 band (4%)
 - Oxirgi 12 soatda: 3 band
-- Hozir: 6 ta loyiha konsepsiyasi, hujjatlar ro'yxati va siyosat hujjatlarini muvofiqlashtirish
+- Hozir: fondlar bazasi, huquqiy yo'riqnomalar tekshiruvi, konsepsiyalar K07–K12
 
 ## Ko'rishga tayyor
 - [Tashkilot profili](tashkilot/profil-uz.md) — 1 va 3 betlik; [inglizcha](tashkilot/profil-en.md), [ruscha](tashkilot/profil-ru.md)
