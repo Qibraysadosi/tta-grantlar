@@ -25,7 +25,7 @@ Ariza shakli: onlayn, [notijorat portali](https://nonprofit.microsoft.com/gettin
 
 | № | Talab | Manba | Holat | Izoh |
 |---|---|---|---|---|
-| 13 | Bitta chet el manbasidan yiliga 44 mln so'mdan ko'p pul yoki mol-mulk oldindan adliya organi bilan kelishiladi | [527-son Nizom](https://lex.uz/acts/-6627539), 3- va 8-bandlar | noaniq | litsenziyalar qiymati ≈ 8 mln so'm, Azure krediti bilan ≈ 32,1 mln so'm (TAXMINIY, 05): chegaradan past. Lekin litsenziya «mol-mulk»mi va qanday baholanadi — [yuristga savol](../../huquqiy/xorijiy-mablag-tartibi.md). Kelishish shart bo'lmasa ham, kamida 3 ish kuni oldin xabarnoma kerak bo'lishi mumkin (10-band) |
+| 13 | Bitta chet el manbasidan yiliga 44 mln so'mdan ko'p pul yoki mol-mulk oldindan adliya organi bilan kelishiladi | [527-son Nizom](https://lex.uz/acts/-6627539), 3- va 8-bandlar | noaniq | litsenziyalar qiymati ≈ 8 mln so'm, Azure krediti bilan ≈ 32,1 mln so'm (TAXMINIY, 05): chegaradan past. Lekin litsenziya «mol-mulk»mi va qanday baholanadi — [yuristga savol](../../huquqiy/xorijiy-mablag-tartibi.md). Kelishish shart bo'lmasa ham, kamida 3 ish kuni oldin xabarnoma kerak bo'lishi mumkin (10-band); kim va qachon yuborishi — 06, 1-qator |
 | 14 | Xat va hujjatlardagi shaxsiy ma'lumotni chet eldagi serverda saqlash sharti | [TEKSHIRILSIN] | noaniq | [06-siyosat loyihasi](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), 4.5-band: yurist javobigacha ismli ro'yxat yuklanmaydi |
 
 ## Nimani so'raymiz
@@ -70,7 +70,7 @@ Shaklning birorta qismi ko'rilmagan: 03-fayl fond yozuvidagi shartlardan kelib c
 6. litsenziya qancha muddatga beriladi va qanday uzaytiriladi;
 7. sayt so'raladimi: uztira.uz dagi nom va faoliyat guvohnoma bilan bir xil bo'lsin (06, 1-qator).
 
-Microsoft savol xatiga javob bermasa nima qilinishi — 06-fayl oxirida.
+Savol xatiga manzil topilmasa yoki Microsoft javob bermasa nima qilinishi — 06-fayl oxirida.
 
 [O]: https://www.microsoft.com/en-us/nonprofits/offers-for-nonprofits
 [F]: https://www.microsoft.com/en-us/nonprofits/faq

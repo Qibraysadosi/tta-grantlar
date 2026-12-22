@@ -1,6 +1,6 @@
 # Ilovalar ro'yxati: tashabbusli loyiha, Toshkent viloyati hokimligi
 
-Nusxasi ko'rilmagan hujjat — «noma'lum». To'ldirilgan hujjatlarni bu repoga yuklamang: u ochiq. Hokimlikka beriladigan nusxada (taklifga 6-ilova) shu izoh, «Holat» va «Qayerdan olinadi» ustunlari olib tashlanadi.
+Nusxasi ko'rilmagan hujjat — «noma'lum». To'ldirilgan hujjatlarni bu repoga yuklamang: u ochiq. Hokimlikka beriladigan nusxada (taklifga 6-ilova) shu izoh, «Holat» va «Qayerdan olinadi» ustunlari va oxirgi qatordagi havola olib tashlanadi.
 
 ## Majburiy: nizomning 30³-bandi
 
@@ -27,12 +27,12 @@ NNT o'z xohishi bilan boshqa hujjat ham qo'shishi mumkin.
 | 12 | Bo'linma nizomi, bo'lsa guvohnomasi | ixtiyoriy | 5 | noma'lum | egasida |
 | 13 | Boshqaruv organi qarori: taklif ma'qullangan, pul qaytarish manbasi tasdiqlangan | ixtiyoriy | 5 | noma'lum | boshqaruv organi |
 | 14 | Koordinator, buxgalter, yurist va trener malakasi haqida ma'lumot | ixtiyoriy | 5 | noma'lum | mutaxassislarning o'zi |
-| 15 | Narx takliflari (05-fayl, 5-izoh) | ixtiyoriy | 4 | noma'lum | yetkazib beruvchi va nomzodlar |
+| 15 | Narx takliflari (1-ilova, 5-izoh) | ixtiyoriy | 4 | noma'lum | yetkazib beruvchi va nomzodlar |
 | 16 | NNTlardan olingan o'nga yaqin taklif nusxasi | ixtiyoriy | 2 | olingan, nusxasi noma'lum | egasida |
 | 17 | «Nurafshon TV» ko'rsatuvi havolasi, 2026-yil 22-sentabr | ixtiyoriy | 5 | chiqqan, havolasi noma'lum | egasida |
 | 18 | Tavsiya xatlari: markazdan foydalangan 2–3 NNTdan | ixtiyoriy | 2, 5 | noma'lum | NNTlar |
 | 19 | Mantiqiy ramka, ish rejasi, monitoring rejasi, xavflar | ixtiyoriy | 3, 4 | tayyor | 04, 06, 07, 08 |
-| 20 | Hokimlikning byudjetdan tashqari mablag' borligi haqidagi yozma javobi | taklifdan oldin kerak | 1 | noma'lum | hokimlik |
+| 20 | Hokimlikning byudjetdan tashqari mablag' borligi haqidagi javobi | og'zaki — taklifdan oldin, yozma — shartnomagacha | 1 | noma'lum | hokimlik |
 | 21 | Viloyatda ro'yxatdan o'tgan NNTlar soni haqida ma'lumot | taklifdan oldin kerak | 2 | noma'lum | adliya organi |
 
 Umumiy hujjatlar ro'yxati: [hujjatlar-royxati.md](../../tashkilot/hujjatlar-royxati.md).

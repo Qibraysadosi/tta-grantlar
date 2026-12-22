@@ -13,7 +13,7 @@ Taklifga 4-ilova. Ta'riflar assotsiatsiyaning monitoring tartibi loyihasidan oli
 | 30 kunda yozma javob olgan savollar | uchrashuv bayonnomasidagi savollardan 30 kalendar kunda yozma javob kelganlari ÷ hamma savollar | bayonnoma, javob xatlari | har uchrashuvdan keyin | koordinator | organ |
 | Tadbir qatnashchilari (9) | klinika yoki uchrashuvda o'zi imzo qo'ygan odam va u vakili bo'lgan NNT, takrorsiz, alohida | imzo varag'i | har tadbir | koordinator | jins, yosh guruhi; klinikada nogironlik (ixtiyoriy, ismsiz) |
 | Berilgan maslahatlar | qabul jurnalida savoli va javobi yozilgan murojaat | qabul jurnali | har oy | buxgalter, yurist | mavzu |
-| Chorakda yoritilgan tadbirlar | sayt, ijtimoiy tarmoq yoki ommaviy axborot vositasida ochiq xabar chiqqan loyiha tadbiri; bitta tadbir bir marta sanaladi | havolalar ro'yxati | har chorak | koordinator | kanal |
+| Chorakda yoritilgan tadbirlar | sayt, ijtimoiy tarmoq yoki ommaviy axborot vositasida ochiq xabar chiqqan loyiha tadbiri: qabul kuni, klinika yoki uchrashuv; bitta tadbir bir marta sanaladi | havolalar ro'yxati | har chorak | koordinator | kanal |
 
 Maqsadsiz kuzatiladi: yutgan arizalar ulushi (respublikada 9 foiz: 360 dan 32) va, hokimlik rozi bo'lsa, o'z daromadi.
 
@@ -45,12 +45,12 @@ Nizomning 3-ilovasida besh mezon bor, har biri eng ko'pi 6 ball. 25 va undan yuq
 |---|---|---|---|---|
 | 1 | Maqsad va vazifalar bajarilishi | 81–100 foiz — 6; 61–80 — 5; 41–60 — 4; 21–40 — 3; 20 va kam — 0 | 2-ilovadagi natija ko'rsatkichlari bajarilishining o'rtachasi; har biri 100 foizdan oshirib hisoblanmaydi (taklif) | 6 |
 | 2 | Pulning maqsadli sarfi | smetadan chetga chiqqan ulush: 0 foiz — 6; 10 foizgacha — 5; 30 foizgacha — 3; undan ko'p — 0 | har chorakda xarajat byudjet satrlari bilan solishtiriladi, o'zgarish faqat yozma rozilik bilan | 6 |
-| 3 | Tadbirlarni ommaga yoritish | chorakda 20 dan ko'p — 6; 15–19 — 5; 10–14 — 4; 6–9 — 3; 1–5 — 2 | havolalar ro'yxati; chorakda 13 haftalik qabul, 1 klinika va 1 uchrashuv — 15 tadbir | 5 |
+| 3 | Tadbirlarni ommaga yoritish | chorakda 20 dan ko'p — 6; 15–19 — 5; 10–14 — 4; 6–9 — 3; 1–5 — 2 | havolalar ro'yxati; chorakda 15 qabul kuni (buxgalter 12, yurist 3), 1 klinika va 1 uchrashuv — 17 ta, maqsad — kamida 15 tasini yoritish; qabul kuni tadbir deb sanalishi shartnomada kelishiladi (taklif) | 5 |
 | 4 | Muddatga rioya | o'z vaqtida — 6; 1 oygacha kechiksa — 4; 1–2 oy — 2; 2–3 oy — 1; undan ko'p — 0 | ish rejasidagi bosqichlar kuni; shartnoma uzaytirilsa ham kechikish sanaladi | 6 |
-| 5 | Loyihaning davom etishi | davom etsa — 6; etmasa — 0 | 9-oydagi qaror va 12-oydagi amaldagi holat | 6 yoki 0 |
-| | **Jami** | **30** | | **29; davom etmasa 23** |
+| 5 | Loyihaning davom etishi | davom etsa — 6; etmasa — 0 | 9-oydagi qaror va 12-oydagi amaldagi holat; davom etishi hali tasdiqlanmagan | 0; davom etsa 6 |
+| | **Jami** | **30** | | **23; markaz davom etsa 29** |
 
-**Yomon holat hisobi.** Maqsadning 41–60 foizi bajarilsa (4), pulning 10 foizigacha smetadan chetga chiqsa (5), chorakda 6–9 tadbir yoritilsa (3), ish 1 oygacha kechiksa (4) va markaz davom etmasa (0), jami 16 ball chiqadi: qaytarish chegarasidan atigi 2 ball yuqori. Shuning uchun chorak yig'ilishida shu besh satr ham ko'riladi.
+**Yomon holat hisobi.** Maqsadning 41–60 foizi bajarilsa (4), pulning 10 foizigacha smetadan chetga chiqsa (5), chorakda 6–9 tadbir yoritilsa (3), ish 1 oygacha kechiksa (4) va markaz davom etmasa (0), jami 16 ball chiqadi: qaytarish chegarasidan atigi 2 ball yuqori. Hokimlik qabul kunlarini tadbir deb sanamasa, 3-mezon 5 emas, 2 ball bo'ladi: asosiy hisob 20, davom etsa 26, yomon holat 15. Hammasi 14 dan yuqori, lekin yomon holatda zaxira atigi 1 ball. Shuning uchun chorak yig'ilishida shu besh satr ham ko'riladi.
 
 ## Ma'lumot sifati
 

@@ -20,45 +20,47 @@ Taklif ilovalari: 1 — byudjet, 2 — ko'rsatkichlar jadvali, 3 — ish rejasi,
 | 5 | Taklif nomi | 1-maydondagidek |
 | 6 | Taqdim etuvchi tashkilot | UZTIRA, ya'ni assotsiatsiyaning o'zi, viloyat bo'linmasi emas (5.1-band) |
 | 7 | Hudud | Toshkent viloyati, Nurafshon shahri, «NNT va do'stlik uyi» |
-| 8–10 | Yuridik manzil va aloqa; rahbar; buxgalter | [EGASI TO'LDIRADI: faqat qog'oz nusxada yoziladi] |
+| 8 | Yuridik manzil va aloqa | [EGASI TO'LDIRADI: faqat qog'oz nusxada yoziladi] |
+| 9 | Rahbar | [EGASI TO'LDIRADI: faqat qog'oz nusxada yoziladi] |
+| 10 | Buxgalter | [EGASI TO'LDIRADI: faqat qog'oz nusxada yoziladi] |
 | 11 | Tasdiqlangan shtat birliklari | [EGASI TO'LDIRADI: soni] |
 | 12 | Muddat | 12 oy; birinchi buyurtma yopilgandan keyin boshlanadi |
 | 13 | So'ralgan mablag' | 240 964 000 so'm — TAXMINIY |
 | 14 | Jalb qilinadigan mablag' | 0 so'm; tasdiqlangan mablag' bo'lsa, shu yerga yoziladi |
 
-### Muammo bayoni (1 betgacha)
+### 15. Muammo bayoni (1 betgacha)
 
 2026-yilda Toshkent viloyati hokimligining davlat ijtimoiy buyurtmasi (keyingi o'rinlarda — birinchi buyurtma) bilan Nurafshonda NNTlar, yoshlar va fuqarolik jamiyati institutlari uchun kovorking markazi ochilgan. Unga 340 000 000 so'm 4 oyga ajratilgan, keyingi oylar bu pulga kirmaydi. Navbatdagi buyurtma ham avgustda tasdiqlansa, orada 8 oy mablag'siz qoladi (taxmin).
 
 NNTning ishi esa har yili qaytadi: 1-fevralgacha adliya organiga hisobot, yil davomida grant tanlovlari. Oliy Majlis huzuridagi Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondining (keyingi o'rinlarda — Jamoat fondi) 2026-yil 3-tanlovida, respublika qismida, 360 arizadan 32 tasi, ya'ni 9 foizi yutgan. Yoshlar tashabbus guruhi davlat grantini o'zi so'ray olmaydi: ariza beruvchi ro'yxatdan o'tgan tashkilot bo'lishi kerak.
 
-Viloyatda nechta NNT borligi va nechtasida buxgalter, yurist yo'qligi hali ma'lum emas. Birinchisi taklifdan oldin adliya organidan, ikkinchisi 1-oydagi so'rovda aniqlanadi. Manbalar — 2.1-bandda.
+Viloyatda ro'yxatdan o'tgan NNTlar soni: [EGASI TO'LDIRADI: soni va sanasi, adliya organidan]. Nechtasida buxgalter va yurist yo'qligi 1-oydagi so'rovda aniqlanadi. Manbalar — 2.1-bandda.
 
-### Maqsadlar (3 tagacha)
+### 16. Maqsadlar (3 tagacha)
 
 1. Davlat buyurtmasi bilan ochilgan markaz 12 oy ishlab turadi, natijasi saqlanadi.
 2. Viloyatdagi NNTlar hujjatini tartibda yuritadi va o'z loyihasiga mablag' so'rab ariza topshira oladi.
 3. NNTlarning savoli davlat organiga yetadi va yozma javob oladi.
 
-### Asosiy vazifalar (3 tagacha)
+### 17. Asosiy vazifalar (3 tagacha)
 
 1. 20 ish o'rnini har ish kuni bepul ochiq tutish, oyiga 5 kun buxgalter va yurist qabulini yo'lga qo'yish.
 2. To'rtta ariza klinikasi o'tkazish, uztira.uz da 6 ta hujjat namunasi va tanlovlar taqvimini chiqarish.
 3. Har chorakda davlat organlari bilan uchrashuv o'tkazish, natijani mustaqil tekshirtirish va ommaga yoritish.
 
-### Amalga oshirish shakli va mexanizmi
+### 18. Amalga oshirish shakli va mexanizmi
 
 Bitta shartnoma tuziladi: assotsiatsiya imzolaydi va javob beradi, Nurafshondagi ishni uning viloyat bo'linmasi yuritadi (taklif, 5.1-band). Joy va maslahat onlayn navbat bilan beriladi, kelganlar kunlik varaqqa imzo qo'yadi, maslahat qabul jurnaliga yoziladi. Pul to'rt teng bosqichda, ikkinchisidan boshlab oldingi natija qabul qilingach o'tkaziladi (4.3-band). Ishlar va oylar — 3.3- va 3.4-bandlarda.
 
-### Kutilayotgan natijalar
+### 19. Kutilayotgan natijalar
 
 12 oy oxirida: 40 NNT va 10 yoshlar tashabbus guruhi yordam olgan; 10 NNT ichki tartib hujjatini tasdiqlagan; klinika yordamida 16 ta ariza topshirilgan; oxirgi chorakda 20 NNT va 30 yakka odam doimiy ishlagan, 20 o'rinning 35 foizi band bo'lgan; savollarning 50 foiziga 30 kunda yozma javob olingan.
 
-### Sohadagi tajriba
+### 20. Sohadagi tajriba
 
 Birinchi buyurtma tanlovida 8 arizadan faqat assotsiatsiyaning Toshkent viloyati bo'linmasiniki qo'llab-quvvatlangan. Markazning ochilish marosimi 2026-yil 29-sentabrda o'tgan. Foydalanuvchilar soni va yakuniy hisobot holati — 5.2- va 2.1-bandlarda.
 
-### Hamkorlar va ularning vazifasi
+### 21. Hamkorlar va ularning vazifasi
 
 - **Toshkent viloyati hokimligi:** buyurtmachi; mablag', mas'ul xodim, davlat organlarini uchrashuvga chaqirish (1.4-band).
 - **«NNT va do'stlik uyi»:** 12 oyga bepul joy.
@@ -66,10 +68,10 @@ Birinchi buyurtma tanlovida 8 arizadan faqat assotsiatsiyaning Toshkent viloyati
 
 Bu loyiha uchun yozma tasdiqlar shartnomagacha olinadi. Assotsiatsiya raisi bilan bog'liq o'quv markazlari hamkor emas va pul olmaydi (5.4-band).
 
-### Tashkilot va hamkorlar hissasi
+### 22. Tashkilot va hamkorlar hissasi
 
 - **Assotsiatsiya:** umumiy rahbarlik haqsiz, uztira.uz sayti, birinchi buyurtmadan qolgan jihozdan foydalanish (kimning balansida ekani aniqlangach).
-- **«NNT va do'stlik uyi»:** bepul joy; ijara so'ralsa, 12 oyga 77 040 000 so'm kerak bo'lardi (1-ilova, 1-izoh).
+- **«NNT va do'stlik uyi»:** bepul joy, ishchi narxda 12 oyga 72 000 000 so'm (6 000 000 × 12, TAXMINIY). Ijara so'ralsa, ma'muriy ulush bilan byudjetga 77 040 000 so'm qo'shiladi (1-ilova, 1-izoh).
 - **Hokimlik:** e'lonlar uchun o'z kanallari.
 
 Pul hissasi ko'rsatilmaydi: nizomda bunday talab ko'rinmadi, tasdiqlangan mablag' haqida ma'lumot yo'q.
@@ -136,6 +138,8 @@ Imzolashdan oldin ikki smeta satrma-satr solishtiriladi: [EGASI TO'LDIRADI: biri
 
 **Yoshlar guruhi davlat grantini o'zi so'ray olmaydi.** Ariza beruvchi ro'yxatdan o'tgan tashkilot bo'lishi kerak ([davlat granti nizomi][nizom]). Guruhga ro'yxatdan o'tish yoki NNTga sherik bo'lish yo'li tushuntiriladi.
 
+**Talab belgisi.** NNTlardan o'nga yaqin taklif olingan: [EGASI TO'LDIRADI: nechta NNTdan, nimani so'ragan yoki taklif qilgan]. Birinchi buyurtma davrida markazga kelganlar soni — 5.2-bandda.
+
 ### 2.2. Kimga xizmat qilinadi
 
 - **Kim:** Toshkent viloyatida ro'yxatdan o'tgan NNTlar va 18–30 yoshli tashabbus guruhlari.
@@ -150,7 +154,7 @@ Viloyatda va Nurafshonda nechta NNT ro'yxatdan o'tgani, ulardan nechtasida buxga
 
 ## 3. Yechimning ilmiy asosi, samarasi va o'ziga xosligi
 
-> **3-mezon: yechimning ilmiy asosi, samarasi va o'ziga xosligi.** Qisqa javob: yechim uchta aniq taxminga tayanadi, har biri loyiha davomida o'lchanadi. Chetdagi tadqiqot dalili kuchsiz, bu 3.2-bandda ochiq aytiladi.
+> **3-mezon: yechimning ilmiy asosi, samarasi va o'ziga xosligi.** Qisqa javob: yechim uchta aniq taxminga tayanadi, har biri loyiha davomida o'lchanadi. NNTlarga maslahat va o'qitish foydasi haqida AQShda qur'a usulida o'tgan baholash bor, kovorkingning o'zi bo'yicha kuchli dalil yo'q (3.2-band).
 
 ### 3.1. Maqsad va natijalar
 
@@ -178,12 +182,12 @@ Yutgan arizalar soni va'da qilinmaydi: qarorni tanlov komissiyasi qabul qiladi. 
 | Bitta umumiy mutaxassis ko'p NNTga yetadi | oyiga 5 qabul kuni, kuniga 6 tagacha maslahat: 12 oyda 360 tagacha, reja — uning yarmi (hisob) | bo'sh qolgan qabul vaqti | onlayn qabul ko'paytiriladi |
 | O'z arizasini mashg'ulotda yozgan NNT uni topshiradi | 10 NNTdan 4 tasi topshiradi deb olindi (taxmin) | topshirish xatlari | klinikadan keyingi yakka maslahat ko'paytiriladi |
 
-**Ilmiy asos.** Ikki manba ko'rildi, ikkalasi ham bu loyihaning foydasini to'g'ridan-to'g'ri isbotlamaydi:
+**Ilmiy asos.** Ikki manba ko'rildi. Biri NNTlarga maslahat va o'qitish foydasini ko'rsatadi, lekin boshqa mamlakatda. Kovorkingning o'zi bo'yicha kuchli dalil yo'q.
 
+- **NNTlarga o'qitish va maslahat.** Eng yaqin tadqiqot — AQSh Sog'liqni saqlash va aholiga xizmat ko'rsatish vazirligining Compassion Capital Fund dasturi bo'yicha bahosi ([qisqa hisobot, 2010][ccf]). 2006–2009-yillarda NNTlar qur'a bilan ikki guruhga ajratilgan: birinchisiga vositachi tashkilotlar dars, maslahat va kichik mablag' bergan, ikkinchisi taqqoslash uchun qolgan. O'rganilgan besh yo'nalishning hammasida birinchi guruhning salohiyati sezilarli darajada ko'proq oshgan. Loyihadagi maslahat, ariza klinikasi va hujjat namunalari shu usulga yaqin. Cheklovi: AQShdagi diniy va mahalliy tashkilotlar o'rganilgan, ularga pul ham berilgan, bu loyihada esa NNTga pul berilmaydi; to'liq hisobot hali o'qilmagan.
 - **Umumiy joy va inkubatorlar.** «Urban Studies» ilmiy jurnalidagi 2021-yilgi sharh biznes-inkubator va akseleratorlar ta'sirini o'lchagan 14 tadqiqotni solishtirgan ([Madaleno va hammualliflar][sharh]). Akseleratorda qatnashgan firmalarda bandlik o'sgani bir necha tadqiqotda chiqqan, inkubatorlarning o'zi bo'yicha natijalar esa zid. Kovorkingni alohida baholagan tadqiqot ular orasida yo'q, yordamning qaysi turi ko'proq foyda berishi ham ochiq savol. Cheklovi: gap asosan firmalar va Iqtisodiy hamkorlik va taraqqiyot tashkiloti (OECD) davlatlari haqida, tasodifiy tanlov usuli ishlatilmagan.
-- **NNTlarga o'qitish va maslahat.** Mazmuni bizga eng yaqini — AQShda vositachi tashkilotlar orqali NNTlarga o'qitish, texnik yordam va kichik mablag' bergan davlat dasturining 2010-yilgi ta'sir bahosi ([AQSh Bolalar va oilalar ishlari idorasi][ccf]). Uni tashqi tashkilotlar o'tkazgan. Ko'rilgan sahifada natija yozilmagan, shuning uchun u foyda isboti sifatida keltirilmaydi.
 
-Xulosa: joyning o'zi natija beradi deb olinmaydi, shuning uchun unga xizmat qo'shiladi. Foyda va'da qilinmaydi, loyihaning o'zi uni quyidagi tartibda o'lchaydi:
+Xulosa: joyning o'zi natija beradi deb olinmaydi. Dalil maslahat va o'qitish tomonida, shuning uchun joyga xizmat qo'shiladi. O'zbekistonda natija boshqacha chiqishi mumkin: foyda va'da qilinmaydi, loyihaning o'zi uni quyidagi tartibda o'lchaydi:
 
 1. 1-oyda 30 NNT va 10 yoshlar guruhidan so'rov olinadi: hisobotini kim tayyorlaydi, qaysi hujjati bor, oxirgi yilda nechta ariza topshirgan.
 2. 12-oyda o'sha savollar o'sha tashkilotlarga qayta beriladi.
@@ -271,6 +275,7 @@ To'liq jadval — 1-ilovada. Video, audit, assotsiatsiya raisiga haq va rais bil
 
 - **Bitta NNTga:** 240 964 000 ÷ 40 = 6 024 100 so'm. Shu pulga yakka odamlar va yoshlar guruhlariga ham xizmat ko'rsatiladi.
 - **Bir oyga:** taxminan 20,1 mln so'm. Birinchi buyurtma oyiga 85 mln so'm bo'lgan (340 ÷ 4), lekin unga markazni ochish ham kirgan. Shuning uchun bu farq tejamkorlik isboti emas.
+- **Nimaga qancha ketadi (hisob, TAXMINIY).** Markazni ochiq ushlash, ya'ni koordinator va aloqa-kommunal (A1, B1) — 120 mln so'm, 49,8 foiz. NNTlarga bevosita xizmat, ya'ni qabul, klinika va uchrashuv — 66,6 mln, 27,6 foiz. Hisob, mustaqil tekshiruv va ma'muriy qism — 54,4 mln, 22,6 foiz (buxgalter haqi qabul va hisob kunlariga 4 : 7 nisbatda bo'lingan). Reja bo'yicha yiliga taxminan 1 386 kelish bo'ladi, markazni ochiq ushlash bir kelishga 86,6 ming so'm. Bu — yuqori chegara: koordinator klinika, uchrashuv, so'rov va hisobotni ham olib boradi, bandlik oshsa, son kamayadi.
 - **Koordinator haqi:** soliqlar bilan 7 mln, ijtimoiy soliqsiz 6,25 mln so'm. 2026-yil yanvar–iyunda o'rtacha oylik ish haqi 7,1 mln so'm bo'lgan ([Markaziy bank][mb]); u qaysi korxonalar bo'yicha hisoblangani hujjatda yo'q.
 - **Chegara:** 1 000 bazaviy hisoblash miqdori, hozir 440 mln so'm ([PF-115][bhm]). Taklif uning 54,8 foizi.
 
@@ -300,7 +305,7 @@ Hokimlik xohlasa, 4-to'lovdan 24 096 400 so'm (jamining 10 foizi) yakuniy hisobo
 
 **Qaytarish manbasi.** Natija past baholansa, 120 482 000 so'm qaytariladi: [EGASI TO'LDIRADI: qaysi mablag'dan]. Manba boshqaruv organi qarori bilan tasdiqlanmaguncha shartnoma imzolanmaydi (taklif).
 
-**Bu holat qanchalik ehtimol.** Nizomning 3-ilovasidagi 30 ballik o'lchov besh mezondan iborat, har biri eng ko'pi 6 ball: maqsadlar bajarilishi, pulning maqsadli sarfi, tadbirlarni har chorakda ommaga yoritish, muddatga rioya, loyihaning davom etishi. Reja bo'yicha 29 ball chiqadi, markaz 12 oydan keyin davom etmasa — 23 (TAXMINIY). Hisobi — 4-ilovada.
+**Bu holat qanchalik ehtimol.** Nizomning 3-ilovasidagi 30 ballik o'lchov besh mezondan iborat, har biri eng ko'pi 6 ball: maqsadlar bajarilishi, pulning maqsadli sarfi, tadbirlarni har chorakda ommaga yoritish, muddatga rioya, loyihaning davom etishi. Markazning 12 oydan keyin davom etishi hali tasdiqlanmagan, shuning uchun asosiy hisob — 23 ball (o'rta samara), davom etsa — 29. Qabul kunlari tadbir deb sanalmasa, 20 va 26 (TAXMINIY). Hisobi — 4-ilovada.
 
 Yakuniy baho aniq sonlarga tayanishi uchun 2-ilovadagi ko'rsatkichlar jadvalini shartnomaga ilova qilish taklif etiladi.
 
@@ -394,7 +399,7 @@ To'liq ro'yxat — 5-ilovada.
 
 ## Manbalar
 
-Hamma sahifa 2026-yil 22-dekabrda ochilgan.
+Sahifalar 2026-yil 22-dekabrda ochilgan. 16-manbaning faqat qidiruvda chiqqan qisqa bayoni o'qilgan, to'liq hisoboti hali o'qilmagan.
 
 1. Jamoat fondi. 15/23-IB ijtimoiy buyurtma tanlovi, 2026: https://ngo.gov.uz/contests/social-orders/118
 2. Jamoat fondi. Ijtimoiy buyurtmalar ro'yxati, 2026: https://ngo.gov.uz/contests/social-orders
@@ -411,7 +416,7 @@ Hamma sahifa 2026-yil 22-dekabrda ochilgan.
 13. Prezidentning Oliy Majlis va xalqqa Murojaatnomasi, hukumat portalida 2026-yil 10-yanvarda e'lon qilingan: https://digital.gov.uz/en/miit/news/view/118635
 14. Markaziy bank. «Mehnat bozori sharhi, 2026-yil II chorak»: https://cbu.uz/upload/iblock/eea/byt31227jtfblyu22kxqeqj4ogmzvy15/Mehnat-bozori-2026_2-_-lotin-_2_.pdf
 15. Madaleno M., Nathan M., Overman H., Waights S. «Incubators, accelerators and urban economic development», Urban Studies, 2021, DOI 10.1177/00420980211004209. Ochiq nusxasi: https://discovery-pp.ucl.ac.uk/10130291/1/Nathan_00420980211004209.pdf
-16. AQSh Bolalar va oilalar ishlari idorasi (ACF). «Improving Capacity Among Non-Profits», Compassion Capital Fund Demonstration dasturining ta'sir bahosi, 2010; baholovchilar — Abt Associates va Branch Associates: https://acf.gov/opre/report/improving-capacity-among-non-profits-impact-study-compassion-capital-fund-demonstration
+16. AQSh Sog'liqni saqlash va aholiga xizmat ko'rsatish vazirligi. «Research Brief—Building Non-Profit Capacity: Findings from the Compassion Capital Fund Evaluation», 2010-yil 15-iyun: https://acf.gov/opre/report/research-brief-building-non-profit-capacity-findings-compassion-capital-fund-evaluation
 
 [t118]: https://ngo.gov.uz/contests/social-orders/118
 [buyurtmalar]: https://ngo.gov.uz/contests/social-orders
@@ -426,6 +431,6 @@ Hamma sahifa 2026-yil 22-dekabrda ochilgan.
 [tadbir]: https://lex.uz/mact/-3775212
 [bhm]: https://lex.uz/docs/-8283656
 [sharh]: https://discovery-pp.ucl.ac.uk/10130291/1/Nathan_00420980211004209.pdf
-[ccf]: https://acf.gov/opre/report/improving-capacity-among-non-profits-impact-study-compassion-capital-fund-demonstration
+[ccf]: https://acf.gov/opre/report/research-brief-building-non-profit-capacity-findings-compassion-capital-fund-evaluation
 [murojaat]: https://digital.gov.uz/en/miit/news/view/118635
 [mb]: https://cbu.uz/upload/iblock/eea/byt31227jtfblyu22kxqeqj4ogmzvy15/Mehnat-bozori-2026_2-_-lotin-_2_.pdf

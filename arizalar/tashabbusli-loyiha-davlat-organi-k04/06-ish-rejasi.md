@@ -7,7 +7,7 @@ Taklifga 3-ilova. 1-oy — shartnoma kuchga kirgandan keyingi birinchi oy; misol
 | Qadam | Muddat | Kim |
 |---|---|---|
 | Birinchi buyurtma hisoboti topshiriladi va qabul qilinadi | taklifdan oldin | viloyat bo'linmasi, hokimlik |
-| Hokimlikda byudjetdan tashqari mablag' borligi aniqlanadi | taklifdan oldin | assotsiatsiya raisi |
+| Hokimlikda byudjetdan tashqari mablag' borligi aniqlanadi | og'zaki — taklifdan oldin, yozma — shartnomagacha | assotsiatsiya raisi |
 | Viloyatda ro'yxatdan o'tgan NNTlar soni adliya organidan so'raladi | taklifdan oldin | assotsiatsiya |
 | Boshqaruv organi taklifni ma'qullaydi | taklifdan oldin | boshqaruv organi |
 | Taklif va ilovalar topshiriladi | muddat ko'rsatilmagan | assotsiatsiya raisi |

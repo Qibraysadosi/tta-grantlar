@@ -78,7 +78,7 @@ Taklif matnida 05, 04, 06, 07, 08 va 09-fayllar 1–6-ilova deb atalgan.
 
 30⁴-band: organ ustuvorligiga moslik; muammo dolzarbligi; yechimning ilmiy asosi, samarasi va o'ziga xosligi; xarajat asosi; tashkilot qobiliyati. Har biri 1–5 ball, jami eng ko'pi 25. Mezonlarga alohida og'irlik ko'rsatilmagan. Bizning 75 ballik ichki chegara bu yerda yetarli emas: 25 dan kamida 21 kerak.
 
-**3-mezon bo'yicha qolgan ish.** NNTlarga maslahat haqidagi eng yaqin tadqiqot — AQSh dasturining 2010-yilgi bahosi ([sahifasi](https://acf.gov/opre/report/improving-capacity-among-non-profits-impact-study-compassion-capital-fund-demonstration) ochilgan, unda natija yo'q). To'liq hisoboti qidiruvda chiqdi, lekin o'qilmagan: [PDF](https://www.acf.hhs.gov/sites/default/files/documents/opre/ccf_impact_rprt_final.pdf) [TEKSHIRILSIN]. O'qilgach, 03-fayl, 3.2-band yangilanadi.
+**3-mezon bo'yicha qolgan ish.** NNTlarga maslahat haqidagi eng yaqin tadqiqot — AQSh Compassion Capital Fund dasturining 2010-yilgi bahosi. Natijasi [qisqa hisobotning](https://acf.gov/opre/report/research-brief-building-non-profit-capacity-findings-compassion-capital-fund-evaluation) qidiruvda ko'rilgan bayonidan olindi (2026-12-22), sahifaning o'zi ochilib solishtirilsin. To'liq hisoboti o'qilmagan: [PDF](https://www.acf.hhs.gov/sites/default/files/documents/opre/ccf_impact_rprt_final.pdf) [TEKSHIRILSIN]. O'qilgach, 03-faylning 3.2-bandiga NNTlar soni va besh yo'nalish nomi qo'shiladi.
 
 ## Byudjet qoidalari
 
@@ -96,7 +96,8 @@ Shakl va 30 ballik yakuniy o'lchov (3-ilova, 07-faylda) ko'rildi. Hokimlikdan so
 1. imzo va muhr tartibi, qog'ozda yoki elektron topshiriladimi;
 2. rad etish asoslari ro'yxati;
 3. oldindan to'lovga chegara bormi;
-4. loyihaning davom etgani (3-ilova, 5-mezon) qaysi hujjat bilan tasdiqlanadi.
+4. loyihaning davom etgani (3-ilova, 5-mezon) qaysi hujjat bilan tasdiqlanadi;
+5. qabul kuni o'sha o'lchovdagi «tadbir» deb sanaladimi.
 
 ## Yuristga savollar
 

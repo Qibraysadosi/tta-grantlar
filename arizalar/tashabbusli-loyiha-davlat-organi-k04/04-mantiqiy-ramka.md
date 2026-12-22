@@ -20,7 +20,7 @@
 | Ish 4 | Ariza klinikasi, 2 kundan | — | — | — | e'lon, ro'yxat | — |
 | 4-natija | Davlat organlari NNT savollariga javob beradi | 30 kunda yozma javob olgan savollar | 0, yangi xizmat | 50 foiz | bayonnoma, javob xatlari | hokimlik vakillarni chaqiradi |
 | Mahsulot 4.1 | Davlat organlari bilan uchrashuv | o'tgan uchrashuv; qatnashchi o'rinlari | 0 | 4; 100 | imzo varag'i, bayonnoma | — |
-| Mahsulot 4.2 | Loyiha ishlari ommaga yoritiladi | chorakda yoritilgan tadbirlar | — | har chorakda kamida 15 | sayt, ijtimoiy tarmoq va ommaviy axborot vositalaridagi havolalar ro'yxati | — |
+| Mahsulot 4.2 | Loyiha ishlari ommaga yoritiladi | chorakda yoritilgan tadbirlar | — | har chorakda kamida 15 | sayt, ijtimoiy tarmoq va ommaviy axborot vositalaridagi havolalar ro'yxati | qabul kuni tadbir deb sanalishi shartnomada kelishilgan |
 | Ishlar 6, 7 | Uchrashuv; monitoring, hisobot, ommaga yoritish | — | — | — | chorak hisobotlari | — |
 
 ## Izohlar

@@ -1,6 +1,6 @@
 # Ilovalar ro'yxati: Microsoft for Nonprofits
 
-Dastur sahifalarida hujjatlar ro'yxati topilmadi. 1–6-qatorlar tekshiruvda so'ralishi mumkin. 7–12-qatorlar ichki: ular Microsoft'ga yuborilmaydi, litsenziyani to'g'ri qabul qilish va o'zimizni himoya qilish uchun kerak. 13-qator — savol xati. Umumiy ro'yxat: [hujjatlar-royxati.md](../../tashkilot/hujjatlar-royxati.md).
+Dastur sahifalarida hujjatlar ro'yxati topilmadi. 1–6-qatorlar tekshiruvda so'ralishi mumkin. 7–12-qatorlar ichki: ular Microsoft'ga yuborilmaydi, litsenziyani to'g'ri qabul qilish va o'zimizni himoya qilish uchun kerak. 13-qator — savol xati, 14-qator — adliya organiga xabarnoma (faqat yurist kerak desa). Umumiy ro'yxat: [hujjatlar-royxati.md](../../tashkilot/hujjatlar-royxati.md).
 
 | № | Hujjat | Talab (majburiy / ixtiyoriy) | Til va shakl | Holat | Qayerdan olinadi |
 |---|---|---|---|---|---|
@@ -17,6 +17,7 @@ Dastur sahifalarida hujjatlar ro'yxati topilmadi. 1–6-qatorlar tekshiruvda so'
 | 11 | Shaxsiy ma'lumotlar siyosati: yangi xizmat uchun to'rt savol va ruxsatlar ro'yxati | ichki, pochta ko'chirilishidan oldin | o'zbekcha | loyihasi bor, tasdiqlanmagan | [06-siyosat loyihasi](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), 3- va 4-ilova |
 | 12 | Azure uchun ehtiyoj izohi: nima ishlaydi, oyiga qancha turadi, kim kuzatadi, karta chegarasi | ichki, faqat Azure so'ralsa | bir bet | yo'q, hozir kerak emas | tartibi — [05-fayl](05-byudjet.md), izohlar |
 | 13 | Microsoft yordam xizmatiga savol xati | ixtiyoriy | inglizcha | loyiha bor, yuborilmagan | [10-fayl](10-kuzatuv-xati.md) |
+| 14 | Adliya organiga xabarnoma yoki kelishish uchun murojaatnoma | faqat yurist kerak desa: xabarnoma — litsenziya yoqilishidan kamida 3 ish kuni oldin, murojaatnoma — kamida 20 kun oldin | o'zbekcha | noma'lum | rais; tartibi — [yo'riqnoma](../../huquqiy/xorijiy-mablag-tartibi.md) |
 
 To'ldirilgan hujjatlarni bu repoga yuklamang: u ochiq.
 

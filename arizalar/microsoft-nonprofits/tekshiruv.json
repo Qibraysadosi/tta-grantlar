@@ -1,13 +1,13 @@
 {
-  "ball": 63,
+  "ball": 69,
   "hukm": "otmadi",
   "mezonlar": {
-    "moslik": 14,
+    "moslik": 15,
     "muammo": 5,
-    "yondashuv": 15,
+    "yondashuv": 17,
     "salohiyat": 5,
-    "tasir": 9,
-    "byudjet": 7,
+    "tasir": 11,
+    "byudjet": 8,
     "monitoring": 4,
     "shakl": 4
   },
@@ -18,104 +18,69 @@
     "shakl": true
   },
   "kuchli_tomonlar": [
-    "So'rov dastur shartiga aniq mos: faqat Microsoft 365 Business Basic, faqat maoshli xodimlar va maoshsiz rahbarlarga, zaxira litsenziyasiz; Azure krediti ehtiyoj yozma isbotlanmaguncha so'ralmaydi (02, 19-qator; 05, 32-qator).",
-    "Ikki hal qiluvchi noaniqlik — O'zbekiston qamrovi va «assotsiatsiya» shakli — yashirilmagan: 00, 01 va 08 da ochiq turadi, 10-faylda ro'yxatdan o'tishdan oldin so'raladi. Jonli shakl ko'rilmagani ham aytilgan.",
-    "Hamkor markazlar chegarasi hamma joyda bir xil: 00 (19, 41), 01 (17), 02 (13), 03 (66, 70), 08 (11), 10 (27) — markaz xodimi va tinglovchisi litsenziya olmaydi. Rais bilan bog'liqlik Microsoft'ga ketadigan matnlarning o'zida yozilgan.",
-    "Belgi sonlari to'g'ri: 14 javobning hammasi skript bilan sanaldi, yozilgan son bilan bir xil; eng uzunlari 284 (300 dan) va 951 (1 000 dan). Uzunligi aytilgan belgilar to'ldirilgach ham chegaradan oshmaydi.",
-    "Byudjet: 9 satr, arifmetika va jami (5 060 000 so'm, ≈ 419 dollar) to'g'ri, md va csv sonlari bir xil, hamma satrda TAXMINIY. 660 dollar o'rinbosar narx bilan hisoblangani 05 da ochiq; 25 foydalanuvchi va Azure bilan 44 mln so'm chegarasidan o'tishi to'g'ri hisoblangan.",
-    "Faktlar intizomi: davlat buyurtmasi rasmiy yozuv havolasi bilan va bo'linma nomidan yozilgan, kurslar markazlarning ishi deb aytilgan, kamsitmaslik siyosati «loyiha, kuchda emas» deyilgan.",
-    "Reja orqaga qaytariladigan: eski domen sozlamasi yozib olinadi, avval ikki pochta sinaladi, eski pochta 30 kun ochiq turadi, litsenziya faqat treningda beriladi."
+    "1-urinishdagi 12 kamchilikning hammasi bo'yicha matn o'zgartirildi: 9 tasi yopildi, 3 tasi qisman (xat manzili, Business Basic narxi, pochtani eksport qilish sinovi).",
+    "So'rov dastur shartiga aniq mos: faqat Microsoft 365 Business Basic, faqat maoshli xodimlar va maoshsiz rahbarlarga, zaxira litsenziyasiz; Azure krediti ehtiyoj yozma isbotlanmaguncha so'ralmaydi. Javoblarda taxminiy 10 soni yo'q, son egasi uchun ochiq qoldirilgan.",
+    "Hal qiluvchi noaniqliklar (mamlakat, «assotsiatsiya» shakli, a'zolar tarkibi) ochiq aytilgan va to'xtash sharti bor: O'zbekiston ro'yxatda bo'lmasa yoki ustav a'zolar manfaatini ko'zlasa, ariza berilmaydi (06, 17-qator; 08, 1- va 2-xavf).",
+    "«Kasbiy yoki savdo uyushmasi emas» javobi endi ochiq manbali davlat buyurtmasiga tayanadi, a'zolar va rais bilan bog'liq markazlar alohida so'raladi (03, 52–60-qatorlar).",
+    "Hamkor markazlar chegarasi hamma joyda bir xil; ikki joyda ishlaydigan odam sharti 03, 07, 08 va 10 da bor.",
+    "Belgi sonlari to'g'ri: 14 javobning hammasi yozilgan son bilan bir xil; eng uzunlari 295 (300 dan) va 974 (1 000 dan); uzunligi aytilgan belgilar to'ldirilgach ham chegaradan oshmaydi.",
+    "Byudjet: 9 satr, jami (5 060 000 so'm, ≈ 419 dollar), 3–15 kishilik jadval va narx chegarasi (≈ 30 va 13,7 dollar) qayta hisoblandi, hammasi to'g'ri; md va csv sonlari bir xil, TAXMINIY belgisi bor.",
+    "Bepul litsenziya tugasa nima qilinishi, 12-oydagi ikkinchi ko'rik va davom ettirish narxi yozilgan (08, 10-xavf; 06, 9-qadam; 02, 23-qator)."
   ],
   "zaif_tomonlar": [
     {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "3-savol: 52-, 56- va 60-qatorlar",
-      "muammo": "Arizani yiqitadigan asosiy shart shu, lekin keltirilgan dalillar savolni hal qilmaydi. 1) NNT sifatida ro'yxatdan o'tgani farqlamaydi: kasbiy uyushma ham NNT bo'lishi mumkin. 2) «Soha — ta'lim va innovatsiya» ustavdan emas, nomdan olingan. 3) Yagona ochiq manbali dalil — viloyat hokimligi buyurtmasi — qisqa javobda yo'q. Hal qiluvchi savollar (a'zolar kim, orasida kompaniya yoki rais bilan bog'liq markaz bormi, a'zolik nima beradi) bitta 90 belgilik izohga siqilgan. A'zolar o'quv markazlari bo'lib chiqsa, tekshiruvchi buni xususiy ta'lim markazlari uyushmasi deb o'qishi mumkin.",
-      "tavsiya": "56-qator o'rniga (287 belgi): «We believe not. The work we can show is public: in 2026 the Tashkent region administration commissioned our regional branch to open a coworking centre for NGOs and young people. \"Association\" is our legal form. Our members: [EGASI TO'LDIRADI: who they are, how many; up to 70 characters]»\n60-qator o'rniga (809 belgi): «We believe not. Our charter states: [EGASI TO'LDIRADI: purpose clause in English, up to 180 characters]. Our members are [EGASI TO'LDIRADI: people or organisations, how many, how many of them are companies or training centres; up to 100 characters]; membership gives them [EGASI TO'LDIRADI: what exactly, by the charter; up to 80 characters]. The work we can document is public: in 2026 the Tashkent region administration commissioned our regional branch to open a coworking centre for NGOs, young people and civil society institutions (ngo.gov.uz/contests/social-orders/118). \"Association\" is our legal form as an NGO. One link we state openly: our chair runs or is linked to vocational training centres. They [EGASI TO'LDIRADI: are or are not] members of the association, and they will not use the licences.»\n52-qator oxiriga: «If any member is a company or a training centre linked to the chair, say so in the answer: a verifier may see an association of education providers.»\nYuristga bitta qo'shimcha savol: qonunchilikda «assotsiatsiya» shakli yuridik shaxslar birlashmasini bildiradimi [TEKSHIRILSIN]; shunday bo'lsa, a'zolar ro'yxati oldindan tayyor tursin."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "6-savol: 88- va 92-qatorlar; 06-ish-rejasi.md, 13-qator; 07-monitoring.md, 13-qator",
-      "muammo": "Va'da qilingan tartib oyiga bir martalik tekshiruv bilan bajarilmaydi. Misol: oxirgi kirish 20-yanvar; 1-fevralda 12 kun bo'ladi — eslatma yo'q; 1-martda 40 kun — litsenziya eslatmasiz olinadi. 85 foiz — dasturning yagona o'lchanadigan sharti, shuning uchun aynan shu javob bajariladigan bo'lishi kerak. Ikkinchi kamchilik: ikkala javobda 10 va 9 sonlari egasi belgisisiz turibdi. 6-qatordagi qoidani o'qigan egasi belgisiz javobni tayyor deb oladi, foydalanuvchilar soni esa noma'lum.",
-      "tavsiya": "88-qator o'rniga (297 belgi): «We will ask only for accounts that people will use every week and keep no spare ones: of [EGASI TO'LDIRADI: number] licences at least 85% must be active. Sign-ins will be checked monthly. Anyone idle for 14 days will get a reminder; if still idle ten working days later, the licence is taken back.»\n92-qator o'rniga (974 belgi): «We plan for [EGASI TO'LDIRADI: number] licences; 85% means that at least [EGASI TO'LDIRADI: number] must be in active use. We plan five steps. 1. Ask only for people who will work in the system every week; keep no spare licences. 2. Give a licence on the day a person comes to a short training and sets up the account, not earlier. 3. Make the official mailbox and the shared folder the normal way to work. 4. Check sign-ins on the first working day of each month: anyone idle for 14 days or more will get a reminder that day; if the account is still idle ten working days later, the licence will be taken back, unless there is a good reason such as illness. 5. When a person leaves, block the account the same day and take the licence back within five working days. If fewer than 85% are active two months in a row, we will cut the number of licences. We did not find on your public pages how active use is measured, so we would like to ask about the method and the period.»\n06, 13-qatorning «Activity» ustuniga: «**Activity check.** Anyone with no sign-in for 14 days or more gets a reminder the same day. If the account is still idle ten working days later, save the files and take the licence back, unless there is a good reason such as illness»\n07, 13-qatorning birinchi gapi o'rniga: «**Acting on the figures.** No sign-in for 14 days or more at the monthly check will mean a reminder the same day; if the account is still idle ten working days later, the licence will be taken back, unless there is a good reason.»"
-    },
-    {
       "fayl": "06-ish-rejasi.md",
-      "joy": "1-qadam (7-qator) va 16-qator; 10-kuzatuv-xati.md, 3- va 17-qatorlar; 00-xulosa-uz.md, 32-qator",
-      "muammo": "Butun reja savol xatidan boshlanadi, lekin xat qayerga yuborilishi hech bir faylda yo'q; 10-faylning o'zi yordam xizmati akkauntsiz javob berishi noma'lum deydi. Tayyorgarlik bosqichining muddati yozilmagan. 16-qatorda faqat «O'zbekiston qamrovda emas» holati bor, «Microsoft javob bermadi» holati yo'q: reja birinchi qadamda to'xtab qolishi mumkin. Yetti savoldan qaysi biri hal qiluvchi ekani ham aytilmagan.",
-      "tavsiya": "06, 7-qatorning «When» ustuniga: «Before registering, about 4 weeks (TAXMINIY)»\n06, 16-qator boshiga: «**If Microsoft does not answer.** Ten working days after the letter, write once more. Five working days later open the registration form and look only at the list of countries; do not tick or send anything. If Uzbekistan is on the list and the lawyer sees no obstacle, register. If it is not, the plan stops after step 1. These days are estimates (TAXMINIY).»\n10, 3-qatorga: «Where to send it: [TEKSHIRILSIN: support form or chat on the programme's own pages].»\n10, 17-qator oxiriga: «If you can answer only some of them now, questions 1 and 3 matter most.»\n00, 32-qator o'rniga: «1. 10-fayldagi savollarni yuboring (qayerga — [TEKSHIRILSIN: dastur sahifasidagi yordam shakli]). 15 ish kunida javob bo'lmasa, portaldagi shaklda faqat mamlakatlar ro'yxatini oching: O'zbekiston bo'lsa — davom eting, bo'lmasa — to'xtang.»"
-    },
-    {
-      "fayl": "05-byudjet.md",
-      "joy": "B jadvalidan keyin (28-qator); 03-toliq-ariza.md, 7- va 66-qatorlar",
-      "muammo": "10 ta litsenziya sonining asosi yozilmagan, xodimlar soni esa faktlar.yaml da noma'lum. Son boshqacha chiqsa, egasi jadval, ikki javob va yetti faylni qo'lda tuzatadi (03, 7-qator). Rejada to'rt vazifa bor: rais, hisob mas'uli, o'rinbosar va markazlarga aloqasi yo'q tekshiruvchi; qaysilarini bitta odam bajarishi mumkinligi aytilmagan. 3–5 kishilik tashkilot uchun variant yo'q, u yerda esa bitta harakatsiz hisob ham 85 foiz shartini buzadi.",
-      "tavsiya": "05, 28-qatorga: «**If the number is not 10 (TAXMINIY).** For n users: A1 = n × USD 66 and B3 = (6 + n) × UZS 100,000; the other lines stay the same.\n\n| Users | At least active (85%) | A1, USD | A1, UZS | B3, UZS | Total B, UZS |\n|---|---|---|---|---|---|\n| 3 | 3 | 198 | 2,390,058 | 900,000 | 4,360,000 |\n| 5 | 5 | 330 | 3,983,430 | 1,100,000 | 4,560,000 |\n| 7 | 6 | 462 | 5,576,802 | 1,300,000 | 4,760,000 |\n| 10 | 9 | 660 | 7,966,860 | 1,600,000 | 5,060,000 |\n| 15 | 13 | 990 | 11,950,290 | 2,100,000 | 5,560,000 |\n\nWith 3–5 people the chair is the administrator, a second person is the deputy, and the quarterly check is done by someone who is neither and has no link to the centres. No account may stand idle.»\n03, 66-qatorda «about 10 people [EGASI TO'LDIRADI: real number]» o'rniga: «[EGASI TO'LDIRADI: number] people»\n03, 7-qator oxiriga: «For other numbers use the small table in `05`.»"
+      "joy": "3-qadam (9-qator) va 5-qadam (11-qator); 04-mantiqiy-ramka.md, 10-qator; 05-byudjet.md, 49-qator",
+      "muammo": "Tartib teskari: hamma pochta 30-kungacha ko'chiriladi, pochtani eksport qilib bo'lishi esa 45-kungacha sinaladi. Bepul tarifda eksport yo'li chiqmasa, xatlar allaqachon yangi xizmatda bo'ladi: 08 dagi 10-xavf chorasi (boshqa xizmatga o'tish) va 04 dagi 1.2-natija bajarilmaydi. Bu tartib 1-urinishdagi baholovchi tavsiyasidan kelib chiqqan.",
+      "tavsiya": "06, 9-qatorda «Test two mailboxes, then move the rest.» o'rniga: «Test two mailboxes: sending, receiving and exporting a letter without installed Outlook [TEKSHIRILSIN: which export tool the free plan has]. Move the rest only if all three work.»\n06, 11-qatorda «Before day 45 test how an official mailbox can be exported without installed Outlook [TEKSHIRILSIN: which export tool the free plan has]; if it takes longer than the folder copy, export mailboxes once a month.» o'rniga: «Export the official mailboxes by the method tested in step 3; if it takes longer than the folder copy, do it once a month.»\n04, 10-qatorda «(tested before day 45)» o'rniga: «(tested in step 3, before the other mailboxes are moved)»\n05, 49-qatorda «step 5» o'rniga: «step 3»"
     },
     {
       "fayl": "00-xulosa-uz.md",
-      "joy": "12-qator va 29-qatordan keyin",
-      "muammo": "«Sizdan 8 narsa kerak» deyilgan, lekin boshqa fayllarda bu ro'yxatga kirmagan belgilar bor: kovorkingning hozirgi holati va sonlari (03, 48-qator) — eng ko'p ball beradigan dalil; ishni kim qiladi va kim to'laydi (05, 31-qator); kim ro'yxatdan o'tkazadi (03, 23-qator); oxirgi 20 xat (04, 7-qator); markazlarga aloqasi yo'q a'zo (03, 70-qator). Egasi 8 tasini to'ldirib, ish tugadi deb o'ylaydi, matnda esa bo'sh joylar qoladi.",
-      "tavsiya": "12-qator o'rniga: «| Tayyorlik | matn tayyor; sizdan 13 narsa kerak |»\n29-qatordan keyin:\n«9. «Hamkorlik maydoni» hozir ochiqmi, nechta tashkilot va odam foydalangan, nechta seminar o'tgan, qaysi sanagacha (03, 2-savol).\n10. Sozlash ishini kim qiladi va 5,06 mln so'mni kim to'laydi (05, izohlar).\n11. Portalda kim ro'yxatdan o'tkazadi, lavozimi (03, jadval).\n12. Oxirgi 20 ta rasmiy xatdan nechtasi uztira.uz manzilidan yuborilgan (04; 06, 1-qator).\n13. Boshqaruv organida o'quv markazlariga aloqasi yo'q a'zo bormi (03, 4-savol; 07).»"
+      "joy": "3- va 32–34-qatorlar",
+      "muammo": "Tuzatishda paydo bo'lgan ziddiyat: 3-qatorda birinchi qadam — savol xati, 32-qatorda esa birinchi qadam — yurist; 06 da xat birinchi turadi. Oxirgi qadam ham tushib qolgan: maqom tasdiqlangach litsenziyani yoqish va 90 kunlik rejani boshlash endi yozilmagan. Egasi eng avval shu faylni o'qiydi.",
+      "tavsiya": "32–34-qatorlar o'rniga: «1. Savol xatini yuboring (10) [TEKSHIRILSIN: qayerga]; shu kunlarda yuristga uchta savol bering (08, 2-, 4-, 6-qator).\n2. 15 ish kunida javob kelmasa, shakldan mamlakatlar ro'yxatini ko'ring; O'zbekiston bo'lmasa, to'xtang (06).\n3. Belgilarni to'ldirib, portalda ro'yxatdan o'ting (tashqi dasturchi emas).\n4. Maqom tasdiqlangach, litsenziyani yoqing va 90 kunlik rejani boshlang (06).»"
     },
     {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "2-savol, 48-qator",
-      "muammo": "Ochiq manbadagi eng kuchli dalil to'liq ishlatilmagan: rasmiy yozuvga ko'ra buyurtma bir vaqtda 20 kishilik jihozlangan joy va 40 dan ortiq fuqarolik jamiyati instituti uchun o'quv seminarlarini talab qiladi (faktlar.yaml, 39-qator). Shu gapsiz tekshiruvchi «soha — ta'lim» (1- va 3-savol) bilan kovorking loyihasi orasida bog'lanish ko'rmaydi. «Our main project» esa faktlar.yaml da yo'q baho: hujjat bilan ko'rsatiladigan loyiha bitta.",
-      "tavsiya": "48-qator o'rniga (959 belgi): «The project we can document is Hamkorlik maydoni (Cooperation Space), a coworking centre in Nurafshon, Tashkent region, for NGOs, young people and civil society institutions. Our Tashkent region branch set it up under a state social order of UZS 340 million for four months: public work that the state commissions from an NGO. One of eight applications was supported (public record: ngo.gov.uz/contests/social-orders/118). The order calls for equipped places for 20 people at a time and training seminars for more than 40 civil society institutions. The centre opened on 29 September 2026. Today it is [EGASI TO'LDIRADI: open or closed; organisations and people served, seminars held, up to which date]. Vocational courses for unemployed people and IT and English courses for young people with disabilities are taught by partner training centres run by or linked to our chair. That is the centres' work, not ours, and the centres are not part of this request.»\nDiqqat: 20 kishi va 40 institut — buyurtma talabi, natija emas. Son egasidan kelmaguncha «trained» yoki «served» deb yozilmasin."
+      "fayl": "10-kuzatuv-xati.md",
+      "joy": "3-qator; 06-ish-rejasi.md, 17-qator; 05-byudjet.md, 14-qator",
+      "muammo": "Ikki tashqi ma'lumot hali yo'q: savol xati qayerga yuborilishi va Business Basic'ning o'z narxi. Birinchisi rejaning birinchi qadamini to'xtatadi: 06 javob kelmagan holatni aytadi, manzil topilmagan holatni aytmaydi. Narx xulosani o'zgartirmaydi (05 dagi chegara hisobi), lekin [TEKSHIRILSIN] ochiq turibdi.",
+      "tavsiya": "06, 17-qator boshiga: «**If no address for questions is found.** After five working days of looking, skip the letter and go straight to the list of countries, as described below.»\nKeyingi internetli ishda ikkita rasmiy sahifa ochilsin: dasturning yordam sahifasi (10, 3-qator) va Business Basic narxi (05, 14-qator); topilgani belgi o'rniga havola va sana bilan yozilsin."
     },
     {
-      "fayl": "02-konsept-nota.md",
-      "joy": "11-qator (Need); 04-mantiqiy-ramka.md, 7-qator",
-      "muammo": "Ehtiyoj isbotlanmagan: matnning o'zi muammo bor-yo'qligi tekshirilmaganini va hujjatlar tartibda bo'lsa, ariza uchun asos zaif ekanini aytadi. Bu halol, lekin baholovchi uchun dalil yo'q. Oxirgi 20 xatni sanash — internetsiz va xarajatsiz ish, uni hozir qilsa bo'ladi.",
-      "tavsiya": "Sanash tugagach, 11-qator o'rniga (ungacha hozirgi matn qoladi: «We counted» — faqat ish bajarilgandan keyin yoziladi): «**Need.** We counted the last 20 official letters of the association: [EGASI TO'LDIRADI: number] were sent from uztira.uz, [EGASI TO'LDIRADI: number] from private mailboxes, [EGASI TO'LDIRADI: number] through a messenger or on paper. Shared documents are kept in [EGASI TO'LDIRADI: place; who can open them]. When a person leaves, the association loses access to [EGASI TO'LDIRADI: what exactly, or nothing].»\nHammasi uztira.uz dan ketgan va hujjatlar bitta joyda bo'lsa, ariza berilmaydi."
+      "fayl": "06-ish-rejasi.md",
+      "joy": "1-qadam (7-qator), «Lawyer»",
+      "muammo": "01 (13-talab) va 08 (6-xavf) litsenziya olishdan kamida 3 ish kuni oldin adliya organiga xabarnoma kerak bo'lishi mumkinligini aytadi, rejada esa bu qadam yo'q: yurist «kerak» desa, kim va qachon yuborishi noma'lum. 1-urinishda belgilanmagan eski bo'shliq.",
+      "tavsiya": "06, 7-qatorda «(risks 2, 4 and 6 in `08`).» dan keyin: «If the lawyer says that a notice to the justice authority is needed, the chair sends it at least 3 working days before the licences are switched on; if prior agreement is needed, the chair applies at least 20 days before (`08`, risk 6).» 20 kun — huquqiy/xorijiy-mablag-tartibi.md dagi 8-band bayoni bo'yicha."
     },
     {
-      "fayl": "08-xavflar.md",
-      "joy": "jadval oxiri (15-qatordan keyin); 06-ish-rejasi.md, 14-qatordan keyin; 02-konsept-nota.md, 17-qatordan keyin",
-      "muammo": "Litsenziya qancha muddatga berilishi noma'lum (01, 70-qator), maqom keyin ham davriy tasdiqlanadi (01, 21-qator). Lekin bepul litsenziya tugasa pochta va hujjatlar nima bo'lishi xavflar orasida yo'q, 04 dagi bosh maqsad ham 90-kunda tugaydi. Barqarorlik savoliga javob yo'q.",
-      "tavsiya": "08, jadval oxiriga: «| 10 | **The free licences end.** Microsoft changes the offer, our status is not confirmed again, or the 85% condition is not met; how long the licences last is not known | medium | high | A notice in the admin centre; nobody knows the date of the next confirmation | The domain stays in the association's name; a weekly copy of the files; the date of the next confirmation is written down on day 1; within 30 days the governing body decides: pay (about USD 66 a user a year at the stand-in price in `05`, TAXMINIY) or move to another mail service on the same domain | Chair |»\n06, jadval oxiriga: «| 9 | Month 12 | **Second review.** Repeat the counts from `04`; check the date of the next confirmation; decide to continue, to cut the number of licences or to leave | Chair, governing body | Minutes |»\n02, 17-qatordan keyin: «**If the free licences end.** The domain and the copies belong to the association, so the mail can move to another service on the same domain (`08`, risk 10).»"
+      "fayl": "07-monitoring.md",
+      "joy": "11-qator; 06-ish-rejasi.md, 7-qator",
+      "muammo": "Oxirgi 20 xatni ro'yxatdan oldin kim sanashi ikki xil: 06 da rais, 07 da o'rinbosar. O'rinbosar esa faqat litsenziya yoqilishidan oldin tayinlanadi (09, 16-qator): asosiy ko'rsatkichning boshlang'ich qiymati egasiz qolishi mumkin. 1-urinishda belgilanmagan.",
+      "tavsiya": "07, 11-qatorning «Responsible» ustuniga: «Chair before registering; deputy on day 90 and in month 12»"
     },
     {
       "fayl": "05-byudjet.md",
-      "joy": "14-qator; 00-xulosa-uz.md, 8-qator; 02-konsept-nota.md, 9-qator",
-      "muammo": "660 dollar — Business Basic narxi emas, boshqa, kattaroq tarifning notijorat narxi bo'yicha hisob. 05 buni ochiq aytadi, 00 va 02 esa faqat TAXMINIY deydi: egasi uni shu litsenziyaning qiymati deb o'qiydi. [TEKSHIRILSIN: price] hali yopilmagan. 44 mln so'm chegarasi bilan solishtirish ham shu o'rinbosar narxga tayanadi, narx qancha bo'lsa xulosa o'zgarishi aytilmagan.",
-      "tavsiya": "05, 14-qator oxiriga: «The conclusion on the UZS 44 million limit does not depend much on the exact price: for 10 users the limit is reached only at about USD 30 a user a month without Azure, and at about USD 13.7 with the Azure credit (TAXMINIY).»\n00, 8-qator o'rniga: «| Summa | pul emas: 10 ta litsenziya, yiliga ≈ 660 dollar — TAXMINIY: o'z narxi hali tekshirilmagan, kattaroq tarifning (Business Premium) notijorat narxi olingan (05) |»\n02, 9-qatorda qiymat haqidagi gap o'rniga: «Value: about USD 660 a year — ESTIMATE (TAXMINIY), counted at the nonprofit price of a larger plan, because the price of Business Basic has not been checked (`05`).»\nKeyin narx sahifasi ochilib, [TEKSHIRILSIN] yopilsin."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "4-savol, 70-qator; 07-monitoring.md, 8-qator; 10-kuzatuv-xati.md, 27-qator",
-      "muammo": "Microsoft'ga «markazlarga aloqasi yo'q a'zo har chorakda tekshiradi» deb va'da beriladi, shunday a'zo bor-yo'qligi esa noma'lum (SAVOLLAR.md, 16-savol) va belgi qo'yilmagan. Ikki joyda ishlaydigan odam (raisning o'zi ham) hisobni markaz ishiga ishlatmasligi faqat shu uzun javobda bor: 10 dagi xatda ham, 07 dagi ko'rsatkichda ham yo'q. «Licences outside the association: 0» ko'rsatkichi bunday foydalanishni ko'rmaydi.",
-      "tavsiya": "70-qatorda «no link to the centres» dan keyin: « [EGASI TO'LDIRADI: is there one]» (javob 984 belgi bo'ladi). Bunday a'zo bo'lmasa: oxirgi gap o'rniga «Every quarter a staff member who does not work for any of the centres will compare the list of users with contracts and minutes.»\n07, 8-qatorning «Definition» ustuniga: «Users who are neither paid staff nor unpaid leaders of UZTIRA; also accounts used for a training centre's work. A person with two roles signs a separate line in the one-page rule»\n10, 27-qator oxiriga: «A person who works both for us and for a centre will use the account only for the association's work.»"
-    },
-    {
-      "fayl": "06-ish-rejasi.md",
-      "joy": "5-qadam (11-qator); 05-byudjet.md, 24-qator va 05-byudjet.csv, 8-qator (B5)",
-      "muammo": "Har hafta rasmiy pochtalarni diskka ko'chirish yozilgan, usuli aytilmagan; to'plamning o'zi Business Basic o'rnatiladigan dasturlarsiz ishlashini aytadi (08, 13-qator). B5 dagi oyiga 2 soat oylik tekshiruv, ketgan odamlar va haftalik nusxaga qanday yetishi ko'rsatilmagan. Usul topilmasa, 04 dagi 1.2-natija bajarilmaydi.",
-      "tavsiya": "06, 11-qatorning «Activity» ustuniga: «**Backup.** Every week copy the shared folder to an encrypted drive kept in a locked place. Before day 45 test how an official mailbox can be exported without installed Outlook [TEKSHIRILSIN: which export tool the free plan has]; if it takes longer than the folder copy, export mailboxes once a month. By day 90 restore one file and one letter as a test»\n05 (md va csv), B5 asosi: «46 weekly copies from day 45 × 15 minutes (11.5 h) + 12 activity checks × 30 minutes (6 h) + 4 quarterly list and restore tests × 1 hour (4 h) + people who leave (2.5 h); N02 ÷ 173 hours, rounded» — jami 24 soat, summa o'zgarmaydi. CSV da matn qo'shtirnoq ichida tursin: unda vergul bor."
-    },
-    {
-      "fayl": "06-ish-rejasi.md",
-      "joy": "1-qadam (7-qator); 00-xulosa-uz.md, 24-qator",
-      "muammo": "uztira.uz shaklda ham, xatda ham beriladi (03, 20-qator; 10, 13-qator), lekin sayt mazmuni ro'yxatdan oldin ko'rilmaydi: rejada faqat domen egasi tekshiriladi. Saytdagi nom, faoliyat yoki aloqa ma'lumoti guvohnomaga mos kelmasa, maqom tekshiruvi cho'zilishi mumkin.",
-      "tavsiya": "06, 7-qatorga: «Open uztira.uz and compare it with the certificate: the association's full name, what it does, a contact address on the same domain. Correct the site before registering [TEKSHIRILSIN: what the verifier looks at].»\n00, 24-qator o'rniga: «3. uztira.uz kimning nomida; saytdagi nom guvohnoma bilan bir xilmi (06, 1-qator).»"
+      "joy": "49-qator («Not priced»)",
+      "muammo": "06 ning 1-qadamiga saytni guvohnomaga moslash ishi qo'shildi. U ham, oldindan turgan 20 xatni sanash va bir betlik qoida ham B satrlarida va «Not priced» ro'yxatida yo'q. Shuning uchun 5,06 mln so'm to'liq xarajat bo'lib ko'rinadi.",
+      "tavsiya": "05, 49-qatorda «and the registrar's fee if the domain has to be moved to the association's name» o'rniga: «the registrar's fee if the domain has to be moved to the association's name, and the chair's time in step 1 of `06`: the count of 20 letters, the one-page rule and any correction of the website»"
     }
   ],
   "egasidan_kerak": [
-    "Ustavdagi maqsad va faoliyat turlari; a'zolar kim, nechta, orasida kompaniya yoki o'quv markazi bormi, a'zolik nima beradi (03: 22, 32, 36, 56, 60-qatorlar) — moslik +2. Ustavda kasb, soha yoki a'zolar manfaati ustun bo'lsa, ariza berilmaydi",
-    "Litsenziyadan foydalanadigan maoshli xodimlar, rais va boshqaruv organi a'zolari soni (02: 9; 03: 25, 66, 70; 10: 15-qatorlar) — salohiyat +2. Xodimlar soni faktlar.yaml da noma'lum, 10 — asossiz reja soni",
     "«Hamkorlik maydoni» hozir ochiqmi, nechta tashkilot va odam foydalangan, nechta seminar o'tgan, qaysi sanagacha (03: 48-qator) — salohiyat +2, tasir +1",
-    "Rasmiy xat va hujjatlar hozir qayerda; oxirgi 20 xatdan nechtasi uztira.uz dan ketgan (02: 11; 03: 80; 04: 7-qatorlar) — muammo +2. Hammasi tartibda bo'lsa, ariza uchun asos zaif",
-    "Hisob mas'uli va o'rinbosari: lavozimi, shunday ish tajribasi (03: 80-qator) — salohiyat +1",
-    "Toshkent viloyati bo'linmasi alohida yuridik shaxsmi (03: 40, 70; 10: 25-qatorlar; SAVOLLAR.md, 2-savol) — moslik +1",
-    "uztira.uz kimning nomida va sozlamalariga kim kira oladi (03: 20; 06: 7-qatorlar) — yondashuv +1",
-    "Sozlash ishini kim qiladi, 5,06 mln so'mni (TAXMINIY) kim to'laydi (05: 31-qator) — byudjet +1",
-    "Boshqaruv organida o'quv markazlariga aloqasi yo'q a'zo bormi (03: 70; 07: 8; 08: 11-qatorlar) — ball qo'shmaydi, lekin usiz Microsoft'ga berilgan va'da bajarilmaydi",
-    "Yuristning yozma javobi: litsenziya xorijiy mablag' tartibiga tushadimi, xat va hujjatni chet eldagi serverda saqlash mumkinmi (08: 10, 12-qatorlar; 09: 7-hujjat) — ball qo'shmaydi, ro'yxatdan o'tishdan oldin shart",
+    "Ustavdagi maqsad va faoliyat turlari; a'zolar kim, nechta, orasida kompaniya yoki o'quv markazi bormi, a'zolik nima beradi (03: 22, 32, 36, 56, 60-qatorlar) — moslik +2. Ustavda kasb, soha yoki a'zolar manfaati ustun bo'lsa, ariza berilmaydi",
+    "Litsenziyadan foydalanadigan maoshli xodimlar, rais va boshqaruv organi a'zolari soni (02: 9; 03: 25, 68, 72, 90, 94; 10: 15-qatorlar) — salohiyat +2",
+    "Oxirgi 20 rasmiy xatdan nechtasi uztira.uz dan ketgan; pochta va hujjatlar hozir qayerda (02: 11, 13; 03: 82; 04: 7-qatorlar) — muammo +2. Matn tayyor, lekin sanash qilinmagan: dalil yo'qligi uchun bu mezon bali oshmadi. Hammasi tartibda bo'lsa, ariza uchun asos yo'q",
+    "Hisob mas'uli va o'rinbosari: lavozimi, shunday ish tajribasi (03: 82-qator) — salohiyat +1",
+    "Toshkent viloyati bo'linmasi alohida yuridik shaxsmi (03: 40, 72; 10: 25-qatorlar; SAVOLLAR.md, 2-savol) — moslik +1",
+    "uztira.uz kimning nomida, sozlamalariga kim kira oladi; saytdagi nom guvohnoma bilan bir xilmi (03: 20; 06: 7-qatorlar) — yondashuv +1",
+    "Sozlash ishini kim qiladi, 5,06 mln so'mni (TAXMINIY) kim to'laydi (05: 45-qator) — byudjet +1",
+    "Yuristning yozma javobi, uchta savol: «assotsiatsiya» shakli, chet eldagi server, xorijiy mablag' tartibi (08: 8, 10, 12-qatorlar; 09: 7-hujjat) — ball qo'shmaydi, ro'yxatdan o'tishdan oldin shart",
+    "Boshqaruv organida o'quv markazlariga aloqasi yo'q a'zo bormi (03: 72; 07: 8-qatorlar) — ball qo'shmaydi; bo'lmasa, 03 ning 64-qatoridagi muqobil gap qo'yiladi",
     "Portalda kim ro'yxatdan o'tkazadi, lavozimi (03: 23-qator) — ball qo'shmaydi, topshirish uchun shart",
-    "Kamsitmaslik siyosati tasdiqlangan sana va bayonnoma raqami (03: 100, 104-qatorlar) — ball qo'shmaydi; tasdiqlanmaguncha shakldagi tegishli katak belgilanmaydi",
-    "Rasmiy nom (guvohnoma bilan harfma-harf), manzil, ro'yxat raqami, e-mail va telefon (03: 14, 19-qatorlar), xat sanasi va e-mail (10: 5, 35-qatorlar) — ball qo'shmaydi, topshirish uchun shart; raqam va aloqa faqat jonli shaklga yoziladi, repoga emas",
-    "Umumiy hisob: hozir 63 → faqat matn tuzatilsa ≈ 71 (moslik +1, muammo +1, yondashuv +2, tasir +2, byudjet +1, monitoring +1) → faqat egasi ma'lumoti to'ldirilsa ≈ 76 (+13) → ikkalasi ≈ 84. 75 ga matn bilan yetilmaydi; matndan keyin eng qisqa yo'l — ustav va a'zolar (+2) hamda foydalanuvchilar soni (+2). O'zbekiston qamrovda bo'lmasa, ball ahamiyatsiz: ariza berilmaydi"
+    "Kamsitmaslik siyosati tasdiqlangan sana va bayonnoma raqami (03: 102, 106-qatorlar) — ball qo'shmaydi; tasdiqlanmaguncha shakldagi tegishli katak belgilanmaydi",
+    "Rasmiy nom (guvohnoma bilan harfma-harf), manzil, ro'yxat raqami, e-mail va telefon (03: 14, 19-qatorlar), xat sanasi va e-mail (10: 5, 35-qatorlar) — ball qo'shmaydi, topshirish uchun shart; faqat jonli shaklga yoziladi, repoga emas",
+    "Umumiy hisob: hozir 69 → qolgan matn tuzatilsa ≈ 71 (yondashuv +1, monitoring +1) → faqat egasi ma'lumoti to'ldirilsa ≈ 82 (+13) → ikkalasi ≈ 84. 75 ga matn bilan yetilmaydi; matndan keyin eng qisqa yo'l — «Hamkorlik maydoni» sonlari (+3) hamda ustav va a'zolar (+2). O'zbekiston qamrovda bo'lmasa, ball ahamiyatsiz: ariza berilmaydi"
   ],
   "tekshirilgan": "2026-12-22",
-  "urinish": 1
+  "urinish": 2
 }

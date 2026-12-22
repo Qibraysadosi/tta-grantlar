@@ -1,6 +1,6 @@
 # Cover Letter: Questions to Microsoft for Nonprofits Support
 
-> **DRAFT — NOT SENT.** Only the head of the association may review and send this message. It takes the place of a cover letter: registration goes through Microsoft's online portal, and the pages we read do not ask for a letter. Send it before registering. Where to send it: [TEKSHIRILSIN: support form or chat on the programme's own pages]; whether support answers without an account is not known. If there is no reply in ten working days, write once more, then follow `06`. Write contact details in the copy you send, not in this public file.
+> **DRAFT — NOT SENT.** Only the head of the association may review and send this message. It takes the place of a cover letter: registration goes through Microsoft's online portal, and the pages we read do not ask for a letter. Send it before registering. Where to send it: [TEKSHIRILSIN: support form or chat on the programme's own pages]; whether support answers without an account is not known. If no address is found in five working days, skip the letter; if there is no reply in ten working days, write once more; in both cases then follow `06`. Write contact details in the copy you send, not in this public file.
 
 [EGASI TO'LDIRADI: date]
 
