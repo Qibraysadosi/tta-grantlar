@@ -60,3 +60,12 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - G7-02: 12 oylik strategiya, 1-nusxa.
 - Ikki agent ruxsat so'rab to'xtadi, havola o'tkazib yuborilib davom ettirildi. Subagentlarga qidiruv faqat sarlavha beradi: sahifani ochish kerak.
 - Veb-so'rovlar: 99.
+
+## 2026-12-22 08:35–09:14 UTC · asosiy (7-sikl)
+- G2: 10 yangi yozuv (F01: «daftar» jamg'armalari grantlari, nogironlik bandligi va vazirlik buyurtmalari, Energetika, Favqulodda vaziyatlar va Sanoat xavfsizligi idoralari; F03: IOM). Baza 147 ta. Mustaqil tekshiruvdan o'tdi: F10 (10), F07 va F08 (15).
+- G3-02: uch yangi tanlov — «Ayollar daftari» (amalda 29-yanvar), «Saxovat va ko'mak», «Yoshlar daftari» (30-aprel); davlat subsidiyasi muddati aniqlandi (har yili 15-maygacha).
+- G6: FID 59 → 68, WSIS 57 → 64 yakunlandi; korrupsiyaga qarshi to'plam 66, Awesome 64 (tuzatildi). Yozildi: K01 vazirlikka, Latviya. Yozilyapti: «Ayollar daftari», nogironlik buyurtmasi (203-son qaror).
+- G7: TOP-20 va 15 harakat 2-nusxasi, strategiya yangilandi; mustaqil tekshiruvchi solishtiryapti.
+- Awesome Foundation bo'yicha tuzatish: raqobat 120 tadan bitta, shuning uchun TOP-20 da pastga tushdi.
+- gov.uz sahifalari subagentlarda ochilmadi: ular qidiruv natijasidagi parchalardan olindi, yozuvlarda shunday deyilgan.
+- Veb-so'rovlar: 99.

@@ -1,0 +1,58 @@
+# Smeta: Mahalla ayollar saloni, uch ish joyi
+
+> **TAXMINIY.** Hamma narx — rejalash uchun taxmin. Topshirishdan oldin do'kon narxlari bilan almashtiriladi.
+
+- **Valyuta:** so'm. 1 AQSh dollari = 12 071 so'm (Markaziy bank, 2026-12-22).
+- **Chegara:** 60 BHM (bazaviy hisoblash miqdori) = 60 × 440 000 = 26 400 000 so'm. BHM 2026-yil 1-sentabrdan 440 000 so'm ([PF-115](https://lex.uz/docs/-8283656)); u o'zgarsa, chegara ham o'zgaradi.
+- **Nimaga mumkin:** ish o'rni ochish, ishlab chiqarishni kengaytirish, xomashyo, ishga olingan ayollarni o'qitish ([nizom](https://lex.uz/docs/-5932671)). O'z hissa talabi ko'rinmadi.
+
+| Kod | Nima | Birlik | Miqdor | Narxi, so'm | Jami, so'm | Asos | Belgi |
+|---|---|---|---|---|---|---|---|
+| A1 | Sartarosh ish joyi to'plami | to'plam | 2 | 5 000 000 | 10 000 000 | N40 | TAXMINIY |
+| A2 | Vizaj va qosh asboblari | to'plam | 1 | 1 200 000 | 1 200 000 | N13 | TAXMINIY |
+| A3 | Vizaj kreslosi va yoritgichli oyna | to'plam | 1 | 1 800 000 | 1 800 000 | taxmin | TAXMINIY |
+| A4 | Soch yuvish kreslosi (rakovinasi bilan) | dona | 1 | 2 500 000 | 2 500 000 | taxmin | TAXMINIY |
+| A5 | Suv isitgich (30 litr) | dona | 1 | 1 000 000 | 1 000 000 | taxmin | TAXMINIY |
+| A6 | O'rnatish: suv va elektr ulash hamda yetkazib berish | ish | 1 | 1 000 000 | 1 000 000 | taxmin | TAXMINIY |
+| B1 | Asbobni zararsizlantirish qutisi | dona | 1 | 700 000 | 700 000 | taxmin | TAXMINIY |
+| B2 | O't o'chirgich va birinchi yordam qutisi | to'plam | 1 | 400 000 | 400 000 | taxmin | TAXMINIY |
+| B3 | Ko'chma rampa va tutqich | to'plam | 1 | 1 000 000 | 1 000 000 | taxmin | TAXMINIY |
+| C1 | Xomashyo: 3 ayol × 2 mijoz × 22 kun × 3 oy | mijoz | 396 | 8 000 | 3 168 000 | taxmin | TAXMINIY |
+| D1 | Mustaqil usta bilan amaliyot | akademik soat | 40 | 60 000 | 2 400 000 | N05 | TAXMINIY |
+| D2 | Mashq uchun sarf | ayol | 3 | 250 000 | 750 000 | N14 | TAXMINIY |
+| E1 | Lavha bilan narxlar taxtasi va murojaat qutisi | to'plam | 1 | 200 000 | 200 000 | N47 | TAXMINIY |
+| E2 | Varaqa | dona | 300 | 500 | 150 000 | taxmin | TAXMINIY |
+| | **Jami** | | | | **26 268 000** | | **TAXMINIY** |
+
+| Guruh | Jami, so'm (TAXMINIY) | Ulushi, foiz |
+|---|---|---|
+| A. Ish joyi va jihoz | 17 500 000 | 66,6 |
+| B. Xavfsizlik va zinasiz kirish | 2 100 000 | 8,0 |
+| C. Xomashyo | 3 168 000 | 12,1 |
+| D. Ishga olingan ayollarni o'rgatish | 3 150 000 | 12,0 |
+| E. Mijoz topish | 350 000 | 1,3 |
+| **Jami** | **26 268 000** | **100** |
+
+Bitta ish joyiga 8 756 000 so'm to'g'ri keladi (÷ 3). Bu ayolning rejadagi besh oylik sof daromadiga teng (8 756 000 ÷ 1 762 000).
+
+## Nega aynan shu kasb
+
+Hamkor markazlar yo'nalishlari ichidan uch savol bilan tanlandi: pulga sig'adimi, mijoz mahallaning o'zida bormi, ruxsat kerakmi.
+
+| Kasb | Uch ish joyi jihozi, so'm (TAXMINIY) | Mijoz (taxmin) | Xulosa |
+|---|---|---|---|
+| Sartaroshlik (2) va vizaj (1) | 2 × N40 + N13 + 1 800 000 = 13 000 000 | shu mahallada yashaydi, qaytib keladi | tanlandi |
+| Buxgalteriya, marketing, kompyuter savodxonligi | 3 noutbuk × N11 = 19 500 000 | tadbirkor va tashkilotlar, mahallada kam | olinmadi |
+| Mobilografiya | 3 × (noutbuk N11 + telefon 5 000 000) = 34 500 000 | to'y va do'kon buyurtmalari | chegaradan oshadi |
+| Massaj, hamshiralik, elektromontyorlik | hisoblanmadi | — | ishlash uchun ruxsat yoki diplom kerakmi, noma'lum [TEKSHIRILSIN] |
+
+## Izohlar
+
+1. **Narx asosi.** N kodlar — [narxlar.md](../../shablonlar/narxlar.md) dagi taxminlar, «taxmin» — shu smeta uchun qo'yilgan son. Tasdig'i: [EGASI TO'LDIRADI: A1–B3 satrlariga uchta do'kon narxi; assotsiatsiya raisi va xodimlariga bog'liq do'kon olinmaydi].
+2. **A1 tarkibi, bitta to'plam:** kreslo 1 600 000, oyna va stol 1 100 000, fen 500 000, soch dazmoli 350 000, mashinka 450 000, qaychi, taroq, yopinchiq, sochiq va chiroq 1 000 000. Jami 5 000 000 so'm.
+3. **Xomashyo:** bo'yoq, shampun, bir martalik buyumlar, zararsizlantirish vositasi. Bir mijozga 8 000 so'm — o'rtacha narxning beshdan biri. 6-oydan uni ayollar tushumdan oladi.
+4. **Usta** o'quv markazida ishlamaydi, kamida ikki nomzoddan tanlanadi.
+5. **Narx oshib, chegaradan chiqsa,** shu tartibda qisqaradi: E2, D2, A3 (yoritgichli oyna o'rniga oddiysi). B guruhi qisqarmaydi.
+6. **So'ralmaydi:** ijara, ish haqi, mas'ul va buxgalter haqi, bank xarajati. Nizomdagi maqsadlar ichida assotsiatsiyaning o'z xarajati ko'rinmadi. Ya'ni A yo'l assotsiatsiyaga bepul tushmaydi: olti oylik aloqa va bank xarajatining o'zi 2 400 000 so'm (N42 × 6 oy).
+7. **Rais bilan bog'liq o'quv markazlariga** — 0 so'm. Vaucher bilan o'qish bu smetaga kirmaydi.
+8. **B yo'lda** (ayolning o'zi beradi) ro'yxat va jami shu, faqat narsalar bittalab yozilgan: 09-fayl, 2-shakl. Kunlik daromad hisobi — 03, 3-bo'lim.

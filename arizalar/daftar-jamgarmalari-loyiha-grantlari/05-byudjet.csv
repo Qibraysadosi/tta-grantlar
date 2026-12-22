@@ -1,0 +1,15 @@
+kod,guruh,satr,birlik,miqdor,birlik_narxi,jami,valyuta,asos,belgi
+A1,A,Sartarosh ish joyi to'plami,to'plam,2,5000000,10000000,UZS,N40,TAXMINIY
+A2,A,Vizaj va qosh asboblari,to'plam,1,1200000,1200000,UZS,N13,TAXMINIY
+A3,A,Vizaj kreslosi va yoritgichli oyna,to'plam,1,1800000,1800000,UZS,taxmin,TAXMINIY
+A4,A,Soch yuvish kreslosi (rakovinasi bilan),dona,1,2500000,2500000,UZS,taxmin,TAXMINIY
+A5,A,Suv isitgich (30 litr),dona,1,1000000,1000000,UZS,taxmin,TAXMINIY
+A6,A,O'rnatish: suv va elektr ulash hamda yetkazib berish,ish,1,1000000,1000000,UZS,taxmin,TAXMINIY
+B1,B,Asbobni zararsizlantirish qutisi,dona,1,700000,700000,UZS,taxmin,TAXMINIY
+B2,B,O't o'chirgich va birinchi yordam qutisi,to'plam,1,400000,400000,UZS,taxmin,TAXMINIY
+B3,B,Ko'chma rampa va tutqich,to'plam,1,1000000,1000000,UZS,taxmin,TAXMINIY
+C1,C,Xomashyo: 3 ayol x 2 mijoz x 22 kun x 3 oy,mijoz,396,8000,3168000,UZS,taxmin,TAXMINIY
+D1,D,Mustaqil usta bilan amaliyot,akademik soat,40,60000,2400000,UZS,N05,TAXMINIY
+D2,D,Mashq uchun sarf,ayol,3,250000,750000,UZS,N14,TAXMINIY
+E1,E,Lavha bilan narxlar taxtasi va murojaat qutisi,to'plam,1,200000,200000,UZS,N47,TAXMINIY
+E2,E,Varaqa,dona,300,500,150000,UZS,taxmin,TAXMINIY
