@@ -47,7 +47,7 @@ Tartib yuqoridan pastga; bir bosqich ichidagi bandlar parallel bajariladi. Band 
 - [ ] G4-K12 — Yoshlar bandligi va tadbirkorligi
 
 ## G5 — tashkilot to'plami
-- [ ] G5-01 — profillar: o'zbek, ingliz, rus (1 betlik va 3 betlik)
+- [x] G5-01 — profillar: o'zbek, ingliz, rus (1 betlik va 3 betlik)
 - [ ] G5-02 — tashkilot/tayyorlik-bahosi.md
 - [ ] G5-03 — tashkilot/hujjatlar-royxati.md
 - [ ] G5-04 — siyosat hujjati loyihasi: korrupsiya va firibgarlikka qarshi siyosat
