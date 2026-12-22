@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-22
 ishonch: yuqori
 moslik_bali: 62
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K04]
 ---
 

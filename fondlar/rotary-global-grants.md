@@ -29,7 +29,7 @@ konsepsiyalar: [K01, K12]
 
 ## Qisqacha
 
-Rotary jamg'armasi (The Rotary Foundation) Rotary klublari bilan ishlaydi, «global grant» — uning grant turlaridan biri. Rasmiy maqoladagi misol bizga yaqin: AQShning Kaliforniya shtatida xavf ostidagi yoshlar uchun avtomobil ta'mirlash kursining birinchi uch yili 56 000 dollardan ko'p global grant bilan qoplangan ([Rotary maqolasi, 2024-yil 1-fevral](https://www.rotary.org/en/articles/2024/02/classic-car-repair-program-opens-path-risk-youth)). **Hal qiluvchi savol: O'zbekistonda Rotary klubi bormi.** Javob hozircha yo'q.
+Rotary jamg'armasi (The Rotary Foundation) «global grant» deb ataladigan grantlar beradi. Rasmiy maqoladagi misol bizga yaqin: AQShning Kaliforniya shtatida xavf ostidagi yoshlar uchun avtomobil ta'mirlash kursining birinchi uch yili 56 000 dollardan ko'p global grant bilan qoplangan ([Rotary maqolasi, 2024-yil 1-fevral](https://www.rotary.org/en/articles/2024/02/classic-car-repair-program-opens-path-risk-youth)). **Hal qiluvchi savol: O'zbekistonda Rotary klubi bormi.** Javob hozircha yo'q.
 
 ## Kim ariza bera oladi
 
@@ -80,4 +80,4 @@ K01 (bepul kasbga o'qitish) va K12 (yoshlar bandligi) mos: misoldagi kurs ham xa
 - **Klub bo'lmasa, yo'l ochilmasligi mumkin.** Misolda loyihani klub boshlagan (bizning bahomiz).
 - **Bitta misol — qoida emas.** Loyiha AQShda bo'lgan, boshqa mamlakatda shartlar boshqacha bo'lishi mumkin.
 
-Aniqlash kerak: O'zbekistonda Rotary klubi bormi va qaysi okrugga kiradi; hamkor tashkilotga qo'yiladigan talablar va hujjatlar; grantning eng kam va eng ko'p hajmi, o'z hissasi; mavzular, muddat va ariza tili.
+Aniqlash kerak: global grantga arizani kim beradi; O'zbekistonda Rotary klubi bormi va qaysi okrugga kiradi; hamkor tashkilotga qo'yiladigan talablar va hujjatlar; grantning eng kam va eng ko'p hajmi, o'z hissasi; mavzular, muddat va ariza tili.

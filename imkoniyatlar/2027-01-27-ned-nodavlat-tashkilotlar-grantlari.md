@@ -7,7 +7,7 @@ muddat_izoh: "sahifada faqat sana bor, soati va vaqt mintaqasi yo'q; xavfsiz rej
 grant_min: null
 grant_max: null
 valyuta: null
-ariza_tili: [en, uz]
+ariza_tili: [en, ru, uz]
 elon: "https://www.ned.org/apply-for-grant/en/"
 tekshirilgan: 2026-12-22
 tayyorlik: hujjat-yetishmaydi
@@ -18,30 +18,38 @@ konsepsiyalar: [K04]
 
 ## Shartlar
 
-- **Kim qatnashadi:** faqat nodavlat tashkilotlar, jumladan uyushmalar. Jismoniy shaxslar, davlat organlari va davlat muassasalari qatnasha olmaydi.
+**Mavzu siyosiy tusda: boshqaruv organi qarori va yurist fikrisiz ariza tayyorlanmaydi.** Tanlovni AQShdagi Demokratiyani qo'llab-quvvatlash milliy jamg'armasi (National Endowment for Democracy, NED) o'tkazadi, UZTIRA esa davlat ijtimoiy buyurtmasini olgan va hokimlik bilan ishlaydi. Xavf [fond yozuvida](../fondlar/aqsh-demokratiya-jamgarmasi-ned.md) batafsil yozilgan.
+
+- **Kim qatnashadi:** faqat nodavlat tashkilotlar, jumladan uyushmalar. Jismoniy shaxslar, davlat organlari va davlat qo'llab-quvvatlaydigan muassasalar (masalan, davlat universitetlari) qatnasha olmaydi. Davlat buyurtmasini olgan nodavlat notijorat tashkilot (NNT) haqida gap yo'q.
 - **Mavzu:** fuqarolik jamiyati, fuqarolik ta'limi, inson huquqlari, mustaqil matbuot, demokratik jarayonlar. Kasb ta'limi va bandlik ro'yxatda yo'q.
-- **Hajm, davomiylik, o'z hissasi:** e'lon qilinmagan.
+- **Hajm, davomiylik, o'z hissasi, taqiqlangan xarajatlar:** e'lon qilinmagan.
 - **Ko'rib chiqish:** sanalarga qarab, 27-yanvarda topshirilgan ariza kengashning 2027-yil 7-maydagi yig'ilishida ko'riladi ([ariza sahifasi](https://www.ned.org/apply-for-grant/en/)).
 
-**Avval bitta savol hal qilinsin:** bu jamg'arma mavzusi siyosiy tusda, UZTIRA esa davlat ijtimoiy buyurtmasini olgan va hokimlik bilan ishlaydi. Xavf [fond yozuvida](../fondlar/aqsh-demokratiya-jamgarmasi-ned.md) batafsil yozilgan.
+**Grant chiqsa ham, pul darrov kelmaydi.** Bitta chet el manbasidan yiliga 44 mln so'mdan (taxminan 3 600 dollar) ko'p pul oldindan adliya organi bilan kelishiladi, organ rad etishi ham mumkin. Shartnomadan birinchi to'lovgacha kamida 45 kun zaxira qo'ying ([tartib](../huquqiy/xorijiy-mablag-tartibi.md)).
 
 ## Talab qilinadigan hujjatlar
 
 | Hujjat | Tili | Bizda |
 |---|---|---|
-| Tashkilot profili shakli (Organizational Profile Form) | portalda tanlanadi | yo'q |
+| Tashkilot profili shakli (Organizational Profile Form) | portalda tanlanadi; ariza sahifasi ingliz, rus va yana besh tilda bor | yo'q |
 | Ariza shakli (Application Proposal Form) | portalda tanlanadi | yo'q |
-| Loyiha bayoni (Proposal Narrative) | ingliz yoki mahalliy til | yo'q |
+| Loyiha bayoni (Proposal Narrative), NED [yo'riqnomasi](https://www.ned.org/wp-content/uploads/2021/08/Proposal-Guidelines-1.docx) bo'yicha | ingliz yoki mahalliy til | yo'q |
 | Byudjet, afzali Excel shabloni bo'yicha | ko'rsatilmagan | yo'q |
 | Ro'yxatdan o'tganlik hujjati | ko'rsatilmagan | tashkilot ro'yxatdan o'tgan, nusxasi egasidan olinmagan |
 
 ## Baholash mezonlari
 
-E'lon qilinmagan. Loyiha NED tamoyillari va maqsadlari bayonotiga mos bo'lishi shart.
+Kengash quyidagilarga qaraydi, ballari yozilmagan ([ariza sahifasi](https://www.ned.org/apply-for-grant/en/)):
+
+1. loyiha NED ustuvorliklariga mosligi;
+2. mamlakatdagi aniq ehtiyoj va sharoitga mosligi;
+3. ariza beruvchining demokratiyaga sodiqligi va tajribasi. Bu biz uchun zaif joy: UZTIRAning bu sohadagi loyihasi ma'lum emas.
+
+Loyiha NED tamoyillari va maqsadlari bayonotiga ham mos bo'lishi shart.
 
 ## Ariza shakli
 
-Faqat rasmiy portal orqali: [form.ned.org](https://form.ned.org/f/proposal). Belgi chegaralari va portalda oldindan ro'yxatdan o'tish talabi e'londa yozilmagan. NED nomidan elektron pochta yoki ijtimoiy tarmoqda kelgan takliflarga ishonmang: sahifada firibgarlar haqida ogohlantirish bor.
+Rasmiy portal orqali: [form.ned.org](https://form.ned.org/f/proposal). Belgi chegaralari va portalda oldindan ro'yxatdan o'tish talabi e'londa yozilmagan. NED nomidan elektron pochta yoki ijtimoiy tarmoqda kelgan takliflarga ishonmang: sahifada firibgarlar haqida ogohlantirish bor.
 
 ## Tayyorlik: nima bor, nima yetishmaydi
 

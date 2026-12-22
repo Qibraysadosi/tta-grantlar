@@ -24,7 +24,8 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 59
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K02]
 ---
 
@@ -49,13 +50,13 @@ Ustuvor sohalar va ularning hududi ([grantlar sahifasi](https://en.nippon-founda
 | Dengiz va okean; xorijdagi yapon jamoalari; yaponshunoslik | butun dunyo |
 | Qishloq xo'jaligi | Sahroi Kabirdan janubdagi Afrika, Lotin Amerikasi |
 
-Nogironlik bo'yicha yaqinda qo'llab-quvvatlangan ishlarga ikki misol berilgan: nogironligi bor odamlar uchun ochiq jamiyatni tizimli yondashuv bilan qurish va ularning o'zidan yetakchilar tayyorlash. Kadrlar salohiyati sohasi stipendiya va xalqaro aloqalar haqida. Fond ogohlantiradi: sakkiz sohadan tashqaridagi arizaning to'liq ko'rib chiqilish ehtimoli kamroq.
+Nogironlik bo'yicha ikki misol berilgan: nogironligi bor odamlar uchun ochiq jamiyatni tizimli yondashuv bilan qurish va ularning o'zidan yetakchilar tayyorlash. Kadrlar salohiyati sohasi stipendiya va xalqaro aloqalar haqida. Fond ogohlantiradi: sakkiz sohadan tashqaridagi arizaning to'liq ko'rib chiqilish ehtimoli kamroq.
 
 Summa, valyuta, o'z hissa va taqiqlangan xarajatlar yozilmagan.
 
 ## Qanday ariza beriladi
 
-Moliyalashtirish haqidagi so'rov grantlar sahifasidagi onlayn shakl orqali yuboriladi ([grantlar sahifasi](https://en.nippon-foundation.or.jp/involved/grant)). Keyingi bosqichlar, til, hujjatlar, qabul oynasi va javob vaqti ko'rsatilmagan.
+Moliyalashtirish haqidagi so'rov grantlar sahifasidagi onlayn shakl orqali yuboriladi, u tashqi sahifada (Google Forms) ochiladi ([grantlar sahifasi](https://en.nippon-foundation.or.jp/involved/grant)). Keyingi bosqichlar, til, hujjatlar, qabul oynasi va javob vaqti ko'rsatilmagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -82,4 +83,4 @@ Eng yaqini — K02 (nogironligi bor yoshlar uchun raqamli ko'nikmalar, ingliz ti
 - **Oddiy kurs zaif ko'rinadi.** Nogironlik sohasi misollarida kasbga o'qitish va bandlik yo'q.
 - **Tajriba hamkorlarniki.** Nogironligi bor yoshlar kurslarini hamkor o'quv markazlari o'tkazadi, bu assotsiatsiyaning o'z ishi deb yozilmaydi.
 
-Aniqlash kerak: xorijiy NNT grantni bevosita oladimi; eng kam va eng ko'p summa, o'z hissa; qabul oynasi, til va hujjatlar; so'rovdan keyingi bosqichlar; Markaziy Osiyodagi oldingi grantlar; xorijiy mablag' olish tartibi (yurist).
+Aniqlash kerak: xorijiy NNT grantni bevosita oladimi (qarash joyi — so'rov shaklidagi savollar); eng kam va eng ko'p summa, o'z hissa; qabul oynasi, til va hujjatlar; so'rovdan keyingi bosqichlar; Markaziy Osiyodagi oldingi grantlar; xorijiy mablag' olish tartibi (yurist).

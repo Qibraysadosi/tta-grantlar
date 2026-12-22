@@ -20,9 +20,16 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - G4: K01–K06 yozildi, K07–K12 yozilyapti (statistikasiz). G5-03 yozildi. Siyosat hujjatlari 05–09 tuzatildi, muvofiqlashtiruvchi ishlayapti.
 - Markaziy bank kursi 2026-12-22: 1 AQSh dollari = 12 071,14 so'm.
 
+## 2026-12-22 03:59–05:27 UTC · soatlik-0359 (yordamchi; egasi chatda «Davom et» dedi)
+- G2: 46 ta fond yozuvi — F02 dan 4, F04 dan 7, F05 dan 6, F06 dan 6, F07 dan 9, F09 dan 6, F10 dan 6, F11 dan 2 ta. Mustaqil tekshiruvdan 42 tasi o'tdi (27 to'liq, 15 qisqa), 4 tasi kutyapti (sababi `holat/TAQSIMOT.md` da).
+- Ochiq tanlovlar: NED (27-yanvar), Yevropa Ittifoqi (29-yanvar), HundrED (1-may). YI tanlovi chuqur o'rganildi: `holat/topilmalar/yi-187607.md`; portal sahifasi ochilmadi, uni egasi ochishi kerak.
+- Konsepsiyalar uchun dalillar: `statistika.md` (65 ko'rsatkich, 6 tasi «Arizaga yozilmaydi»), 53 joy uchun tayyor gaplar.
+- Tekshiruv foydasi: Nippon va Tadamon yozuvlari qayta yozildi, statistikada 15 ko'rsatkich tuzatildi, YI tanlovi bali 61 dan 58 ga, NED va Britaniya kengashi shartlari aniqlashdi.
+- Veb-so'rovlar: 259 ta (19-qaror).
+
 ## 2026-12-22 04:25–05:50 UTC · asosiy (3-sikl)
 - Yopildi: G0-03, G1-01, G1-02, G1-03 (mustaqil tekshiruvdan keyin tuzatildi), G5-02 … G5-12.
 - G2: F03 dan 7 ta yozuv (UNDP, GEF, UNICEF, UNESCO, XMT, UN Women, UNDEF); F01 (3), F02 Kusanone va F08 (6) birinchi tekshiruvdan o'tdi. Canva yozuvi joriy sahifa bilan qayta tekshiriladi.
-- G4: K01–K12 yozildi, rasmiy raqamlar kiritildi, mustaqil tekshiruvdan o'tdi; 20-qarordagi umumiy qoidalar bo'yicha oxirgi tuzatish keyingi siklda, shundan keyin bandlar yopiladi.
+- G4: K01–K12 yozildi, rasmiy raqamlar kiritildi, mustaqil tekshiruvdan o'tdi; 23-qarordagi umumiy qoidalar bo'yicha oxirgi tuzatish keyingi siklda, shundan keyin bandlar yopiladi.
 - Ikkinchi ishchi (`soatlik-0359`): F04–F07, F09–F11 dan 46 yozuv, statistika to'plami, Yevropa Ittifoqi tanlovi ma'lumotnomasi.
 - Veb-so'rovlar: 76. Ochilmadi: davlat granti nizomi (ngo.gov.uz PDF), Yevropa Ittifoqi portali — egasining ruxsatini so'raydi.
