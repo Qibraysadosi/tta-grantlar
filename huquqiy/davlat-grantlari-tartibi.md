@@ -92,7 +92,7 @@ Besh kishilik guruh 10 kunda baholaydi, muddat 5 kunga uzayishi mumkin: dastlabk
 - hujjatsiz yoki smetada yo'q xarajat maqsadsiz hisoblanadi va qaytariladi;
 - hisobot tekshirilib, kamchilik topilmasa, loyiha yakunlangan hisoblanadi.
 
-**Jamoat fondi buyurtmasi.** Shartnoma uch tomonlama ([buyurtmalar][buyurtmalar]). Loyiha komissiya qarori kunidan boshlangan hisoblanadi va shartnomadagi muddatda tugaydi; muddatni komissiya yoki fond uzaytirishi mumkin. Choraklik, yarim yillik va yillik moliyaviy-tahliliy hisobot **hisobot davridan keyingi birinchi oyning 5-kunigacha** topshiriladi, tugagach yakuniy hisobot beriladi ([buyurtma nizomi, 6.1-band va VIII bo'lim][buyurtma-nizomi]). Yakuniy hisobot necha kunda berilishi va qaytarish tartibi: [TEKSHIRILSIN].
+**Jamoat fondi buyurtmasi.** Shartnoma uch tomonlama ([buyurtmalar][buyurtmalar]). Loyiha komissiya qarori kunidan boshlangan hisoblanadi va shartnomadagi muddatda tugaydi; muddatni komissiya yoki fond uzaytirishi mumkin. Choraklik, yarim yillik va yillik moliyaviy-tahliliy hisobot **hisobot davridan keyingi birinchi oyning 5-kunigacha** topshiriladi, tugagach yakuniy hisobot beriladi ([buyurtma nizomi, 6.1-band va VIII bo'lim][buyurtma-nizomi]). Asosli sabab bo'lsa, muddat va smeta platforma orqali murojaat bilan o'zgartiriladi ([platforma tartibi, 40-band][platforma]). Ortgan pul loyihaning rasmiy tugash sanasidan keyin qaytariladi (2.7-band; kuni parchada ko'rinmadi, grantda — 10 kun). Loyiha Monitoring guruhi va fondning ijobiy xulosasidan keyin yakunlangan hisoblanadi ([platforma tartibi][platforma]). Yakuniy hisobot necha kunda berilishi: [TEKSHIRILSIN].
 
 **Davlat organining o'z buyurtmasi.** Shartnoma 10 ish kunida tuziladi, hujjatlar ish tugagach 5 ish kunida topshiriladi, organ 1 oyda ko'radi. Natija 30 ballik o'lchovda baholanadi (3-ilova): 25 balldan boshlab — yuqori, 15–24 — o'rtacha; 1–14 ball bo'lsa, pulning 50 foizi, maqsadsiz ishlatilsa, hammasi qaytariladi ([135-son nizom, 31–33⁶-bandlar][vm135]).
 
@@ -107,6 +107,8 @@ Grant platformasi arizani o'zi to'sadi, agar ([5.7-band][nizom]):
 - oldingi majburiyat bajarilmagan va fonddan qarz bo'lsa;
 - tashkilot tugatilayotgan bo'lsa;
 - shu mazmundagi loyiha boshqa manba puliga qilinayotgan bo'lsa.
+
+Ijtimoiy buyurtma tanlovida platforma quyidagilarni to'sadi ([buyurtma nizomi, 5.7-band][buyurtma-nizomi], parchalari ko'rildi): tugatilayotgan tashkilot; soliq qarzi; oldingi majburiyatni bajarmagan va fonddan qarzi borlar; shu mazmundagi loyihani boshqa manba puliga qilayotganlar. Yakunlanmagan buyurtma alohida band bo'lib ko'rinmadi, lekin ro'yxat to'liq o'qilmagan.
 
 Keyingi bosqichda chala to'ldirilgan shakl, mavzu yoki ustavga mos kelmaslik va 30 foizlik chegara ham tekshiriladi ([6.3 va 7.6-bandlar][nizom]). Qaysi sabab ko'proq uchrashi haqida rasmiy raqam topilmadi; 2026-yil 3-tanlovining respublika qismida 360 arizadan 328 tasi o'tmagan ([natijalar][tanlov3]).
 
@@ -136,6 +138,7 @@ Yuristga savollar:
 | [Davlat granti nizomi][nizom] | Parlament komissiyasi, 01-10/3, 2025-02-24, 2-ilova | platformada joriy; asosiy matn va ariza shakli |
 | [Davlat organlari buyurtmasi nizomi][vm135] | Vazirlar Mahkamasi, 135, 2018-02-22 | joriy tahrir o'qildi; oxirgi o'zgarish — 840-son qaror, 2025-12-30 |
 | [Jamoat fondining ijtimoiy buyurtma nizomi][buyurtma-nizomi] | Parlament komissiyasi, 01-10/3, 2025-02-24, 3-ilova | 2026-12-22 da qidiruv natijasidagi parchalari ko'rildi, to'liq matn o'qilmagan |
+| [Yagona elektron platforma tartibi][platforma] | 1-ilova, qaysi qarorga tegishli ekani ko'rinmadi | skaner; 2026-12-22 da qidiruv natijasidagi parchalari ko'rildi |
 | Platforma sahifalari | ngo.gov.uz, 2026-12-22 | [grantlar][grantlar], [3-tanlov][tanlov3], [buyurtmalar][buyurtmalar], [15/23 tanlovi][t118], [subsidiya][subsidiya] |
 
 [qonun]: https://lex.uz/docs/-2468214
@@ -143,6 +146,7 @@ Yuristga savollar:
 [qaror]: https://lex.uz/uz/docs/-7206298
 [nizom]: https://ngo.gov.uz/assets/contest_files/bcb56cd9-925f-96eb-7409-c746e18579c4_data_lang_.pdf
 [vm135]: https://lex.uz/uz/docs/-3568990
+[platforma]: https://api-ngo.gov.uz/uploads/0fc5b222-d465-6387-1f40-bfae60f4774b_data_lang_.pdf
 [buyurtma-nizomi]: https://ngo.gov.uz/media/legacy?path=9f1be1c6-c014-3e61-1711-56da572baa19_data_lang_.pdf
 [grantlar]: https://ngo.gov.uz/contests/grant
 [tanlov3]: https://ngo.gov.uz/contests/grants/144

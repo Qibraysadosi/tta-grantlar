@@ -41,7 +41,7 @@ Dastur ishlayapti: 2026-yilda 29 ta buyurtma chiqqan. Hozir ochiq tanlov yo'q ([
 
 ## Kim ariza bera oladi
 
-NNT va boshqa fuqarolik jamiyati institutlari: loyihani o'zi ishlab chiqib, fondga topshiradi ([«Ijtimoiy sheriklik to'g'risida»gi Qonun, 21-modda](https://lex.uz/docs/-2468214)). Platforma tugatilayotgan yoki soliq qarzi bor tashkilotning loyihasini o'zi to'sadi ([nizom, 5.7-band](https://ngo.gov.uz/media/legacy?path=9f1be1c6-c014-3e61-1711-56da572baa19_data_lang_.pdf)). Tashkilot yoshi va faol loyihaga oid talab hali aniqlanmagan.
+NNT va boshqa fuqarolik jamiyati institutlari: loyihani o'zi ishlab chiqib, fondga topshiradi ([«Ijtimoiy sheriklik to'g'risida»gi Qonun, 21-modda](https://lex.uz/docs/-2468214)). Platforma quyidagilarni o'zi to'sadi: tugatilayotgan tashkilot; soliq qarzi; oldingi majburiyatni bajarmagan va fonddan qarzi borlar; shu mazmundagi loyihani boshqa manba puliga qilayotganlar ([nizom, 5.7-band](https://ngo.gov.uz/media/legacy?path=9f1be1c6-c014-3e61-1711-56da572baa19_data_lang_.pdf)). Tashkilot yoshi va yakunlanmagan buyurtma haqida band ko'rinmadi, lekin nizom to'liq o'qilmagan.
 
 **Mahalliy NNT uchun xulosa: bera oladi.**
 

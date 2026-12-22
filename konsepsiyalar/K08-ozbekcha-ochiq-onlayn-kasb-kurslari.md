@@ -119,6 +119,8 @@ Hisob TAXMINIY, mln so'm: miqdor → summa. Narxlar — [narxlar.md](../shablonl
 - **Keyingi guruh** tayyor darslar bilan 17,7 mln so'm (boshqaruvsiz), boshlagan odamga 0,9 mln (73 dollar). Kichik hajmda bu yo'l qimmat, foydasi dars qayta ishlatilganda chiqadi.
 - **Bitta guruhga:** ustoz va mentor 40 soatdan, yarim oylik xona haqi (haftada bir kun; kattada yana bir kun hammaga ochiq), sinovga 1 kun ekspert, bir qabulda 2 telefon (kattada 4 tasi zaxira). Tarjimon 1 / 3 / 8 guruhda uchrashuvga ham boradi. Sinov xonasi bepul (taxmin).
 - **Jamoa:** rahbar yarim stavkada (kattada to'liq), buxgalter yarim (kichikda chorak), koordinator kichikda yarim, kattada ikkita. Kattada tekshiruvning 20 kuni — tashqi baholash.
+- **Jadvalga kirmagani** (FID arizasini baholashda aniqlandi, TAXMINIY): bola qarovi — 19,3 / 72,2 / 240,8 mln so'm, u bilan jami 367,4 / 1 004,0 / 2 921,4 mln; metodist haqi; darslarni yillik yangilash (8-bo'lim). Ariza yozilganda bular qo'shiladi.
+- **Halol taqqos** ([hisobi](../arizalar/fransiya-fid-tayyorlov-granti/05-byudjet.md)): darslar tayyor bo'lgach, boshlagan odamga 188 yevro, o'sha 50 soatni tumanda yuzma-yuz o'tish esa 218 yevro. Farq 14 foiz, ustoz mentorsiz ishlasa 10 foizdan kam. Demak bu yo'lning kuchi arzonlikda emas, markaz yetib bormaydigan odamga yetishida.
 
 ## 7. Tashkilotning tayyorligi
 
