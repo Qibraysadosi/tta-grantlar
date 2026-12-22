@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 63
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K06, K04]
 ---
 
@@ -44,9 +45,9 @@ Mamlakatlar, maqomni kim tekshirishi va assotsiatsiyalarga cheklov yozilmagan.
 
 - **«AI for Nonprofits» sertifikati:** LinkedIn va NetHope bilan tayyorlangan kasbiy kurs.
 - **Mashg'ulotlar:** jonli va yozib olingan; Copilot asoslari, tashkilotdagi o'zgarishni boshqarish, sun'iy intellektdan mas'uliyatli foydalanish.
-- **Changemaker Fellowship:** reja tuzish va resurslar bilan yordam; EY va Caribou hamkorligida.
+- **Changemaker Fellowship:** sun'iy intellektni joriy etish rejasini tuzish va bajarishda yordam: resurs, sarmoya (investment) va mutaxassis maslahati; EY va Caribou hamkorligida. Sarmoya pul ekani va miqdori yozilmagan.
 
-Kurs narxi va fellowship summasi aytilmagan. Xabarda 5 milliard AQSh dollaridan ortiq yordam ham tilga olingan. Bu Microsoft'ning hamma NNTlarga bir yillik chegirma, xayriya va grantlari, shu dasturning byudjeti emas.
+Kurs narxi ham aytilmagan. Xabarda 5 milliard AQSh dollaridan ortiq yordam ham tilga olingan. Bu Microsoft'ning hamma NNTlarga bir yillik chegirma, xayriya va grantlari, shu dasturning byudjeti emas.
 
 ## Qanday ariza beriladi
 
@@ -77,4 +78,4 @@ K06 va K04 ga mos: assotsiatsiya xodimlari avval o'zi o'qib, keyin «Hamkorlik m
 - **Loyiha.** Fellowship uchun aniq ish kerak: [EGASI TO'LDIRADI: assotsiatsiyada sun'iy intellekt joriy etiladigan ish bormi].
 - **Til.** Kurs tillari aytilmagan.
 
-Aniqlash kerak: O'zbekistondan qatnashish mumkinmi; fellowship qabuli ochiqmi va nima beradi; kurs bepulmi; maqom qanday tekshiriladi.
+Aniqlash kerak: O'zbekistondan qatnashish mumkinmi; fellowship qabuli ochiqmi va pul ham beradimi; kurs bepulmi; maqom qanday tekshiriladi.

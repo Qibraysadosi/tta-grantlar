@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 55
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K12, K06]
 ---
 
@@ -35,7 +36,7 @@ Amazon Web Services (AWS) — Amazon'ning bulut xizmatlari. AWS Academy ta'lim m
 
 AWS Academy talablari:
 
-- a'zolik muassasa nomidan olinadi, asosiy mo'ljal — oliy ta'lim;
+- a'zolik muassasa nomidan olinadi, asosiy mo'ljal — oliy ta'lim (taxmin);
 - muassasada akkreditatsiyalangan daraja, diplom, sertifikat yoki malaka oshirish dasturi bor;
 - arizani vakolatli o'qituvchi yoki ma'mur beradi, muassasa pochtasi kerak.
 
@@ -68,7 +69,7 @@ K12 va K06 ga mos: yoshlar bulut xizmatlari va generativ sun'iy intellekt asosla
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 23 | Raqamli ko'nikma va ishga tayyorlash; asosiy mo'ljal — oliy ta'lim |
+| Mavzu mosligi (30) | 23 | Raqamli ko'nikma va ishga tayyorlash; asosiy mo'ljal — oliy ta'lim (taxmin) |
 | Ariza beruvchi mosligi (20) | 6 | Faqat akkreditatsiyalangan dasturi bor muassasa orqali |
 | Geografiya (15) | 6 | Mamlakatlar ro'yxati yo'q, O'zbekiston tilga olinmagan |
 | Grant hajmi (10) | 9 | Pulsiz resurs: kurs, laboratoriya, imtihon chegirmasi |

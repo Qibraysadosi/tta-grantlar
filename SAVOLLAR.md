@@ -115,7 +115,7 @@ Tayyor shakllar bor: kovorking natijalari, jamoa ma'lumoti, markaz xati, bayonno
 
 
 ### 20. Nogironligi bor shaxslar tashkilotidan tanish hamkoringiz bormi?
-- Nega kerak: 1–10-yanvarda 1 000 dollarlik kichik grant qabuli ochiladi ([Awesome Foundation](fondlar/awesome-foundation.md)), u nogironligi bor odamlar boshqaradigan loyihani afzal ko'radi. Yaponiya elchixonasi arizasida ham shunday hamkor xati ballni oshiradi.
+- Nega kerak: Yaponiya elchixonasi va Bandlik vazirligi arizalarida shunday hamkor xati ballni oshiradi. 1 000 dollarlik kichik grant ([Awesome Foundation](fondlar/awesome-foundation.md), qabul har oyning 1–10-kunlari) ham nogironligi bor odamlar boshqaradigan loyihani afzal ko'radi.
 - Hozirgi taxmin: hali yo'q; izlashni Toshkent viloyatidagi nogironligi bor tadbirkor ayollar assotsiatsiyasidan boshlash taklif qilinadi.
 - Javob:
 

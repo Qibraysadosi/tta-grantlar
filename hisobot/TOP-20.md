@@ -1,6 +1,6 @@
 # TOP-20: eng istiqbolli imkoniyatlar
 
-**2-nusxa, 2026-12-22.** Bazadagi 144 yozuv asosida; baza to'lgani sari ro'yxat yangilanadi. Tartib faqat [moslik bali](../fondlar/_INDEKS.md) bo'yicha emas: qabul vaqti va bugungi tayyorligimiz ham hisobga olingan. Summa va sanalar fond yozuvlaridan, 2026-12-22 da tekshirilgan; taxmin bo'lsa, shunday deyilgan.
+**2-nusxa, 2026-12-22.** Bazadagi 147 yozuv asosida; baza to'lgani sari ro'yxat yangilanadi. Tartib faqat [moslik bali](../fondlar/_INDEKS.md) bo'yicha emas: qabul vaqti va bugungi tayyorligimiz ham hisobga olingan. Summa va sanalar fond yozuvlaridan, 2026-12-22 da tekshirilgan; taxmin bo'lsa, shunday deyilgan.
 
 **Birinchi nusxadan farqi:** oltita yangi yo'l qo'shildi (2, 6, 9, 13, 14-raqam va vazirlikka tashabbusli loyiha). Pul bermaydiganlari alohida ro'yxatga ko'chdi.
 
@@ -16,12 +16,12 @@
 | 6 | Davlat subsidiyasi | hajmini Parlament komissiyasi belgilaydi | **15-may**, pul 2028-yilga | bahorda |
 | 7 | Chexiya elchixonasi | 200–500 ming chex kronasi | kuz | [bor](../arizalar/chexiya-elchixonasi-kichik-loyihalar/00-xulosa-uz.md) |
 | 8 | Fransiya innovatsiya jamg'armasi (FID) | 50 000 yevrogacha | 2027-yilda qayta ochiladi | [bor](../arizalar/fransiya-fid-tayyorlov-granti/00-xulosa-uz.md) |
-| 9 | Awesome Foundation, nogironlik bo'limi | 1 000 dollar | **1–10-yanvar**, keyin har oy | [bor](../arizalar/awesome-foundation/00-xulosa-uz.md) |
+| 9 | Bandlik vazirligi: nogironligi borlar bilan ishlaydigan NNTlarga buyurtma | 88 mln so'm | noaniq | keyin |
 | 10 | GEF ekologik kichik grantlari | 50 000 dollargacha | 2027-yil may (taxmin) | [bor](../arizalar/gef-kichik-grantlar-dasturi/00-xulosa-uz.md) |
 | 11 | Yaponiya elchixonasi, «Kusanone» | jihoz, 24–91 ming dollar (2023-yil) | avval maslahat | [bor](../arizalar/yaponiya-elchixonasi-kusanone/00-xulosa-uz.md) |
 | 12 | Yevropa Ittifoqi tanlovi, sherik sifatida | ulushimiz 35–80 ming yevro (taxmin) | **29-yanvar** | [bor](../arizalar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md) |
 | 13 | Latviya tanlovi, sherik sifatida | ulushimiz 21 ming yevrocha (taxmin) | fevral–mart (o'tgan yil) | [bor](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/00-xulosa-uz.md) |
-| 14 | Bandlik vazirligi: nogironligi borlar bilan ishlaydigan NNTlarga buyurtma | 88 mln so'm | noaniq | keyin |
+| 14 | Awesome Foundation, nogironlik bo'limi | 1 000 dollar | har oyning 1–10-kunlari; rejamiz fevral | [bor](../arizalar/awesome-foundation/00-xulosa-uz.md) |
 | 15 | Nogironligi bor yoshlar subsidiyasi, 341-son qaror | bir odamga 22 mln so'mgacha | **10-yanvardan** | markaz orqali |
 | 16 | Kasbga o'qitish vaucheri | kurs haqi | doim | markaz orqali |
 | 17 | Reyestrdagi oilalar farzandlari to'garagi, 365-son qaror | haqning 80 foizi | doim | markaz orqali |
@@ -49,7 +49,7 @@ NNT — nodavlat notijorat tashkilot.
 
 **8. Fransiya innovatsiya jamg'armasi (FID).** Bizga mos tayyorlov grantiga qabul hozir yopiq, 2027-yilda qayta ochiladi: sahifani har oy ko'rish kerak. Mahalliy NNT yolg'iz bera oladi, tajriba yili va audit talabi ko'rinmadi. Pul kurs o'tishga emas, yangi yechimni sinashga tayyorlanishga beriladi; keyin 200 000 yevrogacha sinov grantiga yo'l ochiladi. Eng mos g'oya — o'zbekcha onlayn kasb kurslari. To'siq: xarajat samarasi qattiq baholanadi, ilmiy hamkor kerak. [Yozuv](../fondlar/fransiya-fid-innovatsiya-jamgarmasi.md)
 
-**9. Awesome Foundation, nogironlik bo'limi.** Shakli 15 daqiqalik, istalgan davlatdan ariza olinadi. Har oy bitta loyiha yutadi, ya'ni ehtimol past, lekin mehnat ham oz. Matn tayyor. To'siq: nogironligi bor odamlar boshqaradigan loyiha ustun turadi, bunday hamkor tashkilot esa hali yo'q. Hamkor 28-dekabrgacha topilmasa, fevral. [Yozuv](../fondlar/awesome-foundation.md)
+**9. Bandlik vazirligining nogironlik buyurtmasi (203-son qaror).** Qarorda nogironligi bor odamlar bilan ishlaydigan NNTlar nomma-nom aytilgan: ularni kasbga yo'naltirish, o'zini o'zi band qilish va maslahat uchun. Amalda tanlov o'tgan-o'tmagani hali aniqlanmagan. Foydasi: vazirlikka tashabbusli loyiha (1-raqam) berilsa, shu qaror asos bo'ladi. [Yozuv](../fondlar/bandlik-jamgarmasi-nogironlik-buyurtmasi.md)
 
 **10. GEF kichik grantlar dasturi.** O'tgan safar e'londan muddatgacha 16 kun bo'lgan: faqat oldindan tayyor turgan ariza ulguradi. Kurs yetarli emas, o'lchanadigan ekologik foyda kerak. To'siq: ustavda ekologiya bo'lmasligi mumkin, texnik hamkor yo'q. [Yozuv](../fondlar/gef-kichik-grantlar-dasturi.md)
 
@@ -59,7 +59,7 @@ NNT — nodavlat notijorat tashkilot.
 
 **13. Latviya taraqqiyot hamkorligi tanlovi.** Arizani Latviya tashkiloti beradi, lekin loyiha davlatidan sherik bo'lishi shart, O'zbekiston ro'yxatda bor. Birinchi qadam — yanvarda uch Latviya tashkilotiga taklif xati, matni tayyor. 5-fevralgacha yozma rozilik bo'lmasa, 2027-yil o'tkazib yuboriladi. [Yozuv](../fondlar/latviya-taraqqiyot-hamkorligi-grantlari.md)
 
-**14. Bandlik vazirligining nogironlik buyurtmasi (203-son qaror).** Qarorda nogironligi bor odamlar bilan ishlaydigan NNTlar nomma-nom aytilgan: ularni kasbga yo'naltirish, o'zini o'zi band qilish va maslahat uchun. Amalda tanlov o'tgan-o'tmagani hali aniqlanmagan. Foydasi: vazirlikka tashabbusli loyiha (1-raqam) berilsa, shu qaror asos bo'ladi. [Yozuv](../fondlar/bandlik-jamgarmasi-nogironlik-buyurtmasi.md)
+**14. Awesome Foundation, nogironlik bo'limi.** Istalgan davlatdan ariza olinadi, shakli qisqa. Lekin raqobat kuchli: 2026-yil mayigacha taxminan 120 arizadan bittasi pul olgan. Matn tayyor, asosiy rejamiz — fevral. To'siq: nogironligi bor odamlar boshqaradigan loyiha ustun turadi, bunday hamkor hali yo'q. Foydasi pulda emas: katta loyihalarga kerak hamkorni kichik ishda sinab ko'ramiz. [Yozuv](../fondlar/awesome-foundation.md)
 
 ## B. Davlat to'laydigan o'qish (hamkor o'quv markazlari orqali)
 
@@ -102,8 +102,8 @@ Hammasida bitta savol ochiq: bepul litsenziya va kredit xorijiy mablag'ni kelish
 
 TZ bo'yicha 30 ta to'plam yoziladi. Tanlash tartibi: qabul yaqinligi, tayyorlik, keyin xilma-xillik (davlat, elchixona, xalqaro tashkilot, texnologik dastur, mukofot).
 
-- **Yozilgan (16):** 1-raqam (ikki to'plam), 3, 5, 7–13, 18–20-raqamlar, WSIS, korrupsiyaga qarshi grantlar.
+- **Yozilgan (16):** 1-raqam (ikki to'plam), 3, 5, 7, 8, 10–14, 18–20-raqamlar, WSIS, korrupsiyaga qarshi grantlar.
 - **Yozilyapti:** 2-raqam.
-- **Keyingi nomzodlar:** nogironlik bo'yicha tashabbusli loyiha (14-raqam asosida), «Yoshlar daftari», davlat subsidiyasi, Schneider Electric jamg'armasi, Dubai Cares, UNESCOning Qirol Hamad mukofoti, Nippon jamg'armasi, HundrED, SlovakAid. Baza to'lgach, ro'yxat 30 taga yetkaziladi.
+- **Keyingi nomzodlar:** nogironlik bo'yicha tashabbusli loyiha (9-raqam asosida), «Yoshlar daftari», davlat subsidiyasi, Schneider Electric jamg'armasi, Dubai Cares, UNESCOning Qirol Hamad mukofoti, Nippon jamg'armasi, HundrED, SlovakAid. Baza to'lgach, ro'yxat 30 taga yetkaziladi.
 
 Hozircha birorta to'plam 75 ballik chegaradan o'tmagan. Sababi matnda emas: tashkilot haqidagi [sakkizta javob](../SAVOLLAR.md) kerak.

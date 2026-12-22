@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-22
 ishonch: orta
 moslik_bali: 70
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K04, K08]
 ---
 
@@ -81,7 +82,8 @@ K04 va K08 ga yordamchi: NNTlar uchun onlayn seminar va masofaviy darslar o'tkaz
 ## Xavf va cheklovlar
 
 - **«Assotsiatsiya» so'zi.** UZTIRA biznes uyushmasi deb tushunilsa, rad etiladi. Ijtimoiy maqsad ustav bilan ko'rsatiladi: [EGASI TO'LDIRADI: ustavdagi maqsad matni].
-- **Yillik to'lov.** Chet el kompaniyasiga valyutada to'lash tartibini buxgalter bilan aniqlash kerak.
+- **«Ta'lim» so'zi.** Maktab va oliygohlar olinmaydi, assotsiatsiya nomida esa bu so'z bor. UZTIRA o'quv muassasasi emasligi aytilsin (taxmin).
+- **Yillik to'lov.** Chet el kompaniyasiga valyutada to'lash tartibini buxgalter bilan aniqlash kerak. Oldin to'langan obuna puli qaytarilmaydi. Chegirma bilan Pro'dan Business'ga o'tib bo'lmaydi: tarif boshidanoq to'g'ri tanlansin.
 - **Bitta chegirma.** Reklama kuponi yoki savdo bo'limining alohida narxi bilan birga ishlamaydi.
 - **Sana.** Maqolada yangilanish sanasi yo'q, ariza oldidan shartlar qayta ko'rilsin.
 

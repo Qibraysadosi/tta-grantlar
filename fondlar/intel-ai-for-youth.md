@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 47
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K09, K06]
 ---
 
@@ -37,13 +38,13 @@ Intel — protsessor ishlab chiqaradigan kompaniya. «AI for Youth» dasturi 8�
 - **Olib boruvchi:** Polsha, Hindiston va Albaniyada vazirliklar, Tailandda davlat agentligi.
 - **Notijorat hamkorlar:** Junior Achievement Europe va Albaniya-Amerika taraqqiyot jamg'armasi.
 
-Nodavlat notijorat tashkilot (NNT) o'zi murojaat qila olishi, tanlash sharti va mamlakatlar ro'yxati ko'rsatilmagan.
+Nodavlat notijorat tashkilot (NNT) o'zi murojaat qila olishi va tanlash sharti ko'rsatilmagan. Sahifada yetti mamlakat sanalgan, boshqalari qanday qo'shilishi yozilmagan.
 
 **Mahalliy NNT uchun xulosa: noaniq.** NNT hamkor bo'lgan misollar bor, qo'shilish yo'li esa yo'q.
 
 ## Nimani moliyalashtiradi va qancha
 
-- **Mavzular:** dasturlash, ma'lumotlar tahlili, tasvir va matnni kompyuterda tahlil qilish, generativ sun'iy intellekt; yonida etika va tanqidiy fikrlash.
+- **Mavzular:** dasturlash, ma'lumotlar tahlili, tasvirni kompyuterda tahlil qilish; yonida etika va tanqidiy fikrlash.
 - **Yozilmagan:** dars soati, materiallar tili, o'qituvchi tayyorlash, narx, mablag'.
 
 ## Qanday ariza beriladi
@@ -62,7 +63,7 @@ K09 ga eng yaqin: hamkor o'quv markazlari maktab o'quvchilariga axborot texnolog
 |---|---|---|
 | Mavzu mosligi (30) | 26 | Yoshlar va sun'iy intellekt ko'nikmasi — bevosita |
 | Ariza beruvchi mosligi (20) | 5 | NNT hamkorlar bor, lekin qo'shilish sharti yozilmagan |
-| Geografiya (15) | 4 | To'rt mamlakat va Yevropa aytilgan, Markaziy Osiyo yo'q |
+| Geografiya (15) | 4 | Yetti mamlakat sanalgan (Polsha, Hindiston, Italiya, Portugaliya, Ispaniya, Tailand, Albaniya), Markaziy Osiyo yo'q |
 | Grant hajmi (10) | 5 | Nima berilishi va narxi yozilmagan |
 | Muddat qulayligi (10) | 3 | Qabul haqida ma'lumot yo'q, sahifa ikki yillik |
 | Yutish ehtimoli (10) | 2 | Hamkorlar — asosan vazirliklar va yirik tashkilotlar |
@@ -74,4 +75,4 @@ K09 ga eng yaqin: hamkor o'quv markazlari maktab o'quvchilariga axborot texnolog
 - **Eski sahifa.** Dastur e'lonsiz to'xtagan bo'lishi ham mumkin (taxmin). Hozir vaqt sarflash tavsiya etilmaydi.
 - **Yosh.** Ishsiz kattalarga to'g'ri kelmaydi. Sahifada kattalarga oid ko'ringan boshqa dasturlarga ham havola bor («AI for Current Workforce», «AI for Citizens»), ular o'rganilmagan.
 
-Aniqlash kerak: dastur 2026-yilda yangi mamlakat oladimi; NNT yoki o'quv markazi qanday qo'shiladi; materiallar bepulmi va qaysi tilda; Intel Skills for Innovation shartlari.
+Aniqlash kerak: dastur 2026-yilda yangi mamlakat oladimi; NNT yoki o'quv markazi qanday qo'shiladi; materiallar bepulmi va qaysi tilda; matn tahlili va generativ sun'iy intellekt ham o'rgatiladimi (tasdiqlanmadi); Intel Skills for Innovation shartlari.

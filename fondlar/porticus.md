@@ -13,6 +13,7 @@ manbalar:
 tekshirilgan: 2026-12-22
 ishonch: past
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-22
 qayta_korish: null
 ---
 
@@ -22,4 +23,4 @@ Porticus ta'lim, jamiyat, e'tiqod va yer resurslari bo'yicha dasturlarga pul ber
 
 Mos emas: tashkilotning o'zi yuborgan grant so'rovi olinmaydi. Dasturlarni Porticus o'z hamkorlari bilan birga tuzadi, ular bilan aloqani hududiy jamoalari o'rnatadi ([ishlash tartibi](https://www.porticus.com/how-we-work/)).
 
-Ishonch past, chunki mamlakatlar ro'yxati bu sahifada yo'q. Ariza olinmasligi esa aniq yozilgan. Mavzulari orasida ko'chib yurgan odamlar ham bor, bu qaytgan migrantlar loyihasiga (K07) yaqin: Porticus mintaqada hamkor izlasa, qayta ko'rish mumkin.
+Ishonch past, chunki mamlakatlar ro'yxati bu sahifada yo'q. Ariza olinmasligi esa aniq yozilgan. Mavzulari orasida migratsiyadagi odamlar ham bor, bu qaytgan migrantlar loyihasiga (K07) yaqin: Porticus mintaqada hamkor izlasa, qayta ko'rish mumkin.

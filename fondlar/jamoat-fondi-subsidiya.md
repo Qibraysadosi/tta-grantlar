@@ -66,7 +66,7 @@ Hujjatlarning to'liq ro'yxati ko'rilmadi.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Tashkilotlar nomi topilmadi. 2024-yilgi hisobotda subsidiya natijalari ta'lim va ilm-fan, ommaviy axborot, ekologiya, bepul yuridik yordam, yoshlar va keksalar muloqoti sohalarida keltirilgan ([fond hisoboti](https://ngo.gov.uz/media/legacy?path=1c1d7e25-96b8-ae4a-d515-7dbfa4fb872a_data_lang_401.pdf)).
+2025-yilda Buxoro viloyatiga ajratilgan puldan 3,2 mlrd so'mi subsidiya bo'lgan, shundan 1,1 mlrd so'm O'zbekiston Nogironlar jamiyatining hududiy bo'limlariga ([viloyat hokimligi](https://gov.uz/oz/buxoro/sections/view/97921)). Davlat granti 1,35 mlrd so'm edi, ijtimoiy buyurtma bo'lmagan. Demak, subsidiya hajmi grantdan katta, lekin ko'pi eski, a'zolari ko'p tashkilotlarga ketadi (xulosa bizniki). 2024-yilgi hisobotda subsidiya natijalari ta'lim va ilm-fan, ommaviy axborot, ekologiya, bepul yuridik yordam, yoshlar va keksalar muloqoti sohalarida keltirilgan ([fond hisoboti](https://ngo.gov.uz/media/legacy?path=1c1d7e25-96b8-ae4a-d515-7dbfa4fb872a_data_lang_401.pdf)).
 
 ## UZTIRA uchun
 

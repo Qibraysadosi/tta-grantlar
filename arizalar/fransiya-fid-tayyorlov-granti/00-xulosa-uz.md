@@ -8,7 +8,7 @@
 | Summa | 30 800 yevro ≈ 398 mln so'm — TAXMINIY |
 | Muddat | ochilgach, 2–3 haftada |
 | Yutish ehtimoli | past — butun dunyo raqobati |
-| Donor ko'zi bilan tekshiruv | 59 ball (1-mustaqil baho, chegara 75); kamchiliklar tuzatildi, 2-baho kutilyapti |
+| Donor ko'zi bilan tekshiruv | 59 → 68 ball (ikki mustaqil baho, chegara 75); qolgan kamchiliklar [ro'yxatda](tekshiruv.json), tuzatilyapti; egasi ma'lumoti to'ldirilsa ≈ 83 (baholovchi hisobi) |
 
 ## Nega aynan shu fond
 Telefon kurslari (K08) sinalmagan, FID tayyorgarlikka pul beradi.

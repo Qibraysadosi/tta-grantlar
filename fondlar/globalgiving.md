@@ -26,13 +26,14 @@ tekshirilgan: 2026-12-22
 ishonch: orta
 moslik_bali: 58
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K02, K03]
 ---
 
 ## Qisqacha
 
-GlobalGiving — notijorat tashkilotlar internet orqali xayriya yig'adigan platforma. **Bu grant emas:** donorlarni tashkilotning o'zi jalb qiladi, a'zolikning o'zi yangi donor olib kelmaydi ([qo'shilish tartibi](https://support.globalgiving.org/hc/en-us/articles/39772852954132-How-can-a-nonprofit-join-GlobalGiving)). Hozir a'zolikka so'rovnoma va taklif orqali kiriladi. Accelerator kampaniyasi haqida faqat 2021-yilgi shartlar topildi.
+GlobalGiving — notijorat tashkilotlar internet orqali xayriya yig'adigan platforma. **Bu grant emas:** a'zolik yangi donorlarni kafolatlamaydi ([qo'shilish tartibi](https://support.globalgiving.org/hc/en-us/articles/39772852954132-How-can-a-nonprofit-join-GlobalGiving)), ularni tashkilotning o'zi izlashi kerak bo'ladi (xulosa). Hozir a'zolikka so'rovnoma va taklif orqali kiriladi. Accelerator kampaniyasi haqida faqat 2021-yilgi shartlar topildi.
 
 ## Kim ariza bera oladi
 

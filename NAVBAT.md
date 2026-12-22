@@ -72,14 +72,14 @@ Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
 - [!] G6-08 — ariza to'plami: Yaponiya «Kusanone» granti (K02, jihoz; 68 ball; matn tayyor, egasi ma'lumoti va mustaqil joy kerak)
 - [!] G6-09 — ariza to'plami: Microsoft notijorat dasturi (69 ball; matn tayyor, egasi ma'lumoti kerak)
 - [!] G6-10 — ariza to'plami: Kanada mahalliy tashabbuslar jamg'armasi (K03; 72 ball; matn tayyor, egasi ma'lumoti va zo'ravonlik bo'yicha hamkor kerak)
-- [ ] G6-11 — ariza to'plami: Fransiya FID, sinovga tayyorlov granti (K08)
+- [!] G6-11 — ariza to'plami: Fransiya FID, sinovga tayyorlov granti (K08; 68 ball; matn tayyor, ilmiy hamkor va egasi ma'lumoti kerak)
 - [ ] G6-12 — ariza to'plami: WSIS mukofotlari 2027 (raqamli loyiha, 12-martgacha)
 - [ ] G6-13 — ariza to'plami: Yevropa Ittifoqi va UNDP, korrupsiyaga qarshi kichik grant
 - [ ] G6-14 — ariza to'plami: Awesome Foundation, nogironlik bo'limi (K02 dan bir bo'lak; qabul 1–10-yanvar)
 - [ ] G6-15 — ariza to'plami: tashabbusli loyiha, bandlik vazirligiga (K01)
 - [ ] G6-16 — ariza to'plami: Latviya taraqqiyot hamkorligi tanlovi, sherik sifatida (K06)
 - [ ] G6-17 — ariza to'plami: «Ayollar daftari» jamg'armasi granti, uch ayolga ish o'rni (29-yanvargacha)
-- [ ] G6-18 — ariza to'plami
+- [ ] G6-18 — ariza to'plami: Bandlik vazirligiga nogironligi bor yoshlar loyihasi, 203-son qaror asosida (K02)
 - [ ] G6-19 — ariza to'plami
 - [ ] G6-20 — ariza to'plami
 - [ ] G6-21 — ariza to'plami

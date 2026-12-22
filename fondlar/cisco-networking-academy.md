@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 68
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K02, K06, K12]
 ---
 
@@ -68,7 +69,7 @@ K02, K06 va K12 ga mos: hamkor o'quv markazlaridagi yoshlar, jumladan nogironlig
 | Geografiya (15) | 9 | 195 mamlakat, cheklov aytilmagan; O'zbekiston tasdiqlanmagan |
 | Grant hajmi (10) | 9 | Pulsiz resurs: kurs, vosita, o'qituvchi tayyorlash |
 | Muddat qulayligi (10) | 5 | Qabul davri haqida ma'lumot yo'q |
-| Yutish ehtimoli (10) | 5 | Tanlash tartibi noma'lum, o'rtacha baho |
+| Yutish ehtimoli (10) | 5 | Tanlash tartibi noma'lum; 2025-moliya yilida 12 200 akademiya ishlagan |
 | Ariza mehnati (5) | 3 | Ariza shakli ko'rinmadi, o'rtacha baho |
 | **Jami** | **68** | |
 

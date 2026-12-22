@@ -18,7 +18,7 @@ Maqsad: hujjat tayyor, bitta tashabbusli loyiha topshirilgan, bepul vositalar is
 | «Hamkorlik maydoni» buyurtmasini yopish, foydalanganlarni sanash | davlat granti yo'li ochiladi, har arizaga asosiy dalil | yopilgani haqida hujjat, [2 betlik natija](../tashkilot/namunalar/04-kovorking-natijalari.md) |
 | [«Ayollar daftari» granti](../imkoniyatlar/2027-01-31-ayollar-daftari-loyiha-granti.md), 29-yanvargacha | 26,4 mln so'mgacha, bitta mahallada uch ayolga ish | loyiha mahalla faoliga topshirilgan; tuman bo'limi «NNT mumkin emas» desa, ayolning o'zi beradi |
 | Tashabbusli loyiha: [hokimlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) yoki [vazirlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md) | 241 yoki 246 mln so'm (TAXMINIY), tanlov kutilmaydi | kengash bahosi; 25 balldan 21 kerak |
-| [Awesome Foundation](../arizalar/awesome-foundation/00-xulosa-uz.md), yanvar yoki fevralning 1–10-kunlari | 1 000 dollar va nogironligi bor odamlar tashkiloti bilan birinchi umumiy ish | ariza hamkor nomidan topshirilgan |
+| [Awesome Foundation](../arizalar/awesome-foundation/00-xulosa-uz.md), 1–10-fevral | nogironligi bor odamlar tashkiloti bilan birinchi umumiy ish; 1 000 dollar yutish ehtimoli past (120 tadan bittasi) | ariza hamkor nomidan topshirilgan |
 | [DataCamp](../arizalar/datacamp-donates/00-xulosa-uz.md), [Google](../arizalar/google-ad-grants/00-xulosa-uz.md), [Microsoft](../arizalar/microsoft-nonprofits/00-xulosa-uz.md) | pul emas: litsenziya, reklama, dastur | javob xatlari |
 | [WSIS mukofoti](../arizalar/wsis-mukofotlari/00-xulosa-uz.md), 12-martgacha | xalqaro tanilish, pul yo'q | 26-fevralda sanalgan natija bo'lsa topshiriladi, bo'lmasa o'tkazib yuboriladi |
 | 341-son qaror bo'yicha qabul, 10-yanvardan | markazda o'qish haqini davlat to'laydi | shartnomalar soni |
@@ -69,8 +69,8 @@ Maqsad: tajribali tashkilotga sherik bo'lish. Yetakchi bo'lish hali erta: ma'lum
 
 | Oy | Topshirish | Tayyorlash va kuzatish |
 |---|---|---|
-| Yanvar | buyurtmaning chorak va yil hisoboti (5-yanvargacha); Awesome Foundation (1–10-yanvar, hamkor topilsa); 341-son qabul (10-yanvardan); **«Ayollar daftari» granti (29-yanvargacha)**; Yevropa Ittifoqi, yetakchi topilsa (29-yanvar) | sakkizta javob, yurist uchrashuvi; Latviya xatlari (11-yanvar); Kanada sahifasini har hafta ko'rish |
-| Fevral | adliyaga yillik hisobot ([1-fevralgacha](../huquqiy/soliq-va-hisobot.md)); DataCamp; hokimlikka yoki vazirlikka tashabbusli loyiha | boshqaruv organi yig'ilishi |
+| Yanvar | buyurtmaning chorak va yil hisoboti (5-yanvargacha); 341-son qabul (10-yanvardan); **«Ayollar daftari» granti (29-yanvargacha)**; Yevropa Ittifoqi, yetakchi topilsa (29-yanvar) | sakkizta javob, yurist uchrashuvi; Latviya xatlari (11-yanvar); Kanada sahifasini har hafta ko'rish |
+| Fevral | Awesome Foundation (1–10-fevral); adliyaga yillik hisobot ([1-fevralgacha](../huquqiy/soliq-va-hisobot.md)); DataCamp; hokimlikka yoki vazirlikka tashabbusli loyiha | boshqaruv organi yig'ilishi |
 | Mart | WSIS (12-martgacha); Microsoft va Goodstack | foyda solig'i hisoboti (1-martgacha), tarjimalar, SAM.gov |
 | Aprel | Kanada (taxmin); «Yoshlar daftari» granti (30-aprelgacha) | hokimlik va vazirlikka 2028-yil buyurtmasi uchun mavzu taklifi; [HundrED](../imkoniyatlar/2027-05-01-hundred-global-collection-2028.md) sharti bajarilsa, 1-maygacha |
 | May | korrupsiyaga qarshi kichik grant (taxmin); **[davlat subsidiyasi](../imkoniyatlar/2027-05-15-jamoat-fondi-subsidiyasi.md) — 15-maygacha**; davlat granti, 1-tur (taxmin); GEF (taxmin) | shu kungacha hokimlik yoki vazirlik keyingi yil [buyurtmasini](../huquqiy/davlat-grantlari-tartibi.md) fondga yuboradi: mavzumizni aprelda taklif qilamiz |
