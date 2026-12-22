@@ -18,7 +18,7 @@ Bu yerdagi hamma ariza — **loyiha**: hech biri hech qayerga yuborilmagan. Byud
 - Ochiq tanlovlar (oldinda): **4**
 - Konsepsiyalar: **12** / 12
 - Ariza loyihalari: **13** (75 balldan o'tgan: 0)
-- Tekshiruv: 14 xato, 3 ogohlantirish
+- Tekshiruv: 9 xato, 2 ogohlantirish
 
 | Toifa | Nomi | Yozuvlar |
 |---|---|---|

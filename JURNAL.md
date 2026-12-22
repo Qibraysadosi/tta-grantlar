@@ -51,3 +51,12 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Bitta agent ruxsat so'rab to'xtadi (havola o'tkazib yuborildi). OECD ro'yxati va IOM sahifasi ochilmadi.
 - Veb-so'rovlar: 98.
 
+
+## 2026-12-22 08:03–08:35 UTC · asosiy (6-sikl)
+- G1-04 yopildi: SAM.gov va PADOR qoidalari rasmiy yo'riqnomalar bilan to'ldirildi (NCAGE kodi endi faqat grant uchun shart emas; Yevropa Ittifoqida sherik ham ro'yxatdan o'tadi).
+- G2: 37 yangi yozuv (F02 — 5, F04 — 7, F07 — 8, F08 — 7, F10 — 10). Baza 137 ta. Mustaqil tekshiruvi keyingi siklda.
+- Yangi imkoniyatlar: WSIS mukofoti (ochiq, 12-martgacha), Awesome Foundation nogironlik bo'limi (1 000 dollar, 1–10-yanvar), Latviya tanlovi (O'zbekistondan sherik shart, fevral–mart, taxmin).
+- G6: Kusanone 60 → 68, Kanada 67 → 72, FID 59 (tuzatilyapti). Yozilyapti: WSIS, korrupsiyaga qarshi kichik grant, Awesome Foundation, bandlik vazirligiga tashabbusli loyiha (K01), Latviya (sherik sifatida).
+- G7-02: 12 oylik strategiya, 1-nusxa.
+- Ikki agent ruxsat so'rab to'xtadi, havola o'tkazib yuborilib davom ettirildi. Subagentlarga qidiruv faqat sarlavha beradi: sahifani ochish kerak.
+- Veb-so'rovlar: 99.
