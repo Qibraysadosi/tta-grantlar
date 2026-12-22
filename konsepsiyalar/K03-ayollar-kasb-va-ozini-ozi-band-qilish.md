@@ -152,6 +152,7 @@ Asbob xaridi va qarovchilar haqi markazdan o'tmaydi.
 | Fond | Nega mos | Qaysi variant |
 |---|---|---|
 | [Davlat ijtimoiy buyurtmasi](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) | 2026-yilda qishloq ayollarini kasbga o'qitishga 1 500 mln so'mlik buyurtma chiqqan; mavzuni davlat organi tanlaydi | hammasi |
+| [Kanada mahalliy tashabbuslar jamg'armasi](../fondlar/kanada-cfli.md) | ayollarning iqtisodiy huquqlari va ish o'rinlari mavzusiga kiradi, ta'lim alohida mavzu emas; odatda 20–60 ming Kanada dollari; 2026-yilgi qabul 30-aprelda yopilgan, dastur yillik | kichik, 7 oyga qisqartirib (loyiha davri ko'pi bilan taxminan 8 oy) |
 | [Davlat granti](../fondlar/jamoat-fondi-davlat-granti.md) | gender tengligi yo'nalishi bo'lgan, kasbga o'qitish yo'q; 200 mln so'mgacha, ish haqi va jihoz kabi xarajatlar birga 30 foizgacha | kichikning yarmi, boshqa byudjet bilan |
 | [Chexiya elchixonasi](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md) | mavzularida ayollarning ahvoli va ta'limga kirish bor, mahalliy tashkilotga 200–500 ming chex kronasi beradi; ochiq qabul ko'rinmaydi | kichikning bir qismi |
 | [Birlashgan Millatlar Tashkiloti Taraqqiyot dasturi](../fondlar/undp-ozbekiston-kichik-grantlar.md) | 2026-yil avgustda yopilgan tanlovi aynan ayollarni kasbga o'qitish va bandlikka edi: 8 000 dollargacha, kamida 60 qatnashchi, 5 yillik tajriba | kichikning bir qismi, qamrov 60 ga yetsa |

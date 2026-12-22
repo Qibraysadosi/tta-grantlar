@@ -171,6 +171,7 @@ Hisob: TAXMINIY, mln so'm, katakda miqdor → summa. N kodlari — [narxlar.md](
 |---|---|---|
 | [Davlat granti](../fondlar/jamoat-fondi-davlat-granti.md) | 2026-yilda yashil iqtisodiyot yo'nalishi bo'lgan; 200 mln so'mgacha, ish haqi va jihoz kabi xarajatlar birga 30 foizgacha | kichikning yarmi, stendsiz, boshqa byudjet bilan |
 | [Global ekologik jamg'arma, kichik grantlar](../fondlar/gef-kichik-grantlar-dasturi.md) | 50 000 dollargacha, qayta tiklanuvchi energiya bor; o'lchanadigan ekologik foyda, ustav mosligi, o'z hissa so'raladi; keyingi tanlov sanasi noma'lum | o'rta, obyektdagi tizim bilan |
+| [Kanada mahalliy tashabbuslar jamg'armasi](../fondlar/kanada-cfli.md) | atrof-muhit va iqlim mavzusi bor; odatda 20–60 ming Kanada dollari; 2026-yilgi qabul yopilgan, dastur yillik | kichik, 7 oyga qisqartirib |
 | [OPEC jamg'armasi](../fondlar/opec-jamgarmasi-grantlar.md) | energetika avval moliyalashtirilgan sohalar qatorida, 100 000 dollargacha; uch yillik audit, hukumat xati, donor tavsiyasi so'raladi; qo'llanmasi 2020-yilgi, bugungi qabul tasdiqlanmagan | kichik, o'rta: hujjat yig'ilsa |
 | [Chexiya elchixonasi](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md), [«Kusanone»](../fondlar/yaponiya-elchixonasi-kusanone.md) | jihozga qulay; moslik — taxmin, bazada K11 belgisi yo'q | faqat jihoz va bitta obyekt: 73 + 50 = 123 mln so'm (≈ 10 200 dollar) |
 

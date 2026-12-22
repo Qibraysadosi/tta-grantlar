@@ -159,7 +159,7 @@ Yiliga 128 mln so'm (≈ 10 600 dollar) yetishmaydi: doimiy buyurtmachi topilmas
 
 **Davlat granti mos emas:** yopilmagan buyurtma to'sishi mumkin; ish haqi, jihoz, aloqa, kommunal birga 30 foizdan oshmaydi ([nizom][nizom]), kichik variantda 70 foizga yaqin.
 
-AQSh elchixonasining 2023-yilgi tanlovi klinikaga mos edi ([yozuv](../fondlar/aqsh-elchixonasi-ommaviy-diplomatiya-grantlari.md)).
+AQSh elchixonasining 2023-yilgi tanlovi klinikaga mos edi, lekin loyihada Amerika bilan bog'liq unsur bo'lishi shart qilingan ([yozuv](../fondlar/aqsh-elchixonasi-ommaviy-diplomatiya-grantlari.md)).
 
 ## Manbalar
 

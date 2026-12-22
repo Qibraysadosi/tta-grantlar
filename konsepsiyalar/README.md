@@ -10,7 +10,7 @@ Summa — uch variant: kichik / o'rta / katta, mln so'm (TAXMINIY). 100 mln so'm
 |---|---|---|---|
 | [K01. Bepul kasb va ishga joylashtirish](K01-bepul-kasb-va-ishga-joylashtirish.md) | ishsizlar | 247 / 669 / 1 257 | [tashabbusli loyiha](../fondlar/tashabbusli-loyiha-davlat-organi.md), [ijtimoiy buyurtma](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) |
 | [K02. Nogironligi bor yoshlar: raqamli kasb](K02-nogironligi-bor-yoshlar-raqamli-kasb.md) | 18–30 yosh | 319 / 744 / 1 677 | tashabbusli loyiha; jihozga — [Yaponiya elchixonasi](../fondlar/yaponiya-elchixonasi-kusanone.md) |
-| [K03. Ayollar: kasb va o'z ishi](K03-ayollar-kasb-va-ozini-ozi-band-qilish.md) | daromadi kam ayollar | 394 / 780 / 1 544 | [Kanada](../fondlar/kanada-cfli.md), [Chexiya](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md), [UNDP](../fondlar/undp-ozbekiston-kichik-grantlar.md): bir qismiga |
+| [K03. Ayollar: kasb va o'z ishi](K03-ayollar-kasb-va-ozini-ozi-band-qilish.md) | daromadi kam ayollar | 394 / 780 / 1 544 | [Kanada](../fondlar/kanada-cfli.md): kichik variantga; [Chexiya](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md), [UNDP](../fondlar/undp-ozbekiston-kichik-grantlar.md): bir qismiga |
 | [K04. «Hamkorlik maydoni»ni kengaytirish](K04-hamkorlik-maydonini-kengaytirish.md) | NNTlar, yoshlar guruhlari | 241 / 582 / 1 825 | tashabbusli loyiha (kichik), ijtimoiy buyurtma |
 | [K05. Malakani baholash va tan olish](K05-malakani-baholash-va-tan-olish.md) | hujjatsiz ustalar | 224 / 524 / 1 577 | aniq mos fond hali topilmagan |
 | [K06. Sun'iy intellekt savodxonligi](K06-suniy-intellekt-savodxonligi.md) | yoshlar, o'qituvchilar, NNTlar | 173 / 562 / 1 609 | [davlat granti](../fondlar/jamoat-fondi-davlat-granti.md); vositaga — [DataCamp](../fondlar/datacamp-donates.md) |
@@ -18,7 +18,7 @@ Summa — uch variant: kichik / o'rta / katta, mln so'm (TAXMINIY). 100 mln so'm
 | [K08. Ochiq onlayn kasb kurslari](K08-ozbekcha-ochiq-onlayn-kasb-kurslari.md) | chekka tumanlar | 348 / 932 / 2 681 | aniq mos fond hali topilmagan |
 | [K09. Bolalar to'garaklari](K09-bolalar-uchun-it-va-til-togaraklari.md) | 10–16 yosh | 384 / 742 / 1 833 | [365-son qaror](../fondlar/vm-365-togaraklar.md) (markaz orqali); qolganiga — Chexiya, Yaponiya |
 | [K10. «Hamkorlik markazi» modeli](K10-hamkorlik-markazi-modeli.md) | ishsizlar | 208 / 1 028 / 3 839 | davlat to'lovni yozma tasdiqlasa |
-| [K11. Yashil ko'nikmalar](K11-yashil-ish-orinlari-konikmalari.md) | elektrikchilar | 303 / 603 / 1 501 | [Schneider jamg'armasi](../fondlar/schneider-electric-foundation.md), [GEF](../fondlar/gef-kichik-grantlar-dasturi.md) |
+| [K11. Yashil ko'nikmalar](K11-yashil-ish-orinlari-konikmalari.md) | elektrikchilar | 303 / 603 / 1 501 | [Kanada](../fondlar/kanada-cfli.md), [Schneider jamg'armasi](../fondlar/schneider-electric-foundation.md), [GEF](../fondlar/gef-kichik-grantlar-dasturi.md) |
 | [K12. Yoshlar bandligi va tadbirkorligi](K12-yoshlar-bandligi-va-tadbirkorligi.md) | 18–30 yosh | 389 / 815 / 1 605 | tashabbusli loyiha |
 
 **Qaysi biridan boshlash (tavsiya):** K04 kichik varianti — markaz ochilgan, hokimlik bilan kelishuv bor, summa tanlovsiz shartnoma chegarasidan (440 mln so'm) past. Keyin K02 va K06: o'quv bazasi hamkor markazlarda tayyor, pulsiz vositalarga hozir ariza bersa bo'ladi.
