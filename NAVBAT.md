@@ -33,18 +33,18 @@ Tartib yuqoridan pastga; bir bosqich ichidagi bandlar parallel bajariladi. Band 
 - [ ] G3-03 — TAQVIM.md, _INDEKS.md, fondlar.csv (python3 tools/tekshir.py --indeks)
 
 ## G4 — loyiha konsepsiyalari
-- [ ] G4-K01 — Ishsiz va Ijtimoiy reyestrdagi fuqarolarni bepul kasbga o'qitish va ishga joylashtirish
-- [ ] G4-K02 — Nogironligi bor yoshlar uchun raqamli ko'nikmalar, ingliz tili va masofaviy ish
-- [ ] G4-K03 — Kam ta'minlangan ayollar uchun kasb va o'zini o'zi band qilish
-- [ ] G4-K04 — «Hamkorlik maydoni»ni kengaytirish
-- [ ] G4-K05 — Norasmiy tajribaga ega ishchilar malakasini baholash va tan olish
-- [ ] G4-K06 — Sun'iy intellekt savodxonligi
-- [ ] G4-K07 — Qaytgan mehnat migrantlarini qayta kasbga o'qitish
-- [ ] G4-K08 — O'zbek tilida ochiq onlayn kasb kurslari
-- [ ] G4-K09 — Ijtimoiy himoyaga muhtoj oilalar farzandlari uchun IT va til to'garaklari
-- [ ] G4-K10 — «Hamkorlik markazi» modeli
-- [ ] G4-K11 — Yashil ish o'rinlari uchun ko'nikmalar
-- [ ] G4-K12 — Yoshlar bandligi va tadbirkorligi
+- [x] G4-K01 — Ishsiz va Ijtimoiy reyestrdagi fuqarolarni bepul kasbga o'qitish va ishga joylashtirish
+- [x] G4-K02 — Nogironligi bor yoshlar uchun raqamli ko'nikmalar, ingliz tili va masofaviy ish
+- [x] G4-K03 — Kam ta'minlangan ayollar uchun kasb va o'zini o'zi band qilish
+- [x] G4-K04 — «Hamkorlik maydoni»ni kengaytirish
+- [x] G4-K05 — Norasmiy tajribaga ega ishchilar malakasini baholash va tan olish
+- [x] G4-K06 — Sun'iy intellekt savodxonligi
+- [x] G4-K07 — Qaytgan mehnat migrantlarini qayta kasbga o'qitish
+- [x] G4-K08 — O'zbek tilida ochiq onlayn kasb kurslari
+- [x] G4-K09 — Ijtimoiy himoyaga muhtoj oilalar farzandlari uchun IT va til to'garaklari
+- [x] G4-K10 — «Hamkorlik markazi» modeli
+- [x] G4-K11 — Yashil ish o'rinlari uchun ko'nikmalar
+- [x] G4-K12 — Yoshlar bandligi va tadbirkorligi
 
 ## G5 — tashkilot to'plami
 - [x] G5-01 — profillar: o'zbek, ingliz, rus (1 betlik va 3 betlik)

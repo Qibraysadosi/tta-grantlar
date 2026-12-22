@@ -2,7 +2,7 @@
 
 **Bir gapda:** kasbini amalda biladigan, lekin hujjati yo'q ustalarga bepul maslahat, amaliy sinov va yetishmagan qismiga qisqa kurs beramiz; natijada ular malakasini hujjat bilan isbotlay oladi.
 
-> **Yangi yo'nalish, hamkor kerak.** Rais bilan bog'liq hamkor malakani baholash markazi ochishni rejalashtirgan (uch kasb bo'yicha), markaz hali ishlamaydi. Baholashga ruxsatni kim va qancha vaqtda beradi — [TEKSHIRILSIN]. Ruxsatli baholovchi topilmaguncha ariza topshirilmaydi.
+> **Yangi yo'nalish, hamkor kerak.** Asosiy yo'l — tajribali va ruxsatli mustaqil (Rais bilan bog'liq bo'lmagan) baholash markazi, bor-yo'qligi hali aniqlanmagan. Rais bilan bog'liq hamkor rejalashtirgan markaz (uch kasb) hali ishlamaydi: faqat tajriba to'plagach va ochiq tanlov orqali qatnashadi. Baholashga ruxsatni kim va qancha vaqtda beradi — [TEKSHIRILSIN]. Ruxsatli baholovchi topilmaguncha ariza topshirilmaydi.
 
 ## 1. Muammo
 
@@ -14,9 +14,9 @@ Ko'p usta kasbni ustozidan yoki ish joyida o'rgangan: ishni biladi, hujjati yo'q
 
 Ko'lami, butun mamlakat bo'yicha:
 
-- 2022-yilda ishchi kuchining taxminan 41 foizi, 6 millionga yaqin odam, norasmiy ishlagan (Bandlik vazirligi ma'lumoti, matbuot orqali); 2023-yilda qishloq xo'jaligidan tashqarida ishlaydigan ayollarning 51 foizi norasmiy band bo'lgan ([Birlashgan Millatlar Tashkiloti Taraqqiyot dasturi, 2025](https://www.undp.org/sites/g/files/zskgke326/files/2025-10/report_informal_economy_eng.pdf)). Shu hisobotda norasmiylik Toshkent shahri va viloyatida eng past deyilgan (foizi berilmagan), loyiha hududi esa aynan shu: ehtiyoj mamlakat o'rtachasidan past bo'lishi mumkin.
+- Bandlik vazirligi ma'lumotiga ko'ra (matbuot orqali), 2022-yilda O'zbekistonda ishchi kuchining taxminan 41 foizi, 6 millionga yaqin odam, norasmiy ishlagan. 2023-yil holatiga ko'ra, qishloq xo'jaligidan tashqarida ishlaydigan ayollarning 51 foizi norasmiy band bo'lgan. Toshkent shahri va viloyatida norasmiylik boshqa hududlardagidan past, lekin hududlar bo'yicha foiz e'lon qilinmagan ([Birlashgan Millatlar Tashkiloti Taraqqiyot dasturi, 2025](https://www.undp.org/sites/g/files/zskgke326/files/2025-10/report_informal_economy_eng.pdf)); loyiha hududi aynan shu: ehtiyoj mamlakat o'rtachasidan past bo'lishi mumkin.
 - 2024-yilda so'ralgan, kamida 5 xodimi bor xususiy korxonalarning faqat 19,3 foizi xodimlarini rasman o'qitgan, Yevropa va Markaziy Osiyoda bu o'rtacha 36,2 foiz ([Jahon banki, 2025](https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uzbekistan-2024.pdf)). Kasbiy ma'lumoti yo'q ishchilar ulushi hali topilmagan.
-- 2023-yil 1-sentabrda taxminan 2,118 million fuqaro chet elda ishlagan (Tashqi mehnat migratsiyasi agentligi ma'lumoti, [Yevropa ta'lim jamg'armasi, 2026](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf) orqali); qaytganlar soni hali topilmagan.
+- Tashqi mehnat migratsiyasi agentligi ma'lumotiga ko'ra, 2023-yil 1-sentabrda taxminan 2,118 million fuqaro chet elda ishlagan, shundan 702,9 mingi yoshlar ([Yevropa ta'lim jamg'armasi, 2026](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf) orqali); qaytganlar soni bizga hali ma'lum emas.
 - Oxirgi yilda nechta odam malaka hujjati olgani hali ma'lum emas: son arizadan oldin Kambag'allikni qisqartirish va bandlik vazirligidan olinadi.
 
 ## 2. Maqsadli guruh
@@ -60,11 +60,11 @@ Avval bilgani tekshiriladi, keyin faqat yetishmagani o'rgatiladi.
 
 | № | Nima | Kim | Loyiha oyi: kichik / o'rta / katta |
 |---|---|---|---|
-| 1 | Ruxsat va kasbiy standartni ko'rish, baholash va o'quv markazi bilan shartnoma | boshqaruv organi raissiz, loyiha rahbari | 1 / 1 / 1 |
+| 1 | Ruxsat va kasbiy standartni ko'rish, mustaqil baholash markazi va o'quv markazi bilan shartnoma (tanlov arizadan oldin o'tadi) | Boshqaruv organi Raissiz, loyiha rahbari | 1 / 1 / 1 |
 | 2 | Har kasbga varaq, portfel shakli, video | kasb eksperti | 1 / 1 / 1–2 |
 | 3 | E'lon (ustalar guruhlari, qurilish bozorlari) va qabul | loyiha rahbari, maslahatchi | 1–4 / 1–7 / 2–16 |
 | 4 | Maslahat va portfel | maslahatchi | 2–5 / 2–8 / 3–17 |
-| 5 | Amaliy sinov, kuniga 6 nomzod | baholash markazi | 3–5 / 3–8 / 4–17 |
+| 5 | Amaliy sinov, kuniga 6 nomzod | mustaqil baholash markazi | 3–5 / 3–8 / 4–17 |
 | 6 | Qisqa kurs (12 kishi, 10 kun), qayta sinov | o'quv markazi; baholash markazi | 4–6 / 4–9 / 5–18 |
 | 7 | Hujjat va ishga ulash | maslahatchi | 4–9 / 4–12 / 5–24 |
 | 8 | Sinovlarni tekshirish; 3 va 6 oylik so'rov | mustaqil tekshiruvchi; loyiha rahbari | 3–9 / 3–12 / 4–24 |
@@ -121,14 +121,14 @@ Hisob: TAXMINIY, mln so'm, miqdor × birlik narx ([narxlar.md](../shablonlar/nar
 
 **Bor:** assotsiatsiyaning Toshkent viloyati bo'linmasi 2026-yilda 340 mln so'mlik davlat ijtimoiy buyurtmasini yutgan (mavzusi boshqa — kovorking). Rais bilan bog'liq hamkor markazlar kasbga o'qitadi va vakansiyalar portalini yuritadi; bu ularning ishi, assotsiatsiyaniki emas.
 
-**Yetishmaydi:** ruxsatli baholovchi, kasb ekspertlari, rais bilan bog'liq bo'lmagan o'quv markazi, ish beruvchilar va migratsiya xizmati bilan kelishuv. [EGASI TO'LDIRADI: qaysi uch kasb, ruxsat olish qaysi bosqichda].
+**Yetishmaydi:** tajribali va ruxsatli mustaqil baholash markazi, kasb ekspertlari, Rais bilan bog'liq bo'lmagan o'quv markazi, ish beruvchilar va migratsiya xizmati bilan kelishuv. [EGASI TO'LDIRADI: qaysi uch kasb, rejadagi markaz ruxsat olishning qaysi bosqichida].
 
-**Rais bilan bog'liq markazga pul (TAXMINIY).** Rejadagi markaz baholasa, unga 32,4 / 81 / 259,2 mln so'm o'tadi, byudjetning 14–16 foizi. Mustaqil markaz baholasa, bog'liq o'quv markazi kurs o'tishi mumkin: 16,8 / 42 / 134,4 mln. Bu arizaning o'zida ochiq aytiladi. Himoya ([02-hujjat, 4.4-band](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md)):
+**Rais bilan bog'liq markazga pul (TAXMINIY).** Baholash haqi (32,4 / 81 / 259,2 mln so'm, byudjetning 14–16 foizi) mustaqil markazga o'tadi. Bog'liq o'quv markazi kurs o'tishi mumkin: 16,8 / 42 / 134,4 mln, 8–9 foiz. Rejadagi markaz keyin baholashga kirsa, kursni bog'liq bo'lmagan markaz o'tadi. Bu arizaning o'zida ochiq aytiladi. Himoya ([02-hujjat, 4.4-band](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md)):
 
-- hamkor va summani boshqaruv organi raissiz tasdiqlaydi, shartnoma va to'lovni belgilangan a'zo imzolaydi, rais ishni qabul qilmaydi;
-- siyosat ijrochidan tajriba, jihoz va ruxsatnoma talab qiladi: yangi markaz ularni ko'rsatmaguncha mustaqil markaz tanlanadi;
-- loyiha rahbari va maslahatchi rais bilan bog'liq markazda ishlamaydi;
-- narx kamida ikkita mustaqil narx bilan solishtiriladi, 50 mln so'mdan yuqorisiga ochiq tanlov o'tadi ([03-hujjat](../tashkilot/siyosatlar/03-xaridlar-tartibi.md));
+- hamkor va summani Boshqaruv organi Raissiz tasdiqlaydi, shartnoma va to'lovni belgilangan a'zo imzolaydi, Rais ishni qabul qilmaydi;
+- siyosat ijrochidan tajriba, jihoz va ruxsatnoma talab qiladi: ularsiz rejadagi markaz baholashga qo'yilmaydi;
+- loyiha rahbari va maslahatchi Rais bilan bog'liq markazda ishlamaydi;
+- narx kamida ikkita mustaqil narx bilan solishtiriladi; 50 mln so'mdan ko'p bo'lsa (o'rta va kattada baholash, kattada kurs), hamkor ochiq tanlov bilan aniqlanadi, markaz ham qatnashishi mumkin, Rais qarorda qatnashmaydi ([03-hujjat](../tashkilot/siyosatlar/03-xaridlar-tartibi.md));
 - oldindan to'lov yo'q: mustaqil tekshiruvchi qabul qilgan ishga to'lanadi, sinovlar soni shartnomada cheklanadi;
 - markazni ochish, jihozlash va ruxsat olish grantdan to'lanmaydi;
 - davlat to'lagan sinov yoki kurs grantga yozilmaydi.
@@ -138,14 +138,14 @@ Hisob: TAXMINIY, mln so'm, miqdor × birlik narx ([narxlar.md](../shablonlar/nar
 ## 8. Barqarorlik
 
 - Varaq, portfel shakli va videolar saytda ochiq qoladi, K01 va K07 da ham ishlatsa bo'ladi.
-- Sinov pullik davom etadi: nomzod yoki ish beruvchi to'laydi. Davlat vaucheri baholashni qoplaydimi — [TEKSHIRILSIN]. Rais bilan bog'liq markaz bundan daromad oladi, donorga bu ham aytiladi.
+- Sinov mustaqil markazda pullik davom etadi: nomzod yoki ish beruvchi to'laydi. Davlat vaucheri baholashni qoplaydimi — [TEKSHIRILSIN]. Rejadagi markaz keyin bundan daromad olsa, donorga bu ham aytiladi.
 - Maslahat o'zini qoplamaydi: yangi mablag' topilmasa, to'xtaydi.
 
 ## 9. Xavflar
 
 | Xavf | Ehtimoli | Ta'siri | Nima qilamiz |
 |---|---|---|---|
-| **Asosiy: rejadagi markaz ruxsat olmaydi yoki kechikadi** | yuqori | yuqori | Ruxsat ko'rilmaguncha shartnoma ham, qabul ham yo'q. Zaxira — rais bilan bog'liq bo'lmagan ruxsatli markaz (bor-yo'qligi hali aniqlanmagan), roziligi arizadan oldin yozma olinadi. Ikkalasi bo'lmasa, ariza topshirilmaydi |
+| **Asosiy: tajribali va ruxsatli mustaqil baholash markazi topilmaydi** | yuqori | yuqori | Ruxsati ko'rilib, roziligi arizadan oldin yozma olinadi, ungacha shartnoma ham, qabul ham yo'q. Rejadagi markaz o'rnini bosmaydi: tajribasi yo'q. Topilmasa, ariza topshirilmaydi |
 | Ish beruvchi yoki boshqa davlat hujjatni tan olmaydi | o'rta | yuqori | Kasb ish beruvchilar bilan tanlanadi; hujjat nimani kafolatlamasligi oldindan aytiladi |
 | Yengil baho yoki pulga berilgan hujjat | o'rta | yuqori | Qayta baholashda 10 foizdan ko'p ish farq qilsa, sinov to'xtaydi, sababi tekshiriladi |
 | Ustalar kelmaydi | o'rta | o'rta | E'lon tanish ustalar orqali; ikki oyda reja yarmi to'lmasa, kanal almashtiriladi |

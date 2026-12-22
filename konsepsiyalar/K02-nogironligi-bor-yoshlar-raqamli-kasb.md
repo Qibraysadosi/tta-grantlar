@@ -13,8 +13,8 @@ Bepul kurs bor: hamkor o'quv markazlari axborot texnologiyalari (IT: sun'iy inte
 Ko'lami, butun mamlakat bo'yicha:
 
 - 2025-yilda nogironligi bor 1 063,1 ming kishi hisobda bo'lgan, shundan 170,4 mingi — 18 yoshgacha bolalar; ayollar — 45,3 foiz ([Statistika qo'mitasi, 2026](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf)). 18–30 yoshlilar soni hali topilmagan.
-- 2022-yilgi so'rovga ko'ra, 15–24 yoshli hamma erkaklarning 40 foizi, ayollarning taxminan 13 foizi ishlagan ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)); bu yoshda ko'plar hali o'qiydi. Nogironligi bor yoshlarning bandligi bizga hali noma'lum: boshlang'ich holat ro'yxatga olishda yoziladi.
-- Aholining 90 foizi internetdan foydalanadi (2024, [Jahon banki, 2026](https://data.worldbank.org/country/uzbekistan)), lekin bu uyda kompyuter borligini ham, nogironligi bor odamlarning ahvolini ham ko'rsatmaydi: ehtiyoj qabulda so'raladi. Raqam 6-bo'limdagi «internet puli qatnashchilarning yarmiga» degan taxminni kuchsizlantiradi.
+- 2022-yilgi so'rovga ko'ra, 15–24 yoshli erkaklarning 40 foizi, ayollarning 13 foizi ishlagan ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)); bu yoshda ko'plar hali o'qiydi. Nogironligi bor yoshlarning bandligi bizga hali ma'lum emas: boshlang'ich holat ro'yxatga olishda yoziladi.
+- Aholining 90 foizi internetdan foydalanadi (2024, [Jahon banki, 2026](https://data.worldbank.org/country/uzbekistan)), lekin bu uyda kompyuter borligini ham, nogironligi bor odamlarning ahvolini ham ko'rsatmaydi: ehtiyoj qabulda so'raladi. Raqam «internet puli yarmiga» taxminini (6-bo'lim) kuchsizlantiradi.
 - 341-son qaror bo'yicha kursni tugatgan va ish topganlar soni ham bizga noma'lum: loyiha o'z qatnashchilari natijasini birinchi guruhdan boshlab o'zi sanaydi.
 
 ## 2. Maqsadli guruh
@@ -34,7 +34,7 @@ Kim chetda qolishi mumkin va chorasi:
 
 ## 3. Yechim
 
-Kursni davlat to'laydi deb olindi, qaror matni o'qilmagan [TEKSHIRILSIN]. Arizadan oldin «davlat to'laydi / grant to'laydi» ro'yxati tuziladi, davlat qoplagan satr grantdan chiqariladi. Grant uch narsani qo'shadi:
+341-son qaror matni hali o'qilmagan [TEKSHIRILSIN], kursni davlat to'laydi deb olindi: to'lamasa, byudjet 48,8 / 122 / 292,8 mln so'mga oshadi (TAXMINIY; har guruhga dars (80 soat N06, 40 soat N07) 10,8, yarim kunlik xona (3 oy, N10) 9, material (N14) 3 mln so'm, ustiga 7 foiz). Arizadan oldin «davlat to'laydi / grant to'laydi» ro'yxati tuziladi, davlat qoplagan satr grantdan chiqariladi. Grant uch narsani qo'shadi:
 
 1. **Qulay shakl.** Material va ish platformasini nogironligi bor sinovchilar tekshiradi, videoga taglavha va imo-ishora tarjimasi qo'shiladi.
 2. **Uydan o'qish.** Bu — tanlov, majburiyat emas: istagan odam markazga keladi.
@@ -42,9 +42,11 @@ Kursni davlat to'laydi deb olindi, qaror matni o'qilmagan [TEKSHIRILSIN]. Arizad
 
 **«Biz haqimizda — bizsiz emas».** Hamkor tashkilot faqat oluvchi emas: u haq oladi (byudjetning 11–14 foizi) va besh kishilik Loyiha kengashini boshqaradi; kamida uch a'zoning nogironligi bor, markaz vakili kirmaydi. Kengash qabul mezonini va moslashtirish puli nimaga ketishini belgilaydi, u qulay emas degan material darsga chiqmaydi.
 
-**Guruh 10–12 kishi:** o'qituvchi har xil yordamchi dasturda ishlayotganlarga alohida ko'rsatadi, tarjimonni kutadi, onlayn ulanganlarni ham ko'radi. 90 daqiqalik darsda bir kishiga 12 kishilik guruhda 7,5, 20 kishilikda 4,5 daqiqa tegadi.
+**Guruh 10–12 kishi:** o'qituvchi har xil yordamchi dasturda ishlayotganlarga alohida ko'rsatadi, tarjimonni kutadi, onlayn ulanganlarni ham ko'radi. 90 daqiqada 12 kishilik guruhda har kimga 7,5, 20 kishilikda 4,5 daqiqa tegadi.
 
 **Dalil.** Kuzatuv qo'shilgan kurs yaxshiroq natija berishi — taxmin [TEKSHIRILSIN: «supported employment» tadqiqotlari, Xalqaro mehnat tashkiloti].
+
+**[K06](K06-suniy-intellekt-savodxonligi.md) dan farqi:** u — 18–30 soatlik savodxonlik kursi, ish va'da qilmaydi; bu loyiha nogironligi bor yoshni moslashtirilgan sharoitda birinchi daromadgacha kuzatadi.
 
 ## 4. Faoliyatlar
 
@@ -55,13 +57,13 @@ Oylar — kichik variantda; davlat kursi — 3 oy, 40 kun, 120 soat (taxmin).
 3. **Qabul** (2-oy): UZTIRA e'lon beradi, sharoit so'rovlarini bajaradi, noutbuk tarqatadi.
 4. **Kurs** (3–5-oy): markaz davlat puliga dars beradi, tarjimon haqi grantdan.
 5. **Portfolio darslari** (5–6-oy): markaz grant puliga onlayn 40 soat IT va 20 soat ish yozishmasi uchun ingliz tili o'tadi.
-6. **Mentorlik** (6–9-oy): tajribali mutaxassis har bitiruvchiga 12 soat ajratadi: profil, narx, shartnoma, soliq.
+6. **Mentorlik** (6–9-oy): tajribali mutaxassis har bitiruvchiga 12 soat ajratadi: profil, narx, shartnoma, soliq. Mentor avval tekshiruv va treningdan o'tadi, qoidalarga imzo qo'yadi ([05-siyosat](../tashkilot/siyosatlar/05-bolalar-va-zaif-guruhlar-himoyasi.md) loyihasi, 4.3-band).
 7. **Ish beruvchilar bilan ish** (4–9-oy): maslahatchi va hamkor tashkilot buyurtma topadi, ish joyi va jadvalni moslashga yordam beradi.
 8. **Tekshiruv** (3–9-oy): mustaqil tekshiruvchi davomat va natijani tasdiqlaydi; so'rov kursdan 3 va 6 oy keyin (muddatga sig'magani donorga xatda beriladi).
 
 ## 5. Natijalar va ko'rsatkichlar
 
-Hammasi reja, TAXMINIY. Boshlang'ich qiymat ro'yxatga olishda o'lchanadi.
+Hammasi reja, TAXMINIY.
 
 | Natija | Ko'rsatkich | Maqsad (kichik / o'rta / katta) | Qanday o'lchanadi |
 |---|---|---|---|
@@ -80,9 +82,9 @@ Ta'riflar [monitoring tartibidan](../tashkilot/siyosatlar/09-monitoring-va-bahol
 
 | Variant | Muddat | Qamrov | Taxminiy byudjet darajasi |
 |---|---|---|---|
-| Kichik | 9 oy | 24 kishi, 2 guruh, 1 qabul | TAXMINIY: 317,6 mln so'm, 26 300 AQSh dollari |
-| O'rta | 12 oy | 60 kishi, 5 guruh, 2 qabul | TAXMINIY: 743,3 mln so'm, 61 600 dollar |
-| Katta | 20 oy | 144 kishi, 12 guruh, 4 qabul | TAXMINIY: 1 655,9 mln so'm, 137 200 dollar |
+| Kichik | 9 oy | 24 kishi, 2 guruh, 1 qabul | TAXMINIY: 318,5 mln so'm, 26 400 AQSh dollari |
+| O'rta | 12 oy | 60 kishi, 5 guruh, 2 qabul | TAXMINIY: 744,3 mln so'm, 61 700 dollar |
+| Katta | 20 oy | 144 kishi, 12 guruh, 4 qabul | TAXMINIY: 1 677,1 mln so'm, 138 900 dollar |
 
 Hisob, mln so'm (N-kodlar — [birlik narxlar](../shablonlar/narxlar.md)):
 
@@ -100,19 +102,21 @@ Hisob, mln so'm (N-kodlar — [birlik narxlar](../shablonlar/narxlar.md)):
 | Portfolio darsi, N06, N07: (40 × 0,1 + 20 × 0,07) × 2/5/12 guruh | 10,8 | 27,0 | 64,8 |
 | Mentor, N06 narxida: 0,1 × 204/504/1212 soat | 20,4 | 50,4 | 121,2 |
 | Maslahatchi, N09: 6,5 × 3/9/29 oy | 19,5 | 58,5 | 188,5 |
-| Monitoring, N04: 0,9 × 14/30/75 kun | 12,6 | 27,0 | 67,5 |
+| Monitoring, N04: 0,9 × 14/30/95 kun | 12,6 | 27,0 | 85,5 |
 | E'lon, N21: 3 × 1/2/4 oy | 3,0 | 6,0 | 12,0 |
+| Yurist, N25: 0,9 × 1/1/2 kun | 0,9 | 0,9 | 1,8 |
 | Audit, N20: 25 × 0/1/2 | — | 25,0 | 50,0 |
-| Ma'muriy: 7 foiz × 296,8/694,7/1547,6 | 20,8 | 48,6 | 108,3 |
-| **Jami** | **317,6** | **743,3** | **1 655,9** |
+| Ma'muriy: 7 foiz × 297,7/695,6/1567,4 | 20,8 | 48,7 | 109,7 |
+| **Jami** | **318,5** | **744,3** | **1 677,1** |
 
 Miqdorlar (taxmin):
 
 - rahbar yarim stavkada, kattada to'liq; buxgalter kichikda chorak, qolganida yarim; maslahatchi kichikda yarim, kattada ikki kishi;
 - tarjimon — 1/2/4 guruhga 180 soat, har videoga 2 soat;
-- noutbuk — har uchinchi kishiga, kattada 12 tasi qayta beriladi; internet (7 oy) va yo'lkira (40 kun) — yarmiga.
+- noutbuk — har uchinchi kishiga, kattada 12 tasi qayta beriladi; internet (7 oy) va yo'lkira (40 kun) — yarmiga;
+- kattada monitoringning 20 kuni — tashqi baholash.
 
-**Bir kishiga** (jami ÷ boshlaganlar): 13,2 / 12,4 / 11,5 mln so'm yoki 1 096 / 1 026 / 953 dollar. Kichikda: boshqaruv va nazorat — 4,3; noutbuk, internet, yo'lkira — 2,8; hamkor tashkilot, video — 2,3; portfolio, mentor, maslahatchi — 2,1; moslashtirish — 1,7 mln. Moslashtirish ulushi 11–13 foiz (odatda 3–5): u hamma qatnashchiga kerak.
+**Bir kishiga** (jami ÷ boshlaganlar): 13,3 / 12,4 / 11,6 mln so'm yoki 1 100 / 1 028 / 965 dollar. Kichikda: boshqaruv va nazorat — 4,4; noutbuk, internet, yo'lkira — 2,8; hamkor tashkilot, video — 2,3; portfolio, mentor, maslahatchi — 2,1; moslashtirish — 1,7 mln. Moslashtirish ulushi 11–13 foiz (odatda 3–5): u hamma qatnashchiga kerak.
 
 Kichikdan boshlash tavsiya etiladi: yo'nalish yangi. Birinchi daromad maqsadining 80 foizi bajarilsa, o'rtaga o'tiladi.
 
@@ -122,15 +126,14 @@ Kichikdan boshlash tavsiya etiladi: yo'nalish yangi. Birinchi daromad maqsadinin
 
 **Yetishmaydi:** assotsiatsiyaning o'zida nogironligi bor shaxslar bilan ishlash va masofaviy ish topish tajribasi ko'rsatilmagan — yangi yo'nalish, hamkor kerak: nogironligi bor shaxslar tashkiloti (yozma kelishuv arizadan oldin), imo-ishora tarjimonlari, ish beruvchilar. Noma'lum: [EGASI TO'LDIRADI: kursni tugatgan va ish topganlar soni; markaz binosi va saytning qulayligi].
 
-**Manfaatlar to'qnashuvi.** Kursni o'tadigan markaz assotsiatsiya raisi bilan bog'liq. Unga grantdan portfolio darslari uchun 10,8 / 27,0 / 64,8 mln so'm (byudjetning 3–4 foizi) o'tadi, loyiha unga davlat to'laydigan tinglovchi ham olib keladi. Hammasi arizada donorga aytiladi. Himoya ([02-siyosat](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) loyihasi, 4.4-band):
+**Manfaatlar to'qnashuvi.** Kursni o'tadigan markaz assotsiatsiya raisi bilan bog'liq. Unga grantdan portfolio darslari uchun ko'pi bilan 10,8 / 27,0 / 64,8 mln so'm (byudjetning 3–4 foizi) o'tadi, loyiha unga davlat to'laydigan tinglovchi ham olib keladi. Bu va Raisning markazdan daromadi arizada ochiq yoziladi. Himoya ([02-siyosat](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) loyihasi, 4.4-band; arizagacha tasdiqlanadi):
 
 - markaz va summani Boshqaruv organi Raissiz tasdiqlaydi;
+- kattada (kursni ham grant to'lasa — hamma variantda) 50 mln so'mdan ko'p o'tadi: hamkor ochiq tanlov bilan aniqlanadi, markaz ham qatnashishi mumkin, Rais qarorda qatnashmaydi;
 - narx kamida ikkita mustaqil taklif bilan solishtiriladi;
 - shartnoma va to'lovni Raisga bog'liq bo'lmagan a'zo imzolaydi, oldindan to'lov yo'q;
 - ishni mustaqil tekshiruvchi qabul qiladi;
 - mentor, maslahatchi, video va noutbuk markazdan olinmaydi.
-
-Siyosat arizagacha tasdiqlanishi kerak.
 
 ## 8. Barqarorlik
 
@@ -147,7 +150,7 @@ Siyosat arizagacha tasdiqlanishi kerak.
 | Buyurtma topilmasligi, oddiy ishni sun'iy intellekt bajarishi | yuqori | o'rta | mahalliy ish beruvchilar, tekshirish va tahrirlash ko'nikmasi |
 | Tarjimon yetishmasligi, ekran o'quvchi o'zbekchani yomon o'qishi | o'rta | yuqori | ikki tarjimon bilan kelishuv; 1-oyda sinov, ovozli nusxa |
 | Qatnashchi aldanishi, nogironligi haqidagi ma'lumot tarqalishi | o'rta | yuqori | mentor buyurtmachini tekshiradi; ma'lumot faqat rozilik bilan beriladi |
-| Daromad nafaqaga ta'sir qilishidan qo'rqish | o'rta | o'rta | yurist tayyorlagan tushuntirish varaqasi [TEKSHIRILSIN] |
+| Daromad nafaqaga ta'sir qilishidan qo'rqish | o'rta | o'rta | yurist (N25) tayyorlagan tushuntirish varaqasi [TEKSHIRILSIN] |
 
 ## 10. Mos fondlar
 
@@ -156,8 +159,10 @@ Siyosat arizagacha tasdiqlanishi kerak.
 | [Davlat ijtimoiy buyurtmasi](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) | 2026-yilda nogironligi bor o'quvchilarga kasb xonalari buyurtmasi chiqqan (440 mln so'm); mavzu va hududni davlat organi tanlaydi; kurs xarajati kiritilmaydi | kichik, o'rta |
 | [«Kusanone»](../fondlar/yaponiya-elchixonasi-kusanone.md) | nogironlik sohasida oluvchilari bor, lekin pul uskunaga beriladi | o'rta: faqat noutbuk va yordamchi vosita, 160 mln so'm (13 300 dollar) |
 | [DataCamp Donates](../fondlar/datacamp-donates.md) | bir yillik bepul o'quv litsenziyasi; tili va ekran o'quvchiga mosligi avval sinaladi | hammasi, pulsiz |
+| [Nippon Foundation](../fondlar/nippon-foundation-grantlari.md) | nogironlik — Markaziy Osiyo uchun ustuvor sohasi; kim ola olishi, summasi va muddati yozilmagan | o'rta, katta |
+| [Britaniya kengashi, DIP](../fondlar/britaniya-kengashi-ozbekiston.md) | 25 000 funtgacha, universitetdagi inklyuziyaga; 2026-yilgi qabul yopilgan | kichik, faqat sherik sifatida |
 
-Katta variantga bazada mos fond hali yo'q.
+Kattaga hajmi aniq mos fond bazada hali yo'q.
 
 ## Manbalar
 

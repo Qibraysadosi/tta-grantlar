@@ -11,7 +11,7 @@ Ko'lami, mamlakat bo'yicha: ishsizlik 2025-yilda 4,6 foiz ([Jahon banki, 2026](h
 Taxminimizcha, odam uch joyda to'xtab qoladi:
 
 1. **Kursdan oldin** kasbni ish beruvchi talabiga emas, kurslar ro'yxatiga qarab tanlaydi.
-2. **Kurs paytida** yo'lkirasi yoki bolasini qoldiradigan joyi yo'qligi uchun tashlab ketadi. O'zbekistonda mehnatga layoqatli, lekin ishlamayotgan ayollarning taxminan 75 foizi sabab deb uy ishi va parvarishni aytgan (2022-yilgi so'rov, kurs haqida emas; [Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
+2. **Kurs paytida** yo'lkirasi yoki bolasini qoldiradigan joyi yo'qligi uchun tashlab ketadi. O'zbekistonda mehnatga layoqatli yoshdagi, lekin ishlamayotgan ayollarning taxminan 75 foizi buning sababi uy ishi va parvarish ekanini aytgan (2022-yilgi so'rov, kurs haqida emas; [Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
 3. **Kursdan keyin** tajribasi, asbobi, tanish ish beruvchisi bo'lmaydi.
 
 Bu taxmin birinchi oyda hamkor markazlarni bitirgan 20 kishi bilan (roziligi olinib) suhbatda tekshiriladi.
@@ -31,7 +31,7 @@ Loyiha vaucher kursiga u to'lamaydigan bosqichlarni qo'shadi; K03 va K07 o'qitis
 | Xarajat | Kim to'laydi |
 |---|---|
 | O'qituvchi, sinf, dars materiali, yakuniy sinov | vaucher; grantdan 0 so'm |
-| Kasb suhbati, ish beruvchi kelishuvi, amaliyot ustozi, ish topishda yordam, kuzatuv | grant |
+| Kasb suhbati, ish beruvchi kelishuvi, amaliyot ustozi va sug'urtasi, ish topishda yordam, kuzatuv | grant |
 | Yo'lkira, bola qarovi, asbob to'plami | grant, agar shu odamga vaucher, nafaqa yoki subsidiya ayni narsani bermagan bo'lsa |
 | Vaucher shartnomasi markazga yuklagan ish | markaz; grantdan 0 so'm |
 
@@ -39,7 +39,7 @@ Loyiha vaucher kursiga u to'lamaydigan bosqichlarni qo'shadi; K03 va K07 o'qitis
 
 **Vaucher bor, grant nimaga kerak?** Uch ishga: odam kursni tashlab ketmasligi, ish beruvchigacha yetib borishi, natijani markazdan mustaqil odam tekshirishi. Foydasi solishtiriladi: shu markazlarda faqat vaucher bilan o'qigan bitiruvchilar ham, roziligi bilan, shu savollarga javob beradi (guruhlar aynan bir xil emas, farq taxminiy). Farq chiqmasa, buni hisobotda yozamiz va kengaytirishga pul so'ramaymiz.
 
-**Nega ishlashi mumkin.** Dalil aralash. Kambag'allikka qarshi dasturlarni sinaydigan J-PAL markazi sharhidagi 28 tadqiqotda ko'p kurslar bandlik va daromadni biroz oshirgan, ba'zilarining ta'siri keyin yo'qolgan. Taqqoslash guruhiga nisbatan daromad Keniyada ish beruvchiga yo'llanma olganlarda 40 foiz, Kolumbiyada amaliyot qo'shilgan dasturda 12 foizcha (rasmiy daromad) yuqori; ishli bo'lish ehtimoli Keniyadagi xususiy sektor dasturida yosh erkaklarda 15 foiz yuqori, ayollarda noaniq ([J-PAL, 2023](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes)). Bizda qatnashchilarning kamida yarmi — ayol: bu dalil 40 foizlik bandlik maqsadini tasdiqlamaydi. O'zimizda dalil yo'q: kichik variantdan boshlash ma'qul.
+**Nega ishlashi mumkin.** J-PAL (kambag'allikka qarshi dasturlarni sinaydigan xalqaro tadqiqot markazi) kim o'qishi qur'a bilan hal qilingan 28 ta tadqiqotni ko'rib chiqqan: natija aralash, ko'p kurslar bandlik va daromadni oz bo'lsa ham oshirgan, ba'zilarining ta'siri vaqt o'tib yo'qolgan. Kursga kasb maslahati yoki ish beruvchiga yo'llanma qo'shilgan beshta tadqiqotdan uchtasida bandlik yaxshilangan. Keniyada raqamli ko'nikma kursidan keyin ish beruvchiga yo'llanma olganlarning daromadi taqqoslash guruhinikidan 40 foiz, Kolumbiyada sinf darsi va ish joyidagi amaliyotdan iborat dasturga taklif qilinganlarning rasmiy ishdagi daromadi bir necha yildan keyin taxminan 12 foiz yuqori bo'lgan. Ishli bo'lish ehtimoli Keniyadagi xususiy sektor dasturida yosh erkaklarda 15 foiz yuqori, ayollarda noaniq ([J-PAL, 2023](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes)). Bizda qatnashchilarning kamida yarmi — ayol: bu dalil 40 foizlik bandlik maqsadini tasdiqlamaydi. O'zimizda dalil yo'q: kichik variantdan boshlash ma'qul.
 
 ## 4. Faoliyatlar
 
@@ -47,7 +47,7 @@ Loyiha vaucher kursiga u to'lamaydigan bosqichlarni qo'shadi; K03 va K07 o'qitis
 2. **Kasb tanlash suhbati** — kursdan oldin, 1 soat, maslahatchi. Kasbning daromadi va qiyin tomoni aytiladi, reja yoziladi: hujjat, yo'l, ishga chiqqach bolaga kim qaraydi.
 3. **Kurs** — taxminan 3 oy, hamkor o'quv markazi, vaucher hisobidan.
 4. **Kurs paytida yordam** — maslahatchi. Mezon bo'yicha muhtoj qatnashchiga kelgan kuni uchun yo'lkira; 10 bolagacha bolalar xonasi: qarovchi va ikkinchi katta odam — hamkor markazning navbatchi xodimi (grantdan haq olmaydi), ikkalasi oldindan tekshiriladi ([05-siyosat](../tashkilot/siyosatlar/05-bolalar-va-zaif-guruhlar-himoyasi.md) loyihasi); ikki kun kelmagan odamga qo'ng'iroq.
-5. **Amaliyot** — kursdan keyin 10 ish kuni, ish beruvchining ustozi. Odam bepul ishchiga aylanmasligi uchun uzaytirilmaydi.
+5. **Amaliyot** — kursdan keyin 10 ish kuni, ish beruvchining ustozi; qatnashchi sug'urtalanadi. Odam bepul ishchiga aylanmasligi uchun uzaytirilmaydi.
 6. **Asbob to'plami** — amaliyotdan keyin, loyiha rahbari. Asbobsiz ish boshlay olmaydigan bitiruvchiga (masalan, sartarosh, vizajist) dalolatnoma bilan.
 7. **Ish topishda yordam** — kursdan keyin 3 oy, maslahatchi: rezyume, suhbat, vakansiyalar portali, o'zini o'zi band qilganlar ro'yxatiga yozilish.
 8. **Kuzatuv** — kursdan 3 va 6 oy keyin. Loyiha rahbari sanaydi, mustaqil tekshiruvchi tasdiqlaydi; markaz va maslahatchi o'z natijasini sanamaydi.
@@ -80,9 +80,9 @@ Kichikda va o'rtaning ikkinchi oqimida 6 oylik natija loyihadan keyin chiqadi, d
 
 | Variant | Muddat | Qamrov | Taxminiy byudjet darajasi |
 |---|---|---|---|
-| Kichik | 9 oy | 40 kishi: 1 oqim, 2 guruh | TAXMINIY: 243,7 mln so'm, 20 200 AQSh dollari |
-| O'rta | 12 oy | 120 kishi: 2 oqim, 6 guruh | TAXMINIY: 658,6 mln so'm, 54 600 AQSh dollari |
-| Katta | 21 oy | 240 kishi: 4 oqim, 12 guruh | TAXMINIY: 1 208,7 mln so'm, 100 100 AQSh dollari |
+| Kichik | 9 oy | 40 kishi: 1 oqim, 2 guruh | TAXMINIY: 247,0 mln so'm, 20 500 AQSh dollari |
+| O'rta | 12 oy | 120 kishi: 2 oqim, 6 guruh | TAXMINIY: 668,6 mln so'm, 55 400 AQSh dollari |
+| Katta | 21 oy | 240 kishi: 4 oqim, 12 guruh | TAXMINIY: 1 256,6 mln so'm, 104 100 AQSh dollari |
 
 Guruh — 20 kishi, oqim — bir vaqtda o'qiydigan guruhlar. Muddat: 2 oy tayyorgarlik, har oqimga 3 oy, kuzatuv 3 oy (kattada 6), hisobot 1 oy.
 
@@ -97,19 +97,20 @@ Hisob (TAXMINIY), mln so'm: miqdor → summa. Narxlar — [narxlar.md](../shablo
 | Bolalar xonasi jihozi (N27) | 5 | 1 → 5 | 1 → 5 | 1 → 5 |
 | Asbob to'plami (N13) | 1,2 | 15 → 18 | 45 → 54 | 90 → 108 |
 | Ustoz, guruh (N05) | 3,6 | 2 → 7,2 | 6 → 21,6 | 12 → 43,2 |
+| Amaliyot sug'urtasi, kishi (N35) | 0,1 | 30 → 3 | 90 → 9 | 180 → 18 |
 | E'lon, oy (N21) | 3 | 2 → 6 | 4 → 12 | 8 → 24 |
 | Mustaqil tekshiruv, kun (N04) | 0,9 | 12 → 10,8 | 28 → 25,2 | 60 → 54 |
-| Audit (N20) | 25 | — | 1 → 25 | 1 → 25 |
-| Moslashtirish, yuqoridagidan | 4 foiz | 8,76 | 23,67 | 43,45 |
-| Ma'muriy, hammasidan | 7 foiz | 15,94 | 43,08 | 79,08 |
-| **Jami** | | **243,7** | **658,6** | **1 208,7** |
+| Audit (N20) | 25 | — | 1 → 25 | 2 → 50 |
+| Moslashtirish, yuqoridagidan | 4 foiz | 8,88 | 24,03 | 45,17 |
+| Ma'muriy, hammasidan | 7 foiz | 16,16 | 43,74 | 82,21 |
+| **Jami** | | **247,0** | **668,6** | **1 256,6** |
 
-- Kichikda rahbar va buxgalter yarim hajmda; qolganida maslahatchi ikkita. Kattada tekshiruvning 20 kuni — tashqi baholash.
-- Yo'lkira: 10 kishi (guruhning yarmi) × 70 kun × 15 000. Bolalar xonasi: 3 oy × (qarovchi 4,5 + xona 6). Qarovchi bitta, chunki bola 10 tagacha ([K03](K03-ayollar-kasb-va-ozini-ozi-band-qilish.md) da 20 tagacha, ikkita). Jihoz bir marta olinadi: xona bitta, markaz almashsa, ko'chiriladi.
+- Kichikda rahbar va buxgalter yarim hajmda; qolganida maslahatchi ikkita. Kattada (21 oy) audit ikkita, tekshiruvning 20 kuni — tashqi baholash.
+- Yo'lkira: 10 kishi (guruhning yarmi) × 70 kun × 15 000. Bolalar xonasi: 3 oy × (qarovchi 4,5 + xona 6). Qarovchi bitta, chunki bola 10 tagacha ([K03](K03-ayollar-kasb-va-ozini-ozi-band-qilish.md) da 20 tagacha, ikkita). Jihoz bir marta olinadi, markaz almashsa, ko'chiriladi.
 - To'plam: har ikkinchi guruhda 15 bitiruvchiga. Ustoz: 3 kishi × 20 soat × 60 000.
-- Moslashtirish kichikda 58 soat tarjimonga yetadi, butun kursga emas.
+- Moslashtirish kichikda 59, o'rtada 160 soat tarjimonga yetadi, butun kursga emas: bitta guruhga to'liq tarjima kerak bo'lsa (240 soat × 150 000 = 36 mln, N08), yana 27,1 va 12 mln so'm (ma'muriy bilan 29 va 12,8) qo'shiladi.
 
-**Bir kishiga** (to'g'ridan-to'g'ri + ma'muriy) ÷ boshlaganlar = 6,09 / 5,49 / 5,04 mln so'm (505 / 455 / 417 dollar). O'rta variantda 1,7 mln qatnashchining o'ziga (yo'lkira, bola qarovi, jihoz, to'plam, ustoz), 1,2 mln maslahatchiga, 2,6 mln boshqaruv, nazorat va boshqa xarajatga ketadi. Ishga joylashgan bir kishiga — 20,3 / 18,3 / 16,8 mln so'm.
+**Bir kishiga** (to'g'ridan-to'g'ri + ma'muriy) ÷ boshlaganlar = 6,18 / 5,57 / 5,24 mln so'm (512 / 462 / 434 dollar). O'rtada 1,8 mln qatnashchining o'ziga (yo'lkira, bola qarovi, jihoz, to'plam, ustoz, sug'urta), 1,2 mln maslahatchiga, 2,6 mln boshqaruv, nazorat va boshqa xarajatga ketadi. Ishga joylashgan bir kishiga — 20,6 / 18,6 / 17,5 mln so'm.
 
 **Donor o'qitishni ham so'rasa**, vauchersiz odamlarga alohida guruh ochiladi, har biri 37,4 mln so'm: 240 soat × 60 000 + 3 oy × 6 mln + 20 kishi × 250 000 (N05, N10, N14). Unda bog'liq markaz ulushi qayta hisoblanadi.
 
@@ -124,7 +125,7 @@ Hisob (TAXMINIY), mln so'm: miqdor → summa. Narxlar — [narxlar.md](../shablo
 **Manfaatlar to'qnashuvi.** Kursni Rais bilan bog'liq markazlar o'tadi. Grantdan ularga faqat bolalar xonasi ijarasi o'tishi mumkin: hamma oqim ularda o'tsa, 18 / 36 / 72 mln so'm, byudjetning 7 / 5 / 6 foizi (TAXMINIY). Jihozni assotsiatsiya o'zi xarid qiladi. Bilvosita foyda ham bor: kursni kamroq odam tashlab ketsa, markazning vaucher tushumi oshishi mumkin. Hammasi arizada yoziladi. Himoya ([02-siyosat](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) loyihasi, 4.4-band; u arizadan oldin tasdiqlanishi kerak):
 
 - hamkor, summa va markazga vaqtincha qo'yiladigan jihozni Boshqaruv organi Raissiz tasdiqlaydi;
-- ijara narxi kamida ikkita mustaqil taklif bilan solishtiriladi, kattada (50 mln so'mdan yuqori) ochiq tanlov o'tadi ([03-tartib](../tashkilot/siyosatlar/03-xaridlar-tartibi.md) loyihasi);
+- ijara narxi kamida ikkita mustaqil taklif bilan solishtiriladi; kattada (50 mln so'mdan ko'p) hamkor ochiq tanlov bilan aniqlanadi, markaz ham qatnashishi mumkin, Rais qarorda qatnashmaydi ([03-tartib](../tashkilot/siyosatlar/03-xaridlar-tartibi.md) loyihasi);
 - shartnomani belgilangan a'zo imzolaydi, pul mustaqil odam ishni qabul qilgach o'tadi;
 - loyiha rahbari va maslahatchi markazda ishlamaydi;
 - yordam markazga emas, odamga beriladi: boshqa markazni tanlagan vaucher egasi ham oladi. O'rta va kattada kamida bitta oqim mustaqil markazda o'tadi (taklif).
@@ -143,7 +144,7 @@ Hisob (TAXMINIY), mln so'm: miqdor → summa. Narxlar — [narxlar.md](../shablo
 | Ish beruvchi kelishuvni bajarmaydi | yuqori | o'rta | har kasbda ikki ish beruvchi, 10 o'rin sharti |
 | Bitiruvchi hujjatsiz ishlaydi | yuqori | o'rta | rasmiylashtirish tushuntiriladi |
 | Donor bog'liq markazga rozi bo'lmaydi | o'rta | yuqori | kurs va xona mustaqil markazda |
-| Amaliyotda jarohat | past | yuqori | yo'riqnoma, ustoz nazorati; sug'urta (N35) byudjetga hali kiritilmagan |
+| Amaliyotda jarohat | past | yuqori | yo'riqnoma, ustoz nazorati, sug'urta (N35) |
 | Ish topishga yordam uchun ruxsatnoma kerak | o'rta | yuqori | yurist aniqlaydi [TEKSHIRILSIN] |
 
 ## 10. Mos fondlar

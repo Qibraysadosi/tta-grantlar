@@ -11,16 +11,16 @@
 Odam bepul kursni tugatib ham ishsiz qolishi mumkin:
 
 - **Ish beruvchi chetda.** 2024-yilda kamida 5 xodimi bor rasmiy xususiy korxonalarning 19,3 foizi xodimlarini rasman o'qitgan, Yevropa va Markaziy Osiyoda bu o'rtacha 36,2 foiz ([Jahon banki, 2025][jb]).
-- **Natija ko'rinmaydi.** Davlat vaucheri 2025-yilda joriy etilgan ([Yevropa ta'lim jamg'armasi, 2026][etf]), lekin u bilan o'qiganlar va ulardan ishga joylashganlar soni hali ma'lum emas; arizadan oldin Kambag'allikni qisqartirish va bandlik vazirligidan olinadi.
+- **Natija ko'rinmaydi:** davlat 1 million ishsizni kasbga o'qitishni maqsad qilgan ([Osiyo taraqqiyot banki, 2022][otb]) (mustaqil tekshirilmagan), 2025-yilda vaucher tizimi joriy etilgan ([Yevropa ta'lim jamg'armasi, 2026][etf]), lekin qancha odam o'qib, qanchasi ish topgani bizga hali ma'lum emas.
 - **Javobgar yo'q.** Davlat o'qish haqini to'laydi (vaucher), markaz dars beradi, ish topilishiga hech kim javob bermaydi (taxmin).
 
-Yangi bino kerakmi — davlat kasb-hunar markazlaridagi bo'sh o'rinlar soni ko'rsatadi, u ham shu vazirlikdan olinadi. Joy bo'lsa, sinov o'sha yerda o'tadi.
+Yangi bino kerakmi: avval bor tarmoq ko'riladi. Prezident qarorlarida 16 ta «Ishga marhamat» monomarkazi, 138 ta va keyin yana 28 ta kasbga o'qitish markazi belgilangan ([Osiyo taraqqiyot banki, 2022][otb]) (mustaqil tekshirilmagan); ularda qancha bo'sh o'rin borligi bizga hali ma'lum emas. Bo'sh joy bo'lsa, sinov o'sha yerda o'tadi.
 
 **Zid dalil.** Jahon bankining o'sha so'rovida korxonalarning 10,5 foizi xodimlar ta'limini eng katta to'siq deb aytgan, Yevropa va Markaziy Osiyoda bu 22,7 foiz ([Enterprise Surveys, 2024][jb]). Demak, bu ko'p korxonaning asosiy muammosi emas, ehtiyojni hamma sohada bir xil deb bo'lmaydi: kasb faqat yozma talab bergan ish beruvchilar bo'yicha ochiladi.
 
 ## 2. Maqsadli guruh
 
-18 yoshdan katta, ishlamayotgan 20, 200 yoki ikki yilda 1 000 kishi. 2025-yilda O'zbekistonda ishsizlik 4,6 foiz bo'lgan (Xalqaro mehnat tashkiloti modeli, [Jahon banki, 2026][wdi]); ishsizlarning hududlar bo'yicha soni arizadan oldin Milliy statistika qo'mitasidan olinadi.
+18 yoshdan katta, ishlamayotgan 20, 200 yoki ikki yilda 1 000 kishi. 2025-yilda butun mamlakatda ishsizlik 4,6 foiz ([Jahon banki, 2026][wdi]), ayollar orasida 6,6 foiz bo'lgan ([Yevropa ta'lim jamg'armasi, 2026][etf]), ikkalasi ham Xalqaro mehnat tashkiloti modeli bo'yicha; hududlardagi ishsizlar soni bizga hali ma'lum emas.
 
 **Tanlash.** Avval Ijtimoiy reyestrdagilar, keyin ariza sanasi bo'yicha. Ayollar kamida 50 foiz, har guruhda 2 joy nogironligi borlarga ([07-siyosat](../tashkilot/siyosatlar/07-gender-tengligi-va-inklyuziya.md) loyihasi).
 
@@ -44,7 +44,7 @@ Yangi bino kerakmi — davlat kasb-hunar markazlaridagi bo'sh o'rinlar soni ko'r
 
 **Ochiq hisobot** (uztira.uz, har chorak): kim qancha berdi, bir kishi narxi, natija, bog'liq tashkilotlarga to'lov, nima chiqmadi.
 
-**Xarajat formulasi (TAXMINIY).** Bir kishi narxi = 1,6 mln so'm (dars, material, sinov, yo'lkira) + yillik doimiy xarajat ÷ o'quvchilar soni; ustiga moslashtirish va ma'muriy foiz. 500 o'rinlik markazda doimiy xarajat 899,5 mln: 500 kishi kelsa, narx 3,65 mln, 300 kishi kelsa, 4,95 mln.
+**Xarajat formulasi (TAXMINIY).** Bir kishi narxi = 1,6 mln so'm (dars, material, sinov, yo'lkira) + yillik doimiy xarajat ÷ o'quvchilar soni; ustiga moslashtirish va ma'muriy foiz. 500 o'rinlik markazda doimiy xarajat 869,5 mln: 500 kishi kelsa, narx 3,58 mln, 300 kishi kelsa, 4,85 mln.
 
 **To'xtatish shartlari (taklif):**
 
@@ -55,7 +55,7 @@ Yangi bino kerakmi — davlat kasb-hunar markazlaridagi bo'sh o'rinlar soni ko'r
 
 Markaz yopilsa, boshlangan guruh oxirigacha o'qiydi, jihoz taqdirini donor hal qiladi.
 
-**Nega shu yo'l.** To'laydigan, o'qitadigan va baholaydigan — uch xil tomon. Dalil bilvosita: J-PAL (kambag'allikka qarshi dasturlarni sinaydigan xalqaro tadqiqot markazi) ko'rib chiqqan 28 ta tadqiqotda kasb kurslari natijasi aralash; Kolumbiyada sinf darsiga ish joyidagi amaliyot qo'shilgan dasturda rasmiy daromad taxminan 12 foiz yuqori bo'lgan ([J-PAL, 2023][jpal]). Boshqaruvida ish beruvchi qatnashadigan markazlar bo'yicha ham, o'zimizda ham dalil yo'q, shu sabab avval sinov o'tadi.
+**Nega shu yo'l.** To'laydigan, o'qitadigan va baholaydigan — uch xil tomon. Boshqa mamlakatlarda kursga kasb maslahati yoki ish beruvchiga yo'llanma qo'shilgan beshta tadqiqotdan uchtasida bandlik yaxshilangan (xalqaro tadqiqot markazi [J-PAL, 2023][jpal]). Ish beruvchi markaz boshqaruvida qatnashsa, bandlik qanchaga o'zgarishi bizga hali ma'lum emas, shu sabab avval sinov o'tadi.
 
 ## 4. Faoliyatlar
 
@@ -89,18 +89,18 @@ Tugatish 70 foiz: [K01](K01-bepul-kasb-va-ishga-joylashtirish.md) dagidan past, 
 | Variant | Muddat | Qamrov | Taxminiy byudjet darajasi |
 |---|---|---|---|
 | Kichik: tayyorgarlik, sinov | 9 oy | 20 kishi, 1 guruh | TAXMINIY: 208,3 mln so'm ≈ 17 300 AQSh dollari |
-| O'rta: davlat bilan | 12 oy | 200 kishi, 10 guruh | TAXMINIY: 1 065,2 mln so'm ≈ 88 200 dollar |
-| Katta: to'liq markaz | 24 oy | yiliga 500, jami 1 000 kishi | TAXMINIY: 3 901 mln so'm ≈ 323 200 dollar |
+| O'rta: davlat bilan | 12 oy | 200 kishi, 10 guruh | TAXMINIY: 1 027,6 mln so'm ≈ 85 100 dollar |
+| Katta: to'liq markaz | 24 oy | yiliga 500, jami 1 000 kishi | TAXMINIY: 3 838,5 mln so'm ≈ 318 000 dollar |
 
 Hisob: TAXMINIY, mln so'm, miqdor → summa. Narxlar — [narxlar.md](../shablonlar/narxlar.md), 1 dollar = 12 071 so'm (Markaziy bank, 2026-12-22).
 
 | Satr: birlik narxi | Kichik | O'rta | Katta | 500 kishi, 1 yil |
 |---|---|---|---|---|
 | Dars, guruh: 240 soat × 0,06 (N05) | 1 → 14,4 | 10 → 144 | 50 → 720 | 25 → 360 |
-| Jihozli xona, oy: 6 (N10) | 3 → 18 | 24 → 144 | 100 → 600 | 50 → 300 |
+| Jihozli xona, oy: 6 (N10) | 3 → 18 | 18 → 108 | 90 → 540 | 45 → 270 |
 | Material, kishi: 0,25 (N14) | 20 → 5 | 200 → 50 | 1 000 → 250 | 500 → 125 |
 | Sinov, kishi: 0,45 (N19) | 16 → 7,2 | 160 → 72 | 800 → 360 | 400 → 180 |
-| **Davlat ulushi, kelishilsa** | **0** (44,6 donordan) | **410** | **1 930** | **965** |
+| **Davlat ulushi, kelishilsa** | **0** (44,6 donordan) | **374** | **1 870** | **935** |
 | Rahbar 11, koordinator 7, buxgalter 4 (N01–N03), oy | 9 × 7,5 → 67,5 | 12 → 264 | 24 → 528 | 12 → 264 |
 | Maslahatchi, oy: 6,5 (N09) | 3 → 19,5 | 11 → 71,5 | 66 → 429 | 33 → 214,5 |
 | Yo'lkira, kishi: 60 kun × 0,015 (N15) | 6 → 5,4 | 60 → 54 | 300 → 270 | 150 → 135 |
@@ -112,17 +112,17 @@ Hisob: TAXMINIY, mln so'm, miqdor → summa. Narxlar — [narxlar.md](../shablon
 | E'lon, oy: 3 (N21) | 1 → 3 | 4 → 12 | 12 → 36 | 6 → 18 |
 | Tekshiruv, kun: 0,9 (N04) | 10 → 9 | 40 → 36 | 150 → 135 | 60 → 54 |
 | Audit: 25 (N20) | — | 1 → 25 | 2 → 50 | 1 → 25 |
-| Moslashtirish: hammasidan 4 foiz | 7,5 | 39,3 | 145,1 | 68 |
-| Ma'muriy: donor to'laganidan 7 foiz | 13,6 | 42,9 | 128,9 | 56,2 |
-| **Donor ulushi** | **208,3** | **655,2** (54 300 dollar) | **1 971** (163 300 dollar) | **858,7** |
-| **Jami** | **208,3** | **1 065,2** | **3 901** | **1 823,7** (151 100 dollar) |
-| **Bir kishiga** (jami ÷ boshlaganlar) | **10,4** (863 dollar) | **5,3** (441 dollar) | **3,9** (323 dollar) | **3,65** (302 dollar) |
+| Moslashtirish: hammasidan 4 foiz | 7,5 | 37,9 | 142,7 | 66,8 |
+| Ma'muriy: donor to'laganidan 7 foiz | 13,6 | 42,8 | 128,8 | 56,1 |
+| **Donor ulushi** | **208,3** | **653,6** (54 100 dollar) | **1 968,5** (163 100 dollar) | **857,4** |
+| **Jami** | **208,3** | **1 027,6** | **3 838,5** | **1 792,4** (148 500 dollar) |
+| **Bir kishiga** (jami ÷ boshlaganlar) | **10,4** (863 dollar) | **5,1** (426 dollar) | **3,8** (318 dollar) | **3,58** (297 dollar) |
 
-- Xonada 2 smena: o'rtada 3 xona, 2 oqim, kattada 5 xona, 6 oqim. Sinovga 80 foizi chiqadi. Kichikda rahbar va buxgalter yarim hajmda, kattada tekshiruvning 30 kuni — tashqi baholash.
-- Davlat ulushining o'rtada 144, kattada 600 mln so'mi — jihozli bino. Bino bo'sh bo'lsa, har xonaga yana kamida 130 mln so'm (20 noutbuk, N11) kerak, mebel narxi hali yo'q.
-- Kichikda bir kishi narxi yuqori: jamoa va tayyorgarlik 20 kishiga bo'linadi. O'rtadagi 5,3 mln so'mdan 2 mln — dars, xona, material va sinov, 1,3 mln — boshqaruv, qolgani — yordam, jihoz, nazorat. 2026-yilgi davlat buyurtmasida ham qisqa kursga kishi boshiga 5,3 mln so'm to'g'ri kelgan (800 mln ÷ 150, [ro'yxat][ngo]).
+- Xonada 2 smena, haq faqat kurs oylariga: o'rtada 3 xona, 2 oqim, kattada 5 xona, 6 oqim. Sinovga 80 foizi chiqadi. Kichikda rahbar va buxgalter yarim hajmda, kattada tekshiruvning 30 kuni — tashqi baholash.
+- Davlat ulushining o'rtada 108, kattada 540 mln so'mi — jihozli bino. Bino bo'sh bo'lsa, har xonaga yana kamida 130 mln so'm (20 noutbuk, N11) kerak, mebel narxi hali yo'q.
+- Kichikda bir kishi narxi yuqori: jamoa va tayyorgarlik 20 kishiga bo'linadi. O'rtadagi 5,1 mln so'mdan 1,9 mln — dars, xona, material va sinov, 1,3 mln — boshqaruv, qolgani — yordam, jihoz, nazorat. 2026-yilgi davlat buyurtmasida qisqa kursga kishi boshiga 5,3 mln so'm to'g'ri kelgan (800 mln ÷ 150, [ro'yxat][ngo]).
 
-**500 kishilik majburiyat (oxirgi ustun) — yiliga 1 823,7 mln so'm, TAXMINIY.** Dars, xona, material va sinov (965 mln) davlatdan so'raladi, hali kelishilmagan. Boshqaruv, yordam va nazorat (858,7 mln) — donordan, ko'pi bilan ikki yil; donor hali yo'q.
+**500 kishilik majburiyat (oxirgi ustun) — yiliga 1 792,4 mln so'm, TAXMINIY.** Dars, xona, material va sinov (935 mln) davlatdan so'raladi, hali kelishilmagan. Boshqaruv, yordam va nazorat (857,4 mln) — donordan, ko'pi bilan ikki yil; donor hali yo'q.
 
 **O'tish sharti (taklif).** O'rtaga: 14 kishi sinovdan o'tgan, davlat ulushi yozma tasdiqlangan. Kattaga: 6 oylik bandlik kamida 30 foiz, narx rejadan 15 foizdan ko'p oshmagan.
 
@@ -140,10 +140,10 @@ Hisob: TAXMINIY, mln so'm, miqdor → summa. Narxlar — [narxlar.md](../shablon
 - qaysi hujjatni davlat tan oladi [TEKSHIRILSIN];
 - yangi yuridik shaxs kerakmi [TEKSHIRILSIN].
 
-**Manfaatlar to'qnashuvi.** Rais bilan bog'liq markaz tanlovda yutsa, unga kichikda 37,4 mln so'm (18 foiz) donor pulidan, o'rta va kattada ko'pi bilan 97 va 485 mln so'm (9 va 12 foiz) davlat pulidan o'tadi (TAXMINIY). Bu donorga ham, davlatga ham oldindan yoziladi. Himoya ([02-siyosat](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) loyihasi, 4.4-band):
+**Manfaatlar to'qnashuvi.** Rais bilan bog'liq markaz tanlovda yutsa, unga kichikda 37,4 mln so'm (18 foiz) donor pulidan, o'rta va kattada ko'pi bilan 97 va 485 mln so'm (9 va 13 foiz) davlat pulidan o'tadi (TAXMINIY). Bu va Raisning markazdan daromadi donorga ham, davlatga ham oldindan yoziladi. Himoya ([02-siyosat](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) loyihasi, 4.4-band):
 
 - markaz va summani Boshqaruv organi Raissiz tasdiqlaydi, shartnoma va to'lovni belgilangan a'zo imzolaydi;
-- narx kamida ikkita mustaqil taklif bilan solishtiriladi, 50 mln so'mdan yuqorisiga ochiq tanlov o'tadi ([03-tartib](../tashkilot/siyosatlar/03-xaridlar-tartibi.md) loyihasi);
+- hamma variantda hamkor ochiq tanlov bilan aniqlanadi, markaz ham qatnashishi mumkin, Rais qarorda qatnashmaydi ([03-tartib](../tashkilot/siyosatlar/03-xaridlar-tartibi.md) loyihasi); narx kamida ikkita mustaqil taklif bilan solishtiriladi;
 - o'rta va kattada bog'liq markazlar guruhlarning yarmidan ko'pini olmaydi (taklif);
 - pul mustaqil tekshiruvchi darsni qabul qilgach to'lanadi, sinovni bog'liq tashkilot olmaydi;
 - donor jihozi assotsiatsiya balansida turadi.
@@ -152,7 +152,7 @@ Siyosatlar hali tasdiqlanmagan, taklifdan oldin tasdiqlanishi kerak.
 
 ## 8. Barqarorlik
 
-**Ochiq savol — yiliga 858,7 mln so'm.** Donor ketgach, davlat bir o'ringa (bino bilan) 1,93 mln emas, 3,65 mln so'm bersa, markaz 500 kishini o'qitaveradi. Bermasa, qabul qisqaradi yoki markaz yopiladi. Javob katta variantdan oldin yozma olinadi.
+**Ochiq savol — yiliga 857,4 mln so'm.** Donor ketgach, davlat bir o'ringa (bino bilan) 1,87 mln emas, 3,58 mln so'm bersa, markaz 500 kishini o'qitaveradi. Bermasa, qabul qisqaradi yoki markaz yopiladi. Javob katta variantdan oldin yozma olinadi.
 
 **Boshqa hudud uchun qo'llanma** uztira.uz da ochiq turadi: tayyorlik varag'i (davlat to'lovi, bino, ikki o'quv markazi, tekshiruvchi bormi), kelishuv va nizom namunasi, mahalliy narx qo'yiladigan hisob jadvali, sinov va hisobot varaqlari, to'xtatish shartlari. Yangi hududda ham mahalliy NNT 20 kishilik sinovdan boshlaydi.
 
@@ -177,11 +177,11 @@ Siyosatlar hali tasdiqlanmagan, taklifdan oldin tasdiqlanishi kerak.
 
 Bazada K10 belgilangan fond yo'q, bular mazmunan tanlandi. Kattadagi donor ulushiga mosi topilmadi.
 
-**Davlat ulushi uchun eng tez yo'l — tashabbusli loyiha:** bevosita davlat organiga beriladi, 10 ish kunida baholanadi; ball 81 foizdan yuqori va har mezon bo'yicha baho ijobiy bo'lsa, tanlovsiz shartnoma tuzilishi mumkin. Pul faqat organning byudjetdan tashqari mablag'idan: borligi avval so'raladi. Chegarasi hozir 440 mln so'm: o'rtadagi 410 mln sig'adi, kattaga vazirlikning o'z tanlovi kerak ([tartib](../huquqiy/davlat-grantlari-tartibi.md)). «Hamkorlik maydoni» yopilmagan bo'lsa, to'siq bormi — yurist aytadi.
+**Davlat ulushi uchun eng tez yo'l — tashabbusli loyiha:** bevosita davlat organiga beriladi, 10 ish kunida baholanadi; ball 81 foizdan yuqori va har mezon bo'yicha baho ijobiy bo'lsa, tanlovsiz shartnoma tuzilishi mumkin. Pul faqat organning byudjetdan tashqari mablag'idan: borligi avval so'raladi. Chegarasi hozir 440 mln so'm: o'rtadagi 374 mln sig'adi, kattaga vazirlikning o'z tanlovi kerak ([tartib](../huquqiy/davlat-grantlari-tartibi.md)). «Hamkorlik maydoni» yopilmagan bo'lsa, to'siq bormi — yurist aytadi.
 
 ## Manbalar
 
-- Statistika va tadqiqot, 2026-12-22 da ochilgan ([raqamlar banki](dalillar/statistika.md), [konsepsiya raqamlari](dalillar/konsepsiya-raqamlari.md) orqali): [Jahon banki, Enterprise Surveys][jb], 2025; [Jahon banki, World Development Indicators][wdi], 2026; [Markaziy bank, «Mehnat bozori sharhi»][mb], 2026; [Yevropa ta'lim jamg'armasi, «Active Labour Market Measures for Youth»][etf], 2026; [J-PAL, «Vocational and skills training programs…»][jpal], 2023.
+- Statistika va tadqiqot, 2026-12-22 da ochilgan ([raqamlar banki](dalillar/statistika.md), [konsepsiya raqamlari](dalillar/konsepsiya-raqamlari-k08-k12.md) orqali): [Jahon banki, Enterprise Surveys][jb], 2025; [Jahon banki, World Development Indicators][wdi], 2026; [Markaziy bank, «Mehnat bozori sharhi»][mb], 2026; [Yevropa ta'lim jamg'armasi, «Active Labour Market Measures for Youth»][etf], 2026; [J-PAL, «Vocational and skills training programs…»][jpal], 2023; [Osiyo taraqqiyot banki, «Skills Development in Uzbekistan»][otb], 2022.
 - Buyurtmalar: [ngo.gov.uz][ngo], 2026-12-22 da ochilgan.
 
 [jb]: https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uzbekistan-2024.pdf
@@ -190,3 +190,4 @@ Bazada K10 belgilangan fond yo'q, bular mazmunan tanlandi. Kattadagi donor ulush
 [wdi]: https://data.worldbank.org/country/uzbekistan
 [etf]: https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf
 [jpal]: https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes
+[otb]: https://www.adb.org/sites/default/files/institutional-document/859636/skills-development-uzbekistan-sector-assessment.pdf

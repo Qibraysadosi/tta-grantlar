@@ -8,7 +8,7 @@
 
 **Majburiyat bor, mutaxassis bo'lmasligi mumkin.** NNT har yili 1-fevralgacha adliya organiga hisobot beradi ([57-son qaror][vm57]). Bitta xorijiy manbadan yiliga 44 mln so'mdan ko'p olsa, oldindan kelishadi, sarfini har chorakda e'lon qiladi ([527-son nizom][n527]). Nechtasida buxgalter va yurist yo'qligini birinchi oydagi so'rov ko'rsatadi.
 
-**Ariza ko'p, yutgani kam.** Oliy Majlis huzuridagi Jamoat fondining 2026-yil 3-tanlovida (respublika qismi) 360 arizadan 32 tasi yutgan ([natijalar][t144]). Viloyat bo'yicha son arizadan oldin [tanlovlar ro'yxatidan][grantlar] olinadi.
+**Ariza ko'p, yutgani kam.** Oliy Majlis huzuridagi Jamoat fondining 2026-yil 3-tanlovida (respublika qismi) 360 arizadan 32 tasi, ya'ni 9 foizi yutgan ([natijalar][t144]).
 
 **Yoshlar guruhi davlat granti so'ray olmaydi:** ro'yxatdan o'tgan tashkilot bo'lishi kerak ([nizom][nizom]).
 
@@ -67,8 +67,8 @@ Tadbir qatnashchilari (9) ham sanaladi. Yutgan arizalar ulushi 9 foiz (32 ÷ 360
 | Variant | Muddat | Qamrov | Taxminiy byudjet darajasi |
 |---|---|---|---|
 | Kichik: markazni ushlab turish | 12 oy | 40 NNT | TAXMINIY: 241 mln so'm ≈ 20 000 AQSh dollari |
-| O'rta: xizmatlar markazi | 12 oy | 80 NNT, 10 yoshlar guruhi | TAXMINIY: 555,5 mln so'm ≈ 46 000 AQSh dollari |
-| Katta: ikkinchi hudud | 24 oy | 2 markaz, 160 NNT, 30 yoshlar guruhi | TAXMINIY: 1 797,8 mln so'm ≈ 148 900 AQSh dollari |
+| O'rta: xizmatlar markazi | 12 oy | 80 NNT, 10 yoshlar guruhi | TAXMINIY: 582,3 mln so'm ≈ 48 200 AQSh dollari |
+| Katta: ikkinchi hudud | 24 oy | 2 markaz, 160 NNT, 30 yoshlar guruhi | TAXMINIY: 1 824,5 mln so'm ≈ 151 100 AQSh dollari |
 
 Hisob: TAXMINIY, mln so'm, katakda miqdor → summa. N kodlari — [narxlar](../shablonlar/narxlar.md), mikrogrant summasi — taxmin. Kurs 12 071 so'm (Markaziy bank, 2026-12-22).
 
@@ -89,11 +89,11 @@ Hisob: TAXMINIY, mln so'm, katakda miqdor → summa. N kodlari — [narxlar](../
 | Monitoring (N04): 0,9/kun | 9 → 8,1 | 19 → 17,1 | 62 → 55,8 |
 | Ikkinchi xona (N10): 6/oy | — | — | 18 → 108 |
 | Noutbuk (N11): 6,5 | — | — | 10 → 65 |
-| Audit (N20): 25 | — | — | 1 → 25 |
-| Ma'muriy, 7 foiz | 15,8 | 36,3 | 117,6 |
-| **Jami** | **241** | **555,5** | **1 797,8** |
+| Audit (N20): 25 | — | 1 → 25 | 2 → 50 |
+| Ma'muriy, 7 foiz | 15,8 | 38,1 | 119,4 |
+| **Jami** | **241** | **582,3** | **1 824,5** |
 
-Bitta NNTga (jami ÷ xizmat olgan NNT): kichikda 6 mln so'm (≈ 499 dollar), o'rtada 6,9 mln (≈ 575), kattada 11,2 mln (≈ 931). Asosiy qismi — mutaxassislar haqi; kattada muddat ikki baravar uzun, monitoringning 20 kuni — tashqi baholash (taklif), safar xarajati hali qo'shilmagan. Nurafshonda joy bepul deb olindi (taxmin): ijara yiliga yana 77 mln so'm qo'shadi.
+Bitta NNTga (jami ÷ xizmat olgan NNT): kichikda 6 mln so'm (≈ 499 dollar), o'rtada 7,3 mln (≈ 603), kattada 11,4 mln (≈ 945). Asosiy qismi — mutaxassislar haqi; kattada muddat ikki baravar uzun, monitoringning 20 kuni — tashqi baholash, safar xarajati hali qo'shilmagan. Nurafshonda joy bepul deb olindi (taxmin): ijara yiliga yana 77 mln so'm qo'shadi.
 
 **Chegara: davlat to'lagani yangi donorga yozilmaydi.**
 
@@ -151,14 +151,15 @@ Yiliga 128 mln so'm (≈ 10 600 dollar) yetishmaydi: doimiy buyurtmachi topilmas
 | [Ijtimoiy buyurtma](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) | Markaz shu dasturda ochilgan; mavzuni hokimlik belgilaydi | kichik; kattada ikkinchi markaz |
 | [Davlat subsidiyasi](../fondlar/jamoat-fondi-subsidiya.md) | Tashkilotning o'ziga beriladi; amalda berilgani ko'rinmaydi | kichik |
 | [Google Ad Grants](../fondlar/google-ad-grants.md) | Oyiga 10 000 dollarlik bepul e'lon, pul emas | hammasi |
-| [Microsoft](../fondlar/microsoft-nonprofits.md) | Xodimlarga bepul ofis dasturlari; O'zbekistonda ochiqligi noaniq | hammasi |
-| [Canva](../fondlar/canva-nonprofits.md) | Dizayn vositasi; assotsiatsiya shakli to'siq bo'lishi mumkin | o'rta, katta |
+| [Microsoft](../fondlar/microsoft-nonprofits.md), [Canva](../fondlar/canva-nonprofits.md) | Bepul ofis va dizayn dasturlari; Microsoftning O'zbekistonda ochiqligi noaniq, Canvaga assotsiatsiya shakli to'siq bo'lishi mumkin | hammasi |
+| [Yevropa Ittifoqi tanlovi, 2-lot](../fondlar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston.md) | Fuqarolik jamiyati tashkilotlariga; qabul 2027-yil 29-yanvargacha, shartlari rasman tasdiqlanmagan | o'rta, katta: faqat sherik sifatida |
+| Demokratiya jamg'armalari: [Yevropa](../fondlar/yevropa-demokratiya-jamgarmasi-eed.md), [AQSh](../fondlar/aqsh-demokratiya-jamgarmasi-ned.md), [Birlashgan Millatlar Tashkiloti](../fondlar/undef-demokratiya-fondi.md) | NNTlar va yoshlar salohiyati mavzusi; boshqaruv organi qarori bilan; siyosiy xavf | o'rta; uchinchisi (kamida 100 000 dollar) — katta |
 
 **Eng tez yo'l — tashabbusli loyiha:** bevosita hokimlikka beriladi (muddati ko'rsatilmagan), 10 ish kunida baholanadi; 81 foizdan yuqori ball olsa va har mezon bo'yicha baho ijobiy bo'lsa, tanlovsiz shartnoma tuzilishi mumkin. Pul hokimlikning byudjetdan tashqari mablag'idan: bunday mablag' borligi avval so'raladi. Chegara — 1 000 bazaviy hisoblash miqdori (hozir 440 mln so'm): kichik variant sig'adi, o'rta sig'maydi ([tartib](../huquqiy/davlat-grantlari-tartibi.md)).
 
 **Davlat granti mos emas:** yopilmagan buyurtma to'sishi mumkin; ish haqi, jihoz, aloqa, kommunal birga 30 foizdan oshmaydi ([nizom][nizom]), kichik variantda 70 foizga yaqin.
 
-**O'rta va kattaga xorijiy fondlar bazaga yangi tushdi, mustaqil tekshirilmagan:** [Yevropa Ittifoqi tanlovi](../fondlar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston.md) (2027-yil 29-yanvargacha, sherik bo'lib); [Yevropa](../fondlar/yevropa-demokratiya-jamgarmasi-eed.md), [AQSh](../fondlar/aqsh-demokratiya-jamgarmasi-ned.md) va [Birlashgan Millatlar Tashkiloti](../fondlar/undef-demokratiya-fondi.md) demokratiya jamg'armalari — mavzusi siyosiy tusda, avval boshqaruv organi qarori va yurist fikri kerak. AQSh elchixonasining 2023-yilgi tanlovi klinikaga mos edi ([yozuv](../fondlar/aqsh-elchixonasi-ommaviy-diplomatiya-grantlari.md)).
+AQSh elchixonasining 2023-yilgi tanlovi klinikaga mos edi ([yozuv](../fondlar/aqsh-elchixonasi-ommaviy-diplomatiya-grantlari.md)).
 
 ## Manbalar
 

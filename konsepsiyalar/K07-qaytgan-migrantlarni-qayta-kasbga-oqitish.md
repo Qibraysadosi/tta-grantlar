@@ -15,10 +15,10 @@ Qaytgan odamning ehtiyoji har xil, bitta kurs hammasiga javob bermaydi:
 
 Bu — ish taxmini: arizadan oldin 10 nafar qaytgan odam va oila a'zosi bilan suhbatda tekshiriladi. Raqamlar:
 
-- **Chet elda ishlayotganlar:** 2023-yil 1-sentabrda taxminan 2,118 million fuqaro (Tashqi mehnat migratsiyasi agentligi ma'lumoti, [Yevropa ta'lim jamg'armasi orqali, 2026](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf)).
-- **Rossiyaga ishlash uchun ketganlar:** 2026-yilning birinchi yarmida 1,18 million deb hisoblangan, bir yil oldingidan 13,2 foiz kam ([Markaziy bank, 2026](https://cbu.uz/upload/iblock/eea/byt31227jtfblyu22kxqeqj4ogmzvy15/Mehnat-bozori-2026_2-_-lotin-_2_.pdf); chegara statistikasiga tayangan gazeta hisobi, takror sanalganlar bo'lishi mumkin). Bu qaytish ko'paydi degani emas.
+- **Chet elda ishlayotganlar:** Tashqi mehnat migratsiyasi agentligi ma'lumotiga ko'ra, 2023-yil 1-sentabrda taxminan 2,118 million fuqaro, shundan 702,9 mingi yoshlar ([Yevropa ta'lim jamg'armasi, 2026](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf) orqali).
+- **Rossiyaga ishlash uchun borganlar:** 2026-yilning birinchi yarmida 1,18 million, bir yil oldingidan 13,2 foiz kam («Vedomosti» gazetasining Rossiya chegara xizmati statistikasi asosidagi hisobi, [Markaziy bank, 2026](https://cbu.uz/upload/iblock/eea/byt31227jtfblyu22kxqeqj4ogmzvy15/Mehnat-bozori-2026_2-_-lotin-_2_.pdf) orqali). Takror sanalganlar bo'lishi mumkin; bu qaytganlar ko'paydi degani emas.
 - **Xorijdan pul o'tkazmalari:** 2025-yilda yalpi ichki mahsulotning 14,4 foiziga teng ([Jahon banki, 2026](https://data.worldbank.org/country/uzbekistan)); ish to'xtasa, oila shu kirimdan ayriladi.
-- **Hali ma'lum emas:** qaytganlar soni, olti oydan keyin ham ishsizlar, malaka hujjati borlar va qarzi bor oilalar ulushi, chet eldagi sohalar. Arizadan oldin Migratsiya agentligi va Xalqaro migratsiya tashkiloti ma'lumotidan izlanadi; loyiha soha va hujjatni birinchi suhbatda, ish holatini 3 va 6 oydan keyin ham so'raydi.
+- **Bizga hali ma'lum emas:** qaytganlar soni, olti oydan keyin ham ishsizlar, malaka hujjati borlar va qarzi bor oilalar ulushi, chet eldagi sohalar. Arizadan oldin Migratsiya agentligi va Xalqaro migratsiya tashkiloti ma'lumotidan izlanadi; loyiha soha va hujjatni birinchi suhbatda, ish holatini 3 va 6 oydan keyin ham so'raydi.
 
 ## 2. Maqsadli guruh
 
@@ -33,7 +33,7 @@ Bu — ish taxmini: arizadan oldin 10 nafar qaytgan odam va oila a'zosi bilan su
 - gap-so'zdan cho'chigan ayol: ayol maslahatchi, alohida xona; yaqinlarining ruxsati so'ralmaydi;
 - daromad hozir kerak odam: kechki dars; avval ishga kirib, keyin o'qish ham mumkin;
 - hujjati yo'q odam: suhbatga hujjatsiz kiradi;
-- kichik bolali ota-ona: bolalar xonasi;
+- kichik bolali ota-ona: bolalar xonasi, unda qarovchi va ikkinchi katta odam — markazning navbatchi xodimi (grantdan haq olmaydi), ikkalasi oldindan tekshiriladi ([05-siyosat](../tashkilot/siyosatlar/05-bolalar-va-zaif-guruhlar-himoyasi.md) loyihasi);
 - ishda jarohat olgan odam: guruhda nogironligi borlarga 2 joy va «Moslashtirish» puli.
 
 ## 3. Yechim
@@ -47,7 +47,7 @@ Suhbat va yo'naltirish → kasbni sinash → qisqa o'qish → ish yoki o'z ishi 
 | Yangi kasb kerak | 20 | kurs, 120 soat; kasb vakansiya va xohishga qarab |
 | Kurs kerak emas | 10 | faqat hamkor yordami |
 
-**Nega shu yo'l.** Qarz yoki hujjat masalasi ochiq qolsa, odam kursni tashlab ketishi mumkin, shuning uchun suhbat birinchi turadi. K01 va K03 dan farqi — shu suhbat va tayyor kasb sinovi. Dalil kam: 2020-yilda ixtiyoriy qaytishga yordam dasturlarining barqarorligini kengroq baholash hali oldinda edi (Iqtisodiy hamkorlik va taraqqiyot tashkiloti, [OECD, 2020](https://www.oecd.org/en/publications/sustainable-reintegration-of-returning-migrants_5fee55b3-en/full-report/evaluation-of-return-and-reintegration-policies_2141cee7.html)); mehnat migrantlari — boshqa guruh. Kasb kurslari natijasi ham aralash: 28 tadqiqotda ko'p kurslar bandlik va daromadni biroz oshirgan, ba'zilarining ta'siri keyin yo'qolgan ([J-PAL](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes) xalqaro tadqiqot markazi sharhi, 2023). O'z dalilimiz hali yo'q: kichik variantdan boshlash ma'qul.
+**Nega shu yo'l.** Qarz yoki hujjat masalasi ochiq qolsa, odam kursni tashlab ketishi mumkin, shuning uchun suhbat birinchi turadi. K01 va K03 dan farqi — shu suhbat va tayyor kasb sinovi. Biz o'qigan manbalarda dalil kam: 2020-yilda ixtiyoriy qaytish va reintegratsiya dasturlarining barqarorligini kengroq baholash hali ishlab chiqilmagan edi (Iqtisodiy hamkorlik va taraqqiyot tashkiloti, [OECD, 2020](https://www.oecd.org/en/publications/sustainable-reintegration-of-returning-migrants_5fee55b3-en/full-report/evaluation-of-return-and-reintegration-policies_2141cee7.html)). Chet eldagi ishdan o'zi qaytganlar haqida alohida dalil topmadik. Kasb kurslari bo'yicha 28 ta tadqiqot aralash natija bergan: ko'p kurslar bandlik va daromadni oz bo'lsa ham oshirgan, ba'zilarining ta'siri vaqt o'tib yo'qolgan (xalqaro tadqiqot markazi [J-PAL, 2023](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes)). O'z dalilimiz hali yo'q: kichik variantdan boshlash ma'qul.
 
 **Ayollar va oila.** Qaytgan ayol ham, uyda qolgan turmush o'rtog'i ham o'z daromadi uchun kasb tanlaydi, tanlov «ayollar kasbi» bilan cheklanmaydi. Oila suhbati faqat ikkala tomon istasa, hamkor psixolog bilan o'tadi.
 
@@ -62,7 +62,7 @@ Suhbat va yo'naltirish → kasbni sinash → qisqa o'qish → ish yoki o'z ishi 
 | 1 | Hamkorlar bilan shartnoma; xodimlarga 10 soat trening: maxfiylik, xavf belgilari, yo'naltirish | loyiha rahbari, hamkorlar | 1 |
 | 2 | E'lon: mahalla, bandlik bo'limi, oila a'zolari orqali; guruh «migrantlar kursi» deb atalmaydi | maslahatchi | 1–2 |
 | 3 | Suhbat va shaxsiy reja; yurist yoki psixologga yo'naltirish, yetib borganini 10 ish kunida so'rash | maslahatchi, hamkorlar | 1–2 |
-| 4 | Amaliy sinov: kasbi borlarga kursdan oldin, o'quvchilarga kurs oxirida. K05 ishlasa va baholovchisi rais bilan bog'liq bo'lmasa, o'sha yerda; odam faqat bitta loyihada sanaladi | mustaqil baholovchi | 2–3 |
+| 4 | Amaliy sinov: kasbi borlarga kursdan oldin, o'quvchilarga kurs oxirida. K05 ishlasa va baholovchisi Rais bilan bog'liq bo'lmasa, o'sha yerda; odam faqat bitta loyihada sanaladi | mustaqil baholovchi | 2–3 |
 | 5 | Kurs: 10 kishilik 4 guruh, 6 hafta | hamkor o'quv markazi | 2–3 |
 | 6 | Ish: portal, ish beruvchi bilan suhbat. O'z ishi: ro'yxatdan o'tish, narx qo'yish, amaliyot to'plami; qarz taklif qilinmaydi | maslahatchi | 2–6 |
 | 7 | Kuzatuv: har oy aloqa, 3 va 6 oylik so'rov | maslahatchi; so'rovni loyiha rahbari | 4–9 |
@@ -93,13 +93,13 @@ Ba'zilar avval ishga kirib, keyin o'qiydi, shuning uchun bandlik birinchi suhbat
 
 | Variant | Muddat | Qamrov | Taxminiy byudjet darajasi |
 |---|---|---|---|
-| Kichik | 9 oy | 1 oqim, 40 o'quvchi | TAXMINIY: 325,9 mln so'm ≈ 27 000 AQSh dollari |
-| O'rta | 12 oy | 3 oqim, 120 o'quvchi | TAXMINIY: 975,6 mln so'm ≈ 80 800 AQSh dollari |
-| Katta | 20 oy | 6 oqim, 2 hudud, 240 o'quvchi | TAXMINIY: 1 970,5 mln so'm ≈ 163 200 AQSh dollari |
+| Kichik | 9 oy | 1 oqim, 40 o'quvchi | TAXMINIY: 331,5 mln so'm ≈ 27 500 AQSh dollari |
+| O'rta | 12 oy | 3 oqim, 120 o'quvchi | TAXMINIY: 981,2 mln so'm ≈ 81 300 AQSh dollari |
+| Katta | 20 oy | 6 oqim, 2 hudud, 240 o'quvchi | TAXMINIY: 1 981,7 mln so'm ≈ 164 200 AQSh dollari |
 
 O'rtada 2- va 3-oqim 4-oyda birga boshlanadi. Kichik va o'rtada oxirgi 6 oylik so'rov natijasi loyiha tugagach, xatda beriladi. Katta variant — faqat kichigining natijasi ko'rilgach, tajribali tashkilot bilan.
 
-Hisob TAXMINIY, mln so'mda; narxlar — [narxlar.md](../shablonlar/narxlar.md), 1 dollar = 12 071 so'm (Markaziy bank, 2026-12-22).
+Hisob TAXMINIY, mln so'mda, yaxlitlangan; narxlar — [narxlar.md](../shablonlar/narxlar.md), 1 dollar = 12 071 so'm (Markaziy bank, 2026-12-22).
 
 | Bitta oqim | Miqdor × narx | Jami |
 |---|---|---|
@@ -123,14 +123,15 @@ Hisob TAXMINIY, mln so'mda; narxlar — [narxlar.md](../shablonlar/narxlar.md), 
 | Hudud koordinatori, oy (N02) | 7 | — | — | 9 → 63 |
 | Mustaqil tekshiruv, kun (N04) | 0,9 | 13 → 11,7 | 34 → 30,6 | 84 → 75,6 |
 | Audit (N20) | 25 | — | 1 → 25 | 2 → 50 |
-| Moslashtirish | 4 foiz | 11,7 | 35,1 | 70,8 |
-| Ma'muriy | 7 foiz | 21,3 | 63,8 | 128,9 |
-| **Jami** | | **325,9** | **975,6** | **1 970,5** |
-| **Bir kishiga (dollar)** | | **8,1 (675)** | **8,1 (674)** | **8,2 (680)** |
+| Bolalar xonasi jihozi (N27) | 5 | 1 → 5 | 1 → 5 | 2 → 10 |
+| Moslashtirish | 4 foiz | 11,9 | 35,3 | 71,2 |
+| Ma'muriy | 7 foiz | 21,7 | 64,2 | 129,6 |
+| **Jami** | | **331,5** | **981,2** | **1 981,7** |
+| **Bir kishiga (dollar)** | | **8,3 (687)** | **8,2 (677)** | **8,3 (684)** |
 
-Kichikda rahbar yarim, buxgalter chorak stavkada; koordinator 18 oy yarim stavkada. Kattadagi 20 kun — tashqi baholash.
+Kichikda rahbar yarim, buxgalter chorak stavkada; koordinator 18 oy yarim stavkada. Kattada bolalar xonasi ikkita, tekshiruvning 20 kuni — tashqi baholash. Moslashtirish kichikda 79 soat tarjimonga yetadi, butun kursga emas: to'liq tarjima kerak bo'lsa (120 soat × 150 000 = 18 mln, N08), yana 6,1 mln so'm (ma'muriy bilan 6,5) qo'shiladi.
 
-**Bir kishiga** = (to'g'ridan-to'g'ri + ma'muriy) ÷ kursni boshlaganlar. Kichikda 2,9 mln so'm odamning o'ziga (to'plam, sinov, bola qarovi, yo'lkira, yurist, psixolog), 1,3 mln kursga, 1,1 mln maslahatchi va e'longa, 2,8 mln boshqaruv va nazoratga ketadi.
+**Bir kishiga** = (to'g'ridan-to'g'ri + ma'muriy) ÷ kursni boshlaganlar. Kichikda 3 mln so'm odamning o'ziga (to'plam, sinov, bola qarovi, yo'lkira, yurist, psixolog), 1,3 mln kursga, 1,1 mln maslahatchi va e'longa, 2,8 mln boshqaruv va nazoratga ketadi (yaxlitlangan).
 
 ## 7. Tashkilotning tayyorligi
 
@@ -140,12 +141,13 @@ Kichikda rahbar yarim, buxgalter chorak stavkada; koordinator 18 oy yarim stavka
 
 **Yana kerakli hamkorlar.** Mustaqil malaka baholovchi, bandlik bo'limi, ish beruvchilar; ikkinchi hududda mahalliy nodavlat tashkilot va o'quv markazi.
 
-**Manfaatlar to'qnashuvi.** Toshkentdagi kursni rais bilan bog'liq markaz o'tsa, dars, xona va material uchun unga 65,2 / 195,6 / 195,6 mln so'm (TAXMINIY), byudjetning 20 / 20 / 10 foizi o'tadi; kattada ikkinchi hududni mustaqil markaz o'qitadi. Bu arizaning o'zida aytiladi. Himoya ([02-siyosat](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) loyihasi, 4.4-band):
+**Manfaatlar to'qnashuvi.** Toshkentdagi kursni Rais bilan bog'liq markaz o'tsa, dars, xona va material uchun unga 65,2 / 195,6 / 195,6 mln so'm (TAXMINIY), byudjetning 20 / 20 / 10 foizi o'tadi; kattada ikkinchi hududni mustaqil markaz o'qitadi. Bu arizaning o'zida aytiladi. Himoya ([02-siyosat](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) loyihasi, 4.4-band):
 
-- markaz va summani boshqaruv organi raissiz tasdiqlaydi; shartnomani imzolash va to'lovni tasdiqlash — u bilan bog'liq bo'lmagan a'zoda;
+- summa har variantda 50 mln so'mdan ko'p: kurs va xona uchun hamkor ochiq tanlov bilan aniqlanadi, markaz ham qatnashishi mumkin, Rais qarorda qatnashmaydi;
+- markaz va summani Boshqaruv organi Raissiz tasdiqlaydi; shartnomani imzolash va to'lovni tasdiqlash — u bilan bog'liq bo'lmagan a'zoda;
 - narx kamida ikkita mustaqil narx bilan solishtiriladi;
 - faqat mustaqil tekshiruvchi qabul qilgan ishga to'lanadi;
-- sinovni bog'liq tashkilot o'tkazmaydi, to'plamni assotsiatsiya o'zi xarid qiladi;
+- sinovni bog'liq tashkilot o'tkazmaydi, to'plam va bolalar xonasi jihozini assotsiatsiya o'zi xarid qiladi;
 - davlat vaucheri to'lagan o'qish grantga yozilmaydi.
 
 ## 8. Barqarorlik

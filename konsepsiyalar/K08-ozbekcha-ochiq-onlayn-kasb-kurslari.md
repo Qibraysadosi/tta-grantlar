@@ -4,12 +4,12 @@
 
 ## 1. Muammo
 
-- **Yo'l.** Kurs boshqa shaharda bo'lsa, har kungi qatnovga vaqt ham, pul ham yetmaydi. Mamlakatda mehnatga layoqatli, lekin ishlamayotgan ayollarning taxminan 75 foizi ishlamasligining sababi uy ishi va parvarish ekanini aytgan (2022-yilgi so'rov, [Jahon banki, 2024][gender]).
-- **Ish.** Chekka tumanda doimiy ish topish qiyinroq. Mamlakat bo'yicha ishsizlik 2025-yilda 4,6 foiz ([Jahon banki, 2026][wb]), ayollar orasida 6,6 foiz bo'lgan ([Yevropa ta'lim jamg'armasi, 2026][etf]); ikkalasi ham Xalqaro mehnat tashkiloti modeli bo'yicha.
-- **Internet.** Aholining 90 foizi internetdan foydalanadi (2024, [Jahon banki, 2026][wb]), lekin uyda kompyuter va tez aloqa borligi bundan bilinmaydi.
-- **Video yetmaydi.** Ochiq onlayn kursni boshlaganlarning ko'pi tugatmaydi (taxmin, raqami hali topilmadi): savol beradigan odam, mashq joyi va aniq muddat yo'q.
+- **Yo'l.** Kurs boshqa shaharda bo'lsa, har kungi qatnovga vaqt ham, pul ham yetmaydi. Prezident qarorlarida 16 ta «Ishga marhamat» monomarkazi, 138 ta, keyin yana 28 ta kasbga o'qitish markazi va 864 mahallada 1 000 ta o'qitish nuqtasi belgilangan ([Osiyo taraqqiyot banki, 2022][otb]) (mustaqil tekshirilmagan). Hozir qaysi tumanda markaz yo'qligi bizga ma'lum emas: eng yaqin kursgacha yo'l 1-oydagi so'rovda aniqlanadi. Mehnatga layoqatli yoshdagi, lekin ishlamayotgan ayollarning taxminan 75 foizi buning sababi uy ishi va parvarish ekanini aytgan (2022-yilgi so'rov, [Jahon banki, 2024][gender]).
+- **Ish.** Chekka tumanda doimiy ish topish qiyinroq (taxmin). 2025-yilda butun mamlakatda ishsizlik 4,6 foiz ([Jahon banki, 2026][wb]), ayollar orasida 6,6 foiz bo'lgan ([Yevropa ta'lim jamg'armasi, 2026][etf]), ikkalasi ham Xalqaro mehnat tashkiloti modeli bo'yicha; shahar va qishloq farqi bizga hali ma'lum emas.
+- **Internet.** Aholining 90 foizi internetdan foydalanadi (2024, [Jahon banki, 2026][wb]), lekin uyda kompyuter va tez aloqa borligi bundan bilinmaydi. Masofaviy o'qitishga internet tarmog'ining sustligi va kompyuter jihozi yetishmasligi xalaqit bergan ([Osiyo taraqqiyot banki, 2022][otb]) (mustaqil tekshirilmagan): shuning uchun darslar telefonda, internetsiz ham ochiladi.
+- **Video yetmaydi.** Faqat video ko'radigan odam kursni yarim yo'lda tashlab qo'yishi oson (taxmin): savol beradigan odam, mashq joyi va aniq muddat yo'q.
 
-Bu — ish taxmini, 1-oyda tumanlarda 30 kishidan so'raladi. Tayyor o'zbekcha ochiq darslar ham sanab chiqiladi: yaxshisi bor mavzu suratga olinmaydi. Kasbga o'qitish markazi yo'q tumanlar soni, qishloqdagi ishsizlik, kompyuteri va interneti bor xonadonlar ulushi bizga hali ma'lum emas; arizadan oldin Kambag'allikni qisqartirish va bandlik vazirligi hamda Milliy statistika qo'mitasi ma'lumotidan olinadi.
+Bu — ish taxmini, 1-oyda tumanlarda 30 kishidan so'raladi. Tayyor o'zbekcha ochiq darslar ham sanab chiqiladi: yaxshisi bor mavzu suratga olinmaydi.
 
 ## 2. Maqsadli guruh
 
@@ -45,7 +45,7 @@ Kurs 10 hafta, 50 akademik soat: 20 soat onlayn, 30 soat uchrashuv.
 
 **Kurslar.** Kichik: kompyuter savodxonligi, mobilografiya. O'rta: yana buxgalteriya, marketing, elektron jadval. Katta: yana beshtasi, so'rovga qarab (masalan, ish uchun ingliz tili, onlayn savdo).
 
-**Nega shu yo'l.** Uchrashuv aniq muddat qo'yadi, mentor to'xtab qolganni tez topadi. Dalil bilvosita. J-PAL (kambag'allikka qarshi dasturlarni sinaydigan xalqaro tadqiqot markazi) ko'rib chiqqan 28 ta tadqiqotda kasb kurslari natijasi aralash: ko'p kurslar bandlik va daromadni oz bo'lsa ham oshirgan, ba'zilarining ta'siri vaqt o'tib yo'qolgan ([J-PAL, 2023][jpal]; sharhda O'zbekiston misoli ko'rinmadi). Uchrashuv va mentor qo'shilgan onlayn kurslar bo'yicha dalil hali topilmadi. O'z dalilimiz yo'q, shuning uchun kichik variantdan boshlanadi.
+**Nega shu yo'l.** Uchrashuv aniq muddat qo'yadi, mentor to'xtab qolganni tez topadi. Ular onlayn kursni tugatishga qancha yordam berishi bizga hali ma'lum emas. Loyiha buni o'zi o'lchaydi (25 foizlik chegara — 5-bo'limda), shuning uchun kichik variantdan boshlanadi.
 
 ## 4. Faoliyatlar
 
@@ -138,6 +138,7 @@ Hisob TAXMINIY, mln so'm: miqdor → summa. Narxlar — [narxlar.md](../shablonl
 **Manfaatlar to'qnashuvi.** Rais bilan bog'liq markazga dars matni va mentorlik uchun ko'pi bilan 24 / 72 / 192 mln so'm (byudjetning 7–8 foizi) o'tadi, uning platformasi tayyor darslarni bepul oladi. Bu va raisning markazdan daromadi arizada ochiq yoziladi. Himoya ([02-siyosat](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) loyihasi, 4.4-band):
 
 - hamkor va summani boshqaruv organi raissiz tasdiqlaydi;
+- o'rta va kattada (50 mln so'mdan ko'p) hamkor ochiq tanlov bilan aniqlanadi, markaz ham qatnashishi mumkin, rais qarorda qatnashmaydi;
 - narx kamida ikkita mustaqil taklif bilan solishtiriladi;
 - shartnoma va to'lovni raisga bog'liq bo'lmagan a'zo imzolaydi, ishni mustaqil odam qabul qiladi, oldindan to'lov yo'q;
 - video, telefon va server rais yoki u bilan bog'liq tashkilotdan olinmaydi;
@@ -168,10 +169,9 @@ Siyosatlar arizadan oldin tasdiqlanishi kerak. [EGASI TO'LDIRADI: platforma qach
 |---|---|---|
 | [Google Ad Grants](../fondlar/google-ad-grants.md) | oyiga 10 000 dollarlik bepul e'lon, faqat uztira.uz sahifalariga | hammasi |
 | [MIT Solve](../fondlar/mit-solve-global-challenges.md) | sekin internetga mos yechim so'ralgan, 10 000 dollardan; prototip kerak, 2027-yil davri yopilgan | kichikdan keyin |
-| [YUNESKO mukofoti](../fondlar/unesco-king-hamad-mukofoti.md) | bir yil ishlagan loyihaga 25 000 dollar | o'rtadan keyin |
-| [World Summit Awards](../fondlar/world-summit-awards.md) | ishlab turgan raqamli mahsulotga; pul mukofoti aytilmagan | o'rtadan keyin |
-| [AWS krediti](../fondlar/aws-nonprofit-kredit.md) | yiliga 5 000 dollargacha server; O'zbekistonga ochiqligi noaniq | hammasi |
-| [Canva](../fondlar/canva-nonprofits.md) | slayd va muqova; assotsiatsiya shakli to'siq bo'lishi mumkin | hammasi |
+| [YUNESKO mukofoti](../fondlar/unesco-king-hamad-mukofoti.md) | kamida bir yil ishlagan loyihaga 25 000 dollar; ariza Milliy komissiya yoki YUNESKO hamkori orqali | o'rtadan keyin, sherik bilan |
+| [World Summit Awards](../fondlar/world-summit-awards.md) | ishlab turgan raqamli mahsulotga, pul mukofoti aytilmagan; ariza milliy ekspert orqali, O'zbekistonda bunday ekspert yo'q | o'rtadan keyin, ekspert tayinlansa |
+| [AWS krediti](../fondlar/aws-nonprofit-kredit.md), [Canva](../fondlar/canva-nonprofits.md) | yiliga 5 000 dollargacha server, O'zbekistonga ochiqligi noaniq; slayd va muqova, assotsiatsiya shakli to'siq bo'lishi mumkin | hammasi |
 | [Wikimedia](../fondlar/wikimedia-community-fund.md) | ochiq litsenziyali ishga 10 000 dollardan, lekin Wikimedia bilan ishlaydigan tashkilotga; shartlari eski (2023–24) | kichik, sherik bilan |
 
 Loyihani boshlashga pul beradigan aniq mos fond bazada hali yo'q.
@@ -179,9 +179,9 @@ Loyihani boshlashga pul beradigan aniq mos fond bazada hali yo'q.
 ## Manbalar
 
 - Tashkilot: [faktlar.yaml](../tashkilot/faktlar.yaml). Narx va kurs (1 dollar = 12 071 so'm, Markaziy bank): [narxlar.md](../shablonlar/narxlar.md), 2026-12-22.
-- Statistika va tadqiqot, 2026-12-22 da ochilgan ([raqamlar banki](dalillar/statistika.md), [konsepsiya raqamlari](dalillar/konsepsiya-raqamlari.md) orqali): [Jahon banki, World Development Indicators][wb], 2026; [Jahon banki, «Uzbekistan Country Gender Assessment 2024»][gender], 2024; [Yevropa ta'lim jamg'armasi, «Active Labour Market Measures for Youth»][etf], 2026; [J-PAL, «Vocational and skills training programs…»][jpal], 2023.
+- Statistika, 2026-12-22 da ochilgan ([raqamlar banki](dalillar/statistika.md), [konsepsiya raqamlari](dalillar/konsepsiya-raqamlari-k08-k12.md) orqali): [Jahon banki, World Development Indicators][wb], 2026; [Jahon banki, «Uzbekistan Country Gender Assessment 2024»][gender], 2024; [Yevropa ta'lim jamg'armasi, «Active Labour Market Measures for Youth»][etf], 2026; [Osiyo taraqqiyot banki, «Skills Development in Uzbekistan»][otb], 2022.
 
 [wb]: https://data.worldbank.org/country/uzbekistan
 [gender]: https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf
 [etf]: https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf
-[jpal]: https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes
+[otb]: https://www.adb.org/sites/default/files/institutional-document/859636/skills-development-uzbekistan-sector-assessment.pdf

@@ -10,10 +10,10 @@ Kurs bepul bo'lsa ham, hamma ayol unga kela olmaydi: bolasini qoldirishga joy yo
 
 Mamlakat bo'yicha:
 
-- 2025-yilda ayollarning 41,2 foizi, jami aholining 57,5 foizi ishlagan yoki ish izlagan (Xalqaro mehnat tashkiloti modeli; taxmin: 15 yosh va katta; [Yevropa ta'lim jamg'armasi, 2026](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf)). 2022-yilda 25–34 yoshli erkaklarning 93, ayollarning 37 foizi ishlagan ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
-- Ayollar uy ishlariga kuniga o'rtacha 5 soatdan ortiq, erkaklar 2 soatdan sal ortiq sarflaydi ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
+- 2025-yilda ayollarning 41,2 foizi ishchi kuchida bo'lgan (ishlagan yoki ish izlagan), jami aholida bu 57,5 foiz (Xalqaro mehnat tashkiloti modeli, yosh oralig'i manbada aytilmagan; [Yevropa ta'lim jamg'armasi, 2026](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf)). 25–34 yoshda erkaklarning 93 foizi, ayollarning 37 foizi ishlagan (2022-yilgi so'rov, [Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
+- Ayollar uy ishlariga kuniga o'rtacha 5,27 soat, erkaklar 2,15 soat sarflaydi (so'rov yili hisobotda aytilmagan; [Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
 - 2022-yilda ayollar erkaklardan o'rtacha 34 foiz kam oylik olgan (dunyoda 20 foiz). Ta'lim, sog'liqni saqlash va ijtimoiy xizmatlarda oylik qurilish va transportdagining taxminan yarmi bo'lgan ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
-- Mehnatga layoqatli, lekin ishlamayotgan ayollarning taxminan 75 foizi sabab deb uy ishi va parvarishni aytgan (2022-yilgi so'rov, [Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)). Ijtimoiy reyestrdagi (yordamga muhtojlar ro'yxati) ayollar soni hali topilmagan.
+- Mehnatga layoqatli yoshdagi, lekin ishlamayotgan ayollarning taxminan 75 foizi sabab sifatida uy ishi va parvarishni aytgan; shu sababli ishlamaslik ayollar orasida erkaklardagidan 30 baravardan ko'proq uchraydi (2022-yilgi so'rov, [Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)). Ijtimoiy reyestrdagi (yordamga muhtojlar ro'yxati) ishlamayotgan ayollar soni bizga hali ma'lum emas.
 
 ## 2. Maqsadli guruh
 
@@ -55,7 +55,7 @@ K01 dan farqi: o'qitishni ham grant to'laydi, natija — ayolning o'z ishi.
 
 Haqiqiy narxlar ishlayotgan ustalardan so'raladi. Dastlabki uch oyda tushum buning yarmi bo'lishi mumkin. Soliq va badal: [TEKSHIRILSIN].
 
-**Nega shu yo'l.** Dalil qisman: O'zbekistonda har bir davlat bog'chasi taxminan 23 ayolning ishga chiqishiga yo'l ochgan ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf) hisobi). Kambag'allikka qarshi dasturlarni sinaydigan J-PAL markazi sharhida ayollarga moslangan oltita kasb dasturining hammasi ularning mehnat natijasini yaxshilagan, lekin asbobga eng yaqin misolda, Ruandada, kursga naqd pul qo'shish qo'shimcha foyda bermagan ([J-PAL, 2023](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes)). Asbob va bolalar xonasining foydasi — taxmin.
+**Nega shu yo'l.** Dalil qisman: Jahon banki hisobicha, O'zbekistonda har bir yangi davlat bog'chasi taxminan 23 ayolni mehnat bozoriga olib kirgan ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)). Xalqaro tadqiqot markazi J-PAL sharhida faqat ayollar uchun tuzilgan yoki ayollar imkoniyatini kengaytirish qismi bor oltita kasb dasturining hammasi ayollarning mehnat bozoridagi natijasini yaxshilagan; asbobga eng yaqin misolda, Ruandada, kursga naqd pul qo'shish qo'shimcha foyda bermagan ([J-PAL, 2023](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes)). Kurs, bola qarovi va asbob birga sinalgan tadqiqotni topmadik: asbob va bolalar xonasining foydasi — taxmin.
 
 ## 4. Faoliyatlar
 
@@ -86,10 +86,10 @@ Haqiqiy narxlar ishlayotgan ustalardan so'raladi. Dastlabki uch oyda tushum buni
 | Variant | Muddat | Qamrov | Taxminiy byudjet darajasi |
 |---|---|---|---|
 | Kichik | 9 oy | 40 ayol, 1 oqim | TAXMINIY: 393,5 mln so'm ≈ 32 600 AQSh dollari |
-| O'rta | 12 oy | 80 ayol, 2 oqim | TAXMINIY: 750,4 mln so'm ≈ 62 200 AQSh dollari |
-| Katta | 18 oy | 160 ayol, 4 oqim, 2 hudud | TAXMINIY: 1 514,8 mln so'm ≈ 125 500 AQSh dollari |
+| O'rta | 12 oy | 80 ayol, 2 oqim | TAXMINIY: 779,6 mln so'm ≈ 64 600 AQSh dollari |
+| Katta | 18 oy | 160 ayol, 4 oqim, 2 hudud | TAXMINIY: 1 543,9 mln so'm ≈ 127 900 AQSh dollari |
 
-Hisob, mln so'm (N kodlar — [narxlar.md](../shablonlar/narxlar.md) dan):
+Hisob, mln so'm, yaxlitlangan (N kodlar — [narxlar.md](../shablonlar/narxlar.md) dan):
 
 | Satr | Hisobi | Kichik | O'rta | Katta |
 |---|---|---|---|---|
@@ -99,16 +99,16 @@ Hisob, mln so'm (N kodlar — [narxlar.md](../shablonlar/narxlar.md) dan):
 | Bola qarovi | 3 oy × (2 × N17 + N10) × oqim + N27 × xona | 50,0 | 95,0 | 190,0 |
 | Asbob va material | N13 × bitiruvchi + N14 × ayol | 46,0 | 92,0 | 184,0 |
 | Yo'lkira | 36 kun × N15 × ayol | 21,6 | 43,2 | 86,4 |
-| E'lon, tadbirlar, audit | (N21 + 2 × 60 kishi × N16) × oqim; kattada + N20 | 7,2 | 14,4 | 53,8 |
-| Moslashtirish | yuqoridagining 4 foizi, kamida tarjimon: 144 soat × N08 | 21,6 | 25,7 | 52,0 |
-| Monitoring | yuqoridagi yetti satrning 5 foizi | 16,5 | 32,2 | 64,9 |
-| Ma'muriy | hammasining 7 foizi | 25,7 | 49,1 | 99,1 |
-| **Jami** | | **393,5** | **750,4** | **1 514,8** |
-| **Bir ayolga** | jami ÷ boshlaganlar | **9,8** | **9,4** | **9,5** |
+| E'lon, tadbirlar, audit | (N21 + 2 × 60 kishi × N16) × oqim; audit (N20) o'rtada 1, kattada 2 | 7,2 | 39,4 | 78,8 |
+| Moslashtirish | yuqoridagining 4 foizi, kamida tarjimon: 144 soat × N08 | 21,6 | 26,7 | 53,0 |
+| Monitoring | yuqoridagi yetti satrning 5 foizi | 16,5 | 33,4 | 66,2 |
+| Ma'muriy | hammasining 7 foizi | 25,7 | 51,0 | 101,0 |
+| **Jami** | | **393,5** | **779,6** | **1 543,9** |
+| **Bir ayolga** | jami ÷ boshlaganlar | **9,8** | **9,7** | **9,6** |
 
 Jamoa: rahbar yarim (kattada to'liq), koordinator to'liq, buxgalter yarim (kichikda chorak) stavka, maslahatchi o'rtada 8, kattada 14 oy. Bolalar xonasi jihozi (N27) bitta, kattada ikkita. Kattada monitoringning 20 kuni — tashqi baholash (taklif). Qarovchi ikkita, chunki bola 20 tagacha ([K01](K01-bepul-kasb-va-ishga-joylashtirish.md) da 10 tagacha, bitta).
 
-Bir ayolga 9,4–9,8 mln so'm (777–815 dollar) to'g'ri keladi. Kichikda shundan 3,3 mln — jamoa, 2,9 mln — bola qarovi, yo'lkira, asbob va material, 1,9 mln — o'qituvchi va xona, qolgani — boshqa satrlar. Taqqoslash: 2026-yilgi davlat buyurtmasida qisqa kursga kishi boshiga 5,3 mln so'm ajratilgan (800 mln ÷ 150); farq — sharoit va kursdan keyingi yordam (taxmin).
+Bir ayolga — 9,6–9,8 mln so'm (799–815 dollar). Kichikda shundan 3,3 mln — jamoa, 2,9 mln — bola qarovi, yo'lkira, asbob va material, 1,9 mln — o'qituvchi va xona. Taqqoslash: 2026-yilgi davlat buyurtmasida qisqa kursga kishi boshiga 5,3 mln so'm ajratilgan (800 mln ÷ 150); farq — sharoit va kursdan keyingi yordam (taxmin).
 
 ## 7. Tashkilotning tayyorligi
 
@@ -118,10 +118,11 @@ Bir ayolga 9,4–9,8 mln so'm (777–815 dollar) to'g'ri keladi. Kichikda shunda
 
 **Kerakli hamkorlar.** Ayollarni zo'ravonlikdan himoya qiladigan tashkilot, bolalar muassasasi, nogironligi bor shaxslar tashkiloti, mahalla, mustaqil o'quv markazi.
 
-**Manfaatlar to'qnashuvi.** Kursni rais boshqaradigan yoki u bilan bog'liq markaz o'tsa, 120 soatlik kurs, sinf va bolalar xonasi haqi shu markazga o'tadi: ko'pi bilan 82,8 / 165,6 / 331,2 mln so'm, byudjetning 21–22 foizi (TAXMINIY). [Siyosat loyihasining](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) 4.4-bandi bo'yicha:
+**Manfaatlar to'qnashuvi.** Rais boshqaradigan yoki u bilan bog'liq markaz o'qitsa, 120 soatlik kurs, sinf va bolalar xonasi uchun unga ko'pi bilan 82,8 / 165,6 / 331,2 mln so'm, byudjetning 21 foizi o'tadi (TAXMINIY). [Siyosat loyihasining](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) 4.4-bandi bo'yicha:
 
+- summa har variantda 50 mln so'mdan ko'p: kurs va xona uchun hamkor ochiq tanlov bilan aniqlanadi, markaz ham qatnashishi mumkin, Rais qarorda qatnashmaydi;
 - bog'liqlik donorga arizaning o'zida yoziladi;
-- hamkorni boshqaruv organi raissiz tasdiqlaydi; rais shartnoma, qabul va to'lov qarorida qatnashmaydi;
+- hamkorni Boshqaruv organi Raissiz tasdiqlaydi, shartnoma, qabul va to'lov ham Raissiz;
 - narx kamida ikkita mustaqil taklif bilan solishtiriladi;
 - ishni mustaqil tekshiruvchi qabul qiladi, pul shundan keyin to'lanadi;
 - vaucher to'lagan o'qishga grantdan pul berilmaydi, ro'yxatlar solishtiriladi.
@@ -152,6 +153,8 @@ Asbob xaridi va qarovchilar haqi markazdan o'tmaydi.
 |---|---|---|
 | [Davlat ijtimoiy buyurtmasi](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) | 2026-yilda qishloq ayollarini kasbga o'qitishga 1 500 mln so'mlik buyurtma chiqqan; mavzuni davlat organi tanlaydi | hammasi |
 | [Davlat granti](../fondlar/jamoat-fondi-davlat-granti.md) | gender tengligi yo'nalishi bo'lgan, kasbga o'qitish yo'q; 200 mln so'mgacha, ish haqi va jihoz kabi xarajatlar birga 30 foizgacha | kichikning yarmi, boshqa byudjet bilan |
+| [Chexiya elchixonasi](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md) | mavzularida ayollarning ahvoli va ta'limga kirish bor, mahalliy tashkilotga 200–500 ming chex kronasi beradi; ochiq qabul ko'rinmaydi | kichikning bir qismi |
+| [Birlashgan Millatlar Tashkiloti Taraqqiyot dasturi](../fondlar/undp-ozbekiston-kichik-grantlar.md) | 2026-yil avgustda yopilgan tanlovi aynan ayollarni kasbga o'qitish va bandlikka edi: 8 000 dollargacha, kamida 60 qatnashchi, 5 yillik tajriba | kichikning bir qismi, qamrov 60 ga yetsa |
 | [Niderlandiya elchixonasi jamg'armasi](../fondlar/niderlandiya-inson-huquqlari-jamgarmasi.md) | 2025-yilda ayollarning iqtisodiy huquqlari ustuvor edi; qabul va hajm noma'lum | kichik |
 | [HP LIFE](../fondlar/hp-life.md) | pul bermaydi; bepul tadbirkorlik kurslari (tili mos kelsa) 5-faoliyatga qo'shiladi | hammasi |
 

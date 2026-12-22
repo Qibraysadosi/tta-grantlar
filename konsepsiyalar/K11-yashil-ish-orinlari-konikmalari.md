@@ -6,18 +6,16 @@
 
 ## 1. Muammo
 
-2026-yil oktabrda elektr ishlab chiqarishning 31 foizi qayta tiklanuvchi energiyaga to'g'ri kelgan, 2030-yilga reja — 54 foiz ([Energetika vazirligi, 2026][energetika]; unga suv stansiyalari kiradimi, aniq yozilmagan). Tomdagi kichik tizimlar bu raqamda alohida ko'rinmaydi, ularning soni arizadan oldin shu vazirlikdan olinadi.
+2026-yil oktabrda elektr ishlab chiqarishning 31 foizi qayta tiklanuvchi energiyaga to'g'ri kelgan, 2030-yilga reja — 54 foiz ([Energetika vazirligi, 2026][energetika]; unga suv stansiyalari kiradimi, aniq yozilmagan). 2025-yil dekabrdagi hisobotga ko'ra, «Solar Home» dasturi har kilovatt-soat elektr uchun 1 000 so'm subsidiya ko'zda tutadi ([BMT Taraqqiyot dasturi, 2025][undp]) (mustaqil tekshirilmagan), hozir amaldami — [TEKSHIRILSIN]. Nechta uy va kichik korxonada tizim borligi bizga hali ma'lum emas.
 
 Davlat «yashil» texnikumlarda yiliga 10 ming mutaxassisni ish joyida o'qitish bilan tayyorlashni rejalagan ([Prezident Murojaatnomasi, 2026][murojaat]). Loyiha buni takrorlamaydi: tayyor elektrikchiga faqat yetishmagan qismni o'rgatadi.
 
 To'rt bo'shliq (taxmin; arizadan oldin besh kompaniya va 10 elektrikchi bilan suhbatda tekshiriladi):
 
 - **Xavf boshqacha.** Panel yorug'da doim kuchlanish beradi, ish tomda bajariladi. Xato yiqilish, tok urishi yoki yong'inga olib keladi.
-- **Amaliyot yo'q.** Kompaniya tajribasiz bitiruvchini olmasligi mumkin. Davlat kelgusi besh yilda kamida 30 ming ekologiya mutaxassisi kerak deb baholagan ([Prezident Murojaatnomasi, 2026][murojaat]), lekin bu quyosh paneli o'rnatuvchilar soni emas.
-- **Tejash unutiladi.** Issiqlik deraza va tomdan chiqib ketsa, avval shuni to'xtatish paneldan arzon bo'lishi mumkin.
-- **Ayollar chetda.** Elektr kasblari «erkaklar ishi» deb qaraladi. 2024-yilda kamida 5 xodimi bor rasmiy xususiy korxonalarda (ta'lim va sog'liqni saqlash kirmagan) doimiy, to'liq stavkali xodimlarning 28,6 foizi ayol bo'lgan, Yevropa va Markaziy Osiyoda — o'rtacha 35,9 foizi ([Jahon banki, 2025][korxona]).
-
-O'rnatuvchilarga vakansiyalar soni, uylar energiya sarfida isitish ulushi va elektr kasblarida ayollar ulushi hali ma'lum emas; arizadan oldin Kambag'allikni qisqartirish va bandlik vazirligi, Energetika vazirligi va Milliy statistika qo'mitasidan olinadi.
+- **Amaliyot yo'q.** Kompaniya tajribasiz bitiruvchini olmasligi mumkin. Hozir nechta o'rnatuvchi kerakligi bizga ma'lum emas: arizadan oldin besh kompaniyadan so'raladi, amaliyot va suhbat o'rni yozma berilmasa, guruh ochilmaydi.
+- **Tejash unutiladi.** Uyda issiqlik qayerdan chiqib ketayotgani o'lchanmaguncha, qaysi ish arzonroq ekanini bilib bo'lmaydi: shuning uchun modulning bir yo'nalishi — uydagi energiya tekshiruvi.
+- **Ayollar chetda.** Qurilish, sanoat, transport va aloqada ishlovchilarning ko'pi — erkaklar ([Osiyo taraqqiyot banki, 2022][otb]) (mustaqil tekshirilmagan); kamida 5 xodimi bor xususiy korxonalarda doimiy, to'liq stavkadagi xodimlarning 28,6 foizi ayollar (2024, [Jahon banki, 2025][korxona]). Elektr kasblaridagi ulush bizga hali ma'lum emas.
 
 ## 2. Maqsadli guruh
 
@@ -52,11 +50,11 @@ Ikki yo'nalishdan birini odamning o'zi tanlaydi, jinsiga qarab yo'naltirilmaydi.
 
 1. Xavfsizlik sinovidan xatosiz o'tmagan odam stend va tomga qo'yilmaydi.
 2. O'quvchi jonli tarmoqqa ulamaydi, uy shchitini ochmaydi. Stend tarmoqdan ajratilgan, ulash paytida panel yopib qo'yiladi. Haqiqiy tizimni faqat ruxsatli tashkilot ulaydi [TEKSHIRILSIN: o'rnatish va ulashga kimga ruxsatnoma kerak].
-3. Tomga kamar, arqon va kaska bilan chiqiladi, balandlik darsidan o'tgan ikkinchi instruktor faqat xavfsizlikni kuzatadi va ishni to'xtata oladi. Shamol, yomg'ir, muz va jaziramada chiqilmaydi. Kompaniyadagi amaliyotda ham shunday (kelishuvga yoziladi): o'quvchi tomga ustozsiz chiqmaydi.
+3. Tomga kamar, arqon va kaska bilan chiqiladi. Tomdagi ishni markaz o'qituvchisi emas, balandlik xavfsizligi treneri (N31) boshidan oxirigacha kuzatadi va to'xtata oladi, unga boshqa vazifa berilmaydi. Shamol, yomg'ir, muz va jaziramada chiqilmaydi. Kompaniyadagi amaliyotda ham shunday (kelishuvga yoziladi): o'quvchi tomga ustozsiz chiqmaydi.
 4. Modul hujjati ruxsatnoma emas, bu hujjatning o'zida yoziladi. Elektr xavfsizligi guruhi, balandlikda ishlash ruxsati va tibbiy ko'rik kimga shart — [TEKSHIRILSIN]: aniqlanib, hujjati olinmaguncha hech kim tomga chiqmaydi; o'rnatuvchi malakasiga rasmiy talab bormi — [TEKSHIRILSIN].
 5. Har mayda hodisa yoziladi, xabar bergan odam jazolanmaydi.
 
-**Nega shu yo'l.** Elektrni biladigan odam noldan o'qimaydi; energiya tekshiruvi montaj kamayadigan qishda ham ish beradi (taxmin). Dalil bilvosita: J-PAL (kambag'allikka qarshi dasturlarni sinaydigan xalqaro tadqiqot markazi) ko'rib chiqqan 28 ta tadqiqotda kasb kurslari natijasi aralash; Kolumbiyada sinf darsiga ish joyidagi amaliyot qo'shilgan dasturda rasmiy daromad taxminan 12 foiz yuqori bo'lgan ([J-PAL, 2023][jpal]). Qisqa quyosh kurslari bo'yicha ham, o'zimizda ham dalil yo'q, kichikdan boshlash ma'qul.
+**Nega shu yo'l.** Elektrni biladigan odam noldan o'qimaydi; energiya tekshiruvi montaj kamayadigan qishda ham ish beradi (taxmin). Quyosh kursini bitirgan elektrikchilar bandligi bizga hali ma'lum emas. Umuman kasb kurslari bo'yicha boshqa mamlakatlardagi 28 ta tadqiqot aralash natija bergan: ko'p kurslar bandlik va daromadni oz bo'lsa ham oshirgan, ba'zilarining ta'siri vaqt o'tib yo'qolgan (xalqaro tadqiqot markazi [J-PAL, 2023][jpal]). Kichikdan boshlash ma'qul.
 
 ## 4. Faoliyatlar
 
@@ -64,7 +62,7 @@ Ikki yo'nalishdan birini odamning o'zi tanlaydi, jinsiga qarab yo'naltirilmaydi.
 |---|---|---|---|
 | 1 | Ruxsat talablari aniqlanadi; har guruhga uch kompaniyadan 12 amaliyot va 6 ish suhbati o'rni yozma olinadi. Ikkalasidan biri bo'lmasa, guruh ochilmaydi | yurist, loyiha rahbari | 1–2 |
 | 2 | Dastur; stend, himoya vositasi, asbob xaridi; e'lon, ochiq dars, kirish sinovi | kasb eksperti, rahbar | 1–3 |
-| 3 | Dars, 4 hafta; stend va tomda ikki instruktor | hamkor trenerlar, markaz o'qituvchisi | 3–4 |
+| 3 | Dars, 4 hafta; stendda ikkinchi instruktor, tomda balandlik treneri bor | hamkor trenerlar, markaz o'qituvchisi (tomda emas) | 3–4 |
 | 4 | Amaliyot: montajchilar kompaniyada; tekshiruvchilar ustoz bilan, rozilik olib, Ijtimoiy reyestrdagi oilalar uyini bepul ko'radi | kompaniya ustozlari | 4–5 |
 | 5 | Yakuniy amaliy sinov | mustaqil baholovchi | 4–5 |
 | 6 | Ijtimoiy obyektda (maktab, kovorking) 5 kilovattli tizim. Obyekt ochiq mezon bilan tanlanadi, maktabda ish darsdan tashqari vaqtda; egasining roziligi va ulash tartibi — [TEKSHIRILSIN] | ruxsatli kompaniya, o'quvchilar yordamchi | o'rtada 5–10 |
@@ -91,27 +89,27 @@ Hamma son TAXMINIY: reja, erishilgan natija emas.
 
 | Variant | Muddat | Qamrov | Taxminiy byudjet darajasi |
 |---|---|---|---|
-| Kichik | 9 oy | 24 kishi, 2 guruh | TAXMINIY: 300,5 mln so'm ≈ 24 900 AQSh dollari |
-| O'rta | 12 oy | 48 kishi, 4 guruh, 1 obyekt | TAXMINIY: 599 mln so'm ≈ 49 600 dollar |
-| Katta | 18 oy | 120 kishi, 10 guruh, 2 hudud, 2 obyekt | TAXMINIY: 1 490,6 mln so'm ≈ 123 500 dollar |
+| Kichik | 9 oy | 24 kishi, 2 guruh | TAXMINIY: 302,5 mln so'm ≈ 25 100 AQSh dollari |
+| O'rta | 12 oy | 48 kishi, 4 guruh, 1 obyekt | TAXMINIY: 603,1 mln so'm ≈ 50 000 dollar |
+| Katta | 18 oy | 120 kishi, 10 guruh, 2 hudud, 2 obyekt | TAXMINIY: 1 500,9 mln so'm ≈ 124 300 dollar |
 
 Hisob: TAXMINIY, mln so'm, katakda miqdor → summa. N kodlari — [narxlar.md](../shablonlar/narxlar.md). 1 dollar = 12 071 so'm (Markaziy bank, 2026-12-22).
 
 | Bitta guruh, 12 kishi | Hisobi | Jami |
 |---|---|---|
-| Trener (N31), soat: quyosh 64, energiya 24, balandlik 8 | 96 × 0,1 | 9,6 |
-| O'qituvchi, ikkinchi instruktor (N05), soat | 56 × 0,06 | 3,36 |
+| Trener (N31), soat: quyosh 64, energiya 24, balandlik 32 (8 dars, 24 tomda kuzatuv) | 120 × 0,1 | 12 |
+| Markaz o'qituvchisi (N05), soat: elektr xavfsizligi 8, stendda ikkinchi instruktor 24 | 32 × 0,06 | 1,92 |
 | Xona (N10), oy | 1 × 6 | 6 |
 | Kompaniya ustozi (N05), soat: 3 kishi, 20 soatdan | 60 × 0,06 | 3,6 |
 | Material (N14) | 12 × 0,25 | 3 |
 | Yo'lkira (N15), kun: 6 kishi, 30 kundan | 180 × 0,015 | 2,7 |
 | Sinov (N19) | 12 × 0,45 | 5,4 |
 | Sug'urta (N35) | 12 × 0,1 | 1,2 |
-| **Jami** | | **34,86** |
+| **Jami** | | **35,82** |
 
 | Loyiha, satr: birlik narxi | Kichik | O'rta | Katta |
 |---|---|---|---|
-| Guruh, 12 kishi: 34,86 | 2 → 69,72 | 4 → 139,44 | 10 → 348,6 |
+| Guruh, 12 kishi: 35,82 | 2 → 71,64 | 4 → 143,28 | 10 → 358,2 |
 | Rahbar (N01): 11/oy | 4,5 → 49,5 | 6 → 66 | 18 → 198 |
 | Buxgalter (N03): 4/oy | 4,5 → 18 | 12 → 48 | 18 → 72 |
 | Maslahatchi (N09): 6,5/oy | 3 → 19,5 | 10 → 65 | 28 → 182 |
@@ -125,25 +123,25 @@ Hisob: TAXMINIY, mln so'm, katakda miqdor → summa. N kodlari — [narxlar.md](
 | Mustaqil tekshiruv (N04): 0,9/kun | 12 → 10,8 | 24 → 21,6 | 60 → 54 |
 | Audit (N20): 25 | — | 1 → 25 | 2 → 50 |
 | Moslashtirish, tarjimon (N08): 0,15/soat | 80 → 12 | 160 → 24 | 400 → 60 |
-| Ma'muriy, 7 foiz | 19,66 | 39,19 | 97,52 |
-| **Jami** | **300,48** | **599,03** | **1 490,62** |
-| **Bir kishiga (dollar)** | **12,5 (1 037)** | **12,5 (1 034)** | **12,4 (1 029)** |
+| Ma'muriy, 7 foiz | 19,79 | 39,46 | 98,19 |
+| **Jami** | **302,53** | **603,14** | **1 500,89** |
+| **Bir kishiga (dollar)** | **12,6 (1 044)** | **12,6 (1 041)** | **12,5 (1 036)** |
 
-**Bir kishiga** = jami ÷ boshlaganlar. Kichikda 2,9 mln — dars va amaliyot, 3,5 mln — jihoz va to'plamlar, 3,6 mln — jamoa, 2,5 mln — qolgani. Kichikda jamoa, o'rtada rahbar yarim hajmda ishlaydi, kattada tekshiruvning 20 kuni — tashqi baholash. Stend narxiga past o'quv tomi ham kiradi (taxmin).
+**Bir kishiga** = jami ÷ boshlaganlar. Kichikda 3 mln — dars va amaliyot, 3,5 mln — jihoz va to'plamlar, 3,6 mln — jamoa, 2,5 mln — qolgani. Kichikda jamoa, o'rtada rahbar yarim hajmda ishlaydi, kattada tekshiruvning 20 kuni — tashqi baholash. Stend narxiga past o'quv tomi ham kiradi (taxmin).
 
 ## 7. Tashkilotning tayyorligi
 
 **Bor.** Rais bilan bog'liq hamkor markazlar elektromontyorlikni o'rgatadi va vakansiyalar portalini yuritadi; bu ularning ishi. Assotsiatsiyaning Toshkent viloyati bo'linmasi 340 mln so'mlik davlat ijtimoiy buyurtmasini olgan (kovorking).
 
-**Yetishmaydi.** Quyosh bo'yicha trener, stend, ruxsatnoma, tajriba. [EGASI TO'LDIRADI: elektromontyorlik bitiruvchilari soni; markazda hovli yoki ustaxona bormi].
+**Yetishmaydi.** Quyosh va balandlik xavfsizligi bo'yicha trener, stend, ruxsatnoma, tajriba. [EGASI TO'LDIRADI: elektromontyorlik bitiruvchilari soni; markazda hovli yoki ustaxona bormi].
 
 **Hamkor turlari.** O'rnatuvchi kompaniyalar, ulashga ruxsatli tashkilot, energetika texnikumi, mustaqil baholovchi, obyekt egasi.
 
-**Manfaatlar to'qnashuvi.** Xona va o'qituvchi uchun Rais bilan bog'liq markazga 18,7 / 37,4 / 46,8 mln so'm, byudjetning 6 / 6 / 3 foizi o'tadi (TAXMINIY; kattada ikkinchi hudud mustaqil markazda). Bilvosita foyda ham bor: modul markaz kursiga qiziqishni oshirishi mumkin. Ikkalasi arizada ochiq yoziladi. Himoya ([02-siyosat](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) loyihasi, 4.4-band; arizadan oldin tasdiqlanadi):
+**Manfaatlar to'qnashuvi.** Xona va o'qituvchi uchun Rais bilan bog'liq markazga 15,8 / 31,7 / 39,6 mln so'm, byudjetning 5 / 5 / 3 foizi o'tadi (TAXMINIY; kattada ikkinchi hudud mustaqil markazda). Bilvosita foyda ham bor: modul markaz kursiga qiziqishni oshirishi mumkin. Ikkalasi arizada ochiq yoziladi. Himoya ([02-siyosat](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) loyihasi, 4.4-band; arizadan oldin tasdiqlanadi):
 
 - markaz va summani Boshqaruv organi Raissiz tasdiqlaydi, shartnomani belgilangan a'zo imzolaydi;
 - narx kamida ikkita mustaqil taklif bilan solishtiriladi, pul mustaqil odam ishni qabul qilgach o'tadi;
-- markaz faqat elektr xavfsizligini o'tadi va ikkinchi instruktorni beradi: siyosat ijrochidan tajriba talab qiladi, uning quyosh tajribasi haqida esa ma'lumot yo'q;
+- markaz faqat elektr xavfsizligini o'tadi va stendga ikkinchi instruktorni beradi: siyosat ijrochidan tajriba talab qiladi, uning quyosh va balandlik tajribasi haqida esa ma'lumot yo'q;
 - yakuniy sinovni bog'liq tashkilot ham, stend sotgan kompaniya ham olmaydi;
 - stend assotsiatsiyaniki: markazga faqat vaqtincha, shartnoma va donor roziligi bilan beriladi;
 - vaucher to'lagan kurs grantga yozilmaydi.
@@ -151,7 +149,7 @@ Hisob: TAXMINIY, mln so'm, katakda miqdor → summa. N kodlari — [narxlar.md](
 ## 8. Barqarorlik
 
 - **Qoladi:** stend, himoya vositalari, uztira.uz da ochiq dastur.
-- **Pullik guruh (TAXMINIY):** ustoz va yo'lkirasiz 28,56 mln so'm, kishi boshiga 2,38 mln. Kompaniya yoki usta to'lasa, davom etadi; hali so'ralmagan. Vaucher qoplaydimi — [TEKSHIRILSIN].
+- **Pullik guruh (TAXMINIY):** ustoz va yo'lkirasiz 29,52 mln so'm, kishi boshiga 2,46 mln. Kompaniya yoki usta to'lasa, davom etadi; hali so'ralmagan. Vaucher qoplaydimi — [TEKSHIRILSIN].
 - **Obyektdagi tizim** egasiga o'tadi, yillik ko'rikni u to'laydi: kelishuvga oldindan yoziladi.
 - **To'xtaydi:** maslahatchi va bepul uy tekshiruvi, yangi mablag' topilmasa.
 
@@ -159,7 +157,7 @@ Hisob: TAXMINIY, mln so'm, katakda miqdor → summa. N kodlari — [narxlar.md](
 
 | Xavf | Ehtimoli | Ta'siri | Nima qilamiz |
 |---|---|---|---|
-| Yiqilish, tok urishi | o'rta | yuqori | 3-bo'lim qoidalari, sug'urta; hodisa sababi topilguncha ish to'xtaydi |
+| Yiqilish, tok urishi | o'rta | yuqori | 3-bo'lim qoidalari, tomda balandlik treneri, sug'urta; hodisa sababi topilguncha ish to'xtaydi |
 | Bitiruvchi ruxsatsiz ulaydi | o'rta | yuqori | brigada faqat ruxsatli kompaniya pudratida, yakka usta ham ulashni unga topshiradi; so'rovda «kim uladi?» deb so'raladi |
 | Quyosh bo'yicha hamkor topilmaydi | o'rta | yuqori | ariza topshirilmaydi |
 | Kompaniyalar odam olmaydi | o'rta | yuqori | yozma o'rinsiz guruh ochilmaydi; energiya tekshiruvi — ikkinchi yo'l |
@@ -173,17 +171,19 @@ Hisob: TAXMINIY, mln so'm, katakda miqdor → summa. N kodlari — [narxlar.md](
 |---|---|---|
 | [Davlat granti](../fondlar/jamoat-fondi-davlat-granti.md) | 2026-yilda yashil iqtisodiyot yo'nalishi bo'lgan; 200 mln so'mgacha, ish haqi va jihoz kabi xarajatlar birga 30 foizgacha | kichikning yarmi, stendsiz, boshqa byudjet bilan |
 | [Global ekologik jamg'arma, kichik grantlar](../fondlar/gef-kichik-grantlar-dasturi.md) | 50 000 dollargacha, qayta tiklanuvchi energiya bor; o'lchanadigan ekologik foyda, ustav mosligi, o'z hissa so'raladi; keyingi tanlov sanasi noma'lum | o'rta, obyektdagi tizim bilan |
-| [OPEC jamg'armasi](../fondlar/opec-jamgarmasi-grantlar.md) | energetika ustuvor, 100 000 dollargacha; uch yillik audit, hukumat xati, donor tavsiyasi so'raladi, qo'llanmasi sanasiz | kichik, o'rta: hujjat yig'ilsa |
+| [OPEC jamg'armasi](../fondlar/opec-jamgarmasi-grantlar.md) | energetika avval moliyalashtirilgan sohalar qatorida, 100 000 dollargacha; uch yillik audit, hukumat xati, donor tavsiyasi so'raladi; qo'llanmasi 2020-yilgi, bugungi qabul tasdiqlanmagan | kichik, o'rta: hujjat yig'ilsa |
 | [Chexiya elchixonasi](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md), [«Kusanone»](../fondlar/yaponiya-elchixonasi-kusanone.md) | jihozga qulay; moslik — taxmin, bazada K11 belgisi yo'q | faqat jihoz va bitta obyekt: 73 + 50 = 123 mln so'm (≈ 10 200 dollar) |
 
 Hozir ochiq va shartlari to'liq mos fond yo'q. Kichik variant 440 mln so'mdan kam: davlat organida byudjetdan tashqari mablag' bo'lsa, tashabbusli loyiha sifatida ham berish mumkin ([tartib](../huquqiy/davlat-grantlari-tartibi.md)). Davlat puli uchun avval «Hamkorlik maydoni» yakunlanishi kerakmi — yurist aniqlaydi.
 
 ## Manbalar
 
-- Statistika va tadqiqot, 2026-12-22 da ochilgan ([raqamlar banki](dalillar/statistika.md), [konsepsiya raqamlari](dalillar/konsepsiya-raqamlari.md) orqali): [Energetika vazirligi][energetika], 2026-10-16; [Prezident Murojaatnomasi][murojaat], hukumat portalida 2026-01-10; [Jahon banki, Enterprise Surveys][korxona], 2025; [J-PAL, «Vocational and skills training programs…»][jpal], 2023.
+- Statistika va tadqiqot, 2026-12-22 da ochilgan ([raqamlar banki](dalillar/statistika.md), [konsepsiya raqamlari](dalillar/konsepsiya-raqamlari-k08-k12.md) orqali): [Energetika vazirligi][energetika], 2026-10-16; [Prezident Murojaatnomasi][murojaat], hukumat portalida 2026-01-10; [Jahon banki, Enterprise Surveys][korxona], 2025; [J-PAL, «Vocational and skills training programs…»][jpal], 2023; [Osiyo taraqqiyot banki, «Skills Development in Uzbekistan»][otb], 2022; [BMT Taraqqiyot dasturi, «Green Development Finance Assessment»][undp], 2025.
 - [narxlar.md](../shablonlar/narxlar.md), [faktlar.yaml](../tashkilot/faktlar.yaml), 2026-12-22.
 
 [energetika]: https://gov.uz/en/minenergy/news/view/234440
 [murojaat]: https://digital.gov.uz/en/miit/news/view/118635
 [korxona]: https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uzbekistan-2024.pdf
 [jpal]: https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes
+[otb]: https://www.adb.org/sites/default/files/institutional-document/859636/skills-development-uzbekistan-sector-assessment.pdf
+[undp]: https://www.undp.org/sites/g/files/zskgke326/files/2026-04/green_dfa_uzbekistan_eng_0.pdf
