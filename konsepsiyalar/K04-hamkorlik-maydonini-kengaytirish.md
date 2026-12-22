@@ -154,7 +154,7 @@ Yiliga 128 mln so'm (≈ 10 600 dollar) yetishmaydi: doimiy buyurtmachi topilmas
 | [Microsoft](../fondlar/microsoft-nonprofits.md) | Xodimlarga bepul ofis dasturlari; O'zbekistonda ochiqligi noaniq | hammasi |
 | [Canva](../fondlar/canva-nonprofits.md) | Dizayn vositasi; assotsiatsiya shakli to'siq bo'lishi mumkin | o'rta, katta |
 
-**Eng tez yo'l — tashabbusli loyiha:** yil davomida bevosita hokimlikka beriladi, 10 ish kunida baholanadi, 81 foizdan yuqori ball olsa, tanlovsiz shartnoma tuzilishi mumkin. Chegara — 1 000 bazaviy hisoblash miqdori (hozir 440 mln so'm): kichik variant sig'adi, o'rta sig'maydi ([tartib](../huquqiy/davlat-grantlari-tartibi.md)).
+**Eng tez yo'l — tashabbusli loyiha:** bevosita hokimlikka beriladi (muddati ko'rsatilmagan), 10 ish kunida baholanadi; 81 foizdan yuqori ball olsa va har mezon bo'yicha baho ijobiy bo'lsa, tanlovsiz shartnoma tuzilishi mumkin. Pul hokimlikning byudjetdan tashqari mablag'idan: bunday mablag' borligi avval so'raladi. Chegara — 1 000 bazaviy hisoblash miqdori (hozir 440 mln so'm): kichik variant sig'adi, o'rta sig'maydi ([tartib](../huquqiy/davlat-grantlari-tartibi.md)).
 
 **Davlat granti mos emas:** yopilmagan buyurtma to'sishi mumkin; ish haqi, jihoz, aloqa, kommunal birga 30 foizdan oshmaydi ([nizom][nizom]), kichik variantda 70 foizga yaqin.
 

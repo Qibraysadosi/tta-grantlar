@@ -19,11 +19,13 @@ ariza_usuli: "jamoat fondiga buyurtma beriladi; shakli e'lon qilinmagan"
 royxatdan_otish: null
 manbalar:
   - "https://ngo.gov.uz/contests/subsidy"
+  - "https://lex.uz/docs/-2468214"
 tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 59
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K04]
 ---
 
@@ -81,4 +83,4 @@ Subsidiya tashkilotning o'z bazasi uchun, masalan jihoz olishga yaraydi, shuning
 - **Amalda yopiq bo'lishi mumkin.** Platformadagi hisoblagich nol: subsidiya boshqa yo'l bilan yoki faqat ayrim tashkilotlarga berilayotgan bo'lishi ehtimoli bor.
 - **Maqsad cheklangan.** Pul ustavdagi vazifalarga bog'langan. [EGASI TO'LDIRADI: ustavdagi maqsad va faoliyat turlari]
 
-Aniqlash kerak: buyurtma shakli va qabul vaqti; summa chegarasi; tashkilotga qo'yiladigan shartlar; oxirgi yillarda kim subsidiya olgani; bajarilayotgan ijtimoiy buyurtma subsidiyaga to'sqinlik qiladimi.
+Aniqlash kerak: subsidiya nizomi (uni Parlament komissiyasi tasdiqlaydi, matni topilmagan); buyurtma shakli va qabul vaqti; summa chegarasi; tashkilotga qo'yiladigan shartlar; oxirgi yillarda kim subsidiya olgani; bajarilayotgan ijtimoiy buyurtma subsidiyaga to'sqinlik qiladimi.

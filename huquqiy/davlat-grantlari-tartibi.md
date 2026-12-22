@@ -2,15 +2,15 @@
 
 **Bu — rasmiy matnlarning qisqacha bayoni, huquqiy maslahat emas; qaror qabul qilishdan oldin yurist bilan tekshiring.**
 
-Tekshirilgan sana: 2026-12-22. Jamoat fondining ijtimoiy buyurtma nizomi hali o'qilmagan, unga oid joylar [TEKSHIRILSIN] bilan belgilangan.
+Tekshirilgan sana: 2026-12-22. Jamoat fondining ijtimoiy buyurtma va subsidiya nizomlari hali o'qilmagan, ularga oid joylar [TEKSHIRILSIN] bilan belgilangan. Davlat granti nizomi bir marta o'qilgan, ikkinchi tekshiruvda ochilmadi: undagi band va raqamlarni arizadan oldin asl matn bilan solishtiring.
 
 ## Bir qarashda
 
 - Nodavlat notijorat tashkilotiga (NNT) davlat ko'magi uch xil: grant, ijtimoiy buyurtma, subsidiya ([qonun, 19–21-moddalar][qonun]).
 - Uchalasini Oliy Majlis huzuridagi Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondi yuritadi, qarorni Parlament komissiyasi qabul qiladi ([qonun, 15–16-moddalar][qonun]).
-- E'lonlar bitta joyda, ngo.gov.uz da. Viloyat va Toshkent shahar fondlari endi alohida emas: ular shu fondning bo'linmalariga aylantirilgan ([PF-124, 2-band][pf124]; [5005-IV-son qaror][qaror]).
+- Jamoat fondi e'lonlari ngo.gov.uz da. Davlat organlari o'z byudjetdan tashqari mablag'idan ham har yili tanlov o'tkazadi: e'loni davlat xaridlari elektron tizimida, shuning uchun ikkala joyni kuzating ([qonun, 21-modda][qonun]; [135-son nizom, 20-band][vm135]). Viloyat va Toshkent shahar fondlari endi alohida emas: ular shu fondning bo'linmalariga aylantirilgan ([PF-124, 2-band][pf124]; [5005-IV-son qaror][qaror]).
 - Yakunlanmagan grant yoki buyurtmasi bor tashkilot yangi grant tanloviga kiritilmaydi ([nizom, 5.7-band][nizom]).
-- O'z mavzuingiz bo'lsa, tanlov kutish shart emas: tashabbusli loyiha yil davomida bevosita davlat organiga beriladi ([qonun, 21-modda][qonun]; [135-son nizom][vm135]).
+- O'z mavzuingiz bo'lsa, tanlov kutish shart emas: tashabbusli loyiha bevosita davlat organiga beriladi, topshirish muddati ko'rsatilmagan ([qonun, 21-modda][qonun]; [135-son nizom][vm135]).
 - Fond puliga bajariladigan loyihalarda ish haqiga oid ikki soliq stavkasi 2027-yil 1-oktabrgacha 50 foizga kamaytirilgan ([PF-124, 5-band][pf124]).
 - Bugun ochiq tanlov yo'q ([grantlar][grantlar], [buyurtmalar][buyurtmalar]).
 
@@ -19,13 +19,13 @@ Tekshirilgan sana: 2026-12-22. Jamoat fondining ijtimoiy buyurtma nizomi hali o'
 | | Davlat granti | Ijtimoiy buyurtma | Subsidiya |
 |---|---|---|---|
 | Maqsad | NNT taklif qilgan loyiha | Davlat organi topshirgan aniq ish | Ustavdagi faoliyat, moddiy baza |
-| Kim e'lon qiladi | Fond va bo'linmalari | Fond va bo'linmalari | E'lon yo'q, NNT o'zi so'raydi |
+| Kim e'lon qiladi | Fond va bo'linmalari | Fond | E'lon yo'q, NNT o'zi so'raydi |
 | Mavzu kimdan | Parlament komissiyasi | Davlat organi | — |
-| Summa, 2026-yil | loyihaga 200 mln so'mgacha | butun buyurtma 340 mln – 2 mlrd so'm | ko'rsatilmagan |
-| O'z hissa | 5, 10 yoki 20 foiz | [TEKSHIRILSIN] | ko'rsatilmagan |
-| Kim to'siladi | faol loyihasi, soliq qarzi yoki fonddan qarzi borlar | [TEKSHIRILSIN] | ko'rsatilmagan |
-| Qabul muddati | kamida 30 kun | 2026-yilda 30 kun bo'lgan | ko'rsatilmagan |
-| Shartnoma | fond va NNT | organ, NNT va fond | ko'rsatilmagan |
+| Summa, 2026-yil | loyihaga 200 mln so'mgacha | butun buyurtma 340 mln – 2 mlrd so'm | [TEKSHIRILSIN] |
+| O'z hissa | 5, 10 yoki 20 foiz | [TEKSHIRILSIN] | [TEKSHIRILSIN] |
+| Kim to'siladi | faol loyihasi, soliq qarzi yoki fonddan qarzi borlar | [TEKSHIRILSIN] | [TEKSHIRILSIN] |
+| Qabul muddati | kamida 30 kun | 2026-yilda 30 kun bo'lgan | [TEKSHIRILSIN] |
+| Shartnoma | fond va NNT | organ, NNT va fond | [TEKSHIRILSIN] |
 
 Manba: [nizom][nizom], [grantlar][grantlar], [buyurtmalar][buyurtmalar], [subsidiya][subsidiya].
 
@@ -42,15 +42,15 @@ Subsidiya hajmini komissiya Davlat byudjeti tasdiqlangandan keyin belgilaydi. Pl
 
 Manba: [grantlar][grantlar], [buyurtmalar][buyurtmalar]. 2027-yil bo'yicha rasmiy e'lon yo'q.
 
-Hududiy bo'linmalar o'z tanlovini o'tkazadi va o'sha ro'yxatda e'lon qiladi: 2026-yildagi 52 grant tanlovining 33 tasi ularniki ([grantlar][grantlar]). Kengashlar huzuridagi jamoat komissiyalari yo'nalish va summa bo'yicha taklif beradi, g'olibni Parlament komissiyasi aniqlaydi ([qonun, 18 va 20-moddalar][qonun]).
+Hududiy bo'linmalar o'z tanlovini o'tkazadi va o'sha ro'yxatda e'lon qiladi: 2026-yilgi uch davrda jami 52 grant tanlovi o'tgan, 33 tasi ularniki ([grantlar][grantlar]). Kengashlar huzuridagi jamoat komissiyalari yo'nalish va summa bo'yicha taklif beradi, g'olibni Parlament komissiyasi aniqlaydi ([qonun, 18 va 20-moddalar][qonun]).
 
 ## O'z mavzuingizni ilgari surish: uch yo'l
 
 1. **Grant yo'nalishi.** Fond keyingi yil uchun takliflarni 15-maygacha yig'adi, 15-iyungacha platformada muhokamaga qo'yadi, komissiya 1-iyulgacha ko'rib chiqadi ([nizom, 2.2–2.5-bandlar][nizom]).
 2. **Buyurtma orqali.** Davlat organi kelgusi moliya yili uchun buyurtmani fondga yuboradi: maqsad, shart, summa va o'z ulushi bilan. Organning byudjetdan tashqari qo'shimchasi umumiy summaning 20 foizidan oshmaydi ([qonun, 21-modda][qonun]). Demak, mavzu avval hokimlik yoki vazirlik rejasiga kirishi kerak. Yuborishning oxirgi sanasi: [TEKSHIRILSIN].
-3. **Tashabbusli loyiha.** NNT loyihani organning o'ziga beradi. Organ huzuridagi jamoatchilik kengashi 10 ish kunida baholaydi; ball 81 foizdan oshsa, tanlovsiz shartnoma tuzilishi mumkin. Chegara — 1 000 bazaviy hisoblash miqdori (BHM; so'mdagi qiymati [TEKSHIRILSIN]). Ilova: ehtiyoj tavsifi, guvohnoma, ustav, soliq qarzi yo'qligi haqida ma'lumotnoma. Siyosiy partiya, kasaba uyushmasi va diniy tashkilot bu yo'ldan foydalana olmaydi ([135-son nizom, 30²–30⁵-bandlar][vm135]).
+3. **Tashabbusli loyiha.** NNT loyihani organning o'ziga beradi. Organ huzuridagi jamoatchilik kengashi 10 ish kunida baholaydi; ball 81 foizdan oshsa (25 balldan kamida 21) va har bir mezon bo'yicha baho ijobiy bo'lsa, tanlovsiz shartnoma tuzilishi mumkin. Pul faqat organning byudjetdan tashqari mablag'idan: unda bunday mablag' bo'lmasa, bu yo'l ishlamaydi. Chegara — 1 000 bazaviy hisoblash miqdori (BHM), hozir 440 mln so'm ([hisob](xorijiy-mablag-tartibi.md)). Taklif belgilangan shaklda beriladi; ilova: ehtiyoj tavsifi, guvohnoma, ustav, soliq qarzi yo'qligi haqida ma'lumotnoma, kerak bo'lsa — litsenziya yoki ruxsatnoma. Siyosiy partiya, kasaba uyushmasi va diniy tashkilot bu yo'ldan foydalana olmaydi ([135-son nizom, 30²–30⁵-bandlar][vm135]).
 
-Vazirlik va idoralar har yili o'z tanlovini ham o'tkazadi ([PF-124, 7-band][pf124]). U davlat xaridlari portalida muddat tugashidan 12–30 ish kuni oldin e'lon qilinadi (20-band), bitta buyurtma 6 000 BHM dan oshmaydi ([135-son nizom][vm135]).
+Vazirlik va idoralar har yili o'z tanlovini ham o'tkazadi ([PF-124, 7-band][pf124]). U davlat xaridlari portalida muddat tugashidan 12–30 ish kuni oldin e'lon qilinadi (20-band), bitta buyurtma 6 000 BHMdan (hozir 2,64 mlrd so'm) oshmaydi ([135-son nizom, 41-band][vm135]). Muddati o'tgan soliq qarzi bor, bankrotlikka tushgan yoki insofsiz ijrochilar reyestridagi tashkilot bu tanlovga qo'yilmaydi (21-band).
 
 ## Grantga ariza: qadamlar va hujjatlar
 
@@ -75,9 +75,9 @@ Bandlar: [davlat granti nizomi][nizom]. Buyurtma arizasi ham shu platformada top
 | Byudjet | moddiy baza, kamida 20 foizlik o'z yoki hamkor ulushi, 30/70 nisbat |
 | Ahamiyat | hududga ta'sir, aniq mexanizm, jamoa, dolzarblik |
 
-Besh kishilik guruh 10 kunda baholaydi, muddat 5 kunga uzayishi mumkin. Arizalar ball bo'yicha tartiblanadi, komissiya ko'pchilik ovoz bilan qaror qiladi ([7.1–7.12-bandlar][nizom]).
+Besh kishilik guruh 10 kunda baholaydi, muddat 5 kunga uzayishi mumkin: dastlabki 5 kunlik ko'rik bilan birga 15–20 kun; bosqichlar orasidagi kunlar [TEKSHIRILSIN]. Arizalar ball bo'yicha tartiblanadi, komissiya ko'pchilik ovoz bilan qaror qiladi ([7.1–7.12-bandlar][nizom]).
 
-**Tashabbusli loyiha.** Beshta mezon, har biri 1–5 ball: organ ustuvorligiga moslik, muammo dolzarbligi, yechim samarasi, xarajat asosi, tashkilot qobiliyati ([30⁴-band][vm135]).
+**Tashabbusli loyiha.** Beshta mezon, har biri 1–5 ball: organ ustuvorligiga moslik, muammo dolzarbligi, yechimning ilmiy asosi, samarasi va o'ziga xosligi, xarajat asosi, tashkilot qobiliyati ([30⁴-band][vm135]).
 
 **Jamoat fondi buyurtmasi.** Mezon va ballar: [TEKSHIRILSIN].
 
@@ -96,7 +96,7 @@ Besh kishilik guruh 10 kunda baholaydi, muddat 5 kunga uzayishi mumkin. Arizalar
 
 **Davlat organining o'z buyurtmasi.** Shartnoma 10 ish kunida tuziladi, hujjatlar ish tugagach 5 ish kunida topshiriladi, organ 1 oyda ko'radi. Natija samarasiz deb topilsa, pulning 50 foizi, maqsadsiz ishlatilsa, hammasi qaytariladi ([135-son nizom, 31–33⁶-bandlar][vm135]).
 
-**Soliq.** Chegirma fond granti va davlat ijtimoiy buyurtmasi loyihalariga tegishli: jalb qilingan mutaxassislarning daromad solig'i va NNTning ijtimoiy solig'i, 2024-yil 1-oktabrdan 2027-yil 1-oktabrgacha ([PF-124, 5-band][pf124]). Qo'llanganini buxgalter tekshirsin.
+**Soliq.** Chegirma faqat Jamoat fondi mablag'idan moliyalashtiriladigan grant va ijtimoiy buyurtma loyihalariga tegishli: jalb qilingan mutaxassislarning daromad solig'i va NNTning ijtimoiy solig'i, 2024-yil 1-oktabrdan 2027-yil 1-oktabrgacha ([PF-124, 5-band][pf124]). Qo'llanganini buxgalter tekshirsin.
 
 ## Rad etish asoslari
 
@@ -108,7 +108,7 @@ Grant platformasi arizani o'zi to'sadi, agar ([5.7-band][nizom]):
 - tashkilot tugatilayotgan bo'lsa;
 - shu mazmundagi loyiha boshqa manba puliga qilinayotgan bo'lsa.
 
-Keyingi bosqichda chala to'ldirilgan shakl, mavzu yoki ustavga mos kelmaslik va 30 foizlik chegara ham tekshiriladi ([6.3 va 7.6-bandlar][nizom]). Qaysi sabab ko'proq uchrashi haqida rasmiy raqam topilmadi; 2026-yil 3-tanlovida 360 arizadan 328 tasi o'tmagan ([natijalar][tanlov3]).
+Keyingi bosqichda chala to'ldirilgan shakl, mavzu yoki ustavga mos kelmaslik va 30 foizlik chegara ham tekshiriladi ([6.3 va 7.6-bandlar][nizom]). Qaysi sabab ko'proq uchrashi haqida rasmiy raqam topilmadi; 2026-yil 3-tanlovining respublika qismida 360 arizadan 328 tasi o'tmagan ([natijalar][tanlov3]).
 
 ## UZTIRA uchun
 
@@ -132,9 +132,9 @@ Yuristga savollar:
 |---|---|---|
 | [«Ijtimoiy sheriklik to'g'risida»gi Qonun][qonun] | O'RQ-376, 2014-09-25 | amalda; 2025-08-22 tahriri, 15–23-moddalar |
 | [Prezident farmoni][pf124] | PF-124, 2024-08-26 | kuchda 2024-08-27 dan; 2025-12-27 tahriri bor |
-| [Oliy Majlis palatalari Kengashlarining qo'shma qarori][qaror] | 5005-IV, 2024-10-28 | fond va komissiya nizomi; qisman o'qildi |
+| [Oliy Majlis palatalari Kengashlarining qo'shma qarori][qaror] | 5005-IV, 2024-10-28 | 10 ilova, fond va komissiya nizomi; oxirgi tahrir 2025-11-17. Grant, buyurtma va subsidiya nizomlarini Parlament komissiyasi tasdiqlaydi (6-band) |
 | [Davlat granti nizomi][nizom] | Parlament komissiyasi, 01-10/3, 2025-02-24, 2-ilova | platformada joriy; asosiy matn va ariza shakli |
-| [Davlat organlari buyurtmasi nizomi][vm135] | Vazirlar Mahkamasi, 135, 2018-02-22 | 2025-03-03 tahriri o'qildi; 2026-01-06 tahriri [TEKSHIRILSIN] |
+| [Davlat organlari buyurtmasi nizomi][vm135] | Vazirlar Mahkamasi, 135, 2018-02-22 | joriy tahrir o'qildi; oxirgi o'zgarish — 840-son qaror, 2025-12-30 |
 | [Jamoat fondining ijtimoiy buyurtma nizomi][buyurtma-nizomi] | [TEKSHIRILSIN] | o'qilmagan |
 | Platforma sahifalari | ngo.gov.uz, 2026-12-22 | [grantlar][grantlar], [3-tanlov][tanlov3], [buyurtmalar][buyurtmalar], [15/23 tanlovi][t118], [subsidiya][subsidiya] |
 
@@ -142,7 +142,7 @@ Yuristga savollar:
 [pf124]: https://lex.uz/uz/docs/-7083841
 [qaror]: https://lex.uz/uz/docs/-7206298
 [nizom]: https://ngo.gov.uz/assets/contest_files/bcb56cd9-925f-96eb-7409-c746e18579c4_data_lang_.pdf
-[vm135]: https://lex.uz/ru/docs/-3568990?ONDATE=03.03.2025
+[vm135]: https://lex.uz/uz/docs/-3568990
 [buyurtma-nizomi]: https://ngo.gov.uz/assets/contest_files/social_order/Ijtimoiy%20buyurtma%20Nizomi.pdf
 [grantlar]: https://ngo.gov.uz/contests/grant
 [tanlov3]: https://ngo.gov.uz/contests/grants/144

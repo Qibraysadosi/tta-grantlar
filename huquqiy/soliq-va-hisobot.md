@@ -7,7 +7,7 @@ Tekshirilgan sana: 2026-12-22. Stavkalar — 2026-yil holati. NNT — nodavlat n
 ## Bir qarashda
 
 - **Grant pulidan foyda solig'i olinmaydi, agar ikki shart bajarilsa:** pul alohida hisobda yuritiladi va maqsadiga sarflanadi. Shart buzilsa, pul daromadga qo'shiladi ([SK 304, 318, 297][sk]); umumiy stavka 15 foiz ([SK 337][sk]). Bu qoida ijtimoiy sohada ishlaydigan NNTga qo'llanmaydi: ular uchun 0 foizli alohida tartib bor (1-bo'lim).
-- **Ish haqi va xizmat haqidan soliq bor:** 12 foiz daromad solig'i ushlanadi, ustiga 12 foiz ijtimoiy soliq to'lanadi ([SK 381, 405][sk]). Jamoat fondi granti va davlat ijtimoiy buyurtmasida ikkala stavka 2027-yil 1-oktabrgacha 50 foizga kamaytirilgan ([PF-124, 5-band][pf124]¹).
+- **Ish haqi va xizmat haqidan soliq bor:** 12 foiz daromad solig'i ushlanadi, ustiga 12 foiz ijtimoiy soliq to'lanadi ([SK 381, 405][sk]). Jamoat fondi mablag'idan beriladigan grant va ijtimoiy buyurtmada ikkala stavka 2027-yil 1-oktabrgacha 50 foizga kamaytirilgan ([PF-124, 5-band][pf124]¹).
 - **Xaridda QQS uchun umumiy imtiyoz topilmadi:** sotuvchi QQS to'lovchisi bo'lsa, narxga 12 foiz kiradi ([SK 237, 258][sk]). Import faqat Vazirlar Mahkamasi qarorlari belgilagan hollarda ozod ([SK 246][sk]).
 - **Adliya organiga hisobot — har yili 1-fevralgacha** ([57-son qaror, 47-band][vm57]).
 - **Soliq hisobotlari — har oy 15- va 20-sanagacha**, foyda solig'i bo'yicha yiliga bir marta, 1-martgacha ([SK 273, 339, 389, 407][sk]).

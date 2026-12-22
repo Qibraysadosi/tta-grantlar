@@ -53,7 +53,7 @@ Litsenziya olishdan oldin yuristdan so'rang: u xorijiy mablag' [tartibiga](../hu
 - [Microsoft](../fondlar/microsoft-nonprofits.md) — ustav UZTIRA kasbiy yoki savdo uyushmasi emasligini ko'rsatsa, darhol; tekshiruv 3–7 ish kuni, O'zbekistonga qaysi takliflar ochiqligi shunda ko'rinadi.
 - [Google Ad Grants](../fondlar/google-ad-grants.md) va [Canva](../fondlar/canva-nonprofits.md) — sayt va ustav tayyor bo'lgach; ikkalasi O'zbekistonda yoqilishi hali tasdiqlanmagan.
 - [Davlat granti](../fondlar/jamoat-fondi-davlat-granti.md) — buyurtma yopilib, hujjatlar yig'ilgach; qabul may–iyunda kutiladi (taxmin).
-- [Tashabbusli loyiha](../huquqiy/davlat-grantlari-tartibi.md) — tanlov kutilmaydi: ustav, guvohnoma va soliq ma'lumotnomasi bilan yil davomida davlat organiga beriladi; faol buyurtma to'sadimi, yuristdan so'rang.
+- [Tashabbusli loyiha](../huquqiy/davlat-grantlari-tartibi.md) — tanlov kutilmaydi: ustav, guvohnoma va soliq ma'lumotnomasi bilan bevosita davlat organiga beriladi. Pul organning byudjetdan tashqari mablag'idan, shuning uchun avval shunday mablag' borligini so'rang; faol buyurtma to'sadimi — yuristga savol.
 - [Chexiya elchixonasi](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md) — tajriba yili va audit talabi yozilmagan; hozir ochiq qabul ko'rinmaydi, o'tgani sentabr oxirida ochilgan.
 - [Dubai Cares](../fondlar/dubai-cares.md) — guvohnoma, qisqa loyiha bayoni va byudjet so'raydi; O'zbekiston loyihasi ko'rilishi noma'lum.
 - [Yevropa demokratiya jamg'armasi](../fondlar/yevropa-demokratiya-jamgarmasi-eed.md) — yil bo'yi ochiq, lekin mavzu nozik: avval boshqaruv organi qarori va yurist fikri.

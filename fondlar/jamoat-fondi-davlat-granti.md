@@ -25,7 +25,8 @@ tekshirilgan: 2026-12-22
 ishonch: yuqori
 moslik_bali: 74
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K06, K11, K03]
 ---
 
@@ -54,7 +55,8 @@ Platforma arizani avtomatik to'sadi, agar tashkilotda quyidagilardan biri bo'lsa
 Yo'nalishlarni har tanlovda Parlament komissiyasi belgilaydi. 2026-yil 3-tanlovida to'qqizta edi: xotin-qizlar va bolalar huquqlari, kiberxavfsizlik va raqamli ko'nikmalar, jamoatchilik nazorati, zo'ravonlikning oldini olish, bolalar himoyasida matbuot, ekologiya, yashil iqtisodiyot, konstitutsiyaviy savodxonlik, gender tengligi ([3-tanlov](https://ngo.gov.uz/contests/grants/144)). Kasbga o'qitish yo'q edi.
 
 - **Hajm:** bitta loyihaga 200 mln so'mgacha, hududiy tanlovlarda 54–200 mln.
-- **O'z hissa:** 5, 10 yoki 20 foiz, oldin necha marta yutganiga qarab.
+- **O'z hissa:** 5, 10 yoki 20 foiz, oldin necha marta yutganiga qarab; baholash mezonlarida 20 foizlik ulush ham tilga olingan.
+- **Soliq chegirmasi:** loyihada ish haqiga oid ikki soliq stavkasi 2027-yil 1-oktabrgacha 50 foizga kam ([PF-124, 5-band](https://lex.uz/uz/docs/-7083841)).
 - **Xarajat:** ish haqi, jihoz, aloqa, kommunal, safar va bank xarajatlari birga 30 foizdan oshmaydi. Ishlatilgan jihoz olib bo'lmaydi.
 
 ## Qanday ariza beriladi
@@ -63,7 +65,7 @@ Yo'nalishlarni har tanlovda Parlament komissiyasi belgilaydi. 2026-yil 3-tanlovi
 2. Elektron shakl to'ldiriladi: tashkilot, loyiha mazmuni, byudjet, ish rejasi.
 3. Ustav, balans, asosiy vositalar ro'yxati, qo'llab-quvvatlash va tavsiya xatlari yuklanadi.
 
-Qabul kamida 30 kun. Ariza tashkilot nomi yashirilgan holda baholanadi: tajriba, natija, ijtimoiy sheriklik, byudjet, ijtimoiy ahamiyat. Baholashga 17–22 kun, qarordan keyin shartnomaga 5 va pulga 3 ish kuni berilgan ([nizom](https://ngo.gov.uz/assets/contest_files/bcb56cd9-925f-96eb-7409-c746e18579c4_data_lang_.pdf)).
+Qabul kamida 30 kun. Ariza tashkilot nomi yashirilgan holda baholanadi: tajriba, natija, ijtimoiy sheriklik, byudjet, ijtimoiy ahamiyat. Dastlabki ko'rik va baholash birga 15–20 kun ([tartib](../huquqiy/davlat-grantlari-tartibi.md)), qarordan keyin shartnomaga 5 va pulga 3 ish kuni berilgan ([nizom](https://ngo.gov.uz/assets/contest_files/bcb56cd9-925f-96eb-7409-c746e18579c4_data_lang_.pdf)).
 
 Qabul davrlari:
 
@@ -82,7 +84,7 @@ K06 ga raqamli ko'nikmalar yo'nalishi mos, K11 va K03 ga yashil iqtisodiyot va g
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 22 | Raqamli ko'nikmalarga bevosita, ayollar va yashil ko'nikmalarga qisman |
-| Ariza beruvchi mosligi (20) | 12 | NNT bera oladi, lekin bajarilayotgan ijtimoiy buyurtma arizani to'sadi |
+| Ariza beruvchi mosligi (20) | 12 | NNT bera oladi, lekin yakunlangani tasdiqlanmagan ijtimoiy buyurtma arizani to'sishi mumkin |
 | Geografiya (15) | 15 | O'zbekiston davlat dasturi |
 | Grant hajmi (10) | 9 | 200 mln so'mgacha — kichik grant |
 | Muddat qulayligi (10) | 8 | Yiliga uch marta; keyingisi may atrofida kutiladi (taxmin) |
@@ -92,7 +94,7 @@ K06 ga raqamli ko'nikmalar yo'nalishi mos, K11 va K03 ga yashil iqtisodiyot va g
 
 ## Xavf va cheklovlar
 
-- **Asosiy to'siq.** «Hamkorlik maydoni» buyurtmasini assotsiatsiyaning Toshkent viloyati bo'linmasi bajaryapti ([ngo.gov.uz](https://ngo.gov.uz/contests/social-orders/118)). U yakunlanmaguncha bo'linma nomidan ariza o'tmaydi (nizom, 5.7-band); assotsiatsiyaning o'ziga ham tegadimi — bo'linmaning huquqiy maqomiga bog'liq. 8.5-band esa bir vaqtda boshqa davlat ko'magini ham tilga oladi: yurist aniqlasin.
+- **Asosiy to'siq.** «Hamkorlik maydoni» buyurtmasini assotsiatsiyaning Toshkent viloyati bo'linmasi yutgan ([ngo.gov.uz](https://ngo.gov.uz/contests/social-orders/118)). 4 oy qaror kunidan sanalsa, u 2026-yil 19-dekabrda tugagan (taxmin), lekin yakunlangan deb topilgani tasdiqlanmagan. Unga qadar bo'linma nomidan ariza o'tmaydi (nizom, 5.7-band); assotsiatsiyaning o'ziga ham tegadimi — yuristga savol. 8.5-band esa bir vaqtda boshqa davlat ko'magini ham tilga oladi: yurist aniqlasin.
 - **Qattiq hisobot.** Loyiha tugagach 15 kun ichida topshiriladi; hujjatsiz xarajat qaytariladi.
 - **Shart o'zgaradi.** Yo'nalish va summa har tanlovda yangilanadi.
 

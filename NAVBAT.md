@@ -6,12 +6,12 @@ Tartib yuqoridan pastga; bir bosqich ichidagi bandlar parallel bajariladi. Band 
 ## G0 — tayyorgarlik
 - [x] G0-01 — tashkilot/faktlar.yaml ni tekshirish; SAVOLLAR.md ni TZ 2.2-band bo'yicha to'ldirish
 - [x] G0-02 — shablonlar/: fond yozuvi, tanlov yozuvi, konsepsiya, ariza to'plami
-- [ ] G0-03 — uchta namunaviy fond yozuvi (har xil toifadan), eng yuqori sifatda
+- [x] G0-03 — uchta namunaviy fond yozuvi (har xil toifadan), eng yuqori sifatda
 
 ## G1 — huquqiy va tashkiliy asos
 - [x] G1-01 — huquqiy/xorijiy-mablag-tartibi.md
 - [x] G1-02 — huquqiy/soliq-va-hisobot.md
-- [ ] G1-03 — huquqiy/davlat-grantlari-tartibi.md
+- [x] G1-03 — huquqiy/davlat-grantlari-tartibi.md
 - [ ] G1-04 — tashkilot/royxatdan-otish/: asosiy portallar bo'yicha yo'riqnomalar
 
 ## G2 — fondlar bazasi: kenglik (har toifada kamida 30 yozuv)
