@@ -21,9 +21,10 @@ manbalar:
   - "https://www.qs.com/conferences/reimagine/apply"
 tekshirilgan: 2026-12-22
 ishonch: past
-moslik_bali: 49
+moslik_bali: 53
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K01]
 ---
 
@@ -33,10 +34,11 @@ QS kompaniyasi bu mukofotni ta'limdagi yangiliklar uchun beradi, u har yilgi anj
 
 ## Kim ariza bera oladi
 
-Umumiy shart yozilmagan. Ikki toifaning tavsifi bor ([mukofot sahifasi](https://www.qs.com/conferences/reimagine/apply)):
+Umumiy shart yozilmagan. Olti toifaning hammasiga qisqa tavsif berilgan, kimga mo'ljallangani uchtasida ko'rinadi ([mukofot sahifasi](https://www.qs.com/conferences/reimagine/apply)):
 
 - Global Education Award — oliy ta'lim va ilmiy tashkilotlarga;
-- Global Enterprise Award — «tashkilotlar»ga, qaysi turi ekani aytilmagan.
+- Global Enterprise Award — ta'limni texnologiya, hamkorlik yoki kasbiy o'qitish bilan yangilagan tashkilotlarga, turi aytilmagan;
+- Future of Universities — universitet va biznes maktablariga.
 
 Notijorat tashkilotlar, mamlakat cheklovi va loyihaning eng kam ish muddati haqida gap yo'q.
 
@@ -48,12 +50,12 @@ Pul mukofoti, ariza to'lovi va anjumanga qatnashish to'lovi sahifada ko'rsatilma
 
 | Toifa (inglizcha nomi) | Bizga yaqinmi |
 |---|---|
-| Future of Work & Skills — ish va ko'nikmalar | ha |
-| Future of Learning — o'qitish usuli | qisman |
+| Future of Work & Skills — o'zgarayotgan kasblar va umrbod o'qish uchun ko'nikma beradigan tashabbuslar | ha |
+| Future of Learning — o'qitish va baholash usulini o'zgartirgan yangiliklar | qisman |
 | Sustainability Education — barqarorlik ta'limi | qisman |
 | Future of Universities — universitetlar | yo'q |
 | Global Education Award | yo'q |
-| Global Enterprise Award | noaniq |
+| Global Enterprise Award | qisman |
 
 ## Qanday ariza beriladi
 
@@ -65,18 +67,18 @@ Topilmadi: sahifada oldingi g'oliblar yo'q.
 
 ## UZTIRA uchun
 
-K01 (bepul kasb va ishga joylashtirish) «ish va ko'nikmalar» toifasiga nomi bo'yicha yaqin. Lekin toifa tavsifi hali chiqmagan, bizning o'lchangan natijamiz ham ma'lum emas. Hozir qiladigan ish — faqat kuzatish.
+K01 (bepul kasb va ishga joylashtirish) «ish va ko'nikmalar» toifasiga tavsifi bo'yicha ham mos. Lekin bizning o'lchangan natijamiz ma'lum emas, kim qatnasha olishi ham yozilmagan. Hozir qiladigan ish — faqat kuzatish.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 22 | «Ish va ko'nikmalar» toifasi bor, tavsifi hali chiqmagan |
-| Ariza beruvchi mosligi (20) | 6 | Kim qatnasha olishi yozilmagan; bitta toifa oliy ta'lim uchun |
+| Mavzu mosligi (30) | 26 | Ikki yo'nalish bevosita: ish va ko'nikmalar, o'qitishdagi yangilik |
+| Ariza beruvchi mosligi (20) | 6 | Kim qatnasha olishi yozilmagan; ikki toifa oliy ta'lim uchun |
 | Geografiya (15) | 7 | Mamlakatlar haqida ma'lumot yo'q |
 | Grant hajmi (10) | 5 | Summa e'lon qilinmagan |
 | Muddat qulayligi (10) | 6 | Har yilgi mukofot; 2027-yilgi qabul sanasi kutilmoqda |
 | Yutish ehtimoli (10) | 1 | Xalqaro raqobat, universitetlar va kompaniyalar bilan |
 | Ariza mehnati (5) | 2 | Shakl ko'rinmaydi; ta'sir dalili kerak bo'lishi mumkin |
-| **Jami** | **49** | |
+| **Jami** | **53** | |
 
 ## Xavf va cheklovlar
 
@@ -84,4 +86,4 @@ K01 (bepul kasb va ishga joylashtirish) «ish va ko'nikmalar» toifasiga nomi bo
 - **Raqiblar kuchli.** Toifalardan ko'rinishicha, mukofot ko'proq oliy ta'lim va kompaniyalarga qaratilgan.
 - **Natijamiz noma'lum.** Kurslarni hamkor markazlar o'tadi, ishga joylashganlar soni ma'lum emas.
 
-Aniqlash kerak: 2027-yilgi qabul sanasi, kim qatnasha oladi, to'lov, pul mukofoti, ariza tili; O'zbekistonga cheklov bormi (qarash joyi — [anjuman sahifasi](https://www.qs.com/conferences/reimagine)).
+Aniqlash kerak: 2027-yilgi qabul sanasi, kim qatnasha oladi, to'lov, pul mukofoti, ariza tili; O'zbekistonga cheklov bormi. Birinchi qarash joyi — 2026-yilgi mukofot tafsilotlari, havolasi [mukofot sahifasida](https://www.qs.com/conferences/reimagine/apply) bor.

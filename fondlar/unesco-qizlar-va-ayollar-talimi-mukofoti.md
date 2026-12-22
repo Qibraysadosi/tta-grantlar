@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-22
 ishonch: orta
 moslik_bali: 63
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K03]
 ---
 
@@ -44,7 +45,7 @@ Har biri ko'pi bilan uchta nomzod yuboradi. Loyiha **kamida ikki yildan beri ish
 
 ## Nimani moliyalashtiradi va qancha
 
-Yiliga ikki g'olib, har biriga 50 000 dollar ([2026-yilgi e'lon](https://www.unesco.org/en/articles/call-nominations-2026-unesco-prize-girls-and-womens-education-now-open)). Bu yangi loyihaga grant emas, qilingan ish uchun mukofot. 2026-yilgi ustuvorliklar:
+Yiliga ikki g'olib, har biriga 50 000 dollar ([2026-yilgi e'lon](https://www.unesco.org/en/articles/call-nominations-2026-unesco-prize-girls-and-womens-education-now-open)). Bu yangi loyihaga grant emas, qilingan ish uchun mukofot. 2026-yilgi e'londa urg'u berilgan jihatlar (alohida ustuvorliklar ro'yxati yo'q):
 
 - dars mazmuni va usulida gender tengligi;
 - xavfsiz va hammaga ochiq o'qish joyi;
@@ -82,4 +83,4 @@ Mavzusi K03 ga yaqin (kam ta'minlangan ayollar uchun kasb), lekin K03 hali g'oya
 - **Qaror bizga bog'liq emas.** Hukumat butun mamlakatdan ko'pi bilan uchta nomzod ko'rsatadi.
 - **Tashqi tasdiqqa vaqt kerak.** Milliy komissiya bilan gaplashish e'londan oldin boshlanishi lozim.
 
-Aniqlash kerak: 2027-yilgi muddat va ustuvorliklar; O'zbekiston Milliy komissiyasining ichki tartibi (qarash joyi — [komissiyalar ro'yxati](https://pax.unesco.org/countries/NationalCommissions.html)); kerakli hujjatlar; mintaqadan oldingi g'oliblar (qarash joyi — [g'oliblar sahifasi](https://www.unesco.org/en/prizes/girls-womens-education/laureates)).
+Aniqlash kerak: 2027-yilgi muddat; O'zbekiston Milliy komissiyasining ichki tartibi (qarash joyi — [komissiyalar ro'yxati](https://pax.unesco.org/countries/NationalCommissions.html)); kerakli hujjatlar; mintaqadan oldingi g'oliblar (qarash joyi — [g'oliblar sahifasi](https://www.unesco.org/en/prizes/girls-womens-education/laureates)).

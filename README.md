@@ -14,15 +14,15 @@ Bu yerdagi hamma ariza — **loyiha**: hech biri hech qayerga yuborilmagan. Byud
 
 <!-- RAQAMLAR:BOSHI -->
 
-- Fond yozuvlari: **140** (mos-emas: 26, tekshirildi: 70, yangi: 36, yopiq: 8)
-- Ochiq tanlovlar (oldinda): **5**
+- Fond yozuvlari: **144** (mos-emas: 27, tekshirildi: 78, yangi: 31, yopiq: 8)
+- Ochiq tanlovlar (oldinda): **8**
 - Konsepsiyalar: **12** / 12
 - Ariza loyihalari: **16** (75 balldan o'tgan: 0)
 - Tekshiruv: 0 xato, 3 ogohlantirish
 
 | Toifa | Nomi | Yozuvlar |
 |---|---|---|
-| F01 | O'zbekiston ichki manbalari | 13 |
+| F01 | O'zbekiston ichki manbalari | 17 |
 | F02 | Elchixonalar va hukumat agentliklari | 21 |
 | F03 | BMT va xalqaro moliya institutlari | 11 |
 | F04 | Yevropa | 15 |

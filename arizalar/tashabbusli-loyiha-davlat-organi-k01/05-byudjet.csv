@@ -1,0 +1,13 @@
+kod,guruh,satr,birlik,miqdor,birlik_narxi,jami,valyuta,asos,belgi
+A1,A,"Koordinator, 0,75 stavka",oy,12,5250000,63000000,UZS,"N02: to'liq stavka 7 000 000 so'm soliqlar bilan × 0,75; 1–8-ishlar",TAXMINIY
+A2,A,"Maslahatchi, to'liq stavka",oy,12,6500000,78000000,UZS,N09; 1 kishi × 12 oy; 3–7-ishlar,TAXMINIY
+A3,A,"Buxgalter, 0,25 stavka",oy,12,2000000,24000000,UZS,N03: yarim stavka 4 000 000 so'm ÷ 2; 5- va 8-ishlar,TAXMINIY
+B1,B,"Yo'lkira: muhtoj qatnashchiga, kelgan kuni uchun",kishi/kun,1440,15000,21600000,UZS,N15; 24 kishi × 60 dars kuni; 5-ish; shartli satr (1-izoh),TAXMINIY
+B2,B,"Bola qarovi uchun yordam, kelgan kuni uchun",kishi/kun,480,20000,9600000,UZS,"N17 dan hisob: 4 500 000 ÷ 10 bola ÷ 21 kun ≈ 21 400, yaxlitlangan; 8 kishi × 60 kun; 5-ish; shartli satr (1-izoh)",TAXMINIY
+B3,B,Imo-ishora tili tarjimoni,soat,40,150000,6000000,UZS,"N08; suhbat 24 soat, ish beruvchi bilan uchrashuv 16 soat; 3-, 4- va 6-ishlar",TAXMINIY
+B4,B,"Yordamchi vosita: quloqchin, klaviatura, dastur",kishi,6,500000,3000000,UZS,N29; 5-ish,TAXMINIY
+B5,B,Sinov kunlarida baxtsiz hodisadan sug'urta,kishi,45,100000,4500000,UZS,N35; 60 bitiruvchidan 45 nafari; 6-ish,TAXMINIY
+B6,B,Ish beruvchilar uchrashuvi: choy va yengil ovqat,kishi/kun,120,35000,4200000,UZS,N16; 4 uchrashuv × 30 kishi; 2-ish,TAXMINIY
+D1,D,E'lon va targ'ibot,oy,2,3000000,6000000,UZS,N21; 1- va 3-oy; 3-ish,TAXMINIY
+D2,D,Mustaqil mutaxassis,kun,11,900000,9900000,UZS,N04; 3 chorak × 2 kun + 4-chorakda 5 kun; 8-ish,TAXMINIY
+E1,E,Ma'muriy xarajat: to'g'ridan-to'g'ri xarajatning 7 foizi,foiz,7,2298000,16086000,UZS,"229 800 000 so'mning 1 foizi × 7; umumiy qoida, taklif; tarkibi 4-izohda",TAXMINIY

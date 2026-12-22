@@ -1,0 +1,28 @@
+code,group,line,unit,qty,unit_cost,total,currency,basis,mark
+A1,A,"Component manager, half time",month,5.5,425.59,2341,EUR,"UZS 5,500,000 per unit; N01 × 50%; 16 July – 31 December; all activities",TAXMINIY
+A2,A,"Coordinator, full time",month,5.5,541.65,2979,EUR,"UZS 7,000,000 per unit; N02; 16 July – 31 December; all activities",TAXMINIY
+A3,A,"Accountant, quarter time",month,5.5,154.76,851,EUR,"UZS 2,000,000 per unit; N03 (a half-time rate) × 50%; 16 July – 31 December; all activities",TAXMINIY
+B1,B,Trainers in class: 6 groups × 18 hours,academic hour,108,7.74,836,EUR,"UZS 100,000 per unit; N06; activity 5",TAXMINIY
+B2,B,"Writing: course 54 h (18 h × 3), tests and advisers' handbook 12 h, trial lesson 6 h",academic hour,72,7.74,557,EUR,"UZS 100,000 per unit; N06; activity 2",TAXMINIY
+B3,B,Advisers helping in class: 6 groups × 18 hours,academic hour,108,4.64,501,EUR,"UZS 60,000 per unit; N05; activity 5",TAXMINIY
+B4,B,Advisers' support at businesses: 90 × 3 hours,hour,270,4.64,1253,EUR,"UZS 60,000 per unit; N05; activity 6",TAXMINIY
+B5,B,"Rooms with 20 computers and internet: 2 venues × 2 months (9 class weeks), plus 1 month for advisers' training and the reserve round",room-month,5,464.28,2321,EUR,"UZS 6,000,000 per unit; N10; activities 3, 5",TAXMINIY
+B6,B,"Learning materials: 90 owners, 10 advisers",person,100,19.34,1934,EUR,"UZS 250,000 per unit; N14; activities 3, 5",TAXMINIY
+B7,B,Local travel for owners who need it: 45 people × 6 days,person-day,270,1.16,313,EUR,"UZS 15,000 per unit; N15; activity 5",TAXMINIY
+B8,B,Advisers' travel to businesses: 90 × 2 meetings,trip,180,1.16,209,EUR,"UZS 15,000 per unit; N15; activity 6",TAXMINIY
+B9,B,"Trips to the venues: trainers 36, coordinator 12",trip,48,4.64,223,EUR,"UZS 60,000 per unit; N38; activity 5",TAXMINIY
+B10,B,Mobile internet for advisers: 10 people × 3 months,person-month,30,7.74,232,EUR,"UZS 100,000 per unit; N28; activity 6",TAXMINIY
+B11,B,"Paid AI tools for two trainers, to compare tools: 2 × 3 months",seat-month,6,19.34,116,EUR,"UZS 250,000 per unit; N24; owners learn on free plans; activities 2, 5",TAXMINIY
+B12,B,Interpretation of the lead expert's sessions,hour,24,11.61,279,EUR,"UZS 150,000 per unit; N08 used as a proxy: the list has no rate for spoken interpretation; activity 3",TAXMINIY
+B13,B,"Refreshments: advisers' training 14 people × 2 days, closing meeting 50 people",person-day,78,2.71,211,EUR,"UZS 35,000 per unit; N16; activities 3, 7",TAXMINIY
+B14,B,Advisers' travel to their training: 10 people × 2 days,trip,20,4.64,93,EUR,"UZS 60,000 per unit; N38; activity 3",TAXMINIY
+C1,C,Sign-language interpreter: two full courses × 18 hours,hour,36,11.61,418,EUR,"UZS 150,000 per unit; N08; activity 5",TAXMINIY
+C2,C,"Assistive aids (headphones, keyboard, screen-reading software)",set,4,38.69,155,EUR,"UZS 500,000 per unit; N29; activity 5",TAXMINIY
+C3,C,Door-to-door travel for people with disabilities: 12 people × 6 days,trip,72,4.64,334,EUR,"UZS 60,000 per unit; N38 used as a proxy; activity 5",TAXMINIY
+C4,C,"Childcare during classes, on request",carer-month,2,348.21,696,EUR,"UZS 4,500,000 per unit; N17; activity 5",TAXMINIY
+C5,C,Safety kit for the children's room,kit,1,193.45,193,EUR,"UZS 2,500,000 per unit; N41; activity 5",TAXMINIY
+D1,D,"Information: call for owners (August, September), results (December)",month,3,232.14,696,EUR,"UZS 3,000,000 per unit; N21; activities 4, 7",TAXMINIY
+D2,D,"Captioned video lessons, 10 minutes each",video,6,116.07,696,EUR,"UZS 1,500,000 per unit; N18; activity 7",TAXMINIY
+D3,D,"Independent expert: marking tests 4 days, visits to businesses 3, records 2, round 1 review 1, report 2",day,12,69.64,836,EUR,"UZS 900,000 per unit; N04; activities 5–7",TAXMINIY
+D4,D,Lawyer: contracts and open licence,day,2,69.64,139,EUR,"UZS 900,000 per unit; N25; activities 2, 7",TAXMINIY
+E1,E,"Administrative costs: bank, telephone, office",share of direct costs,0.07,19412.00,1359,EUR,"7%, own assumption; any ceiling in the call is to be verified",TAXMINIY

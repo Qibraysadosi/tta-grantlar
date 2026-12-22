@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 58
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K02, K08]
 ---
 
@@ -37,8 +38,10 @@ Ta'lim sohasida ishlaydigan, rasman ro'yxatdan o'tgan istalgan tashkilot: notijo
 
 - kamida ikki yil ishlagan;
 - butunlay bitta moliya manbasiga bog'liq emas;
-- kamida bitta to'liq bandlikdagi xodimi bor;
+- loyihaga biriktirsa bo'ladigan kamida bitta to'liq bandlikdagi xodimi bor;
 - ta'siri hujjatlar bilan tasdiqlangan.
+
+Bitta loyihaga bitta ariza beriladi; WISE oldin taqdirlagan ish qatnashmaydi.
 
 **Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: bera oladi**, agar to'rt shartni isbotlasa.
 
@@ -51,7 +54,7 @@ Ta'lim sohasida ishlaydigan, rasman ro'yxatdan o'tgan istalgan tashkilot: notijo
 | 2-o'rin | 300 000 |
 | 3-o'rin | 200 000 |
 
-Bunga murabbiy yordami, amaliy mashg'ulotlar va WISE tarmog'i qo'shiladi, har chorakda hisobot beriladi ([jarayon sahifasi](https://www.wise-qatar.org/wise-prize-process.html)).
+Sovrin ishlab chiqish puliga qo'shib beriladi: 1-o'rin jami 600 000–625 000 dollar oladi. Bunga murabbiy yordami, amaliy mashg'ulotlar va WISE tarmog'i qo'shiladi, har chorakda hisobot beriladi ([jarayon sahifasi](https://www.wise-qatar.org/wise-prize-process.html)).
 
 Yechim beshta mavzudan kamida bittasiga javob berishi kerak: chetda qolgan o'quvchilar; sun'iy intellektdan mas'uliyatli foydalanish; madaniyat va til; savod va hisob kabi asosiy ko'nikmalar; o'quvchining ruhiy va jismoniy holati. Kasbga o'qitish va bandlik alohida mavzu emas.
 
@@ -92,6 +95,6 @@ Eng yaqini — K02 (nogironligi bor yoshlar uchun raqamli ko'nikmalar): chetda q
 
 - **Bitta manba.** Bizga ma'lum yagona mablag' — davlat ijtimoiy buyurtmasi. Boshqasi bo'lmasa, ikkinchi shart bajarilmaydi.
 - **Natijamiz noma'lum.** Kurslar hamkor markazlarniki, o'lchangan natija hozir ma'lum emas.
-- **Katta majburiyat.** Pul xorijdan keladi: yiliga 44 mln so'mdan oshgani uchun oldindan adliya organi bilan kelishiladi ([tartib](../huquqiy/xorijiy-mablag-tartibi.md)).
+- **Katta majburiyat.** Pul xorijdan keladi: yiliga 44 mln so'mdan oshgani uchun oldindan adliya organi bilan kelishiladi. Eng kichik summa ham (100 000 dollar ≈ 1 207 mln so'm) 440 mln so'mdan katta, shuning uchun adliya organi ko'maklashuvchi davlat tashkilotini ham belgilaydi ([tartib](../huquqiy/xorijiy-mablag-tartibi.md)).
 
 Aniqlash kerak: keyingi qabul sanasi; ariza tili; ariza to'lovi; audit so'raladimi; finalchi uchun shartnoma shartlari.

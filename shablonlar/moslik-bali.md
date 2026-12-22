@@ -55,6 +55,7 @@ Tashkilotning byudjeti noma'lum, tajribasi — bitta davlat ijtimoiy buyurtmasi.
 | 9–10 | 5 000–50 000, yoki pulsiz resurs (litsenziya, uskuna, bulut xizmati balansi) |
 | 6–8 | 50 000–150 000, yoki 5 000 dan kam |
 | 5 | Hajm e'lon qilinmagan |
+| 5 | Pul bermaydigan mukofot yoki tanilish (faqat sertifikat, nom) |
 | 3–4 | 150 000–500 000 |
 | 0–2 | 500 000 dan yuqori |
 

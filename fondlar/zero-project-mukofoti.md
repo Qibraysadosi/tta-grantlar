@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-22
 ishonch: orta
 moslik_bali: 69
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K02]
 ---
 
@@ -33,7 +34,7 @@ Zero Project nogironligi bor odamlar hayotini yaxshilaydigan, amalda ishlayotgan
 
 ## Kim ariza bera oladi
 
-Istalgan mamlakatdagi tashkilot nomzod ko'rsata oladi, sohasi va kattaligi farqsiz. Odam emas, yechim baholanadi: u allaqachon qo'llangan va ta'sir bergan bo'lishi kerak ([qabul sahifasi](https://zeroproject.org/research/call-for-nominations-2027)). Necha yil ishlagani haqida talab yozilmagan. O'z yechimini o'zi ko'rsatish mumkinligi alohida aytilmagan.
+Istalgan mamlakatdagi tashkilot nomzod ko'rsata oladi, sohasi va kattaligi farqsiz. Odam emas, yechim baholanadi: u allaqachon qo'llangan va ta'sir bergan bo'lishi kerak, g'oya bosqichidagisi ko'rilmaydi ([qabul sahifasi](https://zeroproject.org/research/call-for-nominations-2027)). Necha yil ishlagani haqida talab yozilmagan. O'z yechimini o'zi ko'rsatish mumkinligi alohida aytilmagan.
 
 **Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: bera oladi**, agar ishlab turgan yechimi va natijasi bo'lsa.
 
@@ -56,12 +57,12 @@ Safar xarajati va ariza to'lovi haqida gap yo'q.
 | Qabul | 2026-yil 11-may – 28-iyun (bir haftaga uzaytirilgan) |
 | Tushuntirish vebinarlari | 2026-yil 21-may va 11-iyun |
 | Qisqa ro'yxat | avgust oxiri |
-| Tanlanganlar e'loni | 3-dekabr |
+| Tanlanganlar e'loni | 2026-yil 3-dekabr |
 | Konferensiya | 2027-yil 10–12-fevral |
 
 Avval rasmiy shartlar tekshiriladi, keyin mutaxassislar yangilik, ta'sir va kengayish imkonini baholaydi, faktlar ham tekshiriladi.
 
-Mavzular to'rt yilda bir aylanadi. 2027-yilda mustaqil yashash, siyosiy hayotda qatnashish va yordamchi texnologiya bo'lgan. Boshqa yillarda ta'lim, bandlik va qulay muhit keladi; yordamchi texnologiya har yili bor.
+Mavzular to'rt yilda bir aylanadi. 2027-yilda mustaqil yashash, siyosiy hayotda qatnashish va yordamchi texnologiya bo'lgan. Boshqa yillarda ta'lim, bandlik va qulay muhit keladi; yordamchi texnologiya har yili bor. Navbat bo'yicha 2028-yilda ta'lim kutiladi (taxmin).
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -84,7 +85,7 @@ K02 ga eng yaqin mukofotlardan biri: hamkor markazlarda nogironligi bor 18–30 
 
 ## Xavf va cheklovlar
 
-- **Mavzu mos kelmasligi mumkin.** U har yili o'zgaradi, 2028-yilgisi noma'lum.
+- **Mavzu mos kelmasligi mumkin.** U har yili o'zgaradi. 2028-yilgisi rasman e'lon qilinmagan, ta'lim bo'lishi — bizning hisobimiz.
 - **Natijamiz noma'lum.** O'lchangan natija hozir ma'lum emas, kurslarni esa hamkor markazlar o'tadi. Nomzodlikda yechim egasi ochiq yoziladi.
 - **Pul yo'q.** Foydasi — tanilish va aloqalar; Venaga borish xarajat talab qilishi mumkin.
 

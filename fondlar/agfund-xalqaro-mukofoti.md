@@ -1,6 +1,6 @@
 ---
-nomi: "AGFUND xalqaro mukofoti: tugagan taraqqiyot loyihalari uchun"
-nomi_asl: "AGFUND International Prize"
+nomi: "AGFUNDning Shahzoda Talal nomidagi xalqaro inson taraqqiyoti mukofoti: tugagan loyihalar uchun"
+nomi_asl: "Prince Talal International Prize for Human Development (AGFUND)"
 toifa: F10
 turi: mukofot
 mamlakat: null
@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 36
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: []
 ---
 
@@ -33,7 +34,7 @@ AGFUND (Arab Gulf Programme for Development) bu mukofotni tugagan va baholangan 
 
 ## Kim ariza bera oladi
 
-Tashkilot o'z loyihasini o'zi ko'rsata olmaydi. Buni Birlashgan Millatlar Tashkiloti (BMT) idorasi, xalqaro yoki milliy nodavlat tashkilot, davlat idorasi, universitet, ilmiy markaz, kasb uyushmasi yoki soha mutaxassisi qiladi. Ular ham o'zi bajargan yoki pul bergan loyihani ko'rsata olmaydi. Loyihaga shartlar ([nomzod ko'rsatish sahifasi](https://agfund.org/en/thePrize/nomination)):
+Tashkilot o'z loyihasini o'zi ko'rsata olmaydi. Buni Birlashgan Millatlar Tashkiloti (BMT) idorasi, xalqaro, mintaqaviy yoki milliy nodavlat tashkilot, davlat idorasi, universitet, ilmiy markaz, kasb uyushmasi yoki soha mutaxassisi qiladi. Ular ham o'zi bajargan yoki pul bergan loyihani ko'rsata olmaydi. Loyihaga shartlar ([nomzod ko'rsatish sahifasi](https://agfund.org/en/thePrize/nomination)):
 
 - tugagan va baholangan; davom etayotgani ham o'tadi, agar birinchi bosqichi tugab, baholangan bo'lsa;
 - foyda olishga qaratilmagan;
@@ -44,7 +45,7 @@ Tashkilot o'z loyihasini o'zi ko'rsata olmaydi. Buni Birlashgan Millatlar Tashki
 
 ## Nimani moliyalashtiradi va qancha
 
-Summa bu sahifada yozilmagan. G'olib mukofot pulini nimaga sarflashi haqida kelishuv xatini imzolaydi, demak, mukofot pulli. Bu yangi loyihaga grant emas. Ariza to'lovi haqida gap yo'q.
+Summa bu sahifada yozilmagan. G'olib kelishuv xatini imzolaydi: pul shu loyihani kengaytirish, davom ettirish yoki takrorlashga ketadi. Demak, mukofot pulli, lekin yangi loyihaga grant emas. G'olib xabarni o'z saytida e'lon qiladi, rahbari marosimga boradi; yo'l haqini kim to'lashi yozilmagan. Ariza to'lovi haqida gap yo'q.
 
 ## Qanday ariza beriladi
 
@@ -74,7 +75,7 @@ Hozir mos konsepsiya ko'rsatib bo'lmaydi, chunki davr mavzusi noma'lum; sarlavha
 | Grant hajmi (10) | 5 | Summa bu sahifada yozilmagan |
 | Muddat qulayligi (10) | 3 | Qabul sanalari ko'rsatilmagan |
 | Yutish ehtimoli (10) | 1 | Xalqaro raqobat, baholash va moliyaviy hisobot talabi |
-| Ariza mehnati (5) | 1 | Ikki tashqi xat va to'liq loyiha hujjatlari |
+| Ariza mehnati (5) | 1 | Kamida ikki tashqi xat va to'liq loyiha hujjatlari |
 | **Jami** | **36** | |
 
 ## Xavf va cheklovlar
@@ -82,4 +83,4 @@ Hozir mos konsepsiya ko'rsatib bo'lmaydi, chunki davr mavzusi noma'lum; sarlavha
 - **Baholash hisoboti kerak.** «Hamkorlik maydoni» 2026-yil sentabrda ochilgan, uning mustaqil baholangani ma'lum emas.
 - **Tavsiya qiluvchi kerak.** U loyihaga pul bermagan va uni bajarmagan bo'lishi shart: hokimlik buyurtmachi bo'lgani uchun to'g'ri kelmasligi mumkin.
 
-Aniqlash kerak: joriy davr ochiqmi, mavzusi va summasi (qarash joyi — [mukofot haqida](https://agfund.org/en/thePrize) va [tartib](https://agfund.org/en/thePrize/procedures) sahifalari); mamlakat cheklovi; loyiha necha yil oldin tugagan bo'lishi mumkin; O'zbekistondan oldingi nomzodlar.
+Aniqlash kerak: joriy davr ochiqmi, mavzusi va summasi (qarash joyi — [mukofot haqida](https://agfund.org/en/thePrize) va [tartib](https://agfund.org/en/thePrize/procedures) sahifalari); toifalari (sahifada faqat davlat loyihalari uchun uchinchi toifa tilga olingan, NNTlarniki aytilmagan); mamlakat cheklovi; loyiha necha yil oldin tugagan bo'lishi mumkin; O'zbekistondan oldingi nomzodlar.

@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-22
 ishonch: orta
 moslik_bali: 57
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K08]
 ---
 
@@ -36,7 +37,7 @@ Xalqaro elektraloqa ittifoqi (ITU) bu mukofotni sun'iy intellekt (SI) yordamida 
 Notijorat tashkilotlar, kompaniyalar, ilmiy muassasalar, davlat idoralari va alohida shaxslar. Startaplar kirmaydi: ular uchun [Innovation Factory](ai-for-good-innovation-factory.md) bor. Yechimga shartlar ([mukofot sahifasi](https://aiforgood.itu.int/ai-for-good-impact-awards/)):
 
 - SI yechimning asosiy qismi va u global muammoga qaratilgan;
-- yechim ishlab turibdi, ta'siri isbotlangan. Natijasi bor dastlabki mahsulot ham qabul qilinadi.
+- yechim ishlab turibdi, ta'siri isbotlangan. Dastlabki mahsulot ham o'tadi, agar birinchi natijasi va kengayish yo'li ko'rsatilsa.
 
 Eng kam ish muddati va mamlakat cheklovi yozilmagan.
 
@@ -44,7 +45,7 @@ Eng kam ish muddati va mamlakat cheklovi yozilmagan.
 
 ## Nimani moliyalashtiradi va qancha
 
-Toifalar uchta: odamlar, sayyora, farovonlik; odatda har birida bitta g'olib. Mavzular orasida ta'lim va raqamli inklyuziya ham bor. G'olibga sovrin va rasmiy tan olinish, finalchilarga ITUning AI for Good sammitiga ma'ruzachi sifatida taklif beriladi ([mukofot sahifasi](https://aiforgood.itu.int/ai-for-good-impact-awards/)). Safar puli va ariza to'lovi haqida yozilmagan.
+Toifalar uchta: odamlar, sayyora, farovonlik; odatda har birida bitta g'olib. Mavzular orasida ta'lim va raqamli inklyuziya ham bor. G'olibga kubok va rasmiy tan olinish beriladi. Finalchilar ITUning AI for Good sammitiga ma'ruzachi ruxsatnomasi bilan taklif qilinadi, nutq so'zlashi va'da qilinmagan ([mukofot sahifasi](https://aiforgood.itu.int/ai-for-good-impact-awards/)). Safar puli va ariza to'lovi haqida yozilmagan.
 
 ## Qanday ariza beriladi
 
@@ -62,7 +63,7 @@ Mezonlar: yangilik, ta'sir, global muammoga hissa, davomiylik, axloqiy jihat. Va
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Sahifadagi oltita g'olib orasida Markaziy Osiyodan hech kim yo'q. 2026-yilda «odamlar» toifasida ta'lim jamg'armasi (Rising Hope Girls Educational Foundation) yutgan ([mukofot sahifasi](https://aiforgood.itu.int/ai-for-good-impact-awards/)).
+Sahifada 2025- va 2026-yillarning olti g'olibi bor, mamlakati yozilmagan. Nomlariga qaraganda, Markaziy Osiyodan emas (taxmin). 2026-yilda «odamlar» toifasida ta'lim jamg'armasi (Rising Hope Girls Educational Foundation) o'qishga yordam beradigan SI vositasi bilan yutgan ([mukofot sahifasi](https://aiforgood.itu.int/ai-for-good-impact-awards/)).
 
 ## UZTIRA uchun
 
@@ -83,6 +84,6 @@ Hozir topshiradigan narsa ko'rinmaydi. SI savodxonligi (K06) va hamkor markazlar
 
 - **Ishlab turgan SI yechimi ma'lum emas.** Kursni «yechim» deb ko'rsatib bo'lmaydi: mukofot shartiga to'g'ri kelmaydi.
 - **Natija kerak.** UZTIRAning o'lchangan natijasi hozir ma'lum emas.
-- **Eski ma'lumot aralash.** Sahifadagi savol-javob hali 2026-yil shartlarini ko'rsatadi; 15-yanvardan keyin qayta tekshirish kerak.
+- **Eski ma'lumot aralash.** Savol-javobda hali o'tgan davr muddati turibdi: 2026-yil 15-yanvar – 15-mart. Shuning uchun 31-mart 15-yanvardan keyin qayta tekshiriladi; ariza yozilsa, 15-martgacha tayyor bo'lgani xavfsizroq.
 
 Aniqlash kerak: muddat soati; ariza shakli va so'z chegaralari; to'lov; safar xarajati; 2027-yil qoidalari ([2026-yilgisi](https://s41721.pcdn.co/wp-content/uploads/2022/04/Terms-and-Conditions-AI-for-Good-Impact-Awards-2026.pdf) bor).

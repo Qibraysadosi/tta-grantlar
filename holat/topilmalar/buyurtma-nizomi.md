@@ -2,7 +2,7 @@
 
 Kim uchun: boshqaruvchi ishchi va yurist. Ma'lumot holati: 2026-12-22.
 
-**Natija: nizom to'liq ochilmadi; asosiy bandlari qidiruv natijasidagi parchalardan ma'lum (2-bo'lim).** Hujjat — Parlament komissiyasining 2025-yil 24-fevraldagi 01-10/3-son qaroriga 3-ilova ([havola][nizom]). O'qish paytida (Toshkent vaqti bilan taxminan 13:45) ngo.gov.uz sayti avtomatik o'qish qoidalari faylini (robots.txt) bermadi, shuning uchun sahifa yuklanmadi. gov.uz sahifalari ham shu xato bilan ochilmadi: sabab bitta hujjatda emas, saytlarning o'zida ko'rinadi.
+**Natija: nizom to'liq ochilmadi; asosiy bandlari qidiruv natijasidagi parchalardan ma'lum (2-bo'lim).** Hujjat — Parlament komissiyasining 2025-yil 24-fevraldagi 01-10/3-son qaroriga 3-ilova ([havola][nizom]). O'qish paytida (Toshkent vaqti bilan taxminan 13:45) ngo.gov.uz sayti avtomatik o'qish qoidalari faylini (robots.txt) bermadi, shuning uchun sahifa yuklanmadi. gov.uz dagi beshta sahifa ham 13:57 gacha shu xato bilan ochilmadi: sabab bitta hujjatda emas, saytlarda bo'lsa kerak.
 
 ## 1. Javobsiz qolgan savollar
 
@@ -42,7 +42,7 @@ Chorak va yil hisoboti muddati aniqlashdi: 5-yanvar. Ehtiyot reja kuchda qoladi.
 
 ## 4. Keyingi urinish
 
-1. **Eng tez yo'l — egasi:** [havolani][nizom] o'z brauzerida ochib, PDFni `kirish/` papkasiga tashlaydi (1 daqiqa).
+1. **Eng tez yo'l — egasi:** [havolani][nizom] o'z brauzerida ochib, PDFni `kirish/` papkasiga tashlaydi.
 2. **Ishchi:** sayt tiklangach, o'sha havolani bir marta ochadi va 1-bo'limdagi o'nta savolni band raqami bilan birdan so'raydi. Oxirgi ko'ringan band raqami ham so'ralsin: matn uzilgan bo'lsa, davomi o'qiladi.
 3. **Zaxira nusxa.** Fondning fayllari api-ngo.gov.uz da ham turadi: davlat granti nizomi u yerda ayni shu fayl nomi bilan [chiqdi][grant-nusxa]. Buyurtma nizomi ham o'sha yerda `9f1be1c6-c014-3e61-1711-56da572baa19_data_lang_.pdf` nomi bilan bo'lishi mumkin (taxmin: qidiruvda chiqmadi, ochilmagan).
 

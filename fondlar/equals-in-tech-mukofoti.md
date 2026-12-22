@@ -12,7 +12,7 @@ grant_min: null
 grant_max: null
 valyuta: null
 hamkor_moliya: null
-muddat_turi: yillik
+muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [noaniq]
 ariza_usuli: "onlayn shakl"
@@ -20,16 +20,17 @@ royxatdan_otish: null
 manbalar:
   - "https://www.equalsintech.org/awards-faq"
 tekshirilgan: 2026-12-22
-ishonch: orta
-moslik_bali: 66
+ishonch: past
+moslik_bali: 62
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K03, K06]
 ---
 
 ## Qisqacha
 
-EQUALS in Tech ayollar va qizlar raqamli texnologiyadan teng foydalanishiga yordam beradigan tashabbuslarni taqdirlaydi. EQUALS hamkorligi asoschilari orasida Xalqaro elektraloqa ittifoqi (ITU) va Birlashgan Millatlar Tashkilotining ayollar tuzilmasi (UN Women) bor. Oxirgi qabul 2026-yil 7-noyabrda, Markaziy Yevropa vaqti bilan 23:59 da **yopilgan** ([savol-javob](https://www.equalsintech.org/awards-faq)). Keyingi qabul sanasi yozilmagan. Sahifada davr nomi ham yo'q; sanaga qaraganda bu 2027-yilgi tur (bizning xulosamiz).
+EQUALS in Tech ayollar va qizlar raqamli texnologiyadan teng foydalanishiga yordam beradigan tashabbuslarni taqdirlaydi. EQUALS hamkorligi asoschilari orasida Xalqaro elektraloqa ittifoqi (ITU) va Birlashgan Millatlar Tashkilotining ayollar tuzilmasi (UN Women) bor. Oxirgi qabul 2026-yil 7-noyabrda, Markaziy Yevropa vaqti bilan 23:59 da **yopilgan** ([savol-javob](https://www.equalsintech.org/awards-faq)). Keyingi qabul sanasi yozilmagan. Davr nomi aniq emas: 2026- yoki 2027-yilgi tur bo'lishi mumkin. Qancha vaqtda takrorlanishi ham yozilmagan, shuning uchun ishonch past.
 
 ## Kim ariza bera oladi
 
@@ -44,13 +45,13 @@ Eng kam ish muddati yozilmagan, lekin baholashda o'lchangan natija so'raladi.
 
 ## Nimani moliyalashtiradi va qancha
 
-Pul, sovrin yoki safar puli haqida hech narsa yozilmagan. G'olib EQUALS hamjamiyatiga qo'shiladi, tadbirkor, investor va rahbarlar bilan tanishadi, o'z ishini tanishtirishga chaqiriladi ([savol-javob](https://www.equalsintech.org/awards-faq)). Toifalar uchta, nomlari savol-javobda aytilmagan.
+Pul, sovrin yoki safar puli haqida hech narsa yozilmagan. G'olib EQUALS hamjamiyatiga qo'shiladi, tadbirkor, investor va rahbarlar bilan tanishadi; uning ishini EQUALS o'z kanallarida tanishtiradi ([savol-javob](https://www.equalsintech.org/awards-faq)). Toifalar uchta, nomlari savol-javobda aytilmagan.
 
 ## Qanday ariza beriladi
 
-Onlayn shakl to'ldiriladi, yuborishdan oldin tahrirlash mumkin. Keyingi tartib ([savol-javob](https://www.equalsintech.org/awards-faq)):
+Onlayn shakl to'ldiriladi, yuborishdan oldin tahrirlash mumkin. Har tashabbusga alohida ariza, har ariza faqat bitta toifaga. Keyingi tartib ([savol-javob](https://www.equalsintech.org/awards-faq)):
 
-1. Mustaqil mutaxassislar uch toifani alohida baholaydi.
+1. Arizalarni EQUALS vakillari, ish guruhlari a'zolari, oldingi g'oliblar va hamkor tashkilotlar vakillari baholaydi.
 2. EQUALS dasturlar qo'mitasi finalchi va g'oliblarni tanlaydi.
 3. Natijani kotibiyat xabar qiladi, sanasi ko'rsatilmagan.
 
@@ -67,13 +68,13 @@ UZTIRAning aynan ayollar uchun raqamli dasturi hozir ma'lum emas. Eng yaqin g'oy
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 26 | Ayollar va raqamli texnologiya — ikkalasi bevosita |
-| Ariza beruvchi mosligi (20) | 12 | Hamma mamlakat tashkilotlari; ishlab turgan tashabbus shart, bizda tasdiqlanmagan |
+| Ariza beruvchi mosligi (20) | 10 | Hamma mamlakat tashkilotlari; ishlab turgan tashabbus shart, bizda hozircha faqat g'oya |
 | Geografiya (15) | 13 | Hamma mamlakat va mintaqa uchun ochiqligi yozilgan |
 | Grant hajmi (10) | 5 | Pul mukofoti aytilmagan |
-| Muddat qulayligi (10) | 6 | Oxirgi qabul 2026-yil 7-noyabrda tugagan, keyingisi kutilmoqda |
+| Muddat qulayligi (10) | 4 | Oxirgi qabul 2026-yil 7-noyabrda tugagan; qancha vaqtda takrorlanishi noaniq |
 | Yutish ehtimoli (10) | 1 | Butun dunyodan uch toifa |
 | Ariza mehnati (5) | 3 | Onlayn shakl va natija dalillari |
-| **Jami** | **66** | |
+| **Jami** | **62** | |
 
 ## Xavf va cheklovlar
 
@@ -81,6 +82,6 @@ UZTIRAning aynan ayollar uchun raqamli dasturi hozir ma'lum emas. Eng yaqin g'oy
 - **Natijamiz noma'lum.** UZTIRAning o'lchangan natijasi hozir ma'lum emas.
 - **Foydasi pul emas.** Tanilish va aloqalar beradi, byudjetni to'ldirmaydi.
 
-Har yili o'tishi rasman yozilmagan: sahifadagi havolalar 2024- va 2026-yil turlarini ko'rsatadi, yillik deb shundan xulosa qilindi.
+Qancha vaqtda takrorlanishi yozilmagan: sahifadagi havolalar 2024- va 2026-yil turlarini ko'rsatadi, bu ikki yilda bir marta degani ham bo'lishi mumkin.
 
 Aniqlash kerak: keyingi qabul sanasi, toifalar va sovrin (qarash joyi — [mukofot sahifasi](https://www.equalsintech.org/awards)); ariza tili va hujjatlar; mintaqadan oldingi g'oliblar (qarash joyi — [g'oliblar ro'yxati](https://www.equalsintech.org/past-winners)).

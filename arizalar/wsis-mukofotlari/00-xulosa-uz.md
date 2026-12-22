@@ -1,41 +1,40 @@
 # WSIS mukofotlari 2027: egasi uchun xulosa
 
-> **Natija o'lchanmasa, topshirilmaydi.** Eng kam dalil (bizning chegara): 6 haftada 500 foydalanuvchi; 50 vakansiyadan 40 tasi ochiq; 30 bitiruvchi javob bergan, 5 tasi portal orqali ish topgan; markaz roziligi; vazirlik bazasidan foydalanish asosi. Qaror — 26-fevralda (06).
+> **Avval qaror: vakansiyalar portalini kim topshiradi?**
+>
+> - **Markazning o'zi (tavsiya).** Portal ham, sertifikat ham uniki, UZTIRA hamkor deb yoziladi.
+> - **UZTIRA.** Sertifikat baribir markazga beriladi, lekin markaz roziligi va boshqaruv organining raissiz qarori ham kerak.
+>
+> **Bugun bitta ish:** sayt mas'ulidan so'rang, tashrif hisoblagichi bormi. Bo'lmasa, 10-yanvargacha qo'ysin.
 
 | | |
 |---|---|
-| Tanlov | [WSIS Prizes 2027](https://www.itu.int/net4/wsis/stocktaking/Prizes/Prizes/), C7, elektron bandlik |
-| Summa | pul yo'q, sertifikat; UZTIRA va markaz xarajati 6,54 mln so'm — TAXMINIY |
-| Muddat | 12-mart, soati noma'lum; rejamiz — 1-mart |
-| Yutish ehtimoli | past — har toifada bitta g'olib |
-| Tayyorlik | matn tayyor; sizdan 3 hujjat va 27 belgi |
-| Donor ko'zi bilan tekshiruv | hali baholanmagan |
+| Tanlov | [WSIS Prizes 2027](https://www.itu.int/net4/wsis/stocktaking/Prizes/Prizes/), «elektron bandlik» |
+| Summa | pul yo'q, sertifikat; mehnat: markaz 15 kun, UZTIRA 1 kun (6,22 mln so'm, TAXMINIY) |
+| Muddat | 12-mart, rejamiz 1-mart |
+| Yutish ehtimoli | past: har toifada bitta g'olib |
+| Tayyorlik | matn tayyor; sizdan 14 qisqa javob va 8 raqam |
+| Donor ko'zi bilan tekshiruv | 57 ball (1-mustaqil baho, chegara 75); kamchiliklar tuzatildi, 2-baho kutilyapti |
 
 ## Nega aynan shu fond
-Bepul. Nomzodlik ham, o'lchangan natija ham boshqa donorlarga dalil.
+Topshirish bepul. Sanalgan natija boshqa donorlarga ham kerak, lekin u markazniki.
 
 ## Loyiha bir xatboshida
-Bitiruvchilar uchun Toshkent vakansiyalar portali: 15 mingdan ortiq vakansiya. «Hamkorlik maydoni» emas: qoida raqamli loyiha so'raydi, uning raqamli qismi tasdiqlanmagan (muqobili — 03, 11-bo'lim). Portal egasi — rais bilan bog'liq markaz, topshiruvchi — UZTIRA; bu ochiq yozilgan.
+Bitiruvchilar uchun Toshkent vakansiyalar portali, 15 mingdan ortiq vakansiya. Shart: vazirlik ma'lumotidan foydalanish asosi va portal orqali ish topgan kamida 5 bitiruvchi (chegara bizniki).
 
 ## Sizdan kerak
-1. Saytda tashrif hisoblagichi bormi; bo'lmasa, 10-yanvargacha o'rnatilsin (06).
-2. Portal manzili, egasi, ishga tushgan oyi (03, qisqa maydonlar).
-3. Markaz roziligi (09, 1-shakl).
-4. Vazirlik saytidan farqi, ma'lumot asosi (03, 2-bo'lim).
-5. Boshqaruv organining raissiz qarori (03, 6-bo'lim).
-6. Qo'ng'iroq natijalari (03, 4–5-bo'lim).
-7. Serverni kim to'laydi (03, 8-bo'lim).
-8. Kovorkingda raqamli xizmat bormi (03, 11-bo'lim).
+1. Portal nomi, manzili, ishga tushgan oyi, egasi; markazdagi vazifangiz ([qisqa maydonlar](03-toliq-ariza.md#short-fields)).
+2. Vazirlik saytida yo'q, portalda bor bitta imkoniyat; ma'lumot asosi ([2-bo'lim](03-toliq-ariza.md#2-goals-time-frame-and-added-value)).
+3. Portalni kim yuritadi ([6-bo'lim](03-toliq-ariza.md#6-partnerships)).
+4. Serverni kim to'laydi ([8-bo'lim](03-toliq-ariza.md#8-future-perspectives-and-sustainability)).
+5. Sanoq va qo'ng'iroq natijalari ([4-bo'lim](03-toliq-ariza.md#4-impact-in-numbers)).
 
 ## Yuborish qadamlari
-1. 15-yanvargacha savol xatini yuboring (10).
-2. 25-fevralgacha: sanash, qo'ng'iroq.
-3. 26-fevral: qaror. «Ha» bo'lsa, 1-martda o'zingiz hisob ochib topshirasiz.
-4. Nomzod bo'lsak, aprelda tarafdorlarga xabar beramiz; soxta ovoz yo'q (06).
+1. 15-yanvargacha platformada hisob oching, shakl savollarini ko'chirib bering, hech narsa topshirmang. [Savol xatini](10-kuzatuv-xati.md) yuboring.
+2. 26-fevral: tekshiruv va qaror ([reja](06-ish-rejasi.md)). «Ha» bo'lsa, 1-martda o'zingiz topshirasiz.
 
 Hech narsa hali yuborilmagan.
 
 ## Zaif joylari
-- Sertifikat markazga beriladi. UZTIRA nomiga kerak bo'lsa, kovorkingning raqamli xizmatini isbotlang.
-- Vazirlik saytidan farqi bo'lmasa, ariza kuchsiz: avval bitta imkoniyat qo'shilsin.
-- Savolnoma ko'rilmagan.
+- Natija sanalmagan, vazirlik saytidan farqi noma'lum.
+- UZTIRA nomiga sertifikat kerak bo'lsa, «Hamkorlik maydoni»ning raqamli xizmatini isbotlang ([11-bo'lim](03-toliq-ariza.md#11-alternative-entry-hamkorlik-maydoni-one-page)).
