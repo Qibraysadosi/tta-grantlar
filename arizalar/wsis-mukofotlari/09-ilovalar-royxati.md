@@ -1,18 +1,19 @@
 # Ilovalar ro'yxati: WSIS mukofotlari 2027
 
-Tanlov hujjat talab qilmaydi, surat va hisobotni tavsiya etadi. Markazning o'zi topshirsa, bitta hujjat shart (1). UZTIRA topshirsa, yana ikkitasi (2 va 3). Bu shartlar bizniki, tashkilotchiniki emas. To'ldirilgan nusxalar repoga qo'yilmaydi, chunki u ochiq.
+Tanlov hujjat talab qilmaydi, surat va hisobotni tavsiya etadi. Markazning o'zi topshirsa, bitta hujjat shart (1); hamkorlik varag'i (4) ham kerak, lekin u topshirishni to'xtatmaydi. UZTIRA topshirsa, uchta hujjat shart (1, 2 va 3). Bu shartlar bizniki, tashkilotchiniki emas. To'ldirilgan nusxalar repoga qo'yilmaydi, chunki u ochiq.
 
 | № | Hujjat | Talab | Til va shakl | Holat | Qayerdan olinadi |
 |---|---|---|---|---|---|
 | 1 | Vazirlik ma'lumotidan foydalanish asosi | o'z shartimiz, ikkala yo'lda | ochiq ma'lumot shartlariga havola yoki vazirlik xati | noma'lum | markazdan; yurist ko'radi |
 | 2 | Portal egasining yozma roziligi | faqat UZTIRA topshirsa | o'zbekcha, imzoli | yo'q | markazdan; 1-shakl quyida |
-| 3 | Boshqaruv organining raissiz qarori | faqat UZTIRA topshirsa | bayonnoma | yo'q | [namuna](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md) |
-| 4 | Natijalar varag'i, R1–R7 | tavsiya etiladi | inglizcha, bir bet, ismlarsiz | yo'q: hali sanalmagan | 26-fevralda, 03 ning 4-bo'limidan |
-| 5 | Hisoblagich hisoboti, 11-yanvar – 21-fevral | tavsiya etiladi | fayl yoki ekran surati | yo'q | markazning sayt mas'ulidan |
-| 6 | Portalning uch ekran surati: ro'yxat, bitta vakansiya, telefondagi ko'rinishi | tavsiya etiladi | inglizcha izoh bilan | noma'lum | markazdan |
-| 7 | Bitiruvchining surati; ish beruvchining bir gapi | ixtiyoriy | faqat yozma rozilik bilan | yo'q | markazdan |
-| 8 | «Hamkorlik maydoni» natijalari | faqat muqobil ariza uchun | bir bet | noma'lum | [sanash varag'i](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
-| 9 | Guvohnoma va ustav | so'ralmagan | — | noma'lum | topshiradigan tashkilotda; so'ralsa tayyor tursin |
+| 3 | Boshqaruv organining qarori (rais ovoz bermaydi) | faqat UZTIRA topshirsa | bayonnoma | yo'q | [namuna](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md) |
+| 4 | Hamkorlik varag'i | tavsiya etiladi, markaz topshirsa | o'zbekcha, bir bet, imzoli | yo'q | 4-shakl quyida |
+| 5 | Natijalar varag'i, R1–R7 | tavsiya etiladi | inglizcha, bir bet, ismlarsiz | yo'q: hali sanalmagan | 26-fevralda, 03 ning 4-bo'limidan |
+| 6 | Hisoblagich hisoboti, 11-yanvar – 21-fevral | tavsiya etiladi | fayl yoki ekran surati | yo'q | markazning sayt mas'ulidan |
+| 7 | Portalning uch ekran surati: ro'yxat, bitta vakansiya, telefondagi ko'rinishi | tavsiya etiladi | inglizcha izoh bilan | noma'lum | markazdan |
+| 8 | Bitiruvchining surati; ish beruvchining bir gapi | ixtiyoriy | faqat yozma rozilik bilan | yo'q | markazdan |
+| 9 | «Hamkorlik maydoni» natijalari | faqat muqobil ariza uchun | bir bet | noma'lum | [sanash varag'i](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
+| 10 | Guvohnoma va ustav | so'ralmagan | — | noma'lum | topshiradigan tashkilotda; so'ralsa tayyor tursin |
 
 ## 1-shakl. Portal egasining roziligi (faqat UZTIRA topshirsa)
 
@@ -21,7 +22,7 @@ Tanlov hujjat talab qilmaydi, surat va hisobotni tavsiya etadi. Markazning o'zi 
 > 1. Toshkent vakansiyalar portali (manzili ________) markazimizniki. Domen ________ nomida.
 > 2. UZTIRA uni WSIS mukofotlari 2027 tanloviga, C7 «elektron bandlik» toifasiga topshirishiga rozimiz. Loyiha egasi va sertifikat oluvchi — markazimiz.
 > 3. Portal mas'uli: ________ (lavozimi; ismi va aloqasi faqat platformaga yoziladi).
-> 4. Sonlarni (vakansiyalar, foydalanuvchilar, suhbatga borgan va ishga kirgan bitiruvchilar; arizada R1–R7) o'zimiz sanaymiz va 26-fevralgacha ismlarsiz beramiz. Rozi bo'lgan besh bitiruvchiga UZTIRA xodimi qayta qo'ng'iroq qilishi mumkin.
+> 4. Sonlarni (vakansiyalar, foydalanuvchilar, suhbatga borgan va ishga kirgan bitiruvchilar; arizada R1–R7) o'zimiz sanaymiz va 26-fevralgacha ismlarsiz beramiz. Ishga kirganini aytgan va rozi bo'lgan hamma bitiruvchiga UZTIRA xodimi qayta qo'ng'iroq qiladi; faqat tasdiqlangan ish sanaladi.
 > 5. Vazirlik ma'lumotidan foydalanish asosi: ________.
 > 6. UZTIRA raisining markazdagi vazifasi, ulushi va daromadi: ________. Bu arizada ochiq aytiladi.
 > 7. Shu ish uchun tomonlar bir-biriga pul to'lamaydi.
@@ -38,9 +39,11 @@ Tanlov hujjat talab qilmaydi, surat va hisobotni tavsiya etadi. Markazning o'zi 
 > 4. Hozir ham o'sha yerda ishlayapsizmi?
 > 5. Portalda nima yetishmadi?
 >
-> Tekshirish uchun raqamingizni UZTIRA xodimiga bersak bo'ladimi, u bir marta qo'ng'iroq qiladi? May oyida o'zimiz yana so'rasak-chi?
+> *Ishga kirgan hammadan:* tekshirish uchun raqamingizni UZTIRA xodimiga bersak bo'ladimi, u bir marta qo'ng'iroq qiladi? May oyida o'zimiz yana so'rasak-chi?
 
 Varaqqa ism emas, tartib raqami yoziladi. Yonida: ayol yoki erkak; 30 yoshgacha yoki katta; nogironligi (faqat o'zi aytmoqchi bo'lsa). Eshitishda nogironligi bor odamdan xabar orqali yoki imo-ishora tarjimoni bilan so'raladi.
+
+**Ikkinchi qo'ng'iroq (UZTIRA, 26-fevral, ishga kirganini aytgan va rozi bo'lgan hammaga):** shu ishni portalda topdingizmi? Qaysi kasb, qaysi oyda boshladingiz? Javob varaqdagi kasb va oyga mos kelsa, ish tasdiqlangan (R7), aks holda R7d ga o'tadi.
 
 **O'nta ish beruvchiga (UZTIRA, 26-fevral):** bu o'rin hali bo'shmi (R2a)? Shu portal orqali kelgan odamni ishga oldingizmi? Olgan bo'lsangiz, bir gapingizni arizada yozsak bo'ladimi (yozma rozilik bilan)?
 
@@ -53,3 +56,18 @@ Varaqqa ism emas, tartib raqami yoziladi. Yonida: ayol yoki erkak; 30 yoshgacha 
 > Boshqa loyihalarni ham o'qing va eng foydali deb bilganingizga ovoz bering. Bu ixtiyoriy: o'qishingiz yoki ishingizga ta'sir qilmaydi, sovg'a ham berilmaydi.
 
 18 yoshga to'lmaganlarga yuborilmaydi. Qolgan qoidalar — 06 da.
+
+## 4-shakl. Hamkorlik varag'i (markaz topshirsa)
+
+> **LOYIHA — imzolanmagan.**
+>
+> 1. ________ markazi o'z portalini WSIS mukofotlari 2027 ga o'zi topshiradi, UZTIRA hamkor deb yoziladi.
+> 2. UZTIRA sonlarni tekshiradi, natijani va modelning ikki betlik tavsifini uztira.uz da e'lon qiladi, boshqa o'quv markazlariga yetkazadi.
+> 3. Tomonlar bir-biriga pul to'lamaydi, sertifikat markazga beriladi.
+> 4. UZTIRA raisining markazdagi vazifasi va ulushi: ________. Bu arizada ochiq aytiladi.
+>
+> Markaz nomidan: lavozimi ________ imzo ________ sana ________
+>
+> UZTIRA nomidan (rais emas, markazga aloqasi yo'q boshqaruv a'zosi): lavozimi ________ imzo ________ sana ________
+
+Imzolanmasa, markaz yolg'iz topshiradi va «Partner» qatori yozilmaydi (06).

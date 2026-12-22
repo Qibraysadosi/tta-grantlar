@@ -13,12 +13,12 @@
 
 **Project.** The centre runs a portal with more than 15,000 vacancies in Tashkent, based on the employment ministry's database, for graduates of free courses in nine subjects. A website can reach most of them: 90% of the population used the internet in 2024 [1].
 
-**Before submitting.** From 11 January to 21 February 2027 the centre will count users. From 1 to 25 February it will phone up to 100 graduates, and on 22 February it will look up 50 vacancies. On 26 February UZTIRA checks the totals and the centre decides.
+**Before submitting.** From 11 January to 21 February 2027 the centre will count users. From 1 to 25 February it will phone up to 100 graduates, and on 22 February it will look up 50 vacancies. On 26 February UZTIRA checks the totals and calls everyone who reported a job; then the centre decides.
 
-**To submit we need one paper and one number.** The paper is the terms for reusing the ministry's data. The number is at least 5 graduates in work through the portal (ours, TAXMINIY). The other figures are reported as counted, high or low.
+**To submit we need one paper and one number.** The paper is the terms for reusing the ministry's data. The number is at least 5 graduates in work through the portal, each confirmed in UZTIRA's second call (ours, TAXMINIY). The other figures are reported as counted, high or low.
 
 **If UZTIRA submits instead,** two more papers are needed: the owner's signed letter and the minutes of UZTIRA's governing body, decided without the chair. The certificate still goes to the centre.
 
-**What it brings.** A certificate for the centre, if the entry is nominated or wins. UZTIRA may say that it was the partner. The figures belong to the centre; UZTIRA will publish them on uztira.uz whether or not the entry is submitted.
+**What it brings.** A certificate for the centre, if the entry is nominated or wins. UZTIRA may say that it was the partner; the partner page (a one-page agreement, form 4 in `09`) records this. The figures belong to the centre. UZTIRA will publish them on uztira.uz whether or not the entry is submitted, and pass the model on to other training centres.
 
 **Sources.** [1] World Bank, [World Development Indicators, Uzbekistan](https://data.worldbank.org/country/uzbekistan), 2026. [2] European Training Foundation, [Active Labour Market Measures for Youth](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf), 2026, p. 4. Both opened on 22 December 2026 for our [figures bank](../../konsepsiyalar/dalillar/statistika.md).

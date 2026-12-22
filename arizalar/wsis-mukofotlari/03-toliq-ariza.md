@@ -2,7 +2,7 @@
 
 > Status: DRAFT, not submitted. The questionnaire opens only after sign-in and has not been seen. The sections below follow the fields named in the [rules and FAQ](https://www.itu.int/net4/wsis/stocktaking/Prizes/Prizes/Faq): **compare them with the live form before pasting.**
 >
-> The answers are written for the recommended route: **the training centre submits its own portal and names UZTIRA as a partner.** If UZTIRA submits instead, replace the four lines in section 12.
+> The answers are written for the recommended route: **the training centre submits its own portal and names UZTIRA as a partner.** If UZTIRA submits instead, replace the five lines in section 12.
 
 - `EGASI TO'LDIRADI` is Uzbek for "owner to complete". Each thing is asked once. An answer that still contains such a note, a [TEKSHIRILSIN] ("to be checked") mark or a code (R1–R7, P1–P3) is not ready to paste.
 - **Codes.** R1–R7 are the numbers from the table in section 4. P1 is the portal's name and P2 the word for the chair's place in the centre (short fields); P3 is the function named in section 2. On 22 December 2026 only R1 is known; nothing else has been counted, signed or decided. If a step in `06` is not done, delete the sentence about it.
@@ -28,15 +28,15 @@
 
 ## 1. Short description (150–200 words, shown to voters)
 
-*170 words with the codes, 191 at most once they are filled in.*
+*168 words with the codes, 189 at most once they are filled in.*
 
-*Voters remember a person better than a percentage: when the case in section 5 is ready, one sentence about it (up to 25 words) can replace the sentence on unemployment. The text then stays within 200 words.*
+*Voters remember a person better than a percentage: when the case in section 5 is ready, one sentence about it (up to 25 words) can replace the sentence on unemployment. The text then stays within 199 words.*
 
 > Finishing a free course is only half the way to a job: the graduate still has to find an employer. In Uzbekistan unemployment was 4.6% in 2025, but 6.6% among women and 11.4% among people aged 15–24 (ILO estimates).
 >
 > P1 is a website with vacancies in Tashkent for graduates of free vocational courses, from accounting and electrical installation to hairdressing and nursing. It lists more than 15,000 vacancies, based on the employment ministry's database. What is new for a graduate: P3.
 >
-> We count what happens next. In six weeks, from 11 January to 21 February 2027, the site had R3 users. R5 graduates answered our phone survey; R7 of them said they had started a job found on the site.
+> We count what happens next. From 11 January to 21 February 2027 the site had R3 users. R5 graduates answered our phone survey; R7 had started a job found on the site, confirmed in a second call.
 >
 > The site belongs to the training centre that submits this entry. Our partner, UZTIRA, is a non-profit association; its chair P2 our centre. Any city can repeat the model if it has a vacancy list that may be reused and a training centre that stays in touch with its graduates.
 
@@ -60,14 +60,14 @@
 |---|---|
 | WSIS Action Line C7, e-employment [TEKSHIRILSIN] | The portal moves job search online for people who have just learned an occupation; the measure is how many of them start work (R7). E-employment in the WSIS Plan of Action is also about work for women and for people with disabilities. That is why we count both groups separately and plan filters for remote jobs and for jobs open to people with disabilities. |
 | Second action line, if the form allows one: C3, access to information and knowledge [TEKSHIRILSIN] | A state database becomes a service that one group in one city can search. |
-| Goal 8, target 8.5 [TEKSHIRILSIN] | Work for all women and men, including young people and people with disabilities. Measure: graduates who started a job (R7), by sex, age and disability. |
+| Goal 8, target 8.5 [TEKSHIRILSIN] | Work for all women and men, including young people and people with disabilities. Measure: graduates who started a job (R7); the breakdown by sex, age and disability is given where a group has five people or more. |
 | Goal 10, target 10.2 [TEKSHIRILSIN] | Inclusion. The courses are for unemployed people and people on the Social Registry; the portal carries that support on into the job search. |
 | Global Digital Compact, objective 2 [TEKSHIRILSIN] | A digital economy that includes everyone. The portal is a digital service made for people who were out of work. |
 | WSIS values | Openness and respect for people. UZTIRA will publish the figures even if they are modest. Graduates' names will not be published, and a graduate's phone number goes to UZTIRA only if the graduate agrees. |
 
 ## 4. Impact in numbers
 
-*To submit we need R7 of at least 5 (ours, TAXMINIY). The other numbers are written as counted, high or low; our targets for them are 40 of 50 (R2), 500 users (R3) and 30 answers (R5), also TAXMINIY (`06`). A group of fewer than five people is written as "fewer than 5". R7a, R7b and R7c are printed only when the group has five people or more; otherwise give the same breakdown for R5.*
+*To submit we need R7 of at least 5, each job confirmed in a second call (ours, TAXMINIY). The other numbers are written as counted, high or low; our targets for them are 40 of 50 (R2), 500 users (R3) and 30 answers (R5), also TAXMINIY (`06`). A group of fewer than five people is written as "fewer than 5". R7a, R7b and R7c are printed only when the group has five people or more; otherwise give the same breakdown for R5.*
 
 | Code | Result | Number | How to get it (not for the form) |
 |---|---|---|---|
@@ -79,13 +79,13 @@
 | R5 | Graduates who answered the centre's call | [EGASI TO'LDIRADI: X of Y, answered out of called] | Call sheet, form 2 in `09`. |
 | R5a | Of them, had used the portal after the course | [EGASI TO'LDIRADI: number] | Call sheet, question 1. |
 | R6 | Of them, went to an interview through the portal | [EGASI TO'LDIRADI: number] | Call sheet, question 2. |
-| R7 | Of them, started a job found on the portal | [EGASI TO'LDIRADI: total; women (R7a); under 30 (R7b); with a disability (R7c); confirmed in a second call, out of five (R7d)] | Call sheet, question 3. |
+| R7 | Of them, started a job found on the portal, confirmed in a second call | [EGASI TO'LDIRADI: total confirmed; women (R7a); under 30 (R7b); with a disability (R7c); reported but not confirmed (R7d)] | Call sheet, question 3; then UZTIRA calls everyone who reported a job (form 2 in `09`). |
 
-*First paragraph up to 79 words, whole answer up to 164.*
+*First paragraph up to 84 words, whole answer up to 174.*
 
-> From 11 January to 21 February 2027 the portal had R3 users, who opened an employer's contacts R4 times. It lists R1 vacancies in Tashkent. Of 50 chosen at random, R2 were still in the ministry's database; of ten employers phoned, R2a said the job was still open. In the centre's phone survey R5 graduates answered: R5a had used the portal after the course, R6 had been to an interview through it and R7 had started work.
+> From 11 January to 21 February 2027 the portal had R3 users, who opened an employer's contacts R4 times. It lists R1 vacancies in Tashkent. Of 50 chosen at random, R2 were still in the ministry's database; of ten employers phoned, R2a said the job was still open. In the centre's phone survey R5 graduates answered: R5a had used the portal after the course, R6 had been to an interview through it and R7 had started work, confirmed in a second call.
 >
-> These figures have limits. The counter sees devices, not people: someone with two phones is counted twice. It does not tell graduates from other visitors. Use outside these dates is not included. Jobs are reported by the graduates themselves; an UZTIRA colleague who does not work for the centre called five of them again, and R7d of the five confirmed it. We do not present the number of people trained as a result of the portal: the training centres teach them and state vouchers pay.
+> These figures have limits. The counter sees devices, not people: someone with two phones is counted twice. It does not tell graduates from other visitors. Use outside these dates is not included. Jobs are reported by the graduates themselves. An UZTIRA colleague who does not work for the centre called everyone who reported one; only confirmed jobs are counted, and R7d more could not be confirmed. We do not present the number of people trained as a result of the portal: the training centres teach them and state vouchers pay.
 
 ## 5. Impact on people and community
 
@@ -97,9 +97,9 @@
 
 ## 6. Partnerships
 
-*First paragraph up to 63 words, whole answer up to 225.* *If no employer agrees to be quoted, delete the last sentence.*
+*First paragraph up to 93 words, whole answer up to 255.* *If no employer agrees to be quoted, delete the last sentence.*
 
-> The training centre owns and runs the portal, teaches the graduates and phoned them after the course: R5 answered. Its partner is UZTIRA, a non-profit association. UZTIRA compared the figures with the call sheets and the site counter, phoned ten employers and called five graduates again: R7d confirmed their answer. UZTIRA's part is one working day; neither side pays the other.
+> The training centre owns and runs the portal, teaches the graduates and phoned them after the course: R5 answered. Its partner is UZTIRA, a non-profit association. UZTIRA compared the figures with the call sheets and the site counter, phoned ten employers and called everyone who reported a job: R7 jobs were confirmed, and only those are counted. UZTIRA will also publish the figures and a two-page description of the model on uztira.uz and pass it on to other training centres, so that they can repeat it. Neither side pays the other.
 >
 > We state one link openly: UZTIRA's chair P2 the centre. So UZTIRA's check of the figures is internal, not an independent audit. A certificate, if there is one, goes to the centre as the project owner. The employment ministry is the source of the vacancy data; we do not call it a partner unless there is a written agreement.
 >
@@ -133,7 +133,7 @@
 
 ## 10. Supporting materials, and what this entry does not claim
 
-Files are encouraged, not required: a one-page results sheet (R1–R7), the counter report, three screenshots with English captions. Photos of people only with written consent. Full list in `09`.
+Files are encouraged, not required: a one-page results sheet (R1–R7), the counter report, three screenshots with English captions, the signed partner page (form 4). Photos of people only with written consent. Full list in `09`.
 
 The entry does not claim that:
 
@@ -169,7 +169,7 @@ Short description. *191 words at most.*
 >
 > Other regions can repeat the model with a public building, a local NGO and a state order.
 
-## 12. If UZTIRA submits the portal: four lines to replace
+## 12. If UZTIRA submits the portal: five lines to replace
 
 *Two more papers are then needed: the owner's letter and the governing body's decision without the chair (`06`). The certificate still goes to the centre.*
 
@@ -177,7 +177,8 @@ Short description. *191 words at most.*
 |---|---|
 | Short fields | Submitted by: UZTIRA, at the owner's written request: [EGASI TO'LDIRADI: date of the letter, form 1 in `09`]. Project owner and award recipient: the training centre. The "Partner" line is deleted. |
 | Section 1, last paragraph, first two sentences | The site belongs to a training centre; UZTIRA, a non-profit association whose chair P2 the centre, submits this entry. A certificate would go to the centre. |
-| Section 6, first paragraph | The training centre owns and runs the portal, teaches the graduates and phoned them after the course: R5 answered. UZTIRA, a non-profit association, submits the entry at the centre's written request. It compared the figures with the call sheets and the site counter, phoned ten employers and called five graduates again: R7d confirmed their answer. Neither side pays the other. |
+| Section 1, third paragraph | "our phone survey" becomes "the centre's phone survey" |
+| Section 6, first paragraph | The training centre owns and runs the portal, teaches the graduates and phoned them after the course: R5 answered. UZTIRA, a non-profit association, submits the entry at the centre's written request. It compared the figures with the call sheets and the site counter, phoned ten employers and called everyone who reported a job: R7 jobs were confirmed, and only those are counted. UZTIRA will also publish the figures and a two-page description of the model on uztira.uz and pass it on to other training centres. Neither side pays the other. |
 | Section 6, second paragraph, second sentence | So our check of the figures is not an independent audit, and UZTIRA's governing body decided on this entry, and on the time UZTIRA spends on it, without the chair: [EGASI TO'LDIRADI: date of the minutes]. |
 
 ## Sources

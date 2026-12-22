@@ -11,9 +11,9 @@ Qoidalar ikki marta o'qildi (nusxasi 21-dekabrda saqlangan). Chaqiruv xati — 2
 | | Markazning o'zi (tavsiya) | UZTIRA |
 |---|---|---|
 | Nega shunday | portal markazniki, qoida hamkorni ham yozishga yo'l qo'yadi | qoida hamkor nomidan topshirishga ham yo'l qo'yadi |
-| Kerakli hujjat | vazirlik ma'lumotidan foydalanish asosi | shu hujjat, markazning yozma roziligi va boshqaruv organining raissiz qarori |
+| Kerakli hujjat | vazirlik ma'lumotidan foydalanish asosi; hamkorlik varag'i ham kerak, lekin to'xtatmaydi (09, 4-shakl) | ma'lumot asosi, markazning yozma roziligi va boshqaruv organining qarori (rais ovoz bermaydi) |
 | Sertifikat | markazga | baribir markazga |
-| UZTIRA keyin nima deya oladi | «hamkor bo'lganmiz» | «arizani biz topshirganmiz» |
+| UZTIRA keyin nima deya oladi | «hamkor bo'lganmiz, natijani biz e'lon qilganmiz» | «arizani biz topshirganmiz» |
 | Mehnat (TAXMINIY) | markaz 14,5 kun va yarim kun yurist, UZTIRA 1 kun | markaz 7,5 kun, UZTIRA 9 kun va yarim kun yurist |
 | Matn | 03 va 10 shu yo'lga yozilgan | 03 ning 12-bo'limi va 10 ning oxiridagi qatorlar almashtiriladi |
 
@@ -26,10 +26,10 @@ Qoidalar ikki marta o'qildi (nusxasi 21-dekabrda saqlangan). Chaqiruv xati — 2
 | 3 | Loyiha yoki uning katta bosqichi tugagan | hamkordan kerak | tugagan bosqich — saytning ishga tushishi; oyi noma'lum. Shu yetadimi — xatda so'raladi (10) |
 | 4 | Natija o'lchanadi: sonli va tavsifiy | hamkordan kerak | hozir faqat vakansiyalar soni bor |
 | 5 | Hamkorlikdagi loyiha ham qabul qilinadi, hamkor nomi yoziladi; sertifikat faqat belgilangan oluvchiga | bajarilgan | oluvchi — markaz, hamkor — UZTIRA |
-| 6 | Boshqa tashkilotning loyihasini topshirsa ham bo'ladi: topshiruvchi va loyiha mas'ulining aloqasi yoziladi, xabarlar mas'ulga boradi | egasidan kerak | faqat UZTIRA topshirsa; rozilik xati va raissiz qaror — bizning shartimiz |
+| 6 | Boshqa tashkilotning loyihasini topshirsa ham bo'ladi: topshiruvchi va loyiha mas'ulining aloqasi yoziladi, xabarlar mas'ulga boradi | egasidan kerak | faqat UZTIRA topshirsa; rozilik xati va boshqaruv organi qarori — bizning shartimiz |
 | 7 | Bir tashkilot har toifaga bittadan loyiha beradi; bitta loyiha — bitta toifa, yiliga bir marta | bajarilgan | hozircha bitta loyiha |
 | 8 | Shu loyiha oldin WSIS g'olibi bo'lmagan | hamkordan kerak | markaz tasdiqlaydi |
-| 9 | Tanlov notijorat | noaniq | portal bepulmi, reklamasi bormi — noma'lum; xatda ham so'raladi |
+| 9 | Tanlov notijorat | noaniq | markaz xususiy firmami, portalda pullik e'lon bormi — noma'lum; xatda so'raladi, javob kelmasa — 10 dagi qoida, xavfi — 08, 12-qator |
 | 10 | Ingliz tilida, to'liq va muddatida | egasidan kerak | matn tayyor, raqamlar yo'q |
 
 ## Nega portal tanlandi
@@ -49,7 +49,7 @@ Qoidaning birinchi sharti — axborot texnologiyasi. Portalda u aniq, kovorkingd
 
 | Maydon | Chegara | 03 da |
 |---|---|---|
-| Qisqa tavsif: loyiha, raqamli qismi, ta'siri; ovoz beruvchilar shuni o'qiydi | 150–200 so'z | 1-bo'lim: 170 so'z (to'ldirilganda ko'pi bilan 191); muqobil, 11-bo'lim: 191 so'z |
+| Qisqa tavsif: loyiha, raqamli qismi, ta'siri; ovoz beruvchilar shuni o'qiydi | 150–200 so'z | 1-bo'lim: 168 so'z (to'ldirilganda ko'pi bilan 189); muqobil, 11-bo'lim: 191 so'z |
 | Harakat yo'nalishi, barqaror rivojlanish maqsadlari va Global raqamli kelishuv bilan bog'liqlik | yozilmagan | 3 |
 | Sonli va tavsifiy natija | yozilmagan | 4, 5 |
 | Hamkorlik | yozilmagan | 6 |
@@ -72,7 +72,7 @@ Ballar e'lon qilinmagan. Saralashni ham, yakuniy tanlovni ham mutaxassislar qila
 | Barqaror rivojlanish maqsadlari va Global raqamli kelishuvga moslik | 3 | o'rta: iboralar [TEKSHIRILSIN] |
 | Boshqa joyda takrorlash | 9 | o'rta: ma'lumotdan foydalanish huquqi har joyda alohida |
 | Davomiylik | 8 | zaif: kim to'lashi noma'lum |
-| Hamkorlik | 6 | zaif: ikki tashkilotni bir odam bog'laydi, ish beruvchi so'zi hali yo'q |
+| Hamkorlik | 6 | zaif: ikki tashkilotni bir odam bog'laydi; hamkorlik varag'i imzolanmagan, ish beruvchi so'zi yo'q |
 | WSIS qadriyatlari | 3 | ta'rifi sahifada yo'q |
 
 Tartib: mutaxassislar har toifadan 20 tagacha nomzod tanlaydi, keyin ommaviy ovoz bo'ladi. Eng ko'p ovoz olgan beshtasi — «champion», ulardan bittasini mutaxassislar g'olib qiladi.

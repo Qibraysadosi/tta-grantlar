@@ -1,0 +1,108 @@
+{
+  "ball": 66,
+  "hukm": "otmadi",
+  "mezonlar": {"moslik": 15, "muammo": 6, "yondashuv": 15, "salohiyat": 5, "tasir": 10, "byudjet": 7, "monitoring": 4, "shakl": 4},
+  "majburiy": {"faktlar": true, "statistika": true, "byudjet_belgisi": true, "shakl": true},
+  "kuchli_tomonlar": [
+    "Nomsizlik saqlangan: 02–08 fayllarda tashkilot nomi va qisqartmasi, rahbar, «Hamkorlik maydoni», shahar, sayt manzili va qaror raqami qidirildi, birortasi topilmadi. Faqat «Toshkent viloyati» bor, uni shaklning o'zi so'raydi. Reponing ochiqligi va Word fayl xususiyatlari haqida 01 da ogohlantirilgan.",
+    "Arifmetika skript bilan tekshirildi, xato yo'q: 17 satr, md va csv bir xil, jami 70 180 000 so'm = 5 813,93 dollar (kurs 12 071), chegaragacha 2 246 000 so'm (3,1 foiz). 03 ning 11-bo'limi, ishlar bo'yicha taqsimot, 11 697 va 11 113 so'mlik kurs chegaralari ham to'g'ri.",
+    "Natija qoida tarqatish bilan emas, amal bilan o'lchanadi: boshqaruv organi qarori, amaldagi yozuv, sinov savoli, mustaqil kuzatuvchi va uch oydan keyingi tekshiruv. 6 000 dollarlik loyiha uchun bu kuchli tizim.",
+    "Halol yozilgan: o'z siyosatlari hali loyiha, idoralar bilan kelishuv yo'q, xavflar «aniqlangan holatlar emas», korrupsiya holatlari kamayishi va'da qilinmaydi.",
+    "Pul kechikishi, adliya organi roziligi va kurs o'zgarishi uchun sanasi va summasi bor reja tuzilgan. Sanalar 2026-yilgi nizom taqvimiga mos: shartnoma iyunda, yakun noyabrda.",
+    "Manfaatlar to'qnashuvi jiddiy olingan: rahbarga va unga bog'liq tashkilotlarga 0 so'm, bog'liq NNT tanlovga kirmaydi, to'lovlar ro'yxatini kuzatuvchi ko'radi. Rais bilan bog'liqlik 09 va 10 da ochiq aytilgan.",
+    "Chetda qoladiganlar o'ylangan: 30 qatnashchidan kamida 15 nafari ayol, 5 ta o'rin rahbari ayol NNTga, imo-ishora tarjimoni byudjetda, internetsiz aholi uchun taxta, quti va telefon."
+  ],
+  "zaif_tomonlar": [
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "6.1-jadval, 1- va 6-ko'rsatkich (123, 128-qatorlar); 6.3 (140-qator). 04 va 07 dagi 1- va 6-ko'rsatkich ham shunday o'zgaradi",
+      "muammo": "O'zgarish isboti zaif. (a) 6-ko'rsatkichga olti haftada bitta yozuv yetadi. Kuzatuvchining sinov savoliga berilgan javob ham «javob berilgan murojaat»: 07 da «haqiqiy yozuv» deyilgan, lekin sinov savoli chiqarib tashlanmagan. Shunda 7-ko'rsatkichni bajargan NNT 6-sini ham o'z-o'zidan bajaradi. (b) «O'sish kamida 4 ball»ni to'rt qoidani tasdiqlashning o'zi beradi (07, varaqning 1-, 2-, 4-, 7-bandlari): bu — qog'ozdagi o'sish. (c) Oldin va keyin solishtiriladigan amal varaqda bor (5-band: oxirgi uch to'lov), arizada esa ko'rinmaydi.",
+      "tavsiya": "1-qator: «| 1 | Halollik varag'idagi o'rtacha ball, 10 dan; amaldagi besh band alohida sanaladi: to'lovni ikki kishi qilgani, manfaatlar reyestri, e'lon qilingan yordam mezoni, murojaatlar jurnali, ochiq hisob | iyulda o'lchanadi | yakunlagan NNTlarda kamida 8; o'sish kamida 4 ball, shundan amaldagi bandlarda kamida 2 | 1–15-noyabr; boshqa NNT va koordinator, oltitasini kuzatuvchi |». 6-qator: «| 6 | Qoidani amalda qo'llagan NNT: 1-oktabrdan keyin uch narxli jadval, manfaatlar bo'yicha qaror yoki aholi murojaatiga javob bor; kuzatuvchining sinov savoli sanalmaydi | 0 | 10 | 15-noyabr; mustaqil kuzatuvchi |». 6.3 oxiriga: «Eng aniq belgi — to'lov: har NNTning oxirgi uch to'lovida so'ragan va tasdiqlagan odam boshqa-boshqami, iyulda va noyabrda ko'riladi, ikkala son hisobotda yonma-yon beriladi.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "5-bo'lim, «3. Ochiqlik» (111-qatordan keyin); 9-bo'lim, huquqbuzarlik qatori (177). 07, 2-bo'lim, 7-band (32-qator) ham",
+      "muammo": "Shikoyatchini himoya qilish «ismi sir saqlanadi» degan gapda to'xtagan. Quti NNT eshigida yoki mahalla binosida turadi, lekin uni kim ochishi, rahbar haqidagi shikoyat kimga borishi, ismsiz murojaat qabul qilinishi va o'ch olish taqiqi yozilmagan. Kichik NNTda qutini rahbarning o'zi ochishi mumkin: unda eng muhim shikoyat aynan o'sha odamga tushadi. Ariza beruvchining murojaatlar bo'yicha siyosat loyihasida bu qoidalar bor, arizaga o'tmagan.",
+      "tavsiya": "111-qatordan keyin: «**Murojaat qilgan odam himoyasi.** Qutini rahbar ochmaydi: haftada bir marta halollik uchun mas'ul odam guvoh oldida ochadi. Ismsiz murojaat ham qabul qilinadi, yozgan odamni qidirish va undan o'ch olish qoidaning o'zida taqiqlanadi. Rahbar haqidagi murojaat boshqaruv organiga boradi. Taxtada tashkilotdan tashqaridagi yo'l ham yoziladi: loyiha koordinatorining telefoni va Korrupsiyaga qarshi kurashish agentligining murojaat kanali [TEKSHIRILSIN: raqami agentlik saytidan olinadi].» 177-qator chorasi: «loyiha tekshiruv o'tkazmaydi: odamga vakolatli idoraga murojaat yo'li tushuntiriladi; ismi hech kimga, NNT rahbariga ham aytilmaydi; xabar bergani uchun hech kim loyihadan chiqarilmaydi». 07, 7-band: «Murojaat tartibi tasdiqlanganmi: kamida ikki yo'l, bittasi internetsiz, javob muddati bilan; qutini rahbar ochmasligi va o'ch olish taqiqi yozilganmi?»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "9-bo'lim, yangi qator; 08-xavflar.md jadvaliga 15-qator",
+      "muammo": "Mahalliy mansabdor bilan bog'liq xavf umuman yo'q: na 03 dagi 6, na 08 dagi 14 qatorda. Holbuki uchrashuvga joyni mahalla yig'ini beradi (03, 8-bo'lim), taxta va quti mahalla binosida turishi mumkin (5-bo'lim). Ro'yxatga yoki e'lon matniga aralashish, sovg'a kutish, mansabdor oldida odamlarning jim qolishi — komissiya birinchi so'raydigan savol.",
+      "tavsiya": "03, 9-bo'limga: «| Mahalliy mansabdor uchrashuvga, yordam ro'yxatiga yoki e'lon matniga aralashadi | uchrashuvni NNT olib boradi, idora vakili mehmon bo'ladi, savollar u bilan oldindan kelishilmaydi; mansabdorga haq, sovg'a va yo'lkira berilmaydi; aralashuv shu kuni yoziladi va 3 ish kunida tanlov tashkilotchisiga aytiladi, uchrashuv boshqa joyga ko'chiriladi; quti mahalla binosida tursa ham, uni faqat NNT ochadi |». 08 ga: «| 15 | Mahalliy mansabdor aralashadi yoki bosim qiladi | o'rta | yuqori | uchrashuv kuni, qatnashchilar yoki e'lon matnini o'zgartirish so'raladi; mansabdor oldida hech kim savol bermaydi | 03-faylning 9-bo'limidagi tartib; har uchrashuvda savolni yozma va ismsiz bersa bo'ladi | koordinator, boshqaruv organining belgilangan a'zosi |»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "9-bo'lim, yangi qator; 5-bo'lim, «2. Qoidalar» (101-qator). 08, 3-qator va 01, 55-qator ham",
+      "muammo": "O'z siyosatlari hali loyiha ekani 5-bo'limda halol va nomsiz aytilgan. Lekin 08 da ehtimoli ham, ta'siri ham «yuqori» deb baholangan shu xavf (5-qator) va eng kuchli kafolat — «siyosat tasdiqlanmaguncha pul sarflanmaydi» (08, 33–35-qatorlar) — 03 ning 9-bo'limida yo'q. 08 topshirilmaydi: komissiya kamchilikni ko'radi, yechimini ko'rmaydi. 08 dagi «eng muhim oltitasi 03 da» degan gap ham noto'g'ri chiqadi.",
+      "tavsiya": "9-bo'limga: «| Ariza beruvchining o'z to'rt siyosati hali loyiha | boshqaruv organi ularni shartnomagacha tasdiqlaydi; tasdiqlanmaguncha grant puli sarflanmaydi va mashg'ulot boshlanmaydi; ochiqlik sahifasini ariza beruvchi hammadan oldin o'zi ochadi |». Tasdiqlangach, 101-qatorning boshi: «Ariza beruvchida ichki tartib bo'yicha to'qqizta siyosat yozilgan, shu loyihaga asos bo'ladigan to'rttasini boshqaruv organi tasdiqlagan: korrupsiyaga qarshi, manfaatlar to'qnashuvi, xarid, murojaatlar» (bayonnoma sanasi va raqami faqat 09 da). Yangi ikki qatordan keyin 08, 3-qator: «Eng muhim sakkiztasi 03-faylning 9-bo'limida»; 01, 55-qator: «8 ta»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "5-bo'lim, «4. Tekshiruv» (115-qator); 7-bo'lim, 3-band (148-qator). 07, 3-bo'lim (42-qator) va 06 ning 4.1-ishi ham",
+      "muammo": "Juft NNTlar bir-birini baholaydi: «sen menga, men senga» uchun qulay sharoit. Korrupsiyaga qarshi loyihada bu — manfaatlar to'qnashuvi, asosiy (1-) ko'rsatkich esa shu bahoga tayanadi. 07 da kuzatuvchi bali bilan 2 bandgacha farqqa yo'l qo'yilgan: bu kutilgan o'sishning (4 ball) yarmi.",
+      "tavsiya": "115-qator boshi: «NNTlar halqa bo'yicha tekshiradi: birinchisi ikkinchisining, ikkinchisi uchinchisining varag'ini hujjat bo'yicha to'ldiradi, hech kim o'zini baholagan tashkilotni baholamaydi. Tartib qur'a bilan belgilanadi, oltitasini mustaqil kuzatuvchi qayta tekshiradi.» 148-qator: «3. **Halqa bo'yicha tekshiruv.** NNT boshqa tashkilot hujjatini ko'rib, uning xatosidan o'rganadi; o'zaro kelishib ball qo'yish qiyinlashadi.» 07, 42-qator: «2 banddan ko'p» o'rniga «1 banddan ko'p». «Juft» so'zi 02, 03, 06 va 07 da «boshqa NNT» yoki «halqa bo'yicha» bo'ladi."
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "2-bo'lim, A5 (33-qator); 3-bo'lim, ishlar jadvali (69, 71, 72-qatorlar); 05-byudjet.csv, A5",
+      "muammo": "Mustaqil tekshiruvga vaqt yetmaydi. Kuzatuvchi 2 kunda turli tumanlardagi 6 ta NNTga borishi, yana kamida 4 tasining hujjat suratini ko'rishi (6-ko'rsatkich), to'lovlar ro'yxatini tekshirishi va xulosa yozishi kerak. 5 ta boshlang'ich varaq va 12 ta sinov savoliga esa 2 kun berilgan. Loyihaning bosh isboti aynan shu tekshiruv.",
+      "tavsiya": "Pul o'zgarmaydi, kunlar qayta bo'linadi. A5 asosi (md va csv): «boshlang'ich varaqlar 0,5 (5 tasi, surat bo'yicha), sinov savollari 0,5, joyida tekshiruv 2 (kuniga qo'shni tumanlardagi 3 ta NNT), qolgan hujjatlar, to'lovlar ro'yxati va xulosa 1; N04». Ishlar jadvali: 1-ish 3 950 000 (5,6 foiz), 3-ish 12 870 000 (18,3 foiz), 4-ish 16 210 000 (23,1 foiz). Jami 70 180 000 o'zgarmaydi."
+    },
+    {
+      "fayl": "06-ish-rejasi.md",
+      "joy": "2.3-, 3.3-, 3.4-, 4.3-ishlar (16, 21, 22, 25-qatorlar); 03, 107-qator; 05, D2 (46-qator, csv ham)",
+      "muammo": "15 ta NNT va 240 aholi shu pulga sig'adi, lekin uch joyda vaqt yetmaydi. (a) Ekspertning yakka yordamga ajratilgan 6 kunidan (48 soat) 45 soati maslahatga ketadi: D2 dagi 15 ta safarga vaqt yo'q. (b) Koordinator yarim stavkada (oyiga 80 soatcha) oktabrda 12 ta uchrashuv, 12 ta sahifa va to'rtta videoni birga yuritadi. (c) Uchrashuv va sinov savollari 11-oktabrda boshlanadi, sahifa, taxta va quti esa 20-oktabrgacha ochiladi: aholidan «pul sarfini qayerdan ko'rasiz?» deb so'ralganda, ko'radigan joy hali bo'lmasligi mumkin.",
+      "tavsiya": "03, 107-qator: «*Orada:* har NNTga ekspert 3 soat, yurist 2 soat yordam beradi, asosan onlayn. Joyiga bir marta koordinator boradi: hujjatlarni, taxta va quti o'rnini ko'radi.» 05, D2: satr nomi «Koordinator va kuzatuvchi safarlari», asosi «NNTlarga 15 va uchrashuvlarga 12 (koordinator), tekshiruvga 6 (kuzatuvchi); N38». 06 jadvali ostiga: «Koordinatorning 400 soati oylarga teng bo'linmaydi: iyul 60, avgust 70, sentabr 70, oktabr 110, noyabr 90.» 3.3: «12 ta mahalla uchrashuvi: 11-oktabr – 5-noyabr, haftada 3 ta, har biri shu NNTning sahifasi va taxtasi ochilgandan keyin». 3.4: «Sinov savollari: kanal ochilgach, 26-oktabrgacha; javob 29-oktabrgacha kutiladi»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "2.1-band, ikkinchi va uchinchi xatboshi (25, 27-qatorlar)",
+      "muammo": "Dalillar korrupsiya xavfini emas, hisobot talabini ko'rsatadi. 360 va 32 — tanlovdagi raqobat haqidagi son; manbada arizalar sanalgan, «328 tashkilot» emas. «Hujjatsiz xarajat qaytariladi» gapini «xarajat qoplab beriladi» deb ham o'qish mumkin. So'rov joyida NNTlar qatnashishga tayyormi, so'ralmagan, holbuki 07 dagi 5-savol shu haqda: talab borligining yagona isboti tushib qolgan.",
+      "tavsiya": "Ikki xatboshi o'rniga: «Talab esa oshyapti. 2026-yildan NNT xorijiy mablag' sarfini har chorakda e'lon qilishi shart ([527-son nizom][n527]). Davlat grantida hujjati yo'q xarajat puli qaytarib olinadi ([grant nizomi][dg]). Davlat ham, donor ham yozma iz so'raydi, kichik NNTda esa uni yuritadigan alohida odam bo'lmasligi mumkin. Viloyatda ro'yxatdan o'tgan NNTlar soni: [EGASI TO'LDIRADI: soni va sanasi, viloyat adliya boshqarmasidan]. Ariza oldidan 10 tasidan so'raldi (tanlangan guruh, butun viloyat emas): [EGASI TO'LDIRADI: … tasida tasdiqlangan xarid qoidasi, … tasida yozma murojaat tartibi bor, … tasi mashg'ulotga ikki kishi yuborishga tayyor].» 360 va 32 kerak bo'lsa, 2.3-bandning «Nega hozir» qismiga «arizalar» deb ko'chiriladi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "3-bo'lim, «Maqsad» (55-qator); 5-bo'lim jadvali, 4-tadbir (97-qator); 9-bo'lim, adliya qatori (175)",
+      "muammo": "Son va sanalar bir-biriga to'liq mos emas. Maqsadda 12 ta NNT qarorni yozma qoida bilan qabul qiladi deyilgan, 6-ko'rsatkich esa 10 tasini va'da qiladi. «Noyabrigacha» — vazifalardagi 15- va 30-noyabrga zid. Pul 31-avgustgacha kechiksa, maqsad 10 ta NNTga tushishi 06 da bor, 03 da aytilmagan; «bir haftaga qo'yiladi» esa ikki xil o'qiladi. Video va sahifalash 06 da oktabrda, 03 da noyabrda boshlanadi.",
+      "tavsiya": "55-qator: «**Maqsad.** 2027-yil 30-noyabrgacha Toshkent viloyatidagi kamida 12 ta kichik NNT xarid, yordam taqsimoti va shikoyat bo'yicha yozma qoida qabul qiladi va hisobini aholiga ochadi, kamida 10 tasi shu qoida bilan ishlayotganini hujjat bilan ko'rsatadi.» 175-qator oxiri: «…undan ko'p kechiksa, ikki mashg'ulot ketma-ket ikki kunda o'tadi, maqsad 12 emas, 10 ta NNT bo'ladi: bu tanlov tashkilotchisi bilan yozma kelishiladi». 97-qatordagi davr: «1-oktabr – 30-noyabr»."
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "2-bo'lim, B1, B3, C1–C3 (35, 37, 39–41-qatorlar); 4-bo'lim, «Zal» (84-qator); 05-byudjet.csv",
+      "muammo": "B1 da 35–40 o'rinli zal kuniga 600 000 so'm, narxlar jadvalida esa bu — 15–20 kishilik zal narxi (N44). Satr past chiqqan bo'lishi mumkin, bu aytilmagan. B3, C1, C2 va C3 narxi jadvalda bor (N48, N45, N46, N47), 05 da «taxmin» deb turibdi: 3-qatordagi izohga zid.",
+      "tavsiya": "B1 asosi: «ikki mashg'ulot va yakuniy uchrashuv; N44 (u 15–20 kishilik zal narxi, kattasi qimmatroq bo'lishi mumkin)». B3, C1, C2, C3 da «taxmin» o'rniga N48, N45, N46, N47 (md va csv). «Zal» bandi oxiriga: «Zal ikki baravar qimmat chiqsa ham (yana 1 800 000 so'm), jami 71 980 000 so'm ≈ 5 963 dollar bo'ladi va 6 000 dan oshmaydi, lekin kurs zaxirasi 0,6 foizga tushadi.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "8-bo'lim, jadvaldan keyingi xatboshi (167-qator)",
+      "muammo": "Bo'sh joy adliya boshqarmasiga murojaat sanasini so'raydi. Xat sanasi, raqami yoki imzolagan odam nomsiz faylga tushsa, ariza beruvchini topish osonlashadi. «Hali so'ralmagan» deb qoldirish esa barqarorlik va institutsional ta'sir mezonida (10 ball) ariza foydasiga ishlamaydi.",
+      "tavsiya": "«Hozircha birorta idora bilan kelishuv yo'q. Viloyat adliya boshqarmasi to'rt shakl bo'yicha fikr bildirgan: [EGASI TO'LDIRADI: mazmuni bir gapda; xat sanasi, raqami va imzolagan odam faqat 09 da].» Javob olinmagan bo'lsa, ikkinchi gap butunlay o'chiriladi. Xatboshining qolgan qismi o'zgarmaydi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "87-, 115-, 140-, 144-, 163-qatorlar (til)",
+      "muammo": "Matn ravon va sodda, gaplar qisqa. Besh joyda so'zma-so'z tarjima yoki g'alizlik sezilib turadi.",
+      "tavsiya": "87: «zinasiz kiriladigan zal tanlanadi». 115: «nima foyda bergani va nima bermaganini ko'rib chiqadi». 140: «Kichik NNTda tanish-bilishchilik va hisobsiz sarfga yo'l torayadi». 144: «Seminarning o'zi bilan qoida ishlab ketmaydi». 163: «NNTlar eng ko'p xato qiladigan 10 ta masala bo'yicha javoblar»."
+    }
+  ],
+  "egasidan_kerak": [
+    "09, B3 «Asosiy faoliyat»: ustavdagi mos maqsad bandi, raqami va matni — +2 (salohiyat). Birinchi shart: mos band bo'lmasa, ariza o'tmasligi mumkin, qolgan ball ahamiyatsiz.",
+    "09, B3 «Shu loyihaning natijasi»: «Hamkorlik maydoni» tugagan sana, yakuniy hisobot qabul qilingani, foydalangan NNT va odamlar, seminarlar soni — +2 (salohiyat).",
+    "09, B2 va B4: koordinator va buxgalter tajribasi, xodimlar soni, boshqaruv organida raisga bog'liq bo'lmagan a'zolar soni, boshqa grantlar va oxirgi ikki yil byudjeti — +2 (salohiyat). Bog'liq bo'lmagan a'zo bo'lmasa, uch kishilik hay'at (03, 4-bo'lim) va «rahbarsiz qaror» (08) ishlamaydi.",
+    "09, B3: to'rt siyosatni tasdiqlagan bayonnoma sanasi — +1 (salohiyat). Shartnomadan emas, arizadan oldin tasdiqlang: NNTlarga o'rgatiladigan qoida avval o'zingizda ishlashi kerak.",
+    "09, B2: ekspert va yurist nomzodlari, korrupsiyaga qarshi yoki ichki nazorat tajribasi, roziligi — +1 (yondashuv). Shu mavzudagi o'z tajribangiz ko'rsatilmagan, shuning uchun komissiya shu ikki odamga qaraydi.",
+    "03, 2.1-band va 07, 5-bo'lim: 10 ta NNT bilan so'rov natijasi, qatnashishga tayyorlar soni bilan — +1 (muammo).",
+    "03, 2.1-band: viloyatda ro'yxatdan o'tgan NNTlar soni va sanasi — +1 (muammo). 20 ta munosib ariza (15 va 5 zaxira) kelishi realmi, shu son ko'rsatadi.",
+    "03, 8-bo'lim va 09, 8-ilova: adliya boshqarmasining to'rt shakl bo'yicha fikri — +1 (moslik: institutsional ta'sir).",
+    "05 va 09, 12-ilova: narx takliflari (ekspert, yurist, 35–40 o'rinli zal, sahifa, video, taxta) — +1 (byudjet).",
+    "09, B3 «Korrupsiyaga qarshi tajriba»: shu mavzudagi loyiha nomi va yili. Bo'lmasa, «bu — birinchi loyihamiz» deb ochiq yoziladi. Hisobga qo'shilmadi: bo'lsa, yana +1.",
+    "09, B4 «Pul nazorati»: to'lov hozir ham shunday uch kishidan o'tadimi? Yo'q bo'lsa, «loyihada shunday bo'ladi» deb yozing — ball qo'shmaydi.",
+    "09, B5: raisga va yaqin qarindoshiga bog'liq hamma tashkilotlar ro'yxati, raisning ulardagi vazifasi — ball qo'shmaydi, lekin halollik haqidagi loyihada bu joy bo'sh qolsa, ishonch yo'qoladi.",
+    "09, B1 va B6: hudud va manzil, tugatilmayotgani va sudda emasligi; 10: tanlovning 2027-yilgi nomi — ball qo'shmaydi, topshirish uchun shart.",
+    "Repo ochiq, matn nomingiz bilan turibdi: e'londan oldin yopiq qiling, aks holda nomsizlik talabi (nizom, 3.4-band) buzilishi mumkin — ball qo'shmaydi, shart.",
+    "UMUMIY HISOB: hozir 66 → faqat matn tuzatilsa 71 → faqat egasi ma'lumoti to'ldirilsa 78 → ikkalasi 83. Matn: yondashuv +2, ta'sir +1, byudjet +1, monitoring +1. Egasi: salohiyat +7, muammo +2, moslik +1, yondashuv +1, byudjet +1. Tanlovning o'z mezonlari bo'yicha hozir: texnik ko'rik 30 dan 16 (moslik va to'liqlik 6, tashkiliy salohiyat 3, byudjet va muddat 7), komissiya bahosi 70 dan 50 (muammo 10, innovatsiya 12, sifat 11, ta'sir 10, barqarorlik 7). Matn tuzatilsa 17 + 54, egasi ma'lumoti bilan 24 + 54, ikkalasi bilan 25 + 58. Faqat matn bilan 75 ga yetmaydi."
+  ],
+  "tekshirilgan": "2026-12-22",
+  "urinish": 1
+}

@@ -4,8 +4,8 @@
 
 | Level | Description | Indicator | Baseline, 22 December 2026 | Target (TAXMINIY); only R7 decides whether we submit | Means of verification | Assumptions |
 |---|---|---|---|---|---|---|
-| Goal | Graduates of free vocational courses in Tashkent find work sooner and keep it | R8: of those in R7, still in the job in late May 2027 | nobody asked yet | none, first measurement | second call, 24–28 May | graduates agree to a second call |
-| Outcome | Graduates start jobs found on the portal | R7: started a job, by sex, age and disability | not measured | **5, needed to submit** | call sheet; five people called again | people remember where they found the job |
+| Goal | Graduates of free vocational courses in Tashkent find work sooner and keep it | R8: of those in R7, still in the job in late May 2027 | nobody asked yet | none, first measurement | follow-up call, 24–28 May | graduates agree to be called again |
+| Outcome | Graduates start jobs found on the portal | R7: started a job, confirmed in a second call; by sex, age and disability | not measured | **5, needed to submit** | call sheet; UZTIRA's second call to everyone who reported a job | people remember where they found the job |
 | | | R6: went to an interview | not measured | none, reported as counted | call sheet | |
 | Output 1 | The portal is used | R3: users in six weeks | not measured | 500 | site counter | the counter works without a break |
 | | | R4: times an employer's contacts were opened | not measured | none, reported as counted | event in the counter | |

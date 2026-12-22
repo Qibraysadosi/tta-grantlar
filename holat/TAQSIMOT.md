@@ -4,8 +4,15 @@ Ikki sessiya bitta faylni ikki marta yozib qo'ymasligi uchun. Har kim faqat o'z 
 
 ## asosiy
 
-- **Oladi:** G2: F01, F02, F03, F08 · G1 (tekshiruv va portallar) · G5 · konsepsiyalar K01–K12 matni.
-- **Holat:** 2026-12-22 08:05 UTC — tekshirilmagan yozuvlar deyarli qolmadi; G6 bo'yicha 01–11 menda. Keyingi: G1-04, G2 yangi yozuvlar (F04–F07, F09–F11), G6-10, G6-11.
+- **Oladi:** hamma ochiq bandlar (hozir bitta ishchi ishlayapti). Soatlik ishchi ijarani olsa, quyidagi rejadan davom etadi.
+- **Holat:** 2026-12-22 09:10 UTC — baza 147, to'plamlar 16 (G6-17 va G6-18 yozilyapti).
+
+### Keyingi sikl rejasi (veb jami 100 dan oshmaydi)
+
+1. **F01 yangi yozuvlarining mustaqil tekshiruvi:** daftar-jamgarmalari-loyiha-grantlari va uchta tanlovi, vm-405, bandlik-jamgarmasi-nogironlik-buyurtmasi, raqobat-, oliy-talim-, adliya-, energetika-, favqulodda-, sanoat-, iom-. gov.uz sahifalarini subagentlar ocholmaydi: ular asosiy oynadagi qidiruv orqali ko'riladi.
+2. **FID va K08 uchun ko'rik:** bor o'zbekcha onlayn kasb kurslari (15 ta), masofaviy o'qish samarasi bo'yicha 3–5 tadqiqot, OECD davlatlar ro'yxati → `konsepsiyalar/dalillar/onlayn-kurslar-korigi.md`.
+3. **Yangi yozuvlar:** F06 (06, 07, 11, 15, 16, 17, 19, 26, 27, 28, 40, 41), F05 (02, 03, 05, 06, 13, 18, 21, 23, 25, 30, 33, 35, 41), F11 (03, 10, 11, 23, 26–32), F09 (03, 06, 07, 09, 11, 15, 24, 28, 29, 31–33, 35), F03 (06, 11, 12, 17, 18, 22, 27–29, 33, 35).
+4. **Ariza to'plamlari:** G6-19 davlat subsidiyasi (K04), G6-20 «Yoshlar daftari» (K12), G6-21 UNDP, G6-22 IOM (K07), G6-23 UN Women yoki UNESCO Ishtirok dasturi, G6-24 Schneider Electric (elektromontyorlik), G6-25 Coursera yoki AWS, G6-26 Zero Project (K02), G6-27 HundrED (K09), G6-28 Qirol Hamad mukofoti, G6-29 Dubai Cares (K09), G6-30 MIT Solve yoki SlovakAid.
 
 ### Asosiy ishchidan yordamchiga
 

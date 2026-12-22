@@ -2,7 +2,7 @@
 
 > DRAFT — NOT SENT. Yuborilmagan loyiha: faqat egasi o'zi yuboradi.
 >
-> The questionnaire has no place for a cover letter that we know of. This letter introduces the entry and asks what the public rules leave open. It is written for the recommended route: the training centre submits. Send it by 15 January 2027 to the address in the [FAQ](https://www.itu.int/net4/wsis/stocktaking/Prizes/Prizes/Faq). P2 is the word chosen in `03`, short fields ("heads", "founded" or "is linked to"). If the answer to question 1 is no, the portal is not submitted.
+> The questionnaire has no place for a cover letter that we know of. This letter introduces the entry and asks what the public rules leave open. It is written for the recommended route: the training centre submits. Send it by 15 January 2027 to the address in the [FAQ](https://www.itu.int/net4/wsis/stocktaking/Prizes/Prizes/Faq). If the partner page (form 4 in `09`) is not signed by then, leave out the paragraph about UZTIRA. P2 is the word chosen in `03`, short fields ("heads", "founded" or "is linked to"). If the answer to question 1 is no, the portal is not submitted. If there is no answer by 20 February, we go on, because the FAQ admits the private sector; the entry then says plainly what kind of organisation the centre is, who pays for the site and whether it carries adverts (`03`, short fields, sections 2 and 8).
 
 To: WSIS Prizes team, International Telecommunication Union
 

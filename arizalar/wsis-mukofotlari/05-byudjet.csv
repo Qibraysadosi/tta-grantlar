@@ -1,5 +1,5 @@
 code,group,line,unit,qty,unit_cost,total,currency,basis,mark
-A1,A,"Coordinator: compares the figures with the sheets and the counter, phones ten employers, calls five graduates again",day,1,320000,320000,UZS,"N02 ÷ 22 working days, rounded",TAXMINIY
+A1,A,"Coordinator: compares the figures with the sheets and the counter, phones ten employers, calls everyone who reported a job",day,1,320000,320000,UZS,"N02 ÷ 22 working days, rounded",TAXMINIY
 B1,B,Site administrator: visitor counter and contact-click event,day,1,500000,500000,UZS,"estimate, same day rate as B2",TAXMINIY
 B2,B,"Manager: account on the platform, copy of the form's questions, letter to the organisers, decision of 26 February",day,1,500000,500000,UZS,N01 ÷ 22 working days,TAXMINIY
 B3,B,Coordinator: terms for reusing the ministry's data,day,1,320000,320000,UZS,"N02 ÷ 22 working days, rounded",TAXMINIY
@@ -11,4 +11,4 @@ B8,B,"Coordinator: calls up to 100 graduates, 10 minutes each, plus repeat calls
 B9,B,Sign-language interpreter for deaf graduates,hour,2,150000,300000,UZS,N08,TAXMINIY
 B10,B,"Coordinator: completes the answers, screenshots, form, last correction",day,3,320000,960000,UZS,"N02 ÷ 22 working days, rounded",TAXMINIY
 B11,B,"Coordinator: voting stage, only if nominated",day,2,320000,640000,UZS,"N02 ÷ 22 working days, rounded",TAXMINIY
-B12,B,Coordinator: second call in late May,day,1,320000,320000,UZS,"N02 ÷ 22 working days, rounded",TAXMINIY
+B12,B,Coordinator: follow-up call in late May,day,1,320000,320000,UZS,"N02 ÷ 22 working days, rounded",TAXMINIY
