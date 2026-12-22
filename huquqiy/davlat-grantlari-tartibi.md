@@ -2,7 +2,7 @@
 
 **Bu — rasmiy matnlarning qisqacha bayoni, huquqiy maslahat emas; qaror qabul qilishdan oldin yurist bilan tekshiring.**
 
-Tekshirilgan sana: 2026-12-22. Jamoat fondining ijtimoiy buyurtma nizomi faqat qidiruvda ko'ringan parchalari bo'yicha, subsidiya nizomi esa umuman o'qilmagan: ularga oid qolgan joylar [TEKSHIRILSIN] bilan belgilangan. Davlat granti nizomi bir marta o'qilgan, ikkinchi tekshiruvda ochilmadi: undagi band va raqamlarni arizadan oldin asl matn bilan solishtiring.
+Tekshirilgan sana: 2026-12-22. Jamoat fondining ijtimoiy buyurtma nizomi faqat qidiruvda ko'ringan parchalari bo'yicha, subsidiya nizomi ham shunday o'qilgan: ularga oid qolgan joylar [TEKSHIRILSIN] bilan belgilangan. Davlat granti nizomi bir marta o'qilgan, ikkinchi tekshiruvda ochilmadi: undagi band va raqamlarni arizadan oldin asl matn bilan solishtiring.
 
 ## Bir qarashda
 
@@ -22,14 +22,16 @@ Tekshirilgan sana: 2026-12-22. Jamoat fondining ijtimoiy buyurtma nizomi faqat q
 | Kim e'lon qiladi | Fond va bo'linmalari | Fond | E'lon yo'q, NNT o'zi so'raydi |
 | Mavzu kimdan | Parlament komissiyasi | Davlat organi | — |
 | Summa, 2026-yil | loyihaga 200 mln so'mgacha | butun buyurtma 340 mln – 2 mlrd so'm | [TEKSHIRILSIN] |
-| O'z hissa | 5, 10 yoki 20 foiz | [TEKSHIRILSIN] | [TEKSHIRILSIN] |
-| Kim to'siladi | faol loyihasi, soliq qarzi yoki fonddan qarzi borlar | [TEKSHIRILSIN] | [TEKSHIRILSIN] |
-| Qabul muddati | kamida 30 kun | 2026-yilda 30 kun bo'lgan | [TEKSHIRILSIN] |
+| O'z hissa | 5, 10 yoki 20 foiz | baholashda 20 foizdan kam bo'lmagan ulushga qaraladi | [TEKSHIRILSIN] |
+| Kim to'siladi | faol loyihasi, soliq qarzi yoki fonddan qarzi borlar | soliq qarzi yoki fonddan qarzi borlar, shu ishni boshqa manba puliga qilayotganlar | hujjati chala yoki kech; oldingi majburiyatni bajarmagan va fonddan qarzi borlar |
+| Qabul muddati | kamida 30 kun | 2026-yilda 30 kun bo'lgan | har yili 15-maygacha, keyingi yil uchun |
 | Shartnoma | fond va NNT | organ, NNT va fond | [TEKSHIRILSIN] |
 
-Manba: [nizom][nizom], [grantlar][grantlar], [buyurtmalar][buyurtmalar], [subsidiya][subsidiya].
+Manba: [grant nizomi][nizom], [buyurtma nizomi][buyurtma-nizomi], [subsidiya nizomi][subsidiya-nizomi], [grantlar][grantlar], [buyurtmalar][buyurtmalar], [subsidiya][subsidiya].
 
-Subsidiya hajmini komissiya Davlat byudjeti tasdiqlangandan keyin belgilaydi. Platformada hozirgacha birorta subsidiya tanlovi ko'rinmaydi ([subsidiya][subsidiya]).
+**15-may — uchala yo'l uchun ham muhim kun:** NNT subsidiyaga buyurtma beradi, davlat organi ijtimoiy buyurtmasini yuboradi, grant mavzusiga taklif yig'iladi. Mavzuni hokimlik yoki vazirlikka aprelgacha aytish kerak (taklif).
+
+Subsidiya hajmini komissiya Davlat byudjeti tasdiqlangandan keyin belgilaydi. Tanlov e'lon qilinmaydi: NNT buyurtmasini har yili **15-maygacha** platforma orqali beradi, pul keyingi yilga ajratiladi ([subsidiya nizomi][subsidiya-nizomi]; [batafsil](../fondlar/jamoat-fondi-subsidiya.md)).
 
 ## Yillik taqvim
 
@@ -47,7 +49,7 @@ Hududiy bo'linmalar o'z tanlovini o'tkazadi va o'sha ro'yxatda e'lon qiladi: 202
 ## O'z mavzuingizni ilgari surish: uch yo'l
 
 1. **Grant yo'nalishi.** Fond keyingi yil uchun takliflarni 15-maygacha yig'adi, 15-iyungacha platformada muhokamaga qo'yadi, komissiya 1-iyulgacha ko'rib chiqadi ([nizom, 2.2–2.5-bandlar][nizom]).
-2. **Buyurtma orqali.** Davlat organi kelgusi moliya yili uchun buyurtmani fondga yuboradi: maqsad, shart, summa va o'z ulushi bilan. Organning byudjetdan tashqari qo'shimchasi umumiy summaning 20 foizidan oshmaydi ([qonun, 21-modda][qonun]). Demak, mavzu avval hokimlik yoki vazirlik rejasiga kirishi kerak. Yuborishning oxirgi sanasi: [TEKSHIRILSIN].
+2. **Buyurtma orqali.** Davlat organi kelgusi moliya yili uchun buyurtmani fondga yuboradi: maqsad, shart, summa va o'z ulushi bilan. Organning byudjetdan tashqari qo'shimchasi umumiy summaning 20 foizidan oshmaydi ([qonun, 21-modda][qonun]). Demak, mavzu avval hokimlik yoki vazirlik rejasiga kirishi kerak. Davlat organi buyurtmani har yili **15-maygacha** platforma orqali yuboradi, fond 15-iyungacha umumlashtiradi ([buyurtma nizomi, 2.2-band][buyurtma-nizomi]).
 3. **Tashabbusli loyiha.** NNT loyihani organning o'ziga beradi. Organ huzuridagi jamoatchilik kengashi 10 ish kunida baholaydi; ball 81 foizdan oshsa (25 balldan 20,25 dan yuqori, butun sonda 21) va har bir mezon bo'yicha baho ijobiy bo'lsa, tanlovsiz shartnoma tuzilishi mumkin. Pul organning byudjetdan tashqari mablag'idan, boshqa manba matnda aytilmagan: organda bunday mablag' borligini avval biling. Chegara — 1 000 bazaviy hisoblash miqdori (BHM), hozir 440 mln so'm ([hisob](xorijiy-mablag-tartibi.md)). Taklif nizomning 2²-ilovasidagi shaklda beriladi; ilova: ehtiyoj tavsifi, guvohnoma, ustav, soliq qarzi yo'qligi haqida ma'lumotnoma, kerak bo'lsa — litsenziya yoki ruxsatnoma. Siyosiy partiya, kasaba uyushmasi va diniy tashkilot bu yo'ldan foydalana olmaydi ([135-son nizom, 30²–30⁵-bandlar][vm135]).
 
 Vazirlik va idoralar har yili o'z tanlovini ham o'tkazadi ([PF-124, 7-band][pf124]). U davlat xaridlari portalida muddat tugashidan 12–30 ish kuni oldin e'lon qilinadi (20-band), bitta buyurtma 6 000 BHMdan (hozir 2,64 mlrd so'm) oshmaydi ([135-son nizom, 41-band][vm135]). Muddati o'tgan soliq qarzi bor, bankrotlikka tushgan yoki insofsiz ijrochilar reyestridagi tashkilot bu tanlovga qo'yilmaydi (21-band).
@@ -146,6 +148,7 @@ Yuristga savollar:
 [qaror]: https://lex.uz/uz/docs/-7206298
 [nizom]: https://ngo.gov.uz/assets/contest_files/bcb56cd9-925f-96eb-7409-c746e18579c4_data_lang_.pdf
 [vm135]: https://lex.uz/uz/docs/-3568990
+[subsidiya-nizomi]: https://api-ngo.gov.uz/uploads/262778a8-5316-c87c-bf87-f82b65e0dc81_pages_lang_42.pdf
 [platforma]: https://api-ngo.gov.uz/uploads/0fc5b222-d465-6387-1f40-bfae60f4774b_data_lang_.pdf
 [buyurtma-nizomi]: https://ngo.gov.uz/media/legacy?path=9f1be1c6-c014-3e61-1711-56da572baa19_data_lang_.pdf
 [grantlar]: https://ngo.gov.uz/contests/grant

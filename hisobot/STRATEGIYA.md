@@ -29,6 +29,7 @@ Maqsad: birinchi xorijiy grant yoki birinchi davlat granti.
 |---|---|---|---|
 | [Kanada jamg'armasi](../arizalar/kanada-cfli/00-xulosa-uz.md) | 42 761 Kanada dollari | aprel (taxmin) | matn tayyorlanyapti |
 | [Yevropa Ittifoqi va UNDP: korrupsiyaga qarshi](../fondlar/yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar.md) | 6 000 dollargacha | aprel–may (taxmin) | g'oya kerak |
+| [Davlat subsidiyasi](../fondlar/jamoat-fondi-subsidiya.md) | hajmi e'lon qilinmagan | 15-maygacha, har yili (nizom) | markazni ushlab turish uchun; yillik dastur kerak |
 | [Davlat granti](../arizalar/jamoat-fondi-davlat-granti/00-xulosa-uz.md) | 167 mln so'm | may–iyun, avgust–sentabr, oktabr–noyabr (taxmin) | matn tayyor |
 | [GEF ekologik grantlari](../arizalar/gef-kichik-grantlar-dasturi/00-xulosa-uz.md) | 29 525 dollar | may–iyun (taxmin), atigi 16 kun | matn tayyor, texnik hamkor kerak |
 | [Fransiya jamg'armasi (FID)](../arizalar/fransiya-fid-tayyorlov-granti/00-xulosa-uz.md) | 30 800 yevro | 2027-yilda qayta ochiladi, oyi noma'lum | matn tekshirilyapti |
@@ -68,8 +69,8 @@ Maqsad: tajribali tashkilotga sherik bo'lish. Yetakchi bo'lish hali erta: ma'lum
 | Yanvar | buyurtmaning chorak va yil hisoboti (5-yanvargacha); 341-son qabul (10-yanvardan); Yevropa Ittifoqi, yetakchi topilsa (29-yanvar) | sakkizta javob, yurist uchrashuvi; Kanada sahifasini har hafta ko'rish |
 | Fevral | adliyaga yillik hisobot ([1-fevralgacha](../huquqiy/soliq-va-hisobot.md)); DataCamp; hokimlikka tashabbusli loyiha | boshqaruv organi yig'ilishi |
 | Mart | WSIS (12-martgacha); Microsoft va Goodstack | foyda solig'i hisoboti (1-martgacha), tarjimalar, SAM.gov |
-| Aprel | Kanada (taxmin) | [HundrED](../imkoniyatlar/2027-05-01-hundred-global-collection-2028.md) sharti bajarilsa, 1-maygacha |
-| May | davlat granti, 1-tur (taxmin); GEF (taxmin) | Jamoat fondiga keyingi yil mavzusi bo'yicha [taklif](../huquqiy/davlat-grantlari-tartibi.md): 15-maygacha |
+| Aprel | Kanada (taxmin) | hokimlik va vazirlikka 2028-yil buyurtmasi uchun mavzu taklifi; [HundrED](../imkoniyatlar/2027-05-01-hundred-global-collection-2028.md) sharti bajarilsa, 1-maygacha |
+| May | **[davlat subsidiyasi](../imkoniyatlar/2027-05-15-jamoat-fondi-subsidiyasi.md) — 15-maygacha**; davlat granti, 1-tur (taxmin); GEF (taxmin) | shu kungacha hokimlik yoki vazirlik keyingi yil [buyurtmasini](../huquqiy/davlat-grantlari-tartibi.md) fondga yuboradi: mavzumizni aprelda taklif qilamiz |
 | Iyun | — | yarim yillik natija raqamlari; arizalar bahosini qayta ko'rish |
 | Iyul | ijtimoiy buyurtma chiqsa (2026-yilda 22-iyun – 22-iyul) | UN Women va UNDP e'lonlarini kuzatish |
 | Avgust | UNDP yoki AQSh elchixonasi, shart mos bo'lsa (taxmin) | davlat granti, 2-tur |
