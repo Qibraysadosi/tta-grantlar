@@ -14,7 +14,21 @@ Month 1 = first month after the grant contract is signed. All purchases and work
 | 2.2 | Open practice; a first course group if places are granted in time | | | | | | | | | | ■ | ■ | ■ | host of the room, training provider |
 | 2.3 | Management, quarterly information, reports | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | project manager, accountant |
 
-These steps come **before** the application and are therefore not in the table: consultation with the Embassy, letter from the partner organisation, measurements added to the checklist by the engineer, accessibility check of the rooms used now, open call for the place, two price quotes for every budget line.
+## Before the application
+
+About 14 weeks (ESTIMATE, TAXMINIY; to be confirmed by the applicant). If the Embassy asks for an audit, one to three months more.
+
+| Weeks | Step |
+|---|---|
+| 1–2 | consultation with the Embassy |
+| 2–5 | letter from the partner organisation; talks with at least ten young people with disabilities; number of registered people in the district |
+| 3–5 | measurements added to the checklist by the engineer; check of the rooms used for courses now |
+| 6–9 | open call for the place (at least 14 days); decision without the chair; letters from the host and the building owner |
+| 6–13 | conflict-of-interest, procurement, safeguarding and inclusion policies approved by the governing body |
+| 8–13 | two price quotes for every budget line, the alarm (D4) first |
+| 14 | application signed |
+
+How long the Embassy needs to decide is not known. Contracts have been signed between October and March (see "Season"), so a slow start could cost a year.
 
 ## Milestones
 

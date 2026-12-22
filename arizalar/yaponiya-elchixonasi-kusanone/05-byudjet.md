@@ -91,7 +91,7 @@ The room cannot be opened or kept running without these. They are **not** part o
 | Lawyer: use agreement, justice authority | day | 2 | 900,000 | 1,800,000 | 149 | N25 | UZTIRA |
 | **Total, TAXMINIY** | | | | **57,600,000** | **4,772** | | |
 
-**Courses.** One group will need about 120 academic hours, or UZS 12 million at the trainer's rate in N06. The training provider is expected to pay this from state payments under [Resolution No. 341][R341] or from its own money. A sign-language interpreter for the same hours would cost up to UZS 18 million (N08); who will pay for one is still open ([file 03](03-toliq-ariza.md), section 9).
+**Courses.** One group will need about 120 academic hours, or UZS 12 million at the trainer's rate in N06. The second adult in each course session adds about UZS 4.7 million a group (9 of 40 working hours a week for three months, at the rate in N02), so a group costs the training provider about UZS 16.7 million. It is expected to pay this from state payments under [Resolution No. 341][R341] or from its own money. A sign-language interpreter for the same hours would cost up to UZS 18 million (N08); who will pay for one is still open ([file 03](03-toliq-ariza.md), section 9).
 
 **For five years after the opening, UZS million (TAXMINIY)**
 
@@ -101,23 +101,26 @@ The room cannot be opened or kept running without these. They are **not** part o
 | Room assistant, twelve hours a week | 25.2 | 25.2 | 25.2 | 25.2 | 25.2 | 126.0 | host, from its own income |
 | Repairs and replacement | 2.0 | 4.4 | 10.9 | 10.9 | 10.9 | 39.1 | host, from its own income; the use agreement will set these sums as the minimum |
 | Insurance against fire and theft | 2.8 | 2.8 | 2.8 | 2.8 | 2.8 | 14.0 | UZTIRA, as the owner: [EGASI TO'LDIRADI: from which income] |
-| **Total** | **48.0** | **50.4** | **56.9** | **56.9** | **56.9** | **269.1** | about USD 22,293 in all |
+| Partner organisation: weekly session and yearly inspection | 7.0 | 7.0 | 7.0 | 7.0 | 7.0 | 35.0 | [EGASI TO'LDIRADI: who pays, and from which income] |
+| **Total** | **55.0** | **57.4** | **63.9** | **63.9** | **63.9** | **304.1** | about USD 25,193 in all |
 
 How these figures were reached:
 
 - electricity, internet and cleaning: half of N26, which is for 20 places, so UZS 1.5 million a month;
 - room assistant: the four weekly sessions without a trainer take 12 of 40 working hours, so 12/40 of N02, or UZS 2.1 million a month;
 - repairs (own estimate): UZS 2.0 million a year to service the ramp, toilet fittings, wiring and battery; from year 2 three new sets of keyboard, mouse and headset (UZS 2.4 million); from year 3 one new laptop a year (UZS 6.5 million);
-- insurance (own estimate): 1% a year of the movable equipment, which is worth UZS 275.6 million.
+- insurance (own estimate): 1% a year of the movable equipment, which is worth UZS 275.6 million;
+- partner organisation: one three-hour session a week, or 3 of 40 working hours at N02 (UZS 6.3 million a year), and one inspection day at the rate in N23 (UZS 0.7 million).
 
 The host's part is therefore UZS 45.2 million in year 1, 47.6 million in year 2 and 54.1 million a year from year 3. In a place with no link to the chair, the training providers will cover it in equal shares for each course group: 15.1 million in year 1 (45.2 ÷ 3), 11.9 million in year 2 (47.6 ÷ 4) and 13.5 million from year 3 (54.1 ÷ 4).
 
-**What could be left at a linked host, UZS million a year from year 2 (TAXMINIY).** State payments at the ceiling for IT courses: 32 learners × 3 months × 2.2 = 211.2. Less trainers, 4 groups × 12 = 48.0, and the room, 47.6 to 54.1. Left: 109.1 to 115.6. File 03, section 8, proposes how this money may be used.
+**What could be left at a linked host, UZS million a year from year 2 (TAXMINIY).** State payments at the ceiling for IT courses: 32 learners × 3 months × 2.2 = 211.2. Less trainers, 4 groups × 12 = 48.0; the second adult, 4 × 4.725 = 18.9; and the room, 47.6 to 54.1. Left: 90.2 to 96.7. File 03, section 8, proposes how this money may be used.
 
 ## Notes
 
 - **Not in the request:** salaries, fees, rent, internet, consumables, repairs and contingency. Group F pays suppliers for delivery and installation, not our own people.
 - **Groups D and E depend on the building,** which has not been chosen yet. After the engineer's survey these lines will be recalculated, and anything the building already has will be deleted from the budget.
+- **Alarm (D4).** The price of UZS 4.0 million was set before the lights in the corridor and toilet and the alarm's own battery were added, so it is probably too low. This line will be quoted first, and any difference will come from the camera set (A5), never from another safety item.
 - **Computers.** They are the purpose of the room; none will go to UZTIRA's office. One of the twelve laptops is a spare, so that a breakdown does not close a place.
 - **Backup power (E1).** Eleven laptops, ten monitors, the large screen and the router are estimated to need about 1 kW. A 5 kWh battery used to 80% will give about four hours, enough for one three-hour session. Laptops have their own batteries; the monitors, the caption screen, the router and the electric desks do not.
 - **Licences (B1)** will be bought without a time limit, because a yearly subscription is a running cost. If only subscriptions are on sale, the free screen reader will stay on every laptop, and we will ask the Embassy to let us move the USD 1,492 to other lines in group B.
@@ -127,7 +130,7 @@ The host's part is therefore UZS 45.2 million in year 1, 47.6 million in year 2 
 - **Purchasing.** Under our draft procurement policy, purchases above UZS 50 million go to open tender: group A (UZS 136.8 million) and group D (UZS 54.0 million). Groups B (46.1), C (44.7), E (28.0) and line F1 (10.0) need at least three written quotes.
 - **If prices rise or the dollar weakens,** we will give up, in this order, the camera set (A5, USD 497), the spare laptop (USD 538) and one licence (USD 746). Together this frees USD 1,781, or 6.7% of the request, without losing a place. The ramp, the toilet and the alarm will not be cut. If quotes are still higher, we will ask the Embassy to accept eight places instead of ten: a place with a fixed desk costs USD 1,026, so two save USD 2,052, and the whole reserve becomes USD 3,833 (14.4%). Course places would then fall from 40 to 32 a year.
 - **Audit.** If the Embassy requires an outside audit and allows the grant to pay for it, the request will rise by USD 2,071 (N20, UZS 25 million) to USD 28,658.
-- **Size of the whole project.** The request and our costs in the first 12 months come to UZS 378.7 million. With an audit, the first course and three months of running costs it would be about UZS 426.5 million. At UZS 440 million the justice authority would appoint a state body to assist ([Resolution No. 527][R527], paragraph 22) [TEKSHIRILSIN: which costs a lawyer would count].
+- **Size of the whole project.** The request and our costs in the first 12 months come to UZS 378.7 million. With an audit (25.0), the first course and its second adult (16.7), and three months of running costs (10.8) and of the partner's sessions (1.6) it would be about UZS 432.8 million. That is close to UZS 440 million, the level at which the justice authority would appoint a state body to assist ([Resolution No. 527][R527], paragraph 22) [TEKSHIRILSIN: which costs a lawyer would count].
 - **Related party.** No line will be paid to an organisation linked to the chair. What a linked host would gain from the room is set out in [file 03](03-toliq-ariza.md), section 8.
 
 [E23]: https://www.uz.emb-japan.go.jp/itpr_ru/kusanonesigning2023.html

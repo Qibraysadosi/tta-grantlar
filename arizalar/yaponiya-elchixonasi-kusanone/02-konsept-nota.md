@@ -25,7 +25,7 @@ The room will have ten learner places. In year 1 we plan 30 course places (10 ×
 
 ## 3. What we will do
 
-1. **Choose a place on the ground floor** by open call before the application, and sign a five-year agreement on free use before any works begin.
+1. **Choose a place on the ground floor with a step-free way out,** by open call before the application, and sign a five-year agreement on free use before any works begin.
 2. **Design with users** (months 1–2). Three testers with different disabilities will try the devices before anything is ordered, including a screen reader and live captions in Uzbek.
 3. **Adapt the building** (months 2–6): a ramp, a wider room door, an adapted toilet and an alarm with flashing lights.
 4. **Equip the room** (months 2–8): laptops with large monitors, five electric height-adjustable desks, screen-reader and magnifier software, a hearing system, large-key keyboards, alternative mice and about four hours of backup power.
@@ -44,9 +44,9 @@ We do not promise jobs.
 
 ## 5. Who will deliver it
 
-UZTIRA is an NGO registered in 2021 and re-registered in 2022. In August 2026 its Tashkent region branch won a state social order of UZS 340 million to set up a coworking centre in Nurafshon, the only one of eight applications supported ([official record][NGO]). That order does not show experience with people with disabilities: [EGASI TO'LDIRADI: our own experience in this field, if any]. An organisation of people with disabilities is to be our partner and to bring that experience: [EGASI TO'LDIRADI: name, years of work, letter].
+UZTIRA is an NGO registered in 2021 and re-registered in 2022. In August 2026 its Tashkent region branch won a state social order of UZS 340 million to set up a coworking centre in Nurafshon, the only one of eight applications supported ([official record][NGO]) [EGASI TO'LDIRADI: whether the branch is a separate legal entity]. That order does not show experience with people with disabilities: [EGASI TO'LDIRADI: our own experience in this field, if any]. An organisation of people with disabilities is to be our partner and to bring that experience: [EGASI TO'LDIRADI: name, years of work, letter]. Its work will be paid, but not from the grant.
 
-**Related party.** Our chair, Shohrux Yerjanov, runs or is linked to training centres that teach IT (artificial intelligence) and English to young people with disabilities under Resolution No. 341. That is their work, not UZTIRA's. One of them may offer the room. It would receive no grant money, but state payments for courses there could leave it up to about UZS 116 million a year after its costs. A rule that this goes only to the room is proposed, to be confirmed by [EGASI TO'LDIRADI: the chair and the centre, in writing]. Governing-body members with no link to the centres will choose the place, and we will ask for the Embassy's written consent. The alternative is a place with no link to the chair.
+**Related party.** Our chair, Shohrux Yerjanov, runs or is linked to training centres that teach IT (artificial intelligence) and English to young people with disabilities under Resolution No. 341. That is their work, not UZTIRA's. One of them may offer the room. It would receive no grant money, but state payments for courses there could leave it up to about UZS 97 million a year after its costs. A rule that this goes only to the room is proposed, to be confirmed by [EGASI TO'LDIRADI: the chair and the centre, in writing]. Governing-body members with no link to the centres will choose the place, and we will ask for the Embassy's written consent. The alternative is a place with no link to the chair.
 
 **Experience and audit.** The Japanese Embassy in Zimbabwe asks for more than two years of work in the field and two years of audited accounts ([guidelines, about 2021][ZIM]). We would like to ask whether this applies in Uzbekistan.
 
@@ -68,7 +68,7 @@ Salaries, teaching, rent, internet and repairs are not in the request.
 
 ## 7. After the grant
 
-For at least five years the equipment will stay on UZTIRA's balance sheet and will not be sold, pledged or used for another purpose. The host of the room will be asked to pay for electricity, internet, cleaning, an assistant and repairs from its own income (UZS 45.2 to 54.1 million a year), and UZTIRA for insurance (UZS 2.8 million a year). None of this is confirmed yet, and we will not apply without a written promise. One, two and five years after the opening we will count the users, inspect the equipment and report to the Embassy.
+For at least five years the equipment will stay on UZTIRA's balance sheet and will not be sold, pledged or used for another purpose. The host of the room will be asked to cover electricity, internet, cleaning, an assistant and repairs (UZS 45.2 to 54.1 million a year): a linked host from its own income, an independent one from what the training providers pay it for each group. UZTIRA will pay for insurance (UZS 2.8 million a year). None of this is confirmed yet, and we will not apply without a written promise. One, two and five years after the opening we will count the users, inspect the equipment and report to the Embassy.
 
 ## Sources
 

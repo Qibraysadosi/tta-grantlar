@@ -5,7 +5,7 @@
 | Level | Description | Indicator | Baseline | Target | Means of verification | Assumptions |
 |---|---|---|---|---|---|---|
 | **Goal** | Young people with disabilities in the chosen district will be able to learn digital skills in a room that they can enter, use and leave safely | users who say that they can use the room on their own or with the help they choose | 0: the room does not exist yet | at least 80% of those asked, in years 1, 2 and 5 | short yearly survey | the organisation of people with disabilities stays involved |
-| **Outcome 1** | One accessible digital learning room will be in working order | critical points met; all checklist points met | [EGASI TO'LDIRADI: result for the chosen building before the works, and for the rooms used for courses now] | 7 of 7; at least 13 of 15, by month 9 | checklist signed by three testers and the engineer | a suitable place on the ground floor is found before the application is submitted |
+| **Outcome 1** | One accessible digital learning room will be in working order | critical points met; all checklist points met | [EGASI TO'LDIRADI: result for the chosen building before the works, and for the rooms used for courses now] | 7 of 7; at least 13 of 15, by month 9 | checklist signed by three testers and the engineer | a suitable place on the ground floor, with a step-free way out, is found before the application is submitted |
 | Output 1.1 | A list of devices tried by users (also live captions in Uzbek), a survey of the building and an official approval | testers who tried the devices; survey; authority's reply | 0; none; none | 3 testers with different disabilities; 1 survey; 1 reply, by the end of month 2 | test notes, survey, portal record | suppliers lend samples |
 | Output 1.2 | An adapted entrance, room door and toilet, and an alarm that can be seen | works accepted by the engineer | 0 | 1 ramp, 1 room door, 1 toilet, 1 alarm system, by month 6 | acceptance certificate, photographs | the owner of the building has agreed in writing |
 | Output 1.3 | Equipment and backup power in place | places ready; items labelled and registered | 0; 0 | 10 learner places and 1 trainer's place; all 75 items, by month 8 | delivery notes, asset register | the grant arrives in month 2 |
@@ -25,7 +25,7 @@
 Notes
 
 - Years 1, 2 and 5 are counted from the day the room opens. By the end of the project itself (month 12) we will report that the room is open and that at least 8 people have come three times or more, for open practice or a course.
-- The seven critical points: entrance, doors, ground floor, desks and aisles, toilet, a screen reader that reads Uzbek, a tested way out with a named helper.
+- The seven critical points: entrance, doors, ground floor, desks and aisles, toilet, a screen reader that reads Uzbek, a tested step-free way out with a named helper.
 - The 75 items are the sets and pieces in budget groups A to E.
 - Every indicator that counts people is broken down by sex, age group (18–24, 25–30) and kind of support needed. Nobody will be asked for a diagnosis. If open practice is opened to older adults (proposed in file 03, section 4), users aged 31 and over will be counted on a separate line.
 - The number of people who finish a course will be recorded as the training provider's result. It is not a target of this project, and no target is set for jobs.

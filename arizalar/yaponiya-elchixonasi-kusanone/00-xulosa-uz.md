@@ -1,21 +1,21 @@
 # Yaponiya elchixonasi, «Kusanone»: egasi uchun xulosa
 
-> **Ariza qabuli e'lon qilinmagan** (2026-12-22). Birinchi qadam: elchixona bilan maslahat (o'zingiz).
+> **Ariza qabuli e'lon qilinmagan** (2026-12-22). Avval elchixona bilan maslahat (o'zingiz).
 
 | | |
 |---|---|
-| Tanlov | [Kusanone grantlari](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html) |
+| Tanlov | [Kusanone](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html) |
 | Summa | 26 587 dollar ≈ 321 mln so'm, TAXMINIY |
 | Muddat | yo'q; shartnomalar oktabr–martda imzolangan |
 | Yutish ehtimoli | past: tajriba, audit so'ralishi mumkin |
 | Tayyorlik | matn tayyor; shakl, til noma'lum |
-| Donor ko'zi bilan tekshiruv | birinchi baho: 60 ball; matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 86 ball (baholovchi hisobi) |
+| Donor ko'zi bilan tekshiruv | 60 → 68 ball (ikki mustaqil baho, chegara 75); qolgan kamchiliklar tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 84–87 (baholovchi hisobi) |
 
 ## Nega aynan shu fond
 Dastur asosan jihoz va sanitariyaga pul beradi. 2023-yilda ko'rishida nuqsoni borlar uyushmasi uskuna olgan.
 
 ## Loyiha bir xatboshida
-Nogironligi bor 18–30 yoshlilar uchun birinchi qavatda 10 o'rinli qulay raqamli xona. Reja: birinchi yili 36, keyin 52 kishi. Kurs, ish haqi, internet, ta'mir grantga kirmaydi.
+Nogironligi bor 18–30 yoshlilar uchun birinchi qavatda 10 o'rinli qulay raqamli xona. Reja: 1-yil 36, keyin 52 kishi. Kurs, ish haqi, internet, ta'mir grantga kirmaydi.
 
 ## Sizdan kerak
 1. Elchixona javoblari (01, 12 savol): +1.
@@ -34,6 +34,6 @@ Nogironligi bor 18–30 yoshlilar uchun birinchi qavatda 10 o'rinli qulay raqaml
 
 ## Zaif joylari
 - Nogironligi borlar bilan tajriba ko'rsatilmagan.
-- Xona sizga bog'liq markazda bo'lsa, unda yiliga 116 mln so'mgacha davlat puli qolishi mumkin.
-- Davlat o'rinlari yiliga 500 ta, navbat bilan; bizga 32 tasi kerak.
+- Xona sizga bog'liq markazda bo'lsa, unda yiliga 97 mln so'mgacha davlat puli qolishi mumkin.
+- Davlat o'rinlari yiliga 500 ta, bizga 32 tasi kerak.
 - Narxlarning 72 foizi o'z taxminim.

@@ -50,9 +50,9 @@ Following our consultation of [EGASI TO'LDIRADI: date], UZTIRA applies for USD 2
 
 The state in Uzbekistan pays for courses for 500 young people with disabilities a year, but, as far as we know, not for the adaptation of buildings or for the equipment of a shared room. The grant would close that gap in one place. We expect 36 people to use the room in the first year after it opens and 52 in each later year. The equipment will belong to UZTIRA for at least five years and will not be sold, pledged or used for another purpose.
 
-In August 2026 our Tashkent region branch won a state social order of UZS 340 million to set up a coworking centre in Nurafshon. We have not yet shown the same record in work with people with disabilities, so an organisation of people with disabilities will help to choose the devices and will check the room before it opens. I should also say openly that I run or am linked to training centres, and that one of them may host the room; the application explains how the decision will be taken without me.
+In August 2026 our Tashkent region branch won a state social order of UZS 340 million to set up a coworking centre in Nurafshon [EGASI TO'LDIRADI: whether the branch is a separate legal entity]. We have not yet shown the same record in work with people with disabilities, so an organisation of people with disabilities will help to choose the devices and will check the room before it opens. I should also say openly that I run or am linked to training centres, and that one of them may host the room; the application explains how the decision will be taken without me.
 
-We enclose the completed form, the budget with two price quotes for every line, the building owner's consent, the host's letter and copies of our registration documents [EGASI TO'LDIRADI: confirm that every enclosure is ready]. We would be glad to show Embassy staff the building.
+We enclose the completed form, the budget with two price quotes for every line, the building owner's consent, the letters of the host and of our partner organisation of people with disabilities, and copies of our registration documents [EGASI TO'LDIRADI: confirm that every enclosure is ready]. We would be glad to show Embassy staff the building.
 
 Yours faithfully,
 
