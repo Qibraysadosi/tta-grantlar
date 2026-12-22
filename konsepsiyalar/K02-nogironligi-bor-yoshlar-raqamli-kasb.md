@@ -38,7 +38,7 @@ Kursni davlat to'laydi deb olindi, qaror matni o'qilmagan [TEKSHIRILSIN]. Arizad
 
 1. **Qulay shakl.** Material va ish platformasini nogironligi bor sinovchilar tekshiradi, videoga taglavha va imo-ishora tarjimasi qo'shiladi.
 2. **Uydan o'qish.** Bu — tanlov, majburiyat emas: istagan odam markazga keladi.
-3. **Birinchi buyurtmagacha kuzatuv.** Portfolio (uch tayyor ish), mentor, masofaviy ish platformalari, mahalliy ish beruvchilar, ish joyini moslashtirish bo'yicha maslahat. Ish, masalan, taglavha tayyorlash, ma'lumotlarni tartiblash, mijozga yozma javob, sayt qulayligini sinash. Yo'nalishni qatnashchi tanlaydi, nogironligiga qarab «mos ish» belgilanmaydi.
+3. **Birinchi buyurtmagacha kuzatuv.** Portfolio (uch tayyor ish), mentor, masofaviy ish platformalari, mahalliy ish beruvchilar, ish joyini moslashtirish bo'yicha maslahat. Ishlar, masalan: taglavha tayyorlash, ma'lumotlarni tartiblash, mijozga yozma javob, sayt qulayligini sinash. Yo'nalishni qatnashchi tanlaydi, nogironligiga qarab «mos ish» belgilanmaydi.
 
 **«Biz haqimizda — bizsiz emas».** Hamkor tashkilot faqat oluvchi emas: u haq oladi (byudjetning 11–14 foizi) va besh kishilik Loyiha kengashini boshqaradi; kamida uch a'zoning nogironligi bor, markaz vakili kirmaydi. Kengash qabul mezonini va moslashtirish puli nimaga ketishini belgilaydi, u qulay emas degan material darsga chiqmaydi.
 
@@ -74,7 +74,7 @@ Hammasi reja, TAXMINIY. Boshlang'ich qiymat ro'yxatga olishda o'lchanadi.
 
 Ta'riflar [monitoring tartibidan](../tashkilot/siyosatlar/09-monitoring-va-baholash.md), faqat haftalik chegara 20 emas, 10 soat: kam soatli ish ham natija (donor bilan kelishiladi). Markaz yoki UZTIRA bergan buyurtma sanalmaydi. Tugatganlar grant natijasi deb yozilmaydi: kursni davlat to'laydi.
 
-**Nega shu raqamlar (taxmin).** Tugatish — 70 foiz: davolanish, qatnov, oilaviy sababga joy qoldirildi. Birinchi daromad — boshlaganlarning uchdan biri: yangi ijrochi tajribalilar bilan raqobatlashadi, kuzatuv — to'rt oy. Doimiy ish — oltidan biri: bitta buyurtma hali barqaror daromad emas. Markazlarning oldingi natijasi noma'lum: birinchi guruhdan keyin maqsad qayta ko'riladi.
+**Nega shu raqamlar (taxmin).** Tugatish — 70 foiz: davolanish, qatnov, oilaviy sababga joy qoldirildi. Birinchi daromad — boshlaganlarning uchdan biri: yangi ijrochi tajribalilar bilan raqobatlashadi, kuzatuv — to'rt oy. Doimiy ish — oltidan biri: bitta buyurtma barqaror daromad emas. Markazlarning oldingi natijasi noma'lum: birinchi guruhdan keyin maqsad qayta ko'riladi.
 
 ## 6. Uch xil hajm
 
@@ -157,7 +157,7 @@ Siyosat arizagacha tasdiqlanishi kerak.
 | [«Kusanone»](../fondlar/yaponiya-elchixonasi-kusanone.md) | nogironlik sohasida oluvchilari bor, lekin pul uskunaga beriladi | o'rta: faqat noutbuk va yordamchi vosita, 160 mln so'm (13 300 dollar) |
 | [DataCamp Donates](../fondlar/datacamp-donates.md) | bir yillik bepul o'quv litsenziyasi; tili va ekran o'quvchiga mosligi avval sinaladi | hammasi, pulsiz |
 
-Katta variantga bazada aniq mos fond hali yo'q.
+Katta variantga bazada mos fond hali yo'q.
 
 ## Manbalar
 
