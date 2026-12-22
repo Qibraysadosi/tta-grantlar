@@ -19,57 +19,56 @@ We have found no figure for remote districts: neither unemployment nor the dista
 
 ## 2. The idea
 
-We want to pilot vocational courses in Uzbek that join three parts: short lessons on the phone that open without internet; weekly practice with a local instructor in a workshop, school or community room nearby; and a practical test marked by someone from outside the course. Each part is known. The combination is what we want to try. Which similar courses already exist in Uzbek has not been checked [TEKSHIRILSIN]; the review in months 1–3 will do this.
+We want to pilot vocational courses in Uzbek that join three parts: short lessons on the phone that open without internet; weekly practice with a local instructor in a workshop, school or community room nearby; and a practical test marked by someone from outside the course. Each part is known. The combination is what we want to try. Which similar courses already exist in Uzbek has not been checked yet [TEKSHIRILSIN: at least 15 courses, before applying].
 
 So far the model exists only on paper. So we ask for a preparation grant, not for a pilot.
 
 ## 3. Who we will work with
 
-- At least 300 adults without regular work, and 30 workshops and small employers, will answer the survey.
-- 24 learners will try the first module in two groups of 12. At least half will be women, and two places in each group will be kept for people with disabilities. If more people apply, lots will decide.
-- Another 24 applicants will form a comparison list and answer the same questions; the lessons will open to everyone in month 10.
+- At least 300 adults without regular work, from 30 mahallas (neighbourhoods) drawn by lot, and 30 workshops and small employers will answer the survey.
+- 24 applicants chosen by lot will get the first module with weekly practice, in two groups of 12. Another 24 applicants, also chosen by lot, will get the same lessons without practice and an invitation to the same test.
+- At least half will be women, and two places in each group will be kept for people with disabilities. The lessons will open to everyone in month 10.
 
 ## 4. What we will do
 
-1. Choose an independent research partner by open call, agree on at least six practice places, and ask possible payers for their position (months 1–9).
-2. Carry out the survey and the review of existing courses, then choose the subject (months 1–3).
-3. Make one five-week module of 20 lessons and correct it after the test (months 3–8).
-4. Test it with 24 learners: five practice sessions, then an independent test (months 5–9).
-5. Train ten people for eight days (months 1–6).
-6. Write the measurement plan with a comparison group, and calculate the real cost (months 1–9).
-7. Decide by rules fixed in advance and prepare the pilot application (months 8–10).
+1. Choose an independent research partner, agree on at least six practice places, ask possible payers for their position.
+2. Carry out the survey and the review of existing courses, then choose the subject.
+3. Make one five-week module of 20 lessons and correct it after the test.
+4. Test it: five practice sessions for one half, an independent test for all.
+5. Train ten people for eight days.
+6. Write the measurement plan with a comparison group, and calculate the real cost.
+7. Decide by rules fixed in advance and prepare the pilot application.
 
 ## 5. What will exist at the end
 
-- a survey report, with the data published without names;
-- a tested module under an open licence, with an instructor's guide and a marking sheet;
-- a theory of change and a measurement plan, reviewed by an outside adviser;
-- a cost model and a signed decision: go, redesign or stop;
-- a contract with a research partner, consent of at least six practice places, written positions of possible payers;
+- a survey report and a tested, openly licensed module with a guide and a marking sheet;
+- a theory of change and a measurement plan, reviewed from outside;
+- a cost model, written positions of possible payers and a signed decision: go, redesign or stop;
+- a contract with a research partner and consent of at least six practice places;
 - a complete application for FID's Pilot stage (up to EUR 200,000), if the decision is "go".
 
 ## 6. When we will stop
 
-Cost is the weak side of the model. On our own estimates a person in work after six months would cost EUR 2,403 in the first round and EUR 1,610 in later rounds, when the lessons already exist. The full face-to-face route costs EUR 1,953. None of these figures has been measured. We will therefore not apply for a pilot if any of these is true:
+Cost is the weak side of the model. On our own estimates a person in work after six months would cost EUR 2,590 in the first round and EUR 1,876 later, when the lessons exist; a centre course costs EUR 1,953, and is probably cheaper once we leave out people who would have found work anyway. So we do not claim a cheap way to create jobs. Our claim is smaller: this may be the cheaper way to teach people whom no centre can reach, at EUR 188 per learner in a later round, against EUR 218 for the same hours taught in the district. None of these figures has been measured. We will not apply for a pilot if any of these is true:
 
 - fewer than 45 of the 300 people in the survey need such a course and could attend it;
-- fewer than 8 of the 24 learners finish the module and pass the test;
-- the cost of a person in work in a later round is higher than on the face-to-face route, measured in the same way;
+- fewer than 8 of the 24 learners with practice finish the module and pass the test;
+- a later round costs as much per learner as the same hours taught in the district without filmed lessons, or more;
 - no organisation states in writing that it would pay for practice and tests.
 
 ## 7. Who will deliver it
 
 UZTIRA was registered in 2021 and re-registered in 2022. In 2026 its Tashkent region branch won a state social order of UZS 340 million and opened a coworking centre for NGOs and young people in Nurafshon. Its experience with online learning: [EGASI TO'LDIRADI: describe, or write "none"]. The research partner, a methodologist for online courses and an evaluation adviser still have to be found.
 
-**Related organisations.** Our chair runs or is linked to training centres that teach some of these subjects and are developing their own online platform, which is not part of this project. At most EUR 649.60 (2.1% of the request) could go to a linked centre, by a decision taken without the chair and at a price no higher than the lowest of two independent quotes.
+**Related organisations.** Our chair runs or is linked to training centres that teach some of these subjects and are developing their own online platform, which is not part of this project. At most EUR 649.60 (2.1% of the request) could go to a linked centre, at a price no higher than the lowest of two independent quotes. A later pilot could pay linked centres up to UZS 72 million. So the chair will take no part in choosing partners, in fixing the rules or in the decision to go on.
 
 ## 8. Budget at a glance — ESTIMATE (TAXMINIY)
 
-Team 42.6%; evidence (survey, research partner, checks) 28.3%; prototype 10.3%; test with 24 learners 6.8%; partners, team training and application 5.5%; administration 6.5%.
+Team 42.6%; evidence (survey, research partner, checks) 28.3%; prototype 10.3%; test 7.5%; partners, team training and application 5.5%; administration 5.8%.
 
 ## 9. After the grant
 
-The lessons will stay open to any school, NGO or training centre. If the decision is "go", the pilot planned today would reach 300 learners in five districts for about EUR 72,100, without the cost of a comparison group — ESTIMATE (TAXMINIY). Who would pay for practice later is not known yet; this project has to find out.
+If the decision is "go", the pilot planned today would reach 300 learners in five districts and compare them with 150 people who get the lessons alone, for about EUR 83,900 — ESTIMATE (TAXMINIY). Who would pay for practice later is not known yet; the state voucher scheme will be asked first.
 
 ## Sources
 

@@ -48,11 +48,18 @@ Kurs: 1 AQSh dollari = 12 071 so'm (Markaziy bank, 2026-12-22; `moslik-bali.md`)
 | N40 | O'z ishini boshlash uchun asbob to'plami (tadbirkorlik loyihasi) | dona | 5 000 000 | 414 | taxmin |
 | N41 | Bolalar xonasi xavfsizlik to'plami (to'siq, birinchi yordam, o't o'chirgich) | xona, bir marta | 2 500 000 | 207 | taxmin |
 | N42 | Aloqa va bank xarajati | oy | 400 000 | 33 | taxmin |
+| N43 | Material sinovchisi (nogironligi bor qatnashchi), yo'lkira bilan | 2 soat | 100 000 | 8,3 | taxmin |
+| N44 | Mashg'ulot zali ijarasi, 15–20 kishi | kun | 600 000 | 50 | taxmin |
+| N45 | Qo'llanma sahifalash | bitta qo'llanma | 2 000 000 | 166 | taxmin |
+| N46 | Qo'llanma chop etish | nusxa | 35 000 | 2,9 | taxmin |
+| N47 | E'lon taxtasi va murojaat qutisi | to'plam | 200 000 | 17 | taxmin |
+| N48 | Mahalla uchrashuvi: suv, tarqatma | kishi | 5 000 | 0,4 | taxmin |
 
 ## Qoidalar
 
 - Ma'muriy xarajat: fond cheklamasa — to'g'ridan-to'g'ri xarajatning 7 foizi (taklif); fond qoidasi ustun.
 - «Moslashtirish» satri (nogironligi bor qatnashchilar uchun): 3–5 foiz, lekin tarjimon va jihozning haqiqiy narxidan kam emas (`tashkilot/siyosatlar/07-gender-tengligi-va-inklyuziya.md`).
 - Monitoring va baholash: 3–7 foiz (`09-monitoring-va-baholash.md`).
+- Odam haqi (N01–N09, N17, N23, N25, N30, N31) — tashkilot uchun to'liq xarajat: 12 foiz ijtimoiy soliq ichida. Odamga aniq soatbay haq va'da qilinsa, soliq alohida satr bo'ladi (namuna — Awesome Foundation to'plami).
 - Bir kishiga xarajat = (to'g'ridan-to'g'ri + ma'muriy) ÷ o'qishni boshlaganlar soni; formula matnda ko'rsatiladi.
 - Bu yerda yo'q narx kerak bo'lsa: konsepsiyada «taxmin» deb yoziladi va shu jadvalga qo'shish uchun boshqaruvchiga aytiladi.

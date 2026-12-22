@@ -20,7 +20,7 @@ Ariza shakli: Word shakl va Excel byudjet jadvali saytda ochiq turadi, lekin **i
 | 6 | Qaysi bosqichga tayyorlanayotgani yoziladi | [Q][Q], 6-bet | bajarilgan | Pilot, 200 000 yevrogacha (03, 3-bo'lim) |
 | 7 | O'sha bosqich talabiga yetish imkoni ko'rsatiladi | [Q][Q], 6-bet | egasidan kerak | yo'l jadvalda bor (03, 3-bo'lim); jamoa va tajriba ma'lumoti yetishmaydi |
 | 8 | Pul nega kerakligi tushuntiriladi | [Q][Q], 6-bet | bajarilgan | 03, 3-bo'lim |
-| 9 | Pul to'rt ishga: hamkor topish; namuna uchun xodim va joriy xarajat; salohiyat va o'qitish; talabni o'rganish | [Q][Q], 6-bet | noaniq | 1–5-faoliyat shu ro'yxatga mos. O'lchash rejasi va ariza yozish (6- va 7-faoliyat, byudjetning 30,3 foizi) alohida aytilmagan: so'raladi |
+| 9 | Pul to'rt ishga: hamkor topish; namuna uchun xodim va joriy xarajat; salohiyat va o'qitish; talabni o'rganish | [Q][Q], 6-bet | noaniq | 1–5-faoliyat shu ro'yxatga mos. O'lchash rejasi va ariza yozish (6- va 7-faoliyat, byudjetning 30,1 foizi) alohida aytilmagan: so'raladi |
 | 10 | Tashkilotning oldingi ishi, imkoniyati va jamoasi baholanadi; yosh, aylanma va audit talabi ko'rinmadi | [Q][Q], 11–12-betlar | egasidan kerak | 03, 8- va 9-bo'limlar |
 | 11 | Pul yuvish va terrorizmni moliyalashtirishga qarshi tekshiruv | [Q][Q], 10-bet | egasidan kerak | hujjatlar — 09-fayl |
 
@@ -36,7 +36,7 @@ Ariza shakli: Word shakl va Excel byudjet jadvali saytda ochiq turadi, lekin **i
 
 Bo'limlar ro'yxati, belgi chegarasi va ilovalar noma'lum: ular shaklning ichida. Tayyorlov grantiga ariza soddalashtirilgan ([Q][Q], 10-bet). Til — ingliz yoki fransuz ([Q][Q], 4- va 10-betlar). Tadqiqot rejasi (research protocol) bu bosqichda talab qilinmaydi.
 
-03-fayl olti mezon tartibida yozilgan: qo'llanmaga ko'ra, baho ham shu bo'limlar bo'yicha qo'yiladi. Hajmi — 3 500 so'zgacha (o'z chegaramiz).
+03-fayl olti mezon tartibida yozilgan: qo'llanmaga ko'ra, baho ham shu bo'limlar bo'yicha qo'yiladi. Hajmi — 4 000 so'zgacha (o'z chegaramiz; FID chegarasi ma'lum bo'lgach qayta qisqartiriladi).
 
 ## Baholash mezonlari
 
@@ -44,19 +44,19 @@ Olti mezon, vazni teng; o'tish bali e'lon qilinmagan ([Q][Q], 10–12-betlar).
 
 | Mezon | Nima qaraladi | Bizda hozir | 03-faylda |
 |---|---|---|---|
-| Yangilik | muammo, yechim, kimlarga yetishi | uch qismning birikmasi ko'rsatilgan, «birinchimiz» deyilmagan; mavjud o'zbekcha kurslar hali o'rganilmagan [TEKSHIRILSIN] | 1-, 2-, 4-bo'limlar |
-| Ta'sir dalili | o'zgarish nazariyasi, baholash usuli, ko'rsatkich, ma'lumot yig'ish | nazariya va taqqoslash rejasi yozildi; o'lchangan natija yo'q | 5-bo'lim |
-| Xarajat samarasi | boshqa yechimlar bilan solishtirish, bir kishiga va keyingi xarajat | **eng zaif joy**: raqamlar ochiq, to'xtash qoidasi bor | 6-bo'lim |
-| Kengayish va moliyaviy barqarorlik | qamrov, xavflar, pul manbasi, hamkorlar | ochiq litsenziya bor; to'lovchi topilmagan | 7-bo'lim |
+| Yangilik | muammo, yechim, kimlarga yetishi | uch qismning birikmasi ko'rsatilgan, «birinchimiz» deyilmagan; mavjud o'zbekcha kurslar hali ko'rilmagan [TEKSHIRILSIN], ko'rik arizadan oldin qilinadi | 1-, 2-, 4-bo'limlar |
+| Ta'sir dalili | o'zgarish nazariyasi, baholash usuli, ko'rsatkich, ma'lumot yig'ish | J-PAL sharhi, nazariya va taqqoslash rejasi bor; o'lchangan natija yo'q | 5-bo'lim |
+| Xarajat samarasi | boshqa yechimlar bilan solishtirish, bir kishiga va keyingi xarajat | **eng zaif joy**: «arzon ish o'rni» deyilmaydi, faqat «markaz yetib bormaydigan odamni arzonroq o'qitish mumkin»; to'xtash qoidasi bor | 6-bo'lim |
+| Kengayish va moliyaviy barqarorlik | qamrov, xavflar, pul manbasi, hamkorlar | ochiq litsenziya bor, birinchi navbatda davlat o'qitish nuqtalari so'raladi; to'lovchi topilmagan | 7-bo'lim |
 | Bajarish | tajriba, imkoniyat, byudjet asosi | bitta davlat buyurtmasi; onlayn tajriba noma'lum | 8-bo'lim |
-| Jamoa | malaka, mahalliy sharoitni bilish, hamkorlar va'dasi | uchta muhim o'rin bo'sh, yozma rozilik yo'q | 9-bo'lim |
+| Jamoa | malaka, mahalliy sharoitni bilish, hamkorlar va'dasi | uchta muhim o'rin bo'sh, lekin kim qabul qilinishi yozilgan; yozma rozilik yo'q | 9-bo'lim |
 
 ## Byudjet qoidalari
 
 - Eng ko'pi 50 000 yevro ([B][B]; [Q][Q], 5-bet), eng kami yozilmagan. So'raymiz: 30 800 yevro — TAXMINIY.
 - O'z hissa foizi so'ralmagan. Qo'shimcha pul yoki natura hissasi kengayish mezonida hisobga olinadi ([Q][Q], 11-bet). Bizda yo'q, shuning uchun ko'rsatilmadi.
-- Ma'muriy xarajat foizi, qoplanmaydigan xarajatlar va soliq haqida qoida ko'rinmadi. Bizda ma'muriy xarajat — bevosita xarajatning 7 foizi.
-- Keyingi bosqich (Pilot) chegarasi 200 000 yevro: K08 ning o'rta varianti ≈ 72 100 yevro sig'adi, kattasi ≈ 207 400 yevro sig'maydi (TAXMINIY).
+- Ma'muriy xarajat foizi, qoplanmaydigan xarajatlar va soliq haqida qoida ko'rinmadi. Bizda ma'muriy xarajat — bevosita xarajatning 6,2 foizi.
+- Keyingi bosqich (Pilot) chegarasi 200 000 yevro. K08 ning o'rta varianti bola qarovi bilan ≈ 77 700 yevro, mashqsiz taqqoslash guruhi bilan ≈ 83 900 yevro: sig'adi. Katta varianti bola qarovi bilan ≈ 226 100 yevro: sig'maydi (TAXMINIY).
 - To'lov tartibi shartnomada belgilanadi ([Q][Q], 10-bet).
 - Excel jadval nomida «faoliyat bo'yicha» deyilgan, shuning uchun 05 da ikkala ko'rinish bor.
 
@@ -78,6 +78,14 @@ Shu tartibda ochiladi. Havola ishlamasa, faylni [ariza sahifasidan][A] oling.
 4. [Byudjet jadvali, Excel](https://fundinnovation.dev/en/uploads/FID_Application_Summary_budget_by_activity_1_ab6d8b84ae.xls).
 5. [Savol-javoblar](https://fundinnovation.dev/en/faq).
 6. [Loyihalar ro'yxati](https://fundinnovation.dev/en/projects): Markaziy Osiyoda oldin nima qo'llab-quvvatlangan.
+
+## Arizadan oldin qilinadigan ko'rik
+
+Hali qilinmagan; bosqich yopiq turganda bajariladi.
+
+1. **Kamida 15 ta o'zbekcha kasb kursi**, faqat ochiq sahifalar bo'yicha. Ustunlari: kim o'tkazadi; internetsiz ochiladimi; yaqin joyda mashq bormi; sinovni tashqi odam baholaydimi; narxi; ochilgan sana. Natija chiqqach, 03 ning 4-bo'limidagi «Which free vocational courses exist in Uzbek» deb boshlanadigan gap o'rniga shu qo'yiladi: "Before applying we looked at [TEKSHIRILSIN: number] vocational courses in Uzbek on public pages: [TEKSHIRILSIN: number] open without internet, [TEKSHIRILSIN: number] offer practice outside Tashkent, [TEKSHIRILSIN: number] have a test marked from outside."
+2. **Kambag'allik raqami** (03, 1-bo'lim, 5,8 foiz): Jahon banki hujjatining 2026-yil oktabr nashri qidiriladi, chiqqan bo'lsa, raqam o'shandan olinadi.
+3. **Osiyo taraqqiyot banki raqamlari** (03, 1-bo'lim: 16, 138, 28, 864 va 1 000) asl hisobotdan tekshiriladi.
 
 ## 20-yanvardagi uchrashuvda so'raladi
 
