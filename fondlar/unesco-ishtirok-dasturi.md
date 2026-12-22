@@ -11,7 +11,7 @@ ariza_beruvchi_mos: sherik-bilan
 grant_min: null
 grant_max: 26000
 valyuta: USD
-hamkor_moliya: null
+hamkor_moliya: "foizi yozilmagan; shaklda davlat va boshqa manbalar hissasi so'raladi"
 muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [noaniq]
@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 54
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K06]
 ---
 
@@ -36,9 +37,9 @@ Ishtirok dasturi UNESCOga a'zo davlatlardagi kichik loyihalarni moliyalashtiradi
 So'rovni faqat ikki tomon topshiradi ([ariza shakli](https://unescobih.mcp.gov.ba/wp-content/uploads/2026/01/en-Annexes.pdf)):
 
 - a'zo davlatning UNESCO ishlari bo'yicha Milliy komissiyasi;
-- UNESCO bilan rasmiy hamkorlik maqomidagi nodavlat notijorat tashkiloti (NNT).
+- UNESCO bilan rasmiy hamkorlik maqomidagi nodavlat notijorat tashkiloti (NNT) — lekin u milliy loyiha topshira olmaydi (I ilova, 8-band).
 
-Bitta davlatga yettita milliy so'rov ajratilgan, ular ustuvorlik tartibida raqamlanadi. Tasdiqlangan pul komissiya, vazirlik yoki NNT hisobiga o'tkazilishi mumkin.
+Bitta davlatga yettita milliy so'rov ajratilgan, ular ustuvorlik tartibida raqamlanadi. Tasdiqlangan pul komissiya, vazirlik yoki UNESCO bilan rasmiy hamkorlikdagi NNT hisobiga o'tadi, uchinchi tomonga to'lanmaydi (I ilova, 13-band): UZTIRA hisobiga to'g'ridan-to'g'ri kelmaydi.
 
 **Mahalliy NNT uchun xulosa: sherik bilan.** Loyihani O'zbekistondagi Milliy komissiya o'z ro'yxatiga kiritishi kerak.
 
@@ -52,7 +53,7 @@ Bitta davlatga yettita milliy so'rov ajratilgan, ular ustuvorlik tartibida raqam
 
 Sohalar: ta'lim, tabiiy, ijtimoiy va okean fanlari, madaniyat, kommunikatsiya va axborot, statistika ([ilovalar](https://unescobih.mcp.gov.ba/wp-content/uploads/2026/01/en-Annexes.pdf)).
 
-- **Qoplanmaydi:** ma'muriy xarajat, mebel, kompyuter, planshet, dasturiy ta'minot, maishiy texnika, transport xaridi.
+- **Qoplanmaydi:** ma'muriy xarajat, mebel, kompyuter, planshet, printer, video texnikasi, xotira qurilmasi, kartrij va qog'oz, dasturiy ta'minot, maishiy texnika, transport xaridi.
 - **Chegara:** qatnashchilarga yengil ovqat — so'ralgan summaning 10 foizigacha, mutaxassislar haqi — 30 foizigacha.
 - **Xarid:** 5 000 dollar va undan qimmat narsa uchun ikkita narx taklifi kerak.
 
@@ -86,7 +87,8 @@ K06 (sun'iy intellekt savodxonligi) ta'lim hamda kommunikatsiya va axborot sohal
 ## Xavf va cheklovlar
 
 - **Qaror tashkilotning qo'lida emas.** Yettita o'ringa butun mamlakat muassasalari da'vogar bo'ladi (taxmin).
+- **Pul bizga kelmaydi.** Mablag' komissiya yoki vazirlik hisobida bo'ladi: xarid va to'lov tartibi oldindan yozma kelishiladi.
 - **Jihoz olinmaydi.** Kompyuter kerak bo'lsa, boshqa manba topiladi.
 - **Manba.** Hujjat Bosniya va Gersegovina Milliy komissiyasi saytidan o'qildi. Bu UNESCOning umumiy shakli, lekin O'zbekiston komissiyasi qo'shimcha talab qo'yishi mumkin.
 
-Aniqlash kerak: O'zbekiston komissiyasi so'rovlarni qachon va qanday yig'adi; ariza tili; davlatlar bo'yicha cheklov; o'z hissa; keyingi davr sanasi.
+Aniqlash kerak: O'zbekiston komissiyasi so'rovlarni qachon va qanday yig'adi; ariza tili; davlatlar bo'yicha cheklov; keyingi davr sanasi.

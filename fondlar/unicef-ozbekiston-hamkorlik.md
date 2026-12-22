@@ -11,26 +11,28 @@ ariza_beruvchi_mos: ha
 grant_min: null
 grant_max: null
 valyuta: null
-hamkor_moliya: "foizi yozilmagan; tashkilotning o'z hissasi baholash mezoni bo'lishi mumkin"
+hamkor_moliya: "foizi yozilmagan; o'z hissa baholash mezoni bo'lishi mumkin (UNICEFning umumiy tartibi, Janubiy Afrika sahifasidan)"
 muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [noaniq]
-ariza_usuli: "UN Partner Portal orqali: ochiq tanlovga loyiha konsepti yuboriladi"
+ariza_usuli: "UN Partner Portal orqali: ochiq tanlovga loyiha konsepti yuboriladi (UNICEFning umumiy tartibi)"
 royxatdan_otish: "UN Partner Portal (unpartnerportal.org), bepul"
 manbalar:
   - "https://www.unicef.org/uzbekistan/en/partners"
   - "https://www.unicef.org/southafrica/partnerships/civil-society-partnerships"
+  - "https://www.unicef.org/uzbekistan/en/tenders"
 tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 57
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K09]
 ---
 
 ## Qisqacha
 
-Birlashgan Millatlar Tashkilotining Bolalar jamg'armasi (UNICEF) o'z dasturidagi ishlarning bir qismini nodavlat notijorat tashkilotlariga (NNT) topshiradi va rasmiy kelishuv asosida ularga pul yoki jihoz o'tkazadi ([umumiy tartib](https://www.unicef.org/southafrica/partnerships/civil-society-partnerships)). O'zbekiston vakolatxonasining hamkorlari orasida mahalliy NNTlar bor ([hamkorlar](https://www.unicef.org/uzbekistan/en/partners)). Tanlovlar UN Partner Portal saytida chiqadi. O'zbekiston bo'yicha hozir ochiq tanlov borligi tasdiqlanmadi, shu sababli ishonch past.
+Birlashgan Millatlar Tashkilotining Bolalar jamg'armasi (UNICEF) o'z dasturidagi ishlarning bir qismini nodavlat notijorat tashkilotlariga (NNT) topshiradi va rasmiy kelishuv asosida ularga pul yoki jihoz o'tkazadi ([umumiy tartib](https://www.unicef.org/southafrica/partnerships/civil-society-partnerships)). O'zbekiston vakolatxonasining hamkorlari orasida mahalliy NNTlar bor ([hamkorlar](https://www.unicef.org/uzbekistan/en/partners)). NNTlar bilan hamkorlik tanlovlari UN Partner Portal saytida chiqadi. Vakolatxonaning [tenderlar sahifasi](https://www.unicef.org/uzbekistan/en/tenders) — boshqa yo'l: u yerda muassasa va firmalardan xizmat xarid qilinadi, 22-dekabrda ko'ringan uchta tanlovning muddati noyabrda tugagan. O'zbekiston bo'yicha hozir ochiq hamkorlik tanlovi borligi tasdiqlanmadi, shu sababli ishonch past.
 
 ## Kim ariza bera oladi
 

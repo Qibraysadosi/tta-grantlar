@@ -12,7 +12,7 @@ grant_min: 100000
 grant_max: 200000
 valyuta: USD
 hamkor_moliya: null
-muddat_turi: yillik
+muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [en, fr]
 ariza_usuli: "faqat UNDEF saytidagi onlayn tizim orqali"
@@ -24,20 +24,21 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 57
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K04]
 ---
 
 ## Qisqacha
 
-Birlashgan Millatlar Tashkilotining (BMT) Demokratiya jamg'armasi, ya'ni UNDEF, fuqarolik jamiyatini kuchaytiradigan loyihalarga yirik grant beradi. Takliflar yiliga bir marta, belgilangan oynada olinadi ([ariza tartibi](https://www.un.org/democracyfund/apply-for-funding)). Rasmiy sahifada ko'ringan oxirgi oyna eski: 2025-yil 1–28-fevral ([muddat va shartlar](https://www.un.org/democracyfund/node/542)). 2026- va 2027-yil oynasi haqida ma'lumot topilmadi, shu sababli ishonch past.
+Birlashgan Millatlar Tashkilotining (BMT) Demokratiya jamg'armasi, ya'ni UNDEF, fuqarolik jamiyatini kuchaytiradigan loyihalarga yirik grant beradi. Takliflar belgilangan oynada olinadi, oynalar har yili bir xil vaqtda emas ([ariza tartibi](https://www.un.org/democracyfund/apply-for-funding)). Rasmiy sahifada ko'ringan oxirgi oyna eski: 2025-yil 1–28-fevral ([muddat va shartlar](https://www.un.org/democracyfund/node/542)). 2026- va 2027-yil oynasi haqida ma'lumot topilmadi, shu sababli ishonch past.
 
 ## Kim ariza bera oladi
 
 2025-yilgi shartlar ([muddat va shartlar](https://www.un.org/democracyfund/node/542)):
 
 - demokratiyani rivojlantirish bilan shug'ullanadigan nodavlat notijorat tashkiloti (NNT) yoki boshqa fuqarolik jamiyati tashkiloti; mablag'ning asosiy qismi shularga mo'ljallangan;
-- saylov komissiyasi, ombudsman kabi mustaqil organlar va mintaqaviy birlashmalar — faqat fuqarolik jamiyati ovozini kuchaytiradigan loyiha bilan.
+- saylov komissiyasi, ombudsman kabi mustaqil organlar va hukumatlararo mintaqaviy yoki global tashkilotlar — faqat fuqarolik jamiyati ovozini kuchaytiradigan loyiha bilan.
 
 Tashkilot qonuniy tuzilgan bo'lishi kerak, BMT akkreditatsiyasi shart emas. Hech bir davlat chetlatilmagan; o'tish davridagi, kam va o'rta daromadli davlatlarga ustunlik beriladi.
 
@@ -50,7 +51,7 @@ Mavzular: ayollar yetakchiligi, yoshlar faolligi, jamoat tashabbuslari, fuqaroli
 - **Hajm:** kamida 100 000 dollar. Eng ko'p summa ikki rasmiy sahifada farq qiladi: 200 000 va 300 000.
 - **Muddat:** odatda ikki yil.
 - **Past ustuvorlik:** faqat o'qitish yoki faqat tadqiqotdan iborat loyiha.
-- **Berilmaydi:** davom etayotgan ishning mablag' yetishmovchiligini yopish.
+- **Berilmaydi:** davom etayotgan ishning mablag' yetishmovchiligini yopish. Bitta tashkilotning bittadan ortiq loyihasi deyarli moliyalashtirilmaydi.
 
 ## Qanday ariza beriladi
 

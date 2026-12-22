@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 70
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K11]
 ---
 
 ## Qisqacha
 
-Dastur nodavlat notijorat tashkilotlari (NNT) va mahalliy jamoalarning ekologik loyihalariga kichik grant beradi. Mablag' Global ekologik jamg'armadan (GEF) keladi, O'zbekistonda uni Birlashgan Millatlar Tashkilotining Taraqqiyot dasturi (UNDP) yuritadi. 2026-yilgi tanlov 20-mayda ochilib, 5-iyunda yopilgan ([e'lon](https://www.undp.org/uzbekistan/news/gef-small-grants-programme-sgp-uzbekistan)). Keyingi tanlov sanasi topilmadi, shu sababli ishonch past.
+Dastur nodavlat notijorat tashkilotlari (NNT) va mahalliy jamoalarning ekologik loyihalariga kichik grant beradi. Mablag' Global ekologik jamg'armadan (GEF) keladi, O'zbekistonda uni Birlashgan Millatlar Tashkilotining Taraqqiyot dasturi (UNDP) yuritadi. 2026-yilgi tanlov 20-mayda e'lon qilinib, 5-iyunda yopilgan ([e'lon](https://www.undp.org/uzbekistan/news/gef-small-grants-programme-sgp-uzbekistan)). Keyingi tanlov sanasi topilmadi, shu sababli ishonch past.
 
 ## Kim ariza bera oladi
 
@@ -56,7 +57,7 @@ Yo'nalishlar: biologik xilma-xillik, yer va suv, iqlim, buzilgan ekotizimlarni t
 2. Unga dastlabki byudjet, tashkilot hujjatlari va texnik ilovalar qo'shiladi.
 3. Hujjatlar va texnik qism tekshiriladi, keyin Milliy boshqaruv qo'mitasi baholaydi. Faqat saralanganlarga javob keladi.
 
-Baholashda jamoa ishtiroki, o'lchanadigan ekologik foyda, yechimning amaliyligi, davomiyligi va o'z hissa ko'riladi. Ayollar va yoshlar faol qatnashadigan loyihaga alohida e'tibor beriladi. 2026-yilda qabulga bor-yo'g'i 16 kun berilgan ([e'lon](https://www.undp.org/uzbekistan/news/gef-small-grants-programme-sgp-uzbekistan)). Yangi tanlovni UNDP O'zbekiston saytining yangiliklar bo'limidan kuzatish kerak.
+Baholashda dastur ustuvorliklariga moslik, tashkilotning bajarish salohiyati, jamoa ishtiroki, o'lchanadigan ekologik foyda, yechimning amaliyligi va davomiyligi ko'riladi; o'z hissa alohida talab sifatida so'raladi. Ayollar va yoshlar faol qatnashadigan loyihaga alohida e'tibor beriladi. 2026-yilda e'londan muddatgacha bor-yo'g'i 16 kun bo'lgan ([e'lon](https://www.undp.org/uzbekistan/news/gef-small-grants-programme-sgp-uzbekistan)). Yangi tanlovni UNDP O'zbekiston saytining yangiliklar bo'limidan kuzatish kerak.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
