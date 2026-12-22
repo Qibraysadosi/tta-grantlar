@@ -65,7 +65,7 @@ Maqsad: tajribali tashkilotga sherik bo'lish. Yetakchi bo'lish hali erta: ma'lum
 
 | Oy | Topshirish | Tayyorlash va kuzatish |
 |---|---|---|
-| Yanvar | buyurtma hisoboti (3-yanvargacha, taxmin); 341-son qabul (10-yanvardan); Yevropa Ittifoqi, yetakchi topilsa (29-yanvar) | sakkizta javob, yurist uchrashuvi; Kanada sahifasini har hafta ko'rish |
+| Yanvar | buyurtmaning chorak va yil hisoboti (5-yanvargacha); 341-son qabul (10-yanvardan); Yevropa Ittifoqi, yetakchi topilsa (29-yanvar) | sakkizta javob, yurist uchrashuvi; Kanada sahifasini har hafta ko'rish |
 | Fevral | adliyaga yillik hisobot ([1-fevralgacha](../huquqiy/soliq-va-hisobot.md)); DataCamp; hokimlikka tashabbusli loyiha | boshqaruv organi yig'ilishi |
 | Mart | WSIS (12-martgacha); Microsoft va Goodstack | foyda solig'i hisoboti (1-martgacha), tarjimalar, SAM.gov |
 | Aprel | Kanada (taxmin) | [HundrED](../imkoniyatlar/2027-05-01-hundred-global-collection-2028.md) sharti bajarilsa, 1-maygacha |

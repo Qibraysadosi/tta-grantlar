@@ -23,6 +23,7 @@ manbalar:
   - "https://ngo.gov.uz/assets/contest_files/bcb56cd9-925f-96eb-7409-c746e18579c4_data_lang_.pdf"
   - "https://lex.uz/docs/-2468214"
   - "https://lex.uz/uz/docs/-7083841"
+  - "https://ngo.gov.uz/media/legacy?path=9f1be1c6-c014-3e61-1711-56da572baa19_data_lang_.pdf"
 tekshirilgan: 2026-12-22
 ishonch: orta
 moslik_bali: 82
@@ -40,7 +41,7 @@ Dastur ishlayapti: 2026-yilda 29 ta buyurtma chiqqan. Hozir ochiq tanlov yo'q ([
 
 ## Kim ariza bera oladi
 
-NNT va boshqa fuqarolik jamiyati institutlari: loyihani o'zi ishlab chiqib, fondga topshiradi ([«Ijtimoiy sheriklik to'g'risida»gi Qonun, 21-modda](https://lex.uz/docs/-2468214)). Tashkilot yoshi, soliq qarzi va faol loyihaga oid talablar hali aniqlanmagan.
+NNT va boshqa fuqarolik jamiyati institutlari: loyihani o'zi ishlab chiqib, fondga topshiradi ([«Ijtimoiy sheriklik to'g'risida»gi Qonun, 21-modda](https://lex.uz/docs/-2468214)). Platforma tugatilayotgan yoki soliq qarzi bor tashkilotning loyihasini o'zi to'sadi ([nizom, 5.7-band](https://ngo.gov.uz/media/legacy?path=9f1be1c6-c014-3e61-1711-56da572baa19_data_lang_.pdf)). Tashkilot yoshi va faol loyihaga oid talab hali aniqlanmagan.
 
 **Mahalliy NNT uchun xulosa: bera oladi.**
 
@@ -63,6 +64,8 @@ NNT va boshqa fuqarolik jamiyati institutlari: loyihani o'zi ishlab chiqib, fond
 ## Qanday ariza beriladi
 
 Loyiha ngo.gov.uz platformasida topshiriladi; farmon hujjatlar davlat bazalaridan onlayn olinishini nazarda tutadi ([PF-124, 14-band](https://lex.uz/uz/docs/-7083841)). G'olibni Parlament komissiyasi aniqlaydi, keyin uch tomonlama shartnoma tuziladi: buyurtmachi organ, NNT va fond.
+
+Loyiha komissiya qarori kunidan boshlangan hisoblanadi. Hisobot har chorakdan keyingi oyning 5-kunigacha topshiriladi (nizom, 6.1-band va VIII bo'lim). Baholashda o'z yoki hamkor ulushi 20 foizdan kam emasligiga ham qaraladi.
 
 Qabul davrlari:
 
@@ -95,4 +98,4 @@ K01 (kasbga o'qitish) va K03 (ayollar) eng mos; K02, K04 va K07 mavzularida ham 
 - **Mavzu oldindan shakllanadi.** Organlar buyurtmani kelgusi moliya yili uchun yuboradi. Boshqa ikki yo'l: tashabbusli loyihani bevosita organga berish (muddati ko'rsatilmagan, pul organning byudjetdan tashqari mablag'idan) va davlat organlarining davlat xaridlari tizimidagi o'z tanlovlari ([tartib](../huquqiy/davlat-grantlari-tartibi.md)).
 - **Faol loyiha to'sishi mumkin.** [Davlat granti](jamoat-fondi-davlat-granti.md) nizomida bajarilayotgan buyurtma yangi arizani to'xtatadi. Bu yerda ham shundaymi — yurist tekshirsin.
 
-Aniqlash kerak (fondning «Ijtimoiy buyurtma Nizomi»dan): kim to'siladi, hujjatlar, baholash ballari, o'z hissa, to'lov va hisobot muddati; bitta buyurtmada nechta g'olib bo'lishi (15/23 da bitta edi).
+Aniqlash kerak (nizomning o'qilmagan qismidan): faol loyiha to'sadimi, hujjatlar ro'yxati, baholash ballari, to'lov tartibi, yakuniy hisobot muddati; bitta buyurtmada nechta g'olib bo'lishi (15/23 da bitta edi).

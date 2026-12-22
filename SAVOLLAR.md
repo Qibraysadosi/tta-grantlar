@@ -28,6 +28,7 @@ Tayyor shakllar bor: kovorking natijalari, jamoa ma'lumoti, markaz xati, bayonno
 ### 2. «Hamkorlik maydoni» buyurtmasini assotsiatsiyaning Toshkent viloyati bo'linmasi yutgan. Bo'linma alohida yuridik shaxsmi va loyiha qachon yopiladi?
 - Rasmiy saytdan topildi ([ngo.gov.uz](https://ngo.gov.uz/contests/social-orders/118), 2026-12-22): oluvchi — assotsiatsiyaning Toshkent viloyati bo'linmasi, 340 mln so'm, 4 oy, 8 arizadan bittasi yutgan. To'g'rimi?
 - Nega kerak: davlat granti nizomiga ko'ra, yopilmagan davlat granti yoki ijtimoiy buyurtmasi bor tashkilot yangi grant tanloviga kirita olmaydi. Bo'linma alohida yuridik shaxs bo'lsa, bu cheklov assotsiatsiyaning o'ziga tegmasligi mumkin (yurist bilan aniqlang).
+- Shoshilinch: to'rtinchi chorak va yil hisoboti 2027-yil 5-yanvargacha topshiriladi ([nizom, 6.1-band](https://ngo.gov.uz/media/legacy?path=9f1be1c6-c014-3e61-1711-56da572baa19_data_lang_.pdf)). Yakuniy hisobot sanasi shartnomada yozilgan bo'lishi kerak: necha kun?
 - Hozirgi taxmin: tajriba assotsiatsiyaniki deb ko'rsatiladi, bo'linma nomi ham aytiladi.
 - Javob:
 

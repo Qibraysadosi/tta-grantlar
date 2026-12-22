@@ -12,7 +12,7 @@
 ## Avval ikki savol
 
 1. **Hokimlikda byudjetdan tashqari mablag' bormi?** Nizomda boshqa manba aytilmagan. «Yo'q» bo'lsa, topshirmang: mavzuni keyingi ijtimoiy buyurtmaga bering.
-2. **«Hamkorlik maydoni» shartnomasi yopilganmi?** Hisobot qabul qilinmaguncha topshirmang. Hisobot kuni 3-yanvar bo'lishi mumkin (taxmin): shartnomani bugun oching.
+2. **«Hamkorlik maydoni» shartnomasi yopilganmi?** Hisobot qabul qilinmaguncha topshirmang. Chorak va yil hisoboti 5-yanvargacha topshiriladi, yakuniysining sanasi shartnomada: uni bugun oching.
 
 ## Sizdan kerak
 

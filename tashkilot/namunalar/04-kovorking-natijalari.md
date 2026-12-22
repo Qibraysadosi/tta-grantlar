@@ -4,7 +4,7 @@
 
 **Hisob sanasi:** [EGASI TO'LDIRADI: qaysi sanagacha sanaldi]. Hamma arizada shu sana va shu sonlar turadi.
 
-Buyurtmaning yakuniy hisobotiga ham shu sonlar kerak bo'ladi. Uning muddati 2027-yil 3-yanvar bo'lishi mumkin (taxmin; aniq sana shartnomada).
+Buyurtmaning yakuniy hisobotiga ham shu sonlar kerak bo'ladi. Chorak va yil hisoboti 2027-yil 5-yanvargacha topshiriladi, yakuniysining sanasi shartnomada.
 
 ## Qanday sanaladi
 

@@ -45,7 +45,7 @@ Vaqt — taxmin, sinab ko'rilmagan.
 
 ## Qaysi biridan boshlanadi
 
-1. **04 — kovorking natijalari.** Hamma arizaga kerak, tashqaridan ruxsat so'ralmaydi. Buyurtmaning yakuniy hisobotiga ham shu sonlar kerak bo'ladi: muddati 2027-yil 3-yanvar bo'lishi mumkin (taxmin, aniq sana shartnomada).
+1. **04 — kovorking natijalari.** Hamma arizaga kerak, tashqaridan ruxsat so'ralmaydi. Buyurtmaning yakuniy hisobotiga ham shu sonlar kerak bo'ladi: chorak va yil hisoboti 2027-yil 5-yanvargacha, yakuniysining sanasi shartnomada.
 2. **06 — jamoa ma'lumoti.** Yig'ilishdan oldin kerak: boshqaruv organi kimni tayinlayotganini ko'radi.
 3. **03 — bayonnoma.** Siyosatlar, jamoa va markaz masalasi bitta yig'ilishda ko'riladi. Yevropa Ittifoqi arizasi rejasida — 20-yanvargacha.
 4. **02 — xatlar.** Javob cho'zilishi mumkin, shuning uchun 3-qadam bilan birga so'rang. Birinchi — hokimlik: Yevropa Ittifoqi tanlovi [taqvimda](../../imkoniyatlar/TAQVIM.md) 2027-yil 29-yanvarda yopiladi.

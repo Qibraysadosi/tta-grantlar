@@ -8,7 +8,7 @@ Holat: 2026-12-22. «Siz» — assotsiatsiya raisi. Muddatlar — taxmin. Huquqi
 - **Eng kuchli uch dalil:** viloyat bo'linmasi 340 mln so'mlik davlat ijtimoiy buyurtmasini yutgan; shu buyurtma bilan kovorking markazi ochilgan; hamkor o'quv markazlari kasb va IT kurslarini olib boradi.
 - **Eng katta uch to'siq:** buyurtma yopilgani noma'lum (yopilmasa, davlat granti to'siladi); ustav, balans va soliq holati noma'lum; assotsiatsiyaning o'z natijasi va xorijiy grant tajribasi noma'lum.
 - **Yaqin muddat.** Yevropa Ittifoqi tanlovi 29-yanvargacha ochiq, lekin O'zbekistondagi nodavlat notijorat tashkilot (NNT) asosiy arizachi bo'la olishi aniqlanmagan.
-- **Birinchi qadam:** bugun buyurtma shartnomasidagi tugash va hisobot sanasini qarang: hisobot muddati 3-yanvarda tugashi mumkin ([taxmin](../huquqiy/davlat-grantlari-tartibi.md)).
+- **Birinchi qadam:** bugun buyurtma shartnomasidagi tugash va yakuniy hisobot sanasini qarang; chorak va yil hisoboti 5-yanvargacha topshiriladi ([nizom bo'yicha](../huquqiy/davlat-grantlari-tartibi.md)).
 
 ## 2. Nima bor (dalili bilan)
 
@@ -26,7 +26,7 @@ Eng muhimi tepada. «Noma'lum» — «yo'q» degani emas; raqam — [SAVOLLAR.md
 
 | Bo'shliq | Holati | Qaysi eshikni yopadi | Yopish yo'li | Kim | Muddat (taxmin) |
 |---|---|---|---|---|---|
-| **1. Yopilmagan ijtimoiy buyurtma** (bo'linma nomida) | yopilgani noma'lum, 2-savol | [Davlat granti](../fondlar/jamoat-fondi-davlat-granti.md): platforma arizani o'zi to'sadi.<br>[Yangi buyurtma](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md): to'silishi noma'lum | hisobotni topshiring, yopilganini tasdiqlaydigan hujjat so'rang | siz, hisobchi | hisobot 3-yanvargacha, yopilishi 1–2 oy |
+| **1. Yopilmagan ijtimoiy buyurtma** (bo'linma nomida) | yopilgani noma'lum, 2-savol | [Davlat granti](../fondlar/jamoat-fondi-davlat-granti.md): platforma arizani o'zi to'sadi.<br>[Yangi buyurtma](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md): to'silishi noma'lum | hisobotni topshiring, yopilganini tasdiqlaydigan hujjat so'rang | siz, hisobchi | hisobot 5-yanvargacha, yopilishi 1–2 oy |
 | **2. Ustav matni va maqsadlar** | noma'lum, 3-savol | [Davlat granti](../fondlar/jamoat-fondi-davlat-granti.md): ustav yuklanadi.<br>[Microsoft](../fondlar/microsoft-nonprofits.md): kasbiy va savdo assotsiatsiyasini olmaydi.<br>[Canva](../fondlar/canva-nonprofits.md): a'zolikka asoslanganini va davlat bilan xizmat shartnomasi puli olganini olmaydi.<br>Xorijiy pul: ustavga moslikni [adliya organi](../huquqiy/xorijiy-mablag-tartibi.md) tekshiradi | arxivdan toping; loyiha mavzusi maqsadlarga tushmasa, yuristdan so'rang | siz | 1–3 kun |
 | **3. Bo'linmaning huquqiy maqomi** | noma'lum, 2-savol | [Davlat granti](../fondlar/jamoat-fondi-davlat-granti.md): kim ariza berishi va 1-to'siq assotsiatsiyaga ham tegishi shunga bog'liq | nizomi va guvohnomasini yuristga ko'rsating | siz, yurist | 1–2 hafta |
 | **4. Moliyaviy hisobot, soliq, audit** | noma'lum, 5-, 9- va 14-savol | [Davlat granti](../fondlar/jamoat-fondi-davlat-granti.md): balans va [o'z hissa](../huquqiy/davlat-grantlari-tartibi.md) (5 foizdan) kerak, soliq qarzi arizani to'sadi.<br>[OPEC jamg'armasi](../fondlar/opec-jamgarmasi-grantlar.md): oxirgi uch yil auditi.<br>[Yaponiya elchixonasi](../fondlar/yaponiya-elchixonasi-kusanone.md): Zimbabveda ikki yillik audit so'raydi, O'zbekistonda noma'lum | balans va soliq ma'lumotnomasini oling; auditni donor talab qilsa buyurtma qiling | hisobchi | 1–2 hafta, audit 1–3 oy |

@@ -2,7 +2,7 @@
 
 **Bu — rasmiy matnlarning qisqacha bayoni, huquqiy maslahat emas; qaror qabul qilishdan oldin yurist bilan tekshiring.**
 
-Tekshirilgan sana: 2026-12-22. Jamoat fondining ijtimoiy buyurtma va subsidiya nizomlari hali o'qilmagan, ularga oid joylar [TEKSHIRILSIN] bilan belgilangan. Davlat granti nizomi bir marta o'qilgan, ikkinchi tekshiruvda ochilmadi: undagi band va raqamlarni arizadan oldin asl matn bilan solishtiring.
+Tekshirilgan sana: 2026-12-22. Jamoat fondining ijtimoiy buyurtma nizomi faqat qidiruvda ko'ringan parchalari bo'yicha, subsidiya nizomi esa umuman o'qilmagan: ularga oid qolgan joylar [TEKSHIRILSIN] bilan belgilangan. Davlat granti nizomi bir marta o'qilgan, ikkinchi tekshiruvda ochilmadi: undagi band va raqamlarni arizadan oldin asl matn bilan solishtiring.
 
 ## Bir qarashda
 
@@ -92,7 +92,7 @@ Besh kishilik guruh 10 kunda baholaydi, muddat 5 kunga uzayishi mumkin: dastlabk
 - hujjatsiz yoki smetada yo'q xarajat maqsadsiz hisoblanadi va qaytariladi;
 - hisobot tekshirilib, kamchilik topilmasa, loyiha yakunlangan hisoblanadi.
 
-**Jamoat fondi buyurtmasi.** Shartnoma uch tomonlama ([buyurtmalar][buyurtmalar]). To'lov, hisobot va qaytarish tartibi: [TEKSHIRILSIN].
+**Jamoat fondi buyurtmasi.** Shartnoma uch tomonlama ([buyurtmalar][buyurtmalar]). Loyiha komissiya qarori kunidan boshlangan hisoblanadi va shartnomadagi muddatda tugaydi; muddatni komissiya yoki fond uzaytirishi mumkin. Choraklik, yarim yillik va yillik moliyaviy-tahliliy hisobot **hisobot davridan keyingi birinchi oyning 5-kunigacha** topshiriladi, tugagach yakuniy hisobot beriladi ([buyurtma nizomi, 6.1-band va VIII bo'lim][buyurtma-nizomi]). Yakuniy hisobot necha kunda berilishi va qaytarish tartibi: [TEKSHIRILSIN].
 
 **Davlat organining o'z buyurtmasi.** Shartnoma 10 ish kunida tuziladi, hujjatlar ish tugagach 5 ish kunida topshiriladi, organ 1 oyda ko'radi. Natija 30 ballik o'lchovda baholanadi (3-ilova): 25 balldan boshlab — yuqori, 15–24 — o'rtacha; 1–14 ball bo'lsa, pulning 50 foizi, maqsadsiz ishlatilsa, hammasi qaytariladi ([135-son nizom, 31–33⁶-bandlar][vm135]).
 
@@ -114,7 +114,7 @@ Keyingi bosqichda chala to'ldirilgan shakl, mavzu yoki ustavga mos kelmaslik va 
 
 «Hamkorlik maydoni» buyurtmasini assotsiatsiyaning Toshkent viloyati bo'linmasi yutgan: 340 mln so'm, 4 oy ([tanlov sahifasi][t118]). Qaror 2026-yil 19-avgustda chiqqan (`tashkilot/faktlar.yaml`).
 
-- **Muddatni hozir tekshiring.** Grantda loyiha qaror kunidan boshlangan hisoblanadi ([8.3-band][nizom]). Buyurtmada ham shunday bo'lsa, 4 oy 2026-yil 19-dekabrda tugagan, 15 kunlik hisobot muddati esa 2027-yil 3-yanvarda tugaydi. Bu — taxmin, aniq sana shartnomada.
+- **Muddatni hozir tekshiring.** Buyurtma qaror kunidan boshlangan hisoblanadi ([buyurtma nizomi][buyurtma-nizomi]): shartnomada 4 oy yozilgan bo'lsa, u 2026-yil 19-dekabrda tugagan. To'rtinchi chorak va yil hisoboti **2027-yil 5-yanvargacha** topshiriladi (6.1-band). Yakuniy hisobot sanasi shartnomada; davlat grantida u 15 kun, ya'ni 3-yanvarga to'g'ri kelardi. Ehtiyot uchun ikkalasini 3-yanvargacha tayyorlang.
 - **Yangi grant.** Buyurtma yakunlangan deb topilmaguncha ariza to'silishi mumkin.
 
 Yuristga savollar:
@@ -135,7 +135,7 @@ Yuristga savollar:
 | [Oliy Majlis palatalari Kengashlarining qo'shma qarori][qaror] | 5005-IV, 2024-10-28 | 10 ilova, fond va komissiya nizomi; oxirgi tahrir 2025-11-17. Grant, buyurtma va subsidiya nizomlarini Parlament komissiyasi tasdiqlaydi (6-band) |
 | [Davlat granti nizomi][nizom] | Parlament komissiyasi, 01-10/3, 2025-02-24, 2-ilova | platformada joriy; asosiy matn va ariza shakli |
 | [Davlat organlari buyurtmasi nizomi][vm135] | Vazirlar Mahkamasi, 135, 2018-02-22 | joriy tahrir o'qildi; oxirgi o'zgarish — 840-son qaror, 2025-12-30 |
-| [Jamoat fondining ijtimoiy buyurtma nizomi][buyurtma-nizomi] | [TEKSHIRILSIN] | o'qilmagan |
+| [Jamoat fondining ijtimoiy buyurtma nizomi][buyurtma-nizomi] | Parlament komissiyasi, 01-10/3, 2025-02-24, 3-ilova | 2026-12-22 da qidiruv natijasidagi parchalari ko'rildi, to'liq matn o'qilmagan |
 | Platforma sahifalari | ngo.gov.uz, 2026-12-22 | [grantlar][grantlar], [3-tanlov][tanlov3], [buyurtmalar][buyurtmalar], [15/23 tanlovi][t118], [subsidiya][subsidiya] |
 
 [qonun]: https://lex.uz/docs/-2468214
@@ -143,7 +143,7 @@ Yuristga savollar:
 [qaror]: https://lex.uz/uz/docs/-7206298
 [nizom]: https://ngo.gov.uz/assets/contest_files/bcb56cd9-925f-96eb-7409-c746e18579c4_data_lang_.pdf
 [vm135]: https://lex.uz/uz/docs/-3568990
-[buyurtma-nizomi]: https://ngo.gov.uz/assets/contest_files/social_order/Ijtimoiy%20buyurtma%20Nizomi.pdf
+[buyurtma-nizomi]: https://ngo.gov.uz/media/legacy?path=9f1be1c6-c014-3e61-1711-56da572baa19_data_lang_.pdf
 [grantlar]: https://ngo.gov.uz/contests/grant
 [tanlov3]: https://ngo.gov.uz/contests/grants/144
 [buyurtmalar]: https://ngo.gov.uz/contests/social-orders

@@ -1,6 +1,6 @@
 # Jamoat fondi, davlat granti: egasi uchun xulosa
 
-**SHOSHILINCH: 2027-yil 3-yanvargacha (taxmin) «Hamkorlik maydoni» yakuniy hisobotini topshiring** (aniq sana shartnomada). **Birinchi xavf:** buyurtma yakunlangan deb topilmasa, platforma arizani to'sishi mumkin.
+**SHOSHILINCH: 2027-yil 5-yanvargacha «Hamkorlik maydoni»ning chorak va yil hisobotini topshiring** (yakuniysining sanasi shartnomada). **Birinchi xavf:** buyurtma yakunlangan deb topilmasa, platforma arizani to'sishi mumkin.
 
 |||
 |---|---|

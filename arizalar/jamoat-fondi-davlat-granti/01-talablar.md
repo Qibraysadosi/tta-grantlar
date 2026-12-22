@@ -14,7 +14,7 @@ Ariza shakli: nizomning 3-ilovasi (ochiq PDF) va ngo.gov.uz kabinetidagi elektro
 | 2 | O'z bank hisobi va mulki bor | 1.5- va 5.3-band | egasidan kerak | hisob raqamini repoga yozmang |
 | 3 | Tugatilish jarayonida emas | 5.7-band | egasidan kerak | guvohnoma va reyestr holati |
 | 4 | Soliq va majburiy yig'im qarzi yo'q | 5.7-band | egasidan kerak | arizadan bir hafta oldin qayta tekshiring |
-| 5 | Oldingi davlat granti yoki ijtimoiy buyurtma yakunlangan deb topilgan | 5.7-band | noaniq | **birinchi xavf.** «Hamkorlik maydoni»ni assotsiatsiyaning Toshkent viloyati bo'linmasi olgan, muddati 4 oy ([tanlov][t118]). Yakuniy hisobot muddati 2027-yil 3-yanvar bo'lishi mumkin (taxmin), yakunlangani tasdiqlanmagan. Bo'linma buyurtmasi assotsiatsiyani ham to'sadimi — yuristga savol |
+| 5 | Oldingi davlat granti yoki ijtimoiy buyurtma yakunlangan deb topilgan | 5.7-band | noaniq | **birinchi xavf.** «Hamkorlik maydoni»ni assotsiatsiyaning Toshkent viloyati bo'linmasi olgan, muddati 4 oy ([tanlov][t118]). Chorak va yil hisoboti 2027-yil 5-yanvargacha (buyurtma nizomi, 6.1-band), yakuniysining sanasi shartnomada; yakunlangani tasdiqlanmagan. Bo'linma buyurtmasi assotsiatsiyani ham to'sadimi — yuristga savol |
 | 6 | Oldingi majburiyat bajarilgan, fonddan qarz yo'q | 5.7-band | egasidan kerak | — |
 | 7 | Shu mazmundagi loyiha boshqa manba puliga qilinmayapti | 5.7-band | noaniq | Rais bilan bog'liq o'quv markazlari nogironligi bor yoshlarga davlat qarori asosida (raqami 09-faylda) sun'iy intellekt kursini o'tadi. Bu boshqa tashkilotlarning ishi, lekin mavzu o'xshash: 5.7-bandga tegadimi — yuristga savol. [DataCamp arizasi](../datacamp-donates/00-xulosa-uz.md) ham shu mavzuda, hali yuborilmagan; ma'qullansa, guruhlar yozma ajratiladi |
 | 8 | Rahbar va hisobchi OneID tizimida, kabinetga elektron raqamli imzo (ERI) bog'langan | 5.1- va 5.2-band | egasidan kerak | [yo'riqnoma](../../tashkilot/royxatdan-otish/01-ngo-gov-uz.md) |
@@ -72,7 +72,7 @@ Har mezonga 5 ballik tizimda baho qo'yiladi. Guruhlar og'irligi va o'tish bali n
 
 | Vaqt | Ish |
 |---|---|
-| **2027-yil 3-yanvargacha (taxmin)** | «Hamkorlik maydoni» yakuniy hisoboti. Hisob: 19-avgustdagi qaror, 4 oy va grantdagi kabi 15 kun; aniq sana shartnomada |
+| **2027-yil 5-yanvargacha** | «Hamkorlik maydoni»ning to'rtinchi chorak va yil hisoboti ([buyurtma nizomi, 6.1-band](../../huquqiy/davlat-grantlari-tartibi.md)). Yakuniy hisobot sanasi shartnomada; grantdagi 15 kunlik qoida bo'yicha 3-yanvar bo'lardi, shuning uchun ikkalasi shu kungacha tayyor tursin |
 | fevral–mart | buyurtma yakunlangani haqida hujjat, yurist javoblari, OneID va ERI; **fondga besh savol** (matni [10-faylda](10-kuzatuv-xati.md)): egasi o'zi so'raydi, javob yozma olinadi. Mavzusi: ish haqi o'z hissaga kirishi; bitta buyurtma yutganlar uchun foiz; 30 foizlik chegara nimadan olinishi; trener, tekshiruvchi va tarjimon haqining moddasi; ijara ichidagi internet, kommunal va kompyuter |
 | aprel | hamkor xatlari, balans, narx takliflari, boshqaruv organining raissiz qarori (bog'liq tashkilotlar bo'yicha); to'rt tumanda 100 kishilik qisqa so'rov (uyda kompyuter, sun'iy intellektdan foydalanish, javobni tekshirish, firibgar xabar), natijasi 03, 5.1 ga yoziladi; statistika va davlat dasturlari nomini yangilash |
 | 15-maygacha | xohlasangiz, keyingi yil uchun «sun'iy intellekt savodxonligi» yo'nalishini fondga taklif qilish (nizom, 2.2–2.5-bandlar) |
