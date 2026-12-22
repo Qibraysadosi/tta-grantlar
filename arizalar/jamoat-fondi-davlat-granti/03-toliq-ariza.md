@@ -158,13 +158,13 @@ Xona, chop etish, video, e'lon, moslashtirish va tekshiruv davlat xaridlari qonu
 
 2025-yil 1-yanvarda O'zbekistonda 14–30 yoshli 9 630 556 kishi bo'lgan, bu aholining 25,7 foizi (Statistika qo'mitasi ma'lumoti) [1]. 15–24 yoshlilar orasida ishsizlik 2025-yilda 11,4 foiz, 2020-yilda 12,8 foiz bo'lgan (Xalqaro mehnat tashkiloti modeli) [1]. Aholining 90 foizi internetdan foydalanadi (2024) [2], lekin bu uyda kompyuter yoki doimiy internet bor degani emas.
 
-Loyiha [TEKSHIRILSIN: aholining raqamli yoki SI ko'nikmasiga oid amaldagi davlat hujjati — nomi, raqami, sanasi, bandi] dagi vazifaga hissa qo'shadi. 2026-yilda 15 ta universitetda SI laboratoriyasi ochish rejalashtirilgan [3]. Bu reja universitetlarga tegishli, loyiha esa universitetdan tashqaridagi uch guruh bilan ishlaydi:
+Loyiha «Sun'iy intellekt texnologiyalarini 2030-yilga qadar rivojlantirish strategiyasi»dagi vazifaga hissa qo'shadi: unda aholining SI dan foydalanish ko'nikmasini va o'qituvchilar malakasini oshirish ko'zda tutilgan (Prezidentning 2024-yil 14-oktabrdagi PQ-358-son qarori) [6]. 2026-yilda 15 ta universitetda SI laboratoriyasi ochish rejalashtirilgan [3]. Bu reja universitetlarga tegishli, loyiha esa universitetdan tashqaridagi uch guruh bilan ishlaydi:
 
 - **yoshlar** — kompyuteri yo'q odam SI bilan ishlashni mustaqil o'rganishi qiyin; SI soxta ovoz va rasm yasashni osonlashtirgani uchun firibgar xabarni tanish alohida mashq qilinadi;
 - **o'qituvchilar** — uy vazifasini SI yozib berishi mumkin, eski baholash mezoni buni hisobga olmaydi;
 - **NNT xodimlari** — hisobot va tarjimada SI vaqtni tejashi mumkin, lekin SI uydirgan raqam uchun tashkilot javob beradi.
 
-**Mavjud kurslar nega yetmaydi.** Onlayn kursga qurilma, internet va mustaqil o'qish odati kerak; loyiha shular yetishmaydigan odam bilan ishlaydi. Uch farqi bor: mashq kompyuterli xonada, trener yonida o'tadi; natija amaliy topshiriq bilan o'lchanadi; o'qituvchi va NNT o'z SI qoidasi bilan chiqadi. Kirish topshirig'idan 60 va undan ko'p ball olganlar ochiq onlayn kurslarga yo'naltiriladi. Davlatning shu mavzudagi onlayn dasturi: [TEKSHIRILSIN: nomi, kimga, necha soat, havola]. Rahbar bilan bog'liq markazlarning kursi 6-bo'limda yozilgan.
+**Mavjud kurslar nega yetmaydi.** Onlayn kursga qurilma, internet va mustaqil o'qish odati kerak; loyiha shular yetishmaydigan odam bilan ishlaydi. Uch farqi bor: mashq kompyuterli xonada, trener yonida o'tadi; natija amaliy topshiriq bilan o'lchanadi; o'qituvchi va NNT o'z SI qoidasi bilan chiqadi. Kirish topshirig'idan 60 va undan ko'p ball olganlar ochiq onlayn kurslarga yo'naltiriladi. Davlatning «Besh million sun'iy intellekt yetakchilari» loyihasida aileaders.uz platformasi orqali bepul onlayn o'qish mumkin [7]; loyiha uni takrorlamaydi, balki kompyuteri yoki mustaqil o'qish odati yo'q odamni shu kurslargacha olib boradi. Rahbar bilan bog'liq markazlarning kursi 6-bo'limda yozilgan.
 
 **Bilmaganimiz.** Viloyatda uyida kompyuteri yo'q yoshlar ulushi, o'qituvchi va NNTlar soni bo'yicha rasmiy raqam topmadik. Qabulda har qatnashchidan uyida kompyuter va internet borligi so'raladi, javoblar hisobotda ismsiz beriladi. To'rt tumandagi qisqa so'rov natijasi: [EGASI TO'LDIRADI: necha kishidan so'raldi; uyida kompyuteri yo'qlar, SI javobini tekshirmaydiganlar va firibgar xabar olganlar ulushi].
 
@@ -257,3 +257,5 @@ Hammasi 2026-12-22 da ochilgan.
 3. O'zbekiston Respublikasi Prezidentining Oliy Majlis va xalqqa Murojaatnomasi, hukumat portalida 2026-01-10 da e'lon qilingan. https://digital.gov.uz/en/miit/news/view/118635
 4. J-PAL. «Vocational and skills training programs», 2023. https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes
 5. Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondi. 2026-yil 3-grant tanlovi. https://ngo.gov.uz/contests/grants/144
+6. O'zbekiston Respublikasi Prezidentining 2024-yil 14-oktabrdagi PQ-358-son qarori (2026-yil 24-iyuldagi o'zgartirish bilan). https://lex.uz/docs/-7158604
+7. Raqamli texnologiyalar vazirligi. «Besh million sun'iy intellekt yetakchilari» loyihasi haqida xabar, 2026-07-28. https://gov.uz/oz/digital/news/view/198667

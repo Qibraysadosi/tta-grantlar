@@ -10,7 +10,7 @@ SI yordamchisi xato javobni ham ishonchli ohangda yozadi, tekshirishni bilmagan 
 - **O'qituvchilar.** Uy vazifasini SI yozib berishi mumkin, eski baholash mezoni buni hisobga olmaydi.
 - **NNT xodimlari.** Hisobot va tarjimada SI vaqtni tejashi mumkin, lekin SI uydirgan raqam uchun tashkilot javob beradi.
 
-Davlatning SI bo'yicha keng qamrovli onlayn dasturlari bor [TEKSHIRILSIN]. Loyiha ularni takrorlamaydi: onlayn kursga qurilma, internet va mustaqil o'qish odati kerak, bu yerda esa shular yetishmaydigan odam sinf kompyuterida, trener yordamida mashq qiladi.
+Davlatning SI bo'yicha bepul onlayn dasturi bor: «Besh million sun'iy intellekt yetakchilari», aileaders.uz platformasi ([Raqamli texnologiyalar vazirligi, 2026](https://gov.uz/oz/digital/news/view/198667)). Aholining SI ko'nikmasini oshirish 2030-yilgacha bo'lgan SI strategiyasida ham bor ([PQ-358-son qaror](https://lex.uz/docs/-7158604)). Loyiha ularni takrorlamaydi: onlayn kursga qurilma, internet va mustaqil o'qish odati kerak, bu yerda esa shular yetishmaydigan odam sinf kompyuterida, trener yordamida mashq qiladi.
 
 ## 2. Maqsadli guruh
 
