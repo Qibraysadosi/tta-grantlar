@@ -33,7 +33,7 @@ konsepsiyalar: [K04]
 
 ## Qisqacha
 
-Microsoft nodavlat notijorat tashkilotlarga (NNT) ish vositalarini bepul yoki chegirma bilan beradi: ofis dasturlari, Azure bulut xizmati krediti, boshqa tariflar. Dastur ishlayapti, qamrovi — 200 dan ortiq mamlakat ([savol-javoblar](https://www.microsoft.com/en-us/nonprofits/faq)). Mamlakatlar ro'yxati berilmagan va O'zbekiston nomma-nom tilga olinmagan; ayrim takliflar faqat tanlangan mamlakatlarda bor.
+Microsoft nodavlat notijorat tashkilotlarga (NNT) ish vositalarini bepul yoki chegirma bilan beradi: ofis dasturlari, Azure bulut xizmati krediti, boshqa tariflar. Dastur ishlayapti, qamrovi — 200 dan ortiq mamlakat ([savol-javoblar](https://www.microsoft.com/en-us/nonprofits/faq)). Mamlakatlar ro'yxati berilmagan va O'zbekiston nomma-nom tilga olinmagan. Takliflar odatda Microsoft mahsulotlari sotiladigan mamlakatlarda ochiq, ayrimlari faqat tanlangan mamlakatlarda ([savol-javoblar](https://www.microsoft.com/nb-no/nonprofits/faq), 2026-12-22 da qidiruvda ko'rildi).
 
 ## Kim ariza bera oladi
 

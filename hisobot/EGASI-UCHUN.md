@@ -5,7 +5,7 @@
 ## Shu hafta
 
 1. **«Hamkorlik maydoni» shartnomasini oching.** Tugash va hisobot sanasini toping: muddat 19-dekabrda tugagan, hisobot 3-yanvargacha kerak bo'lishi mumkin (taxmin). Yopilmagan buyurtma davlat grantini to'sadi, natijasi esa har arizaning asosiy dalili. — 30 daqiqa
-2. **Kovorkingdan foydalanganlarni sanang:** odamlar, tashkilotlar, seminarlar; takror kelgan odam bir marta sanaladi. — 2–3 soat
+2. **Kovorkingdan foydalanganlarni sanang:** odamlar, tashkilotlar, seminarlar; takror kelgan odam bir marta sanaladi. [Tayyor varaq](../tashkilot/namunalar/04-kovorking-natijalari.md) — daftar bor bo'lsa, 1 kun
 3. **[Sakkizta savolga](../SAVOLLAR.md) javob yozing.** Har javob bir nechta arizaga kiradi. Hammasi to'lsa, arizalar bahosi 58–74 dan 82–87 ga chiqadi (baholovchilar hisobi, o'tish chegarasi 75). — 30 daqiqa
 4. **Yevropa Ittifoqi tanlovi:** 23-dekabrda [portaldan](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN) yo'riqnomani `kirish/` papkasiga tashlang, 24-dekabrda yetakchi izlash haqida qaror qiling. [Xulosa va tayyor xat](../arizalar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md) — 1 soat
 
@@ -22,10 +22,10 @@
 
 ## Yanvar–fevral
 
-8. **Boshqaruv organi yig'ilishi.** To'qqiz [ichki siyosat](../tashkilot/siyosatlar/README.md) tasdiqlanadi; markazlarga aloqasi yo'q kamida ikki a'zo aniqlanadi; loyiha rahbari va hisobchi tayinlanadi. Markaz haqidagi qarorda siz qatnashmaysiz.
-9. **Hamkor markazdan yozma majburiyat oling:** o'rinlar, xona, trener vaqti, zinasiz kirish. Chexiya, Kanada, Yaponiya va DataCamp arizalari shusiz berilmaydi.
+8. **Boshqaruv organi yig'ilishi.** To'qqiz [ichki siyosat](../tashkilot/siyosatlar/README.md) tasdiqlanadi; markazlarga aloqasi yo'q kamida ikki a'zo aniqlanadi; loyiha rahbari va hisobchi tayinlanadi. Markaz haqidagi qarorda siz qatnashmaysiz. [Bayonnoma namunasi](../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md)
+9. **Hamkor markazdan yozma majburiyat oling:** o'rinlar, xona, trener vaqti, zinasiz kirish. Chexiya, Kanada, Yaponiya va DataCamp arizalari shusiz berilmaydi. [Xat namunasi](../tashkilot/namunalar/01-markaz-majburiyati.md)
 10. **Viloyat hokimligidan so'rang:** byudjetdan tashqari mablag'i bormi. «Ha» bo'lsa, [tashabbusli loyiha](../arizalar/tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) tanlovsiz ko'rib chiqiladi.
-11. **DataCamp:** tinglovchilardan qisqa so'rov oling, belgilarni to'ldiring va [arizani](../arizalar/datacamp-donates/00-xulosa-uz.md) o'zingiz topshiring. Javob taxminan bir haftada.
+11. **DataCamp:** tinglovchilardan [qisqa so'rov](../tashkilot/namunalar/05-tinglovchilar-sorovi.md) oling, belgilarni to'ldiring va [arizani](../arizalar/datacamp-donates/00-xulosa-uz.md) o'zingiz topshiring. Javob taxminan bir haftada.
 12. **uztira.uz saytini tekshiring:** domen kimning nomida, manzil va missiya bormi, bo'sh sahifa yo'qmi. Keyin Google'ga [bitta savol](../arizalar/google-ad-grants/10-kuzatuv-xati.md): reklama krediti O'zbekistonda ochiqmi.
 
 ## Bahor

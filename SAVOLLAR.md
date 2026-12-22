@@ -17,6 +17,8 @@ Mustaqil baholovchilar birinchi besh to'plamni o'qidi (2026-12-22): hozir har bi
 7. Qaysi tumanlarda ishlaysiz, kimdan qo'llab-quvvatlash xati olsa bo'ladi — 18-savol.
 8. Yurist javobi: pulsiz litsenziya va jihoz ham xorijiy mablag' tartibiga tushadimi — 19-savol.
 
+Tayyor shakllar bor: kovorking natijalari, jamoa ma'lumoti, markaz xati, bayonnoma — [namunalar](tashkilot/namunalar/README.md).
+
 ---
 
 ### 1. Tashkilotning ustavdagi rasmiy nomi (o'zbek, rus, ingliz tillarida) va inglizcha qisqartmasi qanday?
