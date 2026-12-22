@@ -63,7 +63,7 @@ Bir kishi bir necha rolni olishi mumkin, lekin:
 | Yakuniy javob | 30 kalendar kun; cho'zilsa — sababi yozma aytiladi |
 | Bola yoki zaif shaxs xavfsizligiga tahdid haqida Himoya mas'uliga xabar | shu kunning o'zida, eng kechi 24 soat |
 | Firibgarlik gumoni haqida donorga xabar | grant shartnomasidagi muddatda; ko'rsatilmagan bo'lsa — darhol |
-| Hujjatlarni saqlash | grant shartnomasidagi muddat, lekin loyiha yoki ish yopilgach kamida 5 yil (taklif); loyiha donor yakuniy hisobotni qabul qilganda yopiladi; qonundagi eng kam muddat — [TEKSHIRILSIN] |
+| Hujjatlarni saqlash | grant shartnomasidagi muddat, lekin loyiha yoki ish yopilgan yil tugagach kamida 5 yil (taklif); loyiha donor yakuniy hisobotni qabul qilganda yopiladi. Qonundagi eng kam muddat — `huquqiy/soliq-va-hisobot.md` da |
 
 ## 4. Xarid chegaralari (taklif — tashkilot o'zgartiradi)
 

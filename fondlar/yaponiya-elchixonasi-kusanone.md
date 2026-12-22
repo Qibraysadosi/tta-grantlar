@@ -10,18 +10,21 @@ geografiya_mos: ha
 ariza_beruvchi_mos: ha
 grant_min: null
 grant_max: null
-valyuta: null
+valyuta: USD
 hamkor_moliya: null
 muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [noaniq]
-ariza_usuli: "hujjatlar Toshkentdagi elchixonaga topshiriladi; shaxsan, pochta yoki elektron ekani aytilmagan"
+ariza_usuli: "hujjatlar to'plami Toshkentdagi elchixonaga topshiriladi"
 royxatdan_otish: null
 manbalar:
   - "https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html"
+  - "https://www.uz.emb-japan.go.jp/itpr_ja/cooperation.html"
+  - "https://www.uz.emb-japan.go.jp/itpr_ru/kusanonesigning2023.html"
+  - "https://www.mofa.go.jp/files/100334465.pdf"
 tekshirilgan: 2026-12-22
 ishonch: past
-moslik_bali: 63
+moslik_bali: 70
 mehnat_hajmi: orta
 holat: yangi
 konsepsiyalar: [K02, K09]
@@ -29,92 +32,52 @@ konsepsiyalar: [K02, K09]
 
 ## Qisqacha
 
-«Kusanone» — Yaponiya hukumatining kichik ijtimoiy loyihalarga beradigan granti; O'zbekistonda uni Toshkentdagi elchixona yuritadi. Elchixona hisobida 1995-yildan 2016-yil martigacha 363 ta loyiha bor ([dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html)). Sahifada nomi keltirilgan loyihalarning hammasi — ta'lim va tibbiyot muassasalariga jihoz yoki uskuna. **Bugun qabul ochiqligi tasdiqlanmadi:** sahifa 2016-yil 18-oktabr sanasi bilan turibdi, unda muddat ham, dastur to'xtatilgani ham yozilmagan. Elchixona saytida 2020–2023-yillarga oid imzolash marosimlari sahifalari ham bor, lekin ularning faqat sarlavhasi ko'rildi (pastda).
+«Kusanone» — Yaponiya hukumatining kichik ijtimoiy loyihalarga granti; O'zbekistonda uni Toshkentdagi elchixona boshqaradi. Pul asosan ta'lim va tibbiyot muassasalarining jihoz va uskunasiga ketadi. Dastur ishlayapti: oxirgi grant shartnomasi 2026-yil 25-martda imzolangan ([elchixona ro'yxati](https://www.uz.emb-japan.go.jp/itpr_ja/cooperation.html), 2026-yil 28-sentabrda yangilangan). Shu ro'yxatda ariza qabuli haqida e'lon yo'q.
 
 ## Kim ariza bera oladi
 
-Qoidada O'zbekistonning notijorat tashkilotlari tilga olingan. Ular yagona guruh emas: ro'yxatda tibbiyot muassasalari va mahalliy hokimiyat organlari ham turadi ([dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html), 2016-yilgi matn).
+O'zbekistonning notijorat tashkilotlari, tibbiyot muassasalari va mahalliy hokimiyat organlari ([dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html), 2016-yilgi matn). Amalda oluvchilarning ko'pi — maktab, bog'cha va shifoxona. Uyushma ham bor: 2023-yil aprelda ko'rishida nuqsoni bor shaxslar uyushmasiga uskuna topshirilgan ([elchixona ro'yxati](https://www.uz.emb-japan.go.jp/itpr_ja/cooperation.html)).
 
-Sahifada aytilmagan: necha yillik tajriba kerakligi, yangi tashkilotga cheklov bor-yo'qligi, takroriy ariza qoidasi.
-
-**Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: ariza bera oladi** — sahifadagi matnga ko'ra. Lekin nomi keltirilgan to'rt loyiha orasida NNT yo'q.
+**Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: bera oladi.**
 
 ## Nimani moliyalashtiradi va qancha
 
-Sahifa loyihadan bitta narsani kutadi: foydasi aholining o'ziga bevosita yetib borsin. Misol tariqasida ikki yo'nalish ko'rsatilgan: maktablarni jihozlash va viloyatlardagi tibbiyot muassasalariga uskuna berish ([dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html)).
-
-| Savol | Rasmiy sahifada |
-|---|---|
-| Eng kam va eng ko'p summa, valyuta | ko'rsatilmagan |
-| Ruxsat etilmagan xarajatlar (ish haqi, ijara, yo'l kira va boshqalar) | ro'yxat yo'q |
-| Qurilish, ta'mirlash, o'qitish, seminar | aytilmagan |
-| O'z hissa | aytilmagan |
-| Loyiha muddati | aytilmagan |
-
-Ro'yxat yo'qligi «hammasi mumkin» degani emas: elchixona loyihani dastur shartlariga solishtirishni so'raydi, lekin xarajatlarga oid shartlarni shu sahifada ochmaydi. Ular aniqlanmaguncha ish haqi, ijara va yo'l kira qoplanadi deb hisoblamang.
+- **Nimaga:** o'quv jihozi, tibbiy uskuna, sanitariya sharoitini yaxshilash.
+- **Haqiqiy hajm:** 2023-yil 28-fevralda uch grant imzolangan — 24 240, 24 925 va 91 000 dollar ([xabar](https://www.uz.emb-japan.go.jp/itpr_ru/kusanonesigning2023.html)). 1995-yildan hisoblaganda bitta loyihaga o'rtacha 67 ming dollar tushadi (27,9 mln dollar, 415 dan ortiq loyiha).
+- **Qoplanmaydigan xarajatlar:** O'zbekiston bo'yicha ro'yxat e'lon qilinmagan. Taqqoslash uchun: Yaponiyaning Zimbabvedagi elchixonasi shu dasturda bitta loyihaga 10 mln iyenagacha beradi; ish haqi, ma'muriy va joriy xarajat, sarf materiallari, yer ijarasi va loyihaga aloqasiz kompyuterni qoplamaydi ([yo'riqnoma](https://www.mofa.go.jp/files/100334465.pdf), 2021-yil atrofida). Bu O'zbekiston sharti emas.
 
 ## Qanday ariza beriladi
 
-Arizani Toshkentdagi elchixonaning o'zi qabul qiladi. Undan oldin ikki ish kutiladi: loyihani dastur shartlariga solishtirish va hujjatlar to'plamini yig'ish. Elchixonaning manzili va umumiy telefoni ham shu yerda berilgan ([dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html)). Sahifa rus tilida; dastur nomi u yerda «inson xavfsizligi uchun kichik ijtimoiy loyihalarga beg'araz yordam» ma'nosida yozilgan.
-
-Sahifada yo'q:
-
-- ariza shakli, tili va hujjatlar ro'yxati;
-- topshirish usuli (shaxsan, pochta yoki elektron);
-- qabul muddati: sana ham, «doimiy qabul» degan gap ham yo'q, shuning uchun `noaniq`;
-- saralash bosqichlari va qaror qancha kutilishi.
+Arizani Toshkentdagi elchixonaning o'zi qabul qiladi. Topshirishdan oldin loyihaning dastur shartlariga mosligi tekshiriladi va hujjatlar to'plami yig'iladi ([dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html)). Grant shartnomalari 2020–2026-yillarda faqat oktabr–mart oylarida imzolangan ([elchixona ro'yxati](https://www.uz.emb-japan.go.jp/itpr_ja/cooperation.html)).
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-O'zbekistondagi to'rt loyiha ([dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html)). Summalar sahifada ko'rsatilmagan; loyiha varaqalari ochilmadi.
+O'zbekistonda ([elchixona ro'yxati](https://www.uz.emb-japan.go.jp/itpr_ja/cooperation.html)):
 
-| Moliyaviy yil | Kimga | Nima | Varaqa (o'zbekcha) |
-|---|---|---|---|
-| 2015 | Samarqanddagi 20-son davlat maktabgacha ta'lim muassasasi | jihoz | [PDF](https://www.uz.emb-japan.go.jp/files/000295290.pdf) |
-| 2015 | Buxorodagi 24-son maktab-internat (ko'rishida nuqsoni bor bolalar uchun) | jihoz | [PDF](https://www.uz.emb-japan.go.jp/files/000295299.pdf) |
-| 2014 | Samarqanddagi hududiy reabilitatsiya markazi (nogironligi bor shaxslar uchun) | tibbiy uskuna | [PDF](https://www.uz.emb-japan.go.jp/files/000295297.pdf) |
-| 2014 | Respublika onkologiya ilmiy markazi | tibbiy uskuna | [PDF](https://www.uz.emb-japan.go.jp/files/000295294.pdf) |
-
-2016-yildan keyingi davr bo'yicha elchixona saytidagi sahifalarning faqat sarlavhasi ko'rildi, o'zi ochilmadi. Yillar havola nomidan olindi:
-
-- grant shartnomalarini imzolash marosimlari: [2020](https://www.uz.emb-japan.go.jp/itpr_ru/kusanone2020.html), [2022](https://www.uz.emb-japan.go.jp/itpr_ja/kusanonesigningceremony2022.html), [2023](https://www.uz.emb-japan.go.jp/itpr_ru/kusanonesigning2023.html);
-- Toshkent shahar 6-son tug'ruq kompleksiga uskuna topshirish marosimi, yili noma'lum: [sahifa](https://www.uz.emb-japan.go.jp/itpr_ru/kusanonematernity6.html).
+- 2026: shoshilinch tibbiy yordam markazining Buxoro filiali — tibbiy uskuna;
+- 2024: Buxoro va Qashqadaryo viloyatlaridagi tibbiyot muassasalari — uskuna;
+- 2023: Urganchdagi 31-maktab — sanitariya, Termizdagi 19- va 28-son bog'chalar — o'quv jihozi ([xabar](https://www.uz.emb-japan.go.jp/itpr_ru/kusanonesigning2023.html));
+- 2018: Qarshidagi ko'rishida nuqsoni bor bolalar maktab-internati — jihoz.
 
 ## UZTIRA uchun
 
-Eng yaqin konsepsiya — K02 (nogironligi bor yoshlar uchun raqamli ko'nikmalar): to'rt loyihadan ikkitasi nogironligi bor shaxslar va ko'rishida nuqsoni bor bolalar muassasalariga berilgan. K09 (bolalar uchun IT va til to'garaklari) ham nomzod, chunki ta'lim jihozi misollar orasida; kasbga o'qitish (K01) esa sahifada tilga olinmagan. Loyihani o'quv xonasi uskunasi atrofida qurish shu misollarga eng yaqin: ariza beruvchi — UZTIRA, kurslarni o'tkazuvchi — hamkor o'quv markazi.
+Eng yaqin konsepsiya — K02 (nogironligi bor yoshlar): 2014–2023-yillardagi oluvchilar orasida reabilitatsiya markazi, ko'rishida nuqsoni bor bolalarning ikki maktab-internati va bir uyushma bor ([dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html) va elchixona ro'yxati). K09 (bolalar to'garaklari) ham nomzod, chunki ta'lim jihozi doimiy yo'nalish. Loyiha hamkor o'quv markazidagi xonani jihozlash atrofida quriladi; kasbga o'qitish (K01) misollarda uchramadi.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 17 | Ustuvor mavzular e'lon qilinmagan, moslik keng ma'noda: ta'lim va tibbiyot jihozi. Oraliqning yuqorisi, chunki to'rt loyihadan ikkitasi nogironlik mavzusida ([dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html)) |
-| Ariza beruvchi mosligi (20) | 15 | O'zbekistonning notijorat tashkilotlari aniq aytilgan; tajriba yili va hujjat talablari yozilmagan ([dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html)) |
-| Geografiya (15) | 15 | Dastur aynan O'zbekistonda, 1995-yildan ([dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html)) |
-| Grant hajmi (10) | 5 | Hajm e'lon qilinmagan ([dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html)) |
-| Muddat qulayligi (10) | 4 | Muddat noaniq, hozir qabul ochiqligi tasdiqlanmagan ([dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html)) |
-| Yutish ehtimoli (10) | 5 | Tanlov mamlakat ichida; 21 yilda 363 loyiha, ya'ni yiliga o'rtacha 17 ta. Oraliqning quyisi, chunki talablar noma'lum va misollarda NNT yo'q ([dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html)) |
-| Ariza mehnati (5) | 2 | Elchixonaga hujjatlar to'plami topshiriladi, ro'yxati berilmagan; ehtiyot bahosi ([dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html)) |
-| **Jami** | **63** | |
-
-63 ball — «yaxshi imkoniyat, navbatda» oralig'i (60–74). Hajm, muddat va ruxsat etilmagan xarajatlar aniqlansa, ball qayta hisoblanadi.
+| Mavzu mosligi (30) | 17 | Soha keng: ta'lim va sog'liqni saqlash. Nogironlik ustuvorlik deb e'lon qilinmagan, lekin to'rt oluvchi shu mavzuda |
+| Ariza beruvchi mosligi (20) | 17 | Notijorat tashkilotlar qoidada bor, uyushma grant olgan; tajriba va hisobot talabi noma'lum |
+| Geografiya (15) | 15 | Dastur O'zbekistonda 1995-yildan beri ishlaydi |
+| Grant hajmi (10) | 9 | 2023-yilgi uch grantdan ikkitasi 24–25 ming dollar |
+| Muddat qulayligi (10) | 5 | Shartnomalar muntazam imzolanadi, qabul muddati e'lon qilinmagan |
+| Yutish ehtimoli (10) | 5 | Tanlov mamlakat ichida; 2016–2023-yillarda yiliga 7–8 ta grant (hisob), ko'pi maktab va shifoxonalarga |
+| Ariza mehnati (5) | 2 | Hujjatlar to'plami kerak, tarkibi noma'lum; ehtiyot bahosi |
+| **Jami** | **70** | |
 
 ## Xavf va cheklovlar
 
-- **Shartlar eskirgan bo'lishi mumkin.** Yagona ochilgan rasmiy manba 2016-yil sanasi bilan turibdi (o'qilgani — uning 2026-yil 15-dekabrda saqlangan nusxasi).
-- **Hozircha byudjet tuzib bo'lmaydi.** Asosiy shartlar — hajm, muddat, ruxsat etilmagan xarajatlar — noma'lum; `ishonch: past` shuning uchun qo'yildi.
-- **Uskuna egasi oldindan hal qilinishi kerak.** Kurslar hamkor o'quv markazlarida o'tadi, ariza esa UZTIRA nomidan beriladi.
-- **Chet el mablag'ini olish tartibi bu yozuvda ko'rilmadi.** U navbatdagi G1-01 bandida, huquqiy yo'riqnomada yoziladi.
+- **Tajriba va audit.** Zimbabvedagi elchixona loyiha sohasida ikki yildan ortiq ish va ikki yillik audit qilingan hisobot so'raydi ([yo'riqnoma](https://www.mofa.go.jp/files/100334465.pdf)). O'zbekistonda ham shunday bo'lsa, asosiy to'siq shu.
+- **Faqat o'qitishga pul so'rash xavfli.** Maqsadi ko'rsatilgan grantlarning hammasi jihoz, uskuna yoki sanitariya uchun.
+- **Uskuna egasi.** Kurslar hamkor markazlarda o'tadi, ariza esa UZTIRA nomidan: uskuna kimda qolishi oldindan kelishiladi.
 
-Egasi elchixonadan aniqlashtirishi kerak:
-
-1. Ariza qabuli hozir ochiqmi, keyingi muddat qachon?
-2. Eng ko'p summa va valyuta qanday, qaysi xarajatlar qoplanmaydi?
-3. NNT uchun talablar qanday: tajriba yili, moliyaviy hisobot, hujjatlar, ariza shakli va tili?
-4. Kasbga o'qitish yoki raqamli ko'nikmalar uchun o'quv xonasini jihozlash dasturga to'g'ri keladimi?
-
-Egasi o'zi to'ldiradi: ustavda shu loyihaga mos maqsad bormi — [EGASI TO'LDIRADI: ustavdagi maqsad va faoliyat turlari].
-
-Keyingi tekshiruvda ochiladigan rasmiy sahifalar (bu safar ochilmadi):
-
-- [Yaponiya Tashqi ishlar vazirligining dastur bo'yicha umumiy yo'riqnomasi, PDF](https://www.mofa.go.jp/files/100334465.pdf) — hajm va ruxsat etilmagan xarajatlar shu yerda bo'lishi mumkin; bu umumiy qoida, O'zbekistondagi shart farq qilishi mumkin.
-- [Elchixonaning taraqqiyot yordami sahifasi, yaponcha](https://www.uz.emb-japan.go.jp/itpr_ja/cooperation.html) — joriy qabul haqida xabar bo'lishi mumkin.
-- [2023-yilgi imzolash marosimi](https://www.uz.emb-japan.go.jp/itpr_ru/kusanonesigning2023.html) — so'nggi oluvchilar va summalar uchun.
+Aniqlash kerak: ariza qabuli hozir ochiqmi va muddati; 2016-yilgi qoida o'zgarganmi; O'zbekistondagi eng ko'p summa va qoplanmaydigan xarajatlar (ish haqi, ijara, yo'l kira); tajriba yili va audit talabi; ariza shakli, tili va hujjatlari; qaror qancha vaqtda chiqishi.

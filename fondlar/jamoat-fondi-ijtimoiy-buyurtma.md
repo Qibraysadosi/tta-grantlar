@@ -21,6 +21,8 @@ manbalar:
   - "https://ngo.gov.uz/contests/social-orders"
   - "https://ngo.gov.uz/contests/social-orders/118"
   - "https://ngo.gov.uz/assets/contest_files/bcb56cd9-925f-96eb-7409-c746e18579c4_data_lang_.pdf"
+  - "https://lex.uz/docs/-2468214"
+  - "https://lex.uz/uz/docs/-7083841"
 tekshirilgan: 2026-12-22
 ishonch: orta
 moslik_bali: 80
@@ -37,13 +39,13 @@ Dastur ishlayapti: 2026-yilda 29 ta buyurtma chiqqan. Hozir ochiq tanlov yo'q ([
 
 ## Kim ariza bera oladi
 
-NNT va boshqa fuqarolik jamiyati institutlari: loyihani o'zi ishlab chiqib, fondga topshiradi ([dastur sahifasi](https://ngo.gov.uz/contests/social-orders)). Tashkilot yoshi, soliq qarzi va faol loyihaga oid talablar bu sahifada yozilmagan.
+NNT va boshqa fuqarolik jamiyati institutlari: loyihani o'zi ishlab chiqib, fondga topshiradi ([«Ijtimoiy sheriklik to'g'risida»gi Qonun, 21-modda](https://lex.uz/docs/-2468214)). Tashkilot yoshi, soliq qarzi va faol loyihaga oid talablar hali aniqlanmagan.
 
 **Mahalliy NNT uchun xulosa: bera oladi.**
 
 ## Nimani moliyalashtiradi va qancha
 
-2026-yilgi buyurtmalar 340 mln dan 2 mlrd so'mgacha, jami 25 mlrd so'm ([ro'yxat](https://ngo.gov.uz/contests/social-orders)). Bu — butun buyurtma summasi, bitta loyiha chegarasi ko'rsatilmagan. Buyurtmachi organ umumiy summaning 20 foizigacha qo'shimcha pul berishi mumkin.
+2026-yilgi buyurtmalar 340 mln dan 2 mlrd so'mgacha, jami 25 mlrd so'm ([ro'yxat](https://ngo.gov.uz/contests/social-orders)). Bu — butun buyurtma summasi, bitta loyiha chegarasi ko'rsatilmagan. Buyurtmachi organ umumiy summaning 20 foizigacha qo'shimcha pul berishi mumkin. Loyihada ish haqiga oid ikki soliq stavkasi 2027-yil 1-oktabrgacha 50 foizga kamaytirilgan ([PF-124, 5-band](https://lex.uz/uz/docs/-7083841)).
 
 29 buyurtmaning 11 tasi UZTIRA mavzulariga yaqin. Masalan:
 
@@ -59,7 +61,7 @@ NNT va boshqa fuqarolik jamiyati institutlari: loyihani o'zi ishlab chiqib, fond
 
 ## Qanday ariza beriladi
 
-Loyiha ngo.gov.uz platformasida topshiriladi. G'olibni Parlament komissiyasi aniqlaydi, keyin uch tomonlama shartnoma tuziladi: buyurtmachi organ, NNT va fond ([dastur sahifasi](https://ngo.gov.uz/contests/social-orders)).
+Loyiha ngo.gov.uz platformasida topshiriladi; platforma hujjatlarni davlat bazalaridan onlayn oladi ([PF-124, 14-band](https://lex.uz/uz/docs/-7083841)). G'olibni Parlament komissiyasi aniqlaydi, keyin uch tomonlama shartnoma tuziladi: buyurtmachi organ, NNT va fond.
 
 Qabul davrlari:
 
@@ -78,18 +80,18 @@ K01 (kasbga o'qitish) va K03 (ayollar) eng mos; K02, K04 va K07 mavzularida ham 
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 29 | Kasb, bandlik, ayollar, nogironlik va kovorking buyurtmalari bor |
-| Ariza beruvchi mosligi (20) | 14 | NNT bera oladi; faol loyiha to'sadimi — noma'lum |
+| Ariza beruvchi mosligi (20) | 14 | NNT bera oladi, bo'linma yutgan; faol loyiha to'sadimi — noma'lum |
 | Geografiya (15) | 15 | O'zbekiston davlat dasturi |
 | Grant hajmi (10) | 7 | Mos buyurtmalar 340 mln – 1,5 mlrd so'm, o'rta hajm |
 | Muddat qulayligi (10) | 7 | Har yili; keyingisi yozda kutiladi (taxmin) |
 | Yutish ehtimoli (10) | 6 | Bir buyurtmaga 7–8 ariza, davlat grantidan kam raqobat |
-| Ariza mehnati (5) | 2 | Shakli o'qilmagan; ehtiyotkor ball |
+| Ariza mehnati (5) | 2 | Buyurtma shartiga mos to'liq loyiha yoziladi (qonun, 21-modda) |
 | **Jami** | **80** | |
 
 ## Xavf va cheklovlar
 
 - **Mavzu va hududni davlat organi tanlaydi.** Kasbga o'qitish buyurtmalari Navoiy va Surxondaryo kabi viloyatlarda edi, joyda hamkor kerak bo'ladi.
-- **Mavzu oldindan shakllanadi.** Organlar buyurtmani kelgusi moliya yili uchun yuboradi. Kerakli mavzu bo'yicha hokimlik yoki vazirlikka taklif ertaroq kerak; bu — egasining qarori.
-- **Faol loyiha to'sishi mumkin.** [Davlat granti](jamoat-fondi-davlat-granti.md) nizomida bajarilayotgan buyurtma yangi arizani to'xtatadi. Bu yerda ham shundaymi — yurist bilan tekshirilsin.
+- **Mavzu oldindan shakllanadi.** Organlar buyurtmani kelgusi moliya yili uchun yuboradi. Boshqa yo'l — tashabbusli loyihani yil davomida bevosita organga berish ([tartib](../huquqiy/davlat-grantlari-tartibi.md)).
+- **Faol loyiha to'sishi mumkin.** [Davlat granti](jamoat-fondi-davlat-granti.md) nizomida bajarilayotgan buyurtma yangi arizani to'xtatadi. Bu yerda ham shundaymi — yurist tekshirsin.
 
-Aniqlash kerak: batafsil talablar, hujjatlar, baholash mezonlari va o'z hissa; bitta buyurtmada nechta g'olib bo'lishi. Bularning ko'pi tanlov sahifasidagi «Ijtimoiy buyurtma Nizomi»da bo'lishi kerak.
+Aniqlash kerak (fondning «Ijtimoiy buyurtma Nizomi»dan): kim to'siladi, hujjatlar, baholash ballari, o'z hissa, to'lov va hisobot muddati; bitta buyurtmada nechta g'olib bo'lishi (15/23 da bitta edi).

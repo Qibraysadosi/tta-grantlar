@@ -62,7 +62,13 @@ Ball biz so'ray oladigan summaga qo'yiladi:
 
 - fond oralig'i 5 000–50 000 dollar bilan kesishsa — 9–10; kesishmasa — `grant_min` bo'yicha; faqat `grant_max` ma'lum bo'lsa — `grant_max` bo'yicha;
 - chegaradagi son yuqori ballga kiradi (50 000 → 9–10);
-- kurs hammaga bitta va shu yerda turadi: [KURS: boshqaruvchi yozadi — 1 AQSh dollari = … so'm, … yevro; manba, sana].
+- kurs hammaga bitta va shu yerda turadi (O'zbekiston Markaziy banki, [cbu.uz](https://cbu.uz/uz/arkhiv-kursov-valyut/json/), 2026-12-22), so'mda:
+
+  | USD | EUR | GBP | CHF | JPY | CAD | AUD | CNY | KRW | TRY | SAR | AED |
+  |---|---|---|---|---|---|---|---|---|---|---|---|
+  | 12 071,14 | 12 923,36 | 15 437,78 | 13 930,92 | 74,73 | 8 371,11 | 7 825,72 | 1 800,48 | 9,06 | 234,65 | 3 217,86 | 3 286,63 |
+
+  Ya'ni 5 000–50 000 dollar ≈ 60–604 mln so'm ≈ 4 670–46 700 yevro.
 
 ### 5. Muddat qulayligi — 10
 

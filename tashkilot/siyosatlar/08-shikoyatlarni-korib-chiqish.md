@@ -12,9 +12,9 @@
 
 ## 1. Bu hujjat nima uchun kerak
 
-Norozi bo'lgan yoki qoidabuzarlikni ko'rgan odam buni kimga aytishini va keyin nima bo'lishini bilishi kerak. UZTIRA (keyingi o'rinlarda — assotsiatsiya) esa shikoyatlar orqali xatosini erta ko'radi va tuzatadi.
+Norozi bo'lgan yoki qoidabuzarlikni ko'rgan odam buni kimga aytishini va keyin nima bo'lishini bilishi kerak. UZTIRA (keyingi o'rinlarda — assotsiatsiya) esa xatosini erta ko'radi va tuzatadi.
 
-Xabar kanali hamma siyosat uchun bitta — shu hujjatdagi. Tekshirish tafsiloti har masalaning o'z siyosatida.
+Xabar kanali hamma siyosat uchun bitta, tekshirish tafsiloti har masalaning o'z siyosatida.
 
 Avval bizga kelish shart emas: odam davlat idorasiga, sudga yoki donorga ham murojaat qilishi mumkin. Qonun yoki grant shartnomasi qattiqroq talab qo'ysa, o'sha amal qiladi. «Jismoniy va yuridik shaxslarning murojaatlari to'g'risida»gi Qonun assotsiatsiyaga qanchalik tegishli — [TEKSHIRILSIN].
 
@@ -28,95 +28,83 @@ Avval bizga kelish shart emas: odam davlat idorasiga, sudga yoki donorga ham mur
 - hamkor, yetkazib beruvchi (tanlovda yutqazgani ham), donor;
 - guvoh va boshqa har kim.
 
-**Qoidalarni bajarishi shart** (hujjatda ular — **vakil**): Boshqaruv organi a'zolari, Rais, xodimlar, trenerlar, ko'ngillilar, loyihadagi hamkorning odamlari. Vakil firibgarlik yoki odamga zarar haqida xabar berishi shart. Hamkor loyihaga oid shikoyatni o'zi yopib qo'ymaydi, assotsiatsiyaga uzatadi; bu shartnomaga yoziladi.
+**Qoidalarni bajarishi shart** (hujjatda ular — **vakil**): Boshqaruv organi a'zolari, Rais, xodimlar (Toshkent viloyati bo'linmasida ham), trenerlar, ko'ngillilar, loyihadagi hamkorning odamlari. Vakil firibgarlik yoki odamga zarar haqida xabar berishi shart. Hamkor loyihaga oid shikoyatni o'zi yopib qo'ymaydi, eng kechi keyingi ish kuni (taklif) assotsiatsiyaga uzatadi, e'lonni (4-ilova) xonasiga osadi, o'ch olmaydi; bu shartnomaga yoziladi.
 
 ## 3. Asosiy tushunchalar
 
 | Tushuncha | Ma'nosi |
 |---|---|
-| Murojaat | og'zaki, yozma yoki elektron kelgan shikoyat, xabar, savol yoki taklif |
+| Murojaat | og'zaki, yozma yoki elektron shikoyat, qoidabuzarlik yoki xavf haqidagi xabar, savol yoki taklif |
 | Shikoyat | va'da bajarilmagani, qoida buzilgani yoki adolatsizlikdan norozilik; «shikoyat» so'zi aytilmasa ham |
-| Xabar | qoidabuzarlik yoki xavf haqida bildirish; uni guvoh ham beradi |
-| O'ch olish (qasos) | murojaat yoki guvohlik uchun odamni jazolash, unga bosim o'tkazish |
 | Raisga tegishli ish | Raisning o'zi, qarori, yaqin qarindoshi yoki u bilan bog'liq tashkilot (jumladan hamkor o'quv markazi) haqidagi murojaat |
+| Belgilangan a'zo | Boshqaruv organi tanlagan, Rais bilan bog'liq bo'lmagan a'zo (`04-moliyaviy-boshqaruv.md`) |
 
 ## 4. Qoidalar
 
 ### 4.1. Tamoyillar
 
 - **Oson.** Murojaat bepul; isbot, ism yoki maxsus shakl talab qilinmaydi.
-- **Xolis.** Hech kim o'zi, o'z qarori yoki yaqini haqidagi murojaatni ko'rmaydi.
+- **Xolis.** Hech kim o'zi, o'z qarori, yaqin qarindoshi yoki o'zi ishlaydigan hamkor haqidagi murojaatni ko'rmaydi.
 - **Ikki tomon eshitiladi.** Shikoyat — ayb isboti emas; shikoyat qilingan odamning ismi ham tarqatilmaydi.
 
 ### 4.2. Murojaat turlari va kim ko'radi
 
-| Tur | Misol (o'ylab topilgan) | Kim ko'radi | Batafsil |
-|---|---|---|---|
-| Xizmat sifati | dars qoldirildi, xona sovuq | Loyiha rahbari | — |
-| Adolatsiz tanlov: kurs, ish, xarid | mos nomzod sababsiz rad etildi | Halollik mas'uli | `03-xaridlar-tartibi.md` |
-| To'lov so'ralishi, korrupsiya, firibgarlik | bepul kurs uchun pul so'raldi | Halollik mas'uli | `01-korrupsiya-va-firibgarlikka-qarshi.md` |
-| Manfaatlar to'qnashuvi | xodim ukasining firmasini tanlab, buni aytmadi | Halollik mas'uli | `02-manfaatlar-toqnashuvi.md` |
-| Bola yoki zaif holatdagi odam xavfsizligi; jinsiy bezovtalik, ekspluatatsiya va zo'ravonlik (xodimga nisbatan ham) | trener o'quvchini urdi; baho evaziga uchrashuv so'raldi | Himoya mas'uli: 24 soat ichida (taklif), alohida yo'l (5.2-band) | `05-bolalar-va-zaif-guruhlar-himoyasi.md` |
-| Shaxsiy ma'lumot | ro'yxat guruhga tashlandi | Ma'lumotlar mas'uli: sizib chiqish darhol, qolgani 24 soat ichida (taklif) uzatiladi | `06-shaxsiy-malumotlar-himoyasi.md` |
-| Kamsitish, haqorat | nogironligi sababli kursga olinmadi, qulay sharoit rad etildi | Halollik mas'uli; bola yoki zaif holatdagi odamga zarar yetsa — Himoya mas'uli | `07-gender-tengligi-va-inklyuziya.md` |
+| Tur | Kim ko'radi | Batafsil |
+|---|---|---|
+| Xizmat sifati: dars qoldirildi, xona sovuq | Loyiha rahbari | — |
+| Adolatsiz tanlov: kurs, ish, xarid | Halollik mas'uli | xarid — `03-xaridlar-tartibi.md`; kurs va ish — `07-gender-tengligi-va-inklyuziya.md` |
+| Bepul xizmat uchun pul so'ralishi, korrupsiya, firibgarlik | Halollik mas'uli | `01-korrupsiya-va-firibgarlikka-qarshi.md` |
+| Manfaatlar to'qnashuvi: xodim ukasining firmasini tanlab, buni aytmadi | Halollik mas'uli | `02-manfaatlar-toqnashuvi.md` |
+| Bola yoki zaif holatdagi odam xavfsizligi; jinsiy bezovtalik, ekspluatatsiya va zo'ravonlik (xodimga nisbatan ham) | Himoya mas'uli, alohida yo'l bilan (5.2-band) | `05-bolalar-va-zaif-guruhlar-himoyasi.md` |
+| Shaxsiy ma'lumot: ro'yxat guruhga tashlandi | Ma'lumotlar mas'uli: sizib chiqish darhol, qolgani 24 soat ichida (taklif) uzatiladi | `06-shaxsiy-malumotlar-himoyasi.md` |
+| Kamsitish, haqorat, qulay sharoit rad etilishi | Halollik mas'uli; bolaga nisbatan bo'lsa yoki zaif holatdagi odamga zarar yetsa — Himoya mas'uli | `07-gender-tengligi-va-inklyuziya.md` |
 
-Bir necha tur bo'lsa, avval odam xavfsizligi ko'riladi. Jadvalda yo'q masalani (masalan, ish haqi) Halollik mas'uli ko'radi.
+Bir necha tur bo'lsa, avval odam xavfsizligi ko'riladi. Jadvalda yo'q masalani Halollik mas'uli ko'radi.
 
 | Murojaat kim haqida | Kim yuritadi |
 |---|---|
-| Loyiha rahbari | Halollik mas'uli |
-| Himoya mas'uli yoki Ma'lumotlar mas'uli | Rais |
+| Loyiha rahbari yoki Moliya mas'uli | Halollik mas'uli |
+| Himoya mas'uli yoki Ma'lumotlar mas'uli | Rais; ish Raisga ham tegishli bo'lsa — belgilangan a'zo |
 | Halollik mas'uli yoki bir necha mas'ul | Boshqaruv organi, ishni boshqa kishiga topshiradi |
-| Rais (Raisga tegishli ish) | Boshqaruv organi, Rais qatnashmaydi; hamkor markazdagi oddiy xizmat masalasini Loyiha rahbari hal qiladi |
-| Boshqaruv organi a'zosi | Boshqaruv organi, o'sha a'zosiz |
+| Raisga tegishli ish | odatdagi mas'ul ko'radi (himoya ishini — darhol, 5.2-band), Rais o'rniga Boshqaruv organi qaror qiladi; hamkor markazdagi oddiy xizmat masalasini Loyiha rahbari hal qiladi |
+| Mas'ulning yaqin qarindoshi yoki mas'ul ishlaydigan hamkor | Boshqaruv organi tayinlagan boshqa odam |
+| Boshqaruv organi a'zosi yoki u bilan bog'liq hamkor | Boshqaruv organi, o'sha a'zosiz; kvorum yetmasa — 02-siyosat, 4.2-band |
 
-Rais yoki Halollik mas'uli haqidagi murojaatni bevosita Boshqaruv organiga berish mumkin: [EGASI TO'LDIRADI: Rais bo'lmagan a'zoning telefoni yoki e-maili]. Umumiy kanalga tushgani shu kuni (taklif) uzatiladi.
+Rais, Halollik mas'uli yoki hamkor markaz rahbari haqidagi murojaatni bevosita belgilangan a'zoga berish mumkin: [EGASI TO'LDIRADI: telefoni yoki e-maili]. U olinganini tasdiqlaydi va ishni Boshqaruv organiga olib chiqadi. Umumiy kanalga tushgani unga shu kuni (taklif) uzatiladi.
 
 ### 4.3. Kanallar
 
-Kamida uchta kanal (taklif) kerak, bittasidan internetsiz va yozmasdan foydalansa bo'lsin. Hozirgi holat: [EGASI TO'LDIRADI: quyidagilardan qaysi biri ishlayapti].
+Kamida uchta kanal (taklif) kerak, bittasidan internetsiz va yozmasdan foydalansa bo'lsin; hammasi nogironligi bor odamga ham qulay qilinadi. Hozirgi holat: [EGASI TO'LDIRADI: quyidagilardan qaysi biri ishlayapti].
 
-| Kanal | Qaysi odamga qulay | Qoidasi | Aniq joyi |
-|---|---|---|---|
-| Og'zaki | yozishi qiyin yoki interneti yo'q | istalgan vakilga aytiladi, u 5-ilovani to'ldirib, o'qib beradi | [EGASI TO'LDIRADI: Halollik mas'uli qabul qiladigan xona, kun, soat] |
-| Quti | ismsiz yozadigan | qulflanadi, kamera va xodim stolidan uzoqda turadi; Halollik mas'uli haftada ikki marta (taklif) guvoh oldida ochadi | [EGASI TO'LDIRADI: bino, qavat, joy] |
-| Telefon, SMS | uzoqda yashaydigan yoki yurishi qiyin | Halollik mas'uli javob beradi, suhbatni 5-ilovaga yozadi | [EGASI TO'LDIRADI: raqam, soatlar] |
-| E-mail, sayt shakli yoki xat | hujjat qo'shadigan | faqat Halollik mas'uli ochadi | [EGASI TO'LDIRADI: e-mail, saytda shakl bormi, pochta manzili] |
+| Kanal | Qoidasi | Aniq joyi |
+|---|---|---|
+| Og'zaki | istalgan vakilga aytiladi, u 5-ilovani to'ldirib, o'qib beradi. Imo-ishora tarjimonini assotsiatsiya topadi va haqini to'laydi (taklif), tarjimon ham sir saqlaydi. Tushunishi qiyin odam ishongan odami bilan keladi, u bilan shoshilmay, sodda tilda gaplashiladi | [EGASI TO'LDIRADI: Halollik mas'uli qabul qiladigan xona, kun, soat] |
+| Quti | qulflanadi; kamera va xodim stolidan uzoqda, zinasiz joyda, aravachadagi odam qo'li yetadigan balandlikda turadi. Yonida katta shriftdagi 1-ilova va ruchka bo'ladi, ustiga «Xavf bo'lsa, qutiga tashlamang, qo'ng'iroq qiling» deb yoziladi. Halollik mas'uli haftada ikki marta (taklif) guvoh oldida ochadi | [EGASI TO'LDIRADI: bino, qavat, joy] |
+| Telefon, SMS | Halollik mas'uli javob beradi, suhbatni 5-ilovaga yozadi, so'ralsa, o'zi qayta qo'ng'iroq qiladi. Eshitishi yoki gapirishi qiyin odam SMS yoki imo-ishora tilida video yuboradi | [EGASI TO'LDIRADI: raqam, soatlar] |
+| E-mail, sayt shakli yoki xat | faqat Halollik mas'uli ochadi; shakl ekrandagi yozuvni o'qiydigan dasturga mos bo'ladi | [EGASI TO'LDIRADI: e-mail, saytda shakl bormi, pochta manzili] |
 
-E'lon (4-ilova) har o'quv xonasida turadi, birinchi darsda ovoz chiqarib o'qiladi. Odam o'ziga qulay tilda murojaat qiladi.
-
-**Nogironligi bor odam uchun qulay shakl:**
-
-- matnlar katta shriftda va ekran o'quvchi dasturga mos faylda ham bo'ladi, so'ralsa o'qib beriladi;
-- eshitishi yoki gapirishi qiyin odam SMS yozadi yoki imo-ishora tarjimoni bilan keladi; haqini assotsiatsiya to'laydi (taklif), tarjimon ham sir saqlaydi;
-- quti zinasiz joyda, aravachadagi odam qo'li yetadigan balandlikda turadi.
+E'lon (4-ilova) har o'quv xonasi, kovorking va tadbirda turadi, birinchi darsda ovoz chiqarib o'qiladi, onlayn darsda ekranda ko'rsatiladi. Odam o'ziga qulay tilda murojaat qiladi. Vakilga messenjerda yozilgan shikoyat ham qabul qilinadi va 5-ilovaga ko'chiriladi.
 
 ### 4.4. Anonim murojaat
 
-Ismsiz murojaat ham boshqalari kabi ko'riladi. Yozgan odamdan qayta so'rab bo'lmaydi, shuning uchun sana, joy va hujjatni aniq yozish kerak. U murojaatga o'zi tanlagan to'rtta raqamni (taklif) qo'shsa, natijani telefonda shu raqamlarni aytib so'raydi. Uning kimligini qidirish taqiqlanadi. Ma'lumot yetmasa, ish yopiladi, lekin reyestrda qoladi.
+Ismsiz murojaat ham boshqalari kabi ko'riladi; qayta so'rab bo'lmagani uchun sana, joy va hujjat aniq yozilishi kerak. Odam o'zi tanlagan to'rtta raqamni (taklif) qo'shsa, natijani telefonda sana va shu raqamlarni aytib so'raydi. Uning kimligini qidirish taqiqlanadi. Ma'lumot yetmasa, ish yopiladi, lekin reyestrda qoladi.
 
 ### 4.5. Maxfiylik va himoya
 
 - Murojaat qilgan odamning ismini faqat ishni ko'rayotganlar biladi. U reyestrga yozilmaydi, donorga aytilmaydi.
 - Ism faqat odam rozi bo'lsa, hayotga xavf tug'ilsa yoki qonun talab qilsa ochiladi. Vakil to'liq sir saqlashga va'da bermaydi, kimga aytishini tushuntiradi.
-- **O'ch olish taqiqlanadi:** murojaat yoki guvohlik uchun kursdan chiqarish, bahoni tushirish, sertifikatni bermaslik, ishdan bo'shatish, haqni kamaytirish, shartnomani uzish, qo'rqitish, «shikoyatingni qaytarib ol» deyish.
+- **O'ch olish (qasos) taqiqlanadi:** bizga, donorga yoki davlat idorasiga murojaat qilgani yoki guvohlik bergani uchun kursdan chiqarish, bahoni tushirish, sertifikatni bermaslik, ishdan bo'shatish, haqni kamaytirish, shartnomani uzish, qo'rqitish, «shikoyatingni qaytarib ol» deyish.
+- **Har qanday xodimni bo'shatish yoki haqini kamaytirishdan oldin** Halollik mas'ulining yozma fikri olinadi; u kim murojaat qilganini aytmaydi.
 
 **Himoya choralari** odam bilan kelishib tanlanadi:
 
 - boshqa guruh yoki trenerga o'tkazish, imtihonni boshqa odam olishi;
 - shikoyat qilingan vakilni bu odamga rahbarlik qilish va uni baholashdan vaqtincha chetlatish;
-- 6 oy (taklif) davomida murojaat qilgan xodimni bo'shatish yoki haqini kamaytirishdan oldin Halollik mas'ulining yozma fikrini olish;
 - javobdan 1 va 3 oy keyin (taklif) bosim bor-yo'qligini so'rash.
 
 ### 4.6. Nima shikoyat emas
 
-| Nima | Nima qilinadi |
-|---|---|
-| Savol: «Kurs qachon boshlanadi?» | vakil 3 ish kunida (taklif) javob beradi, reyestrga yozilmaydi |
-| Taklif: «Dars kechqurun bo'lsa» | Loyiha rahbari ro'yxatga yozadi, yarim yillik xulosada ko'riladi |
-| Boshqa tashkilotning ishi, masalan hamkorning loyihadan tashqari kursi | odam o'sha tashkilotga yo'naltiriladi |
-
-Ikkilansangiz, shikoyat deb qabul qiling.
+Savol, taklif va boshqa tashkilotning ishi 5-ilovadagi jadval bo'yicha hal qilinadi. Ikkilansangiz, shikoyat deb qabul qiling. Loyihadan tashqari kursdagi xavf, bezovtalik yoki zo'ravonlik haqidagi xabar ham qabul qilinadi (5.2-band).
 
 **Bila turib yolg'on xabar** berish taqiqlanadi. Vijdonan berilgan xabar tasdiqlanmasa ham, odam jazolanmaydi; yolg'on ataylab aytilganini assotsiatsiya isbotlaydi.
 
@@ -124,30 +112,28 @@ Ikkilansangiz, shikoyat deb qabul qiling.
 
 ### 5.1. Bosqichlar
 
-Muddat murojaat olingan, qutida esa ochilgan kundan hisoblanadi. Kechiktirib bo'lmaydigan ish (masalan, kurs boshlanishiga oid) navbatsiz ko'riladi.
+Muddat murojaat olingan, qutida esa ochilgan kundan hisoblanadi. Kechiktirib bo'lmaydigan ish — kursga olinmaslik, qulay sharoit rad etilishi, xarid natijasiga e'tiroz (03-tartib) — 5 ish kunida (taklif) hal qilinadi; ungacha odamning joyi saqlanadi, shartnoma imzolanmaydi.
 
 | Bosqich | Kim | Nima qiladi | Muddat (taklif) |
 |---|---|---|---|
 | 1. Qabul | murojaatni olgan vakil | yozadi, Halollik mas'uliga uzatadi; o'zi tekshirmaydi, shikoyat qilingan odamni ogohlantirmaydi | darhol, eng kechi keyingi ish kuni |
 | 2. Tasdiqlash | Halollik mas'uli | reyestrga yozadi, 4.2-banddagi mas'ulga beradi, aloqa qoldirgan odamga olinganini aytadi | 3 ish kuni |
 | 3. Dastlabki ko'rib chiqish | o'sha mas'ul | hujjatlarni ko'radi, tomonlarni eshitadi, asos bor-yo'qligini yozadi | 10 ish kuni |
-| 4. Qaror | xizmat sifati — Loyiha rahbari; qolgani — Rais yoki Boshqaruv organi (4.2-band) | chorani, kim va qachongacha bajarishini belgilaydi | yakuniy javobgacha |
+| 4. Qaror | xizmat sifati — Loyiha rahbari; o'z ma'lumoti haqidagi so'rov — Ma'lumotlar mas'uli; qolgani, asossiz deb yopish ham — Rais yoki Boshqaruv organi (4.2-band) | chorani (7-bo'lim), kim va qachongacha bajarishini belgilaydi | yakuniy javobgacha |
 | 5. Yakuniy javob | ishni ko'rgan mas'ul | natija, sabab, chora va qayta ko'rish yo'lini aytadi (3-ilova) | 30 kalendar kun; cho'zilsa, sababi yozma aytiladi |
 | 6. Qayta ko'rish | 5.3-banddagi kishi | ishni boshidan ko'radi | so'ralgach 30 kalendar kun |
 | 7. Yopish | Halollik mas'uli | chora bajarilganini tekshiradi | qarordagi muddat |
 
-Joyida hal qilingan oddiy masalaga reyestrdagi bitta satr yetadi.
-
-Firibgarlik 01-siyosatning 5.3-bandi, manfaatlar to'qnashuvi 02-siyosatning 5.2-bandi bo'yicha ko'riladi: muddatlar bir xil, donorga xabar berish ham o'sha yerda.
+Firibgarlik 01-siyosatning 5.3-bandi, manfaatlar to'qnashuvi 02-siyosatning 5.2-bandi bo'yicha ko'riladi va donorga aytiladi.
 
 ### 5.2. Alohida yo'l: odamga xavf, jinsiy bezovtalik, zo'ravonlik
 
 1. Hayotga xavf bo'lsa, vakil darhol favqulodda xizmatni chaqiradi.
-2. Gapni eshitgan yoki o'qigan vakil uni shu kunning o'zida, eng kechi 24 soatda (taklif) Himoya mas'uliga yuzma-yuz yoki telefonda aytadi, messenjerda yozmaydi. Umumiy kanalga tushganini Halollik mas'uli shu muddatda uzatadi.
+2. Gapni eshitgan yoki o'qigan vakil uni shu kunning o'zida, eng kechi 24 soatda (taklif) Himoya mas'uliga yuzma-yuz yoki telefonda aytadi, messenjerda yozmaydi. Umumiy kanalga tushganini Halollik mas'uli shu muddatda uzatadi. Katta yoshli odam ismini aytishni istamasa, xabar ismsiz beriladi.
 3. 5-ilova emas, 05-siyosatdagi 3-ilova to'ldiriladi. Vakil so'roq qilmaydi, dalil yig'maydi, tomonlarni yuzlashtirmaydi va yarashtirmaydi.
 4. Umumiy reyestrga faqat raqam, sana va «himoya» so'zi yoziladi. Tasdiq va javobni Himoya mas'uli beradi.
 
-Himoya mas'uli haqidagi xabar shu muddatda Raisga, Raisga tegishlisi Boshqaruv organiga beriladi.
+Rais yoki u bilan bog'liq markaz haqidagi xabarni ham avval Himoya mas'uli oladi va odamni darhol himoya qiladi; Raisning o'rnida belgilangan a'zo ishlaydi, qarorni Boshqaruv organi Raissiz qabul qiladi (05-siyosat, 5.2-band). Himoya mas'uli haqidagisi shu muddatda 4.2-banddagi odamga beriladi.
 
 ### 5.3. Javobdan norozi bo'lsa
 
@@ -156,8 +142,8 @@ Qayta ko'rish javobdan keyin 30 kalendar kun (taklif) ichida yozma yoki og'zaki 
 | Avvalgi qaror kimniki | Kim qayta ko'radi |
 |---|---|
 | Loyiha rahbari yoki Ma'lumotlar mas'uli | Rais; Raisga tegishli ishda — Boshqaruv organi |
-| Rais | Boshqaruv organi |
-| Boshqaruv organi | qarorda qatnashmagan a'zo va tashqi mutaxassis (taklif) |
+| Rais yoki uning o'rnida qaror qilgan a'zo | Boshqaruv organi, shu odamsiz |
+| Boshqaruv organi | qarorda qatnashmagan a'zo yoki tashqi mutaxassis (taklif) |
 
 Javobda tashqi yo'llar ham aytiladi (1-bo'lim). Qaysi masala qaysi idoraga tegishli — [TEKSHIRILSIN].
 
@@ -165,23 +151,22 @@ Javobda tashqi yo'llar ham aytiladi (1-bo'lim). Qaysi masala qaysi idoraga tegis
 
 | Rol | Shu tartib bo'yicha vazifasi |
 |---|---|
-| Boshqaruv organi | tartibni tasdiqlaydi, Raisga tegishli ishni ko'radi, Rais qarorini qayta ko'radi, yarim yillik xulosani ko'radi |
+| Boshqaruv organi | tartibni tasdiqlaydi, Raisga tegishli ishda qaror qiladi, Rais qarorini qayta ko'radi, yarim yillik xulosani oladi |
 | Rais | kanallarga mablag' va vaqt ajratadi, qaror qiladi |
 | Halollik mas'uli | kanal va reyestrni yuritadi, muddatlarni kuzatadi, Boshqaruv organiga bevosita murojaat qila oladi |
 | Himoya mas'uli | odam xavfsizligi haqidagi xabarlarni alohida yuritadi |
 | Ma'lumotlar mas'uli | shaxsiy ma'lumot haqidagi murojaatni ko'radi, reyestr maxfiyligini tekshiradi |
 | Loyiha rahbari | xizmat sifatiga oid murojaatni hal qiladi, e'lonni osadi, tushuntiradi |
-| Moliya mas'uli | tekshiruvga hujjat beradi, shubhali to'lovni to'xtatib turadi |
+| Moliya mas'uli | tekshiruvga hujjat beradi, shubhali to'lovni to'xtatib turadi; gumon uning o'zi haqida bo'lsa, o'rnida Rais yoki belgilangan a'zo ishlaydi (01-siyosat, 5.3-band) |
 
-Bir kishi bir necha rolni olishi mumkin, lekin Halollik mas'uli va Himoya mas'uli Rais bo'lmaydi. Halollik mas'uli yo'q kunlarda uning o'rnini bosadi: [EGASI TO'LDIRADI: kim; Rais emas].
+Bir kishi bir necha rolni olishi mumkin, lekin Halollik mas'uli va Himoya mas'uli Rais bo'lmaydi, Halollik mas'uli Loyiha rahbari yoki Moliya mas'uli ham bo'lmaydi (taklif). Halollik mas'uli yo'q kunlarda uning o'rnini bosadi: [EGASI TO'LDIRADI: kim; Rais emas]. Imkon bo'lsa, biri ayol, biri erkak bo'ladi: odam kimga aytishni tanlaydi.
 
 ## 7. Qoida buzilganda
 
-Buzilish: murojaatni olmaslik, yashirish yoki yo'qotish, ismni oshkor qilish, o'ch olish, o'zi haqidagi ishda qatnashish, javobni sababsiz kechiktirish, bila turib yolg'on xabar berish.
+Buzilish: murojaatni olmaslik, yashirish, yo'qotish, ismni oshkor qilish, o'ch olish, o'zi haqidagi ishda qatnashish, javobni sababsiz kechiktirish, bila turib yolg'on xabar berish.
 
 - O'ch olish haqidagi xabar navbatsiz ko'riladi. Tasdiqlansa, zarar tiklanadi: odam kursga yoki ishga qaytariladi, ushlab qolingan haq yoki sertifikat beriladi.
 - Xodimga chora — ogohlantirishdan mehnat shartnomasini bekor qilishgacha, Mehnat kodeksi [TEKSHIRILSIN] bo'yicha. Trener, ko'ngilli yoki hamkor bilan kelishuv bekor qilinishi mumkin, qatnashchi ogohlantiriladi.
-- Chorani Rais, Raisga yoki Boshqaruv organi a'zosiga tegishli ishda Boshqaruv organi belgilaydi.
 
 ## 8. Yozuvlar va saqlash
 
@@ -190,17 +175,17 @@ Buzilish: murojaatni olmaslik, yashirish yoki yo'qotish, ismni oshkor qilish, o'
 | Ismsiz reyestr (2-ilova) | Halollik mas'uli | Rais, Boshqaruv organi |
 | Murojaat, hujjatlar, javob nusxasi | Halollik mas'uli | faqat shu ishni ko'rayotganlar |
 | Himoya xabarlari | Himoya mas'uli, alohida | 05-siyosat bo'yicha |
-| Halollik mas'uli haqidagi ish | Boshqaruv organi topshirgan kishi | Boshqaruv organi |
+| Rais, Halollik mas'uli yoki Boshqaruv organi a'zosi haqidagi ish | ishni ko'rayotgan odam (4.2-band), alohida | Boshqaruv organi, shu odamsiz |
 
-Qog'oz qulflanadigan javonda, fayl parolli papkada turadi. Murojaat mazmuni messenjer guruhiga va ochiq jadvalga yozilmaydi (`06-shaxsiy-malumotlar-himoyasi.md`). Saqlash muddati: grant shartnomasidagi muddat, lekin kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN].
+Qog'oz qulflanadigan javonda, fayl parolli papkada turadi. Murojaat mazmuni messenjer guruhiga va ochiq jadvalga yozilmaydi (`06-shaxsiy-malumotlar-himoyasi.md`). Saqlash muddati: grant shartnomasidagi muddat, lekin loyiha yoki ish yopilgach kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN].
 
 ## 9. Ko'rib chiqish va yangilash
 
 **Saboq olish.** Yarim yilda bir marta (taklif) Halollik mas'uli Boshqaruv organiga bir betlik xulosa beradi: qaysi turdan nechtasi kelgan, nechtasi muddatida yopilgan, nima takrorlangan, nima o'zgartirilgan; himoya ishlarining faqat soni yoziladi. Murojaat kelmagan bo'lsa, kanal ishlashi va odamlar uni bilishi tekshiriladi.
 
-Keyin «Siz aytdingiz — biz o'zgartirdik» degan e'lon xonalarga osiladi va uztira.uz saytiga qo'yiladi. Unda ism, guruh va aniq hodisa yozilmaydi, 5 dan kichik son (taklif) «5 dan kam» deb ko'rsatiladi.
+Keyin «Siz aytdingiz — biz o'zgartirdik» degan e'lon xonalarga va uztira.uz saytiga qo'yiladi: ism, guruh va aniq hodisasiz, 5 dan kichik son (taklif) «5 dan kam» deb.
 
-Tartib yiliga kamida bir marta (taklif), og'ir hodisadan keyin, qonun yoki donor talabi o'zgarganda ko'rib chiqiladi. O'zgarishni Boshqaruv organi tasdiqlaydi, vakillar imzo qo'yib tanishadi.
+Tartib yiliga kamida bir marta (taklif), og'ir hodisadan keyin, qonun yoki donor talabi o'zgarganda ko'rib chiqiladi. O'zgarishni Boshqaruv organi tasdiqlaydi, vakillar imzo qo'yib tanishadi va 05-siyosatdagi treningda 5-ilovani to'ldirib mashq qiladi.
 
 ## Ilovalar
 
@@ -208,7 +193,7 @@ Blankalar chop etib to'ldiriladi, 2-ilova varaqning eniga. To'ldirilgan nusxada 
 
 ### 1-ilova. Murojaat shakli
 
-*Bilmagan savolingizni bo'sh qoldiring. Isbot shart emas. Ism va aloqa faqat javob berish uchun kerak. Yozish qiyin bo'lsa, xodim yozib beradi. Shaklni qutiga tashlang yoki xodimga bering.*
+*Bilmagan savolingizni bo'sh qoldiring. Isbot shart emas. Ism va aloqa faqat javob berish uchun kerak. Yozish qiyin bo'lsa, xodim yozib beradi. Shaklni qutiga tashlang yoki xodimga bering, u sizga olingani haqida varaqcha beradi.*
 
 | Savol | Javobingiz |
 |---|---|
@@ -220,7 +205,7 @@ Blankalar chop etib to'ldiriladi, 2-ilova varaqning eniga. To'ldirilgan nusxada 
 | Nima qilinishini xohlaysiz? | |
 | Siz kimsiz? | ☐ qatnashchi ☐ ota-ona yoki vasiy ☐ xodim ☐ ko'ngilli ☐ hamkor ☐ yetkazib beruvchi ☐ donor ☐ boshqa |
 | Ismingiz va aloqa (ixtiyoriy) | ☐ ismsiz qolaman |
-| Ismsiz bo'lsa, o'zingiz tanlagan to'rtta raqam (taklif). Natijani telefonda shu raqamlarni aytib so'raysiz | |
+| Ismsiz bo'lsa, o'zingiz tanlagan to'rtta raqam (taklif; 1234 yoki tug'ilgan yilingizni yozmang). Natijani telefonda sana va shu raqamlarni aytib so'raysiz | |
 | Javobni qanday olmoqchisiz? | ☐ telefon ☐ SMS ☐ xat ☐ e-mail ☐ yuzma-yuz ☐ javob kerak emas |
 | Sizga qulay sharoit kerakmi? | ☐ katta shrift ☐ o'qib berish ☐ imo-ishora tarjimoni ☐ boshqa: |
 | Sana | |
@@ -232,11 +217,11 @@ Blankalar chop etib to'ldiriladi, 2-ilova varaqning eniga. To'ldirilgan nusxada 
 
 ### 2-ilova. Murojaatlar reyestri
 
-Yuritadi: Halollik mas'uli. Ism, telefon va odamni tanitadigan tafsilot yozilmaydi; ismsiz murojaatda № yoniga odam tanlagan to'rtta raqam qo'yiladi. Himoya ishida faqat raqam, sana va «himoya», Rais yoki Halollik mas'uli haqidagi ishda faqat raqam, sana va «Boshqaruv organida» deb yoziladi. Muddatlar — taklif. «Namuna» satri o'ylab topilgan.
+Yuritadi: Halollik mas'uli. Ism, telefon va odamni tanitadigan tafsilot yozilmaydi; ismsiz murojaatda № yoniga odam tanlagan to'rtta raqam qo'yiladi. Himoya ishida faqat raqam, sana va «himoya» deb yoziladi. Joyida hal qilingan oddiy masalaga bitta satr yetadi. Rais yoki Halollik mas'uli haqidagi ish yopilmaguncha bu yerga yozilmaydi, alohida varaqda yuritiladi (8-bo'lim). Muddatlar — taklif. «Namuna» satri o'ylab topilgan.
 
-| № | Olingan sana, kanal | Turi (4.2-band) | Qisqa mazmuni | Kim ko'radi | Tasdiqlandi (3 ish kuni) | Dastlabki ko'rildi (10 ish kuni) | Natija va chora | Javob berildi (30 kalendar kun); qayta ko'rish | Chora bajarildi, saboq |
+| № | Olingan sana, kanal | Turi (4.2-band); kimdan: qatnashchi, xodim, hamkor; ayol yoki erkak, aytgan bo'lsa | Qisqa mazmuni | Kim ko'radi | Tasdiqlandi (3 ish kuni) | Dastlabki ko'rildi (10 ish kuni) | Natija va chora | Javob berildi (30 kalendar kun); qayta ko'rish | Chora bajarildi, saboq |
 |---|---|---|---|---|---|---|---|---|---|
-| namuna | 09.03, quti | xizmat sifati | ikki dars ogohlantirmay qoldirilgan | Loyiha rahbari | 11.03 | 18.03 | tasdiqlandi; darslar qayta o'tiladi | 25.03; so'ralmadi | 15.04; dars qolsa, bir kun oldin aytiladi |
+| namuna | 09.03, quti | xizmat sifati; qatnashchi | ikki dars ogohlantirmay qoldirilgan | Loyiha rahbari | 11.03 | 18.03 | tasdiqlandi; darslar qayta o'tiladi | 25.03; so'ralmadi | 15.04; dars qolsa, bir kun oldin aytiladi |
 | 1 | | | | | | | | | |
 | 2 | | | | | | | | | |
 | 3 | | | | | | | | | |
@@ -280,35 +265,45 @@ Yuritadi: Halollik mas'uli. Ism, telefon va odamni tanitadigan tafsilot yozilmay
 >
 > Rol, ism, imzo, sana: ______________________________
 
-### 4-ilova. Kurs xonasiga osiladigan e'lon
+### 4-ilova. Xonaga osiladigan e'lon
 
-*Katta shriftda bir betga chop etiladi. Aloqa joylari 05-siyosatdagi 5-ilova bilan bir xil bo'lsin.*
+*Katta shriftda (16–17 punkt) bir betga chop etiladi, kerak bo'lsa, rus va qoraqalpoq tilida ham. 05-siyosatdagi 5-ilova bilan yonma-yon osiladi, aloqa joylari bir xil bo'lsin.*
 
 **Shikoyatingiz bormi? Bizga ayting**
 
-Darsdan norozi bo'lsangiz, bepul kurs uchun pul yoki sovg'a so'rashsa, sizni haqorat qilishsa yoki kamsitishsa, bizga ayting. Bu bepul, isbot kerak emas.
+Dars yomon o'tilsa, bepul kurs uchun pul yoki sovg'a so'rashsa, sizni haqorat qilishsa yoki kamsitishsa, kimdir noo'rin gapirsa, tegsa yoki baho evaziga uchrashuv so'rasa, bizga ayting. Bu bepul, isbot kerak emas.
 
 **Qanday aytasiz:**
 
 - istalgan xodimga og'zaki ayting, u yozib oladi;
-- telefon yoki SMS: [EGASI TO'LDIRADI: raqam];
+- telefon yoki SMS: [EGASI TO'LDIRADI: raqam, soatlar];
 - quti: [EGASI TO'LDIRADI: joyi];
 - e-mail: [EGASI TO'LDIRADI: manzil].
 
-Shikoyatni Halollik mas'uli ko'radi. Gap uning o'zi yoki Rais haqida bo'lsa, Boshqaruv organiga ayting: [EGASI TO'LDIRADI: telefon].
+Shikoyatni o'quv markazi emas, UZTIRA assotsiatsiyasining Halollik mas'uli qabul qiladi: [EGASI TO'LDIRADI: ismi]. Gap uning o'zi, assotsiatsiya raisi yoki markaz rahbari haqida bo'lsa, boshqaruv organi a'zosiga ayting: [EGASI TO'LDIRADI: belgilangan a'zoning ismi, telefoni].
 
-Ismingizni aytmasangiz ham bo'ladi. Aytsangiz, begonalarga bildirmaymiz. Shikoyat uchun sizni kursdan chiqarishmaydi va jazolashmaydi. Yozish yoki gapirish qiyin bo'lsa, yordam beramiz.
+Ismsiz ham bo'ladi: to'rtta raqam tanlab qo'shing, natijani telefonda sana va shu raqamlarni aytib so'raysiz. Ismingizni aytsangiz, uni faqat shikoyatni ko'radiganlar biladi. Boshqaga faqat hayotga xavf bo'lsa yoki qonun talab qilsa aytamiz.
 
-3 ish kunida (taklif) xabaringizni olganimizni, 30 kunda (taklif) natijasini aytamiz. Rozi bo'lmasangiz, qayta ko'rishni so'rang.
+Shikoyat uchun sizni kursdan chiqarishmaydi va jazolashmaydi. Yozish yoki gapirish qiyin bo'lsa, yordam beramiz.
 
-**Sizga yoki bolaga xavf bo'lsa, kutmang:**
+3 ish kunida (taklif) xabaringizni olganimizni, 30 kunda (taklif) natijasini aytamiz. Rozi bo'lmasangiz, qayta ko'rishni so'rang. Davlat idorasiga, sudga yoki donorga ham murojaat qilishingiz mumkin: [EGASI TO'LDIRADI: donorning shikoyat manzili].
 
-- Himoya mas'uli: [EGASI TO'LDIRADI: telefon];
+**Sizga yoki bolaga xavf bo'lsa yoki kimdir noo'rin tegsa, kutmang:**
+
+- Himoya mas'uli: [EGASI TO'LDIRADI: ismi, telefon];
 - favqulodda xizmat: [EGASI TO'LDIRADI: raqam].
 
 ### 5-ilova. Og'zaki murojaatni yozib olish varag'i
 
-Vakil to'ldiradi. Gap bola yoki zaif holatdagi odamga xavf, jinsiy bezovtalik, ekspluatatsiya yoki zo'ravonlik haqida bo'lsa, bu varaq emas, 05-siyosatdagi 3-ilova to'ldiriladi va shu kuni, eng kechi 24 soatda (taklif) Himoya mas'uliga beriladi.
+**Avval aniqlang: bu shikoyatmi?** Ikkilansangiz, shikoyat deb qabul qiling.
+
+| Nima | Nima qilinadi |
+|---|---|
+| Savol: «Kurs qachon boshlanadi?» | vakil 3 ish kunida (taklif) javob beradi, reyestrga yozilmaydi |
+| Taklif: «Dars kechqurun bo'lsa» | Loyiha rahbari ro'yxatga yozadi, yarim yillik xulosada ko'riladi |
+| Boshqa tashkilotning ishi, masalan hamkorning loyihadan tashqari kursi | odam o'sha tashkilotga yo'naltiriladi; xavf, jinsiy bezovtalik yoki zo'ravonlik bo'lsa, baribir 5.2-band qo'llanadi |
+
+**Varaqni** vakil to'ldiradi. Gap bola yoki zaif holatdagi odamga xavf, jinsiy bezovtalik, ekspluatatsiya yoki zo'ravonlik haqida bo'lsa, bu varaq emas, 05-siyosatdagi 3-ilova to'ldiriladi va shu kuni, eng kechi 24 soatda (taklif) Himoya mas'uliga beriladi.
 
 Bahslashmang, baho bermang, natijani va'da qilmang. Boshlashdan oldin ayting: «Gapingizni yozib olaman, keyin o'qib beraman. Uni faqat shu ishni ko'radigan odamlar o'qiydi; xavf bo'lsa, yordam beradiganlarga ham aytaman. Ismingizni aytish shart emas».
 
@@ -325,15 +320,16 @@ Bahslashmang, baho bermang, natijani va'da qilmang. Boshlashdan oldin ayting: «
 | Javobni qanday oladi, qanday sharoit kerak | |
 | Matn o'qib berildi | ☐ to'g'ri dedi ☐ tuzatildi |
 | Odamning imzosi (ixtiyoriy) | |
-| Kimga berildi | ☐ Halollik mas'uli ☐ Boshqaruv organi (gap Rais yoki Halollik mas'uli haqida bo'lsa) |
+| Kimga berildi | ☐ Halollik mas'uli ☐ belgilangan a'zo (gap Rais yoki Halollik mas'uli haqida bo'lsa yoki odam shuni so'rasa) |
 | Topshirilgan sana va vaqt, ikki imzo | |
 
-**Odamga beriladigan qism** (qirqib olinadi)
+**Odamga beriladigan qism** (qirqib olinadi; 1-ilovani qo'lda bergan odamga ham beriladi)
 
 | Murojaatingiz olindi | |
 |---|---|
 | Sana, qabul qilgan vakil | ______________________________ |
 | Qachon javob olasiz (taklif) | tasdiq — 3 ish kunida, yakuniy javob — 30 kalendar kunda |
+| Ismsiz bo'lsangiz, tanlagan to'rtta raqamingiz | ______________________________ |
 | Holatini so'rash uchun | [EGASI TO'LDIRADI: telefon, soatlar] |
 
 ---
@@ -342,7 +338,7 @@ Bahslashmang, baho bermang, natijani va'da qilmang. Boshlashdan oldin ayting: «
 
 **Moslang.** «Taklif» yozilgan son va muddatlarni o'zgartirish mumkin, tasdiqlangach bu so'z o'chiriladi (e'londa ham). 3 ish kuni, 10 ish kuni va 30 kalendar kun boshqa siyosatlarda ham bor: o'zgartirsangiz, hammasida birga o'zgartiring. Qolgan sakkizta hujjat shu kanalga tayanadi, ularni birga tasdiqlang.
 
-**To'ldiring.** Tasdiq ma'lumoti, Halollik mas'uli va uning o'rnini bosuvchi, ishlayotgan kanallar, Boshqaruv organi a'zosining aloqasi. Repo ochiq: telefon raqamlarini bu faylga emas, chop etiladigan nusxaga yozing.
+**To'ldiring.** Tasdiq ma'lumoti, Halollik mas'uli va uning o'rnini bosuvchi, ishlayotgan kanallar, belgilangan a'zoning aloqasi; e'londa (4-ilova) — Himoya mas'uli, favqulodda xizmat raqami va donorning shikoyat manzili. Repo ochiq: telefon raqamlarini bu faylga emas, chop etiladigan nusxaga yozing.
 
 **Yuristdan so'rang** ([TEKSHIRILSIN]): murojaatlar haqidagi Qonun assotsiatsiyaga tegishlimi; xabar bergan odamni himoya qilish bo'yicha qonun talabi bormi.
 
@@ -352,9 +348,10 @@ Bahslashmang, baho bermang, natijani va'da qilmang. Boshlashdan oldin ayting: «
 
 | Qiyin joy | Yengil yo'li |
 |---|---|
-| Mustaqil Halollik mas'uli | Rais bilan bog'liq bo'lmagan Boshqaruv organi a'zosi |
+| Mustaqil Halollik mas'uli | Rais bilan bog'liq bo'lmagan Boshqaruv organi a'zosi (belgilangan a'zodan boshqa kishi); Himoya mas'uli vazifasini ham olishi mumkin |
 | Telefon | bitta alohida raqam yetadi, kimningdir shaxsiy raqami qo'yilmaydi |
 | Quti ochilganda guvoh | shu kuni navbatchi bo'lgan, dars o'tmaydigan xodim |
+| Qutini haftada ikki marta ochish | bu yiliga 104 marta; ulgurmasangiz, qutini olib tashlab, telefon, og'zaki va xatni qoldiring: ochilmaydigan quti yo'qidan yomon |
 | Yarim yillik xulosa | murojaat kam bo'lsa, reyestrni birga o'qib chiqish yetadi |
 
 **Eng nozik joy.** Kurslarni siz bilan bog'liq markazlar o'tadi, shikoyatlarning ko'pi ham ular haqida bo'lishi mumkin. Donor «Buni kim xolis ko'radi?» deb so'raydi. Shu sababli «Raisga tegishli ish» qoidasini olib tashlamang.

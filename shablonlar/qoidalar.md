@@ -67,9 +67,11 @@ Manba: `TZ.md` 5-, 7- va 8-bo'limlar. Bu fayl — ularning ishchi qisqartmasi. Z
 
 ## 7. Sahifa ochish tartibi va tejamkorlik
 
-- Avval `WebFetch`. Rasmiy sahifa `ROBOTS_UNREACHABLE`, bo'sh yoki chala qaytsa — bulut brauzeri: `mcp__remote-browser__browser_navigate` (O'zbekiston davlat saytlarining ko'pi faqat shu yo'l bilan ochiladi). Sahifa uzun bo'lsa, `mcp__remote-browser__browser_snapshot` ni `find` yoki `max_chars` bilan ishlat.
+- `WebFetch` ga faqat `WebSearch` qaytargan yoki o'zing ochgan sahifada turgan havolani ber. Yodingdagi yoki o'zing yasagan manzil egasidan ruxsat so'raydi va javobsiz qolib ketadi (`PROVENANCE_REQUIRED`): avval qidir, keyin topilgan havolani och.
+- lex.uz hujjatlari `WebFetch` orqali ochiladi. Javob — qisqartma bayon: band va modda raqamini aniq so'ra, muhim raqamni ikkinchi savol bilan qayta tekshir.
+- Bulut brauzeri (`mcp__remote-browser__browser_navigate`) — faqat zaxira: u egasidan ruxsat so'rashi va javobsiz kutib qolishi mumkin. Bir marta urin; ruxsat berilmasa — qayta urinma, «ochilmadi» deb yoz va davom et. Kunduzi (Toshkent vaqti bilan 09:00–23:00) ko'proq ishlaydi.
 - Brauzerda faqat o'qi: kirish (login), forma, fayl yuklash, obuna tugmalariga tegma. Sayt kirishni rad etsa yoki «odam ekaningizni tasdiqlang» desa — to'xta va shuni yoz, aylanib o'tma.
-- Har subagentga qidiruv va sahifa ochishning umumiy chegarasi beriladi (brauzerda ochilgan sahifa ham hisobga kiradi). Chegaraga yetganda to'xta va bor narsani yoz.
+- Har subagentga umumiy chegara beriladi. Hisobga kiradi: har `WebSearch`, har `WebFetch` chaqiruvi (o'sha sahifaning davomini o'qish ham), brauzerda har yangi sahifa. Chegaraga yetganda to'xta va bor narsani yoz.
 - Qidiruv natijasi faqat sarlavha va havola beradi — u dalil emas. Fakt uchun sahifani och.
 - Bitta fond uchun odatda 1 ta qidiruv va 1–2 ta rasmiy sahifa yetadi. Bitta rasmiy sahifada bir nechta dastur bo'lsa — hammasini shu ochishning o'zida yig'.
 - Topilmagan narsaga ketma-ket ikki martadan ko'p urinma: `null` yoki `noaniq` yoz va davom et.
