@@ -25,13 +25,14 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 49
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K02]
 ---
 
 ## Qisqacha
 
-2026-yil 23-iyuldagi [«Ijtimoiy ish to'g'risida»gi Qonun](https://www.lex.uz/uz/docs/-8346774) (O'RQ-1159) ijtimoiy xizmatni nodavlat notijorat tashkiloti (NNT) ham ko'rsatishini nazarda tutadi. Lekin Ijtimoiy himoya milliy agentligining NNTlar uchun buyurtmasi, narxi yoki tanlovi topilmadi.
+[«Ijtimoiy ish to'g'risida»gi Qonun](https://www.lex.uz/uz/docs/-8346774) (O'RQ-1159, 2026-yil 23-iyuldan kuchda) ijtimoiy xizmatni nodavlat notijorat tashkiloti (NNT) ham ko'rsatishini nazarda tutadi. Lekin Ijtimoiy himoya milliy agentligining NNTlar uchun buyurtmasi, narxi yoki tanlovi topilmadi.
 
 ## Kim ariza bera oladi
 
@@ -44,7 +45,7 @@ konsepsiyalar: [K02]
 
 - **Summa:** ko'rsatilmagan. Manbalar ro'yxatida davlat byudjeti, byudjetdan tashqari mablag', xizmat daromadi va xayriya bor (31-modda).
 - **Yillik buyurtma:** ijtimoiy xizmatlar vazirlik va idoralar har yili NNTlar uchun tanlov o'tkazadigan sohalar qatorida ([PF-124, 7-band](https://lex.uz/uz/docs/-7083841)).
-- **2026-yil 17-sentabrdagi 493-son qaror NNTga mablag' ajratmaydi.** U agentlik muassasalariga pullik xizmat ko'rsatish, mahsulot sotish va binoni ijaraga berish yo'lini kengaytiradi ([matn](https://lex.uz/docs/-8491822)).
+- **2026-yil 17-sentabrdagi 493-son qaror NNTga mablag' ajratmaydi.** U agentlik muassasalariga pullik xizmat ko'rsatish, mahsulot sotish va binoni ijaraga berish yo'lini kengaytiradi ([matn](https://lex.uz/docs/-8491822)). Unda bo'sh binoni kasbga o'qitish uchun ijaraga berish va nodavlat yuridik shaxsga 0,25 koeffitsiyent ham bor (nizom, 18–19-bandlar; bir marta o'qilgan): hamkor markazga foydali bo'lishi mumkin.
 
 ## Qanday ariza beriladi
 
@@ -56,7 +57,7 @@ Topilmadi.
 
 ## UZTIRA uchun
 
-Moslik kuchsiz. Eng yaqini — K02 (nogironligi bor yoshlar), lekin u o'qitish loyihasi. O'qilgan hujjatlarda kasbga o'qitish NNT ko'rsatadigan ijtimoiy xizmat sifatida belgilanmagan. Arizani assotsiatsiyaning o'zi beradi, demak akkreditatsiyadan ham u o'tishi kerak bo'ladi.
+Moslik kuchsiz. Eng yaqini — K02 (nogironligi bor yoshlar), lekin u o'qitish loyihasi. O'qilgan hujjatlarda kasbga o'qitish NNT ko'rsatadigan ijtimoiy xizmat sifatida belgilanmagan. Xizmat turlarini qonun emas, Vazirlar Mahkamasi belgilaydi (29-modda): kasbga o'qitish bor-yo'qligi o'sha ro'yxatdan ko'rinadi. Arizani assotsiatsiyaning o'zi beradi, demak akkreditatsiyadan ham u o'tishi kerak bo'ladi.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
@@ -73,4 +74,4 @@ Moslik kuchsiz. Eng yaqini — K02 (nogironligi bor yoshlar), lekin u o'qitish l
 
 Hozir topshiradigan ariza yo'q. Akkreditatsiyaga vaqt sarflashdan oldin agentlikda NNTlar uchun buyurtma borligini bilish kerak.
 
-Aniqlash kerak: akkreditatsiya shartlari va narxi; reyestr qayerda yuritiladi; agentlikning NNTlar uchun buyurtmalari, summasi va muddati; qonunning 45-moddadan keyingi qismi.
+Aniqlash kerak: akkreditatsiya shartlari va narxi; reyestr qayerda yuritiladi; agentlikning NNTlar uchun buyurtmalari, summasi va muddati; xizmat turlari ro'yxati; 2027-yil 1-yanvar sanali tahrirda nima o'zgarishi (qonunning 46–48-moddalari o'qilmagan).

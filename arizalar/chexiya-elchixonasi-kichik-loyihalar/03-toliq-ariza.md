@@ -76,7 +76,7 @@ The research is mixed. A J-PAL review covers 28 randomised studies of vocational
 | Women who live far away | travel allowance for each day attended; three class days a week |
 | Women with a disability, mothers of a child with a disability | two places in each group, portable ramp, assistive devices, extra care for the child if needed (section 9) |
 | Women without a suitable phone | four phones to borrow during the course; a graduate who has none can keep it on loan for six more months under a signed form, or choose a basic phone as her top-up |
-| Women who cannot get a voucher: it is given once, and a points system decides ([voucher resolution][VOU], paragraphs 10, 11 and 14) | taught at the host centre's expense, as part of its written commitment |
+| Women who cannot get a voucher: it is given once, only after a suitable vacancy has been offered and an automatic eligibility check has been passed ([voucher resolution][VOU], paragraphs 10, 11 and 14) | taught at the host centre's expense, as part of its written commitment |
 
 ## 5. Goal, objectives and results
 

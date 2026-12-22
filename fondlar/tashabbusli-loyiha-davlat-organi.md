@@ -15,7 +15,7 @@ hamkor_moliya: null
 muddat_turi: doimiy
 keyingi_muddat: null
 ariza_tili: [uz]
-ariza_usuli: "taklif bevosita davlat organiga, belgilangan shaklda"
+ariza_usuli: "taklif bevosita davlat organiga, nizomning 2²-ilovasidagi shaklda"
 royxatdan_otish: null
 manbalar:
   - "https://lex.uz/uz/docs/-3568990"
@@ -24,7 +24,8 @@ tekshirilgan: 2026-12-22
 ishonch: orta
 moslik_bali: 86
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K01, K02, K12, K04]
 ---
 
@@ -40,19 +41,19 @@ NNT. Siyosiy partiya, kasaba uyushmasi va diniy tashkilot bundan mustasno (nizom
 
 ## Nimani moliyalashtiradi va qancha
 
-- **Chegara:** bitta shartnoma 1 000 bazaviy hisoblash miqdorigacha (BHM), hozir 440 mln so'm ([hisob](../huquqiy/xorijiy-mablag-tartibi.md)).
-- **Pul manbasi:** faqat o'sha organning byudjetdan tashqari mablag'i (30⁵-band).
+- **Chegara:** bitta shartnoma 1 000 bazaviy hisoblash miqdorigacha (BHM), hozir 440 mln so'm ([hisob](../huquqiy/xorijiy-mablag-tartibi.md); 30⁵-band; Qonun, 21-modda).
+- **Pul manbasi:** o'sha organning byudjetdan tashqari mablag'i; boshqa manba matnda aytilmagan (30⁵-band; Qonun, 21-modda).
 - **Sohalar (4-band):** ta'lim, yoshlar, bandlik, ijtimoiy zaif qatlamlar, bolali oilalar, sog'liq, ekologiya, madaniy meros. Qonun taqiqlamagan boshqa soha ham mumkin.
 - **O'z hissa:** talab ko'rinmadi.
 
 ## Qanday ariza beriladi
 
-1. Taklif organning o'ziga beriladi. Ilovalar (30³-band): buyurtma nega kerakligi va tavsifi, guvohnoma, ustav, soliq qarzi yo'qligi haqida ma'lumotnoma, kerak bo'lsa litsenziya.
-2. Jamoatchilik kengashi 10 ish kunida ko'radi. Beshta mezonga 1 dan 5 gacha ball qo'yiladi: organ ustuvorligiga moslik, muammo dolzarbligi, yechim asosi va samarasi, xarajat asosi, tashkilot qobiliyati. Jami 81 foizdan oshishi kerak, ya'ni 25 balldan kamida 21 (30⁴-band).
+1. Taklif organning o'ziga, nizomning 2²-ilovasidagi shaklda beriladi. Shakl nizomning o'zida bor, uni organdan kutish shart emas. Ilovalar (30³-band): buyurtma nega kerakligi va tavsifi, guvohnoma, ustav, soliq qarzi yo'qligi haqida ma'lumotnoma, kerak bo'lsa litsenziya.
+2. Jamoatchilik kengashi 10 ish kunida ko'radi. Beshta mezonga 1 dan 5 gacha ball qo'yiladi: organ ustuvorligiga moslik, muammo dolzarbligi, yechim asosi va samarasi, xarajat asosi, tashkilot qobiliyati. Jami 81 foizdan oshishi va har bir mezon bo'yicha ham baho ijobiy bo'lishi kerak (30⁴–30⁵-bandlar). Hisob: 25 balldan 20,25 dan ko'pi kerak, butun sonda 21 (a'zolar bahosi o'rtachalansa, kasr son ham chiqishi mumkin).
 3. Shartnoma kengash qaroridan keyin 10 ish kunida tuziladi, to'lov muddati unda yoziladi (31–32-bandlar).
 4. Ish tugagach, hujjatlar 5 ish kunida topshiriladi, organ 1 oyda ko'radi (33²–33³-bandlar).
 
-Topshirish muddati matnda ko'rsatilmagan. Til ham alohida aytilmagan; tanlov loyihalari davlat tilida tayyorlanadi (21-band).
+Topshirish muddati matnda ko'rsatilmagan. Til ham alohida aytilmagan; tanlov loyihalari uchun davlat tili bilan birga boshqa tillar ham aytilgan (21-band) [TEKSHIRILSIN].
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -69,14 +70,14 @@ Arizani assotsiatsiyaning o'zi beradi. K01 va K12 ni bandlik organiga, K02 ni yo
 | Geografiya (15) | 15 | O'zbekiston davlat organlari |
 | Grant hajmi (10) | 9 | 440 mln so'mgacha, ≈ 36 450 dollar |
 | Muddat qulayligi (10) | 9 | Topshirish muddati ko'rsatilmagan |
-| Yutish ehtimoli (10) | 5 | Raqobat yo'q, lekin organda pul bo'lishi va 81 foizdan yuqori ball kerak |
+| Yutish ehtimoli (10) | 5 | Raqobat yo'q, lekin organda pul bo'lishi, 81 foizdan yuqori ball va har mezonda ijobiy baho kerak |
 | Ariza mehnati (5) | 3 | Loyiha tavsifi va to'rt xil ilova |
 | **Jami** | **86** | |
 
 ## Xavf va cheklovlar
 
-- Organda byudjetdan tashqari mablag' bo'lmasa, shartnoma ham bo'lmaydi: buni arizadan oldin bilish kerak.
-- Natija 30 ballik o'lchovda 1–14 ball olsa, pulning 50 foizi qaytariladi; maqsadsiz ishlatilsa, hammasi (33⁵–33⁶-bandlar).
+- Organda byudjetdan tashqari mablag' bo'lmasa, shartnoma bo'lmasligi mumkin: matnda boshqa manba aytilmagan. Buni arizadan oldin bilish kerak.
+- Natija 30 ballik o'lchovda baholanadi (usuli 3-ilovada): 25 balldan boshlab — yuqori, 15–24 — o'rtacha. 1–14 ball olsa, pulning 50 foizi qaytariladi; maqsadsiz ishlatilsa, hammasi (33⁵–33⁶-bandlar).
 - Assotsiatsiya bo'linmasining yakunlanmagan buyurtmasi bu yo'lni to'sadimi — yurist tekshirsin. O'qilgan matnda bunday taqiq ko'rinmadi.
 
-Aniqlash kerak: qaysi organda byudjetdan tashqari mablag' bor; taklif portalda yoki qog'ozda berilishi; rad etish asoslari ro'yxati.
+Aniqlash kerak: qaysi organda byudjetdan tashqari mablag' bor; bitta mezonda baho necha balldan ijobiy hisoblanadi; taklif portalda yoki qog'ozda berilishi; rad etish asoslari ro'yxati.

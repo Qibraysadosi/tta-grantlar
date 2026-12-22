@@ -177,7 +177,7 @@ Siyosatlar hali tasdiqlanmagan, taklifdan oldin tasdiqlanishi kerak.
 
 Bazada K10 belgilangan fond yo'q, bular mazmunan tanlandi. Kattadagi donor ulushiga mosi topilmadi.
 
-**Davlat ulushi uchun eng tez yo'l — tashabbusli loyiha:** bevosita davlat organiga beriladi, 10 ish kunida baholanadi; ball 81 foizdan yuqori va har mezon bo'yicha baho ijobiy bo'lsa, tanlovsiz shartnoma tuzilishi mumkin. Pul faqat organning byudjetdan tashqari mablag'idan: borligi avval so'raladi. Chegarasi hozir 440 mln so'm: o'rtadagi 374 mln sig'adi, kattaga vazirlikning o'z tanlovi kerak ([tartib](../huquqiy/davlat-grantlari-tartibi.md)). «Hamkorlik maydoni» yopilmagan bo'lsa, to'siq bormi — yurist aytadi.
+**Davlat ulushi uchun eng tez yo'l — tashabbusli loyiha:** bevosita davlat organiga beriladi, 10 ish kunida baholanadi; ball 81 foizdan yuqori va har mezon bo'yicha baho ijobiy bo'lsa, tanlovsiz shartnoma tuzilishi mumkin. Pul organning byudjetdan tashqari mablag'idan (boshqa manba matnda aytilmagan): borligi avval so'raladi. Chegarasi hozir 440 mln so'm: o'rtadagi 374 mln sig'adi, kattaga vazirlikning o'z tanlovi kerak ([tartib](../huquqiy/davlat-grantlari-tartibi.md)). «Hamkorlik maydoni» yopilmagan bo'lsa, to'siq bormi — yurist aytadi.
 
 ## Manbalar
 

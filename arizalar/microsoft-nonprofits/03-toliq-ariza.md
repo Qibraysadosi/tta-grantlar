@@ -4,7 +4,7 @@
 
 - The real limits are unknown, so each answer has two versions: short (up to 300 characters) and long (up to 1,000). Counts include spaces and the notes in square brackets. Where a note gives a length, the filled-in answer still fits; count again anyway.
 - `EGASI TO'LDIRADI` is Uzbek for "owner to complete". An answer that still contains such a note is not ready to paste.
-- Ten licences is a planning figure (TAXMINIY). If the real number is different, correct the table, answers 4 and 6 and the files `00`, `01`, `02`, `04`, `05`, `07` and `08`.
+- Ten licences is a planning figure (TAXMINIY), used only in our calculations; the answers leave the number open. When the real number is known, correct `00`, `01`, `02`, `04`, `05`, `07` and `08`: the small table in `05` gives the figures for 3, 5, 7, 10 and 15 users.
 - Type the address, registration number, phone and e-mail only into the live form: this repository is public.
 
 ## Short fields
@@ -43,31 +43,33 @@
 
 > In September 2026 our Tashkent region branch opened Hamkorlik maydoni (Cooperation Space), a coworking centre in Nurafshon for NGOs, young people and civil society institutions. It was set up under a state social order: public work that the state commissions from an NGO.
 
-**Long** (813 characters)
+**Long** (959 characters)
 
-> Our main project is Hamkorlik maydoni (Cooperation Space), a coworking centre in Nurafshon, Tashkent region, for NGOs, young people and civil society institutions. Our Tashkent region branch set it up under a state social order of UZS 340 million for four months: public work that the state commissions from an NGO. One of eight applications was supported (public record: ngo.gov.uz/contests/social-orders/118). The centre opened on 29 September 2026. Today it is [EGASI TO'LDIRADI: open or closed; organisations and people served so far, up to which date]. Vocational courses for unemployed people and IT and English courses for young people with disabilities are taught by partner training centres run by or linked to our chair. That is the centres' work, not ours, and the centres are not part of this request.
+> The project we can document is Hamkorlik maydoni (Cooperation Space), a coworking centre in Nurafshon, Tashkent region, for NGOs, young people and civil society institutions. Our Tashkent region branch set it up under a state social order of UZS 340 million for four months: public work that the state commissions from an NGO. One of eight applications was supported (public record: ngo.gov.uz/contests/social-orders/118). The order calls for equipped places for 20 people at a time and training seminars for more than 40 civil society institutions. The centre opened on 29 September 2026. Today it is [EGASI TO'LDIRADI: open or closed; organisations and people served, seminars held, up to which date]. Vocational courses for unemployed people and IT and English courses for young people with disabilities are taught by partner training centres run by or linked to our chair. That is the centres' work, not ours, and the centres are not part of this request.
 
 ## 3. Is UZTIRA a professional or trade association?
 
-*Neither the charter nor the list of members has been seen. If the charter puts the interests of a profession, an industry or the members' business first, do not send this answer: Microsoft does not accept such associations.*
+*Neither the charter nor the list of members has been seen. The only facts used below are the legal form, the documented project and the chair's link to the centres. Keep "We believe not" only if the charter and the members confirm it. If the charter puts the interests of a profession, an industry or the members' business first, do not send this answer: Microsoft does not accept such associations. If any member is a company or a training centre linked to the chair, say so in the answer: a verifier may see an association of education providers.*
 
-**Short** (229 characters)
+**Short** (291 characters)
 
-> We believe not. "Association" is our legal form as an NGO. Our field is education and innovation, not one profession or trade. Our charter and members: [EGASI TO'LDIRADI: purpose clause; who the members are; up to 140 characters]
+> We believe not. The work we can document is public: in 2026 the Tashkent region administration commissioned our regional branch to open a coworking centre for NGOs and young people. "Association" is our legal form. Our members: [EGASI TO'LDIRADI: who they are, how many; up to 70 characters]
 
-**Long** (927 characters)
+**Long** (809 characters)
 
-> We believe not, and the facts are these. First, "association" is our legal form: UZTIRA is registered as a non-governmental, non-profit organisation. Second, our field, as our name says, is education and innovation in Uzbekistan, not one profession, trade or industry. Third, the project we can show is public work: in 2026 our Tashkent region branch opened a coworking centre for NGOs, young people and civil society institutions, commissioned by the Tashkent region administration. Our charter states: [EGASI TO'LDIRADI: purpose clause in English, up to 180 characters]. Our members are [EGASI TO'LDIRADI: people or organisations, how many, what membership gives them; up to 90 characters]. One link should be stated openly: our chair runs or is linked to vocational training centres. They are our partners, not the reason the association exists [EGASI TO'LDIRADI: confirm by the charter], and they will not use the licences.
+> We believe not. Our charter states: [EGASI TO'LDIRADI: purpose clause in English, up to 180 characters]. Our members are [EGASI TO'LDIRADI: people or organisations, how many, how many of them are companies or training centres; up to 100 characters]; membership gives them [EGASI TO'LDIRADI: what exactly, by the charter; up to 80 characters]. The work we can document is public: in 2026 the Tashkent region administration commissioned our regional branch to open a coworking centre for NGOs, young people and civil society institutions (ngo.gov.uz/contests/social-orders/118). "Association" is our legal form as an NGO. One link we state openly: our chair runs or is linked to vocational training centres. They [EGASI TO'LDIRADI: are or are not] members of the association, and they will not use the licences.
 
 ## 4. Who will use the licences?
 
-**Short** (284 characters)
+*The number is open: 10 in our calculations does not come from a staff list. If no governing body member is free of links to the training centres, replace the last sentence of the long answer with: "Every quarter a staff member who does not work for any of the centres will compare the list of users with contracts and minutes."*
 
-> Only UZTIRA's own paid staff and unpaid leaders (chair, governing body): about 10 people [EGASI TO'LDIRADI: real number]. Volunteers, members, coworking visitors, and the partner training centres run by or linked to our chair, with their staff and learners, will not use the licences.
+**Short** (270 characters)
 
-**Long** (951 characters)
+> Only UZTIRA's own paid staff and unpaid leaders (chair, governing body): [EGASI TO'LDIRADI: number] people. Volunteers, members, coworking visitors, and the partner training centres run by or linked to our chair, with their staff and learners, will not use the licences.
 
-> Only people who work for or lead the association itself: paid staff and unpaid leaders, that is, the chair and members of the governing body. We plan for 10 licences; the real number is [EGASI TO'LDIRADI: paid staff + chair + governing body members who will use an account]. Each licence will belong to one named person. These groups will not use them: volunteers, members of the association, visitors of our coworking centre, and the partner training centres run by or linked to our chair, with their staff, trainers and learners. A person who works both for UZTIRA and for a centre may use the account only for UZTIRA's work; this applies to our chair too. People at our Tashkent region branch will get a licence only if the branch belongs to the same legal entity: [EGASI TO'LDIRADI: is the branch a separate legal entity]. Every quarter a governing body member with no link to the centres will compare the list of users with contracts and minutes.
+**Long** (969 characters)
+
+> Only people who work for or lead the association itself: paid staff and unpaid leaders, that is, the chair and members of the governing body. We ask for [EGASI TO'LDIRADI: number = paid staff + chair + governing body members who will use an account] licences. Each licence will belong to one named person. These groups will not use them: volunteers, members of the association, visitors of our coworking centre, and the partner training centres run by or linked to our chair, with their staff, trainers and learners. A person who works both for UZTIRA and for a centre may use the account only for UZTIRA's work; this applies to our chair too. People at our Tashkent region branch will get a licence only if the branch belongs to the same legal entity: [EGASI TO'LDIRADI: is the branch a separate legal entity]. Every quarter a governing body member with no link to the centres [EGASI TO'LDIRADI: is there one] will compare the list of users with contracts and minutes.
 
 ## 5. How will you use the licences?
 
@@ -75,21 +77,21 @@
 
 > For the association's daily work: e-mail on our own domain, one shared folder for project papers and reports, and online meetings. Until a lawyer confirms that Uzbek law allows it, we will not store lists of participants, health data or data about children there.
 
-**Long** (929 characters)
+**Long** (956 characters)
 
-> We plan to use Microsoft 365 Business Basic for three things. 1. E-mail on the association's own domain, so that letters stay with the organisation when a person leaves. Today our official mail is kept in [EGASI TO'LDIRADI: which service; private or official addresses]. 2. One shared folder for contracts, reports, applications and minutes, with access by role. 3. Online meetings of staff and the governing body. In the first 90 days we also plan two-step sign-in for every account, a weekly backup copy and a procedure for closing the account of a person who leaves. An administrator and a deputy will look after the accounts: [EGASI TO'LDIRADI: job titles]. Until a lawyer confirms that Uzbek law allows it, we will not store lists of project participants, health data or data about children in the cloud. We do not ask for the Azure credit now. We will ask only if a real need is described in writing, with its monthly cost.
+> We plan to use Microsoft 365 Business Basic for three things. 1. E-mail on the association's own domain, so that letters stay with the organisation when a person leaves. Today our official mail is kept in [EGASI TO'LDIRADI: which service; private or official addresses]. 2. One shared folder for contracts, reports, applications and minutes, with access by role. 3. Online meetings of staff and the governing body. In the first 90 days we also plan two-step sign-in for every account, a weekly backup copy and a procedure for closing the account of a person who leaves. An administrator and a deputy will look after the accounts: [EGASI TO'LDIRADI: job titles; experience with such work]. Until a lawyer confirms that Uzbek law allows it, we will not store lists of project participants, health data or data about children in the cloud. We do not ask for the Azure credit now. We will ask only if a real need is described in writing, with its monthly cost.
 
 ## 6. How will you keep at least 85% of the licences in active use?
 
-*Numbers and days are planning figures (TAXMINIY), the same as in `06` and `07`. With 6 or fewer licences none may stand idle: 5 of 6 is only 83%.*
+*Days are planning figures (TAXMINIY), the same as in `06` and `07`. The second number in the long answer is in the small table in `05`: 9 of 10, 6 of 7, 5 of 5. With 6 or fewer licences none may stand idle: 5 of 6 is only 83%.*
 
-**Short** (282 characters)
+**Short** (295 characters)
 
-> We will ask only for accounts that people will use every week. The administrator will check sign-ins once a month. After 14 idle days the person will get a reminder; after 30, the licence will be taken back. With 10 licences at least 9 must be active, so we will keep no spare ones.
+> We will ask only for accounts that people will use every week and keep no spare ones: of [EGASI TO'LDIRADI: number] licences at least 85% must be active. At a monthly check anyone idle for 14 days or more will get a reminder; if still idle ten working days later, the licence will be taken back.
 
-**Long** (937 characters)
+**Long** (974 characters)
 
-> With 10 licences, 85% means that at least 9 must be in active use, so only one may stand idle. We plan five steps. 1. Ask only for people who will work in the system every week; keep no spare licences. 2. Give a licence on the day a person comes to a short training and sets up the account, not earlier. 3. Make the official mailbox and the shared folder the normal way to work, so that people have a reason to sign in. 4. Check sign-ins on the first working day of each month: after 14 idle days the person will get a reminder; after 30 days the licence will be taken back, unless there is a good reason such as illness. 5. When a person leaves, block the account the same day and take the licence back within five working days. If fewer than 85% are active two months in a row, we will cut the number of licences. We did not find on your public pages how active use is measured, so we would like to ask about the method and the period.
+> We plan for [EGASI TO'LDIRADI: number] licences; 85% means that at least [EGASI TO'LDIRADI: number] must be in active use. We plan five steps. 1. Ask only for people who will work in the system every week; keep no spare licences. 2. Give a licence on the day a person comes to a short training and sets up the account, not earlier. 3. Make the official mailbox and the shared folder the normal way to work. 4. Check sign-ins on the first working day of each month: anyone idle for 14 days or more will get a reminder that day; if the account is still idle ten working days later, the licence will be taken back, unless there is a good reason such as illness. 5. When a person leaves, block the account the same day and take the licence back within five working days. If fewer than 85% are active two months in a row, we will cut the number of licences. We did not find on your public pages how active use is measured, so we would like to ask about the method and the period.
 
 ## 7. Do you have a non-discrimination policy?
 

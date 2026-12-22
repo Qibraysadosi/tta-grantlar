@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 51
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K06, K08]
 ---
 
 ## Qisqacha
 
-IT Park Uzbekistan axborot texnologiyalari (IT) sohasidagi rezidentlar, startaplar va ta'lim dasturlari bilan ishlaydi. Rasmiy saytida shartlari ko'rilgan ta'lim dasturi bitta: AWS Academy, u oliy ta'lim muassasalari (OTM) uchun ([e'lon](https://www.it-park.uz/index.php/uz/itpark/news/it-park-uzbekistan-va-aws-hamkorligida-10-ta-universitetda-aws-academy-dasturlari-joriy-etiladi)). O'quv markazi yoki nodavlat notijorat tashkiloti (NNT) uchun ochiq dastur topilmadi.
+IT Park Uzbekistan axborot texnologiyalari (IT) sohasidagi rezidentlar, startaplar va ta'lim dasturlari bilan ishlaydi. Rasmiy saytida shartlari ko'rilgan ta'lim dasturi bitta: AWS Academy, u oliy ta'lim muassasalari (OTM) uchun ([e'lon](https://www.it-park.uz/index.php/uz/itpark/news/it-park-uzbekistan-va-aws-hamkorligida-10-ta-universitetda-aws-academy-dasturlari-joriy-etiladi), 2026-yil 24-avgust). O'quv markazi yoki nodavlat notijorat tashkiloti (NNT) uchun ochiq dastur topilmadi.
 
 ## Kim ariza bera oladi
 
@@ -74,4 +75,4 @@ Mavzu K06 (sun'iy intellekt savodxonligi) va K08 (onlayn kurslar) ga yaqin, leki
 
 Yozuv bitta rasmiy sahifaga tayanadi, shuning uchun to'liq emas.
 
-Aniqlash kerak: o'quv markazi IT Park rezidenti bo'la oladimi va bu nima beradi; saytdagi «IT Education» bo'limi shartlari; Jahon banki bilan «Uzbekistan Digital Inclusion Project» loyihasida NNT yoki o'quv markazining o'rni.
+Aniqlash kerak: o'quv markazi IT Park rezidenti bo'la oladimi va bu nima beradi; saytdagi «IT Education», «IT Contests» va «Digital inclusion» bo'limlari shartlari; e'londa aytilgan AWS Education Equity Initiative (100 mln dollarlik tashabbus) NNTga ochiqmi; Jahon banki bilan «Uzbekistan Digital Inclusion Project» loyihasida NNT yoki o'quv markazining o'rni.

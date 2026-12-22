@@ -5,6 +5,6 @@ B1,B,"Questions to Microsoft, registration, answers to the verifier",hour,6,4000
 B2,B,English translation of the certificate and charter clauses,hour,4,40000,160000,UZS,"assumption: translated in-house; N02 ÷ 173 hours, rounded",TAXMINIY
 B3,B,"Set-up: accounts, domain, mailboxes, shared folder",hour,16,100000,1600000,UZS,"6 hours in common + 10 accounts × 1 hour; price per hour is an assumption, same as N06",TAXMINIY
 B4,B,Training for users,hour,4,100000,400000,UZS,"2 sessions × 2 hours; price per hour is an assumption, same as N06",TAXMINIY
-B5,B,"Monthly care: activity check, leavers, backup",hour,24,40000,960000,UZS,"12 months × 2 hours; N02 ÷ 173 hours, rounded",TAXMINIY
+B5,B,"Monthly care: activity check, leavers, backup",hour,24,40000,960000,UZS,"46 weekly copies from day 45 × 15 minutes (11.5 h) + 12 activity checks × 30 minutes (6 h) + 4 quarterly list and restore tests × 1 hour (4 h) + people who leave (2.5 h); N02 ÷ 173 hours, rounded",TAXMINIY
 B6,B,External drive for the encrypted backup copy,piece,1,800000,800000,UZS,"assumption, not in our price list",TAXMINIY
-B7,B,"Lawyer: rules on donated licences, personal data abroad",day,1,900000,900000,UZS,before registering; N25,TAXMINIY
+B7,B,"Lawyer: rules on donated licences, personal data abroad, legal form",day,1,900000,900000,UZS,before registering; N25,TAXMINIY

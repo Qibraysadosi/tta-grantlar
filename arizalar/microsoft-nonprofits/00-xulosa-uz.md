@@ -1,41 +1,41 @@
 # Microsoft for Nonprofits: egasi uchun xulosa
 
-> **Avval shuni biling.** Dasturning O'zbekistonda ochiqligi nomma-nom tasdiqlanmagan. Birinchi qadam — savol xati (10).
+> **Avval shuni biling.** O'zbekiston dastur qamrovida ekani nomma-nom tasdiqlanmagan. Birinchi qadam — savol xati (10).
 
 | | |
 |---|---|
 | Tanlov | [Microsoft for Nonprofits](https://www.microsoft.com/en-us/nonprofits/offers-for-nonprofits), doimiy dastur |
-| Summa | pul emas: 10 ta litsenziya, yiliga 660 dollar — TAXMINIY |
+| Summa | pul emas: 10 ta litsenziya, yiliga ≈ 660 dollar — TAXMINIY: o'z narxi tekshirilmagan, kattaroq tarifniki olingan (05) |
 | O'z xarajatimiz | 5,06 mln so'm — TAXMINIY (05) |
 | Muddat | oxirgi sana ko'rsatilmagan; maqom tekshiruvi 3–7 ish kuni |
 | Yutish ehtimoli | o'rta — tanlov yo'q, mamlakat va «assotsiatsiya» shakli savol ostida |
-| Tayyorlik | matn tayyor; sizdan 8 narsa kerak |
-| Donor ko'zi bilan tekshiruv | hali baholanmagan |
+| Tayyorlik | matn tayyor; sizdan 13 narsa kerak: 8 tasi quyida, hammasi 09 da |
+| Donor ko'zi bilan tekshiruv | 63 ball (birinchi mustaqil baho, chegara 75); matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 84 (baholovchi hisobi) |
 
 ## Nega aynan shu fond
-Xodim va rahbarlarga pochta, umumiy papka va onlayn yig'ilish vositasini bepul beradi.
+Pochta, umumiy papka va onlayn yig'ilish vositasini bepul beradi.
 
 ## Loyiha bir xatboshida
-Reja: 90 kunda rasmiy pochta tashkilot domeniga ko'chadi, hujjatlar bitta papkaga yig'iladi, hisoblarga ikki bosqichli kirish qo'yiladi. Litsenziya faqat assotsiatsiyaning o'z xodimlari va rahbarlariga: hamkor markazlar va tinglovchilari foydalana olmaydi. Azure bulut krediti (yiliga 2 000 dollar) faqat ehtiyoj isbotlansa so'raladi.
+90 kunlik reja: pochta tashkilot domeniga, hujjatlar bitta papkaga ko'chadi. Litsenziya faqat assotsiatsiyaning o'z xodimlari va rahbarlariga: hamkor markazlar va tinglovchilari foydalana olmaydi. Azure krediti (2 000 dollar) faqat ehtiyoj isbotlansa so'raladi.
 
-## Sizdan kerak
-1. Ustavdagi maqsad, faoliyat va a'zolik bandlari (03, jadval, 1- va 3-savol).
-2. Litsenziyadan foydalanadiganlar soni (03, jadval, 4-savol; 10).
-3. uztira.uz kimning nomida (06, 1-qator).
-4. Yurist javobi, ro'yxatdan oldin (08, 4- va 6-qator).
-5. Bo'linma alohida yuridik shaxsmi (03, 4-savol).
-6. Rasmiy pochta va hujjatlar hozir qayerda (02; 03, 5-savol).
-7. Hisob mas'uli va o'rinbosari lavozimi (03, 5-savol).
-8. Kamsitmaslik siyosati tasdiqlangan sana (03, 7-savol).
+## Sizdan kerak (+ball)
+1. «Hamkorlik maydoni»: ochiqmi, foydalanganlar, seminarlar soni (03, 2-savol): +3.
+2. Ustavdagi maqsad; a'zolar kim, nechta (03, 1-, 3-savol): +2.
+3. Litsenziya oladiganlar soni (03, 4-, 6-savol): +2.
+4. Oxirgi 20 xatdan nechtasi uztira.uz dan ketgan; hujjatlar qayerda (02, 04): +2.
+5. Hisob mas'uli, o'rinbosari (03, 5-savol): +1.
+6. Bo'linma alohida yuridik shaxsmi (03, 4-savol): +1.
+7. uztira.uz kimning nomida; saytdagi nom guvohnomadagidekmi (06, 1-qator): +1.
+8. Sozlashni kim qiladi, kim to'laydi (05): +1.
 
 ## Yuborish qadamlari
-1. 10-fayldagi savollarni yuboring.
-2. Javob ijobiy bo'lsa, belgilarni to'ldirib, portalda ro'yxatdan o'ting (tashqi dasturchi emas).
-3. Maqom tasdiqlangach, litsenziyani yoqing, 90 kunlik rejani boshlang (06).
+1. Yuristga uchta savol (08, 2-, 4-, 6-qator).
+2. Savol xati [TEKSHIRILSIN: qayerga]. 15 ish kunida javob kelmasa, shakldan mamlakatlar ro'yxatini ko'ring; O'zbekiston bo'lmasa, to'xtang (06).
+3. Belgilarni to'ldirib, portalda o'zingiz ro'yxatdan o'ting.
 
 Hech narsa hali yuborilmagan.
 
 ## Zaif joylari
-- Jonli shakl ko'rilmagan.
-- Ustav kasb yoki savdo manfaatini ko'zlasa, rad etiladi.
+- Jonli shakl ko'rilmagan; ehtiyoj isbotlanmagan: 20 xat sanalmagan.
+- Ustav yoki a'zolar kasb, savdo manfaatini ko'rsatsa, rad etiladi.
 - 10 litsenziyadan ikkitasi ishlatilmasa yoki bittasi markaz xodimiga berilsa, shart buziladi.

@@ -34,7 +34,7 @@ Kim chetda qolishi mumkin va chorasi:
 
 ## 3. Yechim
 
-341-son qaror matni hali o'qilmagan [TEKSHIRILSIN], kursni davlat to'laydi deb olindi: to'lamasa, byudjet 48,8 / 122 / 292,8 mln so'mga oshadi (TAXMINIY; har guruhga dars (80 soat N06, 40 soat N07) 10,8, yarim kunlik xona (3 oy, N10) 9, material (N14) 3 mln so'm, ustiga 7 foiz). Arizadan oldin «davlat to'laydi / grant to'laydi» ro'yxati tuziladi, davlat qoplagan satr grantdan chiqariladi. Grant uch narsani qo'shadi:
+Nogironligi bor 14–30 yoshli yoshning kurs haqini davlat to'laydi: IT va kasbga oyiga 2,2 mln, xorijiy tilga 1,32 mln so'mgacha, bir odamga jami 22 mln so'mgacha, 12 oygacha. O'rin yiliga 500 ta, qabul har yili 10-yanvardan, kelgan tartibda ([341-son qaror](https://lex.uz/docs/6076304), [yozuv](../fondlar/vm-341-nogironligi-bor-yoshlar.md)). Shuning uchun kurs haqi grantga yozilmaydi. O'rin tegmasa, byudjet 48,8 / 122 / 292,8 mln so'mga oshadi (TAXMINIY; har guruhga dars (80 soat N06, 40 soat N07) 10,8, yarim kunlik xona (3 oy, N10) 9, material (N14) 3 mln so'm, ustiga 7 foiz). Arizadan oldin «davlat to'laydi / grant to'laydi» ro'yxati tuziladi, davlat qoplagan satr grantdan chiqariladi. Grant uch narsani qo'shadi:
 
 1. **Qulay shakl.** Material va ish platformasini nogironligi bor sinovchilar tekshiradi, videoga taglavha va imo-ishora tarjimasi qo'shiladi.
 2. **Uydan o'qish.** Bu — tanlov, majburiyat emas: istagan odam markazga keladi.
@@ -168,4 +168,4 @@ Kattaga hajmi aniq mos fond bazada hali yo'q.
 
 - `tashkilot/faktlar.yaml`; [narxlar.md](../shablonlar/narxlar.md) (1 dollar = 12 071 so'm, Markaziy bank, 2026-12-22).
 - [Statistika](dalillar/konsepsiya-raqamlari.md), 2026-12-22 da ochilgan: Milliy statistika qo'mitasi, [O'zbekiston Respublikasida ijtimoiy himoya 2025-yil uchun](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf), 2026; Jahon banki, [Uzbekistan Country Gender Assessment](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf), 2024 va [World Development Indicators](https://data.worldbank.org/country/uzbekistan), 2026.
-- 341-son qaror: havolasi [TEKSHIRILSIN].
+- [341-son qaror](https://lex.uz/docs/6076304), 2022-yil 21-iyun, 2024-yil avgust tahriri; 2026-12-22 da mustaqil tekshirilgan.

@@ -4,7 +4,7 @@
 
 ## 1. Muammo
 
-Hamkor o'quv markazlarida maktab o'quvchilari uchun IT va xorijiy til to'garaklari bor. Ayrim toifadagi o'quvchilarga to'garak haqini davlat to'laydi (Vazirlar Mahkamasining 365-son qarori, matni hali o'qilmagan: yili, toifalar, narx va nimani qoplashi — [TEKSHIRILSIN]). Lekin haqi to'langan to'garakka ham bola kelmasligi mumkin: yo'l puli yo'q, maktabdan och chiqadi, uyida kompyuter yo'q, bino nogironligi bor bolaga mos emas, ota-ona farzandini kimga qoldirishini bilmaydi, IT esa «o'g'il bolalar ishi» deb qaraladi.
+Hamkor o'quv markazlarida maktab o'quvchilari uchun IT va xorijiy til to'garaklari bor. Ijtimoiy reyestrdagi oilaning davlat maktabida o'qiydigan farzandiga to'garak haqining 80 foizini davlat to'laydi, lekin IT va xorijiy tilga faqat 15–18 yoshda: oyiga 1,76 mln va 880 ming so'mgacha bo'lgan to'garakka, 9 oygacha ([365-son qaror, 2025](https://lex.uz/docs/-7574489); [yozuv](../fondlar/vm-365-togaraklar.md)). 10–14 yoshlilar chetda qoladi, qolgan 20 foizni ota-ona to'laydi. Haqi to'langan to'garakka ham bola kelmasligi mumkin: yo'l puli yo'q, maktabdan och chiqadi, uyida kompyuter yo'q, bino nogironligi bor bolaga mos emas, ota-ona farzandini kimga qoldirishini bilmaydi, IT esa «o'g'il bolalar ishi» deb qaraladi.
 
 Bu — taxmin, arizadan oldin 10 oila bilan suhbatda tekshiriladi. Ko'lami:
 
@@ -40,7 +40,7 @@ Bu — taxmin, arizadan oldin 10 oila bilan suhbatda tekshiriladi. Ko'lami:
 
 **Keyingi yo'l.** Iyunda eng qiziqqan bolalar (baliga emas, qatnashishi va xohishiga qarab) trener bilan 20 soat kattaroq ish qiladi, keyingi o'qish joyi haqida maslahat oladi. Kattada 24 bola ikkinchi yil ham o'qiydi.
 
-**Davlat puli bilan chegara: bitta guruh — bitta manba.** Davlat dasturiga haqli bola avval o'sha yerga yo'naltiriladi. Davlat to'lagan guruhda o'qituvchi, xona va materialga grantdan 0 so'm; grant faqat davlat bermagan yordamni (yo'lkira, ovqat, noutbuk, moslama) qo'shadi, natijasi alohida satrda turadi.
+**Davlat puli bilan chegara: bitta guruh — bitta manba.** Davlat dasturiga haqli bola (15–16 yosh, oilasi reyestrda) avval o'sha yerga yo'naltiriladi. Davlat to'lagan guruhda o'qituvchi, xona va materialga grantdan 0 so'm; grant faqat davlat bermagan yordamni (yo'lkira, ovqat, noutbuk, moslama) qo'shadi, natijasi alohida satrda turadi.
 
 **Nega ishlashi mumkin.** 90 daqiqada bir bolaga 12 kishilik guruhda 7,5, 20 kishilikda 4,5 daqiqa tegadi. Yo'lkira va ovqat to'garakka qatnashishni qanchaga oshirishi bizga hali ma'lum emas. Loyiha buni davomatdan ko'radi: ikki oy 60 foizdan past bo'lsa, vaqt va joy qayta ko'riladi. O'z dalilimiz ham yo'q, kichikdan boshlash ma'qul.
 
@@ -125,7 +125,7 @@ Hisob: TAXMINIY, mln so'm, miqdor → summa. Narxlar — [narxlar.md](../shablon
 - Yo'lkira bolalarning yarmiga, ovqat hammaga, 64 kun; noutbuk 8 bolaga bitta, chorakda yarmiga yetadi.
 - Moslashtirish bitta guruh tarjimonidan kam emas (128 soat × 0,15, N08): kichikda shu summa.
 
-**Bir bolaga** = jami ÷ o'rinlar. Kichikda 2,71 mln — bolaning o'ziga (yo'lkira, ovqat, choy, noutbuk, internet, moslashtirish), 1,83 mln — o'qitish, 1,22 mln — koordinator, himoya, nazorat, e'lon, 2,24 mln — boshqaruv. Hamma guruhni davlat to'lasa, grantdan 295,7 / 556,4 / 1 368 mln so'm so'raladi (iyun darslari grantda qoladi).
+**Bir bolaga** = jami ÷ o'rinlar. Kichikda 2,71 mln — bolaning o'ziga (yo'lkira, ovqat, choy, noutbuk, internet, moslashtirish), 1,83 mln — o'qitish, 1,22 mln — koordinator, himoya, nazorat, e'lon, 2,24 mln — boshqaruv. Davlat IT va tilga faqat 15–18 yoshda to'lagani uchun darslar grantdan hisoblandi; 15–16 yoshlilar guruhini davlat to'lasa, shu guruhning o'qituvchi, xona va material satrlari so'rovdan chiqariladi (iyun darslari qoladi).
 
 ## 7. Tashkilotning tayyorligi
 
@@ -173,4 +173,4 @@ Butun loyihani qoplashi aniq fond bazada yo'q. [Davlat granti](../fondlar/jamoat
 
 - [faktlar.yaml](../tashkilot/faktlar.yaml), [narxlar.md](../shablonlar/narxlar.md), bazadagi fond yozuvlari: 2026-12-22.
 - Statistika, 2026-12-22 da ochilgan ([raqamlar banki](dalillar/statistika.md) orqali): Jahon banki, [«Macro Poverty Outlook: Uzbekistan»](https://thedocs.worldbank.org/en/doc/d5f32ef28464d01f195827b7e020a3e8-0500022021/related/mpo-uzb.pdf), 2026-yil aprel; Milliy statistika qo'mitasi, [«O'zbekiston Respublikasida ijtimoiy himoya 2025-yil uchun»](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf), 2026; Jahon banki, [World Development Indicators](https://data.worldbank.org/country/uzbekistan), 2026 va [«Uzbekistan Country Gender Assessment»](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf), 2024.
-- 365-son qaror havolasi ariza oldidan qo'shiladi.
+- [365-son qaror](https://lex.uz/docs/-7574489), 2025-yil 16-iyundan amalda, 2026-yil yanvar tahriri; 2026-12-22 da mustaqil tekshirilgan.

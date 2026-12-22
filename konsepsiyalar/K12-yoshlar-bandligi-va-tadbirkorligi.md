@@ -171,7 +171,7 @@ Siyosat arizadan oldin tasdiqlanishi kerak.
 | [Silatech](../fondlar/education-above-all-silatech.md) | mavzusi aynan yoshlar tadbirkorligi va mentorlik; qabul yopiq, o'z hissa 50 foiz | yirik loyihada ijrochi |
 | [AQSh elchixonasi](../fondlar/aqsh-elchixonasi-ommaviy-diplomatiya-grantlari.md) | 2026-yilda mavzu ingliz tili, hajm 200 000 dollardan edi | hech biri |
 
-Pul berishi tasdiqlangan, hozir ochiq mos manba bazada yo'q. Kichik variantni (440 mln so'mdan kam) davlat organiga tashabbusli loyiha qilib berish mumkin, agar organda byudjetdan tashqari mablag' bo'lsa: pul faqat shundan beriladi, borligi avval so'raladi ([yozuv](../fondlar/tashabbusli-loyiha-davlat-organi.md), [tartib](../huquqiy/davlat-grantlari-tartibi.md)).
+Pul berishi tasdiqlangan, hozir ochiq mos manba bazada yo'q. Kichik variantni (440 mln so'mdan kam) davlat organiga tashabbusli loyiha qilib berish mumkin, agar organda byudjetdan tashqari mablag' bo'lsa: pul shundan beriladi, borligi avval so'raladi ([yozuv](../fondlar/tashabbusli-loyiha-davlat-organi.md), [tartib](../huquqiy/davlat-grantlari-tartibi.md)).
 
 ## Manbalar
 

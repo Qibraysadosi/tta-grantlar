@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-22
 ishonch: orta
 moslik_bali: 76
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K09]
 ---
 
@@ -41,7 +42,7 @@ Ijtimoiy reyestrdagi oila farzandi to'garakka borsa, haqning 80 foizini davlat, 
 
 ## Nimani moliyalashtiradi va qancha
 
-Bitta bolaga oylik chegara (28–29-bandlar). Bazaviy hisoblash miqdori (BHM) hozir 440 000 so'm ([hisob](../huquqiy/xorijiy-mablag-tartibi.md)):
+Bitta bolaga, har bir to'garak uchun oylik chegara (28-band), davlat ulushi 80 foiz (29-band). Bazaviy hisoblash miqdori (BHM) hozir 440 000 so'm ([hisob](../huquqiy/xorijiy-mablag-tartibi.md)):
 
 | Yosh va yo'nalish | Oyiga ko'pi bilan | Shundan davlat to'laydi |
 |---|---|---|
@@ -57,9 +58,10 @@ Bir bola bir vaqtda ko'pi bilan ikkita to'garakka boradi, muddati 9 oygacha (3-b
 1. Markaz platformaga STIR (soliq raqami), bank hisobi, to'garak nomi, narxi va davomiyligini kiritadi.
 2. Ota-ona portalda ariza beradi va shartnomani 3 ish kunida tasdiqlaydi.
 3. Har mashg'ulot kuni davomat biometrik yoki mobil ilova orqali, joylashuv bilan qayd etiladi (27-band).
-4. Davlat ulushi Maktabgacha va maktab ta'limi vazirligi va tuman bo'limi orqali markaz hisobiga o'tadi (33–34-bandlar).
+4. Oylik hisob keyingi oyning 10-sanasigacha yuboriladi, so'ng yana 10 va 3 ish kuni ketadi (32–34-bandlar). Demak, pul dars oyidan keyin keladi.
+5. Davlat ulushi Maktabgacha va maktab ta'limi vazirligi va tuman bo'limi orqali ta'lim tashkilotining hisobiga o'tadi (34-band). Nodavlat markaz yoki tadbirkor hisobi alohida aytilmagan [TEKSHIRILSIN].
 
-Qabul muddati ko'rsatilmagan.
+Qabul muddati ko'rsatilmagan, ariza portalda doim olinadi (14-band).
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -67,14 +69,14 @@ Topilmadi.
 
 ## UZTIRA uchun
 
-Platformada hamkor o'quv markazi ro'yxatdan o'tadi, pulni ham u oladi. K09 (bolalar to'garaklari) uchun eng foydali yo'nalish — 15–18 yoshga IT: chegarasi xorijiy tildan ikki baravar yuqori. Assotsiatsiya boshqa grantdan faqat davlat to'lamaydigan qismni so'raydi, masalan reyestrda yo'q bolalar uchun.
+Platformada hamkor o'quv markazi ro'yxatdan o'tadi. Pul to'g'ridan-to'g'ri uning hisobiga tushadimi — [TEKSHIRILSIN]. K09 (bolalar to'garaklari) uchun eng foydali yo'nalish — 15–18 yoshga IT: chegarasi xorijiy tildan ikki baravar yuqori. Assotsiatsiya boshqa grantdan faqat davlat to'lamaydigan qismni so'raydi, masalan reyestrda yo'q bolalar uchun.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 26 | IT va kasb-hunar to'garaklari bevosita to'lanadi |
 | Ariza beruvchi mosligi (20) | 9 | NNT aytilmagan, hamkor markaz orqali |
 | Geografiya (15) | 15 | O'zbekiston |
-| Grant hajmi (10) | 6 | Bir bolaga 9 oyda 12,7 mln so'mgacha, ≈ 1 050 dollar |
+| Grant hajmi (10) | 6 | Bir bolaning bitta to'garagiga 9 oyda 12,7 mln so'mgacha, ≈ 1 050 dollar |
 | Muddat qulayligi (10) | 9 | Qabul muddati ko'rsatilmagan |
 | Yutish ehtimoli (10) | 7 | Tanlov yo'q, lekin to'garakni ota-ona tanlaydi |
 | Ariza mehnati (5) | 4 | Platformadagi onlayn shakl |
@@ -83,6 +85,7 @@ Platformada hamkor o'quv markazi ro'yxatdan o'tadi, pulni ham u oladi. K09 (bola
 ## Xavf va cheklovlar
 
 - Davomat markaz manzilidan boshqa joyda qayd etilsa yoki boshqa bolaning surati qo'yilsa, pul to'lanmaydi (31-band).
-- Bolani to'garakka majburlab yozish taqiqlangan.
+- To'lov haqiqiy davomatga qarab hisoblanadi (30-band).
+- Bolani to'garakka majburlab yozish taqiqlangan (38-band).
 
-Aniqlash kerak: platforma manzili (kelajak.uzedu.uz deb aytiladi, qarorda yozilmagan); guruh hajmi va soat soni; 20 foizlik ulushni ota-ona o'rniga donor to'lashi mumkinmi.
+Aniqlash kerak: davlat ulushi nodavlat markazning o'z hisobiga o'tadimi yoki maktab hisobigami; platforma manzili (kelajak.uzedu.uz deb aytiladi, qarorda yozilmagan); guruh hajmi va soat soni; 20 foizlik ulushni ota-ona o'rniga donor to'lashi mumkinmi.

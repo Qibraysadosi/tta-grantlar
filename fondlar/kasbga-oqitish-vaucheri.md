@@ -15,15 +15,16 @@ hamkor_moliya: null
 muddat_turi: doimiy
 keyingi_muddat: null
 ariza_tili: [noaniq]
-ariza_usuli: "o'quv markazi reyestrga hududiy boshqarma orqali kiradi; fuqaro vaucherni ecosys.mehnat.uz, tuman bo'limi yoki hokim yordamchisi orqali so'raydi"
-royxatdan_otish: "hamkor o'quv markazi uchun: ecosys.mehnat.uz dagi elektron reyestr"
+ariza_usuli: "o'quv markazi reyestrga kirish arizasini vazirlikka elektron beradi; fuqaro vaucherni ecosys.mehnat.uz, tuman bo'limi yoki hokim yordamchisi orqali so'raydi"
+royxatdan_otish: "hamkor o'quv markazi uchun: Ta'lim tashkilotlarining elektron reyestri (ecosys.mehnat.uz)"
 manbalar:
   - "https://lex.uz/docs/-7694451"
 tekshirilgan: 2026-12-22
 ishonch: orta
 moslik_bali: 77
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K01, K03, K10]
 ---
 
@@ -33,29 +34,29 @@ Davlat ishsiz odamga bepul o'qish uchun vaucher beradi, kurs haqini esa o'quv ma
 
 ## Kim ariza bera oladi
 
-- **Vaucherni odam oladi:** ishsiz, shu jumladan Ijtimoiy reyestrdagi oilaning ishsiz a'zosi, yoki rasmiy daromadi yo'q ish qidiruvchi. Huquq skoring (ball) bilan aniqlanadi (10–11-bandlar), yashash hududi cheklanmaydi (12-band). Bepul o'qish bir marta beriladi, vaucher 3 oy ichida faollashtiriladi (14-band).
-- **Pulni ta'lim tashkiloti oladi:** davlat yoki nodavlat. Nodavlat markaz litsenziya yoki xabardor qilish tartibida ishlashi va reyestrga kirishi kerak (3-, 4-, 8-bandlar). «Nodavlat notijorat tashkiloti» (NNT) iborasi qarorda yo'q.
+- **Vaucherni odam oladi:** ishsiz, shu jumladan Ijtimoiy reyestrdagi oilaning ishsiz a'zosi, yoki rasmiy daromadi yo'q ish qidiruvchi. Huquq ecosys dasturidagi avtomatik tekshiruv (skoring) bilan aniqlanadi, ball chegarasi matnda yo'q (10–11-bandlar). Avval mos bo'sh ish taklif qilinadi, vaucher undan keyin (11-band). Yashash hududi cheklanmaydi (12-band). Bepul o'qish bir marta beriladi, vaucher 3 oy ichida faollashtiriladi (14-band).
+- **Pulni ta'lim tashkiloti oladi:** davlat yoki nodavlat. Nodavlat markaz litsenziya yoki xabardor qilish tartibida ishlashi va Ta'lim tashkilotlarining elektron reyestriga kirishi kerak (3-, 4-, 8-bandlar). «Nodavlat notijorat tashkiloti» (NNT) iborasi qarorda yo'q.
 
 **Mahalliy NNT uchun xulosa: sherik bilan**, reyestrdagi o'quv markazi orqali.
 
 ## Nimani moliyalashtiradi va qancha
 
 - **Qoplaydi:** o'quv kursi xarajatini (22-band). Pul — Bandlikka ko'maklashish davlat jamg'armasidan.
-- **Summa qarorda yo'q.** Har yo'nalishning eng yuqori narxini vazirlik ishchi guruhi soat, guruh hajmi, o'qituvchi haqi va saqlash xarajatiga qarab belgilaydi (19-band).
-- **Video va onlayn:** nazariya videodarsda bo'lsa, narx 50 foiz kamayadi; to'liq onlayn kursda onlayn soatning yarmi to'lanadi (20–21-bandlar).
+- **Summa qarorda yo'q.** Har yo'nalishning eng yuqori narxini vazirlik ishchi guruhi belgilaydi (19-band). Soat, guruh hajmi, o'qituvchi haqi va saqlash xarajati hisobga olinadi (7-band).
+- **Video va onlayn:** videodars bilan o'tilgan soatlarning narxi 50 foiz kamayadi; to'liq onlayn kursda onlayn soatning yarmi to'lanadi (20–21-bandlar).
 - **Qoplanmaydigan xarajatlar** ro'yxati qarorda yo'q.
 
 ## Qanday ariza beriladi
 
-1. Markaz hududiy boshqarmaga hujjat beradi: bino (kadastr yoki ijara), litsenziya yoki xabarnoma, kurslar, o'qituvchilar, sinf suratlari, sig'im (2-ilova). Ariza 15 ish kunigacha ko'riladi (7–8-bandlar).
-2. Guruh to'lib, elektron shartnoma tuzilgach, narxning 50 foizi kursdan oldin to'lanadi (24-band).
+1. Markaz arizani vazirlikka elektron beradi (6-band). Hujjatlar: bino (kadastr yoki ijara), litsenziya yoki xabarnoma, kurslar, o'qituvchilar, sinf suratlari, sig'im (2-ilova). Hududiy boshqarma 15 ish kunigacha ko'radi, vazirlik 1 ish kunida tasdiqlaydi (8-band).
+2. Guruh to'lib, elektron shartnoma tuzilgach, markaz shartnoma va ro'yxatni kursdan bir kun oldin yuboradi. Tuman bo'limi 5 ish kunida narxning 50 foizini to'laydi (24-band). Demak, pul dars boshlangandan keyin tushishi ham mumkin (xulosa): birinchi kunlar xarajatini markaz hisobga olsin.
 3. Qolgan 50 foizi yakuniy imtihondan o'tgan tinglovchi uchun, so'rovnomadan keyin 5 ish kunida keladi (23-, 27-bandlar).
 
 Qabul muddati ko'rsatilmagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Tizim 2025-yil 1-fevraldan Samarqand viloyati va Toshkent shahrida sinalgan (qarorning 1-bandi). O'qiganlar va ishga joylashganlar soni topilmadi.
+Tizim 2025-yil 1-fevraldan Samarqand viloyati va Toshkent shahrida sinalgan. Sinovdan keyin barcha hududlarga yoyish ko'zda tutilgan, sanasi yozilmagan (qarorning 1-bandi). O'qiganlar va ishga joylashganlar soni topilmadi.
 
 ## UZTIRA uchun
 
@@ -76,11 +77,11 @@ Reyestrga hamkor o'quv markazi kiradi, pulni ham u oladi. Hamkor markazlar shu y
 
 Markaz zimmasidagi shartlar:
 
-- imtihonda 71 ball to'plamagan tinglovchi uchun ikkinchi 50 foiz to'lanmaydi, birinchisi markazda qoladi (28-, 32-bandlar);
+- imtihonda 71 ball to'plamagan tinglovchi uchun ikkinchi 50 foiz to'lanmaydi, birinchisi markazda qoladi (25-, 28-, 32-bandlar);
 - darslarning yarmidan ko'pini sababsiz qoldirgan tinglovchi chetlatiladi, u uchun olingan 50 foiz qaytariladi (29-band);
 - soxta ma'lumot, o'tilmagan dars yoki litsenziyasizlikda pul qaytariladi, bo'lmasa sud orqali undiriladi (33–34-bandlar);
 - sifatsiz o'qitgan markaz reyestrdan chiqariladi (9-band).
 
 Bitiruvchini ishga joylash markaz majburiyati sifatida ko'rinmadi. Uch tomonlama shartnomada kamida 6 oy ish bilan ta'minlashni ish beruvchi oladi (17-band).
 
-Aniqlash kerak: har yo'nalishning amaldagi eng yuqori narxi; yo'lkira yoki bola qarovi qoplanishi; tinglovchidan qo'shimcha haq olish mumkinligi.
+Aniqlash kerak: tizim hozir qaysi hududlarda ishlaydi; har yo'nalishning amaldagi eng yuqori narxi; yo'lkira yoki bola qarovi qoplanishi; tinglovchidan qo'shimcha haq olish mumkinligi.
