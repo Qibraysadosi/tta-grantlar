@@ -1,0 +1,9 @@
+code,group,line,unit,qty,unit_cost,total,currency,basis,mark
+A1,A,"Google Ads search credit, published ceiling, no cash",month,10,10000,100000,USD,"programme page: up to USD 10,000 a month",TAXMINIY
+A2,A,"Part of A1 we expect to use, not added to A1",month,10,200,2000,USD,"assumption: 400 clicks × USD 0.50",TAXMINIY
+B1,B,Website repairs and conversion tracking,hour,40,100000,4000000,UZS,"10 requirements × 4 hours; price per hour is an assumption, same as N06",TAXMINIY
+B2,B,Page texts in Uzbek and Russian,hour,28,40000,1120000,UZS,"7 pages × 4 hours; N02 ÷ 173 hours, rounded",TAXMINIY
+B3,B,"Registration: Goodstack, Google for Nonprofits, Ad Grants",hour,8,40000,320000,UZS,"assumption; N02 ÷ 173 hours, rounded",TAXMINIY
+B4,B,"First campaigns: keywords, ads, test requests",hour,16,40000,640000,UZS,"4 campaigns × 4 hours; N02 ÷ 173 hours, rounded",TAXMINIY
+B5,B,"Weekly work after launch: check, changes, answers to requests",hour,129,40000,5160000,UZS,"43 weeks × 3 hours; N02 ÷ 173 hours, rounded",TAXMINIY
+B6,B,"Lawyer: rules on foreign support and personal data",day,1,900000,900000,UZS,"before Ad Grants is switched on; N25",TAXMINIY
