@@ -1,0 +1,96 @@
+# Talablar: FID — sinovga tayyorlov granti (Preparation for a pilot)
+
+> **Bu bosqichga qabul hozir yopiq.** FID ning [ariza platformasida][P] «Preparation for a pilot» yonida «Reopening in 2027» deyilgan, aniq sana yo'q; faqat «Pilot» ochiq ko'rinadi. Bu 2026-12-22 da qidiruvda ko'rildi, sahifaning o'zi hali ochilmagan [TEKSHIRILSIN]. Pilot bosqichiga to'g'ridan-to'g'ri ariza berish tavsiya etilmaydi: sinalgan namuna ham, o'lchash rejasi ham yo'q.
+
+Rasmiy manba: [ariza sahifasi][A], [bosqichlar sahifasi][B], [qo'llanma][Q] (fayl nomiga ko'ra 2025-yil iyul) · tekshirilgan: 2026-12-22. Shartlar shu kungi mustaqil tekshiruvdan olindi, bu to'plam uchun saytlar qayta ochilmadi. FID — Fransiyaning rivojlanish uchun innovatsiyalar jamg'armasi.
+
+Tayyorlov granti ikki xil: sinovga va ta'sirni o'lchashga. K08 modeli hali sinalmagan, shuning uchun birinchisi tanlandi.
+
+Ariza shakli: Word shakl va Excel byudjet jadvali saytda ochiq turadi, lekin **ikkalasi ham hali ko'rilmagan**. Ariza onlayn topshiriladi. Bosqich qayta ochilganda shartlar ham, shakl ham o'zgargan bo'lishi mumkin.
+
+## Kim ariza bera oladi va biz mosmizmi
+
+| № | Rasmiy talab | Manba | Holat | Izoh |
+|---|---|---|---|---|
+| 1 | Rasmiy rivojlanish yordami oladigan davlatning o'z tashkiloti; nodavlat notijorat tashkilot (NNT) nomma-nom bor | [B][B]; [Q][Q], 3- va 5-betlar | bajarilgan, 2-qator tasdiqlansa | assotsiatsiya, 2021-yilda ro'yxatdan, 2022-yilda qayta ro'yxatdan o'tgan |
+| 2 | Davlat OECD ro'yxatidagi past yoki o'rta daromadli davlat; Burkina-Faso, Mali va Niger kirmaydi | [A][A]; [Q][Q], 3-bet | noaniq | FID hujjatlarida O'zbekiston nomi yo'q. Ro'yxatning 2024–2025 nusxasida u quyi-o'rta daromadli davlatlar guruhida, lekin buni uchinchi tomon ko'chirmasidan ko'rdik. **Arizadan oldin [rasmiy ro'yxatning][O] eng yangisi ochiladi** |
+| 3 | Yolg'iz yoki hamkorlar bilan | [A][A]; [Q][Q], 3-bet | bajarilgan | yolg'iz beramiz |
+| 4 | Jismoniy shaxs va davlatlararo tashkilot bera olmaydi | [A][A]; [Q][Q], 4-bet | bajarilgan | — |
+| 5 | Soha cheklanmagan, ta'lim rag'batlantiriladi | [Q][Q], 3-bet | bajarilgan | kasb ta'limi alohida aytilmagan |
+| 6 | Qaysi bosqichga tayyorlanayotgani yoziladi | [Q][Q], 6-bet | bajarilgan | Pilot, 200 000 yevrogacha (03, 3-bo'lim) |
+| 7 | O'sha bosqich talabiga yetish imkoni ko'rsatiladi | [Q][Q], 6-bet | egasidan kerak | yo'l jadvalda bor (03, 3-bo'lim); jamoa va tajriba ma'lumoti yetishmaydi |
+| 8 | Pul nega kerakligi tushuntiriladi | [Q][Q], 6-bet | bajarilgan | 03, 3-bo'lim |
+| 9 | Pul to'rt ishga: hamkor topish; namuna uchun xodim va joriy xarajat; salohiyat va o'qitish; talabni o'rganish | [Q][Q], 6-bet | noaniq | 1–5-faoliyat shu ro'yxatga mos. O'lchash rejasi va ariza yozish (6- va 7-faoliyat, byudjetning 30,3 foizi) alohida aytilmagan: so'raladi |
+| 10 | Tashkilotning oldingi ishi, imkoniyati va jamoasi baholanadi; yosh, aylanma va audit talabi ko'rinmadi | [Q][Q], 11–12-betlar | egasidan kerak | 03, 8- va 9-bo'limlar |
+| 11 | Pul yuvish va terrorizmni moliyalashtirishga qarshi tekshiruv | [Q][Q], 10-bet | egasidan kerak | hujjatlar — 09-fayl |
+
+**O'zbekiston tartibi** (FID talabi emas; [527-son Nizom][N], tafsiloti — [yo'riqnomada](../../huquqiy/xorijiy-mablag-tartibi.md)):
+
+| № | Talab | Manba | Holat | Izoh |
+|---|---|---|---|---|
+| 12 | Bitta chet el manbasidan yiliga 44 mln so'mdan (≈ 3 400 yevro) ko'p pul oldindan adliya organi bilan kelishiladi | 3- va 8-bandlar | egasidan kerak | shartnomadan birinchi to'lovgacha 45 kun zaxira (taklif) |
+| 13 | Umumiy qiymat 440 mln so'mdan kam bo'lsa, davlat hamkori majburiy emas | 22- va 23-bandlar | bajarilgan | loyiha 398,0 mln so'm (TAXMINIY); 1 yevro 14 286 so'mga yetsa, chegaraga chiqadi |
+| 14 | Har chorakda sarf, loyiha tugagach bir oyda natija e'lon qilinadi | 30- va 31-1-bandlar | egasidan kerak | grant olingandan keyin; rejada bor (07) |
+
+## Ariza bo'limlari va chegaralar
+
+Bo'limlar ro'yxati, belgi chegarasi va ilovalar noma'lum: ular shaklning ichida. Tayyorlov grantiga ariza soddalashtirilgan ([Q][Q], 10-bet). Til — ingliz yoki fransuz ([Q][Q], 4- va 10-betlar). Tadqiqot rejasi (research protocol) bu bosqichda talab qilinmaydi.
+
+03-fayl olti mezon tartibida yozilgan: qo'llanmaga ko'ra, baho ham shu bo'limlar bo'yicha qo'yiladi. Hajmi — 3 500 so'zgacha (o'z chegaramiz).
+
+## Baholash mezonlari
+
+Olti mezon, vazni teng; o'tish bali e'lon qilinmagan ([Q][Q], 10–12-betlar).
+
+| Mezon | Nima qaraladi | Bizda hozir | 03-faylda |
+|---|---|---|---|
+| Yangilik | muammo, yechim, kimlarga yetishi | uch qismning birikmasi ko'rsatilgan, «birinchimiz» deyilmagan; mavjud o'zbekcha kurslar hali o'rganilmagan [TEKSHIRILSIN] | 1-, 2-, 4-bo'limlar |
+| Ta'sir dalili | o'zgarish nazariyasi, baholash usuli, ko'rsatkich, ma'lumot yig'ish | nazariya va taqqoslash rejasi yozildi; o'lchangan natija yo'q | 5-bo'lim |
+| Xarajat samarasi | boshqa yechimlar bilan solishtirish, bir kishiga va keyingi xarajat | **eng zaif joy**: raqamlar ochiq, to'xtash qoidasi bor | 6-bo'lim |
+| Kengayish va moliyaviy barqarorlik | qamrov, xavflar, pul manbasi, hamkorlar | ochiq litsenziya bor; to'lovchi topilmagan | 7-bo'lim |
+| Bajarish | tajriba, imkoniyat, byudjet asosi | bitta davlat buyurtmasi; onlayn tajriba noma'lum | 8-bo'lim |
+| Jamoa | malaka, mahalliy sharoitni bilish, hamkorlar va'dasi | uchta muhim o'rin bo'sh, yozma rozilik yo'q | 9-bo'lim |
+
+## Byudjet qoidalari
+
+- Eng ko'pi 50 000 yevro ([B][B]; [Q][Q], 5-bet), eng kami yozilmagan. So'raymiz: 30 800 yevro — TAXMINIY.
+- O'z hissa foizi so'ralmagan. Qo'shimcha pul yoki natura hissasi kengayish mezonida hisobga olinadi ([Q][Q], 11-bet). Bizda yo'q, shuning uchun ko'rsatilmadi.
+- Ma'muriy xarajat foizi, qoplanmaydigan xarajatlar va soliq haqida qoida ko'rinmadi. Bizda ma'muriy xarajat — bevosita xarajatning 7 foizi.
+- Keyingi bosqich (Pilot) chegarasi 200 000 yevro: K08 ning o'rta varianti ≈ 72 100 yevro sig'adi, kattasi ≈ 207 400 yevro sig'maydi (TAXMINIY).
+- To'lov tartibi shartnomada belgilanadi ([Q][Q], 10-bet).
+- Excel jadval nomida «faoliyat bo'yicha» deyilgan, shuning uchun 05 da ikkala ko'rinish bor.
+
+## Muddatlar
+
+- FID saytida qabul doimiy deb yozilgan ([B][B]; [Q][Q], 10-bet), lekin [platformada][P] tayyorlov bosqichi yopiq, 2027-yilda qayta ochiladi. Platformadagi holat ustun.
+- Reja: 2027-yil yanvaridan platforma har oy tekshiriladi, ochilgach ariza 2–3 hafta ichida topshiriladi.
+- Birinchi javob taxminan 3 oyda, qo'shimcha savol-javob 1–4 oy. Qo'mita, tekshiruv, qaror va shartnoma muddati yozilmagan ([Q][Q], 10-bet).
+- Bizning hisob: ochilishdan loyiha boshlanishigacha kamida olti oy (2–3 hafta, 3 oy, 1 oy, 45 kun), muddati yozilmagan bosqichlarsiz. Boshlanish — 2027-yil oktabridan oldin emas; bosqich martdan keyin ochilsa, u ham suriladi.
+- Onlayn savol-javob uchrashuvi: 2027-yil 20-yanvar, inglizcha; sana ro'yxatdan o'tish havolasining nomidan olingan ([B][B], [A][A]).
+
+## Shakl ko'rinmagan joylar
+
+Shu tartibda ochiladi. Havola ishlamasa, faylni [ariza sahifasidan][A] oling.
+
+1. [Ariza platformasi][P]: bosqich ochildimi (yanvardan har oy).
+2. [OECD ro'yxati][O]: O'zbekiston qaysi guruhda.
+3. [Ariza shakli, Word](https://fundinnovation.dev/en/uploads/FID_Application_Form_EN_Sept_2026_a69a652f8b.docx): bo'limlar, chegaralar, hujjatlar ro'yxati.
+4. [Byudjet jadvali, Excel](https://fundinnovation.dev/en/uploads/FID_Application_Summary_budget_by_activity_1_ab6d8b84ae.xls).
+5. [Savol-javoblar](https://fundinnovation.dev/en/faq).
+6. [Loyihalar ro'yxati](https://fundinnovation.dev/en/projects): Markaziy Osiyoda oldin nima qo'llab-quvvatlangan.
+
+## 20-yanvardagi uchrashuvda so'raladi
+
+1. Tayyorlov bosqichi qachon qayta ochiladi, shartlari o'zgaradimi?
+2. O'lchash rejasi va Pilot arizasini yozish vaqti tayyorlov grantidan qoplanadimi?
+3. Ma'muriy xarajatga foiz chegarasi bormi, qaysi xarajat qoplanmaydi?
+4. Ilmiy sherik ariza paytida aniq bo'lishi shartmi yoki loyiha ichida tanlansa bo'ladimi?
+5. Rahbar bilan bog'liq tashkilotga to'lov haqida qoida bormi?
+6. Loyiha 10 oy davom etsa bo'ladimi?
+
+[P]: https://fundinnovation.wiin.io/en/applications/application
+[A]: https://fundinnovation.dev/en/launch-project
+[B]: https://fundinnovation.dev/en/approach
+[Q]: https://back.fundinnovation.dev/uploads/FID_CALL_FOR_PROPOSAL_EN_maj_juillet_25_a101b574d9.pdf
+[O]: https://www.oecd.org/en/topics/oda-eligibility-and-conditions/dac-list-of-oda-recipients.html
+[N]: https://lex.uz/acts/-6627539

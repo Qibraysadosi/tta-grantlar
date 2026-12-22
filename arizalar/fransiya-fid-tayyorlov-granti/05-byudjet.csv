@@ -1,0 +1,30 @@
+code,group,line,unit,qty,unit_cost,total,currency,basis,mark
+A1,A,"Project lead, half-time",month,5,851.17,4255.85,EUR,"N01, UZS 11,000,000 a month, taxes included; 50% × 10 months",TAXMINIY
+A2,A,"Field coordinator, full-time",month,10,541.65,5416.50,EUR,"N02, UZS 7,000,000 a month, taxes included; 10 months",TAXMINIY
+A3,A,"Accountant, quarter-time",half-time month,5,309.52,1547.60,EUR,"N03, UZS 4,000,000 for a half-time month; quarter-time × 10 months = 5",TAXMINIY
+A4,A,Online-course methodologist,day,35,54.17,1895.95,EUR,"N23, UZS 700,000 a day; review 4, lesson design and filming 20, test 5, team training 2, cost model 1, application 3",TAXMINIY
+B1,B,Independent research partner,day,75,69.64,5223.00,EUR,"N04, UZS 900,000 a day; survey 25, test 10, team training 3, measurement plan and cost model 30, application 7",TAXMINIY
+B2,B,Enumerators (survey and follow-up calls),day,58,25.54,1481.32,EUR,"UZS 330,000 a day, about N02 ÷ 21 working days; survey 6 people × 8 days, follow-up calls 6 days, calls to 60 graduates 4 days",TAXMINIY
+B3,B,Travel of enumerators,return trip,36,4.64,167.04,EUR,"N38, UZS 60,000 a trip; 6 people × 6 field days",TAXMINIY
+B4,B,"Evaluation adviser, outside review of the measurement plan",day,5,300.00,1500.00,EUR,"EUR 300 a day, estimate; not in our price list, no quote yet",TAXMINIY
+B5,B,Independent check of data,day,5,69.64,348.20,EUR,"N04, UZS 900,000 a day; survey call-backs, test results, follow-up data, cost log, final figures: one day each",TAXMINIY
+C1,C,Lesson texts and tasks,academic hour,60,4.64,278.40,EUR,"N05, UZS 60,000 an hour; 10 online hours × 6 hours of writing",TAXMINIY
+C2,C,"Practitioner of the trade, checks the lessons",day,3,54.17,162.51,EUR,"N23, UZS 700,000 a day",TAXMINIY
+C3,C,"Filming, editing, subtitles",10 minutes,15,116.07,1741.05,EUR,"N18, UZS 1,500,000 for 10 minutes; 20 lessons × 6 minutes = 12 units, plus 3 units (a quarter) filmed again after the test",TAXMINIY
+C4,C,Sign language in the lessons,hour,26,11.61,301.86,EUR,"N08, UZS 150,000 an hour; half of the 52 hours planned for a full course",TAXMINIY
+C5,C,Hosting of the open lessons,month,6,38.69,232.14,EUR,"N37, UZS 500,000 a month; months 5–10",TAXMINIY
+C6,C,"Phones to lend, first used to check the lessons offline",phone,4,116.07,464.28,EUR,"N36, UZS 1,500,000 each; 2 in each group",TAXMINIY
+D1,D,Local instructors and mentor,academic hour,80,4.64,371.20,EUR,"N05, UZS 60,000 an hour; 2 groups × (15 hours of practice + 5 of preparation + 20 of answers and calls)",TAXMINIY
+D2,D,Practice rooms or workshops,month,0.5,464.28,232.14,EUR,"N10, UZS 6,000,000 a month; 2 places × a quarter of a month (one day a week for 5 weeks)",TAXMINIY
+D3,D,Printed texts and practice materials,full set,12,19.34,232.08,EUR,"N14, UZS 250,000 a set; 24 learners × half a set",TAXMINIY
+D4,D,Travel support for learners,learner,24,10.45,250.80,EUR,"N15 and N38: 5 practice days × UZS 15,000 + one trip to the test × UZS 60,000 = UZS 135,000",TAXMINIY
+D5,D,Sign language interpreter at practice and test,hour,18,11.61,208.98,EUR,"N08, UZS 150,000 an hour; one group: 15 hours of practice + 3 of testing",TAXMINIY
+D6,D,Independent assessors,day,4,54.17,216.68,EUR,"N23, UZS 700,000 a day; 2 assessors × 2 days",TAXMINIY
+D7,D,Open call for learners,month,1,232.14,232.14,EUR,"N21, UZS 3,000,000 a month",TAXMINIY
+D8,D,Childcare during practice and test,month,1,348.21,348.21,EUR,"N17, UZS 4,500,000 a month; one minder in each of 2 places, half a month each",TAXMINIY
+E1,E,Outside trainers for the team,day,3,69.64,208.92,EUR,"N04 rate, UZS 900,000 a day; practice sessions 1, donor finance 2; the other 5 training days are in A4 and B1",TAXMINIY
+E2,E,Refreshments at training and workshops,person-day,110,2.71,298.10,EUR,"N16, UZS 35,000; training 10 people × 8 days, two one-day workshops × 15 people",TAXMINIY
+E3,E,Visits to districts and partners,return trip,30,4.64,139.20,EUR,"N38, UZS 60,000 a trip; about 10 to each district",TAXMINIY
+E4,E,Lawyer,day,6,69.64,417.84,EUR,"N25, UZS 900,000 a day; contracts and foreign funding 2, consent and personal data 1, copyright and licence 2, rules for online courses 1",TAXMINIY
+E5,E,Translation and English editing,page,80,7.74,619.20,EUR,"UZS 100,000 a page, estimate; not in our price list",TAXMINIY
+F1,F,"Administrative costs: office, communication, bank charges",lump sum,1,2008.81,2008.81,EUR,"7.0% of direct costs, set so that the request is EUR 30,800; FID's limit has not been seen",TAXMINIY
