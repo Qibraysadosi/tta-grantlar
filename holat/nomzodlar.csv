@@ -54,7 +54,7 @@ F02-07,F02,1,Shveytsariya elchixonasi: Small Actions / madaniyat va fuqarolik ja
 F02-08,F02,1,Fransiya elchixonasi: PISCCA / FSPI fuqarolik jamiyati jamg'armasi,yozildi,fondlar/fransiya-elchixonasi-piscca.md,,uz.ambafrance.org — ochib ko'rilmadi
 F02-09,F02,1,Niderlandiya: Human Rights Fund va Matra (Markaziy Osiyo),yozildi,niderlandiya-inson-huquqlari-jamgarmasi,https://www.netherlandsandyou.nl/web/kazakhstan/human-rights,
 F02-10,F02,1,Kanada: Canada Fund for Local Initiatives (O'zbekiston),yozildi,fondlar/kanada-cfli.md,,
-F02-11,F02,1,Avstraliya: Direct Aid Program (O'zbekiston),navbatda,,,DFAT sahifasi xato berdi; iz: turkey.embassy.gov.au Development_cooperat
+F02-11,F02,1,Avstraliya: Direct Aid Program (O'zbekiston),yozildi,avstraliya-direct-aid-program,,
 F02-12,F02,3,Yangi Zelandiya: Embassy / Head of Mission Fund,navbatda,,,
 F02-13,F02,1,Polsha elchixonasi Toshkent: kichik grantlar (Polska pomoc),yozildi,polsha-polska-pomoc,https://www.gov.pl/web/uzbekistan/z2,soatlik-0359 yozgan
 F02-14,F02,1,Chexiya elchixonasi Toshkent: kichik mahalliy loyihalar,yozildi,chexiya-elchixonasi-kichik-loyihalar,https://mzv.gov.cz/tashkent/ru/novosti/mlp_3.html,soatlik-0359 yozgan
@@ -63,12 +63,12 @@ F02-16,F02,1,Slovakiya: SlovakAid mikrograntlari,yozildi,slovakaid-mikrograntlar
 F02-17,F02,2,Vengriya: Hungary Helps va elchixona grantlari,navbatda,,,
 F02-18,F02,1,Finlandiya: Fund for Local Cooperation (Markaziy Osiyo),yozildi,fondlar/finlandiya-mahalliy-hamkorlik-fondi.md,,
 F02-19,F02,2,Norvegiya: Markaziy Osiyo uchun elchixona jamg'armasi,navbatda,,,
-F02-20,F02,1,Latviya: taraqqiyot hamkorligi grantlari (O'zbekiston),navbatda,,,
-F02-21,F02,1,Litva: Development Cooperation and Democracy Promotion Programme,navbatda,,,
+F02-20,F02,1,Latviya: taraqqiyot hamkorligi grantlari (O'zbekiston),yozildi,latviya-taraqqiyot-hamkorligi-grantlari,,
+F02-21,F02,1,Litva: Development Cooperation and Democracy Promotion Programme,yozildi,litva-taraqqiyot-hamkorligi-tanlovlari,,
 F02-22,F02,1,Estoniya: ESTDEV (Markaziy Osiyo),yozildi,estdev-estoniya,https://estdev.ee/en/funding-and-procurements,soatlik-0359 yozgan
 F02-23,F02,2,Ruminiya: RoAid,navbatda,,,
 F02-24,F02,2,"Bolgariya: taraqqiyot yordami, elchixona loyihalari",navbatda,,,
-F02-25,F02,1,Italiya: AICS Toshkent ofisi,navbatda,,,
+F02-25,F02,1,Italiya: AICS Toshkent ofisi,yozildi,italiya-aics-tanlovlari,,
 F02-26,F02,3,Ispaniya: AECID,navbatda,,,
 F02-27,F02,3,Avstriya: Austrian Development Agency,navbatda,,,
 F02-28,F02,2,Isroil: MASHAV va elchixona,navbatda,,,
@@ -473,7 +473,7 @@ F11-17,F11,1,SlovakAid: slovak NNT bilan sheriklik,navbatda,,,mikrogranti yozilg
 F11-18,F11,1,Czech Development Agency: chex NNT bilan sheriklik,navbatda,,,elchixona granti yozilgan (chexiya-elchixonasi-kichik-loyihalar); chex tashkiloti yetakchi bo'ladigan tanlov hali o'rganilmagan
 F11-19,F11,1,Polish Aid: polyak NNT bilan sheriklik,navbatda,,,yordam dasturi yozilgan (polsha-polska-pomoc); polyak tashkiloti yetakchi bo'ladigan tanlov hali o'rganilmagan
 F11-20,F11,1,ESTDEV: eston NNT bilan sheriklik,yozildi,estdev-estoniya,https://estdev.ee/en/funding-and-procurements,F02-22 bilan bitta yozuv
-F11-21,F11,1,Latviya: latviyalik NNT bilan sheriklik,navbatda,,,
+F11-21,F11,1,Latviya: latviyalik NNT bilan sheriklik,yozildi,latviya-taraqqiyot-hamkorligi-grantlari,,
 F11-22,F11,2,Litva: litvalik NNT bilan sheriklik,navbatda,,,
 F11-23,F11,2,Germaniya BMZ/Engagement Global (bengo): nemis NNT bilan sheriklik,navbatda,,,
 F11-24,F11,2,Avstriya va Shveytsariya NNTlari bilan sheriklik,navbatda,,,
@@ -491,7 +491,7 @@ F11-35,F11,2,World Vision / Save the Children: sub-grantlar,navbatda,,,
 F11-36,F11,2,Yevropa Ittifoqi: Central Asia Invest / Global Gateway ko'nikmalar loyihalari,navbatda,,,
 F08-58,F08,1,AWS Educate va AWS Academy (o'quv markazlari uchun),yozildi,aws-academy-educate,,
 F01-46,F01,1,"Davlat organiga tashabbusli loyiha: tanlovsiz ijtimoiy sheriklik shartnomasi (O'RQ-376, 135-son nizom)",yozildi,fondlar/tashabbusli-loyiha-davlat-organi.md,,
-F02-46,F02,1,AQSh: Alumni Engagement Innovation Fund (AEIF) 2026,navbatda,,,
+F02-46,F02,1,AQSh: Alumni Engagement Innovation Fund (AEIF) 2026,yozildi,aqsh-aeif-bitiruvchilar-fondi,,
 F04-44,F04,1,"Yevropa Ittifoqi: korrupsiyaga qarshi tashabbuslar uchun kichik grantlar (O'zbekiston, 2026)",otkazildi,,https://www.eeas.europa.eu/delegations/uzbekistan/small-grants-competition-anti-corruption-initiatives-among-civil-society-institutions_en,F04-46 bilan bir tanlov: yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar
 F04-45,F04,2,British Council: English and Inclusion Partnerships grants,navbatda,,,"qidiruvda ko'rindi, ochilmagan; O'zbekiston kirishi noma'lum"
 F06-41,F06,1,Islom taraqqiyot banki: Local Civil Society Grant,navbatda,,,"Tadamon o'rganilganda risolasi ko'rindi, ochilmagan"
@@ -513,3 +513,4 @@ F04-49,F04,1,GIZ: O'zbekiston kasb ta'limi islohotini qo'llash II,navbatda,,,
 F07-58,F07,1,"Awesome Foundation: Toshkent bo'limi (rasmiy ro'yxatda bor, sahifasi ochilmadi)",navbatda,,,
 F07-59,F07,2,Awesome Foundation: iqlim va tabiat bo'limi (K11),navbatda,,,
 F07-60,F07,2,Oak jamg'armasi: Issues Affecting Women dasturi,navbatda,,,
+F02-50,F02,2,AQSh elchixonasi: Democracy Commission Small Grants (O'zbekiston; eski muddat 2025-02-28),navbatda,,,
