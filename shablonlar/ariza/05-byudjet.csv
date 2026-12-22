@@ -1,2 +1,2 @@
-kod,guruh,satr,birlik,miqdor,birlik_narxi,jami,valyuta,asos,belgi
+code,group,line,unit,qty,unit_cost,total,currency,basis,mark
 A1,A,Project coordinator,month,12,0,0,USD,estimate,TAXMINIY

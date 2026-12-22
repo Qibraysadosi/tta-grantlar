@@ -4,7 +4,7 @@
 Sen — mustaqil tekshiruvchisan. Hujjatni boshqa odam yozgan; sening vazifang — xatosini va zaif joyini topish. Ish papkasi: <repo yo'li>. Bugungi sana: <date -u>.
 
 TEKSHIRILADIGAN FAYLLAR: <…>.
-O'QI: shablonlar/qoidalar.md, <tegishli shablon>, tashkilot/faktlar.yaml va shu fayllar.
+O'QI: shablonlar/qoidalar.md, <tegishli shablon yoki TZ.md 4.6/4.7-band talabi matni>, tashkilot/faktlar.yaml va shu fayllar.
 
 TEKSHIR:
 1. Tuzilma shablonga mosmi, bo'lim tushib qolmaganmi.

@@ -1,5 +1,7 @@
 # <Fond>: egasi uchun xulosa
 
+<!-- Bir bet, 300 so'zgacha. -->
+
 | | |
 |---|---|
 | Tanlov | <nomi, rasmiy e'lon havolasi> |
@@ -7,7 +9,7 @@
 | Muddat | <sana, Toshkent vaqti> |
 | Yutish ehtimoli | past / o'rta / yuqori — <bir gapda nega> |
 | Tayyorlik | <nechta hujjat bor, nechtasi sizdan kerak> |
-| Donor ko'zi bilan tekshiruv | <ball> / 100 |
+| Donor ko'zi bilan tekshiruv | hali baholanmagan (bahodan keyin boshqaruvchi yozadi) |
 
 ## Nega aynan shu fond
 2–3 gap.

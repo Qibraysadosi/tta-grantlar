@@ -17,7 +17,7 @@ import subprocess
 from pathlib import Path
 
 ILDIZ = Path(__file__).resolve().parent.parent
-BAND = re.compile(r"^- \[([ x!])\] (\S+)", re.MULTILINE)
+BAND = re.compile(r"^- \[([ xX!])\] (\S+)", re.MULTILINE)
 BOSQICH = re.compile(r"^## (G\d+ — [^(\n]+?)(?:\s*\(.*\))?\s*$")
 
 
@@ -34,7 +34,7 @@ def sana(matn: str):
         b = BAND.match(q)
         if b and joriy:
             natija[joriy][0] += 1
-            natija[joriy][1] += b.group(1) == "x"
+            natija[joriy][1] += b.group(1) in "xX"
             natija[joriy][2] += b.group(1) == "!"
     return {k: v for k, v in natija.items() if v[0]}
 
@@ -48,8 +48,8 @@ def oldingi_tayyor(soat: int) -> int:
     """Bundan `soat` soat oldingi NAVBAT.md dagi tayyor bandlar soni (git tarixidan)."""
     chegara = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=soat)).strftime("%Y-%m-%dT%H:%M:%SZ")
     rev = git("rev-list", "-1", f"--before={chegara}", "HEAD").strip()
-    if not rev:
-        return 0
+    if not rev:  # sayoz klon yoki git yo'q — aniq son yo'q
+        return 0 if git("rev-parse", "--is-shallow-repository").strip() == "false" else None
     return sum(v[1] for v in sana(git("show", f"{rev}:NAVBAT.md")).values())
 
 
@@ -64,15 +64,18 @@ def main() -> None:
     jami = sum(v[0] for v in bosqichlar.values())
     tayyor = sum(v[1] for v in bosqichlar.values())
     chiqmagan = sum(v[2] for v in bosqichlar.values())
-    yangi = tayyor - oldingi_tayyor(12)
+    oldin = oldingi_tayyor(12)
+    yangi = "noma'lum (git fetch --unshallow origin main)" if oldin is None else f"{tayyor - oldin} band"
     foiz = round(100 * tayyor / jami) if jami else 0
     toshkent = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5)
-    bajarildi = f"- Bajarildi: {tayyor} / {jami} band ({foiz}%)" + (f", chiqmagani: {chiqmagan}" if chiqmagan else "")
+    bajarildi = f"- Bajarildi: {tayyor} / {jami} band ({foiz}%)"
     jadval = ["| Bosqich | Jami | Tayyor |", "|---|---|---|"] + [f"| {k} | {v[0]} | {v[1]} |" for k, v in bosqichlar.items()]
 
     print(bajarildi)
-    print(f"- Oxirgi 12 soatda: {yangi} band")
+    print(f"- Oxirgi 12 soatda: {yangi}")
     print("\n".join(jadval))
+    if chiqmagan:
+        print(f"«Muammolar» bo'limiga yozing: {chiqmagan} ta band chiqmadi ([!])")
     if not a.yoz:
         return
     fayl = ILDIZ / "HOLAT.md"
@@ -80,10 +83,14 @@ def main() -> None:
     ishchi = a.ishchi or (re.search(r"Ishchi: (.+)", m) or [None, "—"])[1]
     m = re.sub(r"^Yangilandi: .*$", f"Yangilandi: {toshkent:%Y-%m-%d %H:%M} (Toshkent) · Ishchi: {ishchi}", m, count=1, flags=re.MULTILINE)
     m = re.sub(r"^- Bajarildi: .*$", lambda _: bajarildi, m, count=1, flags=re.MULTILINE)
-    m = re.sub(r"^- Oxirgi 12 soatda: .*$", f"- Oxirgi 12 soatda: {yangi} band", m, count=1, flags=re.MULTILINE)
+    m = re.sub(r"^- Oxirgi 12 soatda: .*$", f"- Oxirgi 12 soatda: {yangi}", m, count=1, flags=re.MULTILINE)
     if a.hozir:
         m = re.sub(r"^- Hozir: .*$", lambda _: f"- Hozir: {a.hozir}", m, count=1, flags=re.MULTILINE)
     m = re.sub(r"\| Bosqich \| Jami \| Tayyor \|\n\|---\|---\|---\|\n(?:\|.*\|\n?)*", lambda _: "\n".join(jadval) + "\n", m, count=1)
+    kerak = ("Yangilandi: ", "- Bajarildi: ", "- Oxirgi 12 soatda: ", "- Hozir: ", "| Bosqich | Jami | Tayyor |\n|---|---|---|\n")
+    yoq = [x.strip() for x in kerak if "\n" + x not in m]
+    if yoq:
+        raise SystemExit(f"HOLAT.md yozilmadi, TZ.md 9-bo'lim qatorlari yo'q: {yoq}")
     fayl.write_text(m, encoding="utf-8")
 
 

@@ -23,10 +23,10 @@ Har yozuvning `## UZTIRA uchun` bo'limida shu yetti satrli jadval turadi va «Ja
 
 | Ball | Qachon |
 |---|---|
-| 26–30 | Fondning e'lon qilingan ustuvorliklari `TZ.md` 3.1-banddagi kamida ikki mavzuga bevosita to'g'ri keladi |
+| 26–30 | Fondning e'lon qilingan ustuvorliklari `fond.md` dagi `yonalishlar` kalitlaridan kamida ikkitasiga bevosita to'g'ri keladi |
 | 18–25 | Bitta mavzuga bevosita to'g'ri keladi |
 | 8–17 | Faqat keng ma'noda mos («ta'lim», «taraqqiyot»), yoki biz uchun ikkinchi darajali yo'nalish |
-| 0–7 | Deyarli mos emas |
+| 0–7 | Deyarli mos emas; birorta yo'nalishga to'g'ri kelmasa — `holat: mos-emas` |
 
 ### 2. Ariza beruvchi mosligi — 20
 
@@ -52,11 +52,17 @@ Tashkilotning byudjeti noma'lum, tajribasi — bitta davlat ijtimoiy buyurtmasi.
 
 | Ball | Qachon (AQSh dollarida, taxminan) |
 |---|---|
-| 9–10 | 5 000–50 000, yoki pulsiz resurs (litsenziya, uskuna, kredit) |
+| 9–10 | 5 000–50 000, yoki pulsiz resurs (litsenziya, uskuna, bulut xizmati balansi) |
 | 6–8 | 50 000–150 000, yoki 5 000 dan kam |
 | 5 | Hajm e'lon qilinmagan |
 | 3–4 | 150 000–500 000 |
 | 0–2 | 500 000 dan yuqori |
+
+Ball biz so'ray oladigan summaga qo'yiladi:
+
+- fond oralig'i 5 000–50 000 dollar bilan kesishsa — 9–10; kesishmasa — `grant_min` bo'yicha; faqat `grant_max` ma'lum bo'lsa — `grant_max` bo'yicha;
+- chegaradagi son yuqori ballga kiradi (50 000 → 9–10);
+- kurs hammaga bitta va shu yerda turadi: [KURS: boshqaruvchi yozadi — 1 AQSh dollari = … so'm, … yevro; manba, sana].
 
 ### 5. Muddat qulayligi — 10
 

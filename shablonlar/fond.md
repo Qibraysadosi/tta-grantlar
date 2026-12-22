@@ -2,7 +2,13 @@
 
 Fayl: `fondlar/<qisqa-nom>.md` — kichik lotin harflar, raqam va tire (masalan `yaponiya-elchixonasi-kichik-grantlar.md`). Bitta fondning bir nechta mustaqil dasturi bo'lsa — har dastur alohida fayl.
 
-Pastdagi blokni nusxalang; `#` bilan boshlangan izohlarni olib tashlang. Hech bir maydon tashlab ketilmaydi: qiymat noma'lum bo'lsa `null` yoki `noaniq`. Matn 250–500 so'z: egasi telefonda o'qiydi.
+Pastdagi blokni nusxalang; `#` bilan boshlangan izohlarni olib tashlang. Hech bir maydon tashlab ketilmaydi. Noma'lum bo'lsa:
+
+- `noaniq` — geografiya_mos, ariza_beruvchi_mos, muddat_turi, ariza_tili (`[noaniq]`);
+- `null` — grant_min, grant_max, valyuta, hamkor_moliya, keyingi_muddat, ariza_usuli, royxatdan_otish, mamlakat;
+- mos konsepsiya bo'lmasa — `[]`. Qolgan maydonlar doim to'ldiriladi.
+
+Matn 250–500 so'z: egasi telefonda o'qiydi.
 
 ````markdown
 ---
@@ -19,7 +25,7 @@ grant_min: 5000            # son yoki null (bo'shliqsiz)
 grant_max: 50000           # son yoki null
 valyuta: USD               # yoki null
 hamkor_moliya: null        # matn yoki null
-muddat_turi: yillik        # doimiy | yillik | bir-martalik | yopiq | noaniq
+muddat_turi: yillik        # doimiy | yillik | bir-martalik | noaniq (faqat joriy tur yopilgan bo'lsa ham shular; dastur butunlay yopilgan bo'lsa — fond-qisqa.md)
 keyingi_muddat: null       # YYYY-MM-DD yoki null; faqat rasmiy e'lon qilingan sana
 ariza_tili: [en]
 ariza_usuli: "onlayn portal"
@@ -28,7 +34,7 @@ manbalar:
   - "https://…"            # o'zingiz ochib ko'rgan rasmiy sahifalar
 tekshirilgan: 2026-12-22   # bugungi sana
 ishonch: yuqori            # yuqori | orta | past (qoidalar.md 6-bo'lim)
-moslik_bali: 72            # jadvaldagi «Jami» bilan bir xil
+moslik_bali: 80            # jadvaldagi «Jami» bilan bir xil
 mehnat_hajmi: orta         # past | orta | yuqori
 holat: yangi               # yozuvchi doim «yangi» qo'yadi; mos-emas va yopiq — fond-qisqa.md
 konsepsiyalar: [K01, K03]
@@ -41,7 +47,7 @@ konsepsiyalar: [K01, K03]
 Rasmiy shartlar, o'z so'zingiz bilan. Oxirida mahalliy NNT uchun aniq xulosa: bera oladi / sherik bilan / bera olmaydi / noaniq.
 
 ## Nimani moliyalashtiradi va qancha
-Yo'nalishlar, hajm, muddat, ruxsat etilmagan xarajatlar, o'z hissa talabi.
+Yo'nalishlar, hajm, muddat, ruxsat etilmagan xarajatlar, o'z hissasi (hamkor moliya) talabi.
 
 ## Qanday ariza beriladi
 Qadamlar, shakl, til, hujjatlar, joriy yoki keyingi muddat, qaror qancha vaqtda chiqadi.
@@ -54,14 +60,14 @@ Qaysi konsepsiya mos va nega (2–3 gap). Keyin jadval:
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 24 | … |
+| Mavzu mosligi (30) | 26 | … |
 | Ariza beruvchi mosligi (20) | 18 | … |
 | Geografiya (15) | 15 | … |
 | Grant hajmi (10) | 9 | … |
-| Muddat qulayligi (10) | 3 | … |
-| Yutish ehtimoli (10) | 2 | … |
-| Ariza mehnati (5) | 1 | … |
-| **Jami** | **72** | |
+| Muddat qulayligi (10) | 6 | … |
+| Yutish ehtimoli (10) | 4 | … |
+| Ariza mehnati (5) | 2 | … |
+| **Jami** | **80** | |
 
 ## Xavf va cheklovlar
 Nima to'sqinlik qilishi mumkin. Oxirida bitta qator: «Aniqlash kerak: …» — topilmagan narsalar.

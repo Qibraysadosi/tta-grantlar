@@ -16,7 +16,7 @@ Ariza shakli: ochiq shakl / faqat tizim ichida / erkin shakl
 Rasmiy mezonlar va ballar; e'lon qilinmagan bo'lsa — shuni yozing.
 
 ## Byudjet qoidalari
-Eng ko'p summa; o'z hissa; ma'muriy xarajat ulushi; ruxsat etilmagan xarajatlar; valyuta.
+Eng ko'p summa; o'z hissasi (hamkor moliya); ma'muriy xarajat ulushi; ruxsat etilmagan xarajatlar; valyuta.
 
 ## Shakl ko'rinmagan joylar
 Shaklning qaysi qismi faqat tizimga kirgandan keyin ko'rinadi va matn qaysi ochiq yo'riqnoma asosida yozilgan.

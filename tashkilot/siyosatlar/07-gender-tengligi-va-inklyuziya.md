@@ -88,7 +88,7 @@ Baholash mezoni hammaga bir xil qoladi.
 
 **Byudjet.** Har loyihada alohida «Moslashtirish» satri bo'ladi: byudjetning 3–5 foizi (taklif). Unga tarjimon, dastur, ko'chma pandus, katta shriftda chop etish kiradi; ta'mirlash, yo'lkira va bola qarovi alohida yoziladi. Ortgan pul `04-moliyaviy-boshqaruv.md` bo'yicha ko'chiriladi.
 
-**Rad etish.** So'rovni faqat Rais rad eta oladi: sababini yozadi va muqobil taklif qiladi — boshqa xona, onlayn dars, keyingi guruh. «Bunday o'quvchi bilan ishlamaganmiz» — sabab emas.
+**Rad etish.** So'rovni faqat Rais va faqat bajarish tashkilot kuchidan ortiq bo'lsa rad etadi: sababini yozadi, muqobil taklif qiladi — boshqa xona, onlayn dars, keyingi guruh. «Bunday o'quvchi bilan ishlamaganmiz» — sabab emas.
 
 ### 4.5. Kasb tanlashda qoliplardan qochish
 
@@ -108,7 +108,7 @@ Baholash mezoni hammaga bir xil qoladi.
 
 ### 4.7. E'lon va materiallar
 
-- Matn sodda o'zbek tilida yoziladi: qisqa gap, atamaga izoh, so'zlar — 5-ilovadan. Kerak bo'lsa, rus va qoraqalpoq tilida ham chiqadi.
+- Matn sodda o'zbek tilida yoziladi: qisqa gap, atamaga izoh, hurmatli so'zlar — 5-ilovadan. Kerak bo'lsa, rus va qoraqalpoq tilida ham chiqadi.
 - E'londa kim uchun ochiqligi, narxi, joyi, binoga kirish sharoiti va sharoit so'rash uchun aloqa yoziladi. Tekshirilmagan bino «qulay» deyilmaydi.
 - Matn faqat rasm ichida berilmaydi: ekran o'quvchi uni o'qimasligi mumkin. Videoga taglavha qo'yiladi.
 - Suratda ayol, erkak va nogironligi bor odam ish ustida ko'rsatiladi, rahm uyg'otadigan surat ishlatilmaydi. Rozilik — 05-siyosat bo'yicha.
@@ -129,7 +129,7 @@ Baholash mezoni hammaga bir xil qoladi.
 | 2. Joy va sayt | Loyiha rahbari | binoni 2-ilova, saytni 4.4-band bo'yicha tekshiradi | ijara va e'londan oldin |
 | 3. Qabul | Loyiha rahbari | e'lon chiqaradi, oxirida ulushni hisoblaydi (4.3-band) | kamida 10 ish kuni; darsdan kamida 10 ish kuni oldin tugaydi |
 | 4. So'rov | Loyiha rahbari | moslashtirish so'rovi olinganini tasdiqlaydi, yechim topadi | 3 ish kuni; yechim — 10 ish kuni, dars boshlanishigacha; dars davomida — darhol vaqtincha yechim |
-| 5. Kuzatish | Loyiha rahbari | sharoit yetarlimi, deb so'raydi; kelmay qo'yganlardan sababini so'raydi | birinchi hafta oxirida, keyin har oy |
+| 5. Kuzatish | Loyiha rahbari | sharoit yetarliligini, ketib qolganlardan sababini so'raydi | birinchi hafta oxirida, keyin har oy |
 | 6. Yakun | Loyiha rahbari | 4-ilovani Raisga topshiradi | loyiha tugagach 10 ish kuni |
 
 ## 6. Rollar va mas'uliyat
@@ -148,14 +148,14 @@ Baholash mezoni hammaga bir xil qoladi.
 
 - Kamsitish, haqorat yoki moslashtirish rad etilgani haqidagi shikoyat `08-shikoyatlarni-korib-chiqish.md` dagi kanal va muddatlarda ko'riladi, qasos olish taqiqlanadi. Rais, uning qarori yoki u bilan bog'liq hamkor haqida bo'lsa, Boshqaruv organi ko'radi.
 - Jinsiy bezovtalik, zo'ravonlik, bola yoki zaif shaxsga tahdid haqida Himoya mas'uliga shu kunning o'zida, eng kechi 24 soatda (taklif) xabar beriladi.
-- Avval odamning holati tuzatiladi: joyi qaytariladi, sharoit yaratiladi, uzr so'raladi. Chora keyin belgilanadi.
+- Avval odamning holati tuzatiladi: joyi qaytariladi, sharoit yaratiladi, uzr so'raladi.
 - Bilmay aytilgan noto'g'ri so'z tushuntiriladi. Takroriy yoki qasddan buzilishga chora — ogohlantirishdan munosabatni tugatishgacha, xodimga Mehnat kodeksi bo'yicha [TEKSHIRILSIN]. Kamchilikni tuzatmagan hamkor bilan ish to'xtatiladi.
 
 ## 8. Yozuvlar va saqlash
 
 | Yozuv | Kim yuritadi | Kim ko'ra oladi |
 |---|---|---|
-| 1-, 2- va 4-ilova (ismsiz) | Loyiha rahbari | Rais, Boshqaruv organi |
+| 1-, 2- va 4-ilova | Loyiha rahbari | Rais, Boshqaruv organi |
 | 3-ilova (ism o'rniga qatnashchi raqami) | Loyiha rahbari | Ma'lumotlar mas'uli; o'qituvchi — faqat kerakli sharoitni; Rais — rad etish masalasida |
 | Haqlarni solishtirish natijasi | Moliya mas'uli | Rais, Boshqaruv organi |
 
@@ -171,7 +171,7 @@ Blankalarni chop etib yoki elektron nusxada to'ldirish mumkin. 4-ilova varaqning
 
 ### 1-ilova. Loyiha uchun inklyuziya tekshiruv varag'i
 
-*Loyiha rejalashtirilayotganda to'ldiriladi, donorga ariza topshirishdan oldin tekshiriladi. «Yo'q» javobi yoniga chora, mas'ul va muddat yoziladi; savol loyihaga tegishli bo'lmasa, «tegishli emas» deb yoziladi. 11- yoki 12-savolda «yo'q» qolsa, ariza topshirilmaydi (taklif).*
+*Loyiha rejalashtirilayotganda to'ldiriladi, donorga ariza topshirishdan oldin tekshiriladi. «Yo'q» javobi yoniga chora, mas'ul va muddat yoziladi; savol loyihaga tegishli bo'lmasa, «tegishli emas» deb yoziladi. 11- yoki 12-savolda «yo'q» qolsa, donorga ariza topshirilmaydi (taklif).*
 
 | Ma'lumot | To'ldiriladi |
 |---|---|
@@ -268,7 +268,7 @@ So'rov yuborish uchun aloqa: [EGASI TO'LDIRADI: telefon va e-mail]
 | Xarajat, so'm (byudjetdagi «Moslashtirish» satri) | |
 | Yechim aytildi (10 ish kuni, dars boshlanishigacha, taklif) | |
 | Bajarib bo'lmasa: sababi va taklif qilingan muqobil | |
-| Raisning rad etish haqidagi qarori: sana, imzo | |
+| Rad etish qarori: Rais (loyihani o'zi boshqarsa — Boshqaruv organi a'zosi), sana, imzo | |
 | Birinchi hafta oxirida so'raldi: sharoit yetarlimi | ☐ ha ☐ yo'q, nima o'zgartirildi: |
 | Loyiha rahbari: sana, imzo | |
 

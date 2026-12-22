@@ -1,6 +1,6 @@
 # Shablon: qisqa fond yozuvi (mos emas yoki yopiq)
 
-Dastur yopilgan, to'xtatilgan, O'zbekistonda ishlamaydigan yoki mahalliy NNT ariza bera olmaydigan bo'lsa — shu qisqa yozuv yetadi. Maqsad: keyin qayta tekshirilmasligi.
+Dastur yopilgan, to'xtatilgan, O'zbekistonda ishlamaydigan yoki mahalliy NNT ariza bera olmaydigan bo'lsa — shu qisqa yozuv yetadi. Shuningdek: qarz (kredit) va investitsiya; jismoniy shaxslar uchun stipendiya yoki grant; faqat davlat organi yoki faqat biznes uchun dastur; birorta yo'nalishimizga to'g'ri kelmaydigan dastur. Bular chuqur o'rganilmaydi. Maqsad: keyin qayta tekshirilmasligi.
 
 ````markdown
 ---

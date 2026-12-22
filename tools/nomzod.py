@@ -19,13 +19,22 @@ from pathlib import Path
 
 ILDIZ = Path(__file__).resolve().parent.parent
 FAYL = ILDIZ / "holat" / "nomzodlar.csv"
-USTUNLAR = ["kod", "toifa", "ustuvorlik", "nomzod", "holat", "fayl", "izoh"]
+USTUNLAR = ["kod", "toifa", "ustuvorlik", "nomzod", "holat", "fayl", "sayt", "izoh"]
+TOIFALAR = {f"F{i:02d}" for i in range(1, 12)}
 HOLATLAR = {"navbatda", "jarayonda", "yozildi", "otkazildi"}
 
 
 def oqi() -> list[dict]:
     with FAYL.open(encoding="utf-8", newline="") as f:
-        return list(csv.DictReader(f))
+        return [{k: r.get(k) or "" for k in USTUNLAR} for r in csv.DictReader(f)]
+
+
+def yozuv_sayti(fayl: str) -> str:
+    """Fond yozuvi sarlavhasidagi «sayt» — moslashda nomzod qatoriga ko'chiriladi."""
+    for q in (ILDIZ / "fondlar" / f"{fayl}.md").read_text(encoding="utf-8").splitlines():
+        if q.startswith("sayt:"):
+            return q[5:].strip().strip('"')
+    return ""
 
 
 def yoz(q: list[dict]) -> None:
@@ -46,17 +55,22 @@ def main() -> None:
     q = oqi()
 
     if a.ol:
-        toifa, son = a.ol[0], int(a.ol[1])
+        toifa, son = a.ol[0], a.ol[1]
+        if toifa not in TOIFALAR or not son.isdigit():
+            raise SystemExit("--ol F01…F11 SON")
+        son = int(son)
         olingan = sorted((r for r in q if r["toifa"] == toifa and r["holat"] == "navbatda"),
                          key=lambda r: (int(r["ustuvorlik"]), r["kod"]))[:son]
         for r in olingan:
             r["holat"] = "jarayonda"
             print(f"{r['kod']} · {r['nomzod']}")
         yoz(q)
+        if not olingan:
+            print(f"{toifa}: navbatda nomzod qolmadi")
     elif a.belgi:
-        kod, holat = a.belgi[0], a.belgi[1]
-        if holat not in HOLATLAR:
-            raise SystemExit(f"holat: {sorted(HOLATLAR)}")
+        kod, holat, fayl, izoh = (a.belgi + ["", "", ""])[:4]
+        if holat not in HOLATLAR or (holat == "otkazildi" and not izoh):
+            raise SystemExit(f"--belgi KOD HOLAT FAYL IZOH; holat: {sorted(HOLATLAR)}; otkazildi — FAYL o'rnida \"\" va sababi bilan")
         for r in q:
             if r["kod"] == kod:
                 r["holat"] = holat
@@ -70,16 +84,21 @@ def main() -> None:
         raise SystemExit(f"{kod} topilmadi")
     elif a.qosh:
         toifa, ust, nom = a.qosh
+        if toifa not in TOIFALAR or ust not in ("1", "2", "3"):
+            raise SystemExit("--qosh F01…F11 1|2|3 \"Nom\"")
         n = max([int(r["kod"].split("-")[1]) for r in q if r["toifa"] == toifa] or [0]) + 1
-        q.append(dict(zip(USTUNLAR, [f"{toifa}-{n:02d}", toifa, ust, nom, "navbatda", "", ""])))
+        q.append(dict(zip(USTUNLAR, [f"{toifa}-{n:02d}", toifa, ust, nom, "navbatda", "", "", ""])))
         yoz(q)
         print("qo'shildi:", f"{toifa}-{n:02d}")
     elif a.moslash or a.tiklash:
         o = 0
         for r in q:
             fayllar = [x for x in r["fayl"].split(";") if x.strip()]
-            if a.moslash and fayllar and r["holat"] != "yozildi" and all((ILDIZ / "fondlar" / f"{x.strip()}.md").exists() for x in fayllar):
+            if (a.moslash or a.tiklash) and fayllar and r["holat"] != "yozildi" and all((ILDIZ / "fondlar" / f"{x.strip()}.md").exists() for x in fayllar):
                 r["holat"], o = "yozildi", o + 1
+                r["sayt"] = yozuv_sayti(fayllar[0].strip())
+            if a.moslash and r["holat"] == "yozildi" and fayllar and not r["sayt"]:
+                r["sayt"] = yozuv_sayti(fayllar[0].strip())
             if a.tiklash and r["holat"] == "jarayonda":
                 r["holat"], o = "navbatda", o + 1
         yoz(q)

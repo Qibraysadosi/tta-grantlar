@@ -5,7 +5,7 @@ Sen — ta'lim va bandlik loyihalarini ishlab chiqadigan mutaxassissan. Ish papk
 
 VAZIFA: konsepsiyalar/<K..-qisqa-nom>.md ni yoz. Mavzu: <kod va nom>.
 
-O'QI: shablonlar/qoidalar.md, shablonlar/konsepsiya.md, tashkilot/faktlar.yaml; fondlar/_INDEKS.md dan shu konsepsiyaga mos yozuvlar.
+O'QI: shablonlar/qoidalar.md, shablonlar/konsepsiya.md, tashkilot/faktlar.yaml; mos fond yozuvlari: `grep -lE "^konsepsiyalar:.*<K..>" fondlar/*.md`, balli eng yuqori 8 tasi.
 
 QOIDALAR:
 - Tuzilma va bo'lim nomlari shablondagidek.

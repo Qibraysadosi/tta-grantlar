@@ -4,8 +4,8 @@ Qoidalar: `TZ.md` 6-bo'lim. Belgilar: `[ ]` bajarilmagan · `[x]` tayyor · `[!]
 Tartib yuqoridan pastga; bir bosqich ichidagi bandlar parallel bajariladi. Band matni o'zgartirilmaydi; yangi bandlar tegishli bosqich ostiga qo'shiladi.
 
 ## G0 — tayyorgarlik
-- [ ] G0-01 — tashkilot/faktlar.yaml ni tekshirish; SAVOLLAR.md ni TZ 2.2-band bo'yicha to'ldirish
-- [ ] G0-02 — shablonlar/: fond yozuvi, tanlov yozuvi, konsepsiya, ariza to'plami
+- [x] G0-01 — tashkilot/faktlar.yaml ni tekshirish; SAVOLLAR.md ni TZ 2.2-band bo'yicha to'ldirish
+- [x] G0-02 — shablonlar/: fond yozuvi, tanlov yozuvi, konsepsiya, ariza to'plami
 - [ ] G0-03 — uchta namunaviy fond yozuvi (har xil toifadan), eng yuqori sifatda
 
 ## G1 — huquqiy va tashkiliy asos

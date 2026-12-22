@@ -86,6 +86,7 @@ KONSEPSIYA_BOLIMLARI = [
     "## 5. Natijalar va ko'rsatkichlar", "## 6. Uch xil hajm", "## 7. Tashkilotning tayyorligi",
     "## 8. Barqarorlik", "## 9. Xavflar", "## 10. Mos fondlar",
 ]
+QOLDIQ = re.compile(r"https?://…|\| … \||<(?!https?:|!--|/?(?:br|sub|sup|details|summary)\b|[^<>\n]*@)[^\W\d][^<>\n]{0,88}[^\s<>]>")
 EGRI_APOSTROF = re.compile("[\u2018\u2019\u02bb\u02bc]")
 KIRILL = re.compile("[\u0400-\u04ff]")
 SHAXSIY = [
@@ -93,6 +94,8 @@ SHAXSIY = [
     (re.compile(r"(?<!\d)\d{14}(?!\d)"), "14 xonali raqam (JShShIR bo'lishi mumkin)"),
     (re.compile(r"\+998[\s\-()]*\d{2}[\s\-()]*\d{3}[\s\-]*\d{2}[\s\-]*\d{2}"), "telefon raqami"),
 ]
+BAHO = {"moslik": 20, "muammo": 10, "yondashuv": 20, "salohiyat": 15, "tasir": 15, "byudjet": 10, "monitoring": 5, "shakl": 5}
+MAJBURIY = {"faktlar", "statistika", "byudjet_belgisi", "shakl"}
 ARIZA_FAYLLARI = [
     "00-xulosa-uz.md", "01-talablar.md", "02-konsept-nota.md", "03-toliq-ariza.md",
     "04-mantiqiy-ramka.md", "05-byudjet.md", "06-ish-rejasi.md", "07-monitoring.md",
@@ -204,22 +207,26 @@ def domen(havola) -> str:
     return re.sub(r"^www\.", "", m.group(1).lower()) if m else ""
 
 
-def moslik_jadvali_tekshir(fayl: Path, tana: str, ball, h: Hisobot) -> None:
+def moslik_jadvali_tekshir(fayl: Path, tana: str, ball, s: dict, h: Hisobot) -> None:
     """«## UZTIRA uchun» dagi yetti satrli jadval bor, chegaralar buzilmagan va yig'indi moslik_bali ga teng."""
     qiymat: dict[str, float] = {}
     jami = None
-    for qator in tana.splitlines():
+    b = re.search(r"^## UZTIRA uchun[^\n]*\n(.*?)(?=^## |\Z)", tana, re.M | re.S)
+    dalilsiz = []
+    for qator in (b.group(1) if b else "").splitlines():
         if not qator.lstrip().startswith("|"):
             continue
         k = [x.strip().strip("*").strip() for x in qator.strip().strip("|").split("|")]
         if len(k) < 2 or not re.fullmatch(r"\d+(?:\.\d+)?", k[1]):
             continue
         if k[0].lower().startswith("jami"):
-            jami = float(k[1])
+            jami = float(k[1]) if jami is None else jami
             continue
         for mezon in MOSLIK_MEZONLARI:
             if k[0].startswith(mezon) and mezon not in qiymat:
                 qiymat[mezon] = float(k[1])
+                if len(k) < 3 or not re.search(r"\w{3}", k[2]):
+                    dalilsiz.append(mezon)
     yoq = [m for m in MOSLIK_MEZONLARI if m not in qiymat]
     if yoq:
         h.xato(fayl, "moslik jadvalida satr yo'q: " + ", ".join(yoq))
@@ -227,6 +234,11 @@ def moslik_jadvali_tekshir(fayl: Path, tana: str, ball, h: Hisobot) -> None:
     for mezon, eng in MOSLIK_MEZONLARI.items():
         if qiymat[mezon] > eng:
             h.xato(fayl, f"«{mezon}» {qiymat[mezon]:g} ball — eng ko'pi {eng}")
+    if dalilsiz and s.get("ishonch") != "past":
+        h.xato(fayl, "dalilsiz ball — ishonch «past» bo'lishi kerak (TZ.md 3.5): " + ", ".join(dalilsiz))
+    am = qiymat["Ariza mehnati"]
+    if s.get("mehnat_hajmi") != ("past" if am >= 4 else "orta" if am >= 2 else "yuqori"):
+        h.xato(fayl, f"mehnat_hajmi «Ariza mehnati» baliga ({am:g}) mos emas (moslik-bali.md)")
     yigindi = sum(qiymat.values())
     if jami is None or abs(jami - yigindi) > 1e-9:
         h.xato(fayl, f"moslik jadvalida «Jami» ({'topilmadi' if jami is None else f'{jami:g}'}) satrlar yig'indisiga ({yigindi:g}) teng emas")
@@ -314,7 +326,9 @@ def fond_tekshir(fayl: Path, h: Hisobot):
     for bolim in FOND_BOLIMLARI_TOLIQ:
         if bolim not in tana:
             h.xato(fayl, f"«{bolim}» bo'limi yo'q")
-    moslik_jadvali_tekshir(fayl, tana, b, h)
+    moslik_jadvali_tekshir(fayl, tana, b, s, h)
+    if s.get("muddat_turi") == "yopiq":
+        h.xato(fayl, "muddat_turi «yopiq» — dastur yopilgan bo'lsa holat «yopiq», faqat joriy tur yopilgan bo'lsa yillik, bir-martalik yoki noaniq")
     if s.get("geografiya_mos") == "yoq" or s.get("ariza_beruvchi_mos") == "yoq":
         h.xato(fayl, "geografiya yoki ariza beruvchi mos emas — holat «mos-emas» bo'lishi kerak")
     if s.get("ishonch") != "past" and "noaniq" in (s.get("geografiya_mos"), s.get("ariza_beruvchi_mos"), s.get("muddat_turi")):
@@ -341,8 +355,13 @@ def tanlov_tekshir(fayl: Path, fondlar: set[str], h: Hisobot):
     for k in TANLOV_MAYDONLARI:
         if k not in s:
             h.xato(fayl, f"sarlavhada «{k}» maydoni yo'q")
-    if not bosh(s.get("fond")) and str(s["fond"]) not in fondlar:
-        h.xato(fayl, f"fond «{s['fond']}» fondlar/ papkasida topilmadi")
+    if str(s.get("fond")) not in fondlar:
+        h.xato(fayl, f"fond «{s.get('fond')}» fondlar/ papkasida topilmadi")
+    for bolim in ("## Shartlar", "## Talab qilinadigan hujjatlar", "## Baholash mezonlari", "## Tayyorlik: nima bor, nima yetishmaydi"):
+        if bolim not in tana:
+            h.xato(fayl, f"«{bolim}» bo'limi yo'q")
+    if domen(s.get("elon")).endswith(YIGUVCHI_SAYTLAR):
+        h.xato(fayl, "«elon» — grant yig'uvchi portal, rasmiy e'lon kerak (TZ.md 5.1)")
     m = sana(s.get("muddat"))
     if m in (None, "xato"):
         h.xato(fayl, "«muddat» YYYY-MM-DD ko'rinishidagi sana bo'lishi kerak")
@@ -368,7 +387,7 @@ def ariza_tekshir(papka: Path, h: Hisobot) -> dict:
     yoq = [f for f in ARIZA_FAYLLARI if not (papka / f).exists()]
     for f in yoq:
         h.xato(papka, f"«{f}» yo'q")
-    ball, hukm = None, None
+    ball, hukm, d = None, None, None
     tj = papka / "tekshiruv.json"
     if tj.exists():
         try:
@@ -386,13 +405,18 @@ def ariza_tekshir(papka: Path, h: Hisobot) -> dict:
         h.xato(xat, "xat loyiha ekani ko'rinmaydi («DRAFT — NOT SENT» belgisi yo'q)")
     if not tj.exists():
         h.ogoh(papka, "tekshiruv.json yo'q — donor ko'zi bilan baholanmagan")
-    elif isinstance(ball, (int, float)):
-        mezonlar = d.get("mezonlar") or {}
-        if mezonlar and abs(sum(v for v in mezonlar.values() if isinstance(v, (int, float))) - ball) > 1e-9:
-            h.xato(tj, "«ball» mezonlar yig'indisiga teng emas")
-        majburiy = d.get("majburiy") or {}
-        if hukm == "otdi" and (ball < 75 or not majburiy or not all(majburiy.values())):
-            h.xato(tj, "hukm «otdi», lekin ball 75 dan past yoki majburiy tekshiruvdan o'tmagan")
+    elif isinstance(d, dict):
+        mz, mj = d.get("mezonlar"), d.get("majburiy")
+        togri = isinstance(mz, dict) and set(mz) == set(BAHO) and all(type(v) in (int, float) and 0 <= v <= BAHO[k] for k, v in mz.items())
+        if not togri or type(ball) not in (int, float) or abs(sum(mz.values()) - ball) > 1e-9:
+            h.xato(tj, f"«mezonlar» to'liq emas, chegaradan oshgan yoki yig'indisi «ball» ga teng emas: {BAHO}")
+        if not isinstance(mj, dict) or set(mj) != MAJBURIY or not all(type(v) is bool for v in mj.values()):
+            h.xato(tj, f"«majburiy» da to'rtta true/false kerak: {sorted(MAJBURIY)}")
+        elif hukm != ("otdi" if togri and sum(mz.values()) >= 75 and all(mj.values()) else "otmadi"):
+            h.xato(tj, f"hukm «{hukm}» ball va majburiy tekshiruvlarga mos emas")
+    for n in ("00-xulosa-uz.md", "02-konsept-nota.md", "03-toliq-ariza.md", "05-byudjet.csv"):
+        if (papka / n).exists() and "TAXMINIY" not in (papka / n).read_text(encoding="utf-8"):
+            h.ogoh(papka / n, "«TAXMINIY» belgisi yo'q — ichida summa bo'lsa qo'ying (TZ.md 8-bo'lim, 14-band)")
     toldiradi = 0
     for f in papka.glob("*.md"):
         toldiradi += len(re.findall(r"\[EGASI TO'LDIRADI", f.read_text(encoding="utf-8")))
@@ -406,6 +430,9 @@ def konsepsiya_tekshir(fayl: Path, h: Hisobot) -> None:
     for bolim in KONSEPSIYA_BOLIMLARI:
         if bolim not in matn:
             h.xato(fayl, f"«{bolim}» bo'limi yo'q")
+    orin = [matn.find(b) for b in KONSEPSIYA_BOLIMLARI]
+    if -1 not in orin and orin != sorted(orin):
+        h.xato(fayl, "bo'limlar tartibi shablondagidek emas")
     if "TAXMINIY" not in matn:
         h.xato(fayl, "byudjet darajasida «TAXMINIY» belgisi yo'q")
     if "](../fondlar/" not in matn:
@@ -432,6 +459,8 @@ def umumiy_matn_tekshir(h: Hisobot) -> None:
                 h.ogoh(f, "qiyshiq apostrof bor — oddiy apostrof (') ishlating")
             if papka != "arizalar" and "-ru" not in f.stem and len(KIRILL.findall(sarlavha_va_matn(matn)[1])) > 60:
                 h.ogoh(f, "matnda kirill harflari ko'p — natija lotin yozuvida bo'lishi kerak")
+            if q := QOLDIQ.search(matn):
+                h.xato(f, f"to'ldirilmagan shablon joyi: {q.group(0)[:60]}")
             for naqsh, nima in SHAXSIY:
                 if naqsh.search(matn):
                     h.ogoh(f, f"shaxsiy ma'lumot bo'lishi mumkin: {nima}")
@@ -474,7 +503,7 @@ def indeks_yoz(fondlar: dict, tanlovlar: dict, arizalar: list, h: Hisobot) -> No
         q.append(
             f"| {int(b) if b not in (None, 'xato') else '—'} | [{s.get('nomi') or nom}]({nom}.md) | {s.get('toifa') or '—'} | "
             f"{s.get('turi') or '—'} | {s.get('ariza_beruvchi_mos') or '—'} | {pul(s)} | "
-            f"{s.get('keyingi_muddat') if not bosh(s.get('keyingi_muddat')) else '—'} | {s.get('holat') or '—'} |"
+            f"{s.get('keyingi_muddat') if not bosh(s.get('keyingi_muddat')) else (s.get('muddat_turi') or '—')} | {s.get('holat') or '—'} |"
         )
     (ILDIZ / "fondlar" / "_INDEKS.md").write_text("\n".join(q) + "\n", encoding="utf-8")
 
@@ -601,6 +630,10 @@ def main() -> int:
 
     if a.fayl:
         yollar = [_nisbiy(Path(x) if Path(x).is_absolute() else ILDIZ / x).rstrip("/") for x in a.fayl]
+        yoq = [y for y in yollar if not (ILDIZ / y).exists()]
+        if yoq:
+            print("XATO  bunday yo'l yo'q: " + ", ".join(yoq))
+            return 1
         kerak = lambda q: any(q.split("  ", 1)[1].startswith((y + ":", y + "/")) for y in yollar)  # noqa: E731
         x, o = [q for q in h.xatolar if kerak(q)], [q for q in h.ogohlantirishlar if kerak(q)]
         for q in x + o:

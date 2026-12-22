@@ -12,4 +12,4 @@
 | [ariza/](ariza/) | ariza to'plamining 11 fayli, byudjet CSV va tekshiruv natijasi |
 | [topshiriqlar/](topshiriqlar/) | subagentlarga beriladigan tayyor topshiriqlar |
 
-Namunaviy fond yozuvlari `fondlar/` papkasida: ro'yxati `topshiriqlar/tadqiqotchi.md` da.
+Namunaviy fond yozuvlari: [jamoat-fondi-davlat-granti](../fondlar/jamoat-fondi-davlat-granti.md) (grant), [jamoat-fondi-ijtimoiy-buyurtma](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) (ijtimoiy buyurtma).

@@ -24,7 +24,7 @@ konsepsiyalar: [K02]
 ---
 
 ## Shartlar
-Kimlar qatnasha oladi; mavzu; hajm; davomiyligi; o'z hissa; nimaga berilmaydi.
+Kimlar qatnasha oladi; mavzu; hajm; davomiyligi; o'z hissasi (hamkor moliya); nimaga berilmaydi.
 
 ## Talab qilinadigan hujjatlar
 Ro'yxat, har biri: qaysi tilda, bizda bormi (bor / yo'q / noma'lum).
@@ -36,11 +36,11 @@ E'londa bo'lsa — ballari bilan; bo'lmasa «e'lon qilinmagan».
 Qayerda, qaysi til, belgi chegaralari, oldindan ro'yxatdan o'tish.
 
 ## Tayyorlik: nima bor, nima yetishmaydi
-Nega aynan shu `tayyorlik` belgisi qo'yildi; egasi muddatgacha nimaga ulgurishi kerak (sanalar bilan).
+Nega aynan shu `tayyorlik` belgisi qo'yildi; egasi muddatgacha nimaga ulgurishi kerak (sanalar bilan). Ball fond yozuvidagidan farq qilsa — qaysi mezon va nega.
 ````
 
 Qoidalar:
 
-- Muddat faqat rasmiy e'londan. E'londa vaqt mintaqasi bo'lsa, Toshkent vaqtiga (UTC+5) o'girib yoziladi.
+- Muddat faqat rasmiy e'londan. `muddat` va fayl nomi — rasmiy sana va Toshkent (UTC+5) sanasidan ertarog'i; ikkalasi soati bilan `muddat_izoh` da yoziladi.
 - Muddati o'tgan tanlov o'chirilmaydi: `holat: yopildi`.
 - O'tgan yilgi tanlov «ochiq» deb yozilmaydi. Keyingi turi kutilayotgan bo'lsa — fond yozuvida aytiladi.

@@ -12,12 +12,12 @@ Mavzular: kasbiy ta'lim va bandlik; ishsizlar va ijtimoiy himoyaga muhtoj aholi;
 AVVAL O'QI: shablonlar/qoidalar.md, shablonlar/fond.md, shablonlar/fond-qisqa.md, shablonlar/moslik-bali.md, tashkilot/faktlar.yaml; namuna sifatida <2 ta namunaviy yozuv>.
 Yozishdan oldin `ls fondlar/` ni ko'r: shu dastur allaqachon bo'lsa — o'tkazib yubor.
 
-VEB CHEGARASI: WebSearch va WebFetch jami ko'pi bilan <N> ta. Bitta sahifadan hamma savolga birdan javob so'ra: kim ariza bera oladi, O'zbekiston kiradimi, hajm, muddat, shakl va til, hujjatlar, mintaqadagi oldingi grantlar. Chegaraga yetganda to'xta va bor narsani yoz.
+VEB CHEGARASI: qidiruv, WebFetch va brauzerda ochilgan sahifa — jami ko'pi bilan <N> ta. Bitta sahifadan hamma savolga birdan javob so'ra: kim ariza bera oladi, O'zbekiston kiradimi, hajm, muddat, shakl va til, hujjatlar, mintaqadagi oldingi grantlar. Chegaraga yetganda to'xta va bor narsani yoz.
 
 QOIDALAR:
-- Har fakt dasturning o'z rasmiy saytidan; `manbalar` ga faqat o'zing ochib ko'rgan yoki qidiruv natijasida matnini ko'rgan rasmiy sahifa. Yig'uvchi portallar faqat topish uchun.
+- Har fakt dasturning o'z rasmiy saytidan; `manbalar` ga faqat o'zing ochib o'qigan rasmiy sahifa yoziladi. Yig'uvchi portallar faqat topish uchun.
 - Topilmagan narsa — null yoki «noaniq»; taxmin qilma. O'tgan yilgi shart — «o'tgan yilgi» deb belgilanadi.
-- Yopilgan yoki O'zbekiston NNTi ariza bera olmaydigan dastur — qisqa yozuv (fond-qisqa.md), sababi va rasmiy havolasi bilan.
+- Qisqa yozuv (fond-qisqa.md, holat: mos-emas yoki yopiq), sababi va rasmiy havolasi bilan: yopilgan dastur; O'zbekiston NNTi ariza bera olmaydigan dastur; qarz va investitsiya; jismoniy shaxslar uchun stipendiya; faqat davlat organi yoki faqat biznes uchun dastur; birorta mavzuga to'g'ri kelmaydigan dastur. Bularni chuqur o'rganma.
 - Moslik bali: moslik-bali.md bo'yicha jadval, har satrda dalil; «Jami» = moslik_bali.
 - To'liq yozuvda holat: yangi.
 - Matnni ko'chirma, o'z so'zing bilan, o'zbek tilida, lotin yozuvida, oddiy apostrof (') bilan yoz.
