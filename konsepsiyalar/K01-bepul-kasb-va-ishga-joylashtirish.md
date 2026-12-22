@@ -152,11 +152,14 @@ Hisob (TAXMINIY), mln so'm: miqdor → summa. Narxlar — [narxlar.md](../shablo
 | Fond | Nega mos | Qaysi variant |
 |---|---|---|
 | [Jamoat fondi: davlat ijtimoiy buyurtmasi](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) | 2026-yilda kasbga o'qitish va bandlik buyurtmalari 800 mln – 1,5 mlrd so'm bo'lgan. Mavzu va hududni davlat organi tanlaydi; muddat qisqa bo'lsa, kuzatuv alohida kelishiladi. «Hamkorlik maydoni» yopilmaguncha ariza to'silishi mumkin: yurist aniqlaydi | o'rta |
+| [Davlat organiga tashabbusli loyiha](../fondlar/tashabbusli-loyiha-davlat-organi.md) | Bandlik vazirligiga tanlovsiz beriladi, 440 mln so'mgacha; organda byudjetdan tashqari mablag' borligi avval so'raladi. [To'plam yozilgan](../arizalar/tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md) | kichik, moslangan |
+| [Kichik «daftar» grantlari](../fondlar/daftar-jamgarmalari-loyiha-grantlari.md) | bitta mahallada kamida uch odamga ish, 26,4 mln so'mgacha; bitiruvchining o'zi ham bera oladi | alohida kichik loyiha |
+| [WSIS mukofoti](../fondlar/wsis-mukofotlari.md) | vakansiyalar portali uchun; pul yo'q, tan olinish | hammasiga qo'shimcha |
 | [Google Ad Grants](../fondlar/google-ad-grants.md) | bepul e'lon ishsizlarni kursga chaqiradi; pul bermaydi | hammasiga qo'shimcha |
 | [HP LIFE](../fondlar/hp-life.md) | o'zi uchun ishlaydiganlarga bepul tadbirkorlik kursi; tillari noma'lum | hammasiga qo'shimcha |
 | [IBM SkillsBuild](../fondlar/ibm-skillsbuild.md) | raqamli kasblarga qo'shimcha sertifikat; NNT uchun shart noaniq | shart aniqlansa |
 
-Bazada hajmi aniq va yetadigan pul manbasi hozircha bitta; kichik variantga kichik grant dasturi kerak.
+O'rta va katta variantga hajmi yetadigan manba hozircha bitta: ijtimoiy buyurtma.
 
 ## Manbalar
 

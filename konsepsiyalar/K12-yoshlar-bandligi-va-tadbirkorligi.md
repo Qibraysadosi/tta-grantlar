@@ -164,6 +164,7 @@ Siyosat arizadan oldin tasdiqlanishi kerak.
 
 | Fond | Nega mos | Qaysi variant |
 |---|---|---|
+| [«Yoshlar daftari» granti](../fondlar/daftar-jamgarmalari-loyiha-grantlari.md) | bitta mahallada kamida uch yoshga ish; 26,4 mln so'mgacha; har yili aprel oxirigacha | uch kishilik bitta jamoa |
 | [HP LIFE](../fondlar/hp-life.md) | bepul tadbirkorlik kurslari; pul emas, tili noma'lum | hammasi |
 | [IBM SkillsBuild](../fondlar/ibm-skillsbuild.md) | bepul raqamli kurslar; tashkilot sharti noaniq | hammasi |
 | [Dubai Cares](../fondlar/dubai-cares.md) | yoshlar ko'nikmasi mavzusi bor; urg'u maktabda, summa noma'lum | kichik |
@@ -171,7 +172,7 @@ Siyosat arizadan oldin tasdiqlanishi kerak.
 | [Silatech](../fondlar/education-above-all-silatech.md) | mavzusi aynan yoshlar tadbirkorligi va mentorlik; qabul yopiq, o'z hissa 50 foiz | yirik loyihada ijrochi |
 | [AQSh elchixonasi](../fondlar/aqsh-elchixonasi-ommaviy-diplomatiya-grantlari.md) | 2026-yilda mavzu ingliz tili, hajm 200 000 dollardan edi | hech biri |
 
-Pul berishi tasdiqlangan, hozir ochiq mos manba bazada yo'q. Kichik variantni (440 mln so'mdan kam) davlat organiga tashabbusli loyiha qilib berish mumkin, agar organda byudjetdan tashqari mablag' bo'lsa: pul shundan beriladi, borligi avval so'raladi ([yozuv](../fondlar/tashabbusli-loyiha-davlat-organi.md), [tartib](../huquqiy/davlat-grantlari-tartibi.md)).
+Butun kichik variantga pul beradigan, hozir ochiq manba bazada yo'q. Uni (440 mln so'mdan kam) davlat organiga tashabbusli loyiha qilib berish mumkin, agar organda byudjetdan tashqari mablag' bo'lsa: pul shundan beriladi, borligi avval so'raladi ([yozuv](../fondlar/tashabbusli-loyiha-davlat-organi.md), [tartib](../huquqiy/davlat-grantlari-tartibi.md)).
 
 ## Manbalar
 

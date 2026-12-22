@@ -175,7 +175,10 @@ Kichikda rahbar yarim, buxgalter chorak stavkada; koordinator 18 oy yarim stavka
 |---|---|---|
 | [Jamoat fondi: davlat ijtimoiy buyurtmasi](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) | 2026-yilda bandlik, migrantlar va oilalari bo'yicha buyurtma chiqqan (Jizzax, 1 mlrd so'm, 4 ariza). Hududni davlat organi tanlaydi: boshqa viloyatda mahalliy hamkor kerak, portal u yerni qamramaydi. Muddat qisqa bo'lsa, kuzatuv alohida kelishiladi. «Hamkorlik maydoni» yopilmaguncha ariza to'silishi mumkin: yurist aniqlaydi | o'rta |
 
-Bazada mos boshqa yozuv yo'q (2026-12-22); Xalqaro migratsiya tashkiloti va Migratsiya agentligi jamg'armasi shartlari [TEKSHIRILSIN]. Kichik variantga kichik grant dasturi kerak.
+| [Xalqaro migratsiya tashkiloti (IOM)](../fondlar/iom-ozbekiston-nnt-tanlovlari.md) | mavzusi aynan migratsiya; 2024-yildan beri nodavlat tashkilotlarga besh e'lon chiqqan, hozir ochig'i yo'q; shart har safar boshqacha | kichik |
+| [«Daftar» jamg'armalari grantlari](../fondlar/daftar-jamgarmalari-loyiha-grantlari.md) | chet eldan qaytgan ayollar birinchi navbatda; bitta mahallada uch ish o'rni, 26,4 mln so'mgacha | alohida kichik loyiha |
+
+Migratsiya agentligi jamg'armasi shartlari [TEKSHIRILSIN].
 
 ## Manbalar
 

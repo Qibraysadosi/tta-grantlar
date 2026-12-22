@@ -158,6 +158,10 @@ Kichikdan boshlash tavsiya etiladi: yo'nalish yangi. Birinchi daromad maqsadinin
 |---|---|---|
 | [Davlat ijtimoiy buyurtmasi](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) | 2026-yilda nogironligi bor o'quvchilarga kasb xonalari buyurtmasi chiqqan (440 mln so'm); mavzu va hududni davlat organi tanlaydi; kurs xarajati kiritilmaydi | kichik, o'rta |
 | [«Kusanone»](../fondlar/yaponiya-elchixonasi-kusanone.md) | nogironlik sohasida oluvchilari bor, lekin pul uskunaga beriladi | o'rta: faqat noutbuk va yordamchi vosita, 160 mln so'm (13 300 dollar) |
+| [Bandlik vazirligining nogironlik buyurtmasi](../fondlar/bandlik-jamgarmasi-nogironlik-buyurtmasi.md) | 203-son qarorda nogironligi bor odamlar bilan ishlaydigan NNTlar nomma-nom aytilgan; 88 mln so'm; kasbga yo'naltirish va maslahatga, kurs haqiga emas; amalda o'tgani noma'lum | kursdan oldingi va keyingi ish |
+| [Ishga joylashtirish to'lovi, 405-son qaror](../fondlar/vm-405-nogironlik-bandligi-ragbati.md) | to'lov ish beruvchi yoki bandlik tashkilotiga; NNT surdotarjimon, psixolog, hamrohlik xizmatini buyurtma bilan ko'rsatishi mumkin | ishga joylashtirish qismi |
+| [Awesome Foundation](../fondlar/awesome-foundation.md) | 1 000 dollar, nogironligi bor odamlar boshqaradigan kichik ish; har oy qabul. [To'plam yozilgan](../arizalar/awesome-foundation/00-xulosa-uz.md) | bitta kichik bo'lak |
+| [Zero Project](../fondlar/zero-project-mukofoti.md) | pul yo'q; ishlayotgan va natijasi bor yechimga tan olinish | natija chiqqach |
 | [DataCamp Donates](../fondlar/datacamp-donates.md) | bir yillik bepul o'quv litsenziyasi; tili va ekran o'quvchiga mosligi avval sinaladi | hammasi, pulsiz |
 | [Nippon Foundation](../fondlar/nippon-foundation-grantlari.md) | nogironlik — Markaziy Osiyo uchun ustuvor sohasi; kim ola olishi, summasi va muddati yozilmagan | o'rta, katta |
 | [Britaniya kengashi, DIP](../fondlar/britaniya-kengashi-ozbekiston.md) | 25 000 funtgacha, universitetdagi inklyuziyaga; 2026-yilgi qabul yopilgan | kichik, faqat sherik sifatida |

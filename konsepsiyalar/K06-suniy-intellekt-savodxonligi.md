@@ -155,10 +155,12 @@ Siyosatlar hali tasdiqlanmagan, buni arizadan oldin qilish kerak.
 |---|---|---|
 | [Jamoat fondi: davlat granti](../fondlar/jamoat-fondi-davlat-granti.md) | 2026-yil 3-tanlovida raqamli ko'nikmalar yo'nalishi bor edi, chegara 200 mln so'm. To'siqlar: yakunlanmagan ijtimoiy buyurtma; o'z hissa; ish haqi, jihoz, safar kabi xarajatlarga birga 30 foizlik chegara (bu yerda boshqaruvning o'zi 35 foiz, byudjet qayta tuziladi) | kichik |
 | [DataCamp Donates](../fondlar/datacamp-donates.md) | pul emas, bir yillik bepul o'quv litsenziyasi; kurslar tili noma'lum, shuning uchun faqat qo'shimcha mashq | uchalasi |
+| [Latviya tanlovi](../fondlar/latviya-taraqqiyot-hamkorligi-grantlari.md) | arizani Latviya tashkiloti beradi, O'zbekistondan sherik shart; 40–80 ming yevro. Kichik tadbirkorlar uchun moslangan [to'plam yozilgan](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/00-xulosa-uz.md) | kichik, sherik sifatida |
+| [AI for Good mukofoti](../fondlar/ai-for-good-impact-awards.md) | pul yo'q; foydasi isbotlangan yechimga, qabul 15-yanvar – 31-mart | natija chiqqach |
 | [YUNESKO Ishtirok dasturi](../fondlar/unesco-ishtirok-dasturi.md) | 26 000 dollargacha, o'qitish va qo'llanmaga, mutaxassis haqi 30 foizgacha; ariza Milliy komissiya orqali, joriy davri yopilgan | kichik, sherik bilan |
 | [Global Youth Mobilization](../fondlar/global-youth-mobilization.md) | 5 000 yevrogacha; arizani yoshlar guruhi beradi, hozir yopiq | kichikdagi yoshlar kursi, sherik bilan |
 
-O'rta va katta variantga mos fond bazada hali yo'q.
+O'rta va katta variantga o'zimiz ariza bera oladigan fond bazada hali yo'q.
 
 ## Manbalar
 

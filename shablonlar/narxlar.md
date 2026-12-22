@@ -54,6 +54,9 @@ Kurs: 1 AQSh dollari = 12 071 so'm (Markaziy bank, 2026-12-22; `moslik-bali.md`)
 | N46 | Qo'llanma chop etish | nusxa | 35 000 | 2,9 | taxmin |
 | N47 | E'lon taxtasi va murojaat qutisi | to'plam | 200 000 | 17 | taxmin |
 | N48 | Mahalla uchrashuvi: suv, tarqatma | kishi | 5 000 | 0,4 | taxmin |
+| N49 | Og'zaki tarjimon (ingliz yoki rus tilidagi mashg'ulot) | soat | 150 000 | 12,4 | taxmin; imo-ishora tarjimoni narxi bilan bir xil olindi |
+| N50 | Bola qaroviga yordam, kelgan kuni uchun | bola/kun | 20 000 | 1,7 | N17 dan: 4 500 000 ÷ 10 bola ÷ 21 kun ≈ 21 400, yaxlitlangan |
+| N51 | Uy uchun energiya tejash to'plami (LED chiroq, tirqish yopishtirgich) | uy | 200 000 | 16,6 | taxmin; GEF to'plamidan |
 
 ## Qoidalar
 

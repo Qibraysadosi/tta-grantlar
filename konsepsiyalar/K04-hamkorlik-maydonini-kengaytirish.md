@@ -149,7 +149,8 @@ Yiliga 128 mln so'm (≈ 10 600 dollar) yetishmaydi: doimiy buyurtmachi topilmas
 | Fond | Nega mos | Qaysi variant |
 |---|---|---|
 | [Ijtimoiy buyurtma](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) | Markaz shu dasturda ochilgan; mavzuni hokimlik belgilaydi | kichik; kattada ikkinchi markaz |
-| [Davlat subsidiyasi](../fondlar/jamoat-fondi-subsidiya.md) | Tashkilotning o'ziga beriladi; amalda berilgani ko'rinmaydi | kichik |
+| [Davlat subsidiyasi](../fondlar/jamoat-fondi-subsidiya.md) | Tashkilotning o'ziga beriladi, hajmini Parlament komissiyasi belgilaydi; buyurtma har yili 15-maygacha, pul keyingi yilga | kichik |
+| [Korrupsiyaga qarshi kichik grantlar](../fondlar/yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar.md) | Kichik NNTlarga halollik qoidalarini joriy etish klinikaga yaqin; 6 000 dollargacha, bahorda kutiladi. [To'plam yozilgan](../arizalar/yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar/00-xulosa-uz.md) | alohida kichik loyiha |
 | [Google Ad Grants](../fondlar/google-ad-grants.md) | Oyiga 10 000 dollarlik bepul e'lon, pul emas | hammasi |
 | [Microsoft](../fondlar/microsoft-nonprofits.md), [Canva](../fondlar/canva-nonprofits.md) | Bepul ofis va dizayn dasturlari; Microsoftning O'zbekistonda ochiqligi noaniq, Canvaga assotsiatsiya shakli va davlat buyurtmasi puli to'siq bo'lishi mumkin | hammasi |
 | [Yevropa Ittifoqi tanlovi, 2-lot](../fondlar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston.md) | Fuqarolik jamiyati tashkilotlariga; qabul 2027-yil 29-yanvargacha, shartlari rasman tasdiqlanmagan | o'rta, katta: faqat sherik sifatida |
