@@ -3,8 +3,9 @@ A1,A,"DataCamp seat for 12 months, donated licence, no cash",seat,40,399,15960,U
 B1,B,Trainer: 8 starter lessons and a glossary written in Uzbek,academic hour,72,100000,7200000,UZS,24 lesson hours × 3 hours of preparation; N06,TAXMINIY
 B2,B,Trainer: starter lessons,academic hour,72,100000,7200000,UZS,8 lessons × 3 hours × 3 class groups; N06,TAXMINIY
 B3,B,Trainer: weekly practice and final project,academic hour,216,100000,21600000,UZS,36 weeks × 2 hours × 3 class groups; N06,TAXMINIY
-B4,B,Coordinator,month,1.2,7000000,8400000,UZS,12 months × 10% of full time; N02,TAXMINIY
+B4,B,Coordinator,month,1.7,7000000,11900000,UZS,12 months × 10% of full time + 2 months before activation × 25%; N02,TAXMINIY
 B5,B,Computer room with internet,month,1.25,6000000,7500000,UZS,"288 academic hours = 216 clock hours, about 1.25 months of 173 hours; N10",TAXMINIY
-B6,B,Person from outside the centre: marks projects and checks figures,day,2,900000,1800000,UZS,"one day in month 6, one in months 11–12; N04",TAXMINIY
+B6,B,Person from outside the centre: marks projects and checks figures,day,3,900000,2700000,UZS,"one day in month 6, two in months 11–12; N04",TAXMINIY
 B7,B,"Sign-language interpreter, only if a learner asks",hour,72,150000,10800000,UZS,one class group: 18 hours of lessons + 54 hours of practice; N08,TAXMINIY
 B8,B,Lawyer: rules on donated licences and personal data,day,1,900000,900000,UZS,before applying; N25,TAXMINIY
+B9,B,"Assistive tools (headphones, keyboard, software), only if a learner asks",learner,5,500000,2500000,UZS,5 learners × one set; N29,TAXMINIY

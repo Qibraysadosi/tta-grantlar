@@ -22,13 +22,13 @@
 
 ## 1. Describe your organisation
 
-**Short** (463 characters)
+**Short** (484 characters)
 
-> UZTIRA, the Uzbekistan Education and Innovation Development Association, is a non-governmental, non-profit organisation registered in 2021 and re-registered in 2022. In 2026 our Tashkent region branch opened a coworking centre for NGOs and young people under a state social order. UZTIRA would hold the DataCamp licence and assign the seats. Lessons would take place at partner training centres run by or linked to our chair, in groups that are free for learners.
+> UZTIRA, the Uzbekistan Education and Innovation Development Association, is a non-governmental, non-profit organisation registered in 2021 and re-registered in 2022. In 2026 our Tashkent region branch opened a coworking centre for NGOs and young people under a state social order. UZTIRA would hold the DataCamp licence and assign the seats. Free lessons would take place at a partner training centre run by or linked to our chair; our governing body will choose it without the chair.
 
-**Long** (928 characters)
+**Long** (993 characters)
 
-> UZTIRA, the Uzbekistan Education and Innovation Development Association, is a non-governmental, non-profit organisation registered in 2021 and re-registered in 2022. Our chair is Shohrux Yerjanov. In 2026 our Tashkent region branch won a state social order (public work that the state commissions from an NGO) and opened Hamkorlik maydoni, a coworking centre in Nurafshon for NGOs, young people and civil society institutions. We want to be open about one point: UZTIRA does not teach the courses itself. They take place at partner training centres run by or linked to our chair: [EGASI TO'LDIRADI: name of each centre and the chair's role in it]. UZTIRA would hold the licence, choose learners by published criteria, assign the seats and count the results. The centre would provide the trainer and the computer room. Seats are only for learners in free groups: no learner pays UZTIRA or a centre for the course or for DataCamp.
+> UZTIRA, the Uzbekistan Education and Innovation Development Association, is a non-governmental, non-profit organisation registered in 2021 and re-registered in 2022. Our chair is Shohrux Yerjanov. In 2026 our Tashkent region branch won a state social order (public work that the state commissions from an NGO) and opened Hamkorlik maydoni, a coworking centre in Nurafshon for NGOs, young people and civil society institutions. We want to be open about one point: UZTIRA does not teach the courses itself. They take place at partner training centres run by or linked to our chair: [EGASI TO'LDIRADI: name of each centre and the chair's role in it]. Our governing body will choose the centre without the chair. UZTIRA would hold the licence, choose learners by published criteria, assign the seats and count the results. The centre would provide the trainer and the computer room. Seats are only for learners in free groups: no learner will pay UZTIRA or a centre for the course or for DataCamp.
 
 ## 2. What is your mission?
 
@@ -36,63 +36,79 @@
 
 > Our field, as our name says, is education and innovation in Uzbekistan. [EGASI TO'LDIRADI: main purpose from the charter, one sentence]. With DataCamp our aim is practical: young people who have a disability or no job get a year of guided practice in AI and data, and are asked to finish one small project they can show an employer. We do not promise jobs. We promise a free seat, first lessons in Uzbek and a weekly meeting with a trainer.
 
-**Long** (887 characters)
+**Long** (926 characters)
 
-> Our field, as our name says, is education and innovation in Uzbekistan. [EGASI TO'LDIRADI: main purpose from the charter, one sentence]. The coworking centre that our Tashkent region branch opened in 2026 is for NGOs, young people and civil society institutions. The DataCamp groups would add training, with a limited and practical aim: 40 young people who have a disability or no job get a year of guided practice in AI and data. They learn to clean a data table and draw a conclusion from it, to check an AI answer before using it, and to explain a result in plain words. Each learner is asked to finish one small project that can be shown to an employer. The first lessons are in Uzbek, so that weak English does not stop anyone at the start. We do not promise jobs. We do promise to report honestly how many people started, how many completed courses and how many finished a project.
+> Our field, as our name says, is education and innovation in Uzbekistan. [EGASI TO'LDIRADI: main purpose from the charter, one sentence]. The DataCamp groups would have a limited and practical aim: to give 40 young people who have a disability or no job a year of guided practice in AI and data. They would learn to clean a data table and draw a conclusion from it, to check an AI answer before using it, and to explain a result in plain words. Each learner would be asked to finish one small project that can be shown to an employer. The first lessons will be in Uzbek, so that weak English does not stop anyone at the start. After the year the Uzbek lessons will stay in use, and graduates can look for work through the partner centres' job portal, which lists vacancies in Tashkent. We do not promise jobs. We do promise to report honestly how many people started, how many completed courses and how many finished a project.
+
+## 2a. Why do these learners need DataCamp?
+
+*The learner survey has not been done yet. Fill in its result or delete the note in square brackets; never estimate the number.*
+
+**Short** (487 characters)
+
+> In 2025 Uzbekistan had 1,063,100 registered people with disabilities of all ages (National Statistics Committee, 2026). Unemployment was 11.4% at ages 15-24, against 4.6% for all ages (ILO model, 2025; European Training Foundation and World Bank, 2026). Partner centres already teach AI to young people with disabilities. [EGASI TO'LDIRADI: survey result, "N of M learners cannot practise between lessons"]. DataCamp would give learners exercises to do at their own pace between lessons.
+
+**Long** (942 characters)
+
+> In 2025 Uzbekistan had 1,063,100 registered people with disabilities of all ages (National Statistics Committee, 2026); we found no official figure for ages 18-30. Unemployment was 11.4% of the labour force at ages 15-24, against 4.6% for all ages (ILO model, 2025; European Training Foundation and World Bank, 2026). Partner centres linked to our chair already teach AI to people aged 18-30 with disabilities. We assume that these learners lack regular practice between lessons. [EGASI TO'LDIRADI: survey result, "N of M learners cannot practise between lessons, K have no computer at home"]. The centres' own online course platform in Uzbek is still being developed. DataCamp would give learners exercises to do at their own pace, and the weekly meeting would give them a trainer to ask. Internet access is probably a smaller barrier: 90% of people used the internet in 2024 (World Bank, 2026), though this does not show who has a computer.
 
 ## 3. Who will use the licence?
 
-**Short** (458 characters)
+*Step-free access is our condition; the computer-room hours and the online link are plans. The partner centre confirms all three in writing before submission; if it does not, correct the answer.*
 
-> Two groups of 20 people aged 18-30 in Uzbekistan. Group A: young people with disabilities. Group B: unemployed young people, with at least two seats held for people with disabilities. All are beginners in AI and data, and all study free of charge. The selection criteria are published, and if there are more applicants than seats we draw lots. We never ask for a diagnosis; we ask what support a learner needs. At least half of the seats are meant for women.
+**Short** (498 characters)
 
-**Long** (894 characters)
+> Two groups of 20 people aged 18-30 in Uzbekistan. Group A: young people with disabilities. Group B: unemployed young people, with at least two seats held for people with disabilities. All will be beginners and will study free of charge. We will publish the selection criteria and draw lots if there are more applicants than seats. We will not ask for a diagnosis, only what support a learner needs. We plan an online link for those who cannot travel. At least half of the seats are meant for women.
 
-> Two groups of 20 people aged 18-30 in [EGASI TO'LDIRADI: city or cities], Uzbekistan. Group A: young people with disabilities. Our partner centres run AI and English courses for this group under Cabinet of Ministers Resolution No. 341 of 21 June 2022; DataCamp would add practice between lessons. Group B: unemployed young people, reached through the centres' free vocational courses and an open call. At least two of these seats are held for people with disabilities. All are beginners. The call states the criteria: age, disability or unemployment, basic computer skills and about four free hours a week. If there are more applicants than seats, we draw lots, and the next names form a waiting list. We never ask for a diagnosis; we ask what support a learner needs. At least half of the seats are meant for women. People without a computer at home can practise in the centre's computer room.
+**Long** (992 characters)
+
+> Two groups of 20 people aged 18-30 in [EGASI TO'LDIRADI: city or cities], Uzbekistan. Group A: young people with disabilities. Our partner centres run AI and English courses for this group under Cabinet of Ministers Resolution No. 341 of 21 June 2022; DataCamp would add practice between lessons. Group B: unemployed young people, reached through the centres' free vocational courses and an open call. At least two of these seats will be held for people with disabilities. All will be beginners. The open call will state the criteria: age, disability or unemployment, basic computer skills and about four free hours a week. If there are more applicants than seats, we will draw lots, and the next names will form a waiting list. We will not ask for a diagnosis, only what support a learner needs. At least half of the seats are meant for women. The centre's computer room must be step-free. We plan set hours there for people without a computer and an online link for those who cannot travel.
 
 ## 4. How many seats do you need, and why?
 
 *Planning figure (TAXMINIY): 2 groups × 20 = 40. The applicant confirms it before submission.*
 
-**Short** (464 characters)
+**Short** (469 characters)
 
-> We ask for 40 seats: two groups of 20. This is a planning figure. We plan 20 workplaces per computer room, and one trainer and a part-time coordinator can follow 40 learners every week. We prefer to start small and keep every seat in use, because we have not yet tested the courses with beginners who study in Uzbek. If the seats are well used by month 6, we may ask for more. If fewer are available, we will start with the group of young people with disabilities.
+> We ask for 40 seats: two groups of 20. This is a planning figure. We plan 20 workplaces per computer room, and one trainer and a part-time coordinator can follow 40 learners every week. We prefer to start small and keep every seat in use, because we do not yet know how well the courses suit beginners who study in Uzbek. If the seats are well used by month 6, we may ask for more. If fewer are available, we will start with the group of young people with disabilities.
 
-**Long** (892 characters)
+**Long** (930 characters)
 
-> We ask for 40 seats: 2 groups x 20 learners. [EGASI TO'LDIRADI: confirm 40; add how many people now study in the centres' AI and computer literacy groups]. This is a planning figure, for four reasons. First, we plan 20 workplaces per computer room. Second, one trainer can lead three practice meetings a week: one for the unemployed group and two for the group with disabilities, which meets in halves of 10 so that each person gets more help. Third, a part-time coordinator can contact every idle learner within days only if the list is short. Fourth, we have not yet tested the courses with beginners who study in Uzbek, so we prefer to start small. Idle seats pass to a waiting list, so more than 40 people may use the licence during the year. If 80% of the seats are active in month 6, we may ask for more. If fewer are available, we will start with the 20 young people with disabilities.
+> We ask for 40 seats: 2 groups x 20 learners. [EGASI TO'LDIRADI: confirm 40; add how many people now study in the centres' AI and computer literacy groups]. This is a planning figure, for four reasons. First, we plan 20 workplaces per computer room. Second, one trainer can lead three practice meetings a week: one for the unemployed group and two for the group with disabilities, which meets in halves of 10 so that each person gets more help. Third, a part-time coordinator can contact every idle learner within days only if the list is short. Fourth, we do not yet know how well the courses suit beginners who study in Uzbek, so we prefer to start small. If your platform allows it, idle seats will pass to a waiting list, so more than 40 people may use the licence during the year. If 80% of the seats are active in month 6, we may ask for more. If fewer are available, we will start with the 20 young people with disabilities.
 
 ## 5. How will you assign and monitor the seats?
 
-**Short** (446 characters)
+*Targets are planning figures (TAXMINIY), the same as in `04` and `07`. When the live form is open, add the names of three to five beginner courses from the DataCamp catalogue: this draft has no source for them.*
 
-> Each seat is assigned to one named learner. After 7 days without a sign-in the coordinator contacts the learner; after 14 days the seat passes to the next person on the waiting list, unless there is illness or another good reason. We count three things: active seats, completed courses and finished final projects. We send DataCamp only a name and an e-mail address, with the learner's written consent, and never any information about disability.
+**Short** (486 characters)
 
-**Long** (914 characters)
+> Each seat will go to one named learner who came to the first two starter lessons. After 7 days without a sign-in we contact the learner; after 14 days, if your platform allows it, the seat passes to the next person on the waiting list, unless there is a good reason. Targets: on average 32 of 40 seats active, 28 learners with two or more completed courses, 24 finished projects. DataCamp gets only a name and an e-mail address, with written consent, never information about disability.
 
-> Before activation we prepare a list of 40 learners, a waiting list and signed consent forms, so that no month of the licence is lost. Months 1-2: eight starter lessons in Uzbek. Months 3-11: a weekly practice meeting with a trainer, plus self-study. Months 9-11: a final project. After 7 days without a sign-in the coordinator contacts the learner; after 14 days the seat passes to the next person on the waiting list, unless there is illness or another good reason. We count active seats, completed courses and finished projects. UZTIRA does the counting, not the centre that teaches, and someone from outside the centre checks the figures in months 6 and 12. We send DataCamp only a name and an e-mail address, with written consent. We never send a diagnosis or mention disability, and group names are neutral codes. We will put the DataCamp Donates logo on uztira.uz and send you the results in months 6 and 12.
+**Long** (989 characters)
+
+> Before activation we will prepare a list of 40 learners, a waiting list and consent forms, and hold the first two of eight starter lessons in Uzbek; a seat will go only to a learner who came to both. Months 1-2: the other six lessons. Months 3-11: weekly practice with a trainer on beginner data and AI courses, plus self-study. Months 9-11: a final project in DataLab. After 7 days without a sign-in we contact the learner; after 14 days, if your platform allows it, the seat passes to the next person on the waiting list, unless there is a good reason. Targets: on average 32 of 40 seats active, 28 learners with two or more completed courses, 24 finished projects. UZTIRA's coordinator, not the centre or our chair, will count; someone from outside the centre will check the figures. DataCamp gets only a name and an e-mail address, with written consent, never information about disability. We will put the DataCamp Donates logo on uztira.uz and send you the results in months 6 and 12.
 
 ## 6. Why can you not use a paid plan?
 
 *Money figures: usual value, ESTIMATE (TAXMINIY). No money is requested. The answer is weak until the annual budget is filled in.*
 
-**Short** (438 characters)
+**Short** (447 characters)
 
-> At the usual value of USD 399 a seat, 40 seats cost USD 15,960 a year, or about UZS 193 million. Our annual budget is [EGASI TO'LDIRADI: amount and year]. The groups are free, so they bring in no fees that could pay for licences. For scale, the whole state social order won by our Tashkent region branch in 2026 is UZS 340 million, and it was granted for a coworking centre. Without a donated licence the groups would use free tools only.
+> At the usual value of USD 399 a seat, 40 seats cost USD 15,960 a year, or about UZS 193 million. Our annual budget is [EGASI TO'LDIRADI: amount and year]. The groups will be free, so they will bring in no fees that could pay for licences. For scale, the whole state social order won by our Tashkent region branch in 2026 is UZS 340 million, and it was granted for a coworking centre. Without a donated licence the groups would use free tools only.
 
-**Long** (937 characters)
+**Long** (945 characters)
 
-> At the usual value of USD 399 a seat, 40 seats would cost USD 15,960 a year. That is about UZS 193 million at the Central Bank rate of 22 December 2026 (USD 1 = UZS 12,071). Our total annual budget is [EGASI TO'LDIRADI: amount and year from the annual accounts; add what percent of it USD 15,960 makes]. The groups are free, so they bring in no fees that could pay for licences. For scale, the whole state social order won by our Tashkent region branch in 2026 is UZS 340 million for four months, and it was granted for a coworking centre, not for training licences. One year of 40 paid seats would equal more than half of that sum. Without a donated licence the groups would still meet, but they would use free tools only and have no shared platform for practice between lessons. We are not asking for money, and nobody will be charged for the donated seats: neither the learners nor the state, which funds some of the centres' courses.
+> At the usual value of USD 399 a seat, 40 seats would cost USD 15,960 a year. That is about UZS 193 million at the Central Bank rate of 22 December 2026 (USD 1 = UZS 12,071). Our total annual budget is [EGASI TO'LDIRADI: amount and year from the annual accounts; add what percent of it USD 15,960 makes]. The groups will be free, so they will bring in no fees that could pay for licences. For scale, the whole state social order won by our Tashkent region branch in 2026 is UZS 340 million for four months, and it was granted for a coworking centre, not for training licences. One year of 40 paid seats would equal more than half of that sum. Without a donated licence the groups would use free tools only: the partner centres' own online course platform in Uzbek is still being developed. We are not asking for money, and nobody will be charged for the donated seats: neither the learners nor the state, which funds some of the centres' courses.
 
 ## 7. What experience do you have?
 
-**Short** (418 characters)
+**Short** (482 characters)
 
-> In August 2026 our Tashkent region branch won a state social order of UZS 340 million; one of eight applications was supported. With it the branch opened Hamkorlik maydoni, a coworking centre for NGOs and young people in Nurafshon, on 29 September 2026. AI and English courses for people aged 18-30 with disabilities are run by partner training centres linked to our chair. That is the centres' work, not UZTIRA's own.
+> In August 2026 our Tashkent region branch won a state social order of UZS 340 million; one of eight applications was supported. With it the branch opened Hamkorlik maydoni, a coworking centre for NGOs and young people in Nurafshon, on 29 September 2026. AI and English courses for people aged 18-30 with disabilities are run by partner training centres linked to our chair. That is the centres' work, not UZTIRA's own. So far they have trained [EGASI TO'LDIRADI: number and period].
 
-**Long** (953 characters)
+**Long** (943 characters)
 
-> UZTIRA's own work: in August 2026 our Tashkent region branch won a state social order of UZS 340 million for four months; one of eight applications was supported (public record: ngo.gov.uz/contests/social-orders/118). With it the branch opened Hamkorlik maydoni, a coworking centre for NGOs, young people and civil society institutions in Nurafshon, on 29 September 2026. Agreements were signed with the local administration and with the NGO and Friendship House where the centre is based. Our partners' work: training centres run by or linked to our chair teach AI and English to people aged 18-30 with disabilities, and give free, state-funded vocational courses, including computer literacy, to unemployed people. So far the centres have trained [EGASI TO'LDIRADI: number of people and period, the centres' own figures]. Managing an online licence would be new for UZTIRA [EGASI TO'LDIRADI: confirm], which is why we ask for a modest number of seats.
+> UZTIRA's own work: in August 2026 our Tashkent region branch won a state social order of UZS 340 million for four months; one of eight applications was supported (public record: ngo.gov.uz/contests/social-orders/118). With it the branch opened Hamkorlik maydoni, a coworking centre for NGOs, young people and civil society institutions in Nurafshon, on 29 September 2026. Our partners' work: training centres run by or linked to our chair teach AI and English to people aged 18-30 with disabilities, and give free, state-funded vocational courses, including computer literacy, to unemployed people. So far the centres have trained [EGASI TO'LDIRADI: number of people and period, the centres' own figures]. The trainer planned for the DataCamp groups has [EGASI TO'LDIRADI: years and field of AI or data teaching]. Managing an online licence would be new for UZTIRA [EGASI TO'LDIRADI: confirm], which is why we ask for a modest number of seats.
 
 ## 8. Contact person and group administrator
 
@@ -100,12 +116,16 @@
 
 > Shohrux Yerjanov, Chair, Uzbekistan Education and Innovation Development Association (UZTIRA), Uzbekistan. E-mail: [EGASI TO'LDIRADI: official e-mail of the association]. Phone: [EGASI TO'LDIRADI: office phone]. Website: uztira.uz. Administrator of the DataCamp group: [EGASI TO'LDIRADI: name and job title]. Time zone: Tashkent, UTC+5. Please write to the association's address, not to a training centre: UZTIRA would hold the licence.
 
-**Long** (912 characters)
+**Long** (941 characters)
 
-> Shohrux Yerjanov, Chair, Uzbekistan Education and Innovation Development Association (UZTIRA), Uzbekistan. E-mail: [EGASI TO'LDIRADI: official e-mail of the association]. Phone: [EGASI TO'LDIRADI: office phone]. Website: uztira.uz. Time zone: Tashkent, UTC+5. The chair answers questions about the organisation. Day-to-day contact and administrator of the DataCamp group: [EGASI TO'LDIRADI: name and job title of the coordinator, who should not work at a training centre]. The coordinator invites learners, moves idle seats, keeps the consent forms and sends you the results. Please write to the association's address, not to a training centre, because UZTIRA would hold the licence. We would like to agree the activation date with you in advance. The licence year starts on that day, and by then we want the learner list, the consent forms and a lawyer's check of Uzbek rules on donated licences to be complete.
+> Shohrux Yerjanov, Chair, Uzbekistan Education and Innovation Development Association (UZTIRA), Uzbekistan. E-mail: [EGASI TO'LDIRADI: official e-mail of the association]. Phone: [EGASI TO'LDIRADI: office phone]. Website: uztira.uz. Time zone: Tashkent, UTC+5. The chair answers questions about the organisation. Day-to-day contact and administrator of the DataCamp group: [EGASI TO'LDIRADI: name and job title of the coordinator, who should not work at a training centre]. The coordinator will invite learners, follow up idle seats, keep the consent forms and send you the results. Please write to the association's address, not to a training centre, because UZTIRA would hold the licence. We would like to agree the activation date with you in advance. The licence year starts on that day, and by then we want the learner list, the consent forms, the first two lessons and a lawyer's check of Uzbek rules on donated licences to be complete.
 
 ## Sources
 
 - Programme conditions and the usual seat value: [DataCamp Donates FAQ](https://support.datacamp.com/hc/en-us/articles/360051596574-DataCamp-Donates-Frequently-Asked-Questions), read on 22 December 2026 for the [fund record](../../fondlar/datacamp-donates.md).
 - Facts about the association and the partner centres: [faktlar.yaml](../../tashkilot/faktlar.yaml). State social order: [ngo.gov.uz](https://ngo.gov.uz/contests/social-orders/118), opened on 22 December 2026.
+- Statistics in answer 2a, opened on 22 December 2026 for our [statistics file](../../konsepsiyalar/dalillar/statistika.md):
+  - registered people with disabilities, all ages, 2025: [National Statistics Committee of Uzbekistan, press release on social protection in 2025, 2026](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf);
+  - unemployment at ages 15-24, 2025, International Labour Organization (ILO) model: [European Training Foundation, "Active Labour Market Measures for Youth", 2026, p. 4](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf);
+  - unemployment for all ages, 2025, ILO model, and internet users, 2024: [World Bank, World Development Indicators, 2026](https://data.worldbank.org/country/uzbekistan).
 - Exchange rate: Central Bank of Uzbekistan, 22 December 2026, as recorded in [narxlar.md](../../shablonlar/narxlar.md).

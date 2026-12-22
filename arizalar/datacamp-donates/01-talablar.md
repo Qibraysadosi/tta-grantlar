@@ -13,8 +13,8 @@ Ariza shakli: [onlayn shakl](https://www.datacamp.com/donates/apply), ichi ko'ri
 | 3 | Istisno qilingan davlat va hududlardan emas | [sahifa][S] | bajarilgan | O'zbekiston ro'yxatda yo'q |
 | 4 | Tinglovchidan pul olinmaydi | [sahifa][S] | hamkordan kerak | arizada va'da qilingan, markaz yozma tasdiqlashi kerak |
 | 5 | O'rinlarni tashkilotning o'zi taqsimlaydi | [sahifa][S] | egasidan kerak | tartib yozilgan (06-fayl), koordinator kimligi noma'lum |
-| 6 | Litsenziya bir yillik, davomi uchun yangi ariza beriladi | [sahifa][S] | bajarilgan | rejada bor: 11-oyda qaror (06-fayl, 7-qator) |
-| 7 | Tavsiya: logotip saytda turadi, natija haqida aloqa | [sahifa][S] | bajarilgan | rejada bor: logotip 1-oyda, xabar 6- va 12-oyda |
+| 6 | Litsenziya bir yillik, davomi uchun yangi ariza beriladi | [sahifa][S] | egasidan kerak | qayta ariza qarori — 11-oyda (06-fayl, 7-qator) |
+| 7 | Tavsiya: logotip saytda turadi, natija haqida aloqa | [sahifa][S] | egasidan kerak | ma'qullangach: logotip — 1-oyda, xabar — 6- va 12-oyda; javobgar — koordinator |
 | 8 | NNT ekanini tasdiqlaydigan hujjat | sahifada aytilmagan | noaniq | guvohnoma nusxasi tayyor tursin (09-fayl) |
 
 **O'zbekiston tartibi** (DataCamp talabi emas, lekin litsenziyani olishdan oldin hal qilinadi):
@@ -32,6 +32,7 @@ Belgi chegarasi noma'lum, shuning uchun har javob ikki xil: 500 va 1 000 belgiga
 |---|---|---|
 | Tashkilot tavsifi | noma'lum | 03, 1-savol |
 | Missiya | noma'lum | 03, 2-savol |
+| Nega bu tinglovchilarga DataCamp kerak | noma'lum | 03, 2a-savol |
 | Kimlar foydalanadi | noma'lum | 03, 3-savol |
 | Nechta o'rin va nega | noma'lum | 03, 4-savol |
 | O'rinlar qanday taqsimlanadi va kuzatiladi | noma'lum | 03, 5-savol |
@@ -56,8 +57,9 @@ Shaklning birorta qismi ko'rilmagan: 03-fayl savol-javoblar sahifasidagi shartla
 1. ariza tili va belgi chegarasi;
 2. so'raladigan hujjat (09-fayl);
 3. o'rinlar soni qanday kiritiladi, koordinator va trenerga alohida o'rin kerakmi;
-4. belgilanadigan kataklar: shartlarni o'qing; reklama xatlariga rozilik ixtiyoriy bo'lsa, belgilamang.
+4. belgilanadigan kataklar: shartlarni o'qing; reklama xatlariga rozilik ixtiyoriy bo'lsa, belgilamang;
+5. DataCamp katalogidagi boshlang'ich kurslar: 3–5 tasining nomini 03, 5-savolga yozing.
 
-DataCamp'dan so'raladi (10-fayl): kurslar tili; ekran o'quvchi (matnni ovozda o'qiydigan dastur) bilan ishlashi; o'rinni yil ichida boshqa odamga o'tkazish; yoqish sanasini kelishish. Guruh hisobotida kirish sanasi ko'rinadimi — litsenziya yoqilgach ko'riladi.
+DataCamp'dan so'raladi (10-fayl): kurslar tili; ekran o'quvchi (matnni ovozda o'qiydigan dastur) bilan ishlashi; o'rinni yil ichida boshqa odamga o'tkazish (08-fayl, 9-qator); yoqish sanasini kelishish. Guruh hisobotida kirish sanasi ko'rinadimi — litsenziya yoqilgach ko'riladi.
 
 [S]: https://support.datacamp.com/hc/en-us/articles/360051596574-DataCamp-Donates-Frequently-Asked-Questions

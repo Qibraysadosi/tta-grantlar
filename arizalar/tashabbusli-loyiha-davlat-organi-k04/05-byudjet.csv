@@ -1,0 +1,12 @@
+kod,guruh,satr,birlik,miqdor,birlik_narxi,jami,valyuta,asos,belgi
+A1,A,"Koordinator, to'liq stavka",oy,12,7000000,84000000,UZS,"N02, soliqlar bilan; 1 kishi × 12 oy; 1–7-ishlar",TAXMINIY
+A2,A,"Buxgalter, yarim stavka: oyiga 4 kun NNT qabuli, qolgan vaqtda loyiha hisobi",oy,12,4000000,48000000,UZS,N03; 12 oy; 3- va 7-ishlar,TAXMINIY
+A3,A,Yurist: oyiga 1 kun NNT qabuli,kun,12,900000,10800000,UZS,N25; 12 oy × 1 kun; 3-ish,TAXMINIY
+B1,B,"Aloqa, kommunal, tozalash (20 ish o'rni)",oy,12,3000000,36000000,UZS,N26; 12 oy; 2-ish,TAXMINIY
+B2,B,Ariza klinikasi: trener,akademik soat,64,100000,6400000,UZS,N06; 4 klinika × 16 soat; 4-ish,TAXMINIY
+B3,B,Ariza klinikasi: choy va yengil ovqat,kishi/kun,160,35000,5600000,UZS,N16; 4 klinika × 2 kun × 20 kishi; 4-ish,TAXMINIY
+B4,B,Uchrashuv: choy va yengil ovqat,kishi/kun,100,35000,3500000,UZS,N16; 4 uchrashuv × 25 kishi; 6-ish,TAXMINIY
+B5,B,Imo-ishora tili tarjimoni,soat,72,150000,10800000,UZS,N08; 4 klinika × 16 soat + 4 uchrashuv × 2 soat; 4- va 6-ishlar,TAXMINIY
+D1,D,E'lon va targ'ibot,oy,4,3000000,12000000,UZS,N21; to'rtta klinika oyida; 4-ish,TAXMINIY
+D2,D,Mustaqil monitoring mutaxassisi,kun,9,900000,8100000,UZS,N04; 4 chorak × 2 kun + yakunda 1 kun; 7-ish,TAXMINIY
+E1,E,Ma'muriy xarajat: to'g'ridan-to'g'ri xarajatning 7 foizi,foiz,7,2252000,15764000,UZS,"225 200 000 so'mning 1 foizi × 7; umumiy qoida, taklif",TAXMINIY

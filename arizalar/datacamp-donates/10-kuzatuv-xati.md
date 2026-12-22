@@ -14,14 +14,14 @@ The Uzbekistan Education and Innovation Development Association (UZTIRA), a non-
 
 The seats are for two groups of 20 people aged 18–30: young people with disabilities and young people who are unemployed. They would start with eight lessons in Uzbek, practise every week with a trainer and finish with a small project of their own. Learners pay nothing. At the usual value of USD 399 a seat, the 40 seats would cost about USD 15,960 a year. Our annual budget is [EGASI TO'LDIRADI: amount and year; keep the rest of this sentence only if the figure supports it], so we cannot pay for such a plan ourselves.
 
-UZTIRA would hold the licence, assign the seats and count the results. We want to state openly that the lessons would take place at a partner training centre run by or linked to our chair, who signs this letter. For this reason our governing body will choose the centre without the chair, and a person from outside the centre will check the figures. We would send DataCamp only learners' names and e-mail addresses, with their written consent.
+UZTIRA would hold the licence, assign the seats and count the results. We want to state openly that the lessons would take place at a partner training centre run by or linked to our chair, who signs this letter. For this reason our governing body will choose the centre without the chair, the chair will take no part in counting or checking the results, and a person from outside the centre will check the figures. We would send DataCamp only learners' names and e-mail addresses, with their written consent.
 
 If the application is approved, we will place the DataCamp Donates logo on uztira.uz and send you a short note on results after six and twelve months. Four answers would help us plan:
 
 1. In which languages are the beginner courses on AI and data available?
 2. Do the courses and DataLab work with screen readers?
 3. Can a seat be moved to another learner during the year?
-4. Can we agree the activation date in advance? We want the learner list and a lawyer's check of Uzbek rules on donated licences to be complete by that day.
+4. Can we agree the activation date in advance? We want the learner list, the first two lessons and a lawyer's check of Uzbek rules on donated licences to be complete by that day.
 
 The programme's public page does not list any documents to attach. We can send our registration certificate and charter on request [EGASI TO'LDIRADI: confirm that both, with English translations, are ready].
 

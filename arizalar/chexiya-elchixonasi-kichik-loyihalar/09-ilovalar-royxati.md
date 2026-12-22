@@ -1,0 +1,21 @@
+# Ilovalar ro'yxati: Chexiya elchixonasi, kichik mahalliy loyihalar
+
+2026-yilgi e'londa shakl va ikki hujjat so'ralgan (1–3-qatorlar). Qolganlari talab qilinmagan: ular dalilni kuchaytiradi yoki o'zimizga kerak. Umumiy ro'yxat: [hujjatlar-royxati.md](../../tashkilot/hujjatlar-royxati.md).
+
+| № | Hujjat | Talab (majburiy / ixtiyoriy) | Til va shakl | Holat | Qayerdan olinadi |
+|---|---|---|---|---|---|
+| 1 | Elchixonaning ariza shakli (Excel), imzo va muhr bilan | majburiy | ingliz yoki chex; avval elektron nusxa, keyin qog'oz | shakl ko'rilmagan | yangi e'lon chiqqach, elchixona saytidan; matni 02, 03, 05 va 06-fayllardan |
+| 2 | Davlat ro'yxatidan o'tganlik hujjatining tasdiqlangan nusxasi | majburiy | inglizcha yoki inglizcha tarjimasi bilan | noma'lum | egasida, arxiv; nusxani kim tasdiqlashi e'londan aniqlanadi |
+| 3 | Imzo qo'yuvchining vakolati haqida tasdiq | majburiy | inglizcha yoki tarjimasi bilan | noma'lum | ustavdan ko'chirma yoki rais saylangani haqidagi qaror |
+| 4 | Kuzatuv xati | ixtiyoriy | inglizcha | loyiha bor, yuborilmagan | [10-fayl](10-kuzatuv-xati.md) |
+| 5 | O'quv markazining xati: 24 joy vaucher yoki o'z hisobidan, ikki bepul xona, hozirgi jihozi ro'yxati, uch yillik foydalanish shartlari va grantdan keyin bitta qarovchi haqi | ixtiyoriy, lekin busiz ariza berilmaydi | o'zbekcha va inglizcha tarjimasi | noma'lum | tanlangan markaz |
+| 6 | Boshqaruv organining raissiz qarori: markazni tanlash, jihozdan foydalanish shartlari, donorga oshkor qilish matni | ichki; so'ralsa beriladi | o'zbekcha bayonnoma | noma'lum | Boshqaruv organi; tartibi — [02-siyosat loyihasi](../../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md), 4.4-band, 3–6-qadamlar |
+| 7 | Jihozdan bepul foydalanish shartnomasi loyihasi | ixtiyoriy | o'zbekcha va inglizcha qisqa bayoni | noma'lum | yurist tuzadi; shartlari 03-fayl, 11-bo'limda |
+| 8 | Kamida 10 ayol bilan suhbat xulosasi, ismsiz | ixtiyoriy | inglizcha, 1 bet | noma'lum | loyiha rahbari |
+| 9 | Hamkor xatlari: mahalla, zo'ravonlikka uchragan ayollarga yordam beradigan tashkilot, nogironligi bor shaxslar tashkiloti | ixtiyoriy | o'zbekcha va inglizcha tarjimasi | noma'lum | har hamkordan |
+| 10 | Eng yirik xaridlar uchun narx takliflari (05-fayl: C1, C2, B1, B5) | ixtiyoriy | yozma, sanasi bilan | noma'lum | yetkazib beruvchilar, kamida uchtadan |
+| 11 | Himoya, manfaatlar to'qnashuvi va xarid siyosatlari | ixtiyoriy | o'zbekcha; tasdiqlangach inglizcha | loyiha bor, tasdiqlanmagan | [siyosatlar papkasi](../../tashkilot/siyosatlar/README.md) |
+| 12 | Yuristning yozma javobi: Chexiya qonuni bo'yicha shartnoma, vaucher nimani qoplaydi, bolalar xonasiga ruxsat, ro'yxatdan o'tgan daromad nafaqaga ta'sir qiladimi | ichki, arizadan oldin | o'zbekcha | noma'lum | yurist |
+| 13 | Adliya organiga murojaatnoma: smeta, shartnoma nusxasi, loyiha rejasi | g'olib bo'lsa, majburiy (O'zbekiston tartibi) | o'zbekcha, elektron portal orqali | keyin tayyorlanadi | [tartib](../../huquqiy/xorijiy-mablag-tartibi.md), 2-bo'lim |
+
+Bu repo ochiq: to'ldirilgan shakl, guvohnoma nusxasi, suhbatdoshlar ismi va bank rekvizitlarini bu yerga yuklamang.
