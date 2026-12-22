@@ -58,7 +58,7 @@ Amalda bu e'lonlar ko'pincha idoraning o'z saytida turadi. Ko'rilganlari (2026-1
 
 | Idora | Oxirgi ko'rilgan qabul | Hajm | Yozuv |
 |---|---|---|---|
-| Oliy ta'lim, fan va innovatsiyalar vazirligi | 2025-yil 1-oktabrgacha | bitta buyurtma 2,64 mlrd so'mgacha (nizom chegarasi) | [ochish](../fondlar/oliy-talim-vazirligi-nnt-buyurtmasi.md) |
+| Ta'lim va ilm-fan vazirligi (2026-yil oktabrgacha Oliy ta'lim, fan va innovatsiyalar vazirligi) | 2025-yil 1-oktabrgacha | bitta buyurtma 2,64 mlrd so'mgacha (nizom chegarasi) | [ochish](../fondlar/oliy-talim-vazirligi-nnt-buyurtmasi.md) |
 | Energetika vazirligi | 2025-yil 10-iyun – 10-iyul | yozilmagan | [ochish](../fondlar/energetika-vazirligi-nnt-buyurtmasi.md) |
 | Sanoat, radiatsiya va yadro xavfsizligi qo'mitasi | 2026-yil 20-yanvar – 20-dekabr | 33 mln so'm | [ochish](../fondlar/sanoat-xavfsizligi-qomitasi-nnt-buyurtmasi.md) |
 | Favqulodda vaziyatlar vazirligi | 2024-yil 19-dekabr – 2025-yil 15-yanvar | 10 mln so'm | [ochish](../fondlar/favqulodda-vaziyatlar-vazirligi-nnt-buyurtmasi.md) |

@@ -1,5 +1,5 @@
 ---
-nomi: "Oliy ta'lim, fan va innovatsiyalar vazirligi: NNTlar uchun ijtimoiy buyurtma"
+nomi: "Ta'lim va ilm-fan vazirligi (sobiq Oliy ta'lim vazirligi): NNTlar uchun ijtimoiy buyurtma"
 nomi_asl: "Oliy ta'lim, fan va innovatsiyalar vazirligining davlat ijtimoiy buyurtmasi (347-son buyruq, 2025-yil 10-sentabr)"
 toifa: F01
 turi: ijtimoiy-buyurtma
@@ -30,6 +30,8 @@ konsepsiyalar: [K06, K02]
 ## Qisqacha
 
 Vazirlik ijtimoiy ahamiyatga ega ishlarni nodavlat notijorat tashkilotlariga (NNT) o'zining byudjetdan tashqari mablag'i hisobidan topshiradi. Tartib vazirlikning o'z [nizomida](https://api-portal.gov.uz/uploads/7/2025/09/10/91945e02-8709-d859-7623-dd5f9eb45232_media_23666.pdf) yozilgan: 347-son buyruq, 2025-yil 10-sentabr. Vazirlik saytidagi [tanlov e'loni](https://gov.uz/oz/edu/news/view/103644) 2025-yil 15-sentabrda chiqqan, loyihalar 1-oktabrgacha olingan; faqat qidiruvda chiqqan parchasi ko'rildi, mavzusi va summasi tasdiqlanmagan, shu sababli ishonch past. 2026- va 2027-yil uchun e'lon ko'rinmadi.
+
+**Vazirlik o'zgargan:** 2026-yil 3-oktabrda u Maktabgacha va maktab ta'limi vazirligi bilan birlashtirilib, Ta'lim va ilm-fan vazirligi tuzildi ([PF-213](https://president.uz/oz/lists/view/9683)). Eski nizom amalda qolganini vazirlikdan aniqlash kerak.
 
 ## Kim ariza bera oladi
 
@@ -87,4 +89,4 @@ K06 (sun'iy intellekt savodxonligi) raqamlashtirishga, K02 (nogironligi bor yosh
 - **Pul manbasi.** Vazirlikda byudjetdan tashqari mablag' yetmasa, tanlov bo'lmasligi mumkin (taxmin).
 - **Bir marta o'qildi.** Band raqamlari arizadan oldin asl matn bilan solishtiriladi.
 
-Aniqlash kerak: 2024- va 2025-yilgi tanlovlarning sanasi, mavzusi, summasi va g'oliblari; 2026-yilda tanlov bo'lganmi; yettinchi yo'nalish; arizalar qaysi elektron resursda olinadi.
+Aniqlash kerak: yangi vazirlik shu nizom bo'yicha ishlaydimi; 2024- va 2025-yilgi tanlovlarning sanasi, mavzusi, summasi va g'oliblari; 2026-yilda tanlov bo'lganmi; yettinchi yo'nalish; arizalar qaysi elektron resursda olinadi.

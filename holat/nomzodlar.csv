@@ -12,7 +12,7 @@ F01-10,F01,1,Ijtimoiy himoya milliy agentligi: ijtimoiy xizmatlar uchun ijtimoiy
 F01-11,F01,1,VM 341-son qarori dasturi: nogironligi bor yoshlarni IT va chet tiliga o'qitish,yozildi,fondlar/vm-341-nogironligi-bor-yoshlar.md,,
 F01-12,F01,1,VM 365-son qarori: ayrim toifadagi o'quvchilar uchun to'garaklar (kelajak.uzedu.uz),yozildi,fondlar/vm-365-togaraklar.md,,
 F01-13,F01,2,Oila va xotin-qizlar bo'yicha davlat organi: ijtimoiy buyurtma va jamg'arma,navbatda,,,
-F01-14,F01,2,Xotin-qizlarni qo'llab-quvvatlash jamg'armasi («Ayollar daftari» mablag'lari),navbatda,,,
+F01-14,F01,2,Xotin-qizlarni qo'llab-quvvatlash jamg'armasi («Ayollar daftari» mablag'lari),otkazildi,,,daftar-jamgarmalari-loyiha-grantlari yozuvida qamralgan
 F01-15,F01,2,Migratsiya agentligi: mehnat migrantlarini tayyorlash va qo'llab-quvvatlash jamg'armasi,navbatda,,,
 F01-16,F01,2,Korrupsiyaga qarshi kurashish agentligi: NNTlar uchun tanlov va hamkorlik,navbatda,,,
 F01-17,F01,2,Ekologiya sohasidagi davlat organi: ekologiya bo'yicha ijtimoiy buyurtma,navbatda,,,
@@ -22,7 +22,7 @@ F01-20,F01,2,Millatlararo munosabatlar va do'stlik aloqalari bo'yicha davlat org
 F01-21,F01,3,«Vatandoshlar» jamoat fondi,navbatda,,,
 F01-22,F01,2,"Oliy ta'lim, fan va innovatsiyalar vazirligi: innovatsion va ijtimoiy loyihalar tanlovi",navbatda,,,
 F01-23,F01,1,IT Park Uzbekistan: ta'lim va hamkorlik dasturlari,yozildi,fondlar/it-park-dasturlari.md,,
-F01-24,F01,1,«Besh million sun'iy intellekt yetakchisi» loyihasi: hamkor o'quv markazlari,navbatda,,,gov.uz va president.uz ochilmadi; tanlov 31-dekabrda tugashi mumkin — tekshirilsin
+F01-24,F01,1,«Besh million sun'iy intellekt yetakchisi» loyihasi: hamkor o'quv markazlari,yozildi,besh-million-suniy-intellekt-yetakchilari,,gov.uz va president.uz ochilmadi; tanlov 31-dekabrda tugashi mumkin — tekshirilsin
 F01-25,F01,2,Raqamli texnologiyalar vazirligi: «Raqamli avlod» va kompyuter savodxonligi dasturlari,navbatda,,,
 F01-26,F01,2,«Yuksalish» umummilliy harakati: loyihalar va NNTlar uchun tanlovlar,navbatda,,,
 F01-27,F01,2,O'zbekiston NNTlar milliy assotsiatsiyasi (O'zNNTMA): NNTlar uchun dasturlar,navbatda,,,
@@ -523,9 +523,9 @@ F01-48,F01,1,"Raqobat qo'mitasi jamg'armasi: iste'molchilar huquqlari bo'yicha N
 F01-49,F01,1,"«Ayollar daftari», «Yoshlar daftari», «Saxovat va ko'mak» jamg'armalari: bandlik loyihalariga 60 BHM gacha grant (462-son qaror, 2025; ayollar loyihasi mahallada 20-fevralgacha, tumanda 8-martgacha) https://lex.uz/docs/-7645251",yozildi,daftar-jamgarmalari-loyiha-grantlari,,
 F01-50,F01,1,405-son qaror (2025): nogironligi bor shaxslar bandligida NNTlar va xususiy bandlik tashkilotlari ishtiroki https://lex.uz/uz/docs/-7609612,yozildi,vm-405-nogironlik-bandligi-ragbati,,
 F01-51,F01,1,"Oliy ta'lim, fan va innovatsiyalar vazirligi: NNTlar uchun ijtimoiy buyurtma (2024: 1–15-noyabr; 2025: 1-oktabrgacha) https://gov.uz/oz/edu/news/view/103644",yozildi,oliy-talim-vazirligi-nnt-buyurtmasi,,
-F01-52,F01,1,Energetika vazirligi: NNTlar uchun ijtimoiy buyurtma https://gov.uz/oz/minenergy/sections/view/63585,navbatda,,,
-F01-53,F01,2,"Sanoat, radiatsiya va yadro xavfsizligi qo'mitasi: NNTlar uchun ijtimoiy buyurtma (hujjat qabuli yil davomida) https://gov.uz/en/cirns/pages/e-lonlar-va-tenderlar",navbatda,,,
-F01-54,F01,2,Favqulodda vaziyatlar vazirligi: NNTlar uchun ijtimoiy buyurtma (2025: 10 mln so'm) https://gov.uz/oz/fvv/sections/view/30840,navbatda,,,
+F01-52,F01,1,Energetika vazirligi: NNTlar uchun ijtimoiy buyurtma https://gov.uz/oz/minenergy/sections/view/63585,yozildi,energetika-vazirligi-nnt-buyurtmasi,,
+F01-53,F01,2,"Sanoat, radiatsiya va yadro xavfsizligi qo'mitasi: NNTlar uchun ijtimoiy buyurtma (hujjat qabuli yil davomida) https://gov.uz/en/cirns/pages/e-lonlar-va-tenderlar",yozildi,sanoat-xavfsizligi-qomitasi-nnt-buyurtmasi,,
+F01-54,F01,2,Favqulodda vaziyatlar vazirligi: NNTlar uchun ijtimoiy buyurtma (2025: 10 mln so'm) https://gov.uz/oz/fvv/sections/view/30840,yozildi,favqulodda-vaziyatlar-vazirligi-nnt-buyurtmasi,,
 F01-55,F01,2,Adliya vazirligi: huquqiy savodxonlik bo'yicha NNTlarga ijtimoiy buyurtma (2024) https://e-ngo.uz/front/grand/application/view/21,yozildi,adliya-vazirligi-nnt-buyurtmasi,,
 F03-50,F03,1,"IOM O'zbekiston: NNTlar uchun loyihalar tanlovi (18 000 dollargacha, 2025-10-31 – 2026-01-30; 2026-06-18 – 07-10; 2024 ayollarni kasbga o'qitish) https://e-ngo.uz/front/grand/application/view/61",otkazildi,,,F03-14 bilan bitta yozuv
 F01-56,F01,1,PF-87 (2022): qishloq ayollarini kasbga o'qitish loyihalariga nodavlat tashkilotlarga 7 000 BHM gacha grant; amaldami tekshirilsin https://lex.uz/docs/-5899498,navbatda,,,

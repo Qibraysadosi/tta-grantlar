@@ -59,7 +59,7 @@ Bir bola bir vaqtda ko'pi bilan ikkita to'garakka boradi, muddati 9 oygacha (3-b
 2. Ota-ona portalda ariza beradi va shartnomani 3 ish kunida tasdiqlaydi.
 3. Har mashg'ulot kuni davomat biometrik yoki mobil ilova orqali, joylashuv bilan qayd etiladi (27-band).
 4. Oylik hisob keyingi oyning 10-sanasigacha yuboriladi, so'ng yana 10 va 3 ish kuni ketadi (32–34-bandlar). Demak, pul dars oyidan keyin keladi.
-5. Davlat ulushi Maktabgacha va maktab ta'limi vazirligi va tuman bo'limi orqali ta'lim tashkilotining hisobiga o'tadi (34-band). Nodavlat markaz yoki tadbirkor hisobi alohida aytilmagan [TEKSHIRILSIN].
+5. Davlat ulushi vazirlik (qarorda Maktabgacha va maktab ta'limi vazirligi, 2026-yil oktabrdan [Ta'lim va ilm-fan vazirligi](https://president.uz/oz/lists/view/9683)) va tuman bo'limi orqali ta'lim tashkilotining hisobiga o'tadi (34-band). Nodavlat markaz yoki tadbirkor hisobi alohida aytilmagan [TEKSHIRILSIN].
 
 Qabul muddati ko'rsatilmagan, ariza portalda doim olinadi (14-band).
 
