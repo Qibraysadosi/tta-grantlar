@@ -23,7 +23,7 @@
 
 | Code | Indicator | Target (core / full) | Means of verification |
 |---|---|---|---|
-| I1 | Share of women in clinic places | at least 50% | attendance sheets |
+| I1 | Share of women in clinic places; among people in meetings and district sessions | at least 50%; at least 40% | attendance sheets |
 | I2 | Clinic places used by people with disabilities | 8 / 16 | voluntary question, stored apart from names |
 | I3 | Organisations served that are based outside Nurafshon | at least 25 / 50; raised before submission if Ministry of Justice figures show that a larger share of the region's NGOs is outside Nurafshon | booking log |
 
@@ -40,8 +40,8 @@
 
 ## Notes
 
-- **Indicator G** leaves out our own meetings and sessions, so the component cannot meet it simply by holding events.
-- **Annual report, indicator 1a.** Filing is a legal duty, so the baseline may already be high. If it is 90% or more, the lead and UZTIRA will replace 1a with a measure of quality, for example the share of NGOs whose report was accepted without a request for correction.
+- **Indicator G** leaves out our own meetings and sessions, so the component cannot meet it simply by holding events. Grant applications and compulsory reports are not counted either.
+- **Annual report, indicator 1a.** Filing is a legal duty, so the baseline may already be high. If it is 90% or more at the month 12 review, the lead and UZTIRA will replace 1a with a measure of quality, for example the share of NGOs whose report was accepted without a request for correction.
 - **Applications, indicator 2a.** 40% of the places for organisations: 40 × 0.4 = 16 and 80 × 0.4 = 32. The 40% is our assumption; the first two clinics will test it.
 - **People, indicator 3.3.** Attendance is planned at 455 places in the core package (clinics 80, meetings 175, district sessions 200) and 835 in the full (160, 175, 500). Divided by 1.8 events per person and rounded, this gives 250 and 460.
 - **Starting point.** Use of the centre under the state social order will be reported separately and never counted as a result of this component: [EGASI TO'LDIRADI: number of NGOs and people from 29 September 2026 to the end of the order].

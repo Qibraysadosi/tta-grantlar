@@ -2,40 +2,41 @@
 
 | | |
 |---|---|
-| Tanlov | [Fuqarolik jamiyati, inson huquqlari va demokratiya](https://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launched-support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_en), 2-lot |
-| O'rnimiz | sherik; **yetakchi hali yo'q** |
-| Summa | yadro 34 638 yoki to'liq 80 143 yevro — TAXMINIY |
+| Tanlov | [Fuqarolik jamiyati, inson huquqlari va demokratiya](https://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launched-support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_en), sherik sifatida |
+| Summa | yadro 34 638 yoki to'liq 80 143 yevro (TAXMINIY) |
 | Muddat | 2027-yil 29-yanvar |
-| Yutish ehtimoli | past: avval yetakchi topilishi, keyin arizasi yutishi kerak |
-| Tayyorlik | 35 ta bo'sh joy va [hujjatlar](09-ilovalar-royxati.md) sizdan |
-| Baho | birinchi baho: 66 ball; matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 86 ball (baholovchi hisobi) |
+| Yutish ehtimoli | past: **yetakchi hali yo'q**, topilsa ham, arizasi yutishi kerak |
+| Baho | 66 → 74 ball (ikki mustaqil baho, chegara 75); qolgan kamchiliklar tuzatildi; «Hamkorlik maydoni» natijalari yozilsa ≈ 76, hamma ma'lumot to'ldirilsa ≈ 86 (baholovchi hisobi) |
 
 ## Qaror sanalari
 
 Reja bizniki; xatni faqat siz yuborasiz.
 
 - **23-dekabr, chorshanba:** [portaldan](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN) yo'riqnomani `kirish/` ga tashlaysiz.
-- **24-dekabr, payshanba:** qaror; «ha» bo'lsa, [xat](10-kuzatuv-xati.md), [konsept](02-konsept-nota.md) va [byudjetni](05-byudjet.md) 2–3 tashkilotning mahalliy idorasiga (bo'lsa) o'zingiz yuborasiz ([kimga](../../holat/topilmalar/yi-187607.md)).
-- **5-yanvar, seshanba:** javob bermaganlarga bir marta eslatasiz.
-- **8-yanvar, juma:** yozma rozilik bo'lmasa, to'xtaymiz.
+- **24-dekabr, payshanba:** qaror; «ha» bo'lsa, 2–3 tashkilotning mahalliy idorasiga [xat](10-kuzatuv-xati.md), [konsept](02-konsept-nota.md) va [byudjetni](05-byudjet.md) yuborasiz ([kimga](../../holat/topilmalar/yi-187607.md)).
+- **5-yanvar:** javob bermaganlarga bir marta eslatasiz.
+- **8-yanvar:** yozma rozilik bo'lmasa, to'xtaymiz.
 - **20-yanvar:** hujjatlar yetakchida; **28-yanvar:** u arizani topshiradi.
 
 ## Loyiha
 
-24 oyda Toshkent viloyatidagi 50 (to'liqda 100) tashkilotga maslahat, ariza yozishda yordam, davlat organlari bilan uchrashuv. Grant hajmi tajribamizdan katta, shuning uchun sherikmiz.
+24 oyda Toshkent viloyatidagi 50 (to'liqda 100) tashkilotga maslahat, ariza yozishda yordam, idoralar bilan uchrashuv.
 
-## Sizdan kerak (qavsda — ball)
+## Sizdan kerak
 
-1. «Hamkorlik maydoni» shartnomasi, tugash sanasi, hisobot qabul qilinganmi (2) — 03, 2-bo'lim jadvali.
-2. Markazdan foydalanganlar va seminarlar soni (2) — shu jadval; 02, 5-bo'lim; 04.
-3. Bo'linma maqomi, uch yillik byudjet, xodimlar soni (2) — 03, 2-bo'lim.
-4. To'qqiz siyosatni 20-yanvargacha tasdiqlash (1) — 03, 2-bo'lim.
-5. Viloyatdagi NNTlar soni, kelgan takliflar mavzusi (2) — 03, 4-bo'lim; 02.
-6. Uchrashuvga rozi idoralar, joyning 24 oyga xati, haq olish mumkinligi (3) — 03, 7- va 15-bo'limlar; 09, 12-qator.
+38 ta bo'sh joydan eng muhimlari (qavsda ball):
+
+1. «Hamkorlik maydoni» shartnomasi, tugash sanasi, hisobot qabuli (2): 03, 2-bo'lim jadvali.
+2. Foydalanganlar va seminarlar soni, yakuniy hisobotdan (2): shu jadval; 02; 04.
+3. Bo'linma maqomi, uch yillik byudjet, xodimlar soni (2): 03, 2-bo'lim.
+4. To'qqiz siyosatni 20-yanvargacha tasdiqlash (1): 03, 2-bo'lim.
+5. Viloyatdagi NNTlar soni, kelgan takliflar mavzusi (2): 03, 4-bo'lim; 02.
+6. Rozi idoralar, joyning 24 oyga xati, haq olish mumkinligi (3): 03, 7- va 15-bo'limlar; 09.
+7. Koordinator maoshi (7 mln so'm, o'rtachadan past) qoladimi? Har +1 mln so'm yadroga +1 822 yevro (TAXMINIY): 05, «Notes»; 08.
 
 ## Zaif joylari
 
 - Yetakchilar jamoasini tuzib bo'lgan bo'lishi mumkin (taxmin).
 - Yo'riqnoma o'qilmagan: davomiylik, o'z hissa noma'lum.
-- Ma'lum tajriba bitta, uni bo'linma olgan; muddati 19-dekabrda tugagan bo'lishi mumkin.
-- 24 oydan keyingi xarajatning 65 foiziga pul topilmagan.
+- Ma'lum tajriba bitta: bo'linma olgan buyurtma, 19-dekabrda tugagan bo'lishi mumkin.
+- Loyiha boshlanguncha va 24 oydan keyin markazni kim to'lashi noma'lum.

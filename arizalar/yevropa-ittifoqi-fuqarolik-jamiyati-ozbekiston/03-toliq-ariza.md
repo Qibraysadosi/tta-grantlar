@@ -31,13 +31,14 @@ The core package would serve 50 organisations (40 NGOs and 10 youth groups) for 
 | Decision | No. 01-10/90 of 19 August 2026, by the Parliamentary Commission that manages the Public Fund for Support of Civil Society Institutions under the Oliy Majlis (parliament) |
 | Dates | from [EGASI TO'LDIRADI: contract date] to [EGASI TO'LDIRADI: end date]; final report accepted on [EGASI TO'LDIRADI: date, or "not yet"] |
 | Opening ceremony | 29 September 2026 |
-| Results | [EGASI TO'LDIRADI: NGOs and people who used the centre, seminars held, institutions present, and where this is recorded] |
+| Results | [EGASI TO'LDIRADI: NGOs and people who used the centre, seminars held, institutions present, as in the final report of the order, and where the records are kept] |
 | Agreed so far | Agreements signed with the hokimlik (local administration) and the NGO and Friendship House; about ten proposals received from NGOs |
 | Required by the order, not results | Equipped workplaces for 20 people at a time; training seminars involving more than 40 civil society institutions [2] |
 
 **What a lead should know before choosing us**
 
 - *The order may already have ended.* Counted from the decision, the four months ran out on 19 December 2026; for the actual dates see the table above. Who runs the centre now: [EGASI TO'LDIRADI: name of the organisation].
+- *There may be a funding gap before the project.* We assume that selection and contracting will take many months after the January deadline (to be verified), so the project may not start before the second half of 2027. Who pays for the centre until then: [EGASI TO'LDIRADI: source, or "nobody yet"]. If the centre closes, the advice point could start online and in a rented room.
 - *Results are not documented here yet.* See the "Results" row in the table above.
 - *The order went to the branch.* Is the branch a separate legal entity: [EGASI TO'LDIRADI: yes or no]. If it is, the association may not be able to present the order as its own experience, and the branch may need its own place in the application.
 - *This order is the only project we can document today.* Other grants: [EGASI TO'LDIRADI: donor, year, amount; or "none"]. We cannot document experience with EU grants.
@@ -128,7 +129,7 @@ Residents of the districts where these organisations work would benefit indirect
 | 3.2 | District cycles completed, each with a written proposal | 4 | 10 |
 | 3.3 | People taking part in clinics, meetings and district sessions, counted once | 250 | 460 |
 | | **Inclusion** | | |
-| I1 | Share of women in clinic places | at least 50% | at least 50% |
+| I1 | Share of women in clinic places; among people in meetings and district sessions | at least 50%; at least 40% | at least 50%; at least 40% |
 | I2 | Clinic places used by people with disabilities | 8 | 16 |
 | I3 | Organisations served that are based outside Nurafshon | at least 25 | at least 50 |
 
@@ -165,7 +166,7 @@ In the core package the coordinator will report directly to the lead's manager a
 
 ## 9. Inclusion
 
-- **Women.** At least half of the clinic places will go to women. Clinics will run during school hours, and the full package adds a supervised children's corner on clinic days.
+- **Women.** At least half of the clinic places will go to women. We also aim for at least 40% women among people in meetings and district sessions (our proposal, to be checked after the month 3 survey). Clinics will run during school hours, and the full package adds a supervised children's corner on clinic days.
 - **People with disabilities.** In 2025 there were 1,063,100 people with a registered disability in Uzbekistan, 45.3% of them women [9]. Two in every 20 clinic places will be held for them until five working days before the clinic. A sign-language interpreter is budgeted for every meeting and district session, and on request for clinics and consultations: 80 hours in the core package, 170 in the full. Model documents will be tested with a screen reader and videos will have captions. We will invite organisations of people with disabilities to plan the first clinic with us.
 - **Access to the building:** [EGASI TO'LDIRADI: step-free entrance and accessible toilet, yes or no]. If access is poor, clinics will move to a room that people can enter.
 - **Outside the capital and the regional centre.** At least half of the organisations will be based outside Nurafshon. We will cover travel for ten people at each clinic and meeting. Advice will also be given online: 90% of the population used the internet in 2024 [10]. Using the internet is not the same as being at ease with online forms, so bookings by phone will stay open.
@@ -230,6 +231,7 @@ Points for a lawyer: which justice authority is competent ([EGASI TO'LDIRADI: bo
 
 ## 14. Main risks
 
+- **The coordinator's post is hard to fill.** The planned rate is below the average wage. It will be checked against vacancies before submission, the budget shows the price of a higher rate, and a named substitute will know the bookings and the data.
 - **The funding is agreed late.** No spending in months 1–2; papers ready before signature.
 - **Few organisations come.** The survey will come first. If fewer than a third of the advice slots are used two months in a row, advice days will move to districts and online.
 - **Our reports fall short of EU rules.** An accountant from month 3, the lead's templates, and the next advance only after the previous report is accepted.
@@ -242,7 +244,7 @@ The full register is in the Risk Register (file 08).
 
 **What would stay without more money.** The model documents, the reporting calendar, the published questions and answers, and the policies that NGOs have adopted.
 
-**What would need money.** A reduced service with a coordinator, a half-time accountant, one lawyer day a month, running costs and one paid training a month would cost about €1,278 a month. Membership fees from 15 NGOs, room hire and the training might bring in about €453; we have not tested this. The gap, about €825 a month, would have to come from a new state social order or another project, and nobody has promised it yet. The calculation is in the budget (file 05). Do the charter and the venue agreement allow fees: [EGASI TO'LDIRADI: yes or no]. Clients will pay nothing during the project.
+**What would need money.** A reduced service with a coordinator, a half-time accountant, one lawyer day a month, running costs and one paid training a month would cost about €1,278 a month. Membership fees from 15 NGOs, room hire and the training might bring in about €453; we have not tested this. The gap, about €825 a month, would have to come from a new state social order or another project and has no confirmed source yet. The calculation is in the budget (file 05). Do the charter and the venue agreement allow fees: [EGASI TO'LDIRADI: yes or no]. Clients will pay nothing during the project.
 
 **Decision point.** Before the grant contract we will ask the regional administration in writing whether it would consider a new social order from month 25. The month 12 review will give it the number of organisations served and the cost of one consultation, so that the decision can rest on data. By month 18 the regional administration, the lead and UZTIRA's governing body should settle in writing who pays from month 25. If nobody does, the advice point will close at the end of month 24, clients will be told three months ahead, and the materials will stay online.
 
@@ -285,6 +287,8 @@ The full tables, the calculation behind each line and prices for resizing our sh
 7. **Support:** a one-day introduction to EU financial and procurement rules, report templates and one contact person.
 
 By 20 January 2027 the lead would receive from us the registration certificate, the charter, the latest balance sheet, the governing body's decision, a record of the coworking project and this text with every field completed.
+
+**If our papers are not complete by 20 January 2027,** we would rather take a smaller role than weaken the application: the core package only, as a recipient of a grant to third parties, if the lead plans such grants and the call allows them (to be verified). [EGASI TO'LDIRADI: confirm]
 
 ## Sources
 

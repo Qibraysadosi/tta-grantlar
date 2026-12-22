@@ -4,7 +4,7 @@
 
 | Code | Indicator (same as in 04) | Definition | Source and tool | Frequency | Responsible | Disaggregation |
 |---|---|---|---|---|---|---|
-| G | Organisations that put a question or proposal to a public body in the previous 12 months, events of this component not counted | a question or proposal sent or put in person, outside the events of this component | first-booking form; the same organisations asked again, if they joined by month 12 | first booking and month 24 | coordinator, monitoring expert | NGO or youth group, place |
+| G | Organisations that put a question or proposal to a public body in the previous 12 months, events of this component not counted | a question or proposal sent or put in person, outside the events of this component; grant applications and compulsory reports are not counted | first-booking form; the same organisations asked again, if they joined by month 12 | first booking and month 24 | coordinator, monitoring expert | NGO or youth group, place |
 | 1a | NGOs served that file the annual report by 1 February | the report was sent on or before 1 February; the baseline is asked at the first booking | filing confirmation, seen but not copied | every February | accountant | size, place |
 | 1b | NGOs that adopted at least three internal policies with our help | policies approved by the NGO's own governing body after our advice | minutes, seen but not copied | quarterly | coordinator | place |
 | 1c | Clients who say the advice solved their question | answer "yes" to the first of two questions; no answer is not counted as "yes" | short survey after each consultation | quarterly summary | coordinator | sex, topic |
@@ -43,10 +43,11 @@ The coordinator and the lead will review the figures once a quarter. Participant
 | If we see | We will |
 |---|---|
 | fewer than a third of the monthly advice slots used two months in a row (10 of 30 in the core package, 20 of 60 in the full) | move advice days to districts and online |
-| a 1a baseline of 90% or more | agree a measure of quality with the lead instead (see the notes in 04) |
+| a 1a baseline of 90% or more at the month 12 review | agree a measure of quality with the lead instead (see the notes in 04) |
 | fewer than four of ten organisations submit after a clinic | change the timing or the selection for the next clinic |
 | fewer than 40% of questions answered within 30 days | ask each office for a named contact and send questions earlier |
 | women hold less than half of the clinic places, or less than half of the organisations come from outside Nurafshon | extend the call by five working days and use other channels |
+| women make up less than 40% of the people in meetings or district sessions | change the time, place or invitation channel for the next event |
 
 In month 12 the monitoring expert will review progress, and the lead will decide whether targets or budget lines should change.
 

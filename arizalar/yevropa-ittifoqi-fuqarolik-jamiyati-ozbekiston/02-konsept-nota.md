@@ -61,7 +61,7 @@ ESTIMATE (TAXMINIY). Core €34,638 (58% personnel) or full €80,143 (61% perso
 
 ## 8. After the grant
 
-Model documents and published answers will stay online. A reduced service would cost about €1,280 a month. Fees might cover about a third, an estimate we have not tested; the rest would need a new state social order or another project. We will put this question to the regional administration in writing before the grant contract and aim to settle it by month 18.
+Model documents and published answers will stay online. A reduced service would cost about €1,278 a month. Fees might cover about 35%, an estimate we have not tested; the rest would need a new state social order or another project. We will put this question to the regional administration in writing before the grant contract and aim to settle it by month 18.
 
 ## Sources
 

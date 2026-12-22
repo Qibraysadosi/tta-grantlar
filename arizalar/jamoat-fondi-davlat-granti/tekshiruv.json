@@ -1,14 +1,14 @@
 {
-  "ball": 61,
+  "ball": 68,
   "hukm": "otmadi",
   "mezonlar": {
-    "moslik": 14,
+    "moslik": 15,
     "muammo": 6,
-    "yondashuv": 14,
-    "salohiyat": 5,
-    "tasir": 10,
-    "byudjet": 6,
-    "monitoring": 3,
+    "yondashuv": 16,
+    "salohiyat": 6,
+    "tasir": 11,
+    "byudjet": 7,
+    "monitoring": 4,
     "shakl": 3
   },
   "majburiy": {
@@ -18,105 +18,78 @@
     "shakl": true
   },
   "kuchli_tomonlar": [
-    "Fondning 2026-yil 3-tanlovidagi «kiberxavfsizlik va raqamli ko'nikmalar» yo'nalishiga yaqin; hajmi kichik va boshqariladigan: 110 kishi, 8 oy, 183 860 000 so'm (chegara 200 mln).",
-    "Natijalar o'lchanadi: kursdan oldin va keyin 60 daqiqalik amaliy topshiriq, tashqi baho, aniq maqsadlar (88 kishi tugatadi, 62 nafarining bali kamida 20 ga oshadi, 44 kishi uch oydan keyin ishlatadi) va dasturni to'xtatish qoidasi.",
-    "Byudjet skript bilan qayta hisoblandi: 20 satrning hammasi to'g'ri, md va csv bir xil, 00, 02, 03, 06 va 10 dagi summalar mos; 30 foizlik guruhning yumshoq (9,14), asosiy (27,06) va eng qattiq (33,92) hisobi 05 da ochiq turibdi.",
-    "Halollik: SI bo'yicha tajriba yo'qligi, kelishuvlar yozma emasligi, viloyat raqamlari topilmagani va ishga joylashish va'da qilinmasligi ochiq yozilgan.",
-    "02–08-fayllarda tashkilot nomi, rais ismi, sayt, oldingi loyiha nomi va qaror raqami yo'q (grep: 0 ta).",
-    "Bog'liq markazlarga to'lov 0 so'm; reja o'zgarsa, rahbar qarordan chetlashadi, narx ikki mustaqil taklif bilan solishtiriladi; ma'lumot fondga 09 orqali beriladi.",
-    "00 da platforma to'sig'i («Hamkorlik maydoni» yakunlangani tasdiqlanmagan) birinchi xavf va egasi vazifalarining birinchisi bo'lib turibdi.",
-    "O'zbekcha material ochiq litsenziya bilan qoladi, 6 o'qituvchi orqali yana 60 kishiga xona va yo'l pulisiz yetadi."
+    "1-urinishdagi 12 kamchilikdan 9 tasi to'liq, 3 tasi qisman tuzatilgan (davlat dasturi nomi, to'plam narxi, 3-ilova); e'tiborsiz qolgani yo'q.",
+    "Fond yo'nalishining ikki yarmi ham endi o'lchanadi: SI javobini tekshirish (62 kishi) va firibgar xabar, rasm, ovozni ajratish (62 kishi).",
+    "O'lchash kuchli: kursdan oldin va keyin amaliy topshiriq, tashqi baho, ishlar aralash holda baholanadi, so'rovni ham tashqi tekshiruvchi o'tkazadi, hamkasblar bilimi va 10 kishilik ish namunasi qo'shilgan.",
+    "Byudjet qayta hisoblandi: 20 satr, md va csv bir xil, fayllar orasidagi summalar mos, 05 dagi hamma variant to'g'ri. Asosiy variant tashqi tekshiruv va tarjima ham ish haqi deb olinganda 27,27 foiz: chegaradan past.",
+    "O'z hissa 15,74 foiz: bir marta yutgan tashkilot uchun noaniq qoidaning ikkala o'qilishiga ham yaraydi, grant puli boshqaruvga ketmaydi.",
+    "Bog'liq markazlarning shu mavzudagi kursi, ularga 0 so'm to'lov va o'quvchilari olinmasligi ochiq yozilgan.",
+    "Tajriba endi dalil bilan: loyiha qarordan keyin olti hafta ichida ochilgan, kelishuvlar imzolangan, o'nga yaqin NNT taklifi bor.",
+    "00 birinchi satrda 3-yanvar muddati va platforma to'sig'ini aytadi."
   ],
   "zaif_tomonlar": [
     {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "5.1-bo'lim: 161-, 167- va 169-qatorlar",
+      "muammo": "Qisman tuzatildi. Tuzilma to'g'ri, lekin ikki dalil bo'sh: davlat hujjati va davlat onlayn dasturining nomi hali [TEKSHIRILSIN], 167-qator esa nomsiz dastur haqida «mustaqil o'qishga mo'ljallangan» deb da'vo qiladi. Davlat eksperti birinchi bo'lib shuni so'raydi. Bu egasidan emas, bir-ikki qidiruvdan chiqadi. 169-qatordagi so'rov belgisiz oddiy gap: shu holda yuborilib ketishi mumkin.",
+      "tavsiya": "(1) Rasmiy sahifa ochilib, ikkala belgi to'ldiriladi. Topilmasa, 161-qatorning birinchi gapi o'chiriladi, 167-qator boshi esa shunday bo'ladi: «**Mavjud kurslar nega yetmaydi.** Onlayn kursga qurilma, internet va mustaqil o'qish odati kerak; loyiha shular yetishmaydigan odam bilan ishlaydi. Uch farqi bor: mashq kompyuterli xonada, trener yonida o'tadi; natija amaliy topshiriq bilan o'lchanadi; o'qituvchi va NNT o'z SI qoidasi bilan chiqadi. Kirish topshirig'idan 60 va undan ko'p ball olganlar ochiq onlayn kurslarga yo'naltiriladi.» (2) 169-qatorning oxirgi gapi o'rniga: «To'rt tumandagi qisqa so'rov natijasi: [EGASI TO'LDIRADI: necha kishidan so'raldi; uyida kompyuteri yo'qlar, SI javobini tekshirmaydiganlar va firibgar xabar olganlar ulushi].»"
+    },
+    {
+      "fayl": "01-talablar.md; 00-xulosa-uz.md",
+      "joy": "01: taqvim, «fevral–mart» (76-qator) va «Shakl ko'rinmagan joylar» (83–88-qatorlar); 00: 31-qator",
+      "muammo": "Byudjet talabga mosligi fond javobiga bog'liq, savollar esa kabinet ochilgan paytga (may–iyun) qoldirilgan. O'z hissaning 88 foizi (23,2 mln so'm) — rahbar va hisobchi haqi: fond faqat pulni hisoblasa, 1,86 foiz qoladi va 30 kunlik qabul ichida yana 13,6 mln so'm topish kerak bo'ladi. Foiz to'liq qiymatdan olinsa, eng qattiq hisob 36,08: byudjet qayta tuziladi.",
+      "tavsiya": "(1) 01, 76-qatorga: «fondga besh savol (egasi o'zi so'raydi, javob yozma olinadi): 1) rahbar va hisobchi ish haqi o'z hissa hisoblanadimi, qaysi hujjat bilan; 2) bitta ijtimoiy buyurtma yutgan tashkilotdan necha foiz talab qilinadi; 3) 30 foizlik chegara grantdan yoki to'liq qiymatdan olinadimi; 4) trener, tashqi tekshiruvchi va tarjimon haqi qaysi moddaga yoziladi; 5) xona ijarasi ichidagi internet, kommunal va kompyuter alohida ajratiladimi». (2) 00, 31-qator: «1. Yanvar–mart: yakunlangani haqida tasdiq, yurist javobi, fondga besh savol (01, taqvim), OneID, elektron imzo.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md; 02-konsept-nota.md; 08-xavflar.md; 09-ilovalar-royxati.md",
+      "joy": "03: 6-bo'lim (236-qator); 02: 5-bo'lim (55-qator); 08: 9-xavf (17-qator); 09: blok (44-qator)",
+      "muammo": "Yangi xato. Nom, rais, sayt va loyiha nomi yo'q (grep: 0), avvalgi bilvosita belgi ham olingan. Lekin endi 02, 03 va 08 da rahbar markazlari 341-son qaror asosida SI kursini o'tishi yozilgan: bunday markaz ko'p emas, nomi yashirilgan arizada tashkilotni shundan topish mumkin. Ochiqlik kerak, lekin qaror raqamining joyi — 09. Yana: 03 da markaz o'quvchisi qabul varag'ida so'raladi, 09 da esa «ro'yxatlar solishtiriladi» — bu nogironlik haqidagi ma'lumotni tashkilotlar orasida almashish degani (bu gap 1-urinishdagi tavsiyamdan kirgan, noto'g'ri edi).",
+      "tavsiya": "(1) 03, 236-qatorning ikkinchi gapi o'rniga: «Shu markazlar nogironligi bor yoshlarga davlat qarori asosida shunga o'xshash kurs o'tadi; qaror raqami va markazlar nomi fondga tashkilot ma'lumotlarida beriladi.» (2) 02, 55-qatorning ikkinchi gapi o'rniga: «Shu markazlar nogironligi bor yoshlarga davlat qarori asosida shunga o'xshash kurs o'tadi.» (3) 08, 17-qatorda «markazlarning 341-son qaror asosidagi SI kursi» o'rniga «markazlarning shu mavzudagi kursi». (4) 09, 44-qatorda «ro'yxatlar solishtiriladi, bir odam ikki joyda sanalmaydi» o'rniga: «shu kursda o'qiyotgan yoki o'qib bo'lgan odam loyihaga olinmaydi: bu qabul varag'ida so'raladi, ro'yxatlar almashilmaydi»."
+    },
+    {
+      "fayl": "01-talablar.md; 03-toliq-ariza.md",
+      "joy": "01: 7-qator va jadval (30–36-qatorlar); 03: 143- va 149-qatorlar",
+      "muammo": "Qisman tuzatildi. 01 shakl ochiq PDF (3-ilova) ekanini aytadi, lekin u hali ochilmagan: besh qismning hammasida chegara «noma'lum». Bu ham egasidan emas. Yangi nomuvofiqlik: 05 da 3–5-bo'limlar ichki hisob, shaklga ko'chirilmaydi deyilgan, 03 esa ekspertni aynan o'sha bo'limlarga yuboradi.",
+      "tavsiya": "(1) 3-ilova ochilgach, 30-qatordagi jadval shu ustunlar bilan qayta yoziladi: «| 3-ilova bandi | Nima so'raladi | Chegara | Javob qayerda |». PDF ochilmasa, 7-qator oxiriga: «2026-yil [sana] da ochib ko'rildi, ochilmadi». (2) 03, 143-qator o'rniga: «Foiz to'liq qiymatdan (o'z hissa bilan) olinsa, tekshiruv va tarjima xizmat hisoblanganda 29,56 foiz chiqadi.» 36,08 foizlik holat yuborishdan oldin fond javobi bilan hal qilinadi (2-kamchilik). (3) 03, 149-qatorda «Boshqa toifalar hisobi — 05, 4-bo'lim.» olib tashlanadi."
+    },
+    {
+      "fayl": "06-ish-rejasi.md; 03-toliq-ariza.md; 07-monitoring.md",
+      "joy": "06: 2- va 8.1-faoliyat (8- va 18-qatorlar), 30-qator; 03: 2.4, «To'xtash qoidasi» (84-qator); 07: 31- va 54-qatorlar",
+      "muammo": "(1) Yangi: ishlar endi «kurs tugagach» baholanadi, 06 da esa tashqi baholash 4-oyda tugaydi; 4-oyda bitiradigan to'rt guruhning ishlari 5-oyga o'tadi. (2) To'xtash qoidasiga vaqt yo'q: birinchi ikki guruh 3-oy oxirida tugaydi, keyingisi 4-oy boshida boshlanadi. (3) 2-oy to'lib ketgan (1-urinishda aytilmagan): uch to'plamni yozish (130 soat), sinash, chop etish va qabul bir vaqtda. (4) 88 kishini uch xil kunda so'rash va xulosa yozishga 2 kun berilgan, qo'ng'iroqning o'zi 10 soatdan oshadi.",
+      "tavsiya": "(1) 06, 8.1-qatorda 5-oyga ham ■ qo'yiladi. (2) 03, 84-qator oxiriga: «Buning uchun 3-oy guruhlarining ishlari birinchi bo'lib, 3 ish kunida baholanadi, 4-oy guruhlari oyning ikkinchi haftasida boshlanadi.» (3) 06, 2-faoliyat 1–3-oy bo'ladi (03, 182-qator va 04, 19-qatorda ham); 30-qator: «Tekshiruvchi tasdiqlandi; umumiy qism va yoshlar to'plami tayyor, olti kishida sinaldi» — 2-oy; yangi satr: «O'qituvchilar to'plami (oy o'rtasi) va NNT to'plami (oy oxiri) tayyor» — 3-oy. (4) 07, 31-qator oxiriga: «Avval qisqa onlayn savolnoma yuboriladi, qo'ng'iroq javob bermaganlarga qilinadi.» 07, 54-qatorga: «Rozilikda telefon raqami tashqi tekshiruvchiga berilishi ham yoziladi.»"
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "5-bo'lim: 102-, 103- va 107-qatorlar; B3 va B4 (26–27-qatorlar)",
+      "muammo": "Arifmetika to'g'ri. Qolgani: (1) «Eng qattiq hisob» nomi to'liq emas: fond ijara ichidagi internet, kommunal va kompyuterni ajratsa, nisbat yana oshadi. Zaxira 4 558 000 so'm, ijaraning 12,7 foizi; 107-qatorda bu son yo'q. (2) Qisman tuzatildi: B3 va B4 buyumlari sanalgan, narxi yo'q, grantning 20 foizi bitta taxminga tayanadi. (3) 99,4 mln so'mlik variant matndagi ma'lumotdan chiqmaydi: B2, B7, B9 va B10 hajmi yozilmagan.",
+      "tavsiya": "(1) 107-qator o'rniga: «- **Jihoz** olinmaydi. Kompyuter, internet va kommunal xona ijarasi ichida. Fond ularni ajratishni so'rasa, ijaraning ko'pi bilan 4 558 000 so'mi (12,7 foizi) cheklangan guruhga sig'adi, undan ko'pi chegarani buzadi [TEKSHIRILSIN].» (2) 103-qatorda «dastur yozishning 22 soati o'z hissadan» dan keyin: «, markaz xonasi 1,25 oy, e'lon 2 oy, moslashtirish 2 mln so'm, tekshiruv 6 kun». Menda hisob shu farazda chiqdi (99,41 mln, 29,94 foiz, zaxira atigi 63 000 so'm); sizniki boshqacha bo'lsa, o'shani yozing. (3) 102-qatorga taklif kelguncha buyumlar bo'yicha taxmin: «ish daftari [narx] + topshiriq varaqlari [narx] + fleshka [narx] + papka [narx] = 250 000 so'm (TAXMINIY)»."
+    },
+    {
       "fayl": "00-xulosa-uz.md",
-      "joy": "«Birinchi xavf» (12-qator) va «Yuborish qadamlari», 1-band (31-qator)",
-      "muammo": "Birinchi xavf o'z joyida, lekin eng shoshilinch sana yo'q. 00 «Yanvar–mart: oldingi buyurtmani yoping» deydi, 01 (73-qator) esa hisobot muddati 3-yanvar bo'lishi mumkinligini aytadi: bugundan 12 kun. Hisobot kechiksa, buyurtma yakunlangan deb topilmasligi va platforma arizani to'sishi mumkin.",
-      "tavsiya": "(1) 12-qator oxiriga: «**Shoshilinch:** 4 oy qaror kunidan (19-avgust) sanalsa, buyurtma 19-dekabrda tugagan, yakuniy hisobot esa 2027-yil 3-yanvargacha topshiriladi (taxmin: grantdagi 15 kunlik qoida bo'yicha; aniq sana shartnomada).» (2) 31-qator o'rniga: «1. 3-yanvargacha: shartnomadagi sanani tekshiring va oldingi buyurtma hisobotini topshiring. Yanvar–mart: yakunlangani haqida yozma tasdiq oling, OneID va elektron imzoni tayyorlang (taqvim — 01).»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md; 05-byudjet.md",
-      "joy": "03: 3-bo'lim (99-qator), 4.4-bo'lim (139-qator); 05: 4-bo'lim (88- va 91–93-qatorlar)",
-      "muammo": "O'z hissada uch xavf. (1) Ziddiyat: 1.1 bo'linmaning 2026-yilgi g'alabasini tajriba deb ko'rsatadi, 4.4 esa «oldin yutmaganlar» foizini oladi; bir marta yutganlar uchun foiz nizomda yo'qligi 03 da aytilmagan. (2) 9,5 mln ning 6,4 mln so'mi (67 foizi) — hisobchi mehnati. Fond mehnatni hisoblamasa, 3,1 mln qoladi: 1,69 foiz, talabdan past. Manbai ham 03 da belgilanmagan. (3) Baholash mezoni kamida 20 foizlik o'z yoki hamkor ulushini aytadi, bizda 5,17 foiz.",
-      "tavsiya": "(1) 03, 4.4 o'rniga: «Arizachi 9 500 000 so'm qo'shadi, bu so'ralgan summaning 5,17 foizi: hisobchi ishi 6 400 000, bank va aloqa 1 000 000, yakuniy uchrashuv 2 100 000 so'm. Manbai: [EGASI TO'LDIRADI: pul yoki mehnat, tasdiqlovchi hujjat]. Arizachining hududiy bo'linmasi bitta ijtimoiy buyurtma yutgan, nizomda esa bir marta yutganlar uchun foiz yozilmagan [TEKSHIRILSIN]. Fond 10 foiz talab qilsa, rahbar haqining 5 oyi ham o'z hissaga o'tadi: so'raladi 173 360 000, o'z hissa 20 000 000 so'm (11,54 foiz).» (2) 05, 88-qator o'rniga: «| 10 foiz | 173 360 000 | 17 336 000 | 20 000 000 | 11,54 | O1–O4, A1 ning 5 oyi (10 500 000) | 22,65 |» — bu variant eng qattiq hisobga ham chidaydi (29,91 foiz), hozirgisi chidamaydi (35,66); 00, 23-qatorda 18,5 → 20,0. (3) 05, 93-qatordan keyin: «- Mehnat o'z hissa deb olinmasa, pul qismi 3 100 000 so'm (1,69 foiz): yana kamida 6 093 000 so'm pul kerak. - To'rt tuman xonasini hokimliklar yozma kelishuv bilan bepul bersa (B1), o'z va hamkor ulushi 33 500 000 so'm, 20,96 foiz bo'ladi, lekin 30 foizlik guruh 31,13 foizga chiqadi. Shuning uchun A1 ning 5 oyi ham o'z hissaga o'tadi: so'raladi 149 360 000 so'm, ulush 29,46, 30 foizlik guruh 26,29 foiz.» (4) 03, 99-qatorda «xona topishga yordam» o'rniga: «kompyuterli xonani kurs oyiga bepul berish yoki topishga yordam»."
-    },
-    {
-      "fayl": "03-toliq-ariza.md; 05-byudjet.md",
-      "joy": "03: 4.3-bo'lim (132-qator); 05: 3-bo'lim jadvali (72-qator) va 77-qator",
-      "muammo": "Qayta hisob: asosiy 27,06 (o'z hissa bilan 29,56), yumshoq 9,14, eng qattiq 33,92 (36,08) foiz. Ikkala variant 05 va 00 da bor, 03 da yo'q: u yerda 27,06 «xavfsiz hisob» deyilgan, lekin eng qattiq hisob emas. 05 da tarjimon va tekshiruvchi faqat birga sanalgan: yolg'iz tarjimon (B8) chegarani buzmaydi (29,02), yolg'iz tekshiruvchi (B10) buzadi (31,96). Zaxira yupqa: to'liq qiymatga nisbatan 848 000 so'm; tarjimon so'ralmay B8 ishlatilmasa ham, ulush 30,12 foizga chiqadi. 77-qatordagi yechim o'z hissani 9,5 dan 26,3 mln so'mga chiqaradi, bu aytilmagan.",
-      "tavsiya": "(1) 05, 72-qatordan oldin ikki satr: «| Faqat tarjimon (B8) ham ish haqi | 53 360 000 | 183 860 000 | 29,02 | bajarilgan |» va «| Faqat tekshiruvchi (B10) ham ish haqi | 58 760 000 | 183 860 000 | 31,96 | **oshadi** |». (2) 77-qator o'rniga: «Zaxira: grant ichida 5 398 000 so'm, to'liq qiymatga nisbatan 848 000 so'm. Undan ko'p xarajat 30 foizlik guruhga o'tsa, chegara buziladi. Fond eng qattiq hisobni grant summasiga nisbatan talab qilsa, rahbar haqining 5 oyi (10 500 000 so'm) o'z hissaga o'tadi: 51 860 000 ÷ 173 360 000 = 29,91 foiz, o'z hissa 20 000 000 so'm. To'liq qiymatga nisbatan talab qilsa, bu yetmaydi (36,08 foiz), byudjet boshidan tuziladi.» (3) 03, 132-qatorda «lekin xavfsiz hisob tanlandi. Shunda:» o'rniga: «lekin ehtiyot uchun cheklangan guruhga qo'shildi. Tashqi tekshiruv va imo-ishora tarjimasi tashkilotdan xarid qilinadi, shuning uchun bevosita faoliyatda turadi; fond ularni ham ish haqi desa, hisob 05, 3-bo'limda bor. Shunda:»"
-    },
-    {
-      "fayl": "01-talablar.md; 03-toliq-ariza.md; 09-ilovalar-royxati.md",
-      "joy": "01: 7-talab (19-qator); 03: 6-bo'lim (224-qator); 09: «Bog'liq tashkilotlar» bloki (44-qator)",
-      "muammo": "faktlar.yaml ga ko'ra, rais bilan bog'liq markazlar nogironligi bor 18–30 yoshli yoshlarga sun'iy intellekt kursini davlat qarori (341-son) asosida o'tadi. Mavzu ham, yosh ham bir xil, loyihada esa 12 joy nogironligi borlarga ajratilgan. To'plamda bu hech qayerda aytilmagan, 01 faqat DataCamp arizasini eslaydi. Fond buni o'zi topsa, «shu mazmundagi loyiha boshqa manba puliga» (5.7-band) va manfaatlar to'qnashuvi savoli birga chiqadi. 03 da rahbar o'quv markazlarini boshqarishi va loyihadan haq oladimi-yo'qmi — yozilmagan.",
-      "tavsiya": "(1) 01, 7-talab izohiga: «Rais bilan bog'liq o'quv markazlari nogironligi bor 18–30 yoshli yoshlarga Vazirlar Mahkamasining 2022-yil 21-iyundagi 341-son qarori asosida SI kursini o'tadi. Bu boshqa tashkilotlarning ishi, lekin mavzu o'xshash: 5.7-bandga tegadimi — yuristga savol.» (2) 09, blokning ikkinchi gapidan oldin: «Shu markazlar nogironligi bor yoshlarga davlat qarori asosida sun'iy intellekt kursini ham o'tadi; ro'yxatlar solishtiriladi, bir odam ikki joyda sanalmaydi.» (3) 03, 6-bo'lim boshiga: «Arizachi rahbari o'quv markazlarini boshqaradi yoki ular bilan bog'liq. Bu markazlarning shunga o'xshash kurslarida o'qiyotganlar loyihaga olinmaydi va hisobga qo'shilmaydi. Arizachi rahbarining loyihadan oladigan haqi: [EGASI TO'LDIRADI: «yo'q» yoki vazifasi va summasi].»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "1.1-bo'lim (23- va 25-qatorlar); 3-bo'lim (103-qator)",
-      "muammo": "Nom, ism, sayt va loyiha nomi yo'q, lekin bilvosita belgi bor: «2021-yilda ro'yxatdan, 2022-yilda qayta ro'yxatdan o'tgan» va «bo'linmasi 2026-yilda buyurtma yutgan, sentabrda ochilgan» birga o'qilsa, ochiq g'oliblar ro'yxatidan tashkilot topiladi. Ayni paytda faktlar.yaml dagi eng kuchli dalillar ishlatilmagan: hokimlik bilan imzolangan kelishuv, NNTlardan o'nga yaqin taklif, qarordan 41 kun keyin ochilgani. Ekspert «g'olib bo'lgan» degan gapdan boshqa dalil ko'rmaydi.",
-      "tavsiya": "(1) 23- va 25-qatorlar o'rniga: «Arizachi — 2021-yilda ro'yxatdan o'tgan NNT. - Davlat buyurtmasi bilan ishlagan: hududiy bo'linmasi ijtimoiy buyurtma tanlovida g'olib bo'lgan, NNTlar va yoshlarga xizmat ko'rsatadigan loyihani qaror chiqqanidan 41 kun keyin ochgan. Hokimlik va loyiha joylashgan muassasa bilan kelishuvlar imzolangan, NNTlardan o'nga yaqin taklif olingan. Natijasi: [EGASI TO'LDIRADI: foydalangan odam va tashkilotlar soni, o'tgan seminarlar, hisobot qabul qilingan sana].» Qayta ro'yxatdan o'tgan yil, tanlov yili va ochilish oyi faqat 09 da qoladi. (2) 103-qatorda NNTlarning ishi: «xodimini yuborish, SI qoidasini muhokama va qabul qilish; e'lon avval oldingi loyihaga taklif bergan NNTlarga boradi»."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "1.3 (37-qator), 2.3-jadval, 2.4 (77-qator), 5.4 (185-qator)",
-      "muammo": "Fond yo'nalishining birinchi so'zi — kiberxavfsizlik. 1.3 moslikning yarmini firibgar xabar, soxta rasm va ovozdan himoyaga quradi, lekin bunga (shaxsiy ma'lumot bilan birga) 24 soatdan 3 soat berilgan va birorta ko'rsatkich uni o'lchamaydi: topshiriqning to'rt mezonida firibgarlikni tanish yo'q.",
-      "tavsiya": "(1) 77-qatorda «To'rt mezon 25 balldan: …» gapi o'rniga: «Besh mezon 20 balldan: talabga moslik, topilgan xatolar, ko'rsatilgan manba, shaxsiy ma'lumot himoyasi, besh namunadan (xabar, rasm, ovoz) firibgarini ajratish.» (2) 2.3-jadvalga: «| Xavfsizlik ko'nikmasi | besh namunadan kamida to'rttasini to'g'ri ajratganlar | bitiruvchilarning 70 foizi: 62 kishi | yakuniy topshiriq |»; 04 va 07 ga ham. (3) 5.4-jadvalda yoshlar katagi: «14 soat: rezyume, xat, jadval, konspekt (12); firibgar xabar va soxta ovoz mashqi, hisobni himoya qilish (2)»."
-    },
-    {
-      "fayl": "03-toliq-ariza.md; 01-talablar.md",
-      "joy": "03: 5.1-bo'lim (151- va 157-qatorlar); 01: taqvim (75-qator)",
-      "muammo": "«Davlatning SI bo'yicha onlayn dasturlari bor [TEKSHIRILSIN]»: davlat fondi eksperti bu dasturlarni biladi va birinchi bo'lib takrorlashni so'raydi, nomsiz gap javob bo'lmaydi. Davlat strategiyasiga havola yo'q, faqat 15 laboratoriya rejasi bor. Raqamlar butun mamlakat bo'yicha; viloyat raqami yo'qligi halol aytilgan, lekin uni arizagacha to'ldirish rejasi yo'q.",
-      "tavsiya": "(1) 157-qator o'rniga: «**Mavjud kurslar nega yetmaydi.** [TEKSHIRILSIN: davlat onlayn dasturining nomi, kimga, necha soat, havola] mustaqil o'qishga mo'ljallangan: qurilma, internet va odat kerak. Loyiha uch jihatdan farq qiladi: mashq kompyuterli xonada, trener yonida o'tadi; natija amaliy topshiriq bilan o'lchanadi; o'qituvchi va NNT o'z SI qoidasi bilan chiqadi. Kirish topshirig'idan 60 va undan ko'p ball olganlar shu dasturga yo'naltiriladi.» (2) 151-qator oldidan: «Loyiha [TEKSHIRILSIN: sun'iy intellektni 2030-yilgacha rivojlantirish strategiyasi — raqami, sanasi, bandi] dagi aholi ko'nikmasini oshirish vazifasiga hissa qo'shadi.» (3) 01, 75-qatorga: «to'rt tumanda 100 kishilik qisqa so'rov (uyda kompyuter, SI dan foydalanish, javobni tekshirish, firibgar xabar); natijasi 03, 5.1 ga yoziladi». Qidiruv izi (baholovchi xotirasidan, tekshirilmagan, matnga shu holda yozilmaydi): «Besh million sun'iy intellekt yetakchisi» loyihasi; Prezidentning 2024-yil 14-oktabrdagi PQ-358-son qarori."
-    },
-    {
-      "fayl": "03-toliq-ariza.md; 05-byudjet.md; 05-byudjet.csv; 06-ish-rejasi.md; 07-monitoring.md",
-      "joy": "03: 2.3-jadval, 2.4 (77-qator); 05: B10; 06: 8.2-qator, 29-qator, «Yakuniy hisobot» (58–59-qatorlar); 07: 10- va 30-qatorlar",
-      "muammo": "Test va amaliy ish bor, lekin ijrosi bir-biriga mos emas. (1) Kirish ishi qabulni hal qiladi (60 ball), demak darhol baholanadi: «ish qachon yozilgani aytilmaydi» qoidasi ishlamaydi, tashqi baholash esa 06 da faqat 3-oydan boshlanadi. (2) Kamida 198 ish (110 + 88) 3 kunga berilgan: bittasiga 7 daqiqa. (3) Asosiy natijani (44 kishi, o'z javobi) loyiha rahbari yig'adi, byudjetda esa so'rov tekshiruvchining kunlarida (B10). (4) 60 hamkasbda faqat davomat sanaladi, bilim o'lchanmaydi. (5) To'lovlar 8-oy o'rtasida tugaydi, tekshiruvchi xulosasi oy oxirida: haq ish qabul qilinmasdan to'lanadi.",
-      "tavsiya": "(1) 03, 77-qator oxiriga: «Kirish ishi ikki marta ko'riladi: qabul uchun trener kalit bo'yicha tekshiradi, natija uchun tashqi vakil kurs tugagach kirish va yakuniy ishlarni aralash holda baholaydi.» (2) B10 asosi (md va csv): «198 ishni baholash 4 (har biriga 10 daqiqa), darsga borish 2, yozuvlarni tekshirish 2, so'rov va xulosa 2 kun; N04» — summa o'zgarmaydi. (3) 06, 8.2 va 07, 10-qatorda mas'ul: «tekshiruvchi; loyiha rahbari aloqa ro'yxatini beradi». 07, 30-qatordan keyin: «- Tasodifan tanlangan 10 bitiruvchidan oxirgi oyda SI yordamida qilgan bitta ishini ko'rsatish so'raladi (ixtiyoriy, shaxsiy ma'lumotsiz).» (4) 03, 2.3-jadvalga: «| Hamkasblar bilimi | dars oxirida 5 savoldan kamida 4 tasiga to'g'ri javob berganlar | 60 kishining 70 foizi: 42 kishi | savol varag'i |»; 04 va 07 ga ham. (5) 06, 58–59-qatorlar: «2. 8-oyning o'rtasigacha: tekshiruvchi xulosasi qabul qilinadi, oxirgi oy ish haqidan tashqari hamma to'lov tugaydi. 3. 8-oyning oxirigacha: hisobot qoralamasi tayyor.» 29-qatordagi «Tekshiruvchi tasdiqlandi» 2-oyga o'tadi: xarid jadvalida shartnoma 2-oyda."
-    },
-    {
-      "fayl": "03-toliq-ariza.md; 08-xavflar.md",
-      "joy": "03: 5.2 (165-qator), 5.3 (175–176-qatorlar), 5.5 (197–198-qatorlar); 08: A qismi",
-      "muammo": "0,3 stavkadagi rahbar (8 oyda taxminan 400 soat) besh joyda qabul, olti xarid, 2 000 nusxa tarqatish va hisobotni yolg'iz olib boradi, koordinator yo'q. Safar 30 foizlik guruhga kirgani uchun yo'l puli byudjetdan chiqarilgan: o'qituvchi viloyat markaziga 10 marta, NNT xodimi 6 marta o'z puliga keladi, kam daromadli yosh ham yo'lni o'zi to'laydi. Bu xavf 08 da yo'q. «Tashkilot hisobchisi» — belgisiz taxmin: hisobchi bor-yo'qligi 09 da hali so'ralmoqda, faktlar.yaml da yo'q.",
-      "tavsiya": "(1) 03, 5.5-jadvalga: «| Tuman mas'uli, 4 kishi | kurs oyida haftasiga 2 soat, haq to'lanmaydi | yo'naltiruvchi idora tayinlaydi, qo'llab-quvvatlash xatida yoziladi |». (2) Hisobchi qatori: «| Hisobchi | 0,1 stavka, 8 oy, o'z hissadan | [EGASI TO'LDIRADI: shtatdagi yoki shartnoma asosidagi hisobchi] |». (3) 175-qatorda «30 soat (10 dars)» o'rniga: «30 soat (10 dars, haftada bir kun ikkitadan: 5 marta kelinadi)»; 176-qatorda «18 soat (6 dars)» o'rniga: «18 soat (6 dars, haftada bir kun ikkitadan: 3 marta kelinadi)». (4) 165-qatorda «Yoshlar kursi tumanning o'zida bo'lgani uchun yo'lkira byudjetda yo'q» o'rniga: «Yo'lkira byudjetda yo'q: yoshlar kursi tumanning o'zida, jamoat transporti yetadigan xonada o'tadi, uzoq mahalladan keladiganlar uchun transport hokimlikdan so'raladi va xatda yoziladi». (5) 08, A qismi oxiriga: «| 11 | Yo'l uzoq yoki qimmat, qatnashchi kelmay qo'yadi | o'rta | yuqori | ikki darsdan keyin davomat 80 foizdan past | haftada bir kunlik jadval, transport yo'lidagi xona, hokimlik transporti | loyiha rahbari |» (B qismi raqamlari suriladi)."
-    },
-    {
-      "fayl": "05-byudjet.md; 05-byudjet.csv",
-      "joy": "B3 va B4 satrlari (md: 27–28-qatorlar), «Kichikroq chegara» (105-qator)",
-      "muammo": "B3: ish daftari, fayl va varaqlar uchun kishiga 250 000 so'm (27,5 mln, grantning 15 foizi), asosi faqat «N14». B4: 6 soatlik darsga N14 ning 40 foizi olingan, soatga nisbatan esa 20–25 foiz chiqadi. Ekspert narxni kessa, 30/70 ham buziladi: B3 da 150 000 so'm bo'lsa, ulush grant ichida 28,79, to'liq qiymatga nisbatan 31,34 foiz. Yana: 00 hududiy tanlovni maslahat beradi, unda chegara 54–200 mln bo'lgan, to'plamdagi eng kichik so'rov esa 161 mln (20 foizlik o'z hissa bilan).",
-      "tavsiya": "(1) B3 asosi (md va csv): «80 + 15 + 15 kishi; bir to'plam: ish daftari [narx], topshiriq varaqlari [narx], internetsiz fayl uchun fleshka [narx], papka [narx]; har biriga ikkita narx taklifi olinadi, hozir N14 — taxmin». (2) B4 asosi: «6 × 10 kishi; qisqa ish daftari [narx] va dars varaqlari [narx]; ikkita taklif olinadi, hozir taxmin». (3) 05, 5-bo'limga: «- **B3 yoki B4 arzonlashsa**, tejalgan pul fond ruxsati bilan boshqa bevosita faoliyatga (yo'riqnoma adadi, qo'shimcha mashq kunlari) o'tadi. Aks holda 30 foizlik ulush oshadi: B3 da 150 000 so'm bo'lsa, grant ichida 28,79, to'liq qiymatga nisbatan 31,34 foiz.» (4) 105-qator oxiriga: «Aprelgacha 100 mln so'mlik alohida variant tuziladi: ikki tuman va o'qituvchilar guruhi, 8 video, ikki to'plam; 30 foizlik guruh unda qaytadan hisoblanadi.»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "2.3-jadval va 2.5-bo'lim (86–89-qatorlar)",
-      "muammo": "Fond ijtimoiy ta'sirni alohida baholaydi, bo'lim esa asosan materialga tayanadi. Kurs ishsiz yoshlarni oladi, lekin hududda ular uchun nima o'zgarishi ko'rinmaydi. Material qayerda va necha yil turishi yozilmagan, yangilash puli (yiliga 5,2 mln so'm) manbasiz.",
-      "tavsiya": "(1) 2.3-jadvalga: «| Amaliy hujjat | o'zi tekshirgan rezyume yoki ish xatini tayyorlagan yoshlar | 64 kishi: kursni tugatgan yoshlarning hammasi | yakuniy topshiriq |»; 04 va 07 ga ham. (2) 88-qatordan keyin: «- **Hududda foyda.** Ishsiz yosh, o'zi istasa, tayyor rezyumesi bilan tuman bandlik bo'limiga yo'naltiriladi; nechta odam yo'naltirilgani hisobotda yoziladi. Ishga joylashish va'da qilinmaydi.» (3-bo'lim jadvaliga bandlik bo'limi ham qo'shiladi.) (3) 86-qator oxiriga: «Material kamida 3 yil ochiq turadi, nusxasi hududiy ta'lim boshqaruviga beriladi.» (4) 89-qator o'rniga: «- **Yangilash** yiliga taxminan 52 soat ish, 5,2 mln so'm (TAXMINIY). Manbai: [EGASI TO'LDIRADI: a'zolik badali, o'z mablag'i yoki trenerning bepul soati]. Manba topilmasa, material yangilanmaydi, unda tayyorlangan sanasi ko'rsatiladi.»"
-    },
-    {
-      "fayl": "01-talablar.md",
-      "joy": "«Ariza shakli» (7-qator), «Ariza bo'limlari va chegaralar» jadvali (30–38-qatorlar)",
-      "muammo": "Shakl ko'rilmagani ochiq aytilgan. Lekin shakl nizomning 3-ilovasi, nizom esa ochiq PDF; huquqiy/davlat-grantlari-tartibi.md (136-qator) «asosiy matn va ariza shakli» o'qilganini aytadi. 01 da esa shakl «faqat kabinet ichida», beshala qism chegarasi «noma'lum». 03 taxminan 2 000 so'z: elektron shaklga sig'masa, nima qisqartirilishi yozilmagan.",
-      "tavsiya": "(1) 7-qator o'rniga: «Ariza shakli: nizomning 3-ilovasi (ochiq PDF) va ngo.gov.uz kabinetidagi elektron shakl. Kabinet ko'rilmagan. 3-ilova bandlari [TEKSHIRILSIN: PDF qayta ochilib, quyidagi jadvalga ko'chiriladi].» (2) 38-qatordan oldin: «Belgi chegarasi chiqsa, shaklga 02 matni qo'yiladi (taxminan 530 so'z), 03 dan esa faqat mezonga javob beradigan joylar olinadi. Avval 5.4, 5.7 va 2.5 qisqaradi; 2.3, 3, 4.3, 4.4 va 5.5 qisqartirilmaydi.»"
+      "joy": "10- va 15-qatorlar; «Sizdan kerak» (25–26-qatorlar)",
+      "muammo": "Yangi xatolar. (1) 10-qatordan «respublika qismida» tushib qolgan: 360 va 32 butun 3-tanlov emas, uning respublika qismi soni. (2) 15-qatordan «viloyat soni bizda yo'q» degan ogohlantirish olib tashlangan, endi viloyatda ham raqobat kamligi isbotlangandek ko'rinadi. (3) O'z hissa 9,5 dan 26,3 mln so'mga chiqdi, 08 (12-xavf) uni arizadan oldin ajratishni aytadi, lekin egasidan bu summaga rozilik so'ralmagan. 100 kishilik so'rov ham ro'yxatda yo'q.",
+      "tavsiya": "(1) 10-qator: «|Yutish ehtimoli|past: 2026-yil 3-tanlovining respublika qismida 360 arizadan 32 tasi yutgan|». (2) 15-qator oxiriga: «Viloyat soni bizda yo'q.» (3) 25-qator: «5. Ustavdagi maqsad, to'rt tuman nomi, shu tumanlarda 100 kishilik so'rov (03, 1.3, 5.1, 5.2).» (4) 26-qator: «6. 26,3 mln so'm o'z hissaga rozilik: shundan 23,2 mln — rahbar va hisobchi haqi, arizadan oldin ajratiladi. Manbai (03, 4.4), oldin yutilganlar soni (05, 4).»"
     }
   ],
   "egasidan_kerak": [
-    "03, 1.1 va 09: «Hamkorlik maydoni» natijasi — foydalangan odam va tashkilotlar soni, seminarlar soni, hozirgi holati, hisobot topshirilgan va qabul qilingan sana. Salohiyat +2; bu tasdiqsiz platforma arizani qabul qilmasligi mumkin (5.7-band).",
-    "03, 3-bo'lim: qo'llab-quvvatlash xatlari (tuman yoki viloyat hokimligi, maktab tizimi, yoshlar idorasi; kimdan, sana, raqam). Salohiyat +2, yondashuv +1. Xatda to'rt tuman xonasi bepul berilishi yozilsa, o'z va hamkor ulushi 20 foizdan oshadi (hisobga qo'shilmagan imkoniyat).",
+    "03, 1.1 va 09: oldingi buyurtma natijasi (foydalangan odam va tashkilotlar, seminarlar), holati, hisobot qabul qilingan sana. Salohiyat +2; bu tasdiqsiz platforma arizani qabul qilmasligi mumkin (5.7-band).",
+    "03, 3-bo'lim: qo'llab-quvvatlash xatlari (kimdan, sana, raqam). Salohiyat +2, yondashuv +1: tuman mas'ullari ham shu xatlarga tayanadi. Xatda 12 mln so'mlik xona bepul berilsa, o'z va hamkor ulushi 24,70 foiz bo'ladi (mezon 20; hisobga qo'shilmagan).",
     "03, 5.5: loyiha rahbarining tajribasi va ma'lumoti (ismsiz). Salohiyat +2.",
-    "03, 1.2 va 4.1, 09: xodimlar soni, asosiy vositalar (kompyuter, mebel, xona), yillik byudjet, hisobchi bor-yo'qligi. Salohiyat +1.",
+    "03, 1.2, 4.1, 5.5 va 09: xodimlar soni, asosiy vositalar, hisobchi, yillik byudjet. Salohiyat +1.",
     "03, 1.3: ustavdagi maqsad va band raqami. Moslik +1.",
-    "03, 5.2: to'rt tuman nomi (uch shart bo'yicha). Yondashuv +1.",
-    "05, 4-bo'lim: oldin yutilgan grant va buyurtmalar soni (toifa) hamda o'z hissa manbai va hujjati. Byudjet +1; toifa noto'g'ri tanlansa, ariza talabga mos kelmasligi mumkin.",
-    "09, 13-qator: xona, chop etish, video va tekshiruv bo'yicha kamida ikkitadan narx taklifi. Byudjet +1.",
-    "03, 1.1: boshqa loyiha va grantlar (yili, mavzusi, summasi). «Yo'q» bo'lsa +0, bo'lsa salohiyat +1 gacha (hisobga qo'shilmagan).",
-    "09: bog'liq markazlarning rasmiy nomi, raisning ulardagi vazifasi va loyihadan oladigan haqi. +0, lekin ochiqlik sharti: majburiy tekshiruv shunga tayanadi.",
-    "09: bo'linma alohida yuridik shaxsmi; yurist javobi (5.7- va 8.5-band, kurs uchun ruxsat). +0, qabul sharti.",
+    "03, 5.2: to'rt tuman nomi. Yondashuv +1.",
+    "03, 5.1: to'rt tumanda 100 kishilik so'rov natijasi. Muammo +1.",
+    "03, 4.4 va 05, 4-bo'lim: 26,3 mln so'm o'z hissaga rozilik, manbai va hujjati; oldin yutilgan grant va buyurtmalar soni. Byudjet +1.",
+    "05, 5-bo'lim va 09, 13-qator: B3, B4 buyumlari, xona, video va tekshiruv bo'yicha ikkitadan narx taklifi. Byudjet +1.",
+    "03, 2.5: yillik yangilash puli (5,2 mln so'm) manbai. Ta'sir +1.",
+    "03, 1.1: boshqa loyiha va grantlar. «Yo'q» bo'lsa +0, bo'lsa salohiyat +1 gacha (hisobga qo'shilmagan).",
+    "03, 6-bo'lim va 09: bog'liq markazlar nomi, raisning vazifasi va loyihadan oladigan haqi. +0, ochiqlik sharti.",
+    "09: bo'linma alohida yuridik shaxsmi; yurist javobi (5.7-band bo'yicha ikki savol: oldingi buyurtma va bog'liq markazlar kursi; 8.5-band; kurs uchun ruxsat). +0, qabul sharti.",
+    "Fondga besh savol (2-kamchilik). +0, lekin o'z hissa va 30 foizlik chegara talabga mosligi shunga bog'liq.",
     "09, 1–8-qatorlar: ustav, balans, tavsiya xati, OneID va elektron imzo, soliq qarzi yo'qligi. +0, qabul sharti.",
-    "10: sana va chiqish raqami, tanlov nomi va raqami, hujjatlar yuklangani haqidagi gap, aloqa ma'lumoti. +0, xat ixtiyoriy.",
-    "UMUMIY HISOB: hozir 61 → faqat matn tuzatilsa 72 → faqat egasi ma'lumoti to'ldirilsa 73 → ikkalasi 84. Matn: moslik +2, muammo +1, yondashuv +2, salohiyat +1, ta'sir +1, byudjet +1, monitoring +2, shakl +1. Egasi: moslik +1, yondashuv +2, salohiyat +7, byudjet +2. Fondning besh guruhi bo'yicha hozir (5 ballik): tashkilot 2, natija 4, sheriklik 2, byudjet 3, ahamiyat 4."
+    "10: sana va chiqish raqami, tanlov nomi, aloqa ma'lumoti. +0, xat ixtiyoriy.",
+    "UMUMIY HISOB: hozir 68 (1-urinishda 61) → faqat matn tuzatilsa 73 → faqat egasi ma'lumoti to'ldirilsa 82 → ikkalasi 87. Bu — ma'lumot yaxshi chiqqandagi yuqori chegara. Matn: moslik +1, muammo +1, yondashuv +1, monitoring +1, shakl +1. Egasi: salohiyat +7, yondashuv +2, byudjet +2, moslik +1, muammo +1, ta'sir +1. Fondning besh guruhi bo'yicha hozir (5 ballik): tashkilot 2, natija 4, sheriklik 2, byudjet 3, ahamiyat 4."
   ],
   "tekshirilgan": "2026-12-22",
-  "urinish": 1
+  "urinish": 2
 }

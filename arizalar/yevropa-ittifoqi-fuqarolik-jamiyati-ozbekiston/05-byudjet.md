@@ -106,7 +106,7 @@ Fees would cover about 35% of the cost. The gap of about €825 a month has no c
 
 ## Not included
 
-- Rent. We assume the Nurafshon centre stays free of charge. If not, a 20-seat room costs about €497 a month (N10, administration included). District rooms are also assumed to be free.
+- Rent. We assume the Nurafshon centre stays free of charge. If not, a 20-seat room costs about €497 a month (N10, administration included), or about €10,900 for 22 months. District rooms are also assumed to be free.
 - Furniture and computers for the Nurafshon centre: the state social order requires equipped workplaces there.
 - Grants to third parties, evaluation of the whole action, visibility materials and the lead's visits. We expect these in the lead's budget.
 - A reserve for inflation or exchange-rate losses.
@@ -117,6 +117,6 @@ Fees would cover about 35% of the cost. The gap of about €825 a month has no c
 - **Own contribution.** UZTIRA pledges no cash: [EGASI TO'LDIRADI: confirm "none", or give the amount and its source]. EU grants typically cover only part of the costs, and contributions in kind often do not count (typical EU practice, to be verified). Free use of the venue is therefore an assumption, not a contribution.
 - **No double funding.** Nothing paid for by the state social order is charged here. Spending starts only after that order has closed: [EGASI TO'LDIRADI: contract end date and list of equipment bought under the order].
 - **Running costs (B6)** are those of the whole centre. If the centre also serves other activities, or another funder pays part of the bills, only this component's share is charged, based on opening days: at 50% our share falls by €2,732, administration included.
-- **Coordinator's rate (A1).** UZS 7.0 million a month is the full cost with taxes, so the pay itself is below the average monthly wage of UZS 7.1 million (January–June 2026, [Central Bank of Uzbekistan](https://cbu.uz/upload/iblock/eea/byt31227jtfblyu22kxqeqj4ogmzvy15/Mehnat-bozori-2026_2-_-lotin-_2_.pdf)). The post needs English and reporting skills. The rate will be checked against current vacancies before the figures go into the lead's budget form.
+- **Coordinator's rate (A1).** UZS 7.0 million a month is the full cost with taxes, so the pay itself is below the average monthly wage of UZS 7.1 million (January–June 2026, [Central Bank of Uzbekistan](https://cbu.uz/upload/iblock/eea/byt31227jtfblyu22kxqeqj4ogmzvy15/Mehnat-bozori-2026_2-_-lotin-_2_.pdf)). The post needs English and reporting skills. The rate will be checked against current vacancies before the figures go into the lead's budget form. At UZS 9.0 million a month the core package would cost €38,281.
 - **Related parties.** No line goes to an organisation linked to the chair. If such a purchase were ever needed, it would be marked "related party", compared with at least two independent quotes, decided without the chair and reported to the lead before anything is signed.
 - **Place in an EU budget form** (typical headings, to be verified): A — human resources; B4 and B10 — travel; C — equipment and supplies; B6 — local office; other B and D lines — other costs and services; E — indirect costs.

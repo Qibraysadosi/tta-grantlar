@@ -10,7 +10,7 @@
 | 4 | Our reports fall short of EU requirements; EU grant experience cannot be documented | medium | high | first quarterly report is late or sent back | half-time accountant from month 3; one-day introduction and templates from the lead; next advance only after the previous report is accepted; audits in the full package | accountant, lead |
 | 5 | The state social order and this component overlap (double funding) | medium | high | the same cost appears in two ledgers | separate project code; spending starts only after the order has closed; equipment list compared line by line; earlier users not counted as results | accountant |
 | 6 | The branch is a separate legal entity, or the state order is still open | medium | medium | no documents by 20 January 2027 | position clarified before submission; the branch is named in the role that the call allows | UZTIRA's management |
-| 7 | The venue is lost or no longer free | medium | high | no written confirmation before the grant contract, or the agreement is not extended | written confirmation before the grant contract, a 24-month agreement in months 1–2; fallback: online advice, rooms of local NGOs or a rented room at about €497 a month, administration included | UZTIRA's management |
+| 7 | The venue is lost or no longer free | medium | high | no written confirmation before the grant contract, or the agreement is not extended | written confirmation before the grant contract, a 24-month agreement in months 1–2; fallback: online advice, rooms of local NGOs or a rented room at about €497 a month (about €10,900 for 22 months), administration included | UZTIRA's management |
 | 8 | Related-party perception: people think the project benefits centres linked to the chair | medium | high | questions from NGOs or the lead | link disclosed; no role or budget share for the centres; any purchase needs two independent quotes and a decision without the chair | governing body |
 | 9 | NGOs doubt the confidentiality or independence of the service | medium | medium | clients book but do not share documents | consultation records closed to public bodies; every consultation possible online or by phone; trainer kept off UZTIRA's applications; published criteria; complaints go to a contact other than the chair | coordinator |
 | 10 | Public bodies answer late or send no one | medium | medium | fewer than 40% of questions answered within 30 days | questions sent two weeks ahead, and in writing to an office that sends no one; a named contact in each office; practical topics within the office's powers | coordinator |
@@ -19,8 +19,9 @@
 | 13 | A safeguarding or data incident | low | high | complaint, missing file, unsupervised child | signed code of conduct; report within 24 hours to a contact other than the chair; two adults in the children's corner; minimum data, stored apart from disability answers | safeguarding contact |
 | 14 | Nobody pays for the service after month 24 | high | medium | no written answer by month 18 | written question to the regional administration before the grant contract; figures from the month 12 review; if there is no funding, an orderly closure with three months' notice to clients | UZTIRA's management, lead |
 
-## The three that need a decision before submission
+## The four that need a decision before submission
 
 1. **Conditions of the call (3).** Read the guidelines and correct the budget and duration.
 2. **Status of the branch and the state order (5, 6).** The lead must know who held the order, when it closed and who signs as co-applicant: [EGASI TO'LDIRADI: answers with document dates].
 3. **Venue (7).** Without written confirmation for the whole period the advice point has no secure base.
+4. **Coordinator's rate (12).** Keep UZS 7 million a month or raise it. At UZS 9 million the core package would cost €38,281 (ESTIMATE, TAXMINIY). Decision: [EGASI TO'LDIRADI: keep, or the new rate].
