@@ -1,108 +1,79 @@
 {
-  "ball": 58,
+  "ball": 65,
   "hukm": "otmadi",
-  "mezonlar": {"moslik": 14, "muammo": 6, "yondashuv": 12, "salohiyat": 4, "tasir": 8, "byudjet": 7, "monitoring": 4, "shakl": 3},
+  "mezonlar": {"moslik": 15, "muammo": 6, "yondashuv": 14, "salohiyat": 4, "tasir": 10, "byudjet": 8, "monitoring": 5, "shakl": 3},
   "majburiy": {"faktlar": true, "statistika": true, "byudjet_belgisi": true, "shakl": true},
   "kuchli_tomonlar": [
-    "Eng zaif joylar yashirilmagan: ekologik tajriba, bino egasining roziligi, texnik hamkor va jamoa yig'ilishi yo'qligi 1-, 3- va 4-bo'limlarda ochiq aytilgan. Ular bo'lmasa, ariza topshirilmasligi shart qilib qo'yilgan (6.3-band).",
-    "To'qilgan son yo'q: kVt·soat va CO2 o'rnida formula va [TEKSHIRILSIN] turibdi, nega son yo'qligi tushuntirilgan.",
-    "O'lchash usuli to'g'ri: alohida ishlab chiqarish hisoblagichi, 24 oylik hisob, ob-havo va ish kunlari tuzatmasi, mustaqil tekshiruvchi. N = S + E formulasi quyosh energiyasini ikki marta sanamaydi (hisoblab tekshirildi).",
-    "Jamoa faqat qatnashmaydi, qaror ham qiladi: 9 kishilik qo'mita, to'rtta ochiq yig'ilish, maqsad varag'iga imzo. Natija yomon bo'lsa ham har oy e'lon qilinadi.",
-    "Ayollar va yoshlarga joy aniq son bilan ajratilgan (24 dan kamida 12 va 12), nogironligi borlarga 4 joy; tarjimon va yo'lkira byudjetda bor.",
-    "Loyiha oddiy qurilishga aylanmagan: kVt·soat tejamaydigan ish to'lanmaydi (xavfsizlik uchun zarur sim ta'miridan tashqari), konstruksiya ta'miri chiqarilgan, natija hisoblagichdan olinadi.",
-    "Byudjet toza: 24 satr, md va CSV bir xil, arifmetika va matndagi summalar mos, TAXMINIY belgisi bor. Narx oshsa nima bo'lishi va nimalar kirmagani yozilgan. Jami qiymat 422,2 mln so'm: 440 mln chegarasidan past.",
-    "Rais bilan bog'liq markazlar ochiq aytilgan: ularga pul yo'q, bitiruvchilariga ustunlik yo'q, raisga haq yo'q, tanlov hay'ati raissiz tayinlanadi.",
-    "Tom va elektr bo'yicha asosiy taqiqlar to'g'ri: tomga o'rnatish va tarmoqqa ulash faqat litsenziyali kompaniyada, ruxsat qoidasi aniqlanmaguncha o'quvchilar yerda qoladi, balandlik nazoratchisiga boshqa vazifa berilmaydi."
+    "Eng zaif joylar yashirilmagan: ekologik tajriba, bino egasining roziligi, texnik hamkor va jamoa yig'ilishi yo'qligi 1-, 3- va 4-bo'limlarda ochiq aytilgan. Ular bo'lmasa, ariza topshirilmaydi (6.3-band).",
+    "To'qilgan son yo'q: kVt·soat va CO2 o'rnida formula va [TEKSHIRILSIN] turibdi. 10 foizlik tejash chegarasi o'z taklifi ekani va texnik hamkor tasdiqlashi kerakligi hamma joyda aytilgan.",
+    "Eng kam natija belgilangan: audit ro'yxati binoning yillik sarfidan kamida 10 foiz tejashi kerak, bo'lmasa xarid qilinmaydi. Audit bahosini mustaqil tekshiruvchi ko'radi, past baho bilan maqsadni osonlashtirib bo'lmaydi.",
+    "O'lchash usuli kichik grant uchun kuchli: alohida hisoblagich, ikki kanalli qayd qilgich, ob-havo va ish kunlari tuzatmasi, oshxona gazini ajratish, elektr uzilishlari jurnali. Isitish natijasi ulgurmasa, «hali o'lchanmagan» deb yoziladi.",
+    "Xavfsizlik tartibi 02, 03, 05, 06 va 08 da bir xil: avval 16 soatlik modul va xatosiz sinov, keyin asbob; panel bittadan ochiladi, faqat trener ulaydi; 36 uyning hammasida mutaxassis bor; gaz yoki ko'mir isitgichli xonaga lenta berilmaydi.",
+    "Quyosh tizimi ulanmasa, zaxira reja 5-oydayoq ishga tushadi: ro'yxat auditda narxlanadi, ish 7-oy oxirigacha tugaydi, besh oy o'lchov qoladi.",
+    "Jamoa qaror qiladi: 9 kishilik qo'mita, to'rtta ochiq yig'ilish, maqsad varag'iga imzo, natija yomon bo'lsa ham har oy e'lon qilinadi. Ayollar va yoshlarga joy aniq son bilan ajratilgan.",
+    "Byudjet toza: 24 satr, md va CSV bir xil, arifmetika va hamma fayldagi summalar mos, TAXMINIY belgisi bor. Jami qiymat 423,5 mln so'm: 440 mln dan past, 16,5 mln so'mlik kichik zaxira ochiq aytilgan.",
+    "Rais bilan bog'liq markazlar ochiq aytilgan: ularga pul yo'q, bitiruvchilariga ustunlik yo'q, raisga haq yo'q; 24 kishidan nechtasi shu markazlarda o'qigani e'lon qilinadi.",
+    "Loyiha oddiy qurilishga aylanmagan: kVt·soat tejamaydigan ish to'lanmaydi (xavfsizlik uchun zarur sim ta'miridan tashqari), konstruksiya ta'miri chiqarilgan."
   ],
   "zaif_tomonlar": [
     {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "5-bo'lim, «Target sheet» xatboshisidan keyin (qisqasi 02 ning 4-bo'limiga va 04 ga ham)",
-      "muammo": "Ekologik foydaning usuli bor, ko'lami yo'q. Maqsad — loyihaning o'zi chiqaradigan bahoning 80 va 90 foizi: audit bahosi past qo'yilsa, maqsad oson bajariladi. Eng kam chegara yo'q. Foydani beradigan ikki satr (C1 va C2) — 8 284 dollar, grantning 28 foizi, xodimlar haqidan (8 533) ham kam; bu tushuntirilmagan.",
-      "tavsiya": "Qo'shing: «**Smallest result we will accept.** The measures on the audit list must together save at least 10% of the energy, in kWh, that the building used in a year before the work. Solar output is not counted in this 10%. The threshold is our own proposal; the technical partner will confirm it before we apply. If the list falls short, nothing will be bought until the committee has widened it. The verifier will check the audit estimate before the sheet is signed, so a low estimate cannot make the target easy.\n\n**Where the money goes.** The solar system and the energy-saving materials take 28% of the grant (USD 8,284). The rest pays for the audit, training, supervision and measurement, without which the saving would be neither safe nor proven. If SGP wants a larger share for equipment, refreshments, printing and part of the manager's time will be cut first, and the money will move to line C2.»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "6.1-band, Activity 2 (06 da 2.2-, 4.1- va 4.3-qatorlar)",
-      "muammo": "O'rnatish guruhining 24 soatlik quyosh moduli 3–4-oyda turibdi. Panellar esa faqat ulash sharti yozma kelgach, 5-oyga borib olinadi, alohida o'quv stendi yo'q: darsda ishlatadigan narsa bo'lmaydi. Shart kelmasa (08 da ehtimoli «high»), 80 soatdan 24 tasi va 10 kunlik amaliyotning 6 kuni nima bilan o'tishi aytilmagan.",
-      "tavsiya": "Qo'shing: «The audit group will have its 80 academic hours in months 3–4. The installation group will have 56 hours in the same months and its 24-hour solar module in months 5–6, after the panels arrive and before they go on the roof. If the system is not bought, the module will be held on two demonstration panels and an inverter lent by the technical partner, and the three days beside the installer will become energy-saving work in the building. The partner's letter must confirm this loan before we apply.» 06 da 2.2-qatorni ikkiga bo'ling: «Classes: audit group 80 hours, installation group 56 hours» (M3, M4) va «Solar module, 24 hours, installation group» (M5, M6)."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "6.1-band, Activity 2 ning birinchi gapi; 6.2-band; 7-bo'lim, «What will stay» (08 da 1- va 4-qoidalar, 05 da B5)",
-      "muammo": "Xavfsizlik sinovi hamma darsdan keyin turibdi, lekin darslarning o'zida 48 soat qo'l ishi bor (05, B2: «practical classes»). Bu loyihaning «avval sinov» qoidasiga zid. «Measuring, finding faults» yopiq panelda bajarilmaydi, ochiq panelda esa kuchlanish bor: buning qoidasi yo'q. Sug'urta faqat amaliyotdan boshlanadi. Loyihadan keyin yiqilishdan himoya to'plamlari tayyorgarligi yo'q tashkilotlarga ham berilmoqchi.",
-      "tavsiya": "6.1 dagi «After the open call each group will have 80 academic hours…» gapi o'rniga: «Classes will take 20 days, four hours a day. Each group will begin with the 16-hour safety module and take the safety test straight after it. Nobody will handle tools, the frame or the panels before passing without a mistake; a person who fails may repeat the module once. The other 64 academic hours and ten days of practice will follow.» 6.2 ga: «For measuring and fault-finding the trainer will uncover one panel at a time. Panels will not be joined in a string, and only the trainer will connect and disconnect them. Voltage limit for training: [TEKSHIRILSIN: national electrical safety rules]. Accident insurance will start before the first practical class.» 7-bo'limga: «The fall-protection sets will not be lent. They will be used only under a trained height-safety supervisor, who will check their condition and expiry date each time.»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "6.1-band, Activity 5 (08 da 3-xavf va 7-qoida, 07 da 3a)",
-      "muammo": "36 uyga tirqish yopadigan lenta beriladi. Gaz yoki ko'mir isitgichi bor xonada bu is gazi xavfini oshiradi. Qoida ventilyatsiya tekshiruvini talab qiladi, uylar uchun u rejada ham, byudjetda ham yo'q, ehtimoli esa «low» deb baholangan. 36 tashrifdan 24 tasida mutaxassis bo'lmaydi. Lampani elektr bilimi shart bo'lmagan audit guruhi almashtiradi, 6.2 da esa hamma elektr ishi elektrik nazoratida deyilgan.",
-      "tavsiya": "Qo'shing: «The kit will depend on the home. Draught strip will be given only for rooms with no gas or solid-fuel heater, boiler or stove. Other families will receive lamps only and a one-page warning about carbon monoxide, which the pair will read out. The pair may change a lamp only in an existing holder, with the switch off, and will not open fittings, sockets or boards. Sealing a room with a heater will not count as a measure.» 08, 3-xavf: ehtimolni «medium» qiling va choraga qo'shing: «in homes, no draught strip for rooms with a gas or solid-fuel heater, boiler or stove»."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "6.3-band, «Month 5» qatori (06 da 5- va 8-oy qatorlari, 08 da 6-xavf)",
-      "muammo": "Ulash sharti kechikishi yoki rad etilishi ehtimoli o'z xavflar jadvalida «high», zaxira reja esa faqat 8-oyda boshlanadi. 4 142 dollar uch oy turib qoladi, uning o'rniga qilingan ishni o'lchashga deyarli vaqt qolmaydi.",
-      "tavsiya": "Uchinchi ustunga: «the solar system will not be bought. In the same month we will ask SGP to approve a reserve list: energy-saving measures worth the same USD 4,142, priced and ranked during the audit. They will be finished by the end of month 7, which leaves five months of readings. We will wait only if the grid company confirms in writing a connection date no later than the end of month 9.» 06 dagi 8-oy qatorini olib tashlang; 08, 6-xavfda «in month 8» o'rniga «in month 5» yozing."
-    },
-    {
       "fayl": "06-ish-rejasi.md",
-      "joy": "«The season matters» jadvalidan keyin (03 da 5-bo'lim, H qatori)",
-      "muammo": "Tanlov yana may–iyunda bo'lsa, 1-oy sentabrga, 7–12-oylar mart–avgustga to'g'ri kelishi mumkin. «5-oy boshida ishlash» yo'li ham real emas: ishlarni tanlaydigan yig'ilish, maqsad varag'i va xarid ham shu oyda. Natijada isitishga oid 2 320 dollarlik ish (C2 ning 56 foizi) natijasi loyiha ichida o'lchanmay qoladi.",
-      "tavsiya": "Qo'shing: «If month 1 is September, most of the heating result will fall after the project. The owner and the two meter readers will therefore go on reading the heating meter through the next heating season, and UZTIRA will send SGP a one-page supplement, calculated by the same formula, within a month of its end. Until then the heating saving will be reported as 'not yet measured', not as zero and not as achieved.»"
+      "joy": "«□ = only if needed» xatboshisidan keyin; 03 da 6.1-band, Activity 2 («If the system is not bought…» gapi)",
+      "muammo": "Quyosh moduli ko'chirilgach, 5–6-oy juda zichlashdi: yig'ilish, maqsad varag'i, xarid, panel yetkazish, 6 kunlik modul, o'rnatish guruhining hamma 10 kunlik amaliyoti, tomga o'rnatish, ulash, 36 uy va yakuniy sinov. Zaxira vaqt yo'q. Namoyish panellari faqat tizim olinmasa ishlatiladi. Ulash 9-oygacha kutilsa, 5–6-oydagi modul va 6-oydagi sinov qanday o'tishi yozilmagan.",
+      "tavsiya": "06 ga qo'shing: «**Months 5 and 6, week by week.** Week 1: community meeting, target sheet signed, orders placed on the quotes collected in month 4. Weeks 2–3: four days of energy-saving work. Weeks 2–6: 36 home visits, nine days for the energy specialist. Weeks 4–5: panels arrive; solar module, six days of four hours. Week 6: three days on the ground frame. Week 7: three days of roof installation. Week 8: connection and the practical test.» 03 dagi gap va undan keyingi gap o'rniga: «If the system is not bought, or the panels have not arrived by the start of month 6, the module and the practice days on the ground frame will use two demonstration panels and an inverter lent by the technical partner, and the practical test will stay in month 6. If the panels are only late, the roof work, the three days beside the installer and the connection will move, to month 9 at the latest. If the system is not bought, the three days beside the installer will become energy-saving work in the building. The partner's letter must confirm this loan before we apply.»"
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "Sarlavha (02, 04–08 va 10 da ham); 5-bo'lim, «What we will not claim»",
-      "muammo": "Sarlavha 36 uyda ham o'lchangan tejashni va'da qiladi, 5-bo'lim esa uylar natijasi umumiy hisobga qo'shilmasligini va maqsad yo'qligini aytadi. Baholovchi buni darrov ko'radi. Uylarning ekologik foydasi umuman ko'rinmaydi, holbuki almashtirilgan lampalar bo'yicha hisob qo'shimcha pul talab qilmaydi.",
-      "tavsiya": "Sarlavha: «Community Energy Team: Measured Energy Savings in a Community Building and Energy Checks in 36 Homes». 5-bo'limga qo'shing: «For each lamp replaced at home the pair will write down the old and the new wattage and the usual hours of use. The saving in kWh, (old W − new W) × hours ÷ 1,000, will be shown on a separate line as 'calculated, not metered'.»"
+      "joy": "6.3-band, «Month 3» qatori; 10-bo'lim, «Reporting»dan keyin (08 da «Decisions needed before we apply», 1-qaror)",
+      "muammo": "Tom yoki sim 3-oyda yaroqsiz chiqsa, loyiha zaxira binoga o'tadi. Bu paytda qo'mita, qatnashchilar va uylar birinchi binoning mahallasiga bog'langan. Zaxira bino shu mahalladami, uning 24 oylik hisobi oldindan yig'iladimi — yozilmagan. Reja o'zgarsa, adliya organiga 2 ish kunida xabar berilishi ham aytilmagan (527-son qaror, 29-band).",
+      "tavsiya": "6.3, uchinchi ustun: «reserve building in the same mahalla ([EGASI TO'LDIRADI: name of a second building]), so that the committee, the trainees and the homes stay the same; or energy saving only». 08, 1-qaror: «One building and one reserve in the same mahalla, each with a consent letter, 24 months of bills and a first look at the roof: [EGASI TO'LDIRADI: names of both].» 10-bo'limga: «- **Changes of plan.** If the project moves to the reserve building or to the reserve list, the justice authority will be told within two working days [11].»"
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "4-bo'lim, «Who will do the work» jadvalidan keyin (08 da 11-xavf)",
-      "muammo": "O'rnatish guruhiga bitta bino atrofidan elektr kursini bitirgan yoki ikki yil ishlagan 12 kishi, shundan 4 ayol kerak. Bunday odamlar borligiga dalil yo'q; arizaning o'zi elektr kasblarida ayollar ulushi topilmaganini aytadi. Asosiy chora — qabulni uzaytirish, u 3-oydagi darsni kechiktiradi. Bu shart amalda rais bilan bog'liq markazlar bitiruvchilariga qulay, ularning soni esa e'lon qilinmaydi.",
-      "tavsiya": "Qo'shing: «At the community meeting before we apply we will count how many people with an electrical background, men and women, want to join: [EGASI TO'LDIRADI: numbers]. If two weeks of the call do not bring 12 such people, four of them women, it will be opened to the whole district. If women with this background are still too few, up to four places will go to women without it. They will work on the frame, sealing and insulation, not on wiring, and their practical test will match that work. We will publish how many of the 24 trainees studied at the centres linked to our chair.»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "8-bo'lim, jadval ostiga (05 da K1 va K3)",
-      "muammo": "O'z hissa — fondning alohida talabi, bizda hammasi natura va tasdiqlanmagan. 58 foizi — o'quvchilarning o'z amaliyoti. U 24 kishi to'liq qatnashadi deb hisoblangan, reja esa 18 kishi sinovdan o'tadi deydi. Xona narxi (N10) kompyuter va internetli xonaniki, oddiy sinf uchun oshiq.",
-      "tavsiya": "Qo'shing: «Practice days are counted for all 24 trainees. If only 18 complete them, their value will be USD 2,407 and the total USD 4,756 (16% of the grant). If SGP does not accept practice days at all, USD 2,349 (8%) will remain. The classroom is valued at our list price for a room with computers; the owner's letter will set the value of a plain room, and the total will be corrected. To make our share firmer we will ask the owner to pay the connection fee and the safety repairs to the wiring (planned at USD 828) in cash: [EGASI TO'LDIRADI: owner's letter]. The USD 828 released would go to energy saving.»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "7-bo'lim, «Who will pay for maintenance» xatboshisi oxiriga",
-      "muammo": "Yillik xizmat 125–199 dollar turadi, egasi tejalgan pulning 20 foizini ajratadi. Bu yetishi uchun yillik tejash kamida 625–995 dollar bo'lishi kerak. Tarif noma'lum, bunday tekshiruv yozilmagan. Invertor kafolatdan keyin buzilsa, kim to'lashi ham aytilmagan.",
-      "tavsiya": "Qo'shing: «Twenty per cent covers this cost only if the yearly saving is worth at least USD 625–995 (USD 125–199 ÷ 0.20). The technical partner will check this against the official tariff before the agreement is signed. If the saving is worth less, the owner will pay the full cost from its yearly budget. The agreement will also say who pays for a new inverter once the warranty ends.»"
-    },
-    {
-      "fayl": "07-monitoring.md",
-      "joy": "«Rules that will keep the figures honest» ro'yxati (05 da C3)",
-      "muammo": "To'rt texnik bo'shliq bor. Asosiy liniyadagi bitta qayd qilgich yoritishni boshqa sarfdan ajrata olmaydi, 1b esa shuni va'da qiladi. Oshxona yoki issiq suvga ketgan gaz ham ob-havo koeffitsientiga ko'paytiriladi. Elektr uzilishlari hisobga olinmaydi. 1 kVt·soatning yillik narxi va'da qilingan (03, 6.5), lekin olti oylik o'lchovdan yillik son qanday chiqishi yozilmagan.",
-      "tavsiya": "Qo'shing: «- The logger will have two channels, the main line and the lighting circuit. If that is not possible, lighting will not be reported separately.\n- If the gas meter also serves a kitchen or hot water, the average summer use will be subtracted from F and A before the weather correction.\n- Power cuts will be logged by date and hours, because a system without a battery may stop when the grid is off. The verifier will correct Y and B for them.\n- A yearly solar figure will be given only as a calculation: S ÷ (5 kW × Y for the months measured) × (5 kW × Y for twelve months). It will be marked 'calculated'.»"
+      "joy": "4-bo'lim, «What will help people attend» (05 da B8, 08 da 1-qoida)",
+      "muammo": "Imo-ishora tarjimoni 72 soat: 12 soati yig'ilishlarga, 60 soati darslarga. O'n kunlik amaliyot, ya'ni elektr va tom yonidagi ish, tarjimonsiz qoladi. Eshitmaydigan qatnashchi «to'xta» degan buyruqni ham eshitmaydi.",
+      "tavsiya": "«A sign-language interpreter is budgeted for 72 hours» gapidan keyin: «These hours cover community meetings and classes. If a deaf trainee joins, the interpreter will also be present on the practice days, up to 60 hours more (USD 746). The money will come from refreshments (B7) and part of the manager's time, so the grant will not grow.» 08, 1-qoidaga: «A hand signal for 'stop' will be agreed with each group before practical work starts.»"
     },
     {
       "fayl": "05-byudjet.md",
-      "joy": "B1 izohi, D2, «State body threshold» (03 da 6.1-band Activity 1 va 10-bo'lim; 06 da 2.1- va 4.1-qatorlar)",
-      "muammo": "Reja va byudjet bir necha joyda bir-biriga mos emas. Texnik hamkor o'rnatuvchini nazorat qiladi, ishni qabul qiladi va quyosh hisobini chiqaradi, lekin 244 soat ichida bu vaqt yo'q. 03 da 1-faoliyat grantga tekin deyilgan, D2 esa egasi bilan kelishuv uchun yuristga to'laydi. Hisoblagich 3-oyda o'rnatiladi, xarid esa 4-oydan. 440 mln so'm chegarasigacha atigi 17,8 mln so'm qolgan; ulash to'lovi, ruxsat va tibbiy ko'rik hali byudjetda yo'q.",
-      "tavsiya": "B1 izohiga: «Supervising the installer, checking the design output and accepting the work will take the technical partner about 24 hours more. Its letter must give this time free of charge; otherwise USD 213 (24 × 8.28, plus 7%) will be added.» 03, Activity 1: «Apart from the lawyer's time (line D2, paid after the first transfer), this will cost the grant nothing.» 06, 4.1: «Quotes and purchase: meters and instruments in month 3, materials and the solar system in months 4–5»; 06, 2.1 mas'uli: «UZTIRA's management in month 2, coordinator from month 3, selection panel». «State body threshold» ga: «The margin is small: UZS 17.8 million, about USD 1,475. The connection fee, permits and medical checks are not in the budget yet, and a rate above UZS 12,580 per dollar would cross the threshold without any new cost. We will recalculate on the day we apply.»"
+      "joy": "«Notes», Procurement (03 da 3-bo'lim, jadval ostidagi xatboshi)",
+      "muammo": "Texnik hamkor B1 satridan haq oladi (286 soat, 2 368 dollar, taxminan 28,6 mln so'm), lekin u qanday tanlanishi yozilmagan. O'z xarid tartibi loyihasida 5–50 mln so'mlik xaridga uchta taklif kerak. Baholovchi «nega aynan shu tashkilot?» deb so'raydi.",
+      "tavsiya": "Qo'shing: «The technical partner will be chosen before we apply, because its letter is a condition. We will compare at least three organisations by completed energy audits and solar systems, named specialists and hourly price, and keep the comparison for SGP.»"
+    },
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "2-bo'lim, birinchi band; 3-bo'lim, 4-band (04 da 1b qatori)",
+      "muammo": "02 yangilangan 03 dan orqada qolgan. Unda hamma qatnashchi «live nearby» va o'rnatish guruhining hammasi elektr kursini bitirgan deyilgan, 03 da esa qabul tumanga ochilishi va to'rttagacha ayol bunday tajribasiz kirishi mumkin. 4-ish 02 da «months 4–6», 03 va 04 da 3–6-oy. 04 da 1b manbasi hali «logger on the main line», 05 va 07 da ikki kanalli.",
+      "tavsiya": "02, 2-bo'lim: «**24 trainees**, adults who live nearby or, if too few apply, in the same district: at least 12 women and at least 12 people aged 18–30. Four places will be held for people with disabilities. Twelve trainees will form the installation group. They need an electrical course or two years' experience; up to four places may go to women without it, for work that involves no wiring. Twelve will form the audit group and need no electrical background. An open call and an entry test will decide who joins.» 02, 3-bo'lim: «Buy and do the work (months 3–6).» 04, 1b: «bills, billing meter, two-channel logger»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "2-bo'lim, «What will be new» ro'yxatidan keyin",
+      "muammo": "Yangilik faqat oddiy ta'mirga nisbatan ko'rsatilgan. Dastur O'zbekistonda oldin qo'llagan energiya loyihalaridan farqi aytilmagan, fond yozuvida ham oldingi g'oliblar «Topilmadi». Milliy qo'mita a'zolari ularni biladi va shuni so'raydi.",
+      "tavsiya": "Qo'shing: «We have not found a public list of the energy projects that SGP has already supported in Uzbekistan. Before we apply we will ask the programme for one and say here what this project repeats and what it adds.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "6.4-band",
+      "muammo": "Matn 22 foiz uzaydi (5 371 so'zdan 6 542 so'zga), shakl chegarasi esa noma'lum. Zaxira reja shu faylning o'zida to'rt joyda aytiladi (Activity 2, Activity 3, 6.3, 6.4), 6.4 ning besh bandi 3-, 4-, 6.2-, 6.3-bo'limlar va 08 ni takrorlaydi.",
+      "tavsiya": "6.4 dagi besh band o'rniga: «The main risks are injury or carbon monoxide poisoning, late connection, too few women or drop-out, a result that cannot be proved, and our own lack of experience. The building must have its own meter and 24 months of bills. Sections 3, 4, 6.2 and 6.3 say what we will do about each risk; all 17 risks are in file 08.»"
     }
   ],
   "egasidan_kerak": [
     "Ustavdagi ekologiya, energiya yoki keng ta'lim bandi: aniq so'zi va raqami (02, 5-bo'lim; 03, 3-bo'lim). Bu — qatnashish sharti. Bo'lsa: moslik +3. Bo'lmasa, ariza birinchi tekshiruvda to'xtaydi: ekologik tashkilot yetakchi bo'lishi kerak (01 dagi 2-yo'l).",
-    "Texnik hamkor: nomi, energiya auditi va quyosh tizimi bo'yicha bajargan ishlari, trener va nazoratchi ko'rsatilgan imzolangan xat (02, 03, 10): salohiyat +4. Eng katta o'sish shu yerda.",
-    "Bino va zaxira bino: nomi, egasining yozma roziligi, zinasiz kirish va hojatxona, kamida 5 yillik xizmat kelishuvi (02, 03, 08, 10): yondashuv +1, tasir +1.",
+    "Texnik hamkorning imzolangan xati: bajargan audit va quyosh ishlari, trener va nazoratchi, ikkita namoyish paneli va invertorni vaqtincha berishi, 10 foizlik chegarani tasdiqlashi, grantdan oldingi ishini tekin qilishi (02, 03, 05, 08, 10): salohiyat +4. Eng katta o'sish shu yerda.",
+    "Shu mahalladagi asosiy va zaxira bino: nomi, egasining yozma roziligi, zinasiz kirish va hojatxona, kamida 5 yillik xizmat kelishuvi (02, 03, 08, 10): yondashuv +1, tasir +1.",
     "Binoning 24 oylik elektr va gaz hisobi (03, 2-bo'lim; 04, 1b va 1c): muammo +1.",
     "Quyosh unumi, emissiya koeffitsientlari va tarifning rasmiy manbasi, 5 kVt uchun hisoblangan kVt·soat (03, 5- va 7-bo'limlar; 04; 07): tasir +2. Buni texnik hamkor chiqarib beradi.",
-    "Mahalla yig'ilishi bayonnomasi: sana, qatnashchilar va ayollar soni, asosiy talab (02, 5-bo'lim; 03, 4-bo'lim): muammo +1, yondashuv +1.",
+    "Mahalla yig'ilishi bayonnomasi: sana, qatnashchilar va ayollar soni, asosiy talab, elektr bilimi bor va qatnashmoqchi bo'lgan erkak va ayollar soni (02, 5-bo'lim; 03, 4-bo'lim): muammo +1, yondashuv +1.",
     "«Hamkorlik maydoni»: shartnoma tugash sanasi, yakuniy hisobot qabul qilingani, foydalangan odam va tashkilotlar soni, bo'linma alohida yuridik shaxsmi (03, 3-bo'lim): salohiyat +1.",
     "Loyiha rahbari va koordinator (ismi, tajribasi), energetika yoki ekologiya mutaxassisi, xodimlar soni, uch yillik byudjet, oldingi grantlar (03, 3-bo'lim): salohiyat +1.",
     "Ichki siyosatlar tasdiqlanadigan sana; rais bilan bog'liq markazlar nomi va raisning lavozimi; boshqaruv organida ularga aloqasi yo'q a'zolar soni (03, 3-bo'lim): salohiyat +1. Aloqasi yo'q a'zo bo'lmasa, manfaatlar to'qnashuvidan himoya choralari ishlamaydi.",
-    "Uchta yozma narx taklifi, bepul xona haqidagi xat, rahbariyatning oyiga ikki bepul kuni, ulash to'lovi, ruxsat va tibbiy ko'rik narxi, oldindan to'lash imkoniyati (05): byudjet +1.",
+    "Uchta yozma narx taklifi; bino egasining bepul xona, ulash to'lovi va sim ta'miri (828 dollar) haqidagi xati; rahbariyatning oyiga ikki bepul kuni; ruxsat va tibbiy ko'rik narxi; oldindan to'lash imkoniyati (03, 8-bo'lim; 05): byudjet +1.",
     "Yangi tanlov: e'lon nomi va sanasi, shakli, tili, ish haqi va o'z hissa chegarasi (03 sarlavhasi; 10): shakl +1.",
     "Ballni o'zgartirmaydi, lekin topshirishdan oldin kerak: shikoyat uchun mas'ul odam, fayllar saqlanadigan joy, ro'yxatdan o'tkazgan adliya organi, natijani yana 12 oy e'lon qilish roziligi, xatdagi sana va aloqa ma'lumoti (03, 7-, 10- va 11-bo'limlar; 07; 10).",
-    "Umumiy hisob: hozir 58 → faqat matn tuzatilsa 66 (yondashuv +3, tasir +2, moslik +1, byudjet +1, monitoring +1) → faqat egasi ma'lumoti to'ldirilsa 77 → ikkalasi 85."
+    "Umumiy hisob: hozir 65 → faqat matn tuzatilsa 67 (yondashuv +1, shakl +1) → faqat egasi ma'lumoti to'ldirilsa 84 → ikkalasi 86. Matnda oshiradigan joy deyarli qolmadi: 75 dan o'tish faqat egasining hujjatlariga bog'liq."
   ],
   "tekshirilgan": "2026-12-22",
-  "urinish": 1
+  "urinish": 2
 }
