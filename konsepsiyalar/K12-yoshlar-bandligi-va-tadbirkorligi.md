@@ -12,8 +12,8 @@ Bepul kurs topiladi, lekin undan daromadgacha yo'l uch joyda uziladi (taxmin):
 
 Kichik do'kon va kafega esa video, sahifa, kirim-chiqim daftari kerak, xodimga puli yetmaydi (taxmin). Ikkalasi arizadan oldin 10 nafar yosh va 10 biznes egasidan so'raladi.
 
-- [STATISTIKA: 18–30 yoshli, o'qimayotgan va ishlamayotgan yoshlar ulushi, qizlar va yigitlar alohida — Jahon banki so'rovi]
-- [STATISTIKA: Toshkent viloyatidagi faol kichik korxona va yakka tartibdagi tadbirkorlar soni — statistika agentligi]
+- **Yoshlar.** 2024-yilda 15–24 yoshlilarning 15 foizi na o'qigan, na ishlagan (xalqaro bazalar asosidagi baho, [Jahon banki, 2025](https://thedocs.worldbank.org/en/doc/1fdac37811cb70ef6b825eca207e7e93-0140012025/original/Uzbekistan.pdf)); 18–30 yosh, qizlar va yigitlar bo'yicha bu ulush bizga hali ma'lum emas. Bandlikdagi farq katta: 25–34 yoshli erkaklarning 93 foizi, ayollarning 37 foizi ishlagan (2022-yil, [Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
+- **Buyurtmachilar.** Toshkent viloyatidagi faol kichik korxona va yakka tartibdagi tadbirkorlar soni ham hali ma'lum emas; ikkala raqam arizadan oldin Milliy statistika qo'mitasi ma'lumotidan olinadi.
 
 ## 2. Maqsadli guruh
 
@@ -51,7 +51,7 @@ K01 odamni ish beruvchiga tayyorlaydi, bu loyiha — mijozga. Ish topish ikkinch
 
 **Ish yurmasa.** Ikki oy ketma-ket tushum xarajatni qoplamasa, mentor bilan tanlanadi: boshqa xizmat, boshqa jamoa yoki ish izlash. Maslahatchi bajarilgan buyurtmalardan rezyume tuzadi, vakansiyalar portali va tuman bandlik bo'limidan o'rin qidiradi. Kredit taklif qilinmaydi: ishi to'xtagan yosh qarzdor bo'lib qolmaydi.
 
-**Dalil.** [STATISTIKA: kasb, mentor va boshlang'ich yordam birga berilgan yoshlar dasturlarida o'z ishini bir yil davom ettirganlar ulushi — Xalqaro mehnat tashkiloti yoki Jahon banki baholash hisoboti]. O'z natijamiz yo'q: kichikdan boshlanadi.
+**Dalil** aralash. J-PAL (kambag'allikka qarshi dasturlarni sinaydigan xalqaro tadqiqot markazi) ko'rib chiqqan 28 ta tadqiqotda ko'p kasb kurslari bandlik va daromadni oz bo'lsa ham oshirgan, ba'zilarining ta'siri vaqt o'tib yo'qolgan. Rejamizga zid misol ham bor: Ruandada kursga naqd pul qo'shish qo'shimcha foyda bermagan ([J-PAL, 2023](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes)); bizda pul emas, asbob beriladi, lekin uning foydasi ham taxmin. Kasb, mentor va asbob birga berilganda o'z ishini bir yil davom ettirganlar ulushi bizga hali ma'lum emas. O'z natijamiz yo'q: kichikdan boshlanadi.
 
 ## 4. Faoliyatlar
 
@@ -175,3 +175,4 @@ Pul berishi tasdiqlangan, hozir ochiq mos manba bazada yo'q. Kichik variantni (4
 ## Manbalar
 
 - [faktlar.yaml](../tashkilot/faktlar.yaml), [narxlar.md](../shablonlar/narxlar.md), bazadagi fond yozuvlari: 2026-12-22.
+- Statistika va tadqiqot, 2026-12-22 da ochilgan ([raqamlar banki](dalillar/statistika.md), [konsepsiya raqamlari](dalillar/konsepsiya-raqamlari.md) orqali): Jahon banki, [«Human Capital Complementary Indicators»](https://thedocs.worldbank.org/en/doc/1fdac37811cb70ef6b825eca207e7e93-0140012025/original/Uzbekistan.pdf), 2025; Jahon banki, [«Uzbekistan Country Gender Assessment 2024»](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf), 2024; J-PAL, [«Vocational and skills training programs…»](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes), 2023.

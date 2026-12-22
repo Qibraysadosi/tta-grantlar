@@ -8,14 +8,14 @@
 
 **Majburiyat bor, mutaxassis bo'lmasligi mumkin.** NNT har yili 1-fevralgacha adliya organiga hisobot beradi ([57-son qaror][vm57]). Bitta xorijiy manbadan yiliga 44 mln so'mdan ko'p olsa, oldindan kelishadi, sarfini har chorakda e'lon qiladi ([527-son nizom][n527]). Nechtasida buxgalter va yurist yo'qligini birinchi oydagi so'rov ko'rsatadi.
 
-**Ariza ko'p, yutgani kam.** Oliy Majlis huzuridagi Jamoat fondining 2026-yil 3-tanlovida (respublika qismi) 360 arizadan 32 tasi yutgan ([natijalar][t144]). Viloyatda: [STATISTIKA: 2026-yilgi davlat granti tanlovlarida Toshkent viloyatidan tushgan arizalar va g'oliblar soni — Jamoat fondi, ngo.gov.uz].
+**Ariza ko'p, yutgani kam.** Oliy Majlis huzuridagi Jamoat fondining 2026-yil 3-tanlovida (respublika qismi) 360 arizadan 32 tasi yutgan ([natijalar][t144]). Viloyat bo'yicha son arizadan oldin [tanlovlar ro'yxatidan][grantlar] olinadi.
 
 **Yoshlar guruhi davlat granti so'ray olmaydi:** ro'yxatdan o'tgan tashkilot bo'lishi kerak ([nizom][nizom]).
 
 ## 2. Maqsadli guruh
 
 - **Kim:** Toshkent viloyatida ro'yxatdan o'tgan NNTlar; 18–30 yoshli (taklif) tashabbus guruhlari.
-- **Qancha (TAXMINIY):** variantga qarab 40, 80 yoki 160 NNT. Reyestr bilan solishtiriladi: [STATISTIKA: Toshkent viloyatida ro'yxatdan o'tgan NNTlar soni, shundan Nurafshonda — Adliya vazirligi].
+- **Qancha (TAXMINIY):** variantga qarab 40, 80 yoki 160 NNT. Bu sonlar hali reyestr bilan solishtirilmagan: viloyatda va Nurafshonda nechta NNT borligi arizadan oldin Adliya vazirligi ma'lumotidan olinadi.
 - **Tanlash:** joy va maslahat navbat bilan, mezon e'londa yoziladi; klinika o'rinlarining kamida yarmi — ayollarga (taklif). Rais bilan bog'liq tashkilot joy so'rasa, boshqaruv organi Raissiz qaror qiladi.
 - **Kim chetda qolishi mumkin:** uzoq tumandagilar — ularga onlayn qabul; nogironligi bor odamlar — imo-ishora tarjimoni, [EGASI TO'LDIRADI: binoga aravachada kirish mumkinmi].
 

@@ -4,12 +4,12 @@
 
 ## 1. Muammo
 
-- **Yo'l.** Kurs boshqa shaharda bo'lsa, har kungi qatnovga vaqt ham, pul ham yetmaydi [STATISTIKA: kasbga o'qitish markazi yo'q tumanlar soni — Bandlik vazirligi].
-- **Ish.** Chekka tumanda doimiy ish topish qiyinroq [STATISTIKA: ishsizlik darajasi, shahar va qishloq, ayollar va erkaklar — Milliy statistika qo'mitasi].
-- **Internet.** Aholining 90 foizi internetdan foydalanadi ([Jahon banki][wb], 2024), lekin uyda kompyuter va tez aloqa borligi bundan bilinmaydi [STATISTIKA: kompyuteri va interneti bor xonadonlar ulushi, shahar va qishloq — Milliy statistika qo'mitasi].
-- **Video yetmaydi.** Ochiq onlayn kursni boshlaganlarning ko'pi tugatmaydi [STATISTIKA: ochiq onlayn kurslarni tugatganlar ulushi — YUNESKO]: savol beradigan odam, mashq joyi va aniq muddat yo'q.
+- **Yo'l.** Kurs boshqa shaharda bo'lsa, har kungi qatnovga vaqt ham, pul ham yetmaydi. Mamlakatda mehnatga layoqatli, lekin ishlamayotgan ayollarning taxminan 75 foizi ishlamasligining sababi uy ishi va parvarish ekanini aytgan (2022-yilgi so'rov, [Jahon banki, 2024][gender]).
+- **Ish.** Chekka tumanda doimiy ish topish qiyinroq. Mamlakat bo'yicha ishsizlik 2025-yilda 4,6 foiz ([Jahon banki, 2026][wb]), ayollar orasida 6,6 foiz bo'lgan ([Yevropa ta'lim jamg'armasi, 2026][etf]); ikkalasi ham Xalqaro mehnat tashkiloti modeli bo'yicha.
+- **Internet.** Aholining 90 foizi internetdan foydalanadi (2024, [Jahon banki, 2026][wb]), lekin uyda kompyuter va tez aloqa borligi bundan bilinmaydi.
+- **Video yetmaydi.** Ochiq onlayn kursni boshlaganlarning ko'pi tugatmaydi (taxmin, raqami hali topilmadi): savol beradigan odam, mashq joyi va aniq muddat yo'q.
 
-Bu — ish taxmini, 1-oyda tumanlarda 30 kishidan so'raladi. Tayyor o'zbekcha ochiq darslar ham sanab chiqiladi: yaxshisi bor mavzu suratga olinmaydi.
+Bu — ish taxmini, 1-oyda tumanlarda 30 kishidan so'raladi. Tayyor o'zbekcha ochiq darslar ham sanab chiqiladi: yaxshisi bor mavzu suratga olinmaydi. Kasbga o'qitish markazi yo'q tumanlar soni, qishloqdagi ishsizlik, kompyuteri va interneti bor xonadonlar ulushi bizga hali ma'lum emas; arizadan oldin Kambag'allikni qisqartirish va bandlik vazirligi hamda Milliy statistika qo'mitasi ma'lumotidan olinadi.
 
 ## 2. Maqsadli guruh
 
@@ -45,7 +45,7 @@ Kurs 10 hafta, 50 akademik soat: 20 soat onlayn, 30 soat uchrashuv.
 
 **Kurslar.** Kichik: kompyuter savodxonligi, mobilografiya. O'rta: yana buxgalteriya, marketing, elektron jadval. Katta: yana beshtasi, so'rovga qarab (masalan, ish uchun ingliz tili, onlayn savdo).
 
-**Nega shu yo'l.** Uchrashuv aniq muddat qo'yadi, mentor to'xtab qolganni tez topadi. Dalil: [STATISTIKA: uchrashuv va mentor qo'shilgan onlayn kurslarni tugatganlar ulushi — Jahon banki yoki Xalqaro mehnat tashkiloti baholash hisoboti]. O'z dalilimiz yo'q, shuning uchun kichik variantdan boshlanadi.
+**Nega shu yo'l.** Uchrashuv aniq muddat qo'yadi, mentor to'xtab qolganni tez topadi. Dalil bilvosita. J-PAL (kambag'allikka qarshi dasturlarni sinaydigan xalqaro tadqiqot markazi) ko'rib chiqqan 28 ta tadqiqotda kasb kurslari natijasi aralash: ko'p kurslar bandlik va daromadni oz bo'lsa ham oshirgan, ba'zilarining ta'siri vaqt o'tib yo'qolgan ([J-PAL, 2023][jpal]; sharhda O'zbekiston misoli ko'rinmadi). Uchrashuv va mentor qo'shilgan onlayn kurslar bo'yicha dalil hali topilmadi. O'z dalilimiz yo'q, shuning uchun kichik variantdan boshlanadi.
 
 ## 4. Faoliyatlar
 
@@ -179,7 +179,9 @@ Loyihani boshlashga pul beradigan aniq mos fond bazada hali yo'q.
 ## Manbalar
 
 - Tashkilot: [faktlar.yaml](../tashkilot/faktlar.yaml). Narx va kurs (1 dollar = 12 071 so'm, Markaziy bank): [narxlar.md](../shablonlar/narxlar.md), 2026-12-22.
-- [Jahon banki][wb], World Development Indicators, 2026; 2026-12-22 da ochilgan ([raqamlar banki](dalillar/statistika.md) orqali).
-- Qolgan statistika hali topilmagan: besh joy belgilangan.
+- Statistika va tadqiqot, 2026-12-22 da ochilgan ([raqamlar banki](dalillar/statistika.md), [konsepsiya raqamlari](dalillar/konsepsiya-raqamlari.md) orqali): [Jahon banki, World Development Indicators][wb], 2026; [Jahon banki, «Uzbekistan Country Gender Assessment 2024»][gender], 2024; [Yevropa ta'lim jamg'armasi, «Active Labour Market Measures for Youth»][etf], 2026; [J-PAL, «Vocational and skills training programs…»][jpal], 2023.
 
 [wb]: https://data.worldbank.org/country/uzbekistan
+[gender]: https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf
+[etf]: https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf
+[jpal]: https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes

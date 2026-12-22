@@ -8,10 +8,12 @@ Natija va summalar — TAXMINIY reja, O'zbekiston ta'lim va innovatsiyalarni riv
 
 Kurs bepul bo'lsa ham, hamma ayol unga kela olmaydi: bolasini qoldirishga joy yo'q, dars uy ishi vaqtiga to'g'ri keladi, yo'l puli yetmaydi yoki yaqinlari qarshi bo'ladi. Kursdan keyin esa asbob, mijoz va narx qo'yish tajribasi yetishmaydi. Tanlov «ayollar kasbi» bilan cheklanib qolishi ham mumkin. Bu — ishchi taxmin: arizadan oldin kamida uch nafar bo'lajak qatnashchi bilan suhbatda tekshiriladi.
 
-- [STATISTIKA: ishchi kuchida ishtirok etish darajasi, ayollar va erkaklar, foiz — rasmiy statistika organi, ishchi kuchi so'rovi]
-- [STATISTIKA: haq to'lanmaydigan uy va parvarish ishiga ketadigan kunlik vaqt, ayollar va erkaklar — rasmiy statistika organi, vaqtdan foydalanish so'rovi]
-- [STATISTIKA: o'rtacha oylik ish haqi, ayollar va erkaklar, tarmoqlar bo'yicha — rasmiy statistika organi]
-- [STATISTIKA: Ijtimoiy reyestrdagi oilalarda mehnatga layoqatli, ishlamayotgan ayollar soni — Ijtimoiy himoya milliy agentligi]
+Mamlakat bo'yicha:
+
+- 2025-yilda ayollarning 41,2 foizi, jami aholining 57,5 foizi ishlagan yoki ish izlagan (Xalqaro mehnat tashkiloti modeli; taxmin: 15 yosh va katta; [Yevropa ta'lim jamg'armasi, 2026](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf)). 2022-yilda 25–34 yoshli erkaklarning 93, ayollarning 37 foizi ishlagan ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
+- Ayollar uy ishlariga kuniga o'rtacha 5 soatdan ortiq, erkaklar 2 soatdan sal ortiq sarflaydi ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
+- 2022-yilda ayollar erkaklardan o'rtacha 34 foiz kam oylik olgan (dunyoda 20 foiz). Ta'lim, sog'liqni saqlash va ijtimoiy xizmatlarda oylik qurilish va transportdagining taxminan yarmi bo'lgan ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
+- Mehnatga layoqatli, lekin ishlamayotgan ayollarning taxminan 75 foizi sabab deb uy ishi va parvarishni aytgan (2022-yilgi so'rov, [Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)). Ijtimoiy reyestrdagilar soni hali topilmagan.
 
 ## 2. Maqsadli guruh
 
@@ -51,7 +53,7 @@ Kurs bepul bo'lsa ham, hamma ayol unga kela olmaydi: bolasini qoldirishga joy yo
 
 Haqiqiy narxlar ishlayotgan ustalardan so'raladi. Dastlabki uch oyda tushum buning yarmi bo'lishi mumkin. Soliq va badal: [TEKSHIRILSIN].
 
-**Nega shu yo'l.** Ayol darsga kela olmasa, o'rganmaydi; asbobsiz va mijozsiz kasb daromad bermaydi. Dalil: [STATISTIKA: kasb kursiga bola qarovi va asbob qo'shilganda bandlik qanchaga o'zgargani — Jahon banki yoki Xalqaro mehnat tashkilotining baholash hisoboti].
+**Nega shu yo'l.** Ayol darsga kela olmasa, o'rganmaydi; asbobsiz va mijozsiz kasb daromad bermaydi. Dalil qisman: O'zbekistonda har bir davlat bog'chasi taxminan 23 ayolning ishga chiqishiga yo'l ochgan ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf) hisobi). Kambag'allikka qarshi dasturlarni sinaydigan J-PAL markazi sharhida ayollarga moslangan oltita kasb dasturining hammasi ularning mehnat natijasini yaxshilagan, lekin asbobga eng yaqin misolda, Ruandada, kursga naqd pul qo'shish qo'shimcha foyda bermagan ([J-PAL, 2023](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes)). Asbob va bolalar xonasining foydasi — taxmin.
 
 ## 4. Faoliyatlar
 
@@ -102,7 +104,7 @@ Hisob, mln so'm (N kodlar — [narxlar.md](../shablonlar/narxlar.md) dan):
 | **Jami** | | **393,5** | **750,4** | **1 514,8** |
 | **Bir ayolga** | jami ÷ boshlaganlar | **9,8** | **9,4** | **9,5** |
 
-Jamoa: rahbar yarim (kattada to'liq), koordinator to'liq, buxgalter yarim (kichikda chorak) stavka, maslahatchi o'rtada 8, kattada 14 oy. Bolalar xonasi jihozi — 5 mln so'm, kattada ikki xonaga 10 mln (taxmin, narxlar ro'yxatida yo'q).
+Jamoa: rahbar yarim (kattada to'liq), koordinator to'liq, buxgalter yarim (kichikda chorak) stavka, maslahatchi o'rtada 8, kattada 14 oy. Bolalar xonasi jihozi — 5 mln so'm, kattada ikki xonaga 10 mln (taxmin, narxlar ro'yxatida yo'q). Qarovchi ikkita, chunki bola 20 tagacha ([K01](K01-bepul-kasb-va-ishga-joylashtirish.md) da 10 tagacha, bitta).
 
 Bir ayolga 9,4–9,8 mln so'm (777–815 dollar) to'g'ri keladi. Kichikda shundan 3,3 mln — jamoa, 2,9 mln — bola qarovi, yo'lkira, asbob va material, 1,9 mln — o'qituvchi va xona, qolgani — boshqa satrlar. Taqqoslash: 2026-yilgi davlat buyurtmasida qisqa kursga kishi boshiga 5,3 mln so'm ajratilgan (800 mln ÷ 150); farq — sharoit va kursdan keyingi yordam (taxmin).
 
@@ -155,6 +157,7 @@ Davlat mablag'i uchun avval «Hamkorlik maydoni» yakunlanishi kerak bo'lishi mu
 
 ## Manbalar
 
+- [Dalillar](dalillar/konsepsiya-raqamlari.md), 2026-12-22 da ochilgan: Jahon banki, [Uzbekistan Country Gender Assessment](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf), 2024; Yevropa ta'lim jamg'armasi, [Active Labour Market Measures for Youth](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf), 2026; J-PAL, [Vocational and skills training programs](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes), 2023.
 - Davlat buyurtmalari, 2026: [ngo.gov.uz](https://ngo.gov.uz/contests/social-orders), 2026-12-22 da ochilgan ([fond yozuvi](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) uchun).
 - Narxlar va kurs (1 dollar = 12 071 so'm): [narxlar.md](../shablonlar/narxlar.md), 2026-12-22.
 - Tashkilot: [faktlar.yaml](../tashkilot/faktlar.yaml).

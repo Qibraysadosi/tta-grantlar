@@ -8,15 +8,15 @@
 
 Odam bepul kursni tugatib ham ishsiz qolishi mumkin:
 
-- **Ish beruvchi chetda.** Xodimlarini rasman o'qitadigan korxonalar 19,3 foiz, Yevropa va Markaziy Osiyoda o'rtacha 36,2 foiz ([Jahon banki][jb], 2024).
-- **Natija ko'rinmaydi:** [STATISTIKA: davlat vaucheri bilan o'qiganlar va ulardan ishga joylashganlar soni — Kambag'allikni qisqartirish va bandlik vazirligi].
+- **Ish beruvchi chetda.** 2024-yilda kamida 5 xodimi bor rasmiy xususiy korxonalarning 19,3 foizi xodimlarini rasman o'qitgan, Yevropa va Markaziy Osiyoda bu o'rtacha 36,2 foiz ([Jahon banki, 2025][jb]).
+- **Natija ko'rinmaydi.** Davlat vaucheri 2025-yilda joriy etilgan ([Yevropa ta'lim jamg'armasi, 2026][etf]), lekin u bilan o'qiganlar va ulardan ishga joylashganlar soni bizga hali ma'lum emas; arizadan oldin Kambag'allikni qisqartirish va bandlik vazirligi ma'lumotidan olinadi.
 - **Javobgar yo'q.** Davlat o'qish haqini to'laydi (vaucher), markaz dars beradi, ish topilishiga hech kim javob bermaydi (taxmin).
 
-Yangi bino kerakmi: [STATISTIKA: davlat kasb-hunar markazlaridagi o'rinlar va ularning bandligi — Kambag'allikni qisqartirish va bandlik vazirligi]. Bo'sh joy bo'lsa, sinov o'sha yerda o'tadi.
+Yangi bino kerakmi: davlat kasb-hunar markazlaridagi o'rinlar va ularning bandligi ham bizga hali ma'lum emas, shu vazirlik ma'lumotidan olinadi. Bo'sh joy bo'lsa, sinov o'sha yerda o'tadi.
 
 ## 2. Maqsadli guruh
 
-18 yoshdan katta, ishlamayotgan 20, 200 yoki ikki yilda 1 000 kishi. [STATISTIKA: ishsizlar soni, hududlar bo'yicha — Milliy statistika qo'mitasi].
+18 yoshdan katta, ishlamayotgan 20, 200 yoki ikki yilda 1 000 kishi. 2025-yilda O'zbekistonda ishsizlik 4,6 foiz bo'lgan (Xalqaro mehnat tashkiloti modeli, [Jahon banki, 2026][wdi]); hududlar bo'yicha ishsizlar soni bizga hali ma'lum emas, arizadan oldin Milliy statistika qo'mitasi ma'lumotidan olinadi.
 
 **Tanlash.** Avval Ijtimoiy reyestrdagilar, keyin ariza sanasi bo'yicha. Ayollar kamida 50 foiz, har guruhda 2 joy nogironligi borlarga ([07-siyosat](../tashkilot/siyosatlar/07-gender-tengligi-va-inklyuziya.md) loyihasi).
 
@@ -53,7 +53,7 @@ Yangi bino kerakmi: [STATISTIKA: davlat kasb-hunar markazlaridagi o'rinlar va ul
 
 Markaz yopilsa, boshlangan guruh oxirigacha o'qiydi, jihoz taqdirini donor hal qiladi.
 
-**Nega shu yo'l.** To'laydigan, o'qitadigan va baholaydigan — uch xil tomon. Dalil: [STATISTIKA: boshqaruvida ish beruvchi qatnashadigan o'quv markazlari bitiruvchilarining bandligi — Xalqaro mehnat tashkiloti yoki Jahon banki]. O'zimizda dalil yo'q, shu sabab avval sinov o'tadi.
+**Nega shu yo'l.** To'laydigan, o'qitadigan va baholaydigan — uch xil tomon. Dalil bilvosita: J-PAL (kambag'allikka qarshi dasturlarni sinaydigan xalqaro tadqiqot markazi) ko'rib chiqqan 28 ta tadqiqotda kasb kurslari natijasi aralash; Kolumbiyada sinf darsiga ish joyidagi amaliyot qo'shilgan dasturda rasmiy daromad taxminan 12 foiz yuqori bo'lgan ([J-PAL, 2023][jpal]). Boshqaruvida ish beruvchi qatnashadigan markazlar bo'yicha dalil hali topilmadi. O'zimizda dalil yo'q, shu sabab avval sinov o'tadi.
 
 ## 4. Faoliyatlar
 
@@ -161,7 +161,7 @@ Siyosatlar hali tasdiqlanmagan, taklifdan oldin tasdiqlanishi kerak.
 | **Asosiy: davlat qarori chiqmaydi** | yuqori | yuqori | kichik shaklda boshlanadi (pastda) |
 | Davlat yoki xorijiy pul kechikadi | o'rta | yuqori | pulsiz guruh ochilmaydi, 45 kun zaxira ([tartib](../huquqiy/xorijiy-mablag-tartibi.md)) |
 | Markaz Rais manfaatiga ishlaydi degan shubha | yuqori | yuqori | 7-bo'limdagi choralar |
-| Ish o'rni kam: internetdagi ish e'lonlari bir yilda 9,8 foiz kamaygan ([Markaziy bank][mb], 2026-yil II chorak) | o'rta | yuqori | kelishuvsiz kasb ochilmaydi, har oqimda qayta tanlanadi |
+| Ish o'rni kam: korxonalar e'lon qilgan bo'sh ish o'rinlari bir yilda 9,8 foiz kamaygan (ochiq ma'lumotlar asosidagi hisob, [Markaziy bank][mb], 2026-yil II chorak) | o'rta | yuqori | kelishuvsiz kasb ochilmaydi, har oqimda qayta tanlanadi |
 
 **Davlat qarori chiqmasa,** 500 kishilik majburiyat kuchga kirmaydi, kichik variant esa baribir boshlanadi: ijaradagi bitta xona, bitta kasb, 20 kishi, uch ish beruvchi. Vaucheri bor odamlar kelsa, dars, xona va material puli (37,4 mln so'm) donordan olinmaydi. Sinov hisoboti bilan vazirlik yoki hokimlikka tashabbusli loyiha beriladi; u ham o'tmasa, qo'llanma e'lon qilinib, loyiha yopiladi.
 
@@ -179,8 +179,12 @@ Bazada K10 belgilangan fond yo'q, bular mazmunan tanlandi. Kattadagi donor ulush
 
 ## Manbalar
 
-[Raqamlar banki](dalillar/statistika.md) (mustaqil tekshiruvi tugamagan): [Jahon banki][jb], 2025; [Markaziy bank][mb], 2026. Buyurtmalar: [ngo.gov.uz][ngo]. Sahifalar 2026-12-22 da ochilgan, bu yerda qayta ochilmadi.
+- Statistika va tadqiqot, 2026-12-22 da ochilgan ([raqamlar banki](dalillar/statistika.md), [konsepsiya raqamlari](dalillar/konsepsiya-raqamlari.md) orqali): [Jahon banki, Enterprise Surveys][jb], 2025; [Jahon banki, World Development Indicators][wdi], 2026; [Markaziy bank, «Mehnat bozori sharhi»][mb], 2026; [Yevropa ta'lim jamg'armasi, «Active Labour Market Measures for Youth»][etf], 2026; [J-PAL, «Vocational and skills training programs…»][jpal], 2023.
+- Buyurtmalar: [ngo.gov.uz][ngo], 2026-12-22 da ochilgan.
 
 [jb]: https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uzbekistan-2024.pdf
 [mb]: https://cbu.uz/upload/iblock/eea/byt31227jtfblyu22kxqeqj4ogmzvy15/Mehnat-bozori-2026_2-_-lotin-_2_.pdf
 [ngo]: https://ngo.gov.uz/contests/social-orders
+[wdi]: https://data.worldbank.org/country/uzbekistan
+[etf]: https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf
+[jpal]: https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes

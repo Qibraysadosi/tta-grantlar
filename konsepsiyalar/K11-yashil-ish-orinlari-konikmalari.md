@@ -6,16 +6,18 @@
 
 ## 1. Muammo
 
-2026-yil oktabrda elektr ishlab chiqarishning 31 foizi qayta tiklanuvchi energiyaga to'g'ri kelgan, 2030-yilga reja — 54 foiz ([Energetika vazirligi, 2026][energetika]). Tomdagi kichik tizimlar bu raqamda alohida ko'rinmaydi: [STATISTIKA: uy va kichik korxonalardagi quyosh tizimlari soni — Energetika vazirligi].
+2026-yil oktabrda elektr ishlab chiqarishning 31 foizi qayta tiklanuvchi energiyaga to'g'ri kelgan, 2030-yilga reja — 54 foiz ([Energetika vazirligi, 2026][energetika]; unga suv stansiyalari kiradimi, aniq yozilmagan). Tomdagi kichik tizimlar bu raqamda alohida ko'rinmaydi: ularning soni bizga hali ma'lum emas, arizadan oldin shu vazirlik ma'lumotidan olinadi.
 
 Davlat «yashil» texnikumlarda yiliga 10 ming mutaxassisni ish joyida o'qitish bilan tayyorlashni rejalagan ([Prezident Murojaatnomasi, 2026][murojaat]). Loyiha buni takrorlamaydi: tayyor elektrikchiga faqat yetishmagan qismni o'rgatadi.
 
 To'rt bo'shliq (taxmin; arizadan oldin besh kompaniya va 10 elektrikchi bilan suhbatda tekshiriladi):
 
 - **Xavf boshqacha.** Panel yorug'da doim kuchlanish beradi, ish tomda bajariladi. Xato yiqilish, tok urishi yoki yong'inga olib keladi.
-- **Amaliyot yo'q.** Kompaniya tajribasiz bitiruvchini olmasligi mumkin [STATISTIKA: quyosh tizimi o'rnatuvchilarga vakansiyalar soni — Bandlik vazirligi].
-- **Tejash unutiladi.** Issiqlik deraza va tomdan chiqib ketsa, avval shuni to'xtatish paneldan arzon bo'lishi mumkin [STATISTIKA: uylar energiya sarfida isitish ulushi — Energetika vazirligi].
-- **Ayollar chetda.** Elektr kasblari «erkaklar ishi» deb qaraladi [STATISTIKA: elektr kasblarida ayollar ulushi — Milliy statistika qo'mitasi].
+- **Amaliyot yo'q.** Kompaniya tajribasiz bitiruvchini olmasligi mumkin. Davlat kelgusi besh yilda kamida 30 ming ekologiya mutaxassisi kerak deb baholagan ([Prezident Murojaatnomasi, 2026][murojaat]), lekin bu quyosh paneli o'rnatuvchilar soni emas.
+- **Tejash unutiladi.** Issiqlik deraza va tomdan chiqib ketsa, avval shuni to'xtatish paneldan arzon bo'lishi mumkin.
+- **Ayollar chetda.** Elektr kasblari «erkaklar ishi» deb qaraladi. 2024-yilda kamida 5 xodimi bor rasmiy xususiy korxonalarda (ta'lim va sog'liqni saqlash kirmagan) doimiy, to'liq stavkali xodimlarning 28,6 foizi ayol bo'lgan, Yevropa va Markaziy Osiyoda — o'rtacha 35,9 foizi ([Jahon banki, 2025][korxona]).
+
+O'rnatuvchilarga vakansiyalar soni, uylar energiya sarfida isitish ulushi va elektr kasblarida ayollar ulushi bizga hali ma'lum emas; arizadan oldin Kambag'allikni qisqartirish va bandlik vazirligi, Energetika vazirligi va Milliy statistika qo'mitasi ma'lumotidan olinadi.
 
 ## 2. Maqsadli guruh
 
@@ -54,7 +56,7 @@ Ikki yo'nalishdan birini odamning o'zi tanlaydi, jinsiga qarab yo'naltirilmaydi.
 4. Modul hujjati ruxsatnoma emas, bu hujjatning o'zida yoziladi. Elektr xavfsizligi guruhi, balandlikda ishlash ruxsati va tibbiy ko'rik kimga shart — [TEKSHIRILSIN]; o'rnatuvchi malakasiga rasmiy talab bormi — [TEKSHIRILSIN].
 5. Har mayda hodisa yoziladi, xabar bergan odam jazolanmaydi.
 
-**Nega shu yo'l.** Elektrni biladigan odam noldan o'qimaydi; energiya tekshiruvi montaj kamayadigan qishda ham ish beradi (taxmin). Dalil: [STATISTIKA: qisqa quyosh kursini bitirgan elektrikchilar bandligi — Xalqaro mehnat tashkiloti]. O'z dalilimiz yo'q, kichikdan boshlash ma'qul.
+**Nega shu yo'l.** Elektrni biladigan odam noldan o'qimaydi; energiya tekshiruvi montaj kamayadigan qishda ham ish beradi (taxmin). Dalil bilvosita: J-PAL (kambag'allikka qarshi dasturlarni sinaydigan xalqaro tadqiqot markazi) ko'rib chiqqan 28 ta tadqiqotda kasb kurslari natijasi aralash; Kolumbiyada sinf darsiga ish joyidagi amaliyot qo'shilgan dasturda rasmiy daromad taxminan 12 foiz yuqori bo'lgan ([J-PAL, 2023][jpal]). Qisqa quyosh kurslari bo'yicha dalil hali topilmadi. O'z dalilimiz yo'q, kichikdan boshlash ma'qul.
 
 ## 4. Faoliyatlar
 
@@ -177,8 +179,10 @@ Hozir shartlari to'liq mos fond yo'q. Kichik variant 440 mln so'mdan kam: tashab
 
 ## Manbalar
 
-- [Energetika vazirligi][energetika], 2026-10-16; [Prezident Murojaatnomasi][murojaat], 2026-01-10: [raqamlar bankidan](dalillar/statistika.md) (mustaqil tekshiruvi tugamagan), sahifalar 2026-12-22 da ochilgan.
+- Statistika va tadqiqot, 2026-12-22 da ochilgan ([raqamlar banki](dalillar/statistika.md), [konsepsiya raqamlari](dalillar/konsepsiya-raqamlari.md) orqali): [Energetika vazirligi][energetika], 2026-10-16; [Prezident Murojaatnomasi][murojaat], hukumat portalida 2026-01-10; [Jahon banki, Enterprise Surveys][korxona], 2025; [J-PAL, «Vocational and skills training programs…»][jpal], 2023.
 - [narxlar.md](../shablonlar/narxlar.md), [faktlar.yaml](../tashkilot/faktlar.yaml), 2026-12-22.
 
 [energetika]: https://gov.uz/en/minenergy/news/view/234440
 [murojaat]: https://digital.gov.uz/en/miit/news/view/118635
+[korxona]: https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uzbekistan-2024.pdf
+[jpal]: https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes

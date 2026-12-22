@@ -4,14 +4,14 @@
 
 ## 1. Muammo
 
-Davlat vaucheri ishsiz va Ijtimoiy reyestrdagi (ijtimoiy yordamga muhtojlar ro'yxati) fuqaroning o'qish haqini qoplaydi. Lekin kursni tugatish hali ish topish emas: [STATISTIKA: bir yilda vaucher bilan o'qiganlar soni va ulardan ishga joylashganlar ulushi — Bandlik vazirligi].
+Davlat vaucheri ishsiz va Ijtimoiy reyestrdagi (ijtimoiy yordamga muhtojlar ro'yxati) fuqaroning o'qish haqini qoplaydi. Lekin kursni tugatish hali ish topish emas: qancha bitiruvchi ish topgani bizga noma'lum, loyiha buni o'zi sanaydi.
 
-Ko'lami: [STATISTIKA: ishsizlik darajasi, jami va ayollar, Toshkent — Statistika agentligi]; [STATISTIKA: Ijtimoiy reyestrdagi mehnatga layoqatli, ishlamayotgan odamlar soni — Ijtimoiy himoya milliy agentligi].
+Ko'lami, mamlakat bo'yicha: ishsizlik 2025-yilda 4,6 foiz ([Jahon banki, 2026](https://data.worldbank.org/country/uzbekistan)), ayollarda 6,6 foiz ([Yevropa ta'lim jamg'armasi, 2026](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf)), ikkalasi Xalqaro mehnat tashkiloti modelidan; 2026-yil yanvar–avgustda 515 ming oilaga kambag'allikni qisqartirish uchun alohida reja tuzilgan ([Kambag'allikni qisqartirish va bandlik vazirligi, 2026](https://gov.uz/en/bv/news/view/220326)).
 
 Taxminimizcha, odam uch joyda to'xtab qoladi:
 
 1. **Kursdan oldin** kasbni ish beruvchi talabiga emas, kurslar ro'yxatiga qarab tanlaydi.
-2. **Kurs paytida** yo'lkirasi yoki bolasini qoldiradigan joyi yo'qligi uchun tashlab ketadi [STATISTIKA: bola yoki uy ishi sababli ishlamayotgan ayollar ulushi — Statistika agentligi].
+2. **Kurs paytida** yo'lkirasi yoki bolasini qoldiradigan joyi yo'qligi uchun tashlab ketadi. O'zbekistonda mehnatga layoqatli, lekin ishlamayotgan ayollarning taxminan 75 foizi sabab deb uy ishi va parvarishni aytgan (2022-yilgi so'rov, kurs haqida emas; [Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
 3. **Kursdan keyin** tajribasi, asbobi, tanish ish beruvchisi bo'lmaydi.
 
 Bu taxmin birinchi oyda hamkor markazlarni bitirgan 20 kishi bilan (roziligi olinib) suhbatda tekshiriladi.
@@ -39,7 +39,7 @@ Loyiha vaucher kursiga u to'lamaydigan bosqichlarni qo'shadi. Asosiy shart: ish 
 
 **«Buni vaucher tizimi allaqachon qilyapti-ku, sizning pulingiz nimaga kerak?»** Vaucher kursni to'laydi, biz kurs uchun pul so'ramaymiz. Grant uch ishga kerak: odam kursni tashlab ketmasligi, ish beruvchigacha yetib borishi, natijani markazdan mustaqil odam tekshirishi. Foydasi solishtirib ko'rsatiladi: shu markazlarda faqat vaucher bilan o'qigan bitiruvchilar ham, roziligi bilan, xuddi shu savollarga javob beradi (farq taxminiy: guruhlar aynan bir xil emas). Farq chiqmasa, buni hisobotda yozamiz va kengaytirishga pul so'ramaymiz.
 
-**Nega ishlashi mumkin.** [STATISTIKA: kasb kursiga ish beruvchi kelishuvi va ish topish yordami qo'shilganda bandlik qanchaga oshgani — Xalqaro mehnat tashkiloti yoki Jahon banki tadqiqotlar sharhi]. O'zimizda dalil yo'q, shuning uchun kichik variantdan boshlash ma'qul.
+**Nega ishlashi mumkin.** Dalil aralash. Kambag'allikka qarshi dasturlarni sinaydigan J-PAL markazi sharhidagi 28 tadqiqotda ko'p kurslar bandlik va daromadni biroz oshirgan, ba'zilarining ta'siri keyin yo'qolgan. Taqqoslash guruhiga nisbatan daromad Keniyada ish beruvchiga yo'llanma olganlarda 40 foiz, Kolumbiyada amaliyot qo'shilgan dasturda 12 foizcha (rasmiy daromad) yuqori; ishli bo'lish ehtimoli Keniyadagi xususiy sektor dasturida yosh erkaklarda 15 foiz yuqori, ayollarda noaniq ([J-PAL, 2023](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes)). Bizda qatnashchilarning kamida yarmi — ayol: bu dalil 40 foizlik bandlik maqsadini tasdiqlamaydi. O'zimizda dalil yo'q, shuning uchun kichik variantdan boshlash ma'qul.
 
 ## 4. Faoliyatlar
 
@@ -104,7 +104,7 @@ Hisob (TAXMINIY), mln so'm: miqdor → summa. Narxlar — [narxlar.md](../shablo
 | **Jami** | | **238,1** | **653** | **1 203,2** |
 
 - Kichikda rahbar va buxgalter yarim hajmda; qolganida maslahatchi ikkita. Kattada tekshiruvning 20 kuni — tashqi baholash.
-- Yo'lkira: 10 kishi (guruhning yarmi) × 70 kun × 15 000. Bolalar xonasi: 3 oy × (qarovchi 4,5 + xona 6).
+- Yo'lkira: 10 kishi (guruhning yarmi) × 70 kun × 15 000. Bolalar xonasi: 3 oy × (qarovchi 4,5 + xona 6). Qarovchi bitta, chunki bola 10 tagacha ([K03](K03-ayollar-kasb-va-ozini-ozi-band-qilish.md) da 20 tagacha, ikkita); jihoz puli hisobda yo'q.
 - To'plam: har ikkinchi guruhda 15 bitiruvchiga. Ustoz: 3 kishi × 20 soat × 60 000.
 - Moslashtirish kichikda 57 soat tarjimonga yetadi, butun kursga emas.
 
@@ -162,4 +162,4 @@ Bazada pul beradigan mos manba hozircha bitta; kichik variantga kichik grant das
 
 - Tashkilot: [faktlar.yaml](../tashkilot/faktlar.yaml); narx va kurs: [narxlar.md](../shablonlar/narxlar.md), 2026-12-22.
 - Ta'rif va himoya choralari: 02-, 05-, 07-, 09-siyosatlar loyihasi.
-- Statistika manbalari belgilar to'ldirilganda yoziladi.
+- [Dalillar](dalillar/konsepsiya-raqamlari.md), 2026-12-22 da ochilgan: Jahon banki, [World Development Indicators](https://data.worldbank.org/country/uzbekistan), 2026, [Uzbekistan Country Gender Assessment](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf), 2024; Yevropa ta'lim jamg'armasi, [Active Labour Market Measures for Youth](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf), 2026; Bandlik vazirligi, [Poverty Rate Falls to 3.9%](https://gov.uz/en/bv/news/view/220326), 2026; J-PAL, [Vocational and skills training programs](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes), 2023.

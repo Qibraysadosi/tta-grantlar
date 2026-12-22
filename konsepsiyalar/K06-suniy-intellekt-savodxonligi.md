@@ -6,9 +6,9 @@
 
 SI yordamchisi xato javobni ham ishonchli ohangda yozadi, tekshirishni bilmagan odam uni o'z ishiga ko'chiradi.
 
-- **Yoshlar.** Uyida kompyuteri yoki doimiy interneti yo'q yoshga SI bilan ishlashni mustaqil o'rganish qiyin [STATISTIKA: kompyuteri va interneti bor xonadonlar ulushi, shahar va qishloq — Statistika agentligi]. SI soxta ovoz va rasm yasashni ham osonlashtirdi [STATISTIKA: internet orqali firibgarliklar soni, oxirgi ikki yil — Ichki ishlar vazirligi].
-- **O'qituvchilar.** Uy vazifasini SI yozib berishi mumkin, eski baholash mezoni buni hisobga olmaydi [STATISTIKA: maktab o'qituvchilari soni, Toshkent viloyati — Maktabgacha va maktab ta'limi vazirligi].
-- **NNT xodimlari.** Hisobot va tarjimada SI vaqtni tejaydi, lekin SI uydirgan raqam uchun tashkilot javob beradi [STATISTIKA: ro'yxatdan o'tgan NNTlar soni, Toshkent viloyati — Adliya vazirligi].
+- **Yoshlar.** Uyida kompyuteri yoki doimiy interneti yo'q yoshga SI bilan ishlashni mustaqil o'rganish qiyin. Aholining 90 foizi internetdan foydalanadi (2024, [Jahon banki, 2026](https://data.worldbank.org/country/uzbekistan)): bu «interneti yo'q» degan sababni kuchsizlantiradi, lekin uyda kompyuter borligini ko'rsatmaydi, shuning uchun asosiy to'siq — kompyuter va ko'nikma (taxmin). SI soxta ovoz va rasm yasashni ham osonlashtirdi, shuning uchun kursda firibgar xabarni tanish alohida mashq qilinadi.
+- **O'qituvchilar.** Uy vazifasini SI yozib berishi mumkin, eski baholash mezoni buni hisobga olmaydi.
+- **NNT xodimlari.** Hisobot va tarjimada SI vaqtni tejaydi, lekin SI uydirgan raqam uchun tashkilot javob beradi.
 
 Davlatning SI bo'yicha keng qamrovli onlayn dasturlari bor [TEKSHIRILSIN]. Loyiha ularni takrorlamaydi: onlayn kursga qurilma, internet va mustaqil o'qish odati kerak, bu yerda esa shular yetishmaydigan odam sinf kompyuterida, trener yordamida mashq qiladi.
 
@@ -45,7 +45,7 @@ Uchalasida: javobni ikki manbadan tekshirish, uydirmani topish, SIga nimani berm
 - **Shaxsiy ma'lumot.** Mashqda o'ylab topilgan yoki shaxsiy ma'lumotsiz hujjat ishlatiladi. Ro'yxat, davomat va sinov ishlari SI xizmatiga yuklanmaydi ([06-siyosat](../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md) loyihasi).
 - **Ochiq material.** Dastur, dars rejasi va topshiriqlar o'zbek tilida, CC BY 4.0 litsenziyasi bilan chiqadi: manbasini ko'rsatgan har kim nusxalashi, o'zgartirishi va tarqatishi mumkin.
 
-**Nega shu yo'l.** Odam o'rganganini ertasiga o'z ishida qo'llay oladi. O'qituvchi hamkasblarini o'z maktabida o'qitadi, yo'l va xona puli ketmaydi. Tadqiqot dalili hali qo'shilmagan [STATISTIKA: amaliy raqamli ko'nikma kurslarining o'lchangan samarasi — Jahon banki yoki YUNESKO]. Shuning uchun kichik variant — sinov: bali oshganlar maqsadning yarmiga yetmasa, dastur qayta yozilmaguncha yangi guruh ochilmaydi.
+**Nega shu yo'l.** Odam o'rganganini ertasiga o'z ishida qo'llay oladi. O'qituvchi hamkasblarini o'z maktabida o'qitadi, yo'l va xona puli ketmaydi. SI savodxonligi kurslari bo'yicha dalil hali topilmadi. Eng yaqin misol — Keniyadagi bitta tadqiqot: SI sohasiga bog'liq raqamli ko'nikma kursidan keyin ish beruvchiga yo'llanma olganlarning daromadi taqqoslash guruhidan 40 foiz yuqori bo'lgan ([J-PAL, 2023](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes): kambag'allikka qarshi dasturlarni sinaydigan markaz sharhi). U yerda daromad o'lchangan, ko'nikma emas, bizda esa yo'llanma yo'q: kursimizdan bunday natija kutilmaydi. Shuning uchun kichik variant — sinov: bali oshganlar maqsadning yarmiga yetmasa, dastur qayta yozilmaguncha yangi guruh ochilmaydi.
 
 ## 4. Faoliyatlar
 
@@ -159,4 +159,4 @@ O'rta va katta variantga mos fond bazada hali yo'q.
 
 - Tashkilot: [faktlar.yaml](../tashkilot/faktlar.yaml), 2026-12-22; undagi rasmiy yozuv — [ngo.gov.uz](https://ngo.gov.uz/contests/social-orders/118).
 - Narx va kurs: [narxlar.md](../shablonlar/narxlar.md), 2026-12-22.
-- Statistika va tadqiqot: havola hali yo'q, matnda besh joy belgilangan.
+- [Dalillar](dalillar/konsepsiya-raqamlari.md), 2026-12-22 da ochilgan: Jahon banki, [World Development Indicators](https://data.worldbank.org/country/uzbekistan), 2026; J-PAL, [Vocational and skills training programs](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes), 2023.

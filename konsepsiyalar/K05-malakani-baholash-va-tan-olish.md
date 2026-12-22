@@ -12,12 +12,12 @@ Ko'p usta kasbni ustozidan yoki ish joyida o'rgangan: ishni biladi, hujjati yo'q
 - **chet elda ish:** malakasini ko'rsata olmay, qonuniy taklifni boy berishi mumkin;
 - **o'qish:** to'liq kurs biladiganini ham noldan o'rgatadi, shu vaqtda daromadi kamayadi.
 
-Raqamlar ariza oldidan to'ldiriladi:
+Ko'lami, butun mamlakat bo'yicha:
 
-- [STATISTIKA: norasmiy band aholi soni va ulushi, jins, hudud va soha (qurilish, maishiy xizmat) bo'yicha — Statistika agentligi]
-- [STATISTIKA: bandlar orasida kasbiy ma'lumoti yo'qlar ulushi — Statistika agentligi]
-- [STATISTIKA: chet elda ishlayotgan va oxirgi yilda qaytgan migrantlar soni — Migratsiya agentligi]
-- [STATISTIKA: oxirgi yilda malakasi baholanib, hujjat olganlar soni, kasblar bo'yicha — Kambag'allikni qisqartirish va bandlik vazirligi]
+- 2022-yilda ishchi kuchining taxminan 41 foizi, 6 millionga yaqin odam, norasmiy ishlagan (Bandlik vazirligi ma'lumoti, matbuot orqali); 2023-yilda qishloq xo'jaligidan tashqarida ishlaydigan ayollarning 51 foizi norasmiy band bo'lgan ([Birlashgan Millatlar Tashkiloti Taraqqiyot dasturi, 2025](https://www.undp.org/sites/g/files/zskgke326/files/2025-10/report_informal_economy_eng.pdf)). Shu hisobotda norasmiylik Toshkent shahri va viloyatida eng past deyilgan (foizi berilmagan), loyiha hududi esa aynan shu: ehtiyoj mamlakat o'rtachasidan past bo'lishi mumkin.
+- 2024-yilda so'ralgan, kamida 5 xodimi bor xususiy korxonalarning faqat 19,3 foizi xodimlarini rasman o'qitgan, Yevropa va Markaziy Osiyoda bu o'rtacha 36,2 foiz ([Jahon banki, 2025](https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uzbekistan-2024.pdf)). Kasbiy ma'lumoti yo'q ishchilar ulushi hali topilmagan.
+- 2023-yil 1-sentabrda taxminan 2,118 million fuqaro chet elda ishlagan (Tashqi mehnat migratsiyasi agentligi ma'lumoti, [Yevropa ta'lim jamg'armasi, 2026](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf) orqali); qaytganlar soni hali topilmagan.
+- Oxirgi yilda nechta odam malakasini baholatib, hujjat olgani bizga hali ma'lum emas: bu son arizadan oldin Kambag'allikni qisqartirish va bandlik vazirligi ma'lumotidan olinadi.
 
 ## 2. Maqsadli guruh
 
@@ -162,4 +162,5 @@ Bazada K05 belgilangan karta hali yo'q (2026-12-22). Shartlari tekshirilmagan no
 
 - Narxlar va kurs (1 dollar = 12 071 so'm, Markaziy bank, 2026-12-22): [narxlar.md](../shablonlar/narxlar.md).
 - Ijtimoiy buyurtma: [ngo.gov.uz](https://ngo.gov.uz/contests/social-orders/118), 2026-12-22 (`tashkilot/faktlar.yaml` bo'yicha).
-- Tashqi manba ochilmagan; huquqiy belgilarni ariza oldidan yurist tekshiradi.
+- [Statistika](dalillar/konsepsiya-raqamlari.md), 2026-12-22 da ochilgan: Birlashgan Millatlar Tashkiloti Taraqqiyot dasturi, [Informal Employment in Uzbekistan](https://www.undp.org/sites/g/files/zskgke326/files/2025-10/report_informal_economy_eng.pdf), 2025; Jahon banki, [Enterprise Surveys: Uzbekistan 2024](https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uzbekistan-2024.pdf), 2025; Yevropa ta'lim jamg'armasi, [Active Labour Market Measures for Youth](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf), 2026.
+- Huquqiy va uslubiy manbalar hali ochilmagan; huquqiy belgilarni ariza oldidan yurist tekshiradi.

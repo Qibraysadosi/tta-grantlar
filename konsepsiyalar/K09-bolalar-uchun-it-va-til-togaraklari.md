@@ -8,10 +8,10 @@ Hamkor o'quv markazlarida maktab o'quvchilari uchun IT va xorijiy til to'garakla
 
 Bu — taxmin, arizadan oldin 10 oila bilan suhbatda tekshiriladi. Ko'lami:
 
-- [STATISTIKA: Ijtimoiy reyestrdagi oilalarning 10–16 yoshli farzandlari soni — Ijtimoiy himoya milliy agentligi]
-- [STATISTIKA: 18 yoshgacha nogironligi bor bolalar soni — Milliy statistika qo'mitasi]
-- [STATISTIKA: uyida kompyuter bor xonadonlar ulushi, shahar va qishloq — Milliy statistika qo'mitasi]
-- [STATISTIKA: IT yo'nalishidagi talabalar orasida qizlar ulushi — Milliy statistika qo'mitasi]
+- **Kambag'allik:** 2025-yilda milliy chegara bo'yicha aholining 5,8 foizi, 2024-yilda 8,9 foizi ([Jahon banki, 2026](https://thedocs.worldbank.org/en/doc/d5f32ef28464d01f195827b7e020a3e8-0500022021/related/mpo-uzb.pdf)). Ijtimoiy reyestrdagi oilalarning 10–16 yoshli farzandlari soni bizga hali ma'lum emas; arizadan oldin Ijtimoiy himoya milliy agentligi ma'lumotidan olinadi.
+- **Nogironlik:** 2025-yilda nogironligi bor 18 yoshgacha 170,4 ming bola rasmiy hisobda bo'lgan ([Milliy statistika qo'mitasi, 2026](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf)).
+- **Kompyuter:** aholining 90 foizi internetdan foydalanadi (2024, [Jahon banki, 2026](https://data.worldbank.org/country/uzbekistan)), lekin bu uyda kompyuter borligini ko'rsatmaydi. Uyida kompyuter bor xonadonlar ulushi bizga hali ma'lum emas.
+- **Qizlar:** IT yo'nalishidagi talabalar orasida ularning ulushi ham hali ma'lum emas; ikkala raqam arizadan oldin Milliy statistika qo'mitasi ma'lumotidan olinadi.
 
 ## 2. Maqsadli guruh
 
@@ -42,7 +42,7 @@ Bu — taxmin, arizadan oldin 10 oila bilan suhbatda tekshiriladi. Ko'lami:
 
 **Davlat puli bilan chegara: bitta guruh — bitta manba.** Davlat dasturiga haqli bola avval o'sha yerga yo'naltiriladi. Davlat to'lagan guruhda o'qituvchi, xona va materialga grantdan 0 so'm; grant faqat davlat bermagan yordamni (yo'lkira, ovqat, noutbuk, moslama) qo'shadi, natijasi alohida satrda turadi.
 
-**Nega ishlashi mumkin.** 90 daqiqada bir bolaga 12 kishilik guruhda 7,5, 20 kishilikda 4,5 daqiqa tegadi. Dalil: [STATISTIKA: to'garakka yo'lkira va ovqat qo'shilganda qatnashish qanchaga o'zgargani — Jahon banki tadqiqoti]. O'z dalilimiz yo'q, shuning uchun kichikdan boshlash ma'qul.
+**Nega ishlashi mumkin.** 90 daqiqada bir bolaga 12 kishilik guruhda 7,5, 20 kishilikda 4,5 daqiqa tegadi. Yo'lkira va ovqat qo'shilganda bolalar to'garakka ko'proq qatnashishi — taxmin: bu haqda tadqiqot dalili hali topilmadi, arizadan oldin Jahon banki tadqiqotlaridan izlanadi. O'z dalilimiz ham yo'q, shuning uchun kichikdan boshlash ma'qul.
 
 ## 4. Faoliyatlar
 
@@ -170,4 +170,5 @@ Butun loyihani qoplashi aniq fond bazada yo'q. [Davlat granti](../fondlar/jamoat
 ## Manbalar
 
 - [faktlar.yaml](../tashkilot/faktlar.yaml), [narxlar.md](../shablonlar/narxlar.md), bazadagi fond yozuvlari: 2026-12-22.
-- Statistika va 365-son qaror havolasi ariza oldidan qo'shiladi.
+- Statistika, 2026-12-22 da ochilgan ([raqamlar banki](dalillar/statistika.md) orqali): Jahon banki, [«Macro Poverty Outlook: Uzbekistan»](https://thedocs.worldbank.org/en/doc/d5f32ef28464d01f195827b7e020a3e8-0500022021/related/mpo-uzb.pdf), 2026-yil aprel; Milliy statistika qo'mitasi, [«O'zbekiston Respublikasida ijtimoiy himoya 2025-yil uchun»](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf), 2026; Jahon banki, [World Development Indicators](https://data.worldbank.org/country/uzbekistan), 2026.
+- 365-son qaror havolasi ariza oldidan qo'shiladi.

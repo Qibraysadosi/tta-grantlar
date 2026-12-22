@@ -13,13 +13,12 @@ Qaytgan odamning ehtiyoji har xil, bitta kurs hammasiga javob bermaydi:
 - **kasb:** chet elda o'rgangan, lekin isboti yo'q;
 - **oila:** uzoq ayriliqdan keyin aloqa uzilgan.
 
-Bu — ish taxmini: arizadan oldin 10 nafar qaytgan odam va oila a'zosi bilan suhbatda tekshiriladi, raqamlar ham to'ldiriladi:
+Bu — ish taxmini: arizadan oldin 10 nafar qaytgan odam va oila a'zosi bilan suhbatda tekshiriladi. Raqamlar:
 
-- [STATISTIKA: chet elda ishlayotgan fuqarolar soni, oxirgi yil — Migratsiya agentligi]
-- [STATISTIKA: oxirgi yilda qaytgan mehnat migrantlari soni, jins va viloyat bo'yicha — Migratsiya agentligi]
-- [STATISTIKA: qaytganidan olti oy o'tib ham ishsizlar ulushi — Xalqaro migratsiya tashkiloti so'rovi]
-- [STATISTIKA: qaytganlar chet elda ishlagan sohalar va malaka hujjati borlar ulushi — Xalqaro migratsiya tashkiloti yoki Jahon banki so'rovi]
-- [STATISTIKA: qarzi bor migrant oilalari ulushi — Jahon banki so'rovi]
+- **Chet elda ishlayotganlar:** 2023-yil 1-sentabrda taxminan 2,118 million fuqaro (Tashqi mehnat migratsiyasi agentligi ma'lumoti, [Yevropa ta'lim jamg'armasi orqali, 2026](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf)).
+- **Rossiyaga ishlash uchun ketganlar:** 2026-yilning birinchi yarmida 1,18 million deb hisoblangan, bir yil oldingidan 13,2 foiz kam ([Markaziy bank, 2026](https://cbu.uz/upload/iblock/eea/byt31227jtfblyu22kxqeqj4ogmzvy15/Mehnat-bozori-2026_2-_-lotin-_2_.pdf); chegara statistikasiga tayangan gazeta hisobi, takror sanalganlar bo'lishi mumkin). Bu qaytish ko'paydi degani emas.
+- **Xorijdan pul o'tkazmalari:** 2025-yilda yalpi ichki mahsulotning 14,4 foiziga teng ([Jahon banki, 2026](https://data.worldbank.org/country/uzbekistan)); ish to'xtasa, oila shu kirimdan ayriladi.
+- **Hali ma'lum emas:** qaytganlar soni, olti oydan keyin ham ishsizlar, malaka hujjati borlar va qarzi bor oilalar ulushi, chet eldagi sohalar. Arizadan oldin Migratsiya agentligi va Xalqaro migratsiya tashkiloti ma'lumotidan izlanadi; loyiha soha va hujjatni birinchi suhbatda, ish holatini 3 va 6 oydan keyin ham so'raydi.
 
 ## 2. Maqsadli guruh
 
@@ -48,7 +47,7 @@ Suhbat va yo'naltirish → kasbni sinash → qisqa o'qish → ish yoki o'z ishi 
 | Yangi kasb kerak | 20 | kurs, 120 soat; kasb vakansiya va xohishga qarab |
 | Kurs kerak emas | 10 | faqat hamkor yordami |
 
-**Nega shu yo'l.** Qarz yoki hujjat masalasi ochiq qolsa, odam kursni tashlab ketishi mumkin, shuning uchun suhbat birinchi turadi. Dalil: [STATISTIKA: reintegratsiya yordamidan 6–12 oy keyin ishlayotganlar ulushi — Xalqaro migratsiya tashkiloti yoki Xalqaro mehnat tashkiloti baholash hisoboti]. O'z dalilimiz hali yo'q.
+**Nega shu yo'l.** Qarz yoki hujjat masalasi ochiq qolsa, odam kursni tashlab ketishi mumkin, shuning uchun suhbat birinchi turadi. Dalil kam: 2020-yilda ixtiyoriy qaytishga yordam dasturlarining barqarorligini kengroq baholash hali oldinda edi (Iqtisodiy hamkorlik va taraqqiyot tashkiloti, [OECD, 2020](https://www.oecd.org/en/publications/sustainable-reintegration-of-returning-migrants_5fee55b3-en/full-report/evaluation-of-return-and-reintegration-policies_2141cee7.html)); mehnat migrantlari — boshqa guruh. Umuman kasb kurslari natijasi aralash: 28 ta tadqiqotda ko'p kurslar bandlik va daromadni oz bo'lsa ham oshirgan, ba'zilarining ta'siri vaqt o'tib yo'qolgan ([J-PAL](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes) xalqaro tadqiqot markazi sharhi, 2023). O'z dalilimiz hali yo'q: kichik variantdan boshlash ma'qul.
 
 **Ayollar va oila.** Qaytgan ayol ham, uyda qolgan turmush o'rtog'i ham o'z daromadi uchun kasb tanlaydi, tanlov «ayollar kasbi» bilan cheklanmaydi. Oila suhbati faqat ikkala tomon istasa, hamkor psixolog bilan o'tadi.
 
@@ -181,4 +180,4 @@ Bazada K07 belgili boshqa yozuv yo'q (2026-12-22); navbatdagi nomzodlar tekshiri
 - Tashkilot: [faktlar.yaml](../tashkilot/faktlar.yaml), 2026-12-22.
 - Narx va kurs: [narxlar.md](../shablonlar/narxlar.md), 2026-12-22.
 - Buyurtma: [ngo.gov.uz](https://ngo.gov.uz/contests/social-orders), fond yozuvi uchun 2026-12-22 da ochilgan.
-- Tashqi statistika va tadqiqot ochilmagan: belgili joylar ariza oldidan to'ldiriladi.
+- Dalillar ([raqamlar banki](dalillar/statistika.md), [konsepsiya raqamlari](dalillar/konsepsiya-raqamlari.md)), 2026-12-22 da ochilgan: Yevropa ta'lim jamg'armasi, [«Active Labour Market Measures for Youth»](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf), 2026; Markaziy bank, [«Mehnat bozori sharhi»](https://cbu.uz/upload/iblock/eea/byt31227jtfblyu22kxqeqj4ogmzvy15/Mehnat-bozori-2026_2-_-lotin-_2_.pdf), 2026; Jahon banki, [World Development Indicators](https://data.worldbank.org/country/uzbekistan), 2026; OECD, [«Sustainable Reintegration of Returning Migrants»](https://www.oecd.org/en/publications/sustainable-reintegration-of-returning-migrants_5fee55b3-en/full-report/evaluation-of-return-and-reintegration-policies_2141cee7.html), 2020; J-PAL, [«Vocational and skills training programs…»](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes), 2023.

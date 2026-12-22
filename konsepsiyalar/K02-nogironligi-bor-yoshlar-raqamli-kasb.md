@@ -10,12 +10,12 @@ Bepul kurs bor: hamkor o'quv markazlari IT (sun'iy intellekt) va ingliz tilini V
 - **kursda:** videoda taglavha (subtitr) yo'q, faylni ekran o'quvchi (matnni ovozda o'qiydigan dastur) o'qimaydi;
 - **kursdan keyin:** ko'rsatadigan ishi va mijozi yo'q, ish beruvchi ish joyini moslashni bilmaydi.
 
-Ko'lami:
+Ko'lami, butun mamlakat bo'yicha:
 
-- [STATISTIKA: 18–30 yoshli nogironligi bor shaxslar soni, jins va nogironlik turi bo'yicha — Ijtimoiy himoya milliy agentligi]
-- [STATISTIKA: ularning va shu yoshdagi hamma yoshlarning bandligi, foiz — statistika agentligi]
-- [STATISTIKA: ularning uyida kompyuter va internet borlari ulushi — statistika agentligi, uy xo'jaliklari so'rovi]
-- [STATISTIKA: 341-son qaror bo'yicha kursni tugatgan va ish topganlar soni — qaror ijrosiga mas'ul vazirlik]
+- 2025-yilda nogironligi bor 1 063,1 ming kishi hisobda bo'lgan, shundan 170,4 mingi — 18 yoshgacha bolalar; ayollar — 45,3 foiz ([Statistika qo'mitasi, 2026](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf)). 18–30 yoshlilar soni hali topilmagan.
+- 2022-yilgi so'rovga ko'ra, 15–24 yoshli hamma erkaklarning 40 foizi, ayollarning taxminan 13 foizi ishlagan ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)); bu yoshda ko'plar hali o'qiydi. Nogironligi bor yoshlarning bandligi bizga hali noma'lum: boshlang'ich holat ro'yxatga olishda yoziladi.
+- Aholining 90 foizi internetdan foydalanadi (2024, [Jahon banki, 2026](https://data.worldbank.org/country/uzbekistan)), lekin bu uyda kompyuter borligini ham, nogironligi bor odamlarning ahvolini ham ko'rsatmaydi: ehtiyoj qabulda so'raladi. Raqam 6-bo'limdagi «internet puli qatnashchilarning yarmiga» degan taxminni kuchsizlantiradi.
+- 341-son qaror bo'yicha kursni tugatgan va ish topganlar soni ham bizga noma'lum: loyiha o'z qatnashchilari natijasini birinchi guruhdan boshlab o'zi sanaydi.
 
 ## 2. Maqsadli guruh
 
@@ -162,4 +162,5 @@ Katta variantga bazada mos fond hali yo'q.
 ## Manbalar
 
 - `tashkilot/faktlar.yaml`; [narxlar.md](../shablonlar/narxlar.md) (1 dollar = 12 071 so'm, Markaziy bank, 2026-12-22).
-- Veb-manba ochilmagan: statistika va qaror matni havolasi keyin qo'shiladi.
+- [Statistika](dalillar/konsepsiya-raqamlari.md), 2026-12-22 da ochilgan: Milliy statistika qo'mitasi, [O'zbekiston Respublikasida ijtimoiy himoya 2025-yil uchun](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf), 2026; Jahon banki, [Uzbekistan Country Gender Assessment](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf), 2024 va [World Development Indicators](https://data.worldbank.org/country/uzbekistan), 2026.
+- 341-son qaror matni hali ochilmagan, havolasi keyin qo'shiladi.
