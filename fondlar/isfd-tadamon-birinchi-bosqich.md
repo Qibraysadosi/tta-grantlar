@@ -17,6 +17,7 @@ manbalar:
 tekshirilgan: 2026-12-22
 ishonch: orta
 holat: yopiq
+birinchi_tekshiruv: 2026-12-22
 qayta_korish: null
 ---
 

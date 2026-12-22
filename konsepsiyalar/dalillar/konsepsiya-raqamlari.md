@@ -2,6 +2,8 @@
 
 Yangilandi: 2026-12-22. K01–K07 da raqam kutayotgan 31 joyning har biriga javob. S-kodlar [raqamlar bankidan](statistika.md) olingan: u yerda raqam o'zgarsa, shu gap ham yangilanadi.
 
+**O'zgardi (2026-12-22, mustaqil tekshiruvdan keyin).** Ko'chiriladigan matni yangilangan joylar: K01-4, K01-5, K02-2, K03-1, K03-2, K03-4, K03-5, K04-1, K05-1, K05-3, K06-5, K07-1, K07-5; yangi joy: K07-6. Shu kuni 05:24 (UTC) gacha ko'chirilgan gaplar shu ro'yxat bo'yicha almashtiriladi. Eng muhimlari: K03-5 («har bir yangi bog'cha», «mehnat bozoriga»), K04-1 (gap olib tashlanadi), K05-1 (Toshkent shahri va viloyatida norasmiylik eng past), K07-1 (qaytganlar emas, ketganlar soni).
+
 **Nima ko'chiriladi.** Konsepsiya va arizaga faqat «Qo'yiladigan matn» yoki «Muqobil gap» ko'chadi, «Eslatma» ko'chmaydi. Shuning uchun asosiy cheklov (yil, hudud, «bizga hali ma'lum emas») matnning o'zida turadi: qisqartirganda uni olib tashlamang.
 
 - **To'ldirildi** — so'ralgan ko'rsatkich bor (hududi yoki yili boshqacha bo'lishi mumkin).

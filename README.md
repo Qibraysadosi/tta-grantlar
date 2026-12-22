@@ -14,7 +14,7 @@ Bu yerdagi hamma ariza — **loyiha**: hech biri hech qayerga yuborilmagan. Byud
 
 <!-- RAQAMLAR:BOSHI -->
 
-- Fond yozuvlari: **68** (mos-emas: 13, tekshirildi: 9, yangi: 42, yopiq: 4)
+- Fond yozuvlari: **68** (mos-emas: 13, tekshirildi: 36, yangi: 15, yopiq: 4)
 - Ochiq tanlovlar (oldinda): **3**
 - Konsepsiyalar: **12** / 12
 - Ariza loyihalari: **0** (75 balldan o'tgan: 0)

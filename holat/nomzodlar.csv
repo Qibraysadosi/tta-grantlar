@@ -56,16 +56,16 @@ F02-09,F02,1,Niderlandiya: Human Rights Fund va Matra (Markaziy Osiyo),yozildi,n
 F02-10,F02,1,Kanada: Canada Fund for Local Initiatives (O'zbekiston),navbatda,,,
 F02-11,F02,1,Avstraliya: Direct Aid Program (O'zbekiston),navbatda,,,
 F02-12,F02,3,Yangi Zelandiya: Embassy / Head of Mission Fund,navbatda,,,
-F02-13,F02,1,Polsha elchixonasi Toshkent: kichik grantlar (Polska pomoc),navbatda,,,
-F02-14,F02,1,Chexiya elchixonasi Toshkent: kichik mahalliy loyihalar,navbatda,,,
+F02-13,F02,1,Polsha elchixonasi Toshkent: kichik grantlar (Polska pomoc),yozildi,polsha-polska-pomoc,https://www.gov.pl/web/uzbekistan/z2,soatlik-0359 yozgan
+F02-14,F02,1,Chexiya elchixonasi Toshkent: kichik mahalliy loyihalar,yozildi,chexiya-elchixonasi-kichik-loyihalar,https://mzv.gov.cz/tashkent/ru/novosti/mlp_3.html,soatlik-0359 yozgan
 F02-15,F02,1,Chexiya: Transition Promotion Programme,navbatda,,,
-F02-16,F02,1,Slovakiya: SlovakAid mikrograntlari,navbatda,,,
+F02-16,F02,1,Slovakiya: SlovakAid mikrograntlari,yozildi,slovakaid-mikrograntlar,https://slovakaid.sk/en/microgrants/,soatlik-0359 yozgan
 F02-17,F02,2,Vengriya: Hungary Helps va elchixona grantlari,navbatda,,,
 F02-18,F02,1,Finlandiya: Fund for Local Cooperation (Markaziy Osiyo),navbatda,,,
 F02-19,F02,2,Norvegiya: Markaziy Osiyo uchun elchixona jamg'armasi,navbatda,,,
 F02-20,F02,1,Latviya: taraqqiyot hamkorligi grantlari (O'zbekiston),navbatda,,,
 F02-21,F02,1,Litva: Development Cooperation and Democracy Promotion Programme,navbatda,,,
-F02-22,F02,1,Estoniya: ESTDEV (Markaziy Osiyo),navbatda,,,
+F02-22,F02,1,Estoniya: ESTDEV (Markaziy Osiyo),yozildi,estdev-estoniya,https://estdev.ee/en/funding-and-procurements,soatlik-0359 yozgan
 F02-23,F02,2,Ruminiya: RoAid,navbatda,,,
 F02-24,F02,2,"Bolgariya: taraqqiyot yordami, elchixona loyihalari",navbatda,,,
 F02-25,F02,1,Italiya: AICS Toshkent ofisi,navbatda,,,
@@ -131,19 +131,19 @@ F03-39,F03,2,Joint SDG Fund,navbatda,,,
 F03-40,F03,2,UN-Habitat: tanlovlar,navbatda,,,
 F03-41,F03,3,WHO: fuqarolik jamiyati bilan hamkorlik,navbatda,,,
 F03-42,F03,2,UNEP: kichik loyihalar,navbatda,,,
-F04-01,F04,1,Yevropa Ittifoqi: O'zbekistonda fuqarolik jamiyatini qo'llab-quvvatlash (NDICI CSO),jarayonda,,,soatlik-0359
-F04-02,F04,1,"Yevropa Ittifoqi: inson huquqlari va demokratiya (NDICI HRD, O'zbekiston)",jarayonda,,,soatlik-0359
-F04-03,F04,1,Erasmus+ Capacity Building in VET (Markaziy Osiyo),jarayonda,,,soatlik-0359
-F04-04,F04,1,Erasmus+ Capacity Building in Youth,jarayonda,,,soatlik-0359
+F04-01,F04,1,Yevropa Ittifoqi: O'zbekistonda fuqarolik jamiyatini qo'llab-quvvatlash (NDICI CSO),yozildi,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,https://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launched-support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_en,
+F04-02,F04,1,"Yevropa Ittifoqi: inson huquqlari va demokratiya (NDICI HRD, O'zbekiston)",yozildi,yevropa-ittifoqi-inson-huquqlari-ozbekiston,https://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launched-support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_en,
+F04-03,F04,1,Erasmus+ Capacity Building in VET (Markaziy Osiyo),yozildi,erasmus-cb-vet-kasbiy-talim,https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-vet,
+F04-04,F04,1,Erasmus+ Capacity Building in Youth,yozildi,erasmus-cb-youth-yoshlar,https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-youth,
 F04-05,F04,2,Erasmus+ Capacity Building in Higher Education,navbatda,,,
 F04-06,F04,2,Erasmus+ Virtual Exchanges,navbatda,,,
 F04-07,F04,3,European Solidarity Corps,navbatda,,,
 F04-08,F04,2,Horizon Europe: O'zbekiston tashkilotlari ishtiroki,navbatda,,,
 F04-09,F04,2,SWITCH-Asia,navbatda,,,
-F04-10,F04,1,European Endowment for Democracy,jarayonda,,,soatlik-0359
+F04-10,F04,1,European Endowment for Democracy,yozildi,yevropa-demokratiya-jamgarmasi-eed,https://democracyendowment.eu/support,
 F04-11,F04,1,GIZ Uzbekistan: mahalliy grantlar va hamkorlar,navbatda,,,
 F04-12,F04,2,GIZ develoPPP,navbatda,,,
-F04-13,F04,1,DVV International: O'zbekiston va Markaziy Osiyo,jarayonda,,,soatlik-0359
+F04-13,F04,1,DVV International: O'zbekiston va Markaziy Osiyo,yozildi,dvv-international-ozbekiston,https://www.dvv-international.de/en/worldwide/asia/central-asia/uzbekistan,
 F04-14,F04,2,Konrad Adenauer Stiftung: Markaziy Osiyo,navbatda,,,
 F04-15,F04,2,Friedrich Ebert Stiftung: O'zbekiston,navbatda,,,
 F04-16,F04,2,Hanns Seidel Stiftung: Markaziy Osiyo,navbatda,,,
@@ -152,7 +152,7 @@ F04-18,F04,2,Friedrich Naumann Stiftung: Markaziy Osiyo,navbatda,,,
 F04-19,F04,2,Sparkassenstiftung: O'zbekiston,navbatda,,,
 F04-20,F04,1,Helvetas Uzbekistan,navbatda,,,
 F04-21,F04,1,Shveytsariya taraqqiyot va hamkorlik agentligi (SDC): Markaziy Osiyo,navbatda,,,
-F04-22,F04,1,British Council Uzbekistan: grant va hamkorlik,jarayonda,,,soatlik-0359
+F04-22,F04,1,British Council Uzbekistan: grant va hamkorlik,yozildi,britaniya-kengashi-ozbekiston,https://www.britishcouncil.org.ua/sites/default/files/disability_inclusion_partnerships_call_guidance_2026.pdf,qayta yozilgan matnni boshqa tekshiruvchi yo'riqnoma bilan solishtirsin
 F04-23,F04,2,British Council: Cultural Protection Fund,navbatda,,,
 F04-24,F04,3,Sida (Shvetsiya),navbatda,,,
 F04-25,F04,2,Swedish Institute: Creative Force va boshqa dasturlar,navbatda,,,
@@ -174,23 +174,23 @@ F04-40,F04,2,Internews: Markaziy Osiyo,navbatda,,,
 F04-41,F04,2,Search for Common Ground: Markaziy Osiyo,navbatda,,,
 F04-42,F04,3,DanChurchAid / Danish aid: Markaziy Osiyo,navbatda,,,
 F04-43,F04,2,Caritas: Markaziy Osiyo,navbatda,,,
-F05-01,F05,1,JICA Partnership Program (mahalliy texnik hamkorlik),jarayonda,,,soatlik-0359
+F05-01,F05,1,JICA Partnership Program (mahalliy texnik hamkorlik),yozildi,jica-hamkorlik-dasturi-jpp,https://www.jica.go.jp/english/activities/schemes/partner/partner.html,
 F05-02,F05,1,JICA Uzbekistan: ko'ngillilar va o'quv dasturlari,navbatda,,,
 F05-03,F05,2,Japan Foundation: grant dasturlari,navbatda,,,
-F05-04,F05,1,Nippon Foundation: xorijdagi loyihalar,jarayonda,,,soatlik-0359
+F05-04,F05,1,Nippon Foundation: xorijdagi loyihalar,yozildi,nippon-foundation-grantlari,https://en.nippon-foundation.or.jp/involved/grant,xorijiy NNTga ruxsat va qabul oynasi hali noma'lum
 F05-05,F05,2,Sasakawa Peace Foundation,navbatda,,,
 F05-06,F05,2,Toyota Foundation: International Grant Program,navbatda,,,
 F05-07,F05,3,Toshiba International Foundation,navbatda,,,
 F05-08,F05,3,Sumitomo Foundation,navbatda,,,
 F05-09,F05,3,Japan Water Forum Fund,navbatda,,,
 F05-10,F05,3,Keidanren Nature Conservation Fund,navbatda,,,
-F05-11,F05,1,KOICA Uzbekistan: fuqarolik jamiyati hamkorligi,jarayonda,,,soatlik-0359
-F05-12,F05,1,Korea Foundation: qo'llab-quvvatlash dasturlari,jarayonda,,,soatlik-0359
+F05-11,F05,1,KOICA Uzbekistan: fuqarolik jamiyati hamkorligi,yozildi,koica-fuqarolik-jamiyati-hamkorligi,https://www.koica.go.kr/koica_en/3451/subview.do,
+F05-12,F05,1,Korea Foundation: qo'llab-quvvatlash dasturlari,yozildi,korea-foundation-qollab-quvvatlash,https://www.kf.or.kr/kfEng/cm/cntnts/cntntsView.do?mi=2156&cntntsId=1648,
 F05-13,F05,1,Korea-Central Asia Cooperation Fund,navbatda,,,
 F05-14,F05,2,Good Neighbors: Markaziy Osiyo,navbatda,,,
 F05-15,F05,3,KOFIH,navbatda,,,
 F05-16,F05,2,Community Chest of Korea va Koreya xayriya fondlari: xorijiy loyihalar,navbatda,,,
-F05-17,F05,1,TIKA: O'zbekiston,jarayonda,,,soatlik-0359
+F05-17,F05,1,TIKA: O'zbekiston,yozildi,tika-toshkent-ofisi,https://tika.gov.tr/en/office/uzbekistan-tashkent-program-coordination-office/,
 F05-18,F05,2,YTB: loyihalarni qo'llab-quvvatlash,navbatda,,,
 F05-19,F05,2,Yunus Emre Instituti: O'zbekiston,navbatda,,,
 F05-20,F05,3,Turkic Culture and Heritage Foundation,navbatda,,,
@@ -209,7 +209,7 @@ F05-32,F05,3,Asia-Europe Foundation,navbatda,,,
 F05-33,F05,2,CAREC Institute: tadqiqot grantlari,navbatda,,,
 F05-34,F05,3,Asian Forest Cooperation Organization,navbatda,,,
 F05-35,F05,2,Heydar Aliyev Foundation (Ozarbayjon),navbatda,,,
-F05-36,F05,1,O'zbekiston va Ozarbayjon NNTlari uchun qo'shma grant tanlovi,jarayonda,,,soatlik-0359
+F05-36,F05,1,O'zbekiston va Ozarbayjon NNTlari uchun qo'shma grant tanlovi,yozildi,ozbekiston-ozarbayjon-qoshma-grant-tanlovi,https://ngo.gov.uz/contests/grant,"rasmiy manba topilmagan (faqat yangilik sayti); ngo.gov.uz brauzerda qaralsin, shundan keyin tekshirildi"
 F05-37,F05,2,Ozarbayjon: NNTlarni davlat tomonidan qo'llab-quvvatlash agentligi,navbatda,,,
 F05-38,F05,2,Markaziy Osiyo universiteti (UCA): dasturlar,navbatda,,,
 F05-39,F05,3,Qozog'iston: Bulat Utemuratov Foundation,navbatda,,,
@@ -217,16 +217,16 @@ F05-40,F05,2,Soros-Kazakhstan / Markaziy Osiyo dasturlari,navbatda,,,
 F05-41,F05,2,Eurasia Foundation of Central Asia,navbatda,,,
 F05-42,F05,3,Eurasian Development Bank: Digital Initiatives Fund,navbatda,,,
 F05-43,F05,3,Economic Cooperation Organization,navbatda,,,
-F06-01,F06,1,Islom taraqqiyot banki: NNTlar dasturi (Tadamon),jarayonda,,,soatlik-0359
-F06-02,F06,1,Islamic Solidarity Fund for Development,jarayonda,,,soatlik-0359
+F06-01,F06,1,Islom taraqqiyot banki: NNTlar dasturi (Tadamon),yozildi,islom-taraqqiyot-banki-tadamon,https://tadamon.community/grants,
+F06-02,F06,1,Islamic Solidarity Fund for Development,yozildi,isfd-tadamon-birinchi-bosqich,https://isfd.isdb.org/what-we-do/programs/ngos-empowerment-poverty-reduction-program-tadamon,
 F06-03,F06,2,Islom taraqqiyot banki: Transform Fund,navbatda,,,
 F06-04,F06,2,Islom taraqqiyot banki: Community Development / Waqf Fund,navbatda,,,
 F06-05,F06,2,IsDB: ayollar va yoshlar iqtisodiy imkoniyatlari dasturlari,navbatda,,,
 F06-06,F06,1,Qatar Fund for Development,navbatda,,,
 F06-07,F06,2,Qatar Charity,navbatda,,,
-F06-08,F06,1,Education Above All Foundation,jarayonda,,,soatlik-0359
-F06-09,F06,1,Silatech (yoshlar bandligi),navbatda,,,
-F06-10,F06,1,Dubai Cares,jarayonda,,,soatlik-0359
+F06-08,F06,1,Education Above All Foundation,yozildi,education-above-all-silatech,https://www.educationaboveall.org/our-programmes/silatech/become-partner,"faqat Silatech ko'rildi; Educate A Child, Al Fakhoora, ROTA hali o'rganilmagan"
+F06-09,F06,1,Silatech (yoshlar bandligi),yozildi,education-above-all-silatech,https://www.educationaboveall.org/our-programmes/silatech/become-partner,
+F06-10,F06,1,Dubai Cares,yozildi,dubai-cares,https://www.dubaicares.ae/partner-us/,
 F06-11,F06,2,Mohammed bin Rashid Al Maktoum Global Initiatives,navbatda,,,
 F06-12,F06,2,Khalifa bin Zayed Al Nahyan Foundation / Erth Zayed Philanthropies,navbatda,,,
 F06-13,F06,3,Abu Dhabi Fund for Development,navbatda,,,
@@ -237,11 +237,11 @@ F06-17,F06,2,KSrelief (Qirol Salmon markazi),navbatda,,,
 F06-18,F06,3,Saudi Fund for Development,navbatda,,,
 F06-19,F06,2,Alwaleed Philanthropies,navbatda,,,
 F06-20,F06,2,Misk Foundation,navbatda,,,
-F06-21,F06,1,OPEC Fund for International Development: grantlar,jarayonda,,,soatlik-0359
+F06-21,F06,1,OPEC Fund for International Development: grantlar,yozildi,opec-jamgarmasi-grantlar,https://opecfund.org/var/site/storage/original/application/3fb3fd4e24ee1fad84cdcafb204ff365.pdf,
 F06-22,F06,3,Kuwait Fund for Arab Economic Development,navbatda,,,
 F06-23,F06,2,International Islamic Charitable Organization (Quvayt),navbatda,,,
 F06-24,F06,2,Direct Aid / Rahma International (Quvayt),navbatda,,,
-F06-25,F06,1,ICESCO: dastur va grantlar,jarayonda,,,soatlik-0359
+F06-25,F06,1,ICESCO: dastur va grantlar,yozildi,icesco-hamkorlik,https://icesco.org/en/get-engaged/become-a-partner/,
 F06-26,F06,1,SESRIC: OIC-VET va salohiyat dasturlari,navbatda,,,
 F06-27,F06,1,Islamic Cooperation Youth Forum (ICYF),navbatda,,,
 F06-28,F06,2,AGFUND (Arab Gulf Programme for Development),navbatda,,,
@@ -257,8 +257,8 @@ F06-37,F06,3,Islamic Organization for Food Security,navbatda,,,
 F06-38,F06,3,Arab Bank for Economic Development,navbatda,,,
 F06-39,F06,3,Zakat House Kuwait,navbatda,,,
 F06-40,F06,2,Turkiye Diyanet Foundation,navbatda,,,
-F07-01,F07,1,Aga Khan Foundation: Markaziy Osiyo,jarayonda,,,soatlik-0359
-F07-02,F07,1,Eurasia Foundation,jarayonda,,,soatlik-0359
+F07-01,F07,1,Aga Khan Foundation: Markaziy Osiyo,yozildi,oga-xon-jamgarmasi,https://the.akdn/en/how-we-work/our-agencies/aga-khan-foundation/about-aga-khan-foundation,
+F07-02,F07,1,Eurasia Foundation,yozildi,eurasia-foundation,https://www.eurasia.org/what-we-do/,
 F07-03,F07,2,Charles Stewart Mott Foundation,navbatda,,,
 F07-04,F07,2,Ford Foundation,navbatda,,,
 F07-05,F07,2,Oak Foundation,navbatda,,,
@@ -269,13 +269,13 @@ F07-09,F07,2,Christensen Fund,navbatda,,,
 F07-10,F07,2,Global Innovation Fund,navbatda,,,
 F07-11,F07,2,Patrick J. McGovern Foundation,navbatda,,,
 F07-12,F07,2,Mozilla Foundation,navbatda,,,
-F07-13,F07,1,Internet Society Foundation,jarayonda,,,soatlik-0359
+F07-13,F07,1,Internet Society Foundation,yozildi,internet-society-foundation-scills,https://www.isocfoundation.org/grant-programme/scills-grant-programme/,faqat SCILLS ko'rildi; BOLT va boshqa dasturlari qoldi
 F07-14,F07,3,APNIC Foundation (ISIF Asia),navbatda,,,
-F07-15,F07,1,RIPE NCC Community Projects Fund,jarayonda,,,soatlik-0359
-F07-16,F07,1,Wikimedia Foundation: Community Fund,jarayonda,,,soatlik-0359
+F07-15,F07,1,RIPE NCC Community Projects Fund,yozildi,ripe-ncc-community-projects-fund,https://www.ripe.net/community/community-initiatives/cpf/call-for-applications/,
+F07-16,F07,1,Wikimedia Foundation: Community Fund,yozildi,wikimedia-community-fund,https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/General_Support_Fund,
 F07-17,F07,2,data.org,navbatda,,,
 F07-18,F07,2,Open Society Foundations,navbatda,,,
-F07-19,F07,1,National Endowment for Democracy,jarayonda,,,soatlik-0359
+F07-19,F07,1,National Endowment for Democracy,yozildi,aqsh-demokratiya-jamgarmasi-ned,https://www.ned.org/apply-for-grant/en/,
 F07-20,F07,2,Robert Bosch Stiftung,navbatda,,,
 F07-21,F07,2,Volkswagen Foundation,navbatda,,,
 F07-22,F07,3,Siemens Stiftung,navbatda,,,
@@ -290,12 +290,12 @@ F07-30,F07,2,Rockefeller Foundation,navbatda,,,
 F07-31,F07,3,Hewlett Foundation,navbatda,,,
 F07-32,F07,2,MetLife Foundation,navbatda,,,
 F07-33,F07,2,Citi Foundation,navbatda,,,
-F07-34,F07,1,The Pollination Project,jarayonda,,,soatlik-0359
+F07-34,F07,1,The Pollination Project,yozildi,pollination-project-daily-grants,https://thepollinationproject.org/apply/,
 F07-35,F07,1,Awesome Foundation,navbatda,,,
-F07-36,F07,1,Rotary Foundation: Global Grants,jarayonda,,,soatlik-0359
+F07-36,F07,1,Rotary Foundation: Global Grants,yozildi,rotary-global-grants,https://www.rotary.org/en/who-we-are/the-rotary-foundation,dastur shartlari ochilmagan; rotary.org shartlar sahifasi o'qilgach tekshiriladi
 F07-37,F07,2,Lions Clubs International Foundation,navbatda,,,
 F07-38,F07,1,GlobalGiving,navbatda,,,
-F07-39,F07,1,Addax and Oryx Foundation,jarayonda,,,soatlik-0359
+F07-39,F07,1,Addax and Oryx Foundation,yozildi,addax-oryx-foundation,https://addax-oryx-foundation.org/en/submit-a-project,
 F07-40,F07,2,Medicor Foundation,navbatda,,,
 F07-41,F07,2,Fidel Gotz Foundation,navbatda,,,
 F07-42,F07,2,Trust for Mutual Understanding,navbatda,,,
@@ -371,11 +371,11 @@ F08-54,F08,3,Mailchimp: notijorat chegirmasi,navbatda,,,
 F08-55,F08,2,Nestle Needs YOUth,navbatda,,,
 F08-56,F08,3,Accenture: Skills to Succeed,navbatda,,,
 F08-57,F08,2,Wikipedia Education Program va ochiq ta'lim vositalari,navbatda,,,
-F09-01,F09,1,Disability Rights Fund / Disability Rights Advocacy Fund,jarayonda,,,soatlik-0359
-F09-02,F09,1,Abilis Foundation,jarayonda,,,soatlik-0359
+F09-01,F09,1,Disability Rights Fund / Disability Rights Advocacy Fund,yozildi,disability-rights-fund,https://www.disabilityrightsfund.org/for-grantseekers/,
+F09-02,F09,1,Abilis Foundation,yozildi,abilis-fondi,https://www.abilis.fi/hae-rahoitusta?lang=en,
 F09-03,F09,2,CBM Global,navbatda,,,
 F09-04,F09,2,Light for the World,navbatda,,,
-F09-05,F09,1,UN Partnership on the Rights of Persons with Disabilities (UN Global Disability Fund),jarayonda,,,soatlik-0359
+F09-05,F09,1,UN Partnership on the Rights of Persons with Disabilities (UN Global Disability Fund),yozildi,bmt-global-disability-fund,https://globaldisabilityfund.org/funding-calls/,
 F09-06,F09,2,Humanity and Inclusion: Markaziy Osiyo,navbatda,,,
 F09-07,F09,2,Liliane Foundation,navbatda,,,
 F09-08,F09,2,Zero Project: Impact Transfer,navbatda,,,
@@ -384,10 +384,10 @@ F09-10,F09,3,ATscale / assistiv texnologiyalar,navbatda,,,
 F09-11,F09,2,Global Disability Innovation Hub,navbatda,,,
 F09-12,F09,3,Special Olympics,navbatda,,,
 F09-13,F09,2,Open Society: nogironlik va inklyuziya dasturlari,navbatda,,,
-F09-14,F09,1,Global Fund for Women,jarayonda,,,soatlik-0359
+F09-14,F09,1,Global Fund for Women,yozildi,global-fund-for-women,https://www.globalfundforwomen.org/faqs/,
 F09-15,F09,2,Mama Cash,navbatda,,,
 F09-16,F09,1,Women's Fund Asia,navbatda,,,
-F09-17,F09,1,FRIDA Young Feminist Fund,jarayonda,,,soatlik-0359
+F09-17,F09,1,FRIDA Young Feminist Fund,yozildi,frida-yosh-feministlar-fondi,https://youngfeministfund.org/how-to-apply/,
 F09-18,F09,2,Urgent Action Fund (Asia and Pacific),navbatda,,,
 F09-19,F09,2,Women's International League / WECF,navbatda,,,
 F09-20,F09,3,Cartier Women's Initiative,navbatda,,,
@@ -400,7 +400,7 @@ F09-26,F09,2,"Goldman Sachs 10,000 Women",navbatda,,,
 F09-27,F09,1,Youth Business International,navbatda,,,
 F09-28,F09,1,Generation Unlimited (UNICEF),navbatda,,,
 F09-29,F09,2,International Youth Foundation,navbatda,,,
-F09-30,F09,1,Global Youth Mobilization,jarayonda,,,soatlik-0359
+F09-30,F09,1,Global Youth Mobilization,yozildi,global-youth-mobilization,https://globalyouthmobilization.org/youth-led-solutions-open-call/,
 F09-31,F09,2,Global Changemakers,navbatda,,,
 F09-32,F09,2,Peace First,navbatda,,,
 F09-33,F09,1,Junior Achievement: O'zbekiston,navbatda,,,
@@ -413,17 +413,17 @@ F09-39,F09,2,Freedom Fund,navbatda,,,
 F09-40,F09,2,World Scout / Commonwealth yoshlar jamg'armalari,navbatda,,,
 F09-41,F09,2,Learning Planet Institute: Youth Fellowship,navbatda,,,
 F09-42,F09,2,MasterPeace / yoshlar tashabbuslari mikrograntlari,navbatda,,,
-F10-01,F10,1,UNESCO King Hamad Bin Isa Al-Khalifa Prize (ta'limda AKT),jarayonda,,,soatlik-0359
-F10-02,F10,1,"UNESCO savodxonlik mukofotlari (King Sejong, Confucius)",jarayonda,,,soatlik-0359
+F10-01,F10,1,UNESCO King Hamad Bin Isa Al-Khalifa Prize (ta'limda AKT),yozildi,unesco-king-hamad-mukofoti,https://www.unesco.org/en/prizes/ict-education,
+F10-02,F10,1,"UNESCO savodxonlik mukofotlari (King Sejong, Confucius)",yozildi,unesco-savodxonlik-mukofotlari,https://www.unesco.org/en/prizes/literacy,
 F10-03,F10,1,UNESCO Prize for Girls' and Women's Education,navbatda,,,
 F10-04,F10,2,UNESCO-Japan Prize on Education for Sustainable Development,navbatda,,,
 F10-05,F10,2,UNESCO-Hamdan Prize for Teacher Development,navbatda,,,
-F10-06,F10,1,UNESCO/Emir Jaber Al Sabah Prize: nogironligi bor shaxslar uchun raqamli imkoniyat,jarayonda,,,soatlik-0359
+F10-06,F10,1,UNESCO/Emir Jaber Al Sabah Prize: nogironligi bor shaxslar uchun raqamli imkoniyat,yozildi,unesco-emir-jaber-mukofoti,https://www.unesco.org/en/prizes/jaber,
 F10-07,F10,1,WISE Prize / WISE Awards,navbatda,,,
-F10-08,F10,1,HundrED Global Collection,jarayonda,,,soatlik-0359
+F10-08,F10,1,HundrED Global Collection,yozildi,hundred-global-collection,https://hundred.org/en/collections/hundred-global-collection-2028,
 F10-09,F10,1,Zayed Sustainability Prize,navbatda,,,
-F10-10,F10,1,MIT Solve,jarayonda,,,soatlik-0359
-F10-11,F10,1,World Summit Awards,jarayonda,,,soatlik-0359
+F10-10,F10,1,MIT Solve,yozildi,mit-solve-global-challenges,https://solve.mit.edu/challenges/2027-global-learning-challenge,"tekshiruv chala: ariza beruvchi, geografiya va summa tasdiqlanmagan"
+F10-11,F10,1,World Summit Awards,yozildi,world-summit-awards,https://wsa-global.org/contest-global-award/participate-submission-guide/,
 F10-12,F10,1,WSIS Prizes,navbatda,,,
 F10-13,F10,3,Skoll Award,navbatda,,,
 F10-14,F10,2,Elevate Prize,navbatda,,,
@@ -453,26 +453,26 @@ F10-37,F10,2,Eurasian Digital / «Raqamli Markaziy Osiyo» mukofotlari,navbatda,
 F10-38,F10,2,Global Education Awards / GESS,navbatda,,,
 F10-39,F10,2,World Habitat Awards,navbatda,,,
 F10-40,F10,3,Right Livelihood Award,navbatda,,,
-F11-01,F11,1,Erasmus+ CBVET: sherik sifatida qatnashish,navbatda,,,
-F11-02,F11,1,Erasmus+ CB Youth: sherik sifatida qatnashish,navbatda,,,
+F11-01,F11,1,Erasmus+ CBVET: sherik sifatida qatnashish,yozildi,erasmus-cb-vet-kasbiy-talim,https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-vet,F04-03 bilan bitta yozuv
+F11-02,F11,1,Erasmus+ CB Youth: sherik sifatida qatnashish,yozildi,erasmus-cb-youth-yoshlar,https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-youth,F04-04 bilan bitta yozuv
 F11-03,F11,2,Erasmus+ CBHE: universitetlar bilan sherik,navbatda,,,
 F11-04,F11,1,YI tanlovlarida yirik xalqaro NNT bilan sheriklik (O'zbekiston),navbatda,,,
 F11-05,F11,2,Horizon Europe: ijtimoiy fanlar bo'yicha konsorsium,navbatda,,,
 F11-06,F11,1,BMT agentliklari ijrochi hamkorlari tanlovi (UNPP),navbatda,,,
-F11-07,F11,1,AQSh hukumati tashqi yordam dasturlari: bugungi holat,jarayonda,,,soatlik-0359
+F11-07,F11,1,AQSh hukumati tashqi yordam dasturlari: bugungi holat,yozildi,usaid-aqsh-tashqi-yordami,https://oig.usaid.gov/sites/default/files/2026-11/Top%20Management%20Challenges%20Facing%20U.S.%20Foreign%20Assistance%20in%20Fiscal%20Year%202027.pdf,
 F11-08,F11,2,AQSh Davlat departamenti J/TIP va DRL tanlovlari,navbatda,,,
-F11-09,F11,1,American Councils: O'zbekiston dasturlari,jarayonda,,,soatlik-0359
+F11-09,F11,1,American Councils: O'zbekiston dasturlari,yozildi,american-councils-ozbekiston,https://uzbekistan.americancouncils.org/programs,
 F11-10,F11,2,IREX: Markaziy Osiyo dasturlari,navbatda,,,
 F11-11,F11,2,Winrock International: Markaziy Osiyo,navbatda,,,
 F11-12,F11,1,GIZ: konsorsium va ijrochi shartnomalar,navbatda,,,
 F11-13,F11,2,OTB texnik yordam konsultatsiyalari: mahalliy NNT ishtiroki,navbatda,,,
 F11-14,F11,2,Jahon banki loyihalari: konsalting va NNT shartnomalari,navbatda,,,
-F11-15,F11,1,KOICA va Koreya NNTlari (KCOC) bilan sheriklik,navbatda,,,
-F11-16,F11,1,JICA JPP: Yaponiya tashkiloti bilan sheriklik,navbatda,,,
-F11-17,F11,1,SlovakAid: slovak NNT bilan sheriklik,jarayonda,,,soatlik-0359
-F11-18,F11,1,Czech Development Agency: chex NNT bilan sheriklik,jarayonda,,,soatlik-0359
-F11-19,F11,1,Polish Aid: polyak NNT bilan sheriklik,jarayonda,,,soatlik-0359
-F11-20,F11,1,ESTDEV: eston NNT bilan sheriklik,jarayonda,,,soatlik-0359
+F11-15,F11,1,KOICA va Koreya NNTlari (KCOC) bilan sheriklik,yozildi,koica-fuqarolik-jamiyati-hamkorligi,https://www.koica.go.kr/koica_en/3451/subview.do,F05-11 bilan bitta yozuv
+F11-16,F11,1,JICA JPP: Yaponiya tashkiloti bilan sheriklik,yozildi,jica-hamkorlik-dasturi-jpp,https://www.jica.go.jp/english/activities/schemes/partner/partner.html,F05-01 bilan bitta yozuv
+F11-17,F11,1,SlovakAid: slovak NNT bilan sheriklik,navbatda,,,mikrogranti yozilgan (slovakaid-mikrograntlar); slovak tashkiloti yetakchi bo'ladigan tanlov hali o'rganilmagan
+F11-18,F11,1,Czech Development Agency: chex NNT bilan sheriklik,navbatda,,,elchixona granti yozilgan (chexiya-elchixonasi-kichik-loyihalar); chex tashkiloti yetakchi bo'ladigan tanlov hali o'rganilmagan
+F11-19,F11,1,Polish Aid: polyak NNT bilan sheriklik,navbatda,,,yordam dasturi yozilgan (polsha-polska-pomoc); polyak tashkiloti yetakchi bo'ladigan tanlov hali o'rganilmagan
+F11-20,F11,1,ESTDEV: eston NNT bilan sheriklik,yozildi,estdev-estoniya,https://estdev.ee/en/funding-and-procurements,F02-22 bilan bitta yozuv
 F11-21,F11,1,Latviya: latviyalik NNT bilan sheriklik,navbatda,,,
 F11-22,F11,2,Litva: litvalik NNT bilan sheriklik,navbatda,,,
 F11-23,F11,2,Germaniya BMZ/Engagement Global (bengo): nemis NNT bilan sheriklik,navbatda,,,
@@ -492,3 +492,6 @@ F11-36,F11,2,Yevropa Ittifoqi: Central Asia Invest / Global Gateway ko'nikmalar 
 F08-58,F08,1,AWS Educate va AWS Academy (o'quv markazlari uchun),navbatda,,,
 F01-46,F01,1,"Davlat organiga tashabbusli loyiha: tanlovsiz ijtimoiy sheriklik shartnomasi (O'RQ-376, 135-son nizom)",navbatda,,,
 F02-46,F02,1,AQSh: Alumni Engagement Innovation Fund (AEIF) 2026,navbatda,,,
+F04-44,F04,1,"Yevropa Ittifoqi: korrupsiyaga qarshi tashabbuslar uchun kichik grantlar (O'zbekiston, 2026)",navbatda,,https://www.eeas.europa.eu/delegations/uzbekistan/small-grants-competition-anti-corruption-initiatives-among-civil-society-institutions_en,"vakolatxona sayti qidiruvida ko'rindi (2026-04-13), ochilmagan"
+F04-45,F04,2,British Council: English and Inclusion Partnerships grants,navbatda,,,"qidiruvda ko'rindi, ochilmagan; O'zbekiston kirishi noma'lum"
+F06-41,F06,1,Islom taraqqiyot banki: Local Civil Society Grant,navbatda,,,"Tadamon o'rganilganda risolasi ko'rindi, ochilmagan"
