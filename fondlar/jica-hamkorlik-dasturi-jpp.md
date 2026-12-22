@@ -15,7 +15,7 @@ hamkor_moliya: null
 muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [noaniq]
-ariza_usuli: "loyiha taklifini Yaponiyadagi tashkilot JICA'ga beradi"
+ariza_usuli: "loyiha taklifini Yaponiyadagi tashkilot JICAga beradi"
 royxatdan_otish: null
 manbalar:
   - "https://www.jica.go.jp/english/activities/schemes/partner/partner.html"
@@ -37,7 +37,7 @@ Yaponiyadagi tashkilotlar: nodavlat notijorat tashkilotlari (NNT), universitetla
 
 Loyiha o'tadigan davlatga ikki shart qo'yilgan:
 
-- hukumat JPP ni qabul qilishga rozi bo'lgan;
+- hukumat JPPni qabul qilishga rozi bo'lgan;
 - u yerda JICA yoki uning ko'ngillilar xizmati (JOCV) ofisi bor.
 
 O'zbekiston nomma-nom aytilmagan, davlatlar ro'yxati ham berilmagan.
@@ -52,7 +52,7 @@ Summa, loyiha davomiyligi, o'z hissa va taqiqlangan xarajatlar yozilmagan.
 
 ## Qanday ariza beriladi
 
-1. Yapon tashkiloti loyiha taklifini JICA'ga beradi.
+1. Yapon tashkiloti loyiha taklifini JICAga beradi.
 2. Ish boshlanishidan oldin uni qabul qiluvchi davlat hukumati ma'qullaydi ([dastur sahifasi](https://www.jica.go.jp/english/activities/schemes/partner/partner.html)).
 
 Muddat, til, shakl va tanlash mezonlari aytilmagan.
@@ -65,7 +65,7 @@ Markaziy Osiyo bo'yicha misol topilmadi. Sahifadagi to'rt loyiha Kambodja, Nepal
 
 ## UZTIRA uchun
 
-Mos konsepsiya belgilanmadi: kasbiy ta'lim, bandlik va nogironlik sahifada tilga olinmagan. Yapon sherik topilsa, mavzu u bilan kelishiladi. Yaponiyaga bevosita ariza berish mumkin bo'lgan yo'l — elchixonaning [«Kusanone» grantlari](yaponiya-elchixonasi-kusanone.md).
+Mos konsepsiya belgilanmadi: kasbiy ta'lim, bandlik va nogironlik sahifada tilga olinmagan. Yapon sherik topilsa, mavzu u bilan kelishiladi. O'zimiz bevosita ariza bera oladigan Yaponiya dasturi — elchixonaning [«Kusanone» grantlari](yaponiya-elchixonasi-kusanone.md).
 
 | Mezon | Ball | Dalil |
 |---|---|---|
@@ -84,4 +84,4 @@ Mos konsepsiya belgilanmadi: kasbiy ta'lim, bandlik va nogironlik sahifada tilga
 - **Davlat roziligi.** Hukumat ma'qullamaguncha loyiha boshlanmaydi.
 - **Ma'lumot eski.** Sahifa uch yildan ortiq vaqtdan beri yangilanmagan.
 
-Aniqlash kerak: O'zbekiston JPP ga rozi bo'lgan davlatlar qatorida bormi; 2027-yilgi qabul muddati; loyiha turlari, summasi va davomiyligi; mahalliy sherikka shartlar; O'zbekistonda oldin bajarilgan JPP loyihalari va ularning yapon ijrochilari.
+Aniqlash kerak: O'zbekiston JPPga rozi bo'lgan davlatlar qatorida bormi; 2027-yilgi qabul muddati; loyiha turlari, summasi va davomiyligi; mahalliy sherikka shartlar; O'zbekistonda oldin bajarilgan JPP loyihalari va ularning yapon ijrochilari.

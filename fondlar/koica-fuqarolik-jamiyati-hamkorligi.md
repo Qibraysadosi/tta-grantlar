@@ -94,4 +94,4 @@ K01 (kasbga o'qitish) kambag'allikni kamaytirish maqsadiga, K02 (nogironligi bor
 - **Ma'lumot eskirgan bo'lishi mumkin.** Sahifada yangilangan sana yo'q.
 - **O'z hissa.** 8:2 nisbatning bir qismi mahalliy sherikka tushishi mumkin.
 
-Aniqlash kerak: O'zbekiston hamkor davlatlar ro'yxatida bormi; KOICA'ning O'zbekistondagi vakolatxonasi mahalliy NNTlar bilan bevosita ishlaydimi; 2027-yilgi tanlov sanasi va eng ko'p summa; mahalliy sherikka shartlar; O'zbekistonda ishlayotgan Koreya NNTlari.
+Aniqlash kerak: O'zbekiston hamkor davlatlar ro'yxatida bormi; KOICAning O'zbekistondagi vakolatxonasi mahalliy NNTlar bilan bevosita ishlaydimi; 2027-yilgi tanlov sanasi va eng ko'p summa; mahalliy sherikka shartlar; O'zbekistonda ishlayotgan Koreya NNTlari.

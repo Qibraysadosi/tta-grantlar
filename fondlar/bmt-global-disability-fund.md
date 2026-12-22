@@ -12,10 +12,11 @@ manbalar:
   - "https://globaldisabilityfund.org/faq/"
   - "https://globaldisabilityfund.org/funding-calls/"
   - "https://globaldisabilityfund.org/our_programmes/"
+  - "https://globaldisabilityfund.org/programme/uzbekistan/"
 tekshirilgan: 2026-12-22
 ishonch: past
 holat: mos-emas
-qayta_korish: 2027-01
+qayta_korish: null
 ---
 
 ## Qisqacha
@@ -24,6 +25,6 @@ Global Disability Fund — BMTning 13 agentligi, hukumatlar, nogironligi bor sha
 
 Mos emas: arizani faqat jamg'armada qatnashadigan BMT tashkilotlari beradi. Ular taklifni hukumat va nogironligi bor shaxslar tashkilotlari bilan birga tayyorlaydi. Yangi tur ochilganda chaqiruv BMTning mamlakatlardagi doimiy muvofiqlashtiruvchilariga yuboriladi. Umumiy nodavlat notijorat tashkilot (NNT) uchun rol yozilmagan ([savol-javoblar](https://globaldisabilityfund.org/faq/)). Tanlovlar sahifasida ochig'i yo'q: 2011-, 2014-, 2018- va 2020-yillarda boshlangan to'rt tur ham, muddati 2025-yil 1-iyunda tugagan maxsus tanlov ham yopilgan ([tanlovlar](https://globaldisabilityfund.org/funding-calls/)).
 
-O'zbekistonda esa jamg'armaning dasturi bor: nogironligi bor bolalar, yoshlar va ayollarga ijtimoiy xizmat ko'rsatishni inson huquqlari asosida o'zgartirish. Unga «ochiq» belgisi qo'yilgan ([dasturlar](https://globaldisabilityfund.org/our_programmes/)); bu ariza qabuli emas, dasturning holati. Mavzu bizning K02 konsepsiyamizga yaqin. Mahalliy NNT uchun yo'l faqat dasturni yurituvchi BMT agentligi orqali bo'lishi mumkin; tartibi bu sahifalarda yozilmagan. Dastur ishlayotgani uchun qayta ko'rish yanvarga qo'yildi.
+Jamg'arma O'zbekistondagi 1,1 mln AQSh dollarlik dasturga pul bergan: nogironligi bor bolalar, yoshlar va ayollarga ijtimoiy xizmat ko'rsatishni inson huquqlari asosida o'zgartirish. Ijrochilar — BMTning Bolalar jamg'armasi (UNICEF), Aholishunoslik jamg'armasi (UNFPA) va Taraqqiyot dasturi (UNDP). Sahifada «ochiq» belgisi turibdi, lekin muddati 2021-yil 27-fevraldan 2026-yil 31-yanvargacha deb yozilgan, uzaytirilgani aytilmagan ([O'zbekiston dasturi](https://globaldisabilityfund.org/programme/uzbekistan/)). Mahalliy hamkorlar — davlat idoralari va nogironligi bor shaxslar tashkilotlari, masalan Toshkentdagi «Sharoit plus» NNTi. Umumiy NNT, kichik grant yoki ijrochi tanlovi haqida gap yo'q. Mavzu K02 konsepsiyamizga yaqin: yangi dastur ochilsa, shunday tashkilot bilan sherik bo'lish mumkin (bizning taxminimiz).
 
-Ishonch past, chunki keyingi tur vaqti noma'lum. Aniqlash kerak: O'zbekistondagi dasturni qaysi agentliklar yuritadi, u qachon tugaydi, mahalliy ijrochi tanlanadimi.
+Ishonch past, chunki keyingi tur vaqti noma'lum. Aniqlash kerak: O'zbekistondagi dastur uzaytirilganmi, yangisi rejalashtirilganmi.

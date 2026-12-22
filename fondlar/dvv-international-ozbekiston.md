@@ -21,7 +21,7 @@ manbalar:
   - "https://www.dvv-international.de/en/worldwide/asia/central-asia/uzbekistan"
 tekshirilgan: 2026-12-22
 ishonch: past
-moslik_bali: 58
+moslik_bali: 60
 mehnat_hajmi: orta
 holat: yangi
 konsepsiyalar: [K03, K12]
@@ -41,7 +41,7 @@ Ariza tartibi va hamkorga talablar yozilmagan. Tanlangan hamkor tashkilotlar sal
 
 ## Nimani moliyalashtiradi va qancha
 
-Summa, valyuta, muddat va o'z hissasi ko'rsatilmagan. Sahifadan ikki yordam turi ko'rinadi: hamkor tashkilot salohiyatini oshirish va birgalikda ta'lim dasturi yaratish. Hamkorga to'g'ridan-to'g'ri pul berilishi aytilmagan.
+Summa, valyuta, muddat va o'z hissasi ko'rsatilmagan. Sahifadan uch yordam turi ko'rinadi: kattalar ta'limi markazlarini rivojlantirish, uch hududda ko'p yo'nalishli o'quv dasturlarini yo'lga qo'yish va tanlangan hamkor tashkilotlar salohiyatini oshirish. Hamkorga to'g'ridan-to'g'ri pul berilishi aytilmagan.
 
 ## Qanday ariza beriladi
 
@@ -57,18 +57,18 @@ Rasmiy sahifadagi hamkorlar, yil va summalarsiz ([ro'yxat](https://www.dvv-inter
 
 ## UZTIRA uchun
 
-Maqsadli guruhlar bir xil: yoshlar va ayollar. Shuning uchun K03 (kam ta'minlangan ayollar uchun kasb) va K12 (yoshlar bandligi) yaqin turadi. Kattalarni o'qitish tajribasi hamkor o'quv markazlarida bor. Real yo'l — grant so'rash emas, birgalikdagi o'quv dasturini taklif qilish yoki DVV International loyihasida mahalliy ijrochi bo'lish.
+Maqsadli guruhlar bir xil: yoshlar va ayollar. Shuning uchun K03 (kam ta'minlangan ayollar uchun kasb) va K12 (yoshlar bandligi) yaqin turadi. Kattalarni o'qitish tajribasi hamkor o'quv markazlarida bor, DVV International esa aynan kattalar ta'limi markazlarini rivojlantiradi. Real yo'l — grant so'rash emas, birgalikdagi o'quv dasturini taklif qilish yoki DVV International loyihasida mahalliy ijrochi bo'lish.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 24 | Muhtoj yoshlar va ayollar uchun ta'lim; kasb va bandlik nomma-nom aytilmagan |
+| Mavzu mosligi (30) | 26 | Muhtoj yoshlar va ayollar uchun ta'lim — ikki yo'nalishga bevosita; kasb va bandlik nomma-nom aytilmagan |
 | Ariza beruvchi mosligi (20) | 7 | Mahalliy NNTlar hamkor, lekin tanlash sharti yozilmagan |
 | Geografiya (15) | 14 | Ofis Toshkentda; ish Samarqand, Nukus va Farg'onada |
 | Grant hajmi (10) | 5 | Hajm e'lon qilinmagan |
 | Muddat qulayligi (10) | 3 | Qabul va muddat yo'q |
 | Yutish ehtimoli (10) | 2 | Ochiq tanlov yo'q, hamkorlar doirasi shakllangan |
 | Ariza mehnati (5) | 3 | Rasmiy shakl yo'q; qisqa hamkorlik taklifi yetishi mumkin (taxmin) |
-| **Jami** | **58** | |
+| **Jami** | **60** | |
 
 ## Xavf va cheklovlar
 

@@ -21,7 +21,7 @@ konsepsiyalar: [K09]
 Rasmiy sahifa bo'yicha ([HundrED](https://hundred.org/en/collections/hundred-global-collection-2028)):
 
 - **Kimlar:** tashkilot turi va mamlakat bo'yicha cheklov yozilmagan, yangilik egasi o'zi topshiradi.
-- **Mavzu:** maktab ta'limi («K12»). Kattalarni kasbga o'qitish kirmaydi.
+- **Mavzu:** maktab ta'limi («K12»). Kattalar haqida sahifada gap yo'q; «K12» va «1000 dan ortiq bola» shartlariga ko'ra kattalar kasb kurslari to'g'ri kelmaydi (bizning xulosamiz).
 - **Yangilik:** kamida bir yildan beri amalda va 1000 dan ortiq bolaga yetgan.
 - **Nima beradi:** 100 talik to'plamga kirish, HundrED akademiyasi tasdig'i, hisobotda o'rin, anjumanga taklif. Pul mukofoti aytilmagan.
 - **O'z hissa va to'lov:** yozilmagan.
@@ -44,7 +44,7 @@ Ikkita, ballari e'lon qilinmagan:
 1. **Ta'sir** — yangilik o'z sharoitida foydali yaxshilanish beradi.
 2. **Kengayish** — o'sib boryapti yoki boshqa joyga oson ko'chadi.
 
-Dastlabki saralash 2027-yil 3-mayda. HundrED akademiyasi baholashi 31-mayga qo'yilgan (sana aniqlashtiriladi). Natija arizachiga yoz oxirida, ommaga kuzda ma'lum qilinadi.
+Dastlabki saralash 2027-yil 3-mayga, HundrED akademiyasi baholashi 31-mayga qo'yilgan (ikkala sana ham aniqlashtiriladi). Natija arizachiga yoz oxirida, ommaga kuzda ma'lum qilinadi.
 
 ## Ariza shakli
 
@@ -61,7 +61,7 @@ Egasi uchun taklif etilgan jadval:
 | Qachongacha | Nima qilish kerak |
 |---|---|
 | 2027-yil 31-yanvar | Markazlardan boshlangan sana va bolalar sonini olish. **1000 dan kam yoki bir yildan oz bo'lsa — to'xtash: tanlov mos emas** |
-| 2027-yil 15-mart | Ta'sir dalillarini yig'ish; ariza kim nomidan berilishini kelishish (markaz yoki UZTIRA) |
+| 2027-yil 15-mart | Ta'sir dalillarini yig'ish; UZTIRAning rolini markazlar bilan yozma kelishish (ariza UZTIRA nomidan beriladi, to'garaklarni markazlar olib borishi ochiq yoziladi) |
 | 2027-yil 15-aprel | Shakl matnini tayyorlab, ichki tekshiruvdan o'tkazish |
 | 2027-yil 30-aprel | Topshirish |
 

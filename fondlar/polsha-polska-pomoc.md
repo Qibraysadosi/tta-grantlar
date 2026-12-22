@@ -1,8 +1,8 @@
 ---
 nomi: "Polsha rivojlanish hamkorligi («Polska pomoc»): O'zbekistondagi yordam"
 nomi_asl: "Polska pomoc (Polish Aid), Ambasada RP w Taszkencie"
-toifa: F11
-turi: sheriklik
+toifa: F02
+turi: in-kind
 mamlakat: "Polsha"
 sayt: "https://www.gov.pl/web/uzbekistan/z2"
 yonalishlar: [ayollar]
@@ -45,7 +45,7 @@ Polyak tashkiloti yetakchi bo'ladigan loyihalar bo'yicha ham shartlar aniqlanmad
 
 ## Nimani moliyalashtiradi va qancha
 
-2021-yilda yordam pul emas, buyum bo'lgan: bitta avtomobil. Mablag' vazirlikning rivojlanish hamkorligi departamentidan chiqqan, qiymati ko'rsatilmagan ([elchixona xabari](https://www.gov.pl/web/uzbekistan/z2)). Ustuvor mavzular, eng kam va eng ko'p summa, o'z hissa va taqiqlangan xarajatlar yozilmagan.
+2021-yilda yordam pul emas, buyum bo'lgan: bitta avtomobil. Mablag' vazirlikning rivojlanish hamkorligi departamentidan chiqqan, qiymati ko'rsatilmagan ([elchixona xabari](https://www.gov.pl/web/uzbekistan/z2)). Ustuvor mavzular, eng kam va eng ko'p summa, o'z hissasi va taqiqlangan xarajatlar yozilmagan.
 
 ## Qanday ariza beriladi
 

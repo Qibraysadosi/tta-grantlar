@@ -52,7 +52,8 @@ Xayriya maqsadidagi jamoa loyihalari. Mavzular ro'yxati, grant summasi va davomi
 Pul berilmaydi ([ariza sahifasi](https://thepollinationproject.org/apply/)):
 
 - ariza beruvchining o'ziga yoki oilasiga vaqt va xizmat uchun haq;
-- hayvon mahsulotlari tortiladigan tadbirlar;
+- chorvachilik, asal uchun asalarichilik, hayvon mahsulotlari tortiladigan tadbirlar;
+- bir martalik plastik, qayta ishlanmagan qog'oz, sun'iy o'g'it va pestitsid;
 - siyosiy kampaniya, partiya va saylov;
 - amaliy rejasi yo'q o'quv yoki ilmiy ish;
 - aloqasi yo'q boshqa loyihaga pul o'tkazib berish.
@@ -72,7 +73,7 @@ Topilmadi.
 
 ## UZTIRA uchun
 
-K06 ning faqat eng kichik varianti mos: ko'ngillilar yoshlarga sun'iy intellekt savodxonligidan bepul dars beradi, pul jihoz va materialga ketadi. «Hamkorlik maydoni» (K04) butunligicha to'g'ri kelmaydi: uning davlat buyurtmasi 340 mln so'm (taxminan 28 ming dollar), loyiha chegarasi esa 10 ming dollar.
+K06 ning faqat eng kichik varianti mos: ko'ngillilar yoshlarga sun'iy intellekt savodxonligidan bepul dars beradi, pul jihoz va materialga ketadi (bosma material faqat qayta ishlangan qog'ozda). «Hamkorlik maydoni» (K04) butunligicha to'g'ri kelmaydi: uning davlat buyurtmasi 340 mln so'm (taxminan 28 ming dollar), loyiha chegarasi esa 10 ming dollar.
 
 UZTIRA shartga tushmasa, «Hamkorlik maydoni»dagi mustaqil ko'ngillilar guruhi o'z loyihasi bilan o'zi ariza berishi mumkin.
 

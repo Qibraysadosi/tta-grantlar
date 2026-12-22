@@ -16,7 +16,7 @@ muddat_turi: yillik
 keyingi_muddat: null
 ariza_tili: [noaniq]
 ariza_usuli: "onlayn shakl, keyin Milliy komissiya yoki UNESCO bilan rasmiy hamkor NNT tasdig'i"
-royxatdan_otish: null
+royxatdan_otish: "onlayn shaklga kirish uchun hisob so'raladi (2026-yilgi e'lon)"
 manbalar:
   - "https://www.unesco.org/en/articles/unesco-calls-nominations-2026-international-literacy-prizes"
 tekshirilgan: 2026-12-22
@@ -86,4 +86,4 @@ O'n ikki konsepsiyamizning birortasi savod o'rgatish haqida emas, shuning uchun 
 - **Mavzu uzoq.** Kasb kursini savodxonlik dasturi deb ko'rsatish to'g'ri bo'lmaydi.
 - **Vaqt qisqa.** 2026-yilda e'londan topshirishgacha 33 kun bo'lgan, shu ichida Milliy komissiya bilan ham kelishish kerak.
 
-Aniqlash kerak: dasturning eng kam ish muddati, baholash mezonlari va ariza tili (qarash joyi — UNESCOning [ariza tartibi sahifasi](https://www.unesco.org/en/prizes/literacy/process)); bitta komissiya nechta nomzod yubora oladi; 2027-yilgi mavzu va muddat.
+Aniqlash kerak: O'zbekistondan kim tasdiq bera oladi (qarash joyi — UNESCOning [Milliy komissiyalar](https://pax.unesco.org/countries/NationalCommissions.html) va [rasmiy hamkor tashkilotlar](https://www.unesco.org/sites/default/files/medias/fichiers/2025/09/List%20NGOs%20official%20partnership_August%202025.pdf) ro'yxati); dasturning eng kam ish muddati, baholash mezonlari va ariza tili (qarash joyi — UNESCOning [ariza tartibi sahifasi](https://www.unesco.org/en/prizes/literacy/process)); bitta komissiya nechta nomzod yubora oladi; 2027-yilgi mavzu va muddat.

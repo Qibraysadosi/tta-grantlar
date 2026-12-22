@@ -1,7 +1,7 @@
 ---
 nomi: "Chexiya elchixonasi (Toshkent): kichik mahalliy loyihalar"
 nomi_asl: "Прием заявлений на получение государственной субсидии с целью реализации малого локального проекта (MLP), Посольство Чешской Республики в Ташкенте"
-toifa: F11
+toifa: F02
 turi: grant
 mamlakat: "Chexiya"
 sayt: "https://mzv.gov.cz/tashkent/ru/novosti/mlp_3.html"
@@ -50,12 +50,12 @@ Bir tashkilot bir nechta loyiha topshirsa ham, faqat bittasi pul oladi.
 | Shart | 2026-yilgi qabul ([e'lon](https://mzv.gov.cz/tashkent/ru/novosti/mlp_3.html)) |
 |---|---|
 | Hajm | 200 000–500 000 chex kronasi; yuqori chegara taxminan 20 000 yevro |
-| Mavzular, misol sifatida | ta'limga kirish, qishloqda ta'lim, ayollarning ahvoli, sog'liqni saqlash, tabiatni asrash, ofatdan keyin tiklanish, etnik va diniy guruhlar totuvligi |
+| Mavzular, misol sifatida | joylardagi sharoitni yaxshilash, ta'limga kirish, qishloqda ta'lim, ayollarning ahvoli, sog'liqni saqlash, tabiatni asrash, ofatdan keyin tiklanish, etnik va diniy guruhlar totuvligi |
 | Loyiha davri | shartnomadan (taxminan mart) 31-oktabrgacha |
-| Cheklangan xarajat | gonorar, sutkalik, yashash, yo'l, sug'urta va emlash: birga loyiha qiymatining 25 foizigacha |
+| Cheklangan xarajat | ishtirokchilar uchun gonorar, sutkalik, yashash, yo'l, sug'urta va emlash: birga loyiha umumiy qiymatining 25 foizidan oshmaydi |
 | Qoplanmaydi | ma'muriy xarajatlar |
 
-Natija loyihadan keyin ham saqlanib qolishi — hal qiluvchi shart.
+Natija loyihadan keyin ham saqlanib qolishi — hal qiluvchi shartlardan biri.
 
 ## Qanday ariza beriladi
 
@@ -64,9 +64,9 @@ O'tgan qabuldagi tartib ([e'lon](https://mzv.gov.cz/tashkent/ru/novosti/mlp_3.ht
 1. Elchixonaning Excel shakli ingliz yoki chex tilida to'ldiriladi, imzo va muhr qo'yiladi.
 2. Ikki hujjat ilova qilinadi: ro'yxatdan o'tganlik hujjatining tasdiqlangan nusxasi (inglizcha yoki inglizcha tarjimasi bilan) va imzo qo'yuvchining vakolati haqidagi tasdiq.
 3. Avval elektron nusxa yuboriladi. Qog'ozi 2025-yil 31-oktabr, Toshkent vaqti bilan 16:00 gacha yetib borishi kerak edi.
-4. G'olib 2026-yil 31-martgacha shartnoma imzolaydi, moliyaviy hujjatlarni 15-oktabrgacha, yakuniy hisobot va suratlarni 15-noyabrgacha topshiradi.
+4. Elchixona g'olib bilan 2026-yil 31-martgacha shartnoma imzolaydi. Hamma moliyaviy hujjat 15-oktabrgacha topshiriladi, ya'ni pul amalda shu kungacha sarflanadi. Yakuniy hisobot va suratlar — 15-noyabrgacha.
 
-Baholash mezonlari e'lon qilinmagan.
+Barqarorlikdan boshqa baholash mezoni yozilmagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -74,7 +74,7 @@ Topilmadi: e'londa oldingi oluvchilar yo'q.
 
 ## UZTIRA uchun
 
-Eng yaqini — K03 (ayollar uchun kasb va o'zini o'zi band qilish): ayollarning ahvoli mavzular orasida bor. K09 (bolalar to'garaklari) ta'limga kirish mavzusiga to'g'ri keladi. Gonorarlar 25 foizlik chegaraga kirgani uchun loyiha o'qituvchi haqiga emas, asosan jihoz va o'quv materialiga quriladi.
+Eng yaqini — K03 (ayollar uchun kasb va o'zini o'zi band qilish): ayollarning ahvoli mavzular orasida bor. K09 (bolalar to'garaklari) ta'limga kirish mavzusiga to'g'ri keladi. O'qituvchi haqi 25 foizlik chegaraga kirishi aniq yozilmagan: ehtiyot uchun uni ham shunga sig'dirib, loyihani asosan jihoz va o'quv materialiga qurish kerak.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
@@ -89,8 +89,8 @@ Eng yaqini — K03 (ayollar uchun kasb va o'zini o'zi band qilish): ayollarning 
 
 ## Xavf va cheklovlar
 
-- **Keyingi qabul noma'lum.** Yopilgan 2026-yilgi e'lon ham yangiliklar ro'yxatining birinchi sahifasida yo'q, shuning uchun 2027-yilgi qabul kuzda bo'lib o'tgan-o'tmagani bu ro'yxatdan bilinmaydi. O'tgan e'lon sentabr oxirida chiqqan: sahifani shu paytda qayta ko'rish mantiqli.
+- **Keyingi qabul noma'lum.** Muddati o'tgan 2026-yilgi e'lon yangiliklar ro'yxatida yo'q, demak 2027-yilgi qabul bo'lgan-bo'lmagani ham undan bilinmaydi. O'tgan e'lon sentabr oxirida chiqqan: shu paytda qayta ko'rish mantiqli.
 - **Xorijiy mablag' tartibi.** Yuqori chegara qariyb 258 mln so'm; bir manbadan yiliga 44 mln so'mdan ko'p olish adliya organi bilan oldindan kelishiladi ([tartib](../huquqiy/xorijiy-mablag-tartibi.md)).
 - **Chexiya qonuni.** Shartnomani imzolashdan oldin yurist ko'rishi kerak.
 
-Aniqlash kerak: 2027-yilgi qabul bo'lganmi va dastur har yili takrorlanadimi; oldingi oluvchilar; pul oldindan yoki keyin to'lanishi; baholash mezonlari; Chexiya rivojlanish agentligining chex tashkilotlari uchun tanlovlariga O'zbekiston kiradimi, mahalliy sherikdan nima talab qilinadi va pul unga o'tadimi.
+Aniqlash kerak: 2027-yilgi qabul bo'lganmi va dastur har yili takrorlanadimi; oldingi oluvchilar; pul oldindan yoki keyin to'lanishi; qolgan baholash mezonlari; Chexiya rivojlanish agentligining chex tashkilotlari uchun tanlovlariga O'zbekiston kiradimi, mahalliy sherikdan nima talab qilinadi va pul unga o'tadimi.

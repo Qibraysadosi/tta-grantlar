@@ -38,9 +38,9 @@ Jismoniy shaxslar, guruhlar, Wikimedia'ning rasmiy a'zo tashkilotlari va shu har
 - tashkilot yo rasmiy a'zo bo'ladi, yo asosiy faoliyati va tarixi Wikimedia missiyasiga bog'liqligini ko'rsatadi;
 - ish hali boshlanmagan, rejalashtirilgan bo'ladi, natijasi ochiq litsenziyada chiqadi;
 - muddatdan kamida bir oy oldin mintaqa dastur xodimi bilan suhbat o'tadi, usiz ariza keyingi turga qoladi;
-- yoshlar bilan ishlansa, yoshlar xavfsizligi siyosati kerak.
+- voyaga yetmaganlar bilan ishlansa, yoshlar xavfsizligi siyosati kerak.
 
-**Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.** Markaziy Osiyo dasturga kiradi, O'zbekiston nomma-nom aytilmagan. UZTIRA haqidagi ma'lum faktlarda Wikimedia bilan bog'liq ish yo'q, birinchi shart esa aynan shuni so'raydi.
+**Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.** 2023–24-yilgi shart bo'yicha umumiy ta'lim NNTi kirmaydi: tashkilotning asosiy ishi va tarixi Wikimedia missiyasiga bog'liq bo'lishi kerak, masalan uning loyihalarini yaxshilash va ko'ngillilarini qo'llash. UZTIRA da bunday ish ma'lum emas. Hozirgi qoidalar ko'rilmagani uchun «noaniq» deb qoldirildi. Markaziy Osiyo dasturga kiradi, O'zbekiston nomma-nom aytilmagan.
 
 ## Nimani moliyalashtiradi va qancha
 
@@ -82,6 +82,6 @@ Eng yaqini — K08 (o'zbek tilida ochiq onlayn kurslar). Buning uchun materialla
 
 - **Ma'lumot eski.** 2023–24 dan keyin summa, turlar va qoidalar o'zgargan bo'lishi mumkin.
 - **Ariza hammaga ko'rinadi.** Unga ichki yoki shaxsiy ma'lumot yozib bo'lmaydi.
-- **Missiya sharti.** Wikimedia bo'yicha ish boshlanmagan bo'lsa, birinchi ariza zaif chiqadi.
+- **Missiya sharti.** Wikimedia bo'yicha ishi va tarixi bo'lmagan tashkilot 2023–24-yilgi shartdan o'tmaydi.
 
-Aniqlash kerak: 2026–27-yilgi turlar va muddatlar; O'zbekiston uchun cheklov bormi; UZTIRA missiya shartiga tushadimi; Rapid Fund summasi va muddati; mahalliy Wikimedia guruhi bilan sheriklik mumkinmi; xorijiy mablag' olish tartibi (yurist).
+Aniqlash kerak: 2026–27-yilgi turlar va muddatlar; O'zbekiston uchun cheklov bormi; missiya sharti hozir ham shundaymi va UZTIRA unga tushadimi; Rapid Fund summasi va muddati; mahalliy Wikimedia guruhi bilan sheriklik mumkinmi; xorijiy mablag' olish tartibi (yurist).

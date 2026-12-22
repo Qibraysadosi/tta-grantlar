@@ -7,7 +7,7 @@ mamlakat: "xalqaro (UNESCO), homiysi Bahrayn"
 sayt: "https://www.unesco.org/en/prizes/ict-education"
 yonalishlar: [talim-innovatsiya, raqamli]
 geografiya_mos: ha
-ariza_beruvchi_mos: noaniq
+ariza_beruvchi_mos: sherik-bilan
 grant_min: 25000
 grant_max: 25000
 valyuta: USD
@@ -15,13 +15,14 @@ hamkor_moliya: null
 muddat_turi: yillik
 keyingi_muddat: null
 ariza_tili: [noaniq]
-ariza_usuli: "UNESCOning topshirish qo'llanmasi bo'yicha; shakl va topshirish joyi mukofot sahifasida yozilmagan"
-royxatdan_otish: null
+ariza_usuli: "onlayn shakl, keyin Milliy komissiya yoki UNESCO bilan rasmiy hamkor NNT orqali tasdiq (2026-yilgi qo'llanma)"
+royxatdan_otish: "UNESCO saytidagi alohida sahifada; shaklga Microsoft hisobi bilan kiriladi (2026-yilgi qo'llanma)"
 manbalar:
   - "https://www.unesco.org/en/prizes/ict-education"
+  - "https://www.unesco.org/sites/default/files/medias/fichiers/2026/03/ICT-in-education-prize-user-guide-en.pdf"
 tekshirilgan: 2026-12-22
-ishonch: past
-moslik_bali: 64
+ishonch: orta
+moslik_bali: 65
 mehnat_hajmi: orta
 holat: yangi
 konsepsiyalar: [K02, K08]
@@ -39,9 +40,9 @@ Nomzod shaxs, muassasa, nodavlat tashkilot yoki boshqa tuzilma bo'lishi mumkin. 
 - o'sha yilgi mavzuga mos;
 - loyiha ham, tashkilot ham UNESCOga qarashli emas va undan pul olmaydi.
 
-Nomzodni kim ko'rsatishi yozilmagan: tashkilotning o'zimi, hukumatmi yoki UNESCO ishlari bo'yicha Milliy komissiyami. Taqqoslash uchun: UNESCOning [savodxonlik mukofotlarida](unesco-savodxonlik-mukofotlari.md) Milliy komissiya yoki UNESCO bilan rasmiy hamkor tashkilot tasdig'i shart.
+Shaklni nomzodning o'zi onlayn to'ldiradi, keyin ikki yo'ldan birini tanlaydi: arizani UNESCO ishlari bo'yicha Milliy komissiyaga yuboradi yoki UNESCO bilan rasmiy hamkor nodavlat tashkilotning nomzod ko'rsatish xatini ilova qilib, UNESCOga yuboradi ([2026-yilgi qo'llanma](https://www.unesco.org/sites/default/files/medias/fichiers/2026/03/ICT-in-education-prize-user-guide-en.pdf)). Mustaqil yuborish yo'li qo'llanmada ko'rsatilmagan. [Savodxonlik mukofotlarida](unesco-savodxonlik-mukofotlari.md) ham tartib shunga o'xshash.
 
-**Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.** NNT nomzod bo'la oladi, lekin arizani o'zi topshira olishi tasdiqlanmadi.
+**Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: sherik bilan.** NNT nomzod bo'la oladi, lekin ariza Milliy komissiya yoki UNESCO hamkori orqali o'tadi. Bizdan to'ldirilgan shakl va o'rganish dalillari kerak.
 
 ## Nimani moliyalashtiradi va qancha
 
@@ -60,6 +61,8 @@ Har g'olibga 25 000 AQSh dollari, medal va diplom beriladi ([mukofot sahifasi](h
 | Hay'at yig'ilishi | 2026-yil iyun boshi |
 | Parijdagi topshirish marosimi | 2026-yil sentabr |
 
+Qadamlar ([2026-yilgi qo'llanma](https://www.unesco.org/sites/default/files/medias/fichiers/2026/03/ICT-in-education-prize-user-guide-en.pdf)): ro'yxatdan o'tiladi; shakl havolasi e-pochtaga keladi; Microsoft hisobi bilan kirib, 8 bo'limli shakl to'ldiriladi; so'ng tasdiqlash yo'li tanlanadi.
+
 Baholash mezonlari: ta'lim sharoiti, o'qitish usulidagi yangilik, o'rganish dalillari, qamrov va tenglik, o'quvchining faol ishtiroki, boshqa joyda takrorlash imkoni. Dalil raqam ham, tavsif ham bo'lishi mumkin: masalan, o'quvchi ishlari va tengdoshlar fikri. Shartlar va topshirish qo'llanmasi ingliz va fransuz tillarida.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
@@ -73,18 +76,18 @@ Eng yaqini — K02: hamkor o'quv markazlarida nogironligi bor 18–30 yoshli yos
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 26 | Ta'limda texnologiya: raqamli yo'nalish va ta'lim innovatsiyasiga bevosita |
-| Ariza beruvchi mosligi (20) | 8 | NNT nomzod bo'la oladi, lekin nomzod ko'rsatish tartibi noaniq |
+| Ariza beruvchi mosligi (20) | 9 | NNT nomzod bo'la oladi, lekin Milliy komissiya yoki UNESCO hamkori orqali |
 | Geografiya (15) | 11 | Mamlakat cheklovi yozilmagan; g'oliblar turli qit'alardan |
 | Grant hajmi (10) | 9 | 25 000 dollar |
 | Muddat qulayligi (10) | 7 | Har yili; 2026-yilda qabul 29-mayda tugagan, keyingisi kutilmoqda |
 | Yutish ehtimoli (10) | 1 | Butun dunyodan yiliga ikki g'olib |
-| Ariza mehnati (5) | 2 | O'rganish dalillarini yig'ish kerak; hujjatlar ro'yxati noma'lum |
-| **Jami** | **64** | |
+| Ariza mehnati (5) | 2 | 8 bo'limli onlayn shakl, o'rganish dalillari va tashqi tasdiq |
+| **Jami** | **65** | |
 
 ## Xavf va cheklovlar
 
 - **Natijamiz noma'lum.** UZTIRAning tayyor, o'lchangan natijasi bor-yo'qligi hozir ma'lum emas, mukofot esa o'rganish dalillarini so'raydi.
-- **Kurslar hamkor markazlarniki.** Ularni assotsiatsiyaning o'z ishi deb ko'rsatib bo'lmaydi: nomzod markazning o'zi yoki birgalikdagi ariza bo'ladi.
-- **Mavzu oldindan ma'lum emas.** U har yilga alohida belgilanadi, 2027-yilgisi hali yo'q.
+- **Kurslar hamkor markazlarniki.** Ularni assotsiatsiyaning o'z ishi deb ko'rsatib bo'lmaydi. Arizalar faqat UZTIRA nomidan beriladi (egasi qarori), shuning uchun markaz bilan birgalikdagi ariza kerak; qoida bunga ishni ikkalasi birga qilgan bo'lsagina ruxsat beradi.
+- **Mavzu oldindan ma'lum emas.** U har yilga alohida belgilanadi.
 
-Aniqlash kerak: nomzodni kim ko'rsatadi, O'zbekistondan nechta nomzod mumkin, ariza shakli, tili va tavsiya xati (qarash joyi — UNESCOning [topshirish qo'llanmasi](https://www.unesco.org/sites/default/files/medias/fichiers/2026/03/ICT-in-education-prize-user-guide-en.pdf)); 2027-yilgi mavzu va muddat.
+Aniqlash kerak: O'zbekistondan nechta nomzod mumkin, Milliy komissiyaning ichki muddati va ariza tili (qarash joyi — UNESCOning [2026-yilgi shartlar hujjati](https://www.unesco.org/sites/default/files/medias/fichiers/2026/04/ICT-in-education-prize-guidelines-en_0.pdf)); 2027-yilgi mavzu va muddat.

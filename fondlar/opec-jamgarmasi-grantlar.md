@@ -11,8 +11,8 @@ ariza_beruvchi_mos: ha
 grant_min: null
 grant_max: 100000
 valyuta: USD
-hamkor_moliya: "100 000 dollargacha kichik grantda 50 foizlik talab qo'llanmaydi; undan yuqorida kamida 50 foiz boshqa grant mablag'i"
-muddat_turi: doimiy
+hamkor_moliya: "100 000 dollargacha kichik grantda 50 foizlik talab qo'llanmaydi; undan yuqorida kamida 50 foizi loyiha egasi yoki boshqa hamkorlardan"
+muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [noaniq]
 ariza_usuli: "jamg'armaning ariza shakli va ilovalar"
@@ -21,7 +21,7 @@ manbalar:
   - "https://opecfund.org/var/site/storage/original/application/3fb3fd4e24ee1fad84cdcafb204ff365.pdf"
 tekshirilgan: 2026-12-22
 ishonch: past
-moslik_bali: 49
+moslik_bali: 45
 mehnat_hajmi: yuqori
 holat: yangi
 konsepsiyalar: [K11]
@@ -29,7 +29,7 @@ konsepsiyalar: [K11]
 
 ## Qisqacha
 
-OPEC xalqaro taraqqiyot jamg'armasi rivojlanayotgan mamlakatlardagi loyihalarga grant beradi. Qo'llanmasiga ko'ra, nodavlat tashkilot ham istalgan vaqtda ariza topshira oladi ([grant qo'llanmasi](https://opecfund.org/var/site/storage/original/application/3fb3fd4e24ee1fad84cdcafb204ff365.pdf)). Lekin ustuvor sohalar boshqa: qishloq xo'jaligi, energetika, sog'liqni saqlash, transport, suv va sanitariya. **Qo'llanmada sana yo'q**, uning bugun ham amalda ekani tasdiqlanmagan; shu sababli ishonch past.
+OPEC xalqaro taraqqiyot jamg'armasi rivojlanayotgan mamlakatlardagi loyihalarga grant beradi. Qo'llanmasiga ko'ra, nodavlat tashkilot ham istalgan vaqtda ariza topshira oladi ([grant qo'llanmasi](https://opecfund.org/var/site/storage/original/application/3fb3fd4e24ee1fad84cdcafb204ff365.pdf)). Lekin unda sanalgan, avval moliyalashtirilgan sohalar boshqa: qishloq xo'jaligi, energetika, sog'liqni saqlash, transport, suv va sanitariya. **Qo'llanma eskirgan bo'lishi mumkin:** unda 2020-yil iyunda tugagan ko'rib chiqish tilga olingan, tasdiqlangan sanasi bo'sh, keyingi ko'rib chiqish esa tasdiqdan ikki yil keyinga belgilangan. Bugun ham amalda ekani tasdiqlanmagan, shu sababli ishonch past.
 
 ## Kim ariza bera oladi
 
@@ -46,7 +46,7 @@ So'raladigan narsalar:
 - nodavlat tashkilotdan — hukumat roziligi xati;
 - birinchi marta ariza berayotgandan — boshqa donorning tavsiya xati.
 
-**Mahalliy NNT uchun xulosa: bera oladi, lekin shartlari og'ir.** Mahalliy NNT ham, O'zbekiston ham alohida tilga olinmagan; «har qanday nodavlat tashkilot» va «rivojlanayotgan mamlakatlar» deyilgan.
+**Mahalliy NNT uchun xulosa: bera oladi, lekin shartlari og'ir.** Mahalliy NNT ham, O'zbekiston ham nomma-nom aytilmagan.
 
 ## Nimani moliyalashtiradi va qancha
 
@@ -55,19 +55,19 @@ Texnik yordam, tashkilot salohiyatini oshirish, bilim yaratish, loyiha tayyorlas
 | Hajm | O'z hissa |
 |---|---|
 | 100 000 dollargacha (kichik grant) | 50 foizlik talab qo'llanmaydi |
-| undan yuqori | jamg'arma ko'pi bilan 50 foiz beradi, qolgani boshqa grant mablag'i |
+| undan yuqori | jamg'arma ko'pi bilan 50 foiz beradi, qolgani loyiha egasi yoki boshqa hamkorlardan |
 
 Umumiy eng ko'p summa yozilmagan. Avtotransport va yirik qurilish qoplanmaydi. Maosh faqat loyihaga to'liq biriktirilgan xodimga beriladi, bilvosita xarajat asoslanishi kerak.
 
 ## Qanday ariza beriladi
 
-Muddat yo'q, ariza istalgan vaqtda topshiriladi ([grant qo'llanmasi](https://opecfund.org/var/site/storage/original/application/3fb3fd4e24ee1fad84cdcafb204ff365.pdf)).
+Qo'llanma bo'yicha ariza istalgan vaqtda topshiriladi, lekin yiliga bittadan ko'p bermaslik tavsiya qilinadi ([grant qo'llanmasi](https://opecfund.org/var/site/storage/original/application/3fb3fd4e24ee1fad84cdcafb204ff365.pdf)).
 
 1. Jamg'armaning ariza shakli to'ldiriladi: maqsad, ko'lam, natijalar, faoliyatlar bo'yicha byudjet.
 2. Ilovalar qo'shiladi: mantiqiy ramka, ish rejasi, moliyalash rejasi, hukumat xati, audit hisobotlari.
 3. Ariza olingani haqida ikki hafta ichida xabar beriladi; yakuniy qaror muddati aytilmagan.
 
-Baholashda o'lchanadigan ta'sir, jamg'arma ustuvorliklariga moslik, xarajat samaradorligi va oldingi natijalar ko'riladi. Til va topshirish joyi yozilmagan.
+Baholashda o'lchanadigan ta'sir, jamg'arma strategiyasiga moslik, xarajat samaradorligi va oldingi natijalar ko'riladi. Ariza tili yozilmagan. Onlayn portal ko'rsatilmagan, qo'llanmada jamg'armaning aloqa uchun e-mail manzili bor.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -79,19 +79,19 @@ Bevosita mos konsepsiya yo'q. Eng yaqini — K11 (quyosh panellarini o'rnatish k
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 8 | Faqat energetika orqali yashil ko'nikmalar; ta'lim va bandlik ustuvor emas |
+| Mavzu mosligi (30) | 8 | Faqat energetika orqali yashil ko'nikmalar; ta'lim va bandlik sanalgan sohalar orasida yo'q |
 | Ariza beruvchi mosligi (20) | 12 | Har qanday nodavlat tashkilot; audit, hukumat xati va donor tavsiyasi kerak |
 | Geografiya (15) | 11 | OPECga a'zo bo'lmagan rivojlanayotgan mamlakatlar; O'zbekiston nomi yo'q |
 | Grant hajmi (10) | 7 | Kichik grant 100 000 dollargacha |
-| Muddat qulayligi (10) | 9 | Istalgan vaqtda; qo'llanma sanasiz |
+| Muddat qulayligi (10) | 5 | Qo'llanmada «istalgan vaqtda», lekin unda tilga olingan sana — 2020-yil iyun; bugungi qabul tasdiqlanmagan |
 | Yutish ehtimoli (10) | 1 | Jahon miqyosidagi raqobat, uch yillik audit talabi |
 | Ariza mehnati (5) | 1 | To'liq ariza, ko'p ilova va ikki tashqi xat |
-| **Jami** | **49** | |
+| **Jami** | **45** | |
 
 ## Xavf va cheklovlar
 
 - **Hujjatlar to'sig'i.** Assotsiatsiyada uch yillik audit va donor tavsiyasi borligi noma'lum.
-- **Mavzu chetda.** Kasbga o'qitish loyihasi energetika bilan bog'lanmasa, ustuvorlikka tushmaydi.
+- **Mavzu chetda.** Kasbga o'qitish loyihasi energetika bilan bog'lanmasa, qo'llanmada sanalgan sohalarga tushmaydi.
 - **Javob kelmasligi mumkin.** Jamg'arma qiziqish bildirmagan arizaning holati haqidagi so'rovga javob bermaydi.
 
-Aniqlash kerak: qo'llanmaning sanasi va amaldagi tahriri; jamg'arma bugun NNTdan ariza qabul qiladimi; ariza tili va topshirish joyi; hukumat xatini qaysi organ beradi; xorijiy mablag' olish tartibi (yurist).
+Aniqlash kerak: qo'llanmaning amaldagi tahriri; jamg'arma bugun NNTdan ariza qabul qiladimi; ariza tili; hukumat xatini qaysi organ beradi; xorijiy mablag' olish tartibi (yurist).

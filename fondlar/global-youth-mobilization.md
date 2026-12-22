@@ -5,7 +5,7 @@ toifa: F09
 turi: grant
 mamlakat: null
 sayt: "https://globalyouthmobilization.org/youth-led-solutions-open-call/"
-yonalishlar: [yoshlar, yashil]
+yonalishlar: [yoshlar, nogironlik, yashil]
 geografiya_mos: ha
 ariza_beruvchi_mos: sherik-bilan
 grant_min: 500
@@ -22,10 +22,10 @@ manbalar:
   - "https://globalyouthmobilization.org/wp-content/uploads/2024/05/Eligible-Countries-for-the-Youth-Empowerment-Fund.pdf"
 tekshirilgan: 2026-12-22
 ishonch: past
-moslik_bali: 58
+moslik_bali: 64
 mehnat_hajmi: past
 holat: yangi
-konsepsiyalar: [K02, K06]
+konsepsiyalar: [K02, K06, K11]
 ---
 
 ## Qisqacha
@@ -49,10 +49,10 @@ O'zbekiston va Markaziy Osiyoning qolgan to'rt davlati ro'yxatda bor ([mamlakatl
 | Yosh odam yoki norasmiy guruh | 500 yoki 1 500 |
 | Ro'yxatdan o'tgan yoshlar tashkiloti | 500, 1 500, 3 000 yoki 5 000 |
 
-Boshqa summa so'rab bo'lmaydi. 500 yevrolik loyiha 4 oyda, qolganlari 9 oyda tugaydi ([shartlar](https://globalyouthmobilization.org/youth-led-solutions-open-call/)).
+Boshqa summa so'rab bo'lmaydi. Loyiha muddati: 500 yevroga 4 oygacha, qolganlariga 9 oygacha ([shartlar](https://globalyouthmobilization.org/youth-led-solutions-open-call/)).
 
-- **Mavzu:** BMTning 17 barqaror rivojlanish maqsadidan kamida bittasi. Ustuvor: kam qamrab olingan guruhlar, iqlim va atrof-muhit.
-- **Chegara (1 500 yevrodan boshlab):** ish haqi, stipendiya va boshqaruv 50 foizgacha, material va uskuna 20 foizgacha.
+- **Mavzu:** BMTning 17 barqaror rivojlanish maqsadidan kamida bittasi. Ustuvor: kam qamrab olingan guruhlar (jumladan nogironligi bor odamlar), iqlim va atrof-muhit.
+- **Tavsiya etilgan chegara (1 500 yevrodan boshlab):** ish haqi, stipendiya va boshqaruv 50 foizgacha, material va uskuna 20 foizgacha; ko'prog'iga yozma asos kerak.
 - **Berilmaydi:** foyda ko'zlagan loyiha, biznesga boshlang'ich mablag', asosan material sotib olish, jamoaga bevosita foydasi yo'q texnologiya yoki ofis.
 - **O'z hissa:** talab ko'rsatilmagan.
 
@@ -60,7 +60,7 @@ Boshqa summa so'rab bo'lmaydi. 500 yevrolik loyiha 4 oyda, qolganlari 9 oyda tug
 
 1. Onlayn shakl ingliz, fransuz, ispan yoki arab tilida to'ldiriladi. Tashkilot guvohnomasini ham qo'shadi.
 2. Bitta ariza yuboriladi, qayta yuborilgani ko'rilmaydi.
-3. 180 dan ortiq yoshdan iborat hay'at shartlarga moslik, byudjet, ijodkorlik va kutilayotgan ta'sirga qaraydi.
+3. 180 dan ortiq yosh hakam shartlarga moslik, byudjet, ijodkorlik va kutilayotgan ta'sirga qaraydi.
 4. Javob muddat tugagach 9 oy ichida keladi (cho'zilishi mumkin), birinchi to'lov tasdiqdan keyin 4 oy ichida.
 
 500 yevro birdan beriladi, kattaroq summa ikki qismda: ikkinchisi oraliq hisobotdan keyin ([tartib](https://globalyouthmobilization.org/youth-led-solutions-open-call/)).
@@ -71,25 +71,25 @@ Topilmadi.
 
 ## UZTIRA uchun
 
-Eng yaqini — K06 (sun'iy intellekt savodxonligi) va K02 (nogironligi bor yoshlar): yoshlar tengdoshlarini o'qitadigan kichik loyiha shartlarga sig'adi. Guruhni hamkor o'quv markazlaridagi nogironligi bor 18–30 yoshli tinglovchilardan tuzish mumkin.
+Eng yaqini — K02 (nogironligi bor yoshlar) va K11 (yashil ko'nikmalar): ikkalasi ham ustuvor. Guruhni hamkor o'quv markazlaridagi nogironligi bor 18–30 yoshli tinglovchilardan tuzish mumkin. K06 (sun'iy intellekt) faqat umumiy ta'lim maqsadi orqali sig'adi.
 
-Sherik tashkilotga rasmiy talab yozilmagan. Bizning taklif: loyihani boshqaradigan kamida ikki yoshni topish, «Hamkorlik maydoni»da joy va ariza bo'yicha maslahat berish.
+Sherik tashkilotga talab yozilmagan. Taklifimiz: loyihani boshqaradigan kamida ikki yoshni topish, «Hamkorlik maydoni»da joy va maslahat berish.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 20 | Yoshlar bevosita; kasb ta'limi va bandlik alohida aytilmagan |
+| Mavzu mosligi (30) | 26 | Yoshlar, nogironlik va iqlim bevosita; kasb ta'limi aytilmagan |
 | Ariza beruvchi mosligi (20) | 7 | Ariza yoshlar nomidan; biz faqat sherik |
 | Geografiya (15) | 15 | O'zbekiston ro'yxatda nomma-nom bor |
 | Grant hajmi (10) | 9 | Eng ko'pi 5 000 yevro, taxminan 5 350 dollar |
 | Muddat qulayligi (10) | 1 | Qabul yopilgan, keyingi tur tasdiqlanmagan |
 | Yutish ehtimoli (10) | 2 | Tanlov ko'p mamlakat uchun umumiy |
 | Ariza mehnati (5) | 4 | Onlayn shakl, tashkilotga guvohnoma |
-| **Jami** | **58** | |
+| **Jami** | **64** | |
 
 ## Xavf va cheklovlar
 
-- **Yangi tur ochilmasligi mumkin.** Qo'shimcha tur va'da qilinmagan.
-- **Pul UZTIRAga emas, yoshlarga beriladi.** Assotsiatsiya byudjetini to'ldirmaydi.
+- **Yangi tur ochilmasligi mumkin.**
+- **Pul UZTIRAga emas, yoshlarga beriladi.**
 - **Kutish uzoq.** Arizadan birinchi to'lovgacha bir yildan ko'p o'tishi mumkin.
 
 Aniqlash kerak: 2027-yilda yangi tur bo'ladimi; loyihani ikki yosh boshqarsa, UZTIRAning o'zi «yoshlar boshqaradigan tashkilot» deb qabul qilinadimi; mintaqadagi oldingi oluvchilar; xorijiy mablag' olish tartibi (yurist bilan).

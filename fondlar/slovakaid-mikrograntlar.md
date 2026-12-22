@@ -1,7 +1,7 @@
 ---
 nomi: "SlovakAid mikrograntlari (Slovakiya elchixonalari orqali)"
 nomi_asl: "SlovakAid Microgrants"
-toifa: F11
+toifa: F02
 turi: grant
 mamlakat: "Slovakiya"
 sayt: "https://slovakaid.sk/en/microgrants/"
@@ -47,7 +47,7 @@ Dastur «asosan» shu joylarda ishlaydi: Albaniya, Belarus, Bosniya va Gersegovi
 
 ## Nimani moliyalashtiradi va qancha
 
-Eng ko'p summa — 10 000 yevro, ya'ni qariyb 129 mln so'm. Eng kam summa, o'z hissa va taqiqlangan xarajatlar ko'rsatilmagan.
+Eng ko'p summa — 10 000 yevro, ya'ni qariyb 129 mln so'm. Sahifadagi oltita misol 7 980–10 000 yevrolik. Loyiha 6–12 oy davom etadi. Eng kam summa, o'z hissasi va taqiqlangan xarajatlar ko'rsatilmagan.
 
 Mavzular sakkizta ([dastur sahifasi](https://slovakaid.sk/en/microgrants/)): sifatli ta'lim; sog'liq; yaxshi boshqaruv va fuqarolik jamiyati; oziq-ovqat xavfsizligi va qishloq xo'jaligi; infratuzilma va tabiiy resurslar; bozor sharoitini yaratish; atrof-muhit va iqlim; teng imkoniyatlar. Ular Slovakiyaning 2025–2030-yillarga mo'ljallangan strategiyasidan olingan.
 
@@ -57,7 +57,7 @@ Mavzular sakkizta ([dastur sahifasi](https://slovakaid.sk/en/microgrants/)): sif
 2. Tashkilot moliyaviy yordam uchun ariza shaklini to'ldiradi.
 3. Loyihadan keyin yakuniy va moliyaviy hisobot topshiradi.
 
-Tafsilotlar «Small Grants Guidance» qo'llanmasida. Umumiy sahifada e'lon oyi, muddat, ariza tili va baholash mezonlari yo'q ([dastur sahifasi](https://slovakaid.sk/en/microgrants/)).
+Tafsilotlar «Small Grants Guidance» qo'llanmasida. Umumiy sahifada e'lon oyi, topshirish muddati, ariza tili va baholash mezonlari yo'q ([dastur sahifasi](https://slovakaid.sk/en/microgrants/)).
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -82,5 +82,6 @@ Eng yaqini — K04 («Hamkorlik maydoni»ni kengaytirish): fuqarolik jamiyatini 
 
 - **Geografiya.** O'zbekiston asosiy davlatlar ro'yxatida ham, oldingi misollar orasida ham yo'q.
 - **Sahifa eskiroq.** U 2025-yil aprelda yangilangan, 2026- va 2027-yilgi chaqiriqlar haqida gap yo'q.
+- **Xorijiy mablag' tartibi.** 10 000 yevro bitta manba uchun yillik 44 mln so'mlik chegaradan oshadi: oldindan adliya organi bilan kelishiladi ([tartib](../huquqiy/xorijiy-mablag-tartibi.md)).
 
 Aniqlash kerak: O'zbekiston uchun mas'ul Slovakiya elchixonasi mikrogrant e'lon qiladimi, qaysi oyda va qaysi tilda; slovak tashkiloti yetakchi bo'ladigan SlovakAid tanlovlariga O'zbekiston kiradimi; u yerda mahalliy sherikdan qanday hujjat, tajriba va hissa so'raladi, pul unga o'tadimi.

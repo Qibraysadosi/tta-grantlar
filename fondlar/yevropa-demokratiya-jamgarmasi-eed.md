@@ -21,7 +21,7 @@ manbalar:
   - "https://democracyendowment.eu/support"
 tekshirilgan: 2026-12-22
 ishonch: yuqori
-moslik_bali: 68
+moslik_bali: 62
 mehnat_hajmi: orta
 holat: yangi
 konsepsiyalar: [K04]
@@ -29,7 +29,7 @@ konsepsiyalar: [K04]
 
 ## Qisqacha
 
-Yevropa demokratiya jamg'armasi (European Endowment for Democracy, EED) Bryusselda joylashgan. U fuqarolik jamiyati guruhlari, mustaqil matbuot, jurnalist va blogerlarni qo'llaydi. Asosiy hududi — Yevropa Ittifoqining sharqiy va janubiy qo'shnilari, G'arbiy Bolqon va Turkiya. Lekin mos davlatlar ro'yxatida **O'zbekiston** va Markaziy Osiyoning qolgan to'rt davlati ham bor. Qabul doimiy, alohida tanlov e'lon qilinmaydi ([rasmiy sahifa](https://democracyendowment.eu/support)).
+Yevropa demokratiya jamg'armasi (European Endowment for Democracy, EED) Bryusselda joylashgan. U fuqarolik jamiyati tashkilotlari, harakatlar, mustaqil matbuot va faollarni qo'llaydi. Maqsadi siyosiy: plyuralistik, ya'ni turli qarashlarga ochiq demokratik tizim. Asosiy hududi — Yevropa Ittifoqining sharqiy va janubiy qo'shnilari, G'arbiy Bolqon va Turkiya. Lekin mos davlatlar ro'yxatida **O'zbekiston** va Markaziy Osiyoning qolgan to'rt davlati ham bor. Qabul doimiy, alohida tanlov e'lon qilinmaydi ([rasmiy sahifa](https://democracyendowment.eu/support)).
 
 ## Kim ariza bera oladi
 
@@ -37,7 +37,7 @@ Yevropa demokratiya jamg'armasi (European Endowment for Democracy, EED) Bryussel
 - norasmiy tashabbuslar va yoshlar guruhlari;
 - jismoniy shaxslar.
 
-EED boshqa donorlar va Yevropa Ittifoqi dasturlari yordam bera olmaydigan guruhlarga e'tibor qaratadi ([rasmiy sahifa](https://democracyendowment.eu/support)).
+EED birinchi navbatda Yevropa Ittifoqi dasturlari va boshqa donorlar yordam bera olmaydigan guruh va faollarni qo'llaydi ([rasmiy sahifa](https://democracyendowment.eu/support)).
 
 **Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: bera oladi.** Ammo UZTIRA ro'yxatdan o'tgan va davlat buyurtmasini olgan tashkilot. Nega boshqa donor emas, aynan EED kerakligini arizada tushuntirishga to'g'ri keladi.
 
@@ -46,6 +46,7 @@ EED boshqa donorlar va Yevropa Ittifoqi dasturlari yordam bera olmaydigan guruhl
 - **Rasmiy chegara yo'q.** So'rovlarning ko'pi 10 000–50 000 yevro, undan kam va ko'pi ham bo'ladi.
 - **O'rtacha yordam:** 40 000–60 000 yevro.
 - **Takroriy grant** har safar alohida ko'riladi.
+- **Joriy xarajatlar ham qoplanadi:** ish haqi, ofis va aloqa.
 
 Loyiha davomiyligi, o'z hissasi va qoplanmaydigan xarajatlar ko'rsatilmagan ([rasmiy sahifa](https://democracyendowment.eu/support)).
 
@@ -62,18 +63,18 @@ Topilmadi: O'zbekiston yoki Markaziy Osiyodagi oluvchilar rasmiy sahifada ko'rsa
 
 ## UZTIRA uchun
 
-Eng yaqini — K04 («Hamkorlik maydoni»ni kengaytirish): NNTlar va yoshlar tashabbuslari uchun ochiq joy va salohiyat dasturi. Kasbga o'qitish loyihasi bu jamg'armaga to'g'ri kelmaydi: nomi va oluvchilari ro'yxatidan ko'rinadiki, uning sohasi — demokratiya va fuqarolik faolligi.
+Eng yaqini — K04 («Hamkorlik maydoni»ni kengaytirish): NNTlar va yoshlar tashabbuslari uchun ochiq joy va salohiyat dasturi. Kasbga o'qitish loyihasi bu jamg'armaga to'g'ri kelmaydi: uning maqsadi — demokratik siyosiy tizim. «Hamkorlik maydoni» davlat buyurtmasi asosida qurilgan, uni aynan EED puli bilan kengaytirish xavfli (bizning bahomiz). Shuning uchun EED — zaxira variant.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 16 | Fuqarolik jamiyati guruhlari bevosita oluvchi, lekin maqsad — demokratiya; ta'lim va bandlik yo'q |
-| Ariza beruvchi mosligi (20) | 14 | Har qanday tashkilot bera oladi; boshqa donorlardan yordam ololmaydiganlarga e'tibor — biz uchun savol |
+| Mavzu mosligi (30) | 10 | Rasmiy maqsad siyosiy: plyuralistik demokratik tizim. Bu bizning asosiy yo'nalishimiz emas, ta'lim va bandlik yo'q |
+| Ariza beruvchi mosligi (20) | 14 | Har qanday tashkilot bera oladi; ustunlik boshqa donorlar yordam bera olmaydiganlarga — biz uchun savol |
 | Geografiya (15) | 14 | O'zbekiston ro'yxatda bor, asosiy hudud boshqa |
 | Grant hajmi (10) | 9 | So'rovlarning ko'pi 10 000–50 000 yevro |
 | Muddat qulayligi (10) | 10 | Doimiy qabul |
 | Yutish ehtimoli (10) | 2 | Raqobat bir necha mintaqa bo'yicha; Markaziy Osiyo asosiy hudud emas |
 | Ariza mehnati (5) | 3 | Onlayn shakl va byudjet shabloni |
-| **Jami** | **68** | |
+| **Jami** | **62** | |
 
 ## Xavf va cheklovlar
 

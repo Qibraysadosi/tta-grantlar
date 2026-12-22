@@ -26,8 +26,8 @@ Qisqartmalar: NNT — nodavlat notijorat tashkilot; XMT — Xalqaro mehnat tashk
 ### K01-1. Vaucher natijasi — topilmadi
 
 - **Joy:** «bir yilda vaucher bilan o'qiganlar soni va ulardan ishga joylashganlar ulushi»
-- **Topilmadi.** Izlash: Bandlik vazirligining vaucher bo'yicha yillik hisoboti. Yevropa ta'lim jamg'armasi hujjatida faqat boshlangan sana bor (S48).
-- **Muqobil gap:** Lekin kursni tugatish hali ish topish emas. Vaucher tizimi 2025-yil 1-fevralda ishga tushgan ([Yevropa ta'lim jamg'armasi, 2026](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf)); bitiruvchilarning qanchasi ish topgani bizga hali ma'lum emas, shuning uchun loyiha buni o'zi sanaydi.
+- **Topilmadi.** Izlash: Bandlik vazirligining vaucher bo'yicha yillik hisoboti. Yevropa ta'lim jamg'armasi hujjatida faqat joriy etilgan vaqti bor (S48).
+- **Muqobil gap:** Lekin kursni tugatish hali ish topish emas. Vaucher tizimi 2025-yilda joriy etilgan ([Yevropa ta'lim jamg'armasi, 2026](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf)); bitiruvchilarning qanchasi ish topgani bizga hali ma'lum emas, shuning uchun loyiha buni o'zi sanaydi.
 
 ### K01-2. Ishsizlik — to'ldirildi
 
@@ -96,7 +96,7 @@ Qisqartmalar: NNT — nodavlat notijorat tashkilot; XMT — Xalqaro mehnat tashk
 - **Joy:** «ishchi kuchida ishtirok etish darajasi, ayollar va erkaklar, foiz»
 - **Qo'yiladigan matn:** 2025-yilda 15 yosh va undan katta ayollarning 41,2 foizi ishchi kuchida bo'lgan, jami aholida bu 57,5 foiz (Xalqaro mehnat tashkiloti modeli, [Yevropa ta'lim jamg'armasi, 2026](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf)). 25–34 yoshda erkaklarning 93 foizi, ayollarning 37 foizi ishlagan (2022-yil, [Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
 - **Kod yoki manba:** S27; Jahon banki, «Uzbekistan Country Gender Assessment 2024», taxminan 31-bet, uy xo'jaliklari byudjeti so'rovi, 2022. Ochilgan: 2026-12-22.
-- **Eslatma:** ishtirok (ishlayotgan va ish izlayotganlar) bilan bandlik (faqat ishlayotganlar) — ikki xil ko'rsatkich, ularni bir-biridan ayirmang. Erkaklarning 2025-yilgi ishtirok foizi topilmadi; Jahon banki bahosicha, 2021-yilda farq 28 foiz punkt bo'lgan (30-bet). O'sha hisobotda ayollar ishtiroki 2021-yil uchun 45 foiz deyilgan, S27 da esa 2020-yil — 39,1 foiz: ikki manbani bitta gapda solishtirmang.
+- **Eslatma:** «15 yosh va undan katta» degani Yevropa ta'lim jamg'armasi hujjatida yozilmagan: arizadan oldin Jahon banki yoki XMT ko'rsatkichining nomidan tasdiqlansin. Ishtirok (ishlayotgan va ish izlayotganlar) bilan bandlik (faqat ishlayotganlar) — ikki xil ko'rsatkich, ularni bir-biridan ayirmang. Erkaklarning 2025-yilgi ishtirok foizi topilmadi; Jahon banki bahosicha, 2021-yilda farq 28 foiz punkt bo'lgan (30-bet). O'sha hisobotda ayollar ishtiroki 2021-yil uchun 45 foiz deyilgan, S27 da esa 2020-yil — 39,1 foiz: ikki manbani bitta gapda solishtirmang.
 
 ### K03-2. Haq to'lanmaydigan uy ishi — to'ldirildi
 
@@ -157,7 +157,7 @@ Qisqartmalar: NNT — nodavlat notijorat tashkilot; XMT — Xalqaro mehnat tashk
 ### K05-2. Kasbiy ma'lumoti yo'qlar — qisman
 
 - **Joy:** «bandlar orasida kasbiy ma'lumoti yo'qlar ulushi»
-- **Qo'yiladigan matn:** 2024-yilda korxonalarning faqat 19,3 foizi xodimlarini rasman o'qitgan, Yevropa va Markaziy Osiyoda bu o'rtacha 36,2 foiz ([Jahon banki, 2025](https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uzbekistan-2024.pdf)).
+- **Qo'yiladigan matn:** 2024-yilda kamida 5 xodimi bor xususiy korxonalarning faqat 19,3 foizi xodimlarini rasman o'qitgan, Yevropa va Markaziy Osiyoda bu o'rtacha 36,2 foiz ([Jahon banki, 2025](https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uzbekistan-2024.pdf)).
 - **Kod yoki manba:** S44.
 - **Eslatma:** bu — korxonalar ulushi, ishchilar emas. So'ralgan raqam topilmadi: Statistika qo'mitasining ishchi kuchi so'rovidan izlanadi. Qo'shimcha raqam: 2025-yil fevral–martda so'ralgan 461 nafar o'zini o'zi band qilgan odamning 4 foizi oliy ma'lumotli (UNDP hisoboti, 25-bet), lekin u ham kasb hujjati haqida emas.
 

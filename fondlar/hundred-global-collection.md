@@ -59,7 +59,7 @@ Ariza uchun to'lov bor-yo'qligi va anjumanga borish xarajatini kim qoplashi yozi
 | Bosqich | Sana |
 |---|---|
 | Topshirishning oxirgi kuni | 2027-yil 1-may |
-| Dastlabki saralash | 2027-yil 3-may |
+| Dastlabki saralash | 2027-yil 3-may (aniqlashtiriladi) |
 | HundrED akademiyasi baholashi | 2027-yil 31-may (aniqlashtiriladi) |
 | Tanlanganlarga xabar | 2027-yil yoz oxiri |
 | Ommaga e'lon | 2027-yil kuz |
@@ -72,11 +72,11 @@ Topilmadi: sahifada Markaziy Osiyo tilga olinmagan.
 
 ## UZTIRA uchun
 
-Faqat K09 (bolalar uchun IT va til to'garaklari) mos: hamkor o'quv markazlarida maktab o'quvchilari uchun shunday to'garaklar bor. Kattalarni kasbga o'qitish bu tanlovga kirmaydi. Birinchi qadam — markazlardan ikki raqamni olish: to'garak qachondan beri ishlaydi va nechta bola o'qigan. Shundan keyin ariza yozish-yozmaslik hal bo'ladi ([ochiq tanlov yozuvi](../imkoniyatlar/2027-05-01-hundred-global-collection-2028.md)).
+Faqat K09 (bolalar uchun IT va til to'garaklari) mos: hamkor o'quv markazlarida maktab o'quvchilari uchun shunday to'garaklar bor. Kattalar haqida sahifada gap yo'q; «K12» va «1000 dan ortiq bola» shartlariga ko'ra kattalar kasb kurslari to'g'ri kelmaydi (bizning xulosamiz). Birinchi qadam — markazlardan ikki raqamni olish: to'garak qachondan beri ishlaydi va nechta bola o'qigan. Shundan keyin ariza yozish-yozmaslik hal bo'ladi ([ochiq tanlov yozuvi](../imkoniyatlar/2027-05-01-hundred-global-collection-2028.md)).
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 20 | Ta'lim innovatsiyasiga bevosita, lekin faqat maktab yoshi; kasb va bandlik kirmaydi |
+| Mavzu mosligi (30) | 20 | Ta'lim innovatsiyasiga bevosita, lekin faqat maktab ta'limi; kasb va bandlik tilga olinmagan |
 | Ariza beruvchi mosligi (20) | 12 | Tashkilot turi bo'yicha cheklov yo'q; 1 yil va 1000 bola sharti bizda tasdiqlanmagan |
 | Geografiya (15) | 12 | Butun dunyodan; mamlakat cheklovi yozilmagan |
 | Grant hajmi (10) | 5 | Pul mukofoti aytilmagan |
@@ -91,4 +91,4 @@ Faqat K09 (bolalar uchun IT va til to'garaklari) mos: hamkor o'quv markazlarida 
 - **Natijamiz noma'lum.** UZTIRAning tayyor, o'lchangan natijasi hozir ma'lum emas; to'garaklarni hamkor markazlar olib boradi, arizada egasi ochiq yoziladi.
 - **Pul mukofoti aytilmagan.** Foydasi — tanilish va aloqalar, byudjetni to'ldirmaydi.
 
-Aniqlash kerak: ariza savollari va tili (qarash joyi — HundrEDning [topshirish qo'llanmasi](https://hundred.org/en/materials/submission-guide-general/download)); ariza to'lovi; muddat soati; mavzuli [Spotlight](https://hundred.org/en/spotlights) tanlovlarining sanasi va sharti.
+Aniqlash kerak: 18 yoshdan oshganlar uchun dastur qabul qilinadimi; yangilik egasi markaz bo'lsa, arizani UZTIRA topshira oladimi; ariza savollari va tili (qarash joyi — HundrEDning [topshirish qo'llanmasi](https://hundred.org/en/materials/submission-guide-general/download)); ariza to'lovi; muddat soati; mavzuli [Spotlight](https://hundred.org/en/spotlights) tanlovlarining sanasi va sharti.

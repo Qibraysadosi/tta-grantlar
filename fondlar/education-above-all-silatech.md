@@ -15,7 +15,7 @@ hamkor_moliya: "har yili loyiha xarajatining kamida 50 foizi boshqa manbadan"
 muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [noaniq]
-ariza_usuli: "konsept-nota va byudjet shakllari e-mail orqali; hozir qabul yopiq"
+ariza_usuli: "konsept-nota va byudjet shakllari e-mail orqali; saytdagi onlayn shakl yopiq"
 royxatdan_otish: null
 manbalar:
   - "https://www.educationaboveall.org/our-programmes/silatech/become-partner"
@@ -29,7 +29,7 @@ konsepsiyalar: [K01, K12]
 
 ## Qisqacha
 
-Education Above All — Qatardagi ta'lim jamg'armasi. Uning Silatech dasturi 18–35 yoshli yoshlarni ishga joylashtiradigan yirik loyihalar xarajatining bir qismini qoplaydi ([Silatech sahifasi](https://www.educationaboveall.org/our-programmes/silatech/become-partner)). **Hozir qabul yopiq:** saytda ariza shakli yangi murojaatlar uchun yopilgani yozilgan, ochilish sanasi yo'q. Bu yozuv faqat Silatech haqida. Educate A Child va Al Fakhoora — jamg'armaning alohida dasturlari.
+Education Above All — Qatardagi ta'lim jamg'armasi. Uning Silatech dasturi 18–35 yoshli yoshlarni ishga joylashtiradigan yirik loyihalar xarajatining bir qismini qoplaydi ([Silatech sahifasi](https://www.educationaboveall.org/our-programmes/silatech/become-partner)). **Saytdagi onlayn shakl hozir yopiq:** u yangi murojaatlarni qabul qilmasligi yozilgan, ochilish sanasi yo'q. E-mail orqali yuborish tartibi sahifada turibdi, lekin u bugun ishlashi tasdiqlanmagan. Bu yozuv faqat Silatech haqida. Educate A Child va Al Fakhoora — jamg'armaning alohida dasturlari.
 
 ## Kim ariza bera oladi
 
@@ -55,7 +55,7 @@ Jamg'arma loyiha byudjetining 50 foizigacha qo'shadi. Bosqichma-bosqich to'lov f
 
 ## Qanday ariza beriladi
 
-Qabul ochilsa, tartib shunday ([Silatech sahifasi](https://www.educationaboveall.org/our-programmes/silatech/become-partner)):
+Sahifadagi tartib ([Silatech sahifasi](https://www.educationaboveall.org/our-programmes/silatech/become-partner)):
 
 1. Davlat jamg'arma bilan oldindan muhokama qilinadi.
 2. Saytdagi konsept-nota va byudjet shakllari to'ldiriladi.
@@ -77,15 +77,15 @@ Mavzu bo'yicha K12 (yoshlar bandligi) va K01 (kasbga o'qitib ishga joylashtirish
 | Ariza beruvchi mosligi (20) | 5 | Tashkilot turi yozilmagan; uch yillik tajriba va 50 foiz o'z hissa kerak |
 | Geografiya (15) | 5 | Yaqin Sharq va Shimoliy Afrika; boshqa hudud alohida ko'riladi |
 | Grant hajmi (10) | 5 | Hajm e'lon qilinmagan |
-| Muddat qulayligi (10) | 1 | Qabul yopiq, qayta ochilishi noma'lum |
+| Muddat qulayligi (10) | 1 | Onlayn shakl yopiq, qayta ochilishi noma'lum |
 | Yutish ehtimoli (10) | 1 | Xalqaro raqobat, katta byudjet va ko'lam talabi |
 | Ariza mehnati (5) | 2 | Konsept-nota, byudjet va tasdiqlangan hamkor moliya |
 | **Jami** | **46** | |
 
 ## Xavf va cheklovlar
 
-- **Qabul yopiq.** Qayta ochilishi haqida xabar yo'q.
+- **Onlayn shakl yopiq.** Qayta ochilishi haqida xabar yo'q, e-mail orqali qabul borligi tasdiqlanmagan.
 - **O'z hissa katta.** Assotsiatsiyada bunday mablag' borligi noma'lum.
 - **To'lov natijaga bog'liq.** Yosh ishga joylashmasa, pul kelmaydi; xarajatni oldindan o'zimiz qoplashimiz kerak bo'lishi mumkin.
 
-Aniqlash kerak: qabul qachon ochiladi; O'zbekistondagi loyiha ko'riladimi; mahalliy NNT uchun shartlar; summa va valyuta; Educate A Child, Al Fakhoora va Reach Out To Asia (ROTA) dasturlarining shartlari.
+Aniqlash kerak: onlayn shakl qachon ochiladi, e-mail orqali kelgan konsept-nota ko'riladimi; O'zbekistondagi loyiha ko'riladimi; mahalliy NNT uchun shartlar; summa va valyuta; Educate A Child, Al Fakhoora va Reach Out To Asia (ROTA) dasturlarining shartlari.

@@ -11,7 +11,7 @@ muddat_turi: yopiq
 manbalar:
   - "https://addax-oryx-foundation.org/en/submit-a-project"
 tekshirilgan: 2026-12-22
-ishonch: yuqori
+ishonch: orta
 holat: mos-emas
 qayta_korish: null
 ---
@@ -22,4 +22,4 @@ Addax and Oryx jamg'armasi ro'yxatdan o'tgan notijorat tashkilotlarning sog'liqn
 
 Mos emas, chunki faqat Afrika va Yaqin Sharqdagi loyihalar qabul qilinadi: bu hududlardan tashqaridagilar istisno qilingani ochiq yozilgan. Undan tashqari yangi loyihalar qabuli vaqtincha to'xtatilgan. Sahifa ochilish vaqtini 2026-yilda saytdan tekshirishni so'raydi, sana esa hali ko'rsatilmagan ([loyiha topshirish sahifasi](https://addax-oryx-foundation.org/en/submit-a-project)).
 
-Hudud shartiga Markaziy Osiyo qo'shilsagina qayta ko'rish mantiqli.
+Hudud shartiga Markaziy Osiyo qo'shilsagina qayta ko'rish mantiqli. Ishonch o'rtacha, chunki grant hajmi sahifada yo'q.

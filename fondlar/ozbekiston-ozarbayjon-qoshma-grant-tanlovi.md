@@ -15,7 +15,7 @@ hamkor_moliya: null
 muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [noaniq]
-ariza_usuli: "O'zbekiston NNTlari Jamoat fondiga topshiradi (2026-yilgi yangilik xabari bo'yicha, rasmiy tasdiqlanmagan)"
+ariza_usuli: null
 royxatdan_otish: null
 manbalar:
   - "https://caliber.az/en/post/azerbaijan-uzbekistan-launch-first-joint-grant-programme-for-ngos"
@@ -31,11 +31,11 @@ konsepsiyalar: []
 
 Bu — ikki davlatning nodavlat notijorat tashkilotlari (NNT) uchun birinchi qo'shma grant tanlovi. Tashkilotchilar: O'zbekistonda Oliy Majlis huzuridagi Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondi (Jamoat fondi), Ozarbayjonda NNTlarni davlat tomonidan qo'llab-quvvatlash agentligi. Qabul 2026-yil 1–30-iyulda bo'lgan, **hozir yopiq**.
 
-**Diqqat: bu yozuv rasmiy e'longa emas, yangilik saytiga tayanadi.** Sayt Ozarbayjon agentligining ma'lumotini keltirgan ([Caliber.Az, 2026-yil 1-iyul](https://caliber.az/en/post/azerbaijan-uzbekistan-launch-first-joint-grant-programme-for-ngos)). Pastdagi shartlarni rasmiy hujjat bilan tekshirmay ishlatib bo'lmaydi.
+**Diqqat: bu yozuv rasmiy e'longa emas, yangilik saytiga tayanadi.** Sayt Ozarbayjon agentligining ma'lumotini boshqa nashr (report.az) orqali keltirgan ([Caliber.Az, 2026-yil 1-iyul](https://caliber.az/en/post/azerbaijan-uzbekistan-launch-first-joint-grant-programme-for-ngos)). Pastdagi shartlarni rasmiy hujjat bilan tekshirmay ishlatib bo'lmaydi.
 
 ## Kim ariza bera oladi
 
-O'zbekiston NNTlari arizani Jamoat fondiga, Ozarbayjon NNTlari o'z agentligiga topshirgan ([xabar](https://caliber.az/en/post/azerbaijan-uzbekistan-launch-first-joint-grant-programme-for-ngos)). Narigi davlatdan sherik shartmi, tashkilot yoshi va tajribasiga talab bormi — aytilmagan.
+O'zbekiston NNTlari arizani Jamoat fondiga, Ozarbayjon NNTlari o'z agentligiga topshirgan ([xabar](https://caliber.az/en/post/azerbaijan-uzbekistan-launch-first-joint-grant-programme-for-ngos); norasmiy, tasdiqlanmagan). Narigi davlatdan sherik shartmi, tashkilot yoshi va tajribasiga talab bormi — aytilmagan.
 
 **Mahalliy NNT uchun xulosa: noaniq.** Qabul O'zbekiston NNTlari uchun ham ochilgan, lekin rasmiy shartlar ko'rilmagan.
 
@@ -43,7 +43,7 @@ O'zbekiston NNTlari arizani Jamoat fondiga, Ozarbayjon NNTlari o'z agentligiga t
 
 Eng muhim shart — loyiha narigi davlatda bajariladi: O'zbekiston NNTi Ozarbayjonda, Ozarbayjon NNTi O'zbekistonda ishlaydi ([xabar](https://caliber.az/en/post/azerbaijan-uzbekistan-launch-first-joint-grant-programme-for-ngos)).
 
-Mavzular, summa, valyuta, o'z hissa va taqiqlangan xarajatlar aytilmagan.
+Maqsad — davlatlararo hamkorlik va tajriba almashish. Mavzular, summa, valyuta, o'z hissa va taqiqlangan xarajatlar aytilmagan.
 
 ## Qanday ariza beriladi
 

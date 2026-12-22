@@ -22,7 +22,7 @@ USAID — AQShning tashqi yordam agentligi. Yopiq, chunki 2025-yil martida faoli
 
 **Nima qayerga o'tdi** (shu hisobotdan):
 
-- 2025-yil 1-iyuldan beri mingdan ortiq amaldagi loyiha, 40 mlrd dollardan ko'p, AQSh Davlat departamentiga berilgan;
+- 2025-yil 1-iyuldan beri mingdan ortiq amaldagi grant va shartnoma, jami 40 mlrd dollardan ko'p, AQSh Davlat departamentiga berilgan;
 - departament endi o'tgan loyihalarni yuritishdan yangi grantlar berishga o'tmoqda;
 - yordam pulining katta miqdori Birlashgan Millatlar Tashkiloti (BMT) agentliklari orqali ketmoqda, sog'liqni saqlashda esa hukumatlararo kelishuvlarga o'tilmoqda.
 

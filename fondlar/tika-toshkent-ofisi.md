@@ -21,7 +21,7 @@ manbalar:
   - "https://tika.gov.tr/en/office/uzbekistan-tashkent-program-coordination-office/"
 tekshirilgan: 2026-12-22
 ishonch: past
-moslik_bali: 58
+moslik_bali: 56
 mehnat_hajmi: orta
 holat: yangi
 konsepsiyalar: [K01, K03]
@@ -29,7 +29,7 @@ konsepsiyalar: [K01, K03]
 
 ## Qisqacha
 
-TIKA — Turkiya hamkorlik va muvofiqlashtirish agentligi. O'zbekistonda 1992-yildan ishlaydi, Toshkentdagi ofisi 1994-yilda ochilgan. O'zbekistonda 900 ga yaqin loyiha bajarganini yozadi ([ofis sahifasi](https://tika.gov.tr/en/office/uzbekistan-tashkent-program-coordination-office/)). Ochiq tanlov yoki ariza e'loni sahifada yo'q.
+TIKA — Turkiya hamkorlik va muvofiqlashtirish agentligi. O'zbekistonda 1992-yildan ishlaydi, Toshkentdagi ofisi 1994-yilda ochilgan. O'zbekistonda 900 ga yaqin loyiha bajarganini yozadi ([ofis sahifasi](https://tika.gov.tr/en/office/uzbekistan-tashkent-program-coordination-office/), oxirgi o'zgarish 2024-yil 6-oktabrda). Ochiq tanlov yoki ariza e'loni sahifada yo'q.
 
 ## Kim ariza bera oladi
 
@@ -40,9 +40,9 @@ TIKA davlat muassasalari, vazirliklar, mahalliy hokimiyatlar va nodavlat notijor
 ## Nimani moliyalashtiradi va qancha
 
 - **Sahifa matnida:** sog'liqni saqlash, ta'lim, qishloq xo'jaligi, chorvachilik, madaniy hamkorlik, infratuzilma.
-- **Faoliyat belgilari nomida:** kasbiy ta'lim, ayollar imkoniyatlari, sifatli ta'lim, toza energiya, restavratsiya va boshqalar. O'zbekistonda bulardan qaysi biri ishlayotgani ko'rsatilmagan.
+- **Faqat rasmchalarning fayl nomida, matnda emas:** kasbiy ta'lim, ayollar imkoniyatlari, sifatli ta'lim, toza energiya, restavratsiya va boshqalar. O'zbekistonda bulardan qaysi biri ishlayotgani ko'rsatilmagan.
 
-Summa, o'z hissa va taqiqlangan xarajatlar yozilmagan. Sahifa loyihalarni TIKA'ning o'zi bajarganini aytadi; tashkilotga pul berilishi haqida gap yo'q ([ofis sahifasi](https://tika.gov.tr/en/office/uzbekistan-tashkent-program-coordination-office/)).
+Summa, o'z hissa va taqiqlangan xarajatlar yozilmagan. Sahifa loyihalarni TIKAning o'zi bajarganini aytadi; tashkilotga pul berilishi haqida gap yo'q ([ofis sahifasi](https://tika.gov.tr/en/office/uzbekistan-tashkent-program-coordination-office/)).
 
 ## Qanday ariza beriladi
 
@@ -54,18 +54,18 @@ O'zbekistonda 900 ga yaqin loyiha bajarilgan. Oluvchilar, yillar va yo'nalishlar
 
 ## UZTIRA uchun
 
-K01 (kasbga o'qitish) va K03 (ayollar uchun kasb) TIKA'ning kasbiy ta'lim va ayollar yo'nalishlariga yaqin. TIKA loyihani o'zi bajargani uchun taklif pul so'rovi emas, aniq natija ko'rinishida tuzilgani ma'qul: masalan, jihozlangan o'quv xonasi yoki ayollar uchun kurs (xulosa).
+K01 (kasbga o'qitish) va K03 (ayollar uchun kasb) eng yaqin nomzodlar, lekin sahifa matnida bu ikki yo'nalish yo'q. TIKA loyihani o'zi bajargani uchun taklif pul so'rovi emas, aniq natija ko'rinishida tuzilgani ma'qul: masalan, jihozlangan o'quv xonasi yoki ayollar uchun kurs (xulosa).
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 18 | Kasbiy ta'lim va ayollar faqat belgi nomida, matnda «ta'lim» deyilgan |
+| Mavzu mosligi (30) | 16 | Matnda faqat «ta'lim»; kasbiy ta'lim va ayollar rasmchalarning fayl nomidagina bor |
 | Ariza beruvchi mosligi (20) | 9 | NNT hamkorlar qatorida bor, ariza sharti yozilmagan |
 | Geografiya (15) | 15 | Ofis Toshkentda, O'zbekistonda 900 ga yaqin loyiha |
 | Grant hajmi (10) | 5 | Hajm yozilmagan |
 | Muddat qulayligi (10) | 4 | Muddat e'lon qilinmagan |
 | Yutish ehtimoli (10) | 4 | Tanlash tartibi noma'lum, davlat idoralari ham da'vogar |
 | Ariza mehnati (5) | 3 | Hujjatlar ro'yxati noma'lum; ehtiyot bahosi |
-| **Jami** | **58** | |
+| **Jami** | **56** | |
 
 ## Xavf va cheklovlar
 

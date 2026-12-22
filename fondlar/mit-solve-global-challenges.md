@@ -29,7 +29,7 @@ konsepsiyalar: [K08]
 
 ## Qisqacha
 
-MIT Solve — Massachusets texnologiya institutining (MIT, AQSh) global tanlovlari. Ta'lim tanlovi bilimdagi tengsizlikni kamaytiradigan texnologik yechimlarni izlaydi. Tanlangan jamoa pul mukofoti va to'qqiz oylik qo'llab-quvvatlash oladi. 2027-yil davriga qabul **yopilgan**: 2026-yil 22-sentabrdan 6-noyabrgacha bo'lgan ([tanlov sahifasi](https://solve.mit.edu/challenges/2027-global-learning-challenge)). Keyingi davr sanasi hali e'lon qilinmagan.
+MIT Solve — Massachusets texnologiya institutining (MIT, AQSh) global tanlovlari. Ta'lim tanlovi bilimdagi tengsizlikni kamaytiradigan texnologik yechimlarni izlaydi. Tanlangan jamoa pul mukofoti va to'qqiz oylik qo'llab-quvvatlash oladi. 2027-yil davriga qabul **yopilgan**: 2026-yil 22-sentabrdan 6-noyabrgacha bo'lgan ([tanlov sahifasi](https://solve.mit.edu/challenges/2027-global-learning-challenge)). Keyingi davr haqida tanlov sahifasida ma'lumot yo'q.
 
 ## Kim ariza bera oladi
 
@@ -79,7 +79,7 @@ K08 (o'zbek tilida ochiq onlayn kasb kurslari) eng yaqin: tanlov sekin internetd
 | Ariza beruvchi mosligi (20) | 12 | Notijorat yechim qabul qilinadi; bizda prototip borligi tasdiqlanmagan |
 | Geografiya (15) | 11 | Global tanlov, umumiy mamlakat cheklovi yozilmagan |
 | Grant hajmi (10) | 9 | Har jamoaga 10 000, o'rtacha 40 000 dollar |
-| Muddat qulayligi (10) | 6 | 2027-yil davri yopilgan, keyingisi e'lon qilinmagan |
+| Muddat qulayligi (10) | 6 | 2027-yil davri yopilgan, keyingisi haqida sahifada ma'lumot yo'q |
 | Yutish ehtimoli (10) | 1 | Jahon miqyosidagi kuchli raqobat |
 | Ariza mehnati (5) | 2 | Onlayn ariza, finalda jonli taqdimot va savol-javob |
 | **Jami** | **67** | |
@@ -90,4 +90,4 @@ K08 (o'zbek tilida ochiq onlayn kasb kurslari) eng yaqin: tanlov sekin internetd
 - **Natijamiz noma'lum.** UZTIRAning tayyor, o'lchangan natijasi hozir ma'lum emas; platforma hamkor markazlarniki.
 - **Safar.** G'oliblar aprelda Kembrijga, sentabrda Nyu-Yorkka to'rt kundan boradi (ikkalasi AQShda). Yo'l xarajatini kim to'lashi yozilmagan.
 
-Aniqlash kerak: keyingi davr sanasi; O'zbekiston jamoasiga cheklov bormi va ariza tili (qarash joyi — [ariza berish sahifasi](https://solve.mit.edu/how-to-apply)); safar xarajati; bandlikka yaqinroq bo'lishi mumkin bo'lgan [Economic Prosperity tanlovi](https://solve.mit.edu/challenges/2027-global-economic-prosperity-challenge) shartlari.
+Aniqlash kerak: keyingi davr sanasi; 75 000, 100 000 va 150 000 dollarlik mukofot jami summami yoki har bir jamoagami; O'zbekiston jamoasiga cheklov bormi va ariza tili (qarash joyi — [ariza berish sahifasi](https://solve.mit.edu/how-to-apply)); safar xarajati; bandlikka yaqinroq bo'lishi mumkin bo'lgan [Economic Prosperity tanlovi](https://solve.mit.edu/challenges/2027-global-economic-prosperity-challenge) shartlari.

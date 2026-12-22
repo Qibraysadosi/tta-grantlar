@@ -45,7 +45,7 @@ Har g'olibga 20 000 AQSh dollari va diplom: biri shaxsga, biri tashkilotga ([ari
 
 ## Qanday ariza beriladi
 
-2020-yilgi turda qabul 16-iyundan 21-sentabrgacha bo'lgan. Tartibi ([rasmiy sahifa](https://www.unesco.org/en/prizes/jaber/how-submit)):
+2020-yilgi turda qabul 16-iyundan 21-sentabrgacha, tasdiqlovchi idora tavsiyasi esa 5-oktabrgacha bo'lgan. Tartibi ([rasmiy sahifa](https://www.unesco.org/en/prizes/jaber/how-submit)):
 
 1. Yo'riqnoma o'qiladi, onlayn shakl to'ldiriladi (shaxs va tashkilot uchun alohida).
 2. Shakl tasdiqlovchi idoraga yuboriladi va yozma tavsiya olinadi. Video, rasm va nashrlar ilova qilinishi mumkin.
@@ -79,4 +79,4 @@ K02 ga aynan mos: hamkor o'quv markazlarida nogironligi bor 18–30 yoshli yoshl
 - **Natijamiz noma'lum.** UZTIRAning tayyor, o'lchangan natijasi hozir ma'lum emas; kurslarni hamkor markazlar olib boradi.
 - **Tasdiq bizga bog'liq emas.** Hukumat yoki UNESCO hamkori tavsiya bermasa, ariza ko'rilmaydi.
 
-Aniqlash kerak: mukofot hozir ishlaydimi va keyingi tur qachon; joriy summa; baholash mezonlari va eng kam ish muddati (qarash joyi — UNESCOning [mezonlar sahifasi](https://www.unesco.org/en/prizes/jaber/eligibility-criteria)); ariza tili; bir davlat nechta nomzod ko'rsata oladi.
+Aniqlash kerak: mukofot hozir ishlaydimi va keyingi tur qachon (qarash joyi — [oldingi g'oliblar sahifasi](https://www.unesco.org/en/prizes/jaber/previous-laureates)); joriy summa; baholash mezonlari va eng kam ish muddati (qarash joyi — UNESCOning [mezonlar sahifasi](https://www.unesco.org/en/prizes/jaber/eligibility-criteria)); ariza tili; bir davlat nechta nomzod ko'rsata oladi.

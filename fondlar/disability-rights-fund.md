@@ -25,6 +25,6 @@ Mos emas, ikki sababi bor ([ariza beruvchilar sahifasi](https://www.disabilityri
 - **Hudud.** Maqsadli mamlakatlar: Malavi, Nigeriya, Ruanda, Uganda, Indoneziya, Nepal, Gaiti va Tinch okeanidagi 14 orol mamlakati. O'zbekiston ham, Markaziy Osiyoning boshqa davlatlari ham yo'q.
 - **Ariza beruvchi.** Faqat nogironligi bor shaxslar tashkiloti: xodimlar, boshqaruv a'zolari va ko'ngillilarning ko'pchiligi nogironligi bor shaxslar bo'lishi kerak.
 
-Sherik orqali yo'l ham yo'q. Umumiy nodavlat notijorat tashkilot (NNT) koalitsiyaga a'zo bo'lib kira oladi, lekin koalitsiyani nogironligi bor shaxslar tashkiloti boshqaradi va ishning asosiy qismi maqsadli mamlakatda o'tadi.
+Sherik orqali yo'l ham yo'q. Koalitsiyaga inson huquqlari sohasida faol boshqa nodavlat notijorat tashkilot (NNT) ham a'zo bo'la oladi, lekin uni nogironligi bor shaxslar tashkiloti boshqaradi. Ariza beruvchi maqsadli mamlakatda joylashgan bo'lishi va ishining asosiy qismini shu yerda bajarishi shart.
 
 Ishonch o'rtacha, chunki sahifadagi shartlar 2024-yilgi turga oid: o'sha tur faqat taklif bo'yicha o'tgan. DRAF uchun alohida shart ko'rsatilmagan.

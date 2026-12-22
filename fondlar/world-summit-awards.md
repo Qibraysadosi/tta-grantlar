@@ -7,7 +7,7 @@ mamlakat: null
 sayt: "https://wsa-global.org/contest-global-award/participate-submission-guide/"
 yonalishlar: [raqamli]
 geografiya_mos: ha
-ariza_beruvchi_mos: ha
+ariza_beruvchi_mos: noaniq
 grant_min: null
 grant_max: null
 valyuta: null
@@ -15,14 +15,15 @@ hamkor_moliya: null
 muddat_turi: yillik
 keyingi_muddat: null
 ariza_tili: [en]
-ariza_usuli: "WSA onlayn bazasi orqali milliy bosqichga; xalqaro bosqichga Milliy ekspert tanlaydi"
+ariza_usuli: "WSA onlayn shakli, lekin faqat mahalliy Milliy ekspert orqali; xalqaro bosqichga 8 ta yechimni u tanlaydi"
 royxatdan_otish: "WSA onlayn ariza bazasida"
 manbalar:
   - "https://wsa-global.org/contest-global-award/participate-submission-guide/"
   - "https://wsa-global.org/timeline/"
+  - "https://wsa-global.org/network/experts/national-experts/"
 tekshirilgan: 2026-12-22
-ishonch: orta
-moslik_bali: 63
+ishonch: past
+moslik_bali: 56
 mehnat_hajmi: orta
 holat: yangi
 konsepsiyalar: [K08]
@@ -30,19 +31,19 @@ konsepsiyalar: [K08]
 
 ## Qisqacha
 
-World Summit Awards (WSA) — jamiyatga foydali raqamli yechimlar uchun xalqaro mukofot: ilova, sayt, platforma va boshqalar. Yechim Birlashgan Millatlar Tashkilotining (BMT) barqaror rivojlanish maqsadlariga mos bo'lishi kerak. Avval har mamlakatda Milliy ekspert eng yaxshi 8 ta yechimni tanlaydi ([ariza yo'riqnomasi](https://wsa-global.org/contest-global-award/participate-submission-guide/)), keyin xalqaro hay'at g'oliblarni belgilaydi. Saytdagi jadval 2025-yil davriga tegishli, keyingi davr sanalari yozilmagan ([jadval](https://wsa-global.org/timeline/)).
+World Summit Awards (WSA) — jamiyatga foydali raqamli yechimlar uchun xalqaro mukofot: ilova, sayt, platforma va boshqalar. Yechim Birlashgan Millatlar Tashkilotining (BMT) barqaror rivojlanish maqsadlariga mos bo'lishi kerak. Avval har mamlakatda Milliy ekspert eng yaxshi 8 ta yechimni tanlaydi ([ariza yo'riqnomasi](https://wsa-global.org/contest-global-award/participate-submission-guide/)), keyin xalqaro hay'at g'oliblarni belgilaydi. Saytdagi jadval 2025-yil davriga tegishli ([jadval](https://wsa-global.org/timeline/)); yo'riqnoma 2026-yil iyunda yangilangan, lekin unda 2026- va 2027-yil davrlari sanasi yo'q.
 
 ## Kim ariza bera oladi
 
-BMT va UNESCOga a'zo davlatlardagi istalgan kompaniya, tashkilot yoki shaxs. Shakldagi mamlakatlar ro'yxatida O'zbekiston bor. Milliy bosqichga ariza beruvchi o'zi topshiradi, xalqaro bosqichga esa faqat Milliy ekspert yo'llaydi. Yechimga shartlar ([ariza yo'riqnomasi](https://wsa-global.org/contest-global-award/participate-submission-guide/)):
+BMT va UNESCOga a'zo davlatlardagi istalgan kompaniya, tashkilot yoki shaxs. Shakldagi mamlakatlar ro'yxatida O'zbekiston bor. Shaklni ariza beruvchi o'zi to'ldiradi, lekin hamma yechim mahalliy Milliy ekspert orqali o'tishi shart; xalqaro bosqichga ham u tanlaydi. WSAning [ekspertlar ro'yxatida](https://wsa-global.org/network/experts/national-experts/) O'zbekiston yo'q; mintaqadan faqat Qozog'iston va Qirg'iziston bor (sahifa 2025-yil 1-oktabrda yangilangan). Yechimga shartlar ([ariza yo'riqnomasi](https://wsa-global.org/contest-global-award/participate-submission-guide/)):
 
-- ishlab turibdi yoki bozorga chiqishga tayyor; g'oya, qoralama va namoyish nusxasi o'tmaydi;
+- ishlab turibdi yoki bozorga chiqishga tayyor; g'oya, qoralama, prototip va namoyish nusxasi o'tmaydi;
 - nomzod ko'rsatilgan kuni uch yildan oshmagan yoki oxirgi ikki yilda jiddiy yangilangan;
 - jamiyatga foydasi va mahalliy ta'siri bor.
 
 Jamoaning ko'pi 26 yoshdan kichik bo'lsa, alohida Young Innovators mukofoti tavsiya qilinadi.
 
-**Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: bera oladi**, agar ishlab turgan raqamli mahsuloti bo'lsa.
+**Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.** Qoida bo'yicha istalgan tashkilot qatnasha oladi, lekin O'zbekistondan ariza qabul qiladigan Milliy ekspert ko'rinmaydi.
 
 ## Nimani moliyalashtiradi va qancha
 
@@ -64,27 +65,27 @@ Ariza ingliz tilida, onlayn. To'rt qismi bor: muammo va sharoit; yechim va undan
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Topilmadi: ikkala sahifada ham mintaqadan g'olib ko'rsatilmagan.
+Topilmadi: yo'riqnoma va jadval sahifalarida mintaqadan g'olib ko'rsatilmagan.
 
 ## UZTIRA uchun
 
-K08 mos: o'zbek tilidagi onlayn kurslar platformasi ishga tushsa, nomzod bo'la oladi. Hozir ishlab turgan mahsulot — hamkor markazlarning Toshkent bo'yicha vakansiyalar portali; uning yoshi shartga to'g'ri kelishini tekshirish kerak. Ikkala holda ham arizani mahsulot egasi beradi.
+K08 mos: o'zbek tilidagi onlayn kurslar platformasi ishga tushsa va O'zbekistonda Milliy ekspert bo'lsa, nomzod bo'la oladi. Hozir ishlab turgan mahsulot — hamkor markazlarning Toshkent bo'yicha vakansiyalar portali; uning yoshi shartga to'g'ri kelishini tekshirish kerak. Ikkalasi ham hamkor markazlarniki, arizalar esa faqat UZTIRA nomidan beriladi (egasi qarori). Avval UZTIRAning mahsulotdagi o'rnini yozma belgilash kerak.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 20 | Raqamli yechimlar bevosita, lekin kurs emas, mahsulot baholanadi |
-| Ariza beruvchi mosligi (20) | 13 | Istalgan tashkilot; Milliy ekspert va tayyor mahsulot bo'yicha savol bor |
+| Ariza beruvchi mosligi (20) | 6 | Istalgan tashkilot, lekin faqat Milliy ekspert orqali; ro'yxatda O'zbekiston eksperti yo'q |
 | Geografiya (15) | 14 | O'zbekiston ariza shaklidagi ro'yxatda bor |
 | Grant hajmi (10) | 5 | Pul mukofoti aytilmagan |
 | Muddat qulayligi (10) | 6 | Har yilgi davr; oxirgi ma'lum qabul 2025-yil 30-iyunda tugagan |
 | Yutish ehtimoli (10) | 2 | Mamlakatdan 8 o'rin, keyin jahon tanlovi |
 | Ariza mehnati (5) | 3 | Ingliz tilida to'rt qismli onlayn shakl |
-| **Jami** | **63** | |
+| **Jami** | **56** | |
 
 ## Xavf va cheklovlar
 
-- **Milliy ekspert.** O'zbekistonda hozir ekspert borligi tasdiqlanmadi. U bo'lmasa, xalqaro bosqichga yo'l yopiq.
-- **Natijamiz noma'lum.** UZTIRAning o'z raqamli mahsuloti va o'lchangan natijasi hozir ma'lum emas; portal ham, platforma ham hamkor markazlarniki.
+- **Milliy ekspert yo'q.** WSA ro'yxatida O'zbekiston ko'rinmaydi, arizalar esa faqat ekspert orqali qabul qilinadi. Sayt ekspertni WSA ofisidan so'rashni aytadi; murojaat qilishni egasi hal qiladi.
+- **Natijamiz noma'lum.** UZTIRAning o'z raqamli mahsuloti va o'lchangan natijasi hozir ma'lum emas.
 - **Pul mukofoti ko'rinmaydi.** Foydasi — tanilish va aloqalar; anjumanga borish esa xarajat talab qilishi mumkin.
 
-Aniqlash kerak: O'zbekiston bo'yicha ekspert ([ekspertlar ro'yxati](https://wsa-global.org/network/experts/national-experts/)); 2026- va 2027-yil davrlari sanalari; ariza yoki qatnashish to'lovi ([qoidalar](https://wsa-global.org/contest-global-award/wsa-rules-condition/)); toifalar ro'yxati; vakansiyalar portali qachon ishga tushgan.
+Aniqlash kerak: O'zbekistonga yangi ekspert tayinlanganmi; 2026- va 2027-yil davrlari sanalari; ariza yoki qatnashish to'lovi ([qoidalar](https://wsa-global.org/contest-global-award/wsa-rules-condition/)); toifalar ro'yxati; vakansiyalar portali qachon ishga tushgan.
