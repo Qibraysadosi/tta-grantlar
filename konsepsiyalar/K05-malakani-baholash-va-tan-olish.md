@@ -6,7 +6,7 @@
 
 ## 1. Muammo
 
-Ko'p usta kasbni ustozidan yoki ish joyida o'rgangan: ishni biladi, hujjati yo'q. Shu sabab:
+Ko'p usta kasbni ustozidan yoki ish joyida o'rgangan: ishni biladi, hujjati yo'q (taxmin). Shu sabab:
 
 - **rasmiy ish:** hujjat yoki razryad (malaka darajasi) so'raladigan joyga kira olmaydi; qaysi kasblarda bu shart — [TEKSHIRILSIN];
 - **chet elda ish:** malakasini ko'rsata olmay, qonuniy taklifni boy berishi mumkin;
@@ -17,7 +17,7 @@ Ko'lami, butun mamlakat bo'yicha:
 - 2022-yilda ishchi kuchining taxminan 41 foizi, 6 millionga yaqin odam, norasmiy ishlagan (Bandlik vazirligi ma'lumoti, matbuot orqali); 2023-yilda qishloq xo'jaligidan tashqarida ishlaydigan ayollarning 51 foizi norasmiy band bo'lgan ([Birlashgan Millatlar Tashkiloti Taraqqiyot dasturi, 2025](https://www.undp.org/sites/g/files/zskgke326/files/2025-10/report_informal_economy_eng.pdf)). Shu hisobotda norasmiylik Toshkent shahri va viloyatida eng past deyilgan (foizi berilmagan), loyiha hududi esa aynan shu: ehtiyoj mamlakat o'rtachasidan past bo'lishi mumkin.
 - 2024-yilda so'ralgan, kamida 5 xodimi bor xususiy korxonalarning faqat 19,3 foizi xodimlarini rasman o'qitgan, Yevropa va Markaziy Osiyoda bu o'rtacha 36,2 foiz ([Jahon banki, 2025](https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uzbekistan-2024.pdf)). Kasbiy ma'lumoti yo'q ishchilar ulushi hali topilmagan.
 - 2023-yil 1-sentabrda taxminan 2,118 million fuqaro chet elda ishlagan (Tashqi mehnat migratsiyasi agentligi ma'lumoti, [Yevropa ta'lim jamg'armasi, 2026](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf) orqali); qaytganlar soni hali topilmagan.
-- Oxirgi yilda nechta odam malakasini baholatib, hujjat olgani bizga hali ma'lum emas: bu son arizadan oldin Kambag'allikni qisqartirish va bandlik vazirligi ma'lumotidan olinadi.
+- Oxirgi yilda nechta odam malaka hujjati olgani hali ma'lum emas: son arizadan oldin Kambag'allikni qisqartirish va bandlik vazirligidan olinadi.
 
 ## 2. Maqsadli guruh
 
@@ -111,9 +111,9 @@ Hisob: TAXMINIY, mln so'm, miqdor × birlik narx ([narxlar.md](../shablonlar/nar
 | **Jami** | **223,82** | **524,41** | **1 576,58** |
 
 - Rahbar kichik va o'rta variantda, buxgalter kichikda yarim hajmda. Qayta sinov ham to'liq narxda.
-- Kurs guruhi: 40 soat × 60 000 + yarim oylik xona 3 mln + 12 × 250 000 = 8,4 mln.
-- Varaq va video: kasb eksperti 5 kun × 700 000 (taxmin, narxlar jadvalida yo'q) + video 1,5 mln = 5 mln.
-- Moslashtirish: tarjimon va mayda jihoz (taxmin). Katta variantdagi 80 kunning 20 tasi — tashqi baholash.
+- Kurs guruhi: 40 soat × 60 000 (N05) + yarim oylik xona 3 mln (N10) + 12 × 250 000 (N14) = 8,4 mln.
+- Varaq va video: kasb eksperti 5 kun × 700 000 (N23) + video 1,5 mln (N18) = 5 mln.
+- Moslashtirish: tarjimon va 4 / 8 / 24 ta yordamchi vosita (N29). Katta variantdagi 80 tekshiruv kunining 20 tasi — tashqi baholash.
 
 **Bir kishiga** (jami ÷ boshlagan nomzodlar, TAXMINIY): 3,73 / 3,50 / 3,28 mln so'm ≈ 309 / 290 / 272 dollar. Taxminan yarmi — jamoa haqi, chunki nomzod bilan yakka ishlanadi; 14–16 foizi — sinov, 8 foizga yaqini — kurs.
 
@@ -125,14 +125,15 @@ Hisob: TAXMINIY, mln so'm, miqdor × birlik narx ([narxlar.md](../shablonlar/nar
 
 **Rais bilan bog'liq markazga pul (TAXMINIY).** Rejadagi markaz baholasa, unga 32,4 / 81 / 259,2 mln so'm o'tadi, byudjetning 14–16 foizi. Mustaqil markaz baholasa, bog'liq o'quv markazi kurs o'tishi mumkin: 16,8 / 42 / 134,4 mln. Bu arizaning o'zida ochiq aytiladi. Himoya ([02-hujjat, 4.4-band](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md)):
 
-- hamkor va summani boshqaruv organi raissiz tasdiqlaydi; rais shartnoma imzolamaydi, ishni qabul qilmaydi, to'lovni tasdiqlamaydi;
+- hamkor va summani boshqaruv organi raissiz tasdiqlaydi, shartnoma va to'lovni belgilangan a'zo imzolaydi, rais ishni qabul qilmaydi;
+- siyosat ijrochidan tajriba, jihoz va ruxsatnoma talab qiladi: yangi markaz ularni ko'rsatmaguncha mustaqil markaz tanlanadi;
 - loyiha rahbari va maslahatchi rais bilan bog'liq markazda ishlamaydi;
-- narx kamida ikkita mustaqil narx bilan solishtiriladi;
+- narx kamida ikkita mustaqil narx bilan solishtiriladi, 50 mln so'mdan yuqorisiga ochiq tanlov o'tadi ([03-hujjat](../tashkilot/siyosatlar/03-xaridlar-tartibi.md));
 - oldindan to'lov yo'q: mustaqil tekshiruvchi qabul qilgan ishga to'lanadi, sinovlar soni shartnomada cheklanadi;
 - markazni ochish, jihozlash va ruxsat olish grantdan to'lanmaydi;
 - davlat to'lagan sinov yoki kurs grantga yozilmaydi.
 
-02- va 09-hujjatlar hozir loyiha, arizadan oldin tasdiqlanishi kerak.
+02-, 03- va 09-hujjatlar hozir loyiha, arizadan oldin tasdiqlanishi kerak.
 
 ## 8. Barqarorlik
 
@@ -156,7 +157,7 @@ Hisob: TAXMINIY, mln so'm, miqdor × birlik narx ([narxlar.md](../shablonlar/nar
 |---|---|---|
 | [Jamoat fondi: davlat ijtimoiy buyurtmasi](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) | Qisman: 2026-yilda kasbga o'qitish, bandlik va migrantlar buyurtmalari chiqqan; kartada malakani baholash mavzusi yo'q | o'rta |
 
-Bazada K05 belgilangan karta hali yo'q (2026-12-22). Shartlari tekshirilmagan nomzodlar: Xalqaro mehnat tashkiloti, Xalqaro migratsiya tashkiloti, Migratsiya agentligi jamg'armasi.
+Bazada K05 belgilangan karta hali yo'q (2026-12-22). [Xalqaro mehnat tashkilotida](../fondlar/xmt-ozbekiston-hamkorlar.md) nodavlat tashkilotga grant topilmadi. Shartlari tekshirilmagan nomzodlar: Xalqaro migratsiya tashkiloti, Migratsiya agentligi jamg'armasi. Kovorking buyurtmasi yopilmagani yangi buyurtmani to'sadimi — yurist aniqlaydi.
 
 ## Manbalar
 

@@ -19,3 +19,10 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - G2: F02 dan 4 ta, F08 dan 6 ta yozuv; Kusanone va Google Ad Grants yozuvlari yangilandi. Ochilmagan saytlar `holat/nomzodlar.csv` da izohi bilan.
 - G4: K01–K06 yozildi, K07–K12 yozilyapti (statistikasiz). G5-03 yozildi. Siyosat hujjatlari 05–09 tuzatildi, muvofiqlashtiruvchi ishlayapti.
 - Markaziy bank kursi 2026-12-22: 1 AQSh dollari = 12 071,14 so'm.
+
+## 2026-12-22 04:25–05:50 UTC · asosiy (3-sikl)
+- Yopildi: G0-03, G1-01, G1-02, G1-03 (mustaqil tekshiruvdan keyin tuzatildi), G5-02 … G5-12.
+- G2: F03 dan 7 ta yozuv (UNDP, GEF, UNICEF, UNESCO, XMT, UN Women, UNDEF); F01 (3), F02 Kusanone va F08 (6) birinchi tekshiruvdan o'tdi. Canva yozuvi joriy sahifa bilan qayta tekshiriladi.
+- G4: K01–K12 yozildi, rasmiy raqamlar kiritildi, mustaqil tekshiruvdan o'tdi; 20-qarordagi umumiy qoidalar bo'yicha oxirgi tuzatish keyingi siklda, shundan keyin bandlar yopiladi.
+- Ikkinchi ishchi (`soatlik-0359`): F04–F07, F09–F11 dan 46 yozuv, statistika to'plami, Yevropa Ittifoqi tanlovi ma'lumotnomasi.
+- Veb-so'rovlar: 76. Ochilmadi: davlat granti nizomi (ngo.gov.uz PDF), Yevropa Ittifoqi portali — egasining ruxsatini so'raydi.

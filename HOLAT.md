@@ -1,10 +1,10 @@
 # HOLAT — UZTIRA grant va donorlar
-Yangilandi: 2026-12-22 10:23 (Toshkent) · Ishchi: asosiy + soatlik-0359
+Yangilandi: 2026-12-22 10:43 (Toshkent) · Ishchi: asosiy + soatlik-0359
 
 ## Bir qarashda
 - Bajarildi: 18 / 78 band (23%)
 - Oxirgi 12 soatda: 18 band
-- Hozir: fondlar bazasi (F01–F11), konsepsiyalar K01–K12 tekshiruvi
+- Hozir: konsepsiyalarning oxirgi tuzatishi, fondlar bazasi (F01, F02, F03, F08), portallar yo'riqnomasi
 
 ## Ko'rishga tayyor
 - [Tayyorlik bahosi](tashkilot/tayyorlik-bahosi.md) — qaysi eshik ochiq, qaysi biri yopiq, uni nima ochadi; 30, 90 va 180 kunlik reja

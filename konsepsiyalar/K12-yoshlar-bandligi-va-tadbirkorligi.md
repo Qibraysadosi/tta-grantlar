@@ -51,7 +51,7 @@ K01 odamni ish beruvchiga tayyorlaydi, bu loyiha — mijozga. Ish topish ikkinch
 
 **Ish yurmasa.** Ikki oy ketma-ket tushum xarajatni qoplamasa, mentor bilan tanlanadi: boshqa xizmat, boshqa jamoa yoki ish izlash. Maslahatchi bajarilgan buyurtmalardan rezyume tuzadi, vakansiyalar portali va tuman bandlik bo'limidan o'rin qidiradi. Kredit taklif qilinmaydi: ishi to'xtagan yosh qarzdor bo'lib qolmaydi.
 
-**Dalil** aralash. J-PAL (kambag'allikka qarshi dasturlarni sinaydigan xalqaro tadqiqot markazi) ko'rib chiqqan 28 ta tadqiqotda ko'p kasb kurslari bandlik va daromadni oz bo'lsa ham oshirgan, ba'zilarining ta'siri vaqt o'tib yo'qolgan. Rejamizga zid misol ham bor: Ruandada kursga naqd pul qo'shish qo'shimcha foyda bermagan ([J-PAL, 2023](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes)); bizda pul emas, asbob beriladi, lekin uning foydasi ham taxmin. Kasb, mentor va asbob birga berilganda o'z ishini bir yil davom ettirganlar ulushi bizga hali ma'lum emas. O'z natijamiz yo'q: kichikdan boshlanadi.
+**Dalil** aralash. J-PAL (kambag'allikka qarshi dasturlarni sinaydigan xalqaro tadqiqot markazi) ko'rib chiqqan 28 ta tadqiqotda ko'p kasb kurslari bandlik va daromadni biroz oshirgan, ba'zilarining ta'siri keyin yo'qolgan. Rejamizga zid misol ham bor: Ruandada kursga naqd pul qo'shish qo'shimcha foyda bermagan ([J-PAL, 2023](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes)); bizda pul emas, asbob beriladi, lekin uning foydasi ham taxmin. Uchalasi birga berilganda ishni bir yil davom ettirganlar ulushi noma'lum. O'z natijamiz yo'q: kichikdan boshlanadi.
 
 ## 4. Faoliyatlar
 
@@ -85,7 +85,7 @@ Hamma son — TAXMINIY reja. Ta'riflar [09-tartib](../tashkilot/siyosatlar/09-mo
 
 **Nega shu raqamlar (taxmin).** 32 bitiruvchidan 24 nafari o'z ishini tanlaydi. Ularning yarmi ikkinchi mijozni topa olmay to'xtaydi, qolgan 12 kishining yarmigina 20 soatga yetadi: buning uchun 3–4 doimiy mijoz kerak, olti oyda uni yig'ish qiyin. Demak, o'z ishini boshlaganlarning to'rtdan biri qoladi. Yollanganlar: ish izlashni tanlagan 8 kishidan 3 nafari (K01 dagi ulushga yaqin) va to'xtagan 12 kishidan 3 nafari.
 
-**Chegaralar.** Markaz, UZTIRA, mentor yoki ularga bog'liq tashkilot buyurtmasi «ikkinchi mijoz» deb sanalmaydi. Birinchi oqimda jamoalarning yarmi ham haq ololmasa, dastur o'zgaradi, ikkinchi hudud ochilmaydi. 6 oylik so'rov mentor endi ketgan paytga to'g'ri keladi, shuning uchun kattada birinchi ikki oqim 12 oydan keyin ham so'raladi. Kichikda 6 oylik natija loyihadan keyin xatda beriladi.
+**Chegaralar.** Markaz, assotsiatsiya, mentor yoki ularga bog'liq tashkilot buyurtmasi «ikkinchi mijoz» deb sanalmaydi. Birinchi oqimda jamoalarning yarmi ham haq ololmasa, dastur o'zgaradi, ikkinchi hudud ochilmaydi. 6 oylik so'rov mentor endi ketgan paytga to'g'ri keladi, shuning uchun kattada birinchi ikki oqim 12 oydan keyin ham so'raladi. Kichikda 6 oylik natija loyihadan keyin xatda beriladi.
 
 ## 6. Uch xil hajm
 
@@ -127,11 +127,11 @@ Hisob (TAXMINIY), mln so'm: miqdor → summa. Narxlar — [narxlar.md](../shablo
 
 ## 7. Tashkilotning tayyorligi
 
-**Bor.** UZTIRA — 2021-yilda ro'yxatdan o'tgan (2022-yilda qayta) nodavlat notijorat tashkilot. Toshkent viloyati bo'linmasi davlat buyurtmasi bilan Nurafshonda yoshlarga ham ochiq «Hamkorlik maydoni» kovorkingini ochgan (340 mln so'm, 4 oy). Hamkor o'quv markazlarida marketing, mobilografiya, buxgalteriya kurslari va Toshkent bo'yicha vakansiyalar portali bor: bu ularning ishi, assotsiatsiyaniki emas.
+**Bor.** O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) — 2021-yilda ro'yxatdan o'tgan (2022-yilda qayta) nodavlat notijorat tashkilot. Toshkent viloyati bo'linmasi davlat buyurtmasi bilan Nurafshonda yoshlarga ham ochiq «Hamkorlik maydoni» kovorkingini ochgan (340 mln so'm, 4 oy). Hamkor o'quv markazlarida marketing, mobilografiya, buxgalteriya kurslari va Toshkent bo'yicha vakansiyalar portali bor: bu ularning ishi, assotsiatsiyaniki emas.
 
 **Yetishmaydi.** Yoshlar tadbirkorligi dasturini o'tkazgani haqida ma'lumot yo'q: yangi yo'nalish, hamkor kerak — tadbirkorlar uyushmasi, shu sohada tajribali tashkilot, nogironligi bor shaxslar tashkiloti, mustaqil o'quv markazi. [EGASI TO'LDIRADI: kovorking buyurtmadan keyin ishlaydimi, unda haq olib ishlash mumkinmi; markazlar Nurafshonda nechta guruh o'qita oladi].
 
-**Manfaatlar to'qnashuvi.** Kasb darsini Rais bilan bog'liq markaz o'tsa, unga o'qituvchi haqi, o'quv va bolalar xonasi ijarasi o'tadi: ko'pi bilan 53,3 / 106,6 / 106,6 mln so'm, byudjetning 14 / 13 / 7 foizi (kattada ikkinchi hududda mustaqil markaz o'qitadi). Sinovdan o'tmaganlar uning vaucher kursiga borsa, bilvosita foyda ham bor. Ikkalasi arizada yoziladi. Himoya ([02-siyosat](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) loyihasi, 4.4-band):
+**Manfaatlar to'qnashuvi.** Kasb darsini Rais bilan bog'liq markaz o'tsa, unga o'qituvchi haqi, o'quv va bolalar xonasi ijarasi o'tadi: ko'pi bilan 53,3 / 106,6 / 106,6 mln so'm, byudjetning 14 / 13 / 7 foizi (TAXMINIY; kattada ikkinchi hududda mustaqil markaz o'qitadi). Sinovdan o'tmaganlar uning vaucher kursiga borsa, bilvosita foyda ham bor. Ikkalasi arizada yoziladi. Himoya ([02-siyosat](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) loyihasi, 4.4-band):
 
 - markaz va summani Boshqaruv organi Raissiz tasdiqlaydi, shartnomani belgilangan a'zo imzolaydi;
 - narx kamida ikkita mustaqil taklif bilan solishtiriladi;
@@ -145,7 +145,7 @@ Siyosat arizadan oldin tasdiqlanishi kerak.
 
 - **Qatnashchida qoladi:** ko'nikma, mijozlar, shartnoma namunasi, asbob.
 - **Ishlab turadi:** umumiy asbob to'plami; biznes darslari materiali uztira.uz saytida ochiq.
-- **O'zini qoplamaydi:** maslahatchi (yiliga 78 mln so'm), mentor haqi (bir oqimga 24 mln), bolalar xonasi. Hokimlik buyurtmasi yoki yangi grant kerak; topilmasa, yangi qabul ochilmaydi, boshlangan guruh oxirigacha kuzatiladi.
+- **O'zini qoplamaydi:** maslahatchi (yiliga 78 mln so'm, TAXMINIY), mentor haqi (bir oqimga 24 mln), bolalar xonasi. Hokimlik buyurtmasi yoki yangi grant kerak; topilmasa, yangi qabul ochilmaydi, boshlangan guruh oxirigacha kuzatiladi.
 
 ## 9. Xavflar
 

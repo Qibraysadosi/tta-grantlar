@@ -3,20 +3,24 @@
 **Bir gapda:** ishsizlarni bepul kasbga o'qitadigan markazda davlat, nodavlat notijorat tashkiloti (NNT), ish beruvchi va donor nima berishi oldindan yoziladi; ish 20 kishilik sinovdan boshlanadi, 500 o'rinlik markaz davlat to'lovni yozma tasdiqlagandan keyingina ochiladi.
 
 > **Holati: taklif bosqichida.** Assotsiatsiya (UZTIRA) vazirlikka hamkorlikdagi markaz va yiliga 500 kishini bepul o'qitish majburiyatini taklif qiladi. Qaror, bino yoki pul haqida ma'lumot yo'q. [EGASI TO'LDIRADI: qaysi vazirlik, yuborilganmi, hudud].
+>
+> **Egasi uchun shart.** Vazirlikka taklifda yillik majburiyat «puli yozma tasdiqlangan o'rinlar soncha, ko'pi bilan 500 kishi» deb yozilsin. Aks holda yiliga 1,8 mlrd so'm (TAXMINIY) xarajat assotsiatsiya zimmasida qolishi mumkin.
 
 ## 1. Muammo
 
 Odam bepul kursni tugatib ham ishsiz qolishi mumkin:
 
 - **Ish beruvchi chetda.** 2024-yilda kamida 5 xodimi bor rasmiy xususiy korxonalarning 19,3 foizi xodimlarini rasman o'qitgan, Yevropa va Markaziy Osiyoda bu o'rtacha 36,2 foiz ([Jahon banki, 2025][jb]).
-- **Natija ko'rinmaydi.** Davlat vaucheri 2025-yilda joriy etilgan ([Yevropa ta'lim jamg'armasi, 2026][etf]), lekin u bilan o'qiganlar va ulardan ishga joylashganlar soni bizga hali ma'lum emas; arizadan oldin Kambag'allikni qisqartirish va bandlik vazirligi ma'lumotidan olinadi.
+- **Natija ko'rinmaydi.** Davlat vaucheri 2025-yilda joriy etilgan ([Yevropa ta'lim jamg'armasi, 2026][etf]), lekin u bilan o'qiganlar va ulardan ishga joylashganlar soni hali ma'lum emas; arizadan oldin Kambag'allikni qisqartirish va bandlik vazirligidan olinadi.
 - **Javobgar yo'q.** Davlat o'qish haqini to'laydi (vaucher), markaz dars beradi, ish topilishiga hech kim javob bermaydi (taxmin).
 
-Yangi bino kerakmi: davlat kasb-hunar markazlaridagi o'rinlar va ularning bandligi ham bizga hali ma'lum emas, shu vazirlik ma'lumotidan olinadi. Bo'sh joy bo'lsa, sinov o'sha yerda o'tadi.
+Yangi bino kerakmi — davlat kasb-hunar markazlaridagi bo'sh o'rinlar soni ko'rsatadi, u ham shu vazirlikdan olinadi. Joy bo'lsa, sinov o'sha yerda o'tadi.
+
+**Zid dalil.** Jahon bankining o'sha so'rovida korxonalarning 10,5 foizi xodimlar ta'limini eng katta to'siq deb aytgan, Yevropa va Markaziy Osiyoda bu 22,7 foiz ([Enterprise Surveys, 2024][jb]). Demak, bu ko'p korxonaning asosiy muammosi emas, ehtiyojni hamma sohada bir xil deb bo'lmaydi: kasb faqat yozma talab bergan ish beruvchilar bo'yicha ochiladi.
 
 ## 2. Maqsadli guruh
 
-18 yoshdan katta, ishlamayotgan 20, 200 yoki ikki yilda 1 000 kishi. 2025-yilda O'zbekistonda ishsizlik 4,6 foiz bo'lgan (Xalqaro mehnat tashkiloti modeli, [Jahon banki, 2026][wdi]); hududlar bo'yicha ishsizlar soni bizga hali ma'lum emas, arizadan oldin Milliy statistika qo'mitasi ma'lumotidan olinadi.
+18 yoshdan katta, ishlamayotgan 20, 200 yoki ikki yilda 1 000 kishi. 2025-yilda O'zbekistonda ishsizlik 4,6 foiz bo'lgan (Xalqaro mehnat tashkiloti modeli, [Jahon banki, 2026][wdi]); ishsizlarning hududlar bo'yicha soni arizadan oldin Milliy statistika qo'mitasidan olinadi.
 
 **Tanlash.** Avval Ijtimoiy reyestrdagilar, keyin ariza sanasi bo'yicha. Ayollar kamida 50 foiz, har guruhda 2 joy nogironligi borlarga ([07-siyosat](../tashkilot/siyosatlar/07-gender-tengligi-va-inklyuziya.md) loyihasi).
 
@@ -36,13 +40,11 @@ Yangi bino kerakmi: davlat kasb-hunar markazlaridagi o'rinlar va ularning bandli
 
 **Kim o'qitadi, kimning puliga?** Sinovda — tanlangan o'quv markazi, donor puliga. Keyin — kamida ikki markaz, davlat puliga. UZTIRAning o'z puli hisobda yo'q.
 
-**Majburiyat sharti.** Taklifga shunday yozish kerak: «yiliga puli yozma tasdiqlangan o'rinlar soncha, ko'pi bilan 500 kishi». Aks holda yiliga 1,8 mlrd so'm xarajat assotsiatsiya zimmasida qolishi mumkin.
-
 **Boshqaruv kengashi** (markazniki) — 7 kishi: davlat 2, ish beruvchilar 2, UZTIRA 1, bitiruvchi 1, mustaqil mutaxassis 1 (yig'ilishni olib boradi). Assotsiatsiya raisi kirmaydi. Har chorakda kasblar, narx va to'xtatish masalasi ko'riladi.
 
 **Ochiq hisobot** (uztira.uz, har chorak): kim qancha berdi, bir kishi narxi, natija, bog'liq tashkilotlarga to'lov, nima chiqmadi.
 
-**Xarajat formulasi.** Bir kishi narxi = 1,6 mln so'm (dars, material, sinov, yo'lkira) + yillik doimiy xarajat ÷ o'quvchilar soni; ustiga moslashtirish va ma'muriy foiz. 500 o'rinlik markazda doimiy xarajat 899,5 mln: 500 kishi kelsa, narx 3,65 mln, 300 kishi kelsa, 4,95 mln.
+**Xarajat formulasi (TAXMINIY).** Bir kishi narxi = 1,6 mln so'm (dars, material, sinov, yo'lkira) + yillik doimiy xarajat ÷ o'quvchilar soni; ustiga moslashtirish va ma'muriy foiz. 500 o'rinlik markazda doimiy xarajat 899,5 mln: 500 kishi kelsa, narx 3,65 mln, 300 kishi kelsa, 4,95 mln.
 
 **To'xtatish shartlari (taklif):**
 
@@ -53,7 +55,7 @@ Yangi bino kerakmi: davlat kasb-hunar markazlaridagi o'rinlar va ularning bandli
 
 Markaz yopilsa, boshlangan guruh oxirigacha o'qiydi, jihoz taqdirini donor hal qiladi.
 
-**Nega shu yo'l.** To'laydigan, o'qitadigan va baholaydigan — uch xil tomon. Dalil bilvosita: J-PAL (kambag'allikka qarshi dasturlarni sinaydigan xalqaro tadqiqot markazi) ko'rib chiqqan 28 ta tadqiqotda kasb kurslari natijasi aralash; Kolumbiyada sinf darsiga ish joyidagi amaliyot qo'shilgan dasturda rasmiy daromad taxminan 12 foiz yuqori bo'lgan ([J-PAL, 2023][jpal]). Boshqaruvida ish beruvchi qatnashadigan markazlar bo'yicha dalil hali topilmadi. O'zimizda dalil yo'q, shu sabab avval sinov o'tadi.
+**Nega shu yo'l.** To'laydigan, o'qitadigan va baholaydigan — uch xil tomon. Dalil bilvosita: J-PAL (kambag'allikka qarshi dasturlarni sinaydigan xalqaro tadqiqot markazi) ko'rib chiqqan 28 ta tadqiqotda kasb kurslari natijasi aralash; Kolumbiyada sinf darsiga ish joyidagi amaliyot qo'shilgan dasturda rasmiy daromad taxminan 12 foiz yuqori bo'lgan ([J-PAL, 2023][jpal]). Boshqaruvida ish beruvchi qatnashadigan markazlar bo'yicha ham, o'zimizda ham dalil yo'q, shu sabab avval sinov o'tadi.
 
 ## 4. Faoliyatlar
 
@@ -80,7 +82,7 @@ TAXMINIY reja, ta'riflar [09-tartib](../tashkilot/siyosatlar/09-monitoring-va-ba
 | Pul ko'rinadi | muddatida chiqqan hisobot | 3 / 4 / 8 | uztira.uz |
 | Model ko'chdi | boshqa hududda o'z puliga ochilgan sinov guruhi | — / — / 2 | kelishuv |
 
-Tugatish 70 foiz: [K01](K01-bepul-kasb-va-ishga-joylashtirish.md) dagidan past, sinovni o'qitmagan tomon oladi. Bandlik — bitiruvchilarning 40 foizi, K01 dagi taxmin; kichikda u loyihadan keyin o'lchanadi.
+Tugatish 70 foiz: [K01](K01-bepul-kasb-va-ishga-joylashtirish.md) dagidan past, sinovni o'qitmagan tomon oladi. Bandlik — bitiruvchilarning 40 foizi, K01 dagi taxmin; kichikda va qolgan variantlarning oxirgi oqimida u loyihadan keyin o'lchanadi.
 
 ## 6. Uch xil hajm
 
@@ -90,7 +92,7 @@ Tugatish 70 foiz: [K01](K01-bepul-kasb-va-ishga-joylashtirish.md) dagidan past, 
 | O'rta: davlat bilan | 12 oy | 200 kishi, 10 guruh | TAXMINIY: 1 065,2 mln so'm ≈ 88 200 dollar |
 | Katta: to'liq markaz | 24 oy | yiliga 500, jami 1 000 kishi | TAXMINIY: 3 901 mln so'm ≈ 323 200 dollar |
 
-Hisob: mln so'm, miqdor → summa. Narxlar — [narxlar.md](../shablonlar/narxlar.md), 1 dollar = 12 071 so'm (Markaziy bank, 2026-12-22).
+Hisob: TAXMINIY, mln so'm, miqdor → summa. Narxlar — [narxlar.md](../shablonlar/narxlar.md), 1 dollar = 12 071 so'm (Markaziy bank, 2026-12-22).
 
 | Satr: birlik narxi | Kichik | O'rta | Katta | 500 kishi, 1 yil |
 |---|---|---|---|---|
@@ -138,11 +140,11 @@ Hisob: mln so'm, miqdor → summa. Narxlar — [narxlar.md](../shablonlar/narxla
 - qaysi hujjatni davlat tan oladi [TEKSHIRILSIN];
 - yangi yuridik shaxs kerakmi [TEKSHIRILSIN].
 
-**Manfaatlar to'qnashuvi.** Rais bilan bog'liq markaz tanlovda yutsa, unga kichikda 37,4 mln so'm (18 foiz) donor pulidan, o'rta va kattada ko'pi bilan 97 va 485 mln so'm (9 va 12 foiz) davlat pulidan o'tadi. Bu donorga ham, davlatga ham oldindan yoziladi. Himoya ([02-siyosat](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) loyihasi, 4.4-band):
+**Manfaatlar to'qnashuvi.** Rais bilan bog'liq markaz tanlovda yutsa, unga kichikda 37,4 mln so'm (18 foiz) donor pulidan, o'rta va kattada ko'pi bilan 97 va 485 mln so'm (9 va 12 foiz) davlat pulidan o'tadi (TAXMINIY). Bu donorga ham, davlatga ham oldindan yoziladi. Himoya ([02-siyosat](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) loyihasi, 4.4-band):
 
 - markaz va summani Boshqaruv organi Raissiz tasdiqlaydi, shartnoma va to'lovni belgilangan a'zo imzolaydi;
 - narx kamida ikkita mustaqil taklif bilan solishtiriladi, 50 mln so'mdan yuqorisiga ochiq tanlov o'tadi ([03-tartib](../tashkilot/siyosatlar/03-xaridlar-tartibi.md) loyihasi);
-- bog'liq markazlar guruhlarning yarmidan ko'pini olmaydi (taklif);
+- o'rta va kattada bog'liq markazlar guruhlarning yarmidan ko'pini olmaydi (taklif);
 - pul mustaqil tekshiruvchi darsni qabul qilgach to'lanadi, sinovni bog'liq tashkilot olmaydi;
 - donor jihozi assotsiatsiya balansida turadi.
 
@@ -161,7 +163,7 @@ Siyosatlar hali tasdiqlanmagan, taklifdan oldin tasdiqlanishi kerak.
 | **Asosiy: davlat qarori chiqmaydi** | yuqori | yuqori | kichik shaklda boshlanadi (pastda) |
 | Davlat yoki xorijiy pul kechikadi | o'rta | yuqori | pulsiz guruh ochilmaydi, 45 kun zaxira ([tartib](../huquqiy/xorijiy-mablag-tartibi.md)) |
 | Markaz Rais manfaatiga ishlaydi degan shubha | yuqori | yuqori | 7-bo'limdagi choralar |
-| Ish o'rni kam: korxonalar e'lon qilgan bo'sh ish o'rinlari bir yilda 9,8 foiz kamaygan (ochiq ma'lumotlar asosidagi hisob, [Markaziy bank][mb], 2026-yil II chorak) | o'rta | yuqori | kelishuvsiz kasb ochilmaydi, har oqimda qayta tanlanadi |
+| Ish o'rni kam: korxonalar e'lon qilgan bo'sh ish o'rinlari bir yilda 9,8 foiz kamaygan (ochiq ma'lumotlar asosidagi hisob, [Markaziy bank][mb], 2026-yil II chorak) | o'rta | yuqori | ish beruvchining yozma talabisiz kasb ochilmaydi, har oqimda qayta tanlanadi |
 
 **Davlat qarori chiqmasa,** 500 kishilik majburiyat kuchga kirmaydi, kichik variant esa baribir boshlanadi: ijaradagi bitta xona, bitta kasb, 20 kishi, uch ish beruvchi. Vaucheri bor odamlar kelsa, dars, xona va material puli (37,4 mln so'm) donordan olinmaydi. Sinov hisoboti bilan vazirlik yoki hokimlikka tashabbusli loyiha beriladi; u ham o'tmasa, qo'llanma e'lon qilinib, loyiha yopiladi.
 
@@ -170,12 +172,12 @@ Siyosatlar hali tasdiqlanmagan, taklifdan oldin tasdiqlanishi kerak.
 | Fond | Nega mos | Qaysi variant |
 |---|---|---|
 | [Davlat ijtimoiy buyurtmasi](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) | 2026-yilda kasbga o'qitishga 800 mln – 1,5 mlrd so'mlik buyurtmalar chiqqan | o'rta va kattadagi davlat ulushi |
-| [Dubai Cares](../fondlar/dubai-cares.md) | kasbiy ta'lim va O'zbekiston shaklda bor, lekin urg'u maktabda; hajmi noma'lum | kichik, o'rtadagi donor ulushi |
+| [Dubai Cares](../fondlar/dubai-cares.md) | kasbiy ta'lim va O'zbekiston shaklda bor, lekin urg'u maktabda, kattalar bosqichi yo'q; hajmi noma'lum | kichik, o'rtadagi donor ulushi |
 | [Chexiya elchixonasi](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md) | taxminan 20 000 yevrogacha; gonorar 25 foizgacha; hozir qabul yo'q | kichikdagi jihoz, material |
 
 Bazada K10 belgilangan fond yo'q, bular mazmunan tanlandi. Kattadagi donor ulushiga mosi topilmadi.
 
-**Davlat ulushi uchun eng tez yo'l — tashabbusli loyiha:** bevosita davlat organiga beriladi, 10 ish kunida baholanadi, 81 foizdan yuqori ballda tanlovsiz shartnoma mumkin. Chegarasi hozir 440 mln so'm: o'rtadagi 410 mln sig'adi, kattaga vazirlikning o'z tanlovi kerak ([tartib](../huquqiy/davlat-grantlari-tartibi.md)). «Hamkorlik maydoni» yopilmagan bo'lsa, to'siq bormi — yurist aytadi.
+**Davlat ulushi uchun eng tez yo'l — tashabbusli loyiha:** bevosita davlat organiga beriladi, 10 ish kunida baholanadi; ball 81 foizdan yuqori va har mezon bo'yicha baho ijobiy bo'lsa, tanlovsiz shartnoma tuzilishi mumkin. Pul faqat organning byudjetdan tashqari mablag'idan: borligi avval so'raladi. Chegarasi hozir 440 mln so'm: o'rtadagi 410 mln sig'adi, kattaga vazirlikning o'z tanlovi kerak ([tartib](../huquqiy/davlat-grantlari-tartibi.md)). «Hamkorlik maydoni» yopilmagan bo'lsa, to'siq bormi — yurist aytadi.
 
 ## Manbalar
 

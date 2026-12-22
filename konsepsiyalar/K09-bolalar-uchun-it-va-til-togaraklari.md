@@ -1,10 +1,10 @@
 # K09. Ijtimoiy himoyaga muhtoj oilalar farzandlari uchun IT va til to'garaklari
 
-**Bir gapda:** daromadi kam oilalarning 10–16 yoshli farzandlariga axborot texnologiyalari (IT) yoki ingliz tili to'garagi bilan birga yo'lkira, ovqat va vaqtincha noutbuk beramiz; reja — uch boladan ikkitasi to'garakni yil oxirigacha tugatadi va har chorakda o'zi qilgan ishni ko'rsatadi (TAXMINIY).
+**Bir gapda:** daromadi kam oilalarning 10–16 yoshli farzandlariga axborot texnologiyalari (IT) yoki ingliz tili to'garagi bilan birga yo'lkira, ovqat va vaqtincha noutbuk beramiz; reja — uch boladan ikkitasi to'garakni yil oxirigacha tugatadi va kamida uch chorakda o'zi qilgan ishni ko'rsatadi (TAXMINIY).
 
 ## 1. Muammo
 
-Hamkor o'quv markazlarida maktab o'quvchilari uchun IT va xorijiy til to'garaklari bor. Ayrim toifadagi o'quvchilarga to'garak haqini davlat to'laydi (Vazirlar Mahkamasining 365-son qarori; toifalar, narx va nimani qoplashi — [TEKSHIRILSIN]). Lekin haqi to'langan to'garakka ham bola kelmasligi mumkin: yo'l puli yo'q, maktabdan och chiqadi, uyida kompyuter yo'q, bino nogironligi bor bolaga mos emas, ota-ona farzandini kimga qoldirishini bilmaydi, IT esa «o'g'il bolalar ishi» deb qaraladi.
+Hamkor o'quv markazlarida maktab o'quvchilari uchun IT va xorijiy til to'garaklari bor. Ayrim toifadagi o'quvchilarga to'garak haqini davlat to'laydi (Vazirlar Mahkamasining 365-son qarori; yili, toifalar, narx va nimani qoplashi — [TEKSHIRILSIN]). Lekin haqi to'langan to'garakka ham bola kelmasligi mumkin: yo'l puli yo'q, maktabdan och chiqadi, uyida kompyuter yo'q, bino nogironligi bor bolaga mos emas, ota-ona farzandini kimga qoldirishini bilmaydi, IT esa «o'g'il bolalar ishi» deb qaraladi.
 
 Bu — taxmin, arizadan oldin 10 oila bilan suhbatda tekshiriladi. Ko'lami:
 
@@ -38,7 +38,7 @@ Bu — taxmin, arizadan oldin 10 oila bilan suhbatda tekshiriladi. Ko'lami:
 
 **Xavfsiz internet.** Birinchi ikki haftada 4 soat: kuchli parol, begonaga surat va manzil bermaslik, sun'iy intellektga shaxsiy ma'lumot yozmaslik, qo'rqitishsa, kimga aytish. Qisqasi ota-onalarga ham o'tiladi.
 
-**Keyingi yo'l.** Iyunda eng qiziqqan bolalar (balliga emas, qatnashishi va xohishiga qarab) trener bilan 20 soat kattaroq ish qiladi, keyingi o'qish joyi haqida maslahat oladi. Kattada 24 bola ikkinchi yil ham o'qiydi.
+**Keyingi yo'l.** Iyunda eng qiziqqan bolalar (baliga emas, qatnashishi va xohishiga qarab) trener bilan 20 soat kattaroq ish qiladi, keyingi o'qish joyi haqida maslahat oladi. Kattada 24 bola ikkinchi yil ham o'qiydi.
 
 **Davlat puli bilan chegara: bitta guruh — bitta manba.** Davlat dasturiga haqli bola avval o'sha yerga yo'naltiriladi. Davlat to'lagan guruhda o'qituvchi, xona va materialga grantdan 0 so'm; grant faqat davlat bermagan yordamni (yo'lkira, ovqat, noutbuk, moslama) qo'shadi, natijasi alohida satrda turadi.
 
@@ -124,7 +124,7 @@ Hisob: TAXMINIY, mln so'm, miqdor → summa. Narxlar — [narxlar.md](../shablon
 - Yo'lkira bolalarning yarmiga, ovqat hammaga, 64 kun; noutbuk 8 bolaga bitta, chorakda yarmiga yetadi.
 - Moslashtirish bitta guruh tarjimonidan kam emas (128 soat × 0,15, N08): kichikda shu summa.
 
-**Bir bolaga** = jami ÷ o'rinlar. Kichikda 2,71 mln — bolaning o'ziga (yo'lkira, ovqat, noutbuk, moslashtirish), 1,83 mln — o'qitish, 1,22 mln — koordinator, himoya, nazorat, 2,24 mln — boshqaruv. Hamma guruhni davlat to'lasa, grantdan 295,7 / 556,4 / 1 347,8 mln so'm so'raladi.
+**Bir bolaga** = jami ÷ o'rinlar. Kichikda 2,71 mln — bolaning o'ziga (yo'lkira, ovqat, choy, noutbuk, internet, moslashtirish), 1,83 mln — o'qitish, 1,22 mln — koordinator, himoya, nazorat, e'lon, 2,24 mln — boshqaruv. Hamma guruhni davlat to'lasa, grantdan 295,7 / 556,4 / 1 347,8 mln so'm so'raladi (iyun darslari grantda qoladi).
 
 ## 7. Tashkilotning tayyorligi
 

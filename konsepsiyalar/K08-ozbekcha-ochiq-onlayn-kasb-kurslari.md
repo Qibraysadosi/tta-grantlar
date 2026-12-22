@@ -13,7 +13,7 @@ Bu — ish taxmini, 1-oyda tumanlarda 30 kishidan so'raladi. Tayyor o'zbekcha oc
 
 ## 2. Maqsadli guruh
 
-**Kim.** 18 yoshdan katta, muntazam ishi yo'q, eng yaqin kasb kursiga bir soatda (taklif) yetib bora olmaydigan odam. Qatnay oladigan odam yuzma-yuz kursga yo'naltiriladi: u arzonroq, amaliyoti ko'proq.
+**Kim.** 18 yoshdan katta, muntazam ishi yo'q, eng yaqin kasb kursiga bir soatda (taklif) yetib bora olmaydigan odam. Qatnay oladigan odam yuzma-yuz kursga yo'naltiriladi: u yerda amaliyot ko'proq.
 
 **Qancha, qayerda.** 80, 300 yoki 1 000 kishi. Kichikda — Toshkent viloyatining ikki uzoq tumani (taklif: u yerda assotsiatsiya bo'linmasi bor), o'rtada — besh tuman, kattada — uch viloyat. [EGASI TO'LDIRADI: qaysi tumanlar].
 
@@ -88,7 +88,7 @@ Ta'riflar — [09-tartib](../tashkilot/siyosatlar/09-monitoring-va-baholash.md) 
 | O'rta | 12 oy | 5 kurs, 5 tuman, 15 guruh, 300 kishi | TAXMINIY: 931,8 mln so'm ≈ 77 200 dollar |
 | Katta | 24 oy | 10 kurs, 3 viloyatda 10 uchrashuv nuqtasi, 50 guruh, 1 000 kishi | TAXMINIY: 2 680,6 mln so'm ≈ 222 100 dollar |
 
-Hisob TAXMINIY, mln so'm: miqdor → summa. Narxlar — [narxlar.md](../shablonlar/narxlar.md), yulduzchali narx u yerda yo'q (taxmin).
+Hisob TAXMINIY, mln so'm: miqdor → summa. Narxlar — [narxlar.md](../shablonlar/narxlar.md).
 
 | Satr: birlik narxi | Kichik | O'rta | Katta |
 |---|---|---|---|
@@ -99,14 +99,14 @@ Hisob TAXMINIY, mln so'm: miqdor → summa. Narxlar — [narxlar.md](../shablonl
 | Ustoz va mentor, soat (N05): 0,06 | 320 → 19,2 | 1 200 → 72 | 4 000 → 240 |
 | Uchrashuv xonasi, oy (N10): 6 | 2 → 12 | 7,5 → 45 | 50 → 300 |
 | Bosma matn, sarf, kishi (N14): 0,25 | 80 → 20 | 300 → 75 | 1 000 → 250 |
-| Yo'lkira, kishi (10 kun N15 va sinovga borish 0,06*): 0,21 | 80 → 16,8 | 300 → 63 | 1 000 → 210 |
-| Vaqtincha beriladigan telefon: 1,5* | 8 → 12 | 20 → 30 | 24 → 36 |
+| Yo'lkira, kishi (10 kun N15, sinovga borish N38): 0,21 | 80 → 16,8 | 300 → 63 | 1 000 → 210 |
+| Vaqtincha beriladigan telefon (N36): 1,5 | 8 → 12 | 20 → 30 | 24 → 36 |
 | Rahbar, oy (N01): 11 | 4,5 → 49,5 | 6 → 66 | 24 → 264 |
 | Koordinator, oy (N02): 7 | 4,5 → 31,5 | 12 → 84 | 40 → 280 |
 | Buxgalter, oy (N03): 4 | 4,5 → 18 | 12 → 48 | 24 → 96 |
 | E'lon, oy (N21): 3 | 2 → 6 | 4 → 12 | 8 → 24 |
 | Yurist, kun (N25): 0,9 | 3 → 2,7 | 5 → 4,5 | 8 → 7,2 |
-| Server, oy: 0,5* | 9 → 4,5 | 12 → 6 | 24 → 12 |
+| Server, oy (N37): 0,5 | 9 → 4,5 | 12 → 6 | 24 → 12 |
 | Mustaqil tekshiruv, kun (N04): 0,9 | 12 → 10,8 | 32 → 28,8 | 100 → 90 |
 | Audit (N20): 25 | — | 1 → 25 | 2 → 50 |
 | Ma'muriy, 7 foiz | 22,8 | 61 | 175,4 |
@@ -118,7 +118,7 @@ Hisob TAXMINIY, mln so'm: miqdor → summa. Narxlar — [narxlar.md](../shablonl
 - **Bitta kurs darslari** — 57,5 mln so'm: 120 soat matn, 5 kun ekspert, 26 birlik video (40 dars × 6 daqiqa, 2 birlik qayta suratga olish), 52 soat tarjimon. Bir soat tayyor onlayn dars — 2,9 mln so'm (238 dollar).
 - **Keyingi guruh** tayyor darslar bilan 17,7 mln so'm (boshqaruvsiz), boshlagan odamga 0,9 mln (73 dollar). Kichik hajmda bu yo'l qimmat, foydasi dars qayta ishlatilganda chiqadi.
 - **Bitta guruhga:** ustoz va mentor 40 soatdan, yarim oylik xona haqi (haftada bir kun; kattada yana bir kun hammaga ochiq), sinovga 1 kun ekspert, bir qabulda 2 telefon (kattada 4 tasi zaxira). Tarjimon 1 / 3 / 8 guruhda uchrashuvga ham boradi. Sinov xonasi bepul (taxmin).
-- **Jamoa:** rahbar yarim stavkada (kattada to'liq), koordinator kichikda yarim, kattada ikkita. Kattada tekshiruvning 20 kuni — tashqi baholash.
+- **Jamoa:** rahbar yarim stavkada (kattada to'liq), buxgalter yarim (kichikda chorak), koordinator kichikda yarim, kattada ikkita. Kattada tekshiruvning 20 kuni — tashqi baholash.
 
 ## 7. Tashkilotning tayyorligi
 
@@ -148,7 +148,7 @@ Siyosatlar arizadan oldin tasdiqlanishi kerak. [EGASI TO'LDIRADI: platforma qach
 ## 8. Barqarorlik
 
 - **Darslar** ochiq qoladi: istagan markaz, maktab yoki kutubxona ular bilan guruh ocha oladi.
-- **Yangilash** — kursga yiliga taxminan 5 mln so'm (darslarning 10 foizi), pul manbasi hali yo'q.
+- **Yangilash** — kursga yiliga taxminan 5,8 mln so'm (darslar narxining 10 foizi), pul manbasi hali yo'q.
 - **Uchrashuv va mentor** o'zini qoplamaydi. Hokimlik buyurtmasi yoki vaucher kerak, hali kelishilmagan; topilmasa, faqat darslar qoladi.
 
 ## 9. Xavflar

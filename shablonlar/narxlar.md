@@ -44,6 +44,8 @@ Kurs: 1 AQSh dollari = 12 071 so'm (Markaziy bank, 2026-12-22; `moslik-bali.md`)
 | N36 | Vaqtincha beriladigan telefon | dona | 1 500 000 | 124 | taxmin |
 | N37 | Sayt yoki o'quv platformasi serveri | oy | 500 000 | 41 | taxmin |
 | N38 | Tumandan markazga borib-kelish (yakuniy sinov uchun) | kishi | 60 000 | 5 | taxmin |
+| N39 | Bolaga yengil ovqat (dars kunida) | bola/kun | 12 000 | 1 | taxmin |
+| N40 | O'z ishini boshlash uchun asbob to'plami (tadbirkorlik loyihasi) | dona | 5 000 000 | 414 | taxmin |
 
 ## Qoidalar
 

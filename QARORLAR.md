@@ -20,3 +20,12 @@ Har bir qaror: sana, nima, kim qaror qildi (egasi yoki taxmin), nega. Yangi qaro
 16. **2026-12-22 · ishchi.** Konsepsiyalar (G4) fondlar bazasi to'lishini kutmay yozildi: internetsiz yozsa bo'ladigan qismi (yechim, faoliyat, byudjet) oldin, statistika `[STATISTIKA: …]` belgisi bilan keyin to'ldiriladi. Nega: sahifa ochish chegarasi bo'sh turgan vaqtdan foydalanish. Byudjet narxlari bitta jadvalda — `shablonlar/narxlar.md` (hammasi taxmin).
 17. **2026-12-22 · ishchi.** Hujjat saqlash muddati siyosatlarda «loyiha yoki ish yopilgan yil tugagach kamida 5 yil»: Buxgalteriya hisobi to'g'risidagi qonunda eng kam muddat hisobot yilidan keyin 5 yil (`huquqiy/soliq-va-hisobot.md`; mustaqil tekshiruv kutilmoqda).
 18. **2026-12-22 · egasi so'zi bilan (yordamchi sessiya xabar qilgan).** Egasi soatlik sessiyada «Davom et» degani uchun ikkinchi ishchi `soatlik-0359` parallel ishlayapti. Bandlar `holat/TAQSIMOT.md` da bo'lingan; ijara asosiy ishchida qoladi.
+19. **2026-12-22 · ishchi.** Havola qoidasi: subagent faqat topshiriq matnida yozilgan yoki o'z qidiruvi qaytargan havolani ochadi. Fayldan o'qilgan yoki o'zi yasagan manzil egasidan ruxsat so'rab, ishni to'xtatib qo'yadi (3-siklda ikki marta bo'ldi). Shu sababli boshqaruvchi ochiladigan havolalarni topshiriqqa to'liq yozadi.
+20. **2026-12-22 · ishchi.** Hamma konsepsiya uchun bitta qoida (mustaqil tekshiruvdan keyin):
+    - rais bilan bog'liq markazga bitta loyihada 50 mln so'mdan ko'p o'tsa — hamkor ochiq tanlov bilan aniqlanadi, markaz ham qatnashishi mumkin, Rais qarorda qatnashmaydi (02-siyosat, 4.4-band);
+    - bolalar xonasi bor joyda uni jihozlash (N27) byudjetda turadi; ikkinchi katta odam — markazning navbatchi xodimi, grantdan haq olmaydi;
+    - byudjeti 600 mln so'mdan oshgan variantda audit (N20) bor, loyiha ikki moliya yiliga tushsa — ikkita; katta variantda 20 kunlik tashqi baholash (N04);
+    - ish joyidagi amaliyotda sug'urta (N35);
+    - K05 da asosiy yo'l — mustaqil baholash markazi (rejadagi markazning tajribasi yo'q); K11 da tomdagi ishni balandlik treneri kuzatadi;
+    - siyosiy mavzudagi jamg'armalar (demokratiya fondlari) faqat boshqaruv organi qarori bilan ko'riladi.
+21. **2026-12-22 · ishchi.** Yevropa Ittifoqining ochiq tanlovida (29-yanvar) yetakchi arizachi bo'lish tavsiya etilmaydi: oldingi tanlovda bitta grant 415–505 ming yevro bo'lgan (norasmiy manba). Real yo'l — sherik bo'lish. Shuning uchun birinchi ariza to'plamlari kichikroq va talabi ma'lum dasturlarga yoziladi.

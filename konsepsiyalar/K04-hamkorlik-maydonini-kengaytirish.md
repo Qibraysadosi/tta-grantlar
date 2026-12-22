@@ -15,7 +15,7 @@
 ## 2. Maqsadli guruh
 
 - **Kim:** Toshkent viloyatida ro'yxatdan o'tgan NNTlar; 18–30 yoshli (taklif) tashabbus guruhlari.
-- **Qancha (TAXMINIY):** variantga qarab 40, 80 yoki 160 NNT. Bu sonlar hali reyestr bilan solishtirilmagan: viloyatda va Nurafshonda nechta NNT borligi arizadan oldin Adliya vazirligi ma'lumotidan olinadi.
+- **Qancha (TAXMINIY):** variantga qarab 40, 80 yoki 160 NNT. Bu sonlar hali reyestr bilan solishtirilmagan: viloyatdagi va Nurafshondagi NNTlar soni arizadan oldin Adliya vazirligidan olinadi.
 - **Tanlash:** joy va maslahat navbat bilan, mezon e'londa yoziladi; klinika o'rinlarining kamida yarmi — ayollarga (taklif). Rais bilan bog'liq tashkilot joy so'rasa, boshqaruv organi Raissiz qaror qiladi.
 - **Kim chetda qolishi mumkin:** uzoq tumandagilar — ularga onlayn qabul; nogironligi bor odamlar — imo-ishora tarjimoni, [EGASI TO'LDIRADI: binoga aravachada kirish mumkinmi].
 
@@ -35,7 +35,7 @@ Foydasi haqida tadqiqot hali ko'rilmagan [TEKSHIRILSIN].
 
 | № | Nima | Kim | Qachon |
 |---|---|---|---|
-| 1 | Tayyorgarlik: buyurtma yopiladi, jihoz ro'yxatlanadi, joyga 12 oylik kelishuv olinadi, 30 NNT va 10 yoshlar guruhidan ehtiyoj so'raladi | koordinator | 1-oy |
+| 1 | Tayyorgarlik: davlat buyurtmasi yopilgani va joy kelishuvi tekshiriladi, jihoz ro'yxatlanadi, 30 NNT va 10 yoshlar guruhidan ehtiyoj so'raladi | koordinator | 1-oy |
 | 2 | Kovorking: onlayn yozilish, kunlik imzo varag'i | koordinator | har ish kuni |
 | 3 | Maslahat: hisobot, soliq, shartnoma, xorijiy mablag' murojaatnomasi | buxgalter 8 kun, yurist 2 kun (kichikda 4 va 1) | har oy |
 | 4 | Ariza klinikasi, 2 kun: 10 NNTdan ikki kishi o'z arizasini yozadi, qoralamasi ko'rib beriladi | trener | tanlovdan 3–5 hafta oldin |
@@ -55,7 +55,7 @@ Maqsadlar — TAXMINIY reja; qavsda — [monitoring tartibidagi](../tashkilot/si
 | O'rin band bo'ladi | kelishlar ÷ (o'rinlar × ish kunlari) (8) | 35 / 50 / 50 foiz | kunlik varaq |
 | Yordam oladi | xizmat olgan NNT, takrorsiz | 40 / 80 / 160 | qabul jurnali |
 | Hujjati tartibda | ichki siyosatlarini tasdiqlagan NNT | 10 / 30 / 60 | bayonnoma |
-| Ariza topshiradi | klinika yordamida topshirilgan ariza (o'rinlarning 40 foizi), UZTIRAnikidan tashqari | 16 / 24 / 84 | topshirish xati |
+| Ariza topshiradi | klinika yordamida topshirilgan ariza (o'rinlarning 40 foizi), assotsiatsiyanikidan (UZTIRA) tashqari | 16 / 24 / 84 | topshirish xati |
 | Yoshlar loyihasi tugaydi | hisoboti qabul qilingan mikroloyiha | — / 8 / 24 | cheklar |
 | Davlat organi javob beradi | 30 kunda javob olgan savollar | 50 / 70 / 70 foiz | bayonnoma |
 | O'zini qisman qoplaydi | o'z daromadi ÷ markaz xarajati | 15 / 35 / 35 foiz | buxgalteriya |
@@ -70,7 +70,7 @@ Tadbir qatnashchilari (9) ham sanaladi. Yutgan arizalar ulushi 9 foiz (32 ÷ 360
 | O'rta: xizmatlar markazi | 12 oy | 80 NNT, 10 yoshlar guruhi | TAXMINIY: 555,5 mln so'm ≈ 46 000 AQSh dollari |
 | Katta: ikkinchi hudud | 24 oy | 2 markaz, 160 NNT, 30 yoshlar guruhi | TAXMINIY: 1 797,8 mln so'm ≈ 148 900 AQSh dollari |
 
-Hisob: TAXMINIY, mln so'm, katakda miqdor → summa. N kodlari — [narxlar](../shablonlar/narxlar.md), kodsiz narx — taxmin. Kurs 12 071 so'm (Markaziy bank, 2026-12-22).
+Hisob: TAXMINIY, mln so'm, katakda miqdor → summa. N kodlari — [narxlar](../shablonlar/narxlar.md), mikrogrant summasi — taxmin. Kurs 12 071 so'm (Markaziy bank, 2026-12-22).
 
 | Satr: birlik narxi | Kichik | O'rta | Katta |
 |---|---|---|---|
@@ -78,8 +78,8 @@ Hisob: TAXMINIY, mln so'm, katakda miqdor → summa. N kodlari — [narxlar](../
 | Koordinator (N02): 7/oy | 12 → 84 | 12 → 84 | 42 → 294 |
 | Loyiha buxgalteri (N03): 4/oy | 12 → 48 | 12 → 48 | 24 → 96 |
 | Maslahat buxgalteri (N03): 4/oy | — | 12 → 48 | 42 → 168 |
-| Yurist: 0,9/kun | 12 → 10,8 | 24 → 21,6 | 84 → 75,6 |
-| Aloqa, kommunal, tozalash: 3/oy | 12 → 36 | 12 → 36 | 42 → 126 |
+| Yurist (N25): 0,9/kun | 12 → 10,8 | 24 → 21,6 | 84 → 75,6 |
+| Aloqa, kommunal, tozalash (N26): 3/oy | 12 → 36 | 12 → 36 | 42 → 126 |
 | Klinika: trener 16 soat (N06), 40 choy (N16): 3 | 4 → 12 | 6 → 18 | 21 → 63 |
 | Uchrashuv: 25 choy (N16): 0,875 | 4 → 3,5 | 12 → 10,5 | 42 → 36,75 |
 | Imo-ishora tarjimoni (N08): 0,15/soat | 72 → 10,8 | 120 → 18 | 420 → 63 |
@@ -93,7 +93,7 @@ Hisob: TAXMINIY, mln so'm, katakda miqdor → summa. N kodlari — [narxlar](../
 | Ma'muriy, 7 foiz | 15,8 | 36,3 | 117,6 |
 | **Jami** | **241** | **555,5** | **1 797,8** |
 
-Bitta NNTga (jami ÷ xizmat olgan NNT): kichikda 6 mln so'm (≈ 499 dollar), o'rtada 6,9 mln (≈ 575), kattada 11,2 mln (≈ 931). Asosiy qismi — mutaxassislar haqi; kattada muddat ikki baravar uzun, safar xarajati hali qo'shilmagan. Nurafshonda joy bepul deb olindi (taxmin): ijara yiliga yana 77 mln so'm qo'shadi.
+Bitta NNTga (jami ÷ xizmat olgan NNT): kichikda 6 mln so'm (≈ 499 dollar), o'rtada 6,9 mln (≈ 575), kattada 11,2 mln (≈ 931). Asosiy qismi — mutaxassislar haqi; kattada muddat ikki baravar uzun, monitoringning 20 kuni — tashqi baholash (taklif), safar xarajati hali qo'shilmagan. Nurafshonda joy bepul deb olindi (taxmin): ijara yiliga yana 77 mln so'm qo'shadi.
 
 **Chegara: davlat to'lagani yangi donorga yozilmaydi.**
 
@@ -101,7 +101,7 @@ Bitta NNTga (jami ÷ xizmat olgan NNT): kichikda 6 mln so'm (≈ 499 dollar), o'
 |---|---|---|
 | Davr | shartnoma tugagan kungacha | faqat keyingi kundan |
 | Jihoz | 20 ish o'rni va smetadagi hamma xarid | Nurafshonga 0 so'm, faqat ikkinchi markazga |
-| O'qitish | 40 dan ortiq institut uchun seminarlar | yangi klinikalar, alohida ro'yxat |
+| O'qitish | 40 dan ortiq institut uchun seminarlar (buyurtma talabi) | yangi klinikalar, alohida ro'yxat |
 | Natija | shu davrda kelganlar — boshlang'ich qiymat | faqat keyingi kelishlar |
 
 Yangi satrlar buyurtma smetasi bilan solishtiriladi: [EGASI TO'LDIRADI: smeta; jihoz kimning balansida]. Hokimlik va donor puli birga kelsa, bir xarajat faqat bittasiga yoziladi.
@@ -141,7 +141,7 @@ Yiliga 128 mln so'm (≈ 10 600 dollar) yetishmaydi: doimiy buyurtmachi topilmas
 | Mablag' uzilishi | yuqori | yuqori | eng kam rejim; tashabbusli loyiha (10-bo'lim) |
 | Ikki marta moliyalash | o'rta | yuqori | 6-bo'limdagi chegara, alohida hisob |
 | NNT kam keladi | o'rta | o'rta | bandlik ikki oy 20 foizdan past bo'lsa, maslahat onlaynga o'tadi |
-| Joy qaytarib olinadi | o'rta | yuqori | donor shartnomasidan oldin yozma kelishuv |
+| Joy qaytarib olinadi | o'rta | yuqori | donor shartnomasidan oldin butun loyiha muddatiga yozma kelishuv |
 | Xorijiy pul kechikadi | o'rta | o'rta | 45 kun zaxira; 440 mln so'mdan boshlab davlat hamkorini adliya organi belgilaydi |
 
 ## 10. Mos fondlar
@@ -158,7 +158,7 @@ Yiliga 128 mln so'm (≈ 10 600 dollar) yetishmaydi: doimiy buyurtmachi topilmas
 
 **Davlat granti mos emas:** yopilmagan buyurtma to'sishi mumkin; ish haqi, jihoz, aloqa, kommunal birga 30 foizdan oshmaydi ([nizom][nizom]), kichik variantda 70 foizga yaqin.
 
-**O'rta va kattaga mos xorijiy grant bazada hali yo'q.** AQSh elchixonasining 2023-yilgi tanlovi klinikaga mos edi ([yozuv](../fondlar/aqsh-elchixonasi-ommaviy-diplomatiya-grantlari.md)).
+**O'rta va kattaga xorijiy fondlar bazaga yangi tushdi, mustaqil tekshirilmagan:** [Yevropa Ittifoqi tanlovi](../fondlar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston.md) (2027-yil 29-yanvargacha, sherik bo'lib); [Yevropa](../fondlar/yevropa-demokratiya-jamgarmasi-eed.md), [AQSh](../fondlar/aqsh-demokratiya-jamgarmasi-ned.md) va [Birlashgan Millatlar Tashkiloti](../fondlar/undef-demokratiya-fondi.md) demokratiya jamg'armalari — mavzusi siyosiy tusda, avval boshqaruv organi qarori va yurist fikri kerak. AQSh elchixonasining 2023-yilgi tanlovi klinikaga mos edi ([yozuv](../fondlar/aqsh-elchixonasi-ommaviy-diplomatiya-grantlari.md)).
 
 ## Manbalar
 

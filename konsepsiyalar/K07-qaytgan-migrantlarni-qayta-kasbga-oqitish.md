@@ -47,7 +47,7 @@ Suhbat va yo'naltirish → kasbni sinash → qisqa o'qish → ish yoki o'z ishi 
 | Yangi kasb kerak | 20 | kurs, 120 soat; kasb vakansiya va xohishga qarab |
 | Kurs kerak emas | 10 | faqat hamkor yordami |
 
-**Nega shu yo'l.** Qarz yoki hujjat masalasi ochiq qolsa, odam kursni tashlab ketishi mumkin, shuning uchun suhbat birinchi turadi. Dalil kam: 2020-yilda ixtiyoriy qaytishga yordam dasturlarining barqarorligini kengroq baholash hali oldinda edi (Iqtisodiy hamkorlik va taraqqiyot tashkiloti, [OECD, 2020](https://www.oecd.org/en/publications/sustainable-reintegration-of-returning-migrants_5fee55b3-en/full-report/evaluation-of-return-and-reintegration-policies_2141cee7.html)); mehnat migrantlari — boshqa guruh. Umuman kasb kurslari natijasi aralash: 28 ta tadqiqotda ko'p kurslar bandlik va daromadni oz bo'lsa ham oshirgan, ba'zilarining ta'siri vaqt o'tib yo'qolgan ([J-PAL](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes) xalqaro tadqiqot markazi sharhi, 2023). O'z dalilimiz hali yo'q: kichik variantdan boshlash ma'qul.
+**Nega shu yo'l.** Qarz yoki hujjat masalasi ochiq qolsa, odam kursni tashlab ketishi mumkin, shuning uchun suhbat birinchi turadi. K01 va K03 dan farqi — shu suhbat va tayyor kasb sinovi. Dalil kam: 2020-yilda ixtiyoriy qaytishga yordam dasturlarining barqarorligini kengroq baholash hali oldinda edi (Iqtisodiy hamkorlik va taraqqiyot tashkiloti, [OECD, 2020](https://www.oecd.org/en/publications/sustainable-reintegration-of-returning-migrants_5fee55b3-en/full-report/evaluation-of-return-and-reintegration-policies_2141cee7.html)); mehnat migrantlari — boshqa guruh. Kasb kurslari natijasi ham aralash: 28 tadqiqotda ko'p kurslar bandlik va daromadni biroz oshirgan, ba'zilarining ta'siri keyin yo'qolgan ([J-PAL](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes) xalqaro tadqiqot markazi sharhi, 2023). O'z dalilimiz hali yo'q: kichik variantdan boshlash ma'qul.
 
 **Ayollar va oila.** Qaytgan ayol ham, uyda qolgan turmush o'rtog'i ham o'z daromadi uchun kasb tanlaydi, tanlov «ayollar kasbi» bilan cheklanmaydi. Oila suhbati faqat ikkala tomon istasa, hamkor psixolog bilan o'tadi.
 
@@ -62,7 +62,7 @@ Suhbat va yo'naltirish → kasbni sinash → qisqa o'qish → ish yoki o'z ishi 
 | 1 | Hamkorlar bilan shartnoma; xodimlarga 10 soat trening: maxfiylik, xavf belgilari, yo'naltirish | loyiha rahbari, hamkorlar | 1 |
 | 2 | E'lon: mahalla, bandlik bo'limi, oila a'zolari orqali; guruh «migrantlar kursi» deb atalmaydi | maslahatchi | 1–2 |
 | 3 | Suhbat va shaxsiy reja; yurist yoki psixologga yo'naltirish, yetib borganini 10 ish kunida so'rash | maslahatchi, hamkorlar | 1–2 |
-| 4 | Amaliy sinov: kasbi borlarga kursdan oldin, o'quvchilarga kurs oxirida. K05 ishlasa, o'sha yerda; odam faqat bitta loyihada sanaladi | mustaqil baholovchi | 2–3 |
+| 4 | Amaliy sinov: kasbi borlarga kursdan oldin, o'quvchilarga kurs oxirida. K05 ishlasa va baholovchisi rais bilan bog'liq bo'lmasa, o'sha yerda; odam faqat bitta loyihada sanaladi | mustaqil baholovchi | 2–3 |
 | 5 | Kurs: 10 kishilik 4 guruh, 6 hafta | hamkor o'quv markazi | 2–3 |
 | 6 | Ish: portal, ish beruvchi bilan suhbat. O'z ishi: ro'yxatdan o'tish, narx qo'yish, amaliyot to'plami; qarz taklif qilinmaydi | maslahatchi | 2–6 |
 | 7 | Kuzatuv: har oy aloqa, 3 va 6 oylik so'rov | maslahatchi; so'rovni loyiha rahbari | 4–9 |
@@ -111,7 +111,7 @@ Hisob TAXMINIY, mln so'mda; narxlar — [narxlar.md](../shablonlar/narxlar.md), 
 | O'quv materiali (N14) | 40 × 0,25 | 10 |
 | Yo'lkira (N15), kun: 20 × 10 + 20 × 30 | 800 × 0,015 | 12 |
 | Sinov (N19): boshida 30, kurs oxirida 40 | 70 × 0,45 | 31,5 |
-| Yurist, psixolog, soat: 30 × 3, trening 10 (narxlar.md da yo'q, taxmin) | 100 × 0,15 | 15 |
+| Yurist, psixolog (N30), soat: 30 × 3, trening 10 | 100 × 0,15 | 15 |
 | E'lon (N21), oy | 2 × 3 | 6 |
 | **Jami** | | **213,7** |
 
@@ -134,7 +134,7 @@ Kichikda rahbar yarim, buxgalter chorak stavkada; koordinator 18 oy yarim stavka
 
 ## 7. Tashkilotning tayyorligi
 
-**Bor.** Assotsiatsiyaning Toshkent viloyati bo'linmasi 2026-yilda «Hamkorlik maydoni» davlat ijtimoiy buyurtmasini yutgan (kovorking, 340 mln so'm). Rais bilan bog'liq hamkor markazlarda to'qqiz yo'nalishda kasb kurslari va Toshkent bo'yicha vakansiyalar portali bor (15 mingdan ortiq vakansiya); bu — markazlarning ishi.
+**Bor.** O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasining (UZTIRA) Toshkent viloyati bo'linmasi 2026-yilda «Hamkorlik maydoni» davlat ijtimoiy buyurtmasini yutgan (kovorking, 340 mln so'm). Rais bilan bog'liq hamkor markazlarda to'qqiz yo'nalishda kasb kurslari va Toshkent bo'yicha vakansiyalar portali bor (15 mingdan ortiq vakansiya); bu — markazlarning ishi.
 
 **Yetishmaydi.** Yangi yo'nalish, hamkor kerak: assotsiatsiyaning migrantlar bilan ishlash tajribasi haqida ma'lumot yo'q. Kurslar orasida qurilish, payvandlash, tikuvchilik yo'q: statistika shularni ko'rsatsa, boshqa markaz kerak. Malakani baholash markazi faqat rejada, ichki siyosatlar hali loyiha. [EGASI TO'LDIRADI: markazlarda kechki guruhga nechta joy bor].
 
@@ -152,7 +152,7 @@ Kichikda rahbar yarim, buxgalter chorak stavkada; koordinator 18 oy yarim stavka
 
 - Suhbat varag'i va yordam joylari ro'yxati qoladi, K01 va K03 ga ham yaraydi.
 - Vaucher dasturi davom etsa, unga haqli odam davlat hisobidan o'qiydi.
-- Eng zaif joy — maslahatchi (yiliga 78 mln so'm), yurist va psixolog haqi: davlat buyurtmasi yoki hokimlik mablag'i kerak, hali kelishilmagan. Topilmasa, yangi qabul to'xtaydi, boshlangan kuzatuv oxiriga yetkaziladi.
+- Eng zaif joy — maslahatchi (yiliga 78 mln so'm, TAXMINIY), yurist va psixolog haqi: davlat buyurtmasi yoki hokimlik mablag'i kerak, hali kelishilmagan. Topilmasa, yangi qabul to'xtaydi, boshlangan kuzatuv oxiriga yetkaziladi.
 
 ## 9. Xavflar
 
@@ -171,13 +171,12 @@ Kichikda rahbar yarim, buxgalter chorak stavkada; koordinator 18 oy yarim stavka
 
 | Fond | Nega mos | Qaysi variant |
 |---|---|---|
-| [Jamoat fondi: davlat ijtimoiy buyurtmasi](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) | 2026-yilda bandlik, migrantlar va oilalari bo'yicha buyurtma chiqqan (Jizzax, 1 mlrd so'm, 4 ariza). Hududni davlat organi tanlaydi: boshqa viloyatda mahalliy hamkor kerak, portal u yerni qamramaydi. Muddat qisqa bo'lsa, kuzatuv alohida kelishiladi | o'rta |
+| [Jamoat fondi: davlat ijtimoiy buyurtmasi](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) | 2026-yilda bandlik, migrantlar va oilalari bo'yicha buyurtma chiqqan (Jizzax, 1 mlrd so'm, 4 ariza). Hududni davlat organi tanlaydi: boshqa viloyatda mahalliy hamkor kerak, portal u yerni qamramaydi. Muddat qisqa bo'lsa, kuzatuv alohida kelishiladi. «Hamkorlik maydoni» yopilmaguncha ariza to'silishi mumkin: yurist aniqlaydi | o'rta |
 
-Bazada K07 belgili boshqa yozuv yo'q (2026-12-22); navbatdagi nomzodlar tekshirilmagan: Xalqaro migratsiya tashkiloti, Xalqaro mehnat tashkiloti, Migratsiya agentligi jamg'armasi. Kichik variantga kichik grant dasturi kerak.
+Bazada mos boshqa yozuv yo'q (2026-12-22); Xalqaro migratsiya tashkiloti va Migratsiya agentligi jamg'armasi shartlari [TEKSHIRILSIN]. Kichik variantga kichik grant dasturi kerak.
 
 ## Manbalar
 
-- Tashkilot: [faktlar.yaml](../tashkilot/faktlar.yaml), 2026-12-22.
-- Narx va kurs: [narxlar.md](../shablonlar/narxlar.md), 2026-12-22.
+- Tashkilot: [faktlar.yaml](../tashkilot/faktlar.yaml); narx va kurs: [narxlar.md](../shablonlar/narxlar.md), 2026-12-22.
 - Buyurtma: [ngo.gov.uz](https://ngo.gov.uz/contests/social-orders), fond yozuvi uchun 2026-12-22 da ochilgan.
 - Dalillar ([raqamlar banki](dalillar/statistika.md), [konsepsiya raqamlari](dalillar/konsepsiya-raqamlari.md)), 2026-12-22 da ochilgan: Yevropa ta'lim jamg'armasi, [«Active Labour Market Measures for Youth»](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf), 2026; Markaziy bank, [«Mehnat bozori sharhi»](https://cbu.uz/upload/iblock/eea/byt31227jtfblyu22kxqeqj4ogmzvy15/Mehnat-bozori-2026_2-_-lotin-_2_.pdf), 2026; Jahon banki, [World Development Indicators](https://data.worldbank.org/country/uzbekistan), 2026; OECD, [«Sustainable Reintegration of Returning Migrants»](https://www.oecd.org/en/publications/sustainable-reintegration-of-returning-migrants_5fee55b3-en/full-report/evaluation-of-return-and-reintegration-policies_2141cee7.html), 2020; J-PAL, [«Vocational and skills training programs…»](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes), 2023.

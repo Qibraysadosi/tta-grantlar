@@ -98,7 +98,7 @@ Hisob, TAXMINIY: summa mln so'mda, qavsda miqdor. Narxlar — [narxlar.md](../sh
 | Material, sarf: kishi × 0,25 (N14) | 22,5 (90) | 80 (320) | 240 (960) |
 | Yoshlar yo'lkirasi, 8 kun: kishi × 0,12 (N15) | 7,2 (60) | 24 (200) | 72 (600) |
 | Hamkasblar darsi: o'qituvchi × 0,56 (6 soat N05, 2 soat N06) | 8,4 (15) | 33,6 (60) | 100,8 (180) |
-| Pullik SI obunasi: o'rin-oy × 0,25 (taxmin) | 4,5 (18) | 10 (40) | 30 (120) |
+| Pullik SI obunasi: o'rin-oy × 0,25 (N24) | 4,5 (18) | 10 (40) | 30 (120) |
 | E'lon: oy × 3 (N21) | 3 (1) | 9 (3) | 18 (6) |
 | Mustaqil tekshiruv: kun × 0,9 (N04) | 9 (10) | 23,4 (26) | 63 (70) |
 | Audit: soni × 25 (N20) | — | 25 (1) | 50 (2) |
@@ -126,7 +126,7 @@ Hisob, TAXMINIY: summa mln so'mda, qavsda miqdor. Narxlar — [narxlar.md](../sh
 - shartnoma va to'lovni bog'liq bo'lmagan a'zo tasdiqlaydi, pul mustaqil tekshiruvchi ishni qabul qilgach o'tkaziladi;
 - davlat vaucheri yoki boshqa manba to'lagan o'qish grantga yozilmaydi.
 
-Siyosatlar hali tasdiqlanmagan, buni grant shartnomasidan oldin qilish kerak.
+Siyosatlar hali tasdiqlanmagan, buni arizadan oldin qilish kerak.
 
 ## 8. Barqarorlik
 

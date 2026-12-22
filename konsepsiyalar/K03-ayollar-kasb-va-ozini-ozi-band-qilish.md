@@ -13,7 +13,7 @@ Mamlakat bo'yicha:
 - 2025-yilda ayollarning 41,2 foizi, jami aholining 57,5 foizi ishlagan yoki ish izlagan (Xalqaro mehnat tashkiloti modeli; taxmin: 15 yosh va katta; [Yevropa ta'lim jamg'armasi, 2026](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf)). 2022-yilda 25–34 yoshli erkaklarning 93, ayollarning 37 foizi ishlagan ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
 - Ayollar uy ishlariga kuniga o'rtacha 5 soatdan ortiq, erkaklar 2 soatdan sal ortiq sarflaydi ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
 - 2022-yilda ayollar erkaklardan o'rtacha 34 foiz kam oylik olgan (dunyoda 20 foiz). Ta'lim, sog'liqni saqlash va ijtimoiy xizmatlarda oylik qurilish va transportdagining taxminan yarmi bo'lgan ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)).
-- Mehnatga layoqatli, lekin ishlamayotgan ayollarning taxminan 75 foizi sabab deb uy ishi va parvarishni aytgan (2022-yilgi so'rov, [Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)). Ijtimoiy reyestrdagilar soni hali topilmagan.
+- Mehnatga layoqatli, lekin ishlamayotgan ayollarning taxminan 75 foizi sabab deb uy ishi va parvarishni aytgan (2022-yilgi so'rov, [Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf)). Ijtimoiy reyestrdagi (yordamga muhtojlar ro'yxati) ayollar soni hali topilmagan.
 
 ## 2. Maqsadli guruh
 
@@ -31,6 +31,8 @@ Mamlakat bo'yicha:
 - kompyuteri yoki interneti yo'q ayol: topshiriq sinfda bajariladi.
 
 ## 3. Yechim
+
+K01 dan farqi: o'qitishni ham grant to'laydi, natija — ayolning o'z ishi.
 
 **1. Ochiq tanlov.** Hamkor markazlarning to'qqiz yo'nalishi har ayolga bir xil tushuntiriladi: sartaroshlik, vizaj, massaj, hamshiralik, buxgalteriya, marketing, mobilografiya, kompyuter savodxonligi, elektromontyorlik. Har biriga bir betlik varaq beriladi: talab, daromad, boshlash xarajati, ish joyi va vaqti, kerakli hujjat. Ayol sinov darsiga kirib, o'zi tanlaydi. Har oqimda (40 ayol) eng ko'p tanlangan to'rt yo'nalish ochiladi, kamida bittasi texnik yoki raqamli (masalan, elektromontyorlik, mobilografiya); qolganlarga ikkinchi tanlovi taklif qilinadi.
 
@@ -53,7 +55,7 @@ Mamlakat bo'yicha:
 
 Haqiqiy narxlar ishlayotgan ustalardan so'raladi. Dastlabki uch oyda tushum buning yarmi bo'lishi mumkin. Soliq va badal: [TEKSHIRILSIN].
 
-**Nega shu yo'l.** Ayol darsga kela olmasa, o'rganmaydi; asbobsiz va mijozsiz kasb daromad bermaydi. Dalil qisman: O'zbekistonda har bir davlat bog'chasi taxminan 23 ayolning ishga chiqishiga yo'l ochgan ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf) hisobi). Kambag'allikka qarshi dasturlarni sinaydigan J-PAL markazi sharhida ayollarga moslangan oltita kasb dasturining hammasi ularning mehnat natijasini yaxshilagan, lekin asbobga eng yaqin misolda, Ruandada, kursga naqd pul qo'shish qo'shimcha foyda bermagan ([J-PAL, 2023](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes)). Asbob va bolalar xonasining foydasi — taxmin.
+**Nega shu yo'l.** Dalil qisman: O'zbekistonda har bir davlat bog'chasi taxminan 23 ayolning ishga chiqishiga yo'l ochgan ([Jahon banki, 2024](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf) hisobi). Kambag'allikka qarshi dasturlarni sinaydigan J-PAL markazi sharhida ayollarga moslangan oltita kasb dasturining hammasi ularning mehnat natijasini yaxshilagan, lekin asbobga eng yaqin misolda, Ruandada, kursga naqd pul qo'shish qo'shimcha foyda bermagan ([J-PAL, 2023](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes)). Asbob va bolalar xonasining foydasi — taxmin.
 
 ## 4. Faoliyatlar
 
@@ -77,15 +79,15 @@ Haqiqiy narxlar ishlayotgan ustalardan so'raladi. Dastlabki uch oyda tushum buni
 | Qisqa vaqtli daromad | shu paytda 20 soatdan kam ishlayotganlar (alohida satr) | 6/12/24 | shu so'rov |
 | Ma'lumot ishonchli | davomat; so'rovga javob berganlar | kamida 75 foizdan | imzolar, so'rov |
 
-**Nega uchdan biri.** Bu — ehtiyotkor taxmin: [monitoring tartibidagi](../tashkilot/siyosatlar/09-monitoring-va-baholash.md) ta'rif qat'iy, javob bermagan bitiruvchi ham hisobda qoladi, parvarish bilan band ayolning hammasi 20 soat ishlay olmaydi, mijoz asta yig'iladi, hamkor markazlarning oldingi natijasi noma'lum. Natija maqsadning yarmiga yetmasa, dastur o'zgarmaguncha shu yo'nalishda yangi guruh ochilmaydi. Oxirgi oqimning 6 oylik natijasi loyihadan keyin beriladi.
+**Nega uchdan biri.** Ehtiyotkor taxmin: [monitoring tartibidagi](../tashkilot/siyosatlar/09-monitoring-va-baholash.md) ta'rif qat'iy, javob bermagan bitiruvchi ham hisobda qoladi, parvarish bilan band ayolning hammasi 20 soat ishlay olmaydi, mijoz asta yig'iladi, hamkor markazlarning oldingi natijasi noma'lum. Natija maqsadning yarmiga yetmasa, dastur o'zgarmaguncha shu yo'nalishda yangi guruh ochilmaydi. Oxirgi oqimning 6 oylik natijasi loyihadan keyin beriladi.
 
 ## 6. Uch xil hajm
 
 | Variant | Muddat | Qamrov | Taxminiy byudjet darajasi |
 |---|---|---|---|
 | Kichik | 9 oy | 40 ayol, 1 oqim | TAXMINIY: 393,5 mln so'm ≈ 32 600 AQSh dollari |
-| O'rta | 12 oy | 80 ayol, 2 oqim | TAXMINIY: 750,4 mln so'm ≈ 62 200 dollar |
-| Katta | 18 oy | 160 ayol, 4 oqim, 2 hudud | TAXMINIY: 1 514,8 mln so'm ≈ 125 500 dollar |
+| O'rta | 12 oy | 80 ayol, 2 oqim | TAXMINIY: 750,4 mln so'm ≈ 62 200 AQSh dollari |
+| Katta | 18 oy | 160 ayol, 4 oqim, 2 hudud | TAXMINIY: 1 514,8 mln so'm ≈ 125 500 AQSh dollari |
 
 Hisob, mln so'm (N kodlar — [narxlar.md](../shablonlar/narxlar.md) dan):
 
@@ -94,7 +96,7 @@ Hisob, mln so'm (N kodlar — [narxlar.md](../shablonlar/narxlar.md) dan):
 | Jamoa | N01, N02, N03, N09 × oy | 130,5 | 250,0 | 487,0 |
 | O'qituvchi va usta | 160 soat × N05 × guruh | 38,4 | 76,8 | 153,6 |
 | O'quv xonasi | 2 xona × 3 oy × N10 × oqim | 36,0 | 72,0 | 144,0 |
-| Bola qarovi | 3 oy × (2 × N17 + N10) × oqim + jihoz | 50,0 | 95,0 | 190,0 |
+| Bola qarovi | 3 oy × (2 × N17 + N10) × oqim + N27 × xona | 50,0 | 95,0 | 190,0 |
 | Asbob va material | N13 × bitiruvchi + N14 × ayol | 46,0 | 92,0 | 184,0 |
 | Yo'lkira | 36 kun × N15 × ayol | 21,6 | 43,2 | 86,4 |
 | E'lon, tadbirlar, audit | (N21 + 2 × 60 kishi × N16) × oqim; kattada + N20 | 7,2 | 14,4 | 53,8 |
@@ -104,7 +106,7 @@ Hisob, mln so'm (N kodlar — [narxlar.md](../shablonlar/narxlar.md) dan):
 | **Jami** | | **393,5** | **750,4** | **1 514,8** |
 | **Bir ayolga** | jami ÷ boshlaganlar | **9,8** | **9,4** | **9,5** |
 
-Jamoa: rahbar yarim (kattada to'liq), koordinator to'liq, buxgalter yarim (kichikda chorak) stavka, maslahatchi o'rtada 8, kattada 14 oy. Bolalar xonasi jihozi — 5 mln so'm, kattada ikki xonaga 10 mln (taxmin, narxlar ro'yxatida yo'q). Qarovchi ikkita, chunki bola 20 tagacha ([K01](K01-bepul-kasb-va-ishga-joylashtirish.md) da 10 tagacha, bitta).
+Jamoa: rahbar yarim (kattada to'liq), koordinator to'liq, buxgalter yarim (kichikda chorak) stavka, maslahatchi o'rtada 8, kattada 14 oy. Bolalar xonasi jihozi (N27) bitta, kattada ikkita. Kattada monitoringning 20 kuni — tashqi baholash (taklif). Qarovchi ikkita, chunki bola 20 tagacha ([K01](K01-bepul-kasb-va-ishga-joylashtirish.md) da 10 tagacha, bitta).
 
 Bir ayolga 9,4–9,8 mln so'm (777–815 dollar) to'g'ri keladi. Kichikda shundan 3,3 mln — jamoa, 2,9 mln — bola qarovi, yo'lkira, asbob va material, 1,9 mln — o'qituvchi va xona, qolgani — boshqa satrlar. Taqqoslash: 2026-yilgi davlat buyurtmasida qisqa kursga kishi boshiga 5,3 mln so'm ajratilgan (800 mln ÷ 150); farq — sharoit va kursdan keyingi yordam (taxmin).
 
@@ -116,7 +118,7 @@ Bir ayolga 9,4–9,8 mln so'm (777–815 dollar) to'g'ri keladi. Kichikda shunda
 
 **Kerakli hamkorlar.** Ayollarni zo'ravonlikdan himoya qiladigan tashkilot, bolalar muassasasi, nogironligi bor shaxslar tashkiloti, mahalla, mustaqil o'quv markazi.
 
-**Manfaatlar to'qnashuvi.** Kursni rais boshqaradigan yoki u bilan bog'liq markaz o'tsa, o'qituvchi va xonalar haqi (bolalar xonasi ham o'sha binoda bo'lsa) — byudjetning 21–22 foizi — shu markazga o'tadi. [Siyosat loyihasining](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) 4.4-bandi bo'yicha:
+**Manfaatlar to'qnashuvi.** Kursni rais boshqaradigan yoki u bilan bog'liq markaz o'tsa, 120 soatlik kurs, sinf va bolalar xonasi haqi shu markazga o'tadi: ko'pi bilan 82,8 / 165,6 / 331,2 mln so'm, byudjetning 21–22 foizi (TAXMINIY). [Siyosat loyihasining](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) 4.4-bandi bo'yicha:
 
 - bog'liqlik donorga arizaning o'zida yoziladi;
 - hamkorni boshqaruv organi raissiz tasdiqlaydi; rais shartnoma, qabul va to'lov qarorida qatnashmaydi;
@@ -158,6 +160,6 @@ Davlat mablag'i uchun avval «Hamkorlik maydoni» yakunlanishi kerak bo'lishi mu
 ## Manbalar
 
 - [Dalillar](dalillar/konsepsiya-raqamlari.md), 2026-12-22 da ochilgan: Jahon banki, [Uzbekistan Country Gender Assessment](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf), 2024; Yevropa ta'lim jamg'armasi, [Active Labour Market Measures for Youth](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf), 2026; J-PAL, [Vocational and skills training programs](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes), 2023.
-- Davlat buyurtmalari, 2026: [ngo.gov.uz](https://ngo.gov.uz/contests/social-orders), 2026-12-22 da ochilgan ([fond yozuvi](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) uchun).
+- Davlat buyurtmalari, 2026: [ngo.gov.uz](https://ngo.gov.uz/contests/social-orders), 2026-12-22 da ochilgan.
 - Narxlar va kurs (1 dollar = 12 071 so'm): [narxlar.md](../shablonlar/narxlar.md), 2026-12-22.
 - Tashkilot: [faktlar.yaml](../tashkilot/faktlar.yaml).

@@ -4,7 +4,7 @@
 
 ## 1. Muammo
 
-Bepul kurs bor: hamkor o'quv markazlari IT (sun'iy intellekt) va ingliz tilini Vazirlar Mahkamasining 2022-yil 21-iyundagi 341-son qarori asosida o'rgatadi. Kurs bilan daromad orasida uch bo'shliq bor (taxmin, 1-oyda qatnashchilardan so'raladi):
+Bepul kurs bor: hamkor o'quv markazlari axborot texnologiyalari (IT: sun'iy intellekt) va ingliz tilini Vazirlar Mahkamasining 2022-yil 21-iyundagi 341-son qarori asosida o'rgatadi. Kurs bilan daromad orasida uch bo'shliq bor (taxmin, 1-oyda qatnashchilardan so'raladi):
 
 - **kursgacha:** qatnov qiyin, uyda kompyuter yoki internet yo'q;
 - **kursda:** videoda taglavha (subtitr) yo'q, faylni ekran o'quvchi (matnni ovozda o'qiydigan dastur) o'qimaydi;
@@ -50,7 +50,7 @@ Kursni davlat to'laydi deb olindi, qaror matni o'qilmagan [TEKSHIRILSIN]. Arizad
 
 Oylar — kichik variantda; davlat kursi — 3 oy, 40 kun, 120 soat (taxmin).
 
-1. **Birga loyihalash** (1-oy): hamkor tashkilot, UZTIRA va bo'lajak qatnashchilar to'siqlarni aniqlaydi, mezon yozadi.
+1. **Birga loyihalash** (1-oy): hamkor tashkilot, O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) va bo'lajak qatnashchilar to'siqlarni aniqlaydi, mezon yozadi.
 2. **Moslashtirish** (1–3-oy): sinovchilar materialni tekshiradi, tarjimon va studiya video tayyorlaydi.
 3. **Qabul** (2-oy): UZTIRA e'lon beradi, sharoit so'rovlarini bajaradi, noutbuk tarqatadi.
 4. **Kurs** (3–5-oy): markaz davlat puliga dars beradi, tarjimon haqi grantdan.
@@ -92,9 +92,9 @@ Hisob, mln so'm (N-kodlar — [birlik narxlar](../shablonlar/narxlar.md)):
 | Buxgalter, N03: 4 × 4,5/12/20 oy | 18,0 | 48,0 | 80,0 |
 | Hamkor tashkilot (koordinator, sinovchilar), N02: 7 × 6/15/26 oy | 42,0 | 105,0 | 182,0 |
 | **Moslashtirish**, tarjimon, N08: 0,15 × 196/392/780 soat | 29,4 | 58,8 | 117,0 |
-| **Moslashtirish**, yordamchi vosita (taxmin): 0,5 × 24/60/144 kishi | 12,0 | 30,0 | 72,0 |
+| **Moslashtirish**, yordamchi vosita, N29: 0,5 × 24/60/144 kishi | 12,0 | 30,0 | 72,0 |
 | Noutbuk, N11: 6,5 × 8/20/36 | 52,0 | 130,0 | 234,0 |
-| Internet (taxmin): 0,1 × 84/210/504 oy | 8,4 | 21,0 | 50,4 |
+| Internet, N28: 0,1 × 84/210/504 oy | 8,4 | 21,0 | 50,4 |
 | Yo'lkira, N15: 0,015 × 480/1200/2880 kun | 7,2 | 18,0 | 43,2 |
 | Video dars, N18: 1,5 × 8/16/30 | 12,0 | 24,0 | 45,0 |
 | Portfolio darsi, N06, N07: (40 × 0,1 + 20 × 0,07) × 2/5/12 guruh | 10,8 | 27,0 | 64,8 |
@@ -163,4 +163,4 @@ Katta variantga bazada mos fond hali yo'q.
 
 - `tashkilot/faktlar.yaml`; [narxlar.md](../shablonlar/narxlar.md) (1 dollar = 12 071 so'm, Markaziy bank, 2026-12-22).
 - [Statistika](dalillar/konsepsiya-raqamlari.md), 2026-12-22 da ochilgan: Milliy statistika qo'mitasi, [O'zbekiston Respublikasida ijtimoiy himoya 2025-yil uchun](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf), 2026; Jahon banki, [Uzbekistan Country Gender Assessment](https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf), 2024 va [World Development Indicators](https://data.worldbank.org/country/uzbekistan), 2026.
-- 341-son qaror matni hali ochilmagan, havolasi keyin qo'shiladi.
+- 341-son qaror: havolasi [TEKSHIRILSIN].
