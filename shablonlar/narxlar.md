@@ -41,6 +41,9 @@ Kurs: 1 AQSh dollari = 12 071 so'm (Markaziy bank, 2026-12-22; `moslik-bali.md`)
 | N33 | Energiya o'lchov asboblari | to'plam | 10 000 000 | 828 | taxmin |
 | N34 | Ijtimoiy obyektga 5 kVt quyosh tizimi, o'rnatish bilan | dona | 50 000 000 | 4 142 | taxmin |
 | N35 | Amaliyot davri uchun baxtsiz hodisa sug'urtasi | kishi | 100 000 | 8,3 | taxmin |
+| N36 | Vaqtincha beriladigan telefon | dona | 1 500 000 | 124 | taxmin |
+| N37 | Sayt yoki o'quv platformasi serveri | oy | 500 000 | 41 | taxmin |
+| N38 | Tumandan markazga borib-kelish (yakuniy sinov uchun) | kishi | 60 000 | 5 | taxmin |
 
 ## Qoidalar
 

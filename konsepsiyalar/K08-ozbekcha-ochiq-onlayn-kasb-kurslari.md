@@ -1,0 +1,185 @@
+# K08. O'zbek tilida ochiq onlayn kasb kurslari (chekka hududlar uchun)
+
+**Bir gapda:** kasb kursiga qatnay olmaydigan chekka tuman aholisi qisqa darslarni telefonda, internetsiz ham ko'radi, haftada bir marta yaqin xonada ustoz bilan mashq qiladi; reja — boshlaganlarning yarmi amaliy sinovdan o'tadi, darslar hammaga ochiq qoladi (TAXMINIY).
+
+## 1. Muammo
+
+- **Yo'l.** Kurs boshqa shaharda bo'lsa, har kungi qatnovga vaqt ham, pul ham yetmaydi [STATISTIKA: kasbga o'qitish markazi yo'q tumanlar soni — Bandlik vazirligi].
+- **Ish.** Chekka tumanda doimiy ish topish qiyinroq [STATISTIKA: ishsizlik darajasi, shahar va qishloq, ayollar va erkaklar — Milliy statistika qo'mitasi].
+- **Internet.** Aholining 90 foizi internetdan foydalanadi ([Jahon banki][wb], 2024), lekin uyda kompyuter va tez aloqa borligi bundan bilinmaydi [STATISTIKA: kompyuteri va interneti bor xonadonlar ulushi, shahar va qishloq — Milliy statistika qo'mitasi].
+- **Video yetmaydi.** Ochiq onlayn kursni boshlaganlarning ko'pi tugatmaydi [STATISTIKA: ochiq onlayn kurslarni tugatganlar ulushi — YUNESKO]: savol beradigan odam, mashq joyi va aniq muddat yo'q.
+
+Bu — ish taxmini, 1-oyda tumanlarda 30 kishidan so'raladi. Tayyor o'zbekcha ochiq darslar ham sanab chiqiladi: yaxshisi bor mavzu suratga olinmaydi.
+
+## 2. Maqsadli guruh
+
+**Kim.** 18 yoshdan katta, muntazam ishi yo'q, eng yaqin kasb kursiga bir soatda (taklif) yetib bora olmaydigan odam. Qatnay oladigan odam yuzma-yuz kursga yo'naltiriladi: u arzonroq, amaliyoti ko'proq.
+
+**Qancha, qayerda.** 80, 300 yoki 1 000 kishi. Kichikda — Toshkent viloyatining ikki uzoq tumani (taklif: u yerda assotsiatsiya bo'linmasi bor), o'rtada — besh tuman, kattada — uch viloyat. [EGASI TO'LDIRADI: qaysi tumanlar].
+
+**Tanlash.** Mezon e'londa yoziladi, ariza ko'p bo'lsa — qur'a. Ayollar kamida 50 foiz, har guruhda 2 joy nogironligi bor odamlarga ([07-siyosat](../tashkilot/siyosatlar/07-gender-tengligi-va-inklyuziya.md) loyihasi).
+
+**Kim chetda qolishi mumkin:**
+
+- telefoni yo'q yoki unda o'qib ko'rmagan odam — telefon vaqtincha beriladi, birinchi ikki uchrashuvda foydalanish o'rgatiladi;
+- kichik bolali ona — uchrashuv uyiga yaqin, bog'cha va maktab soatida;
+- eshitmaydigan yoki ko'rmaydigan odam — taglavha (subtitr), imo-ishora tarjimasi, ovozli nusxa;
+- mavsumiy ishchi — kurs dala ishi kam oylarda.
+
+## 3. Yechim
+
+Kurs 10 hafta, 50 akademik soat: 20 soat onlayn, 30 soat uchrashuv.
+
+- **Uyda, telefonda:** haftada 4 dars — 6 daqiqagacha video, bir betlik matn, topshiriq. Fayl 20 megabaytgacha (taklif), yuklab olinadi, internetsiz ochiladi.
+- **Tuman markazi yoki mahalladagi xonada, haftada 3 soat:** 20 kishi mahalliy ustoz bilan kompyuterda mashq qiladi, keyingi darslarni telefoniga ko'chirib oladi.
+- **Mentor** savolga bir ish kunida javob beradi, kelmagan odamga ikki kunda qo'ng'iroq qiladi.
+- **Oxirida, markazda:** haqiqiy ish topshirig'i bilan amaliy sinov, bir baholovchi markazda ishlamaydi.
+
+**Hamkor markazlarning to'qqiz yo'nalishi onlayn o'rgatiladimi:**
+
+- **ha** — kompyuter savodxonligi, mobilografiya, buxgalteriya, marketing: ish natijasi — fayl, xatosini masofadan ko'rsatsa bo'ladi;
+- **yo'q** — vizaj, sartaroshlik: qo'l harakatini ustoz yonida turib tuzatadi;
+- **yo'q** — massaj, hamshiralik, elektromontyorlik: xato odamga zarar yetkazadi, faqat yuzma-yuz amaliyot kerak.
+
+«Yo'q» kasblardan video «kurs» chiqarilmaydi, hujjat berilmaydi. Ochiladigan kurs ham boshlang'ich daraja beradi: 50 soatda odam buxgalterga yordam bera oladi, mustaqil buxgalter bo'lmaydi.
+
+**Kurslar.** Kichik: kompyuter savodxonligi, mobilografiya. O'rta: yana buxgalteriya, marketing, elektron jadval. Katta: yana beshtasi, so'rovga qarab (masalan, ish uchun ingliz tili, onlayn savdo).
+
+**Nega shu yo'l.** Uchrashuv aniq muddat qo'yadi, mentor to'xtab qolganni tez topadi. Dalil: [STATISTIKA: uchrashuv va mentor qo'shilgan onlayn kurslarni tugatganlar ulushi — Jahon banki yoki Xalqaro mehnat tashkiloti baholash hisoboti]. O'z dalilimiz yo'q, shuning uchun kichik variantdan boshlanadi.
+
+## 4. Faoliyatlar
+
+Oylar — kichik variantda. O'rtada ikki qabul (5 va 10 guruh), kattada besh qabul (10 guruhdan).
+
+| № | Nima | Kim | Oy |
+|---|---|---|---|
+| 1 | So'rov; xona, ustoz bilan yozma kelishuv; muallif va studiya bilan huquqni o'tkazish shartnomasi | koordinator, yurist | 1 |
+| 2 | Darslar: matn, 5 kishida sinov, suratga olish, taglavha, imo-ishora | o'qituvchi, kasb eksperti, studiya | 1–5 |
+| 3 | E'lon, qabul, boshlang'ich sinov | koordinator | 3 |
+| 4 | Kurs: onlayn dars, uchrashuv, mentor | mahalliy ustoz, mentor | 4–6 |
+| 5 | Yakuniy amaliy sinov | ustoz, mustaqil ekspert | 6 |
+| 6 | Odamlar to'xtab qolgan darslarni qayta suratga olish | o'qituvchi, studiya | 7 |
+| 7 | Kursdan 3 oy keyin so'rov, hisobot | loyiha rahbari, mustaqil tekshiruvchi | 9 |
+
+## 5. Natijalar va ko'rsatkichlar
+
+Hamma son — TAXMINIY reja.
+
+| Natija | Ko'rsatkich | Maqsad (kichik / o'rta / katta) | Qanday o'lchanadi |
+|---|---|---|---|
+| O'qish | boshlaganlar, kamida yarmi ayol | 80 / 300 / 1 000 | uchrashuvdagi imzo |
+| | uchrashuvlar davomati | 70 foiz | imzolar |
+| Tugatish | 40 darsdan 32 tasining topshirig'ini bajarib, 10 uchrashuvdan 8 tasiga kelib, sinovda kamida 60 ball olganlar | 40 / 150 / 500 (50 foiz) | topshiriq, imzo, sinov ishi |
+| Qo'llash | bitiruvchilardan o'rganganini 3 oydan keyin haftada kamida bir marta ishlatadiganlar | 20 / 75 / 250 (50 foiz) | so'rov |
+| Ish | bitiruvchilardan 6 oydan keyin ishga joylashganlar | 8 / 30 / 100 (20 foiz) | hujjat ko'riladi |
+| | so'rovga javob bergan bitiruvchilar | 70 foiz | qo'ng'iroq |
+| Ochiq dars | ochiq litsenziyali darslar | 80 / 200 / 400 | ro'yxatdan o'tmay ochib ko'riladi |
+| | shu darslar bilan guruh ochgan mustaqil tashkilotlar | 1 / 5 / 15 | yozma tasdiq |
+
+Ta'riflar — [09-tartib](../tashkilot/siyosatlar/09-monitoring-va-baholash.md) loyihasidan, bitta farqi donorga aytiladi: internetsiz ko'rilgan dars ulanish vaqti emas, topshirig'i bo'yicha sanaladi. Faqat ochiq darsni ko'rganlar «o'qitildi» deb yozilmaydi. Kichik va o'rtada 6 oylik natija loyihadan keyin beriladi.
+
+**Nega shu sonlar (taxmin).** 20 kishidan 4 nafari ilk ikki haftada ketadi, 3 nafari ish yoki oila sababli to'xtaydi, 3 nafari darslarning 80 foizini bajarmaydi yoki sinovdan o'tmaydi. Yuzma-yuz kurs rejasida ([K01](K01-bepul-kasb-va-ishga-joylashtirish.md)) 75 foiz turibdi, bu yerda odam ko'proq yolg'iz o'qiydi. Ish uchun 20 foiz: tumanda ish o'rni kam, daraja boshlang'ich. Tugatganlar 25 foizga yetmasa, usul o'zgarmaguncha yangi kurs suratga olinmaydi.
+
+## 6. Uch xil hajm
+
+| Variant | Muddat | Qamrov | Taxminiy byudjet darajasi |
+|---|---|---|---|
+| Kichik | 9 oy | 2 kurs, 2 tuman, 4 guruh, 80 kishi | TAXMINIY: 348,1 mln so'm ≈ 28 800 AQSh dollari |
+| O'rta | 12 oy | 5 kurs, 5 tuman, 15 guruh, 300 kishi | TAXMINIY: 931,8 mln so'm ≈ 77 200 dollar |
+| Katta | 24 oy | 10 kurs, 3 viloyatda 10 uchrashuv nuqtasi, 50 guruh, 1 000 kishi | TAXMINIY: 2 680,6 mln so'm ≈ 222 100 dollar |
+
+Hisob TAXMINIY, mln so'm: miqdor → summa. Narxlar — [narxlar.md](../shablonlar/narxlar.md), yulduzchali narx u yerda yo'q (taxmin).
+
+| Satr: birlik narxi | Kichik | O'rta | Katta |
+|---|---|---|---|
+| Dars matni, soat (N05): 0,06 | 240 → 14,4 | 600 → 36 | 1 200 → 72 |
+| Kasb eksperti, kun (N23): 0,7 | 14 → 9,8 | 40 → 28 | 100 → 70 |
+| Video, 10 daqiqa (N18): 1,5 | 52 → 78 | 130 → 195 | 260 → 390 |
+| Moslashtirish: imo-ishora, soat (N08): 0,15 | 134 → 20,1 | 350 → 52,5 | 760 → 114 |
+| Ustoz va mentor, soat (N05): 0,06 | 320 → 19,2 | 1 200 → 72 | 4 000 → 240 |
+| Uchrashuv xonasi, oy (N10): 6 | 2 → 12 | 7,5 → 45 | 50 → 300 |
+| Bosma matn, sarf, kishi (N14): 0,25 | 80 → 20 | 300 → 75 | 1 000 → 250 |
+| Yo'lkira, kishi (10 kun N15 va sinovga borish 0,06*): 0,21 | 80 → 16,8 | 300 → 63 | 1 000 → 210 |
+| Vaqtincha beriladigan telefon: 1,5* | 8 → 12 | 20 → 30 | 24 → 36 |
+| Rahbar, oy (N01): 11 | 4,5 → 49,5 | 6 → 66 | 24 → 264 |
+| Koordinator, oy (N02): 7 | 4,5 → 31,5 | 12 → 84 | 40 → 280 |
+| Buxgalter, oy (N03): 4 | 4,5 → 18 | 12 → 48 | 24 → 96 |
+| E'lon, oy (N21): 3 | 2 → 6 | 4 → 12 | 8 → 24 |
+| Yurist, kun (N25): 0,9 | 3 → 2,7 | 5 → 4,5 | 8 → 7,2 |
+| Server, oy: 0,5* | 9 → 4,5 | 12 → 6 | 24 → 12 |
+| Mustaqil tekshiruv, kun (N04): 0,9 | 12 → 10,8 | 32 → 28,8 | 100 → 90 |
+| Audit (N20): 25 | — | 1 → 25 | 2 → 50 |
+| Ma'muriy, 7 foiz | 22,8 | 61 | 175,4 |
+| **Jami** | **348,1** | **931,8** | **2 680,6** |
+| Bir dars soatiga: jami ÷ (guruh × 50 soat), qavsda dollar | 1,74 (144) | 1,24 (103) | 1,07 (89) |
+| Boshlagan odamga: jami ÷ boshlaganlar | 4,35 (360) | 3,11 (257) | 2,68 (222) |
+| **Tugatgan odamga: jami ÷ tugatganlar** | **8,70 (721)** | **6,21 (515)** | **5,36 (444)** |
+
+- **Bitta kurs darslari** — 57,5 mln so'm: 120 soat matn, 5 kun ekspert, 26 birlik video (40 dars × 6 daqiqa, 2 birlik qayta suratga olish), 52 soat tarjimon. Bir soat tayyor onlayn dars — 2,9 mln so'm (238 dollar).
+- **Keyingi guruh** tayyor darslar bilan 17,7 mln so'm (boshqaruvsiz), boshlagan odamga 0,9 mln (73 dollar). Kichik hajmda bu yo'l qimmat, foydasi dars qayta ishlatilganda chiqadi.
+- **Bitta guruhga:** ustoz va mentor 40 soatdan, yarim oylik xona haqi (haftada bir kun; kattada yana bir kun hammaga ochiq), sinovga 1 kun ekspert, bir qabulda 2 telefon (kattada 4 tasi zaxira). Tarjimon 1 / 3 / 8 guruhda uchrashuvga ham boradi. Sinov xonasi bepul (taxmin).
+- **Jamoa:** rahbar yarim stavkada (kattada to'liq), koordinator kichikda yarim, kattada ikkita. Kattada tekshiruvning 20 kuni — tashqi baholash.
+
+## 7. Tashkilotning tayyorligi
+
+**Bor.** Rais bilan bog'liq hamkor markazlarda shu kasblar bo'yicha o'qituvchilar bor, ular o'zbekcha onlayn kurslar platformasini ham ishlab chiqmoqda (hali ishlamaydi). Bu — markazlarning ishi. Assotsiatsiyaning viloyat bo'linmasi 340 mln so'mlik davlat buyurtmasini yutgan (kovorking): kichik variant shu hajmda.
+
+**Yetishmaydi.** Assotsiatsiyaning onlayn ta'lim tajribasi haqida ma'lumot yo'q: yangi yo'nalish, hamkor kerak — onlayn kurs metodisti, studiya, xona beradigan maktab yoki mahalla, nogironligi bor shaxslar tashkiloti. Onlayn kurs va hujjatga ruxsat kerakmi — [TEKSHIRILSIN].
+
+**Grant puliga yaratilgan darslar kimniki.** Loyiha platformani kutmaydi va uni ishlab chiqishga pul bermaydi.
+
+- **Mulk.** Matn, video va tahrirlanadigan manba fayllar — assotsiatsiyaniki (donor qoidasi ustun): muallif, markaz va studiya huquqni o'tkazgach haq oladi.
+- **Litsenziya.** CC BY 4.0: manbasini ko'rsatgan har kim, bog'liq markaz ham, darsni nusxalashi, o'zgartirishi, pullik kursida ishlatishi mumkin; ruxsat qaytarib olinmaydi. Qonunga mosligi — [TEKSHIRILSIN].
+- **Asosiy nusxa** — uztira.uz da, ro'yxatdan o'tmay ochiladi, mustaqil tekshiruvchi har chorakda sinaydi.
+- **Ikkinchi nusxa** — rais boshqarmaydigan ochiq arxivda: sayt yoki platforma yopilsa ham qoladi.
+- **Platformadagi nusxa** — boshqa markazlar bilan teng huquqda, bepul va reklamasiz; shart buzilsa, hamkorlik to'xtaydi.
+- **Videoda qatnashchi ko'rsatilmaydi:** tarqalgan nusxani yig'ib bo'lmaydi.
+
+**Manfaatlar to'qnashuvi.** Rais bilan bog'liq markazga dars matni va mentorlik uchun ko'pi bilan 24 / 72 / 192 mln so'm (byudjetning 7–8 foizi) o'tadi, uning platformasi tayyor darslarni bepul oladi. Bu va raisning markazdan daromadi arizada ochiq yoziladi. Himoya ([02-siyosat](../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) loyihasi, 4.4-band):
+
+- hamkor va summani boshqaruv organi raissiz tasdiqlaydi;
+- narx kamida ikkita mustaqil taklif bilan solishtiriladi;
+- shartnoma va to'lovni raisga bog'liq bo'lmagan a'zo imzolaydi, ishni mustaqil odam qabul qiladi, oldindan to'lov yo'q;
+- video, telefon va server rais yoki u bilan bog'liq tashkilotdan olinmaydi;
+- davlat vaucheri to'lagan soat grantga yozilmaydi.
+
+Siyosatlar arizadan oldin tasdiqlanishi kerak. [EGASI TO'LDIRADI: platforma qachon va kim nomida ishga tushadi].
+
+## 8. Barqarorlik
+
+- **Darslar** ochiq qoladi: istagan markaz, maktab yoki kutubxona ular bilan guruh ocha oladi.
+- **Yangilash** — kursga yiliga taxminan 5 mln so'm (darslarning 10 foizi), pul manbasi hali yo'q.
+- **Uchrashuv va mentor** o'zini qoplamaydi. Hokimlik buyurtmasi yoki vaucher kerak, hali kelishilmagan; topilmasa, faqat darslar qoladi.
+
+## 9. Xavflar
+
+| Xavf | Ehtimoli | Ta'siri | Nima qilamiz |
+|---|---|---|---|
+| Ko'pchilik tashlab ketadi | yuqori | yuqori | uchrashuv, qo'ng'iroq, 25 foizlik chegara (5-bo'lim) |
+| Platforma kechikadi yoki yopiladi | yuqori | past | darslar uztira.uz va xona kompyuteridan olinadi |
+| Tumanda xona yoki ustoz topilmaydi | o'rta | yuqori | yozma rozilik arizadan oldin; bo'lmasa, guruh ochilmaydi |
+| Buxgalteriya darsi qonun o'zgarib eskiradi | yuqori | o'rta | har yili ko'rik; yangilanmagani «eskirgan» deb belgilanadi |
+| Qatnashchi ma'lumoti tarqaladi | o'rta | yuqori | ochiq darsda ism so'ralmaydi, platformaga raqam beriladi ([06-siyosat](../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md) loyihasi) |
+| Xorijiy pul kechikadi | o'rta | o'rta | 45 kun zaxira; o'rta va kattada davlat hamkorini adliya organi belgilaydi ([tartib](../huquqiy/xorijiy-mablag-tartibi.md)) |
+
+## 10. Mos fondlar
+
+| Fond | Nega mos | Qaysi variant |
+|---|---|---|
+| [Google Ad Grants](../fondlar/google-ad-grants.md) | oyiga 10 000 dollarlik bepul e'lon, faqat uztira.uz sahifalariga | hammasi |
+| [MIT Solve](../fondlar/mit-solve-global-challenges.md) | sekin internetga mos yechim so'ralgan, 10 000 dollardan; prototip kerak, 2027-yil davri yopilgan | kichikdan keyin |
+| [YUNESKO mukofoti](../fondlar/unesco-king-hamad-mukofoti.md) | bir yil ishlagan loyihaga 25 000 dollar | o'rtadan keyin |
+| [World Summit Awards](../fondlar/world-summit-awards.md) | ishlab turgan raqamli mahsulotga; pul mukofoti aytilmagan | o'rtadan keyin |
+| [AWS krediti](../fondlar/aws-nonprofit-kredit.md) | yiliga 5 000 dollargacha server; O'zbekistonga ochiqligi noaniq | hammasi |
+| [Canva](../fondlar/canva-nonprofits.md) | slayd va muqova; assotsiatsiya shakli to'siq bo'lishi mumkin | hammasi |
+| [Wikimedia](../fondlar/wikimedia-community-fund.md) | ochiq litsenziyali ishga 10 000 dollardan, lekin Wikimedia bilan ishlaydigan tashkilotga; shartlari eski (2023–24) | kichik, sherik bilan |
+
+Loyihani boshlashga pul beradigan aniq mos fond bazada hali yo'q.
+
+## Manbalar
+
+- Tashkilot: [faktlar.yaml](../tashkilot/faktlar.yaml). Narx va kurs (1 dollar = 12 071 so'm, Markaziy bank): [narxlar.md](../shablonlar/narxlar.md), 2026-12-22.
+- [Jahon banki][wb], World Development Indicators, 2026; 2026-12-22 da ochilgan ([raqamlar banki](dalillar/statistika.md) orqali).
+- Qolgan statistika hali topilmagan: besh joy belgilangan.
+
+[wb]: https://data.worldbank.org/country/uzbekistan
