@@ -48,8 +48,8 @@ Tartib yuqoridan pastga; bir bosqich ichidagi bandlar parallel bajariladi. Band 
 
 ## G5 — tashkilot to'plami
 - [x] G5-01 — profillar: o'zbek, ingliz, rus (1 betlik va 3 betlik)
-- [ ] G5-02 — tashkilot/tayyorlik-bahosi.md
-- [ ] G5-03 — tashkilot/hujjatlar-royxati.md
+- [x] G5-02 — tashkilot/tayyorlik-bahosi.md
+- [x] G5-03 — tashkilot/hujjatlar-royxati.md
 - [x] G5-04 — siyosat hujjati loyihasi: korrupsiya va firibgarlikka qarshi siyosat
 - [x] G5-05 — siyosat hujjati loyihasi: manfaatlar to'qnashuvi
 - [x] G5-06 — siyosat hujjati loyihasi: xaridlar tartibi

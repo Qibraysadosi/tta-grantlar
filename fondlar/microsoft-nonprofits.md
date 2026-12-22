@@ -26,7 +26,8 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 73
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K04]
 ---
 
@@ -40,9 +41,10 @@ O'z mamlakatida huquqiy maqomi tan olingan NNT, ommaviy kutubxona va muzey ([tal
 
 - davlat organlari, siyosiy tashkilotlar, kasaba uyushmalari;
 - maktab, universitet va boshqa rasmiy ta'lim muassasalari;
-- kasbiy va savdo assotsiatsiyalari.
+- kasbiy va savdo assotsiatsiyalari;
+- asosiy ishi davlat siyosatiga ta'sir ko'rsatish bo'lgan NNTlar.
 
-Bepul litsenziya maoshli xodimlar va maoshsiz rahbarlar (rais, kengash a'zolari) uchun. Ko'ngillilarga faqat chegirmali tarif ochiq. Dastur qatnashchilari va a'zolar foydalana olmaydi.
+Bepul litsenziya maoshli xodimlar va maoshsiz rahbarlar (rais, kengash a'zolari) uchun. Ko'ngillilarga bepul litsenziya berilmaydi: ular uchun chegirmali tarif va alohida imtiyoz bor. Dastur qatnashchilari va a'zolar foydalana olmaydi.
 
 **Mahalliy NNT uchun xulosa: bera oladi** — tashkilot turi bo'yicha. O'zbekistonda qaysi takliflar ochiqligi ro'yxatdan o'tishda ko'rinadi.
 
@@ -50,7 +52,7 @@ Bepul litsenziya maoshli xodimlar va maoshsiz rahbarlar (rais, kengash a'zolari)
 
 | Mahsulot | Shart ([takliflar](https://www.microsoft.com/en-us/nonprofits/offers-for-nonprofits)) |
 |---|---|
-| Microsoft 365 Business Basic | 300 foydalanuvchigacha bepul |
+| Microsoft 365 Business Basic | 300 foydalanuvchigacha bepul; chegara mamlakatga qarab farq qilishi mumkin |
 | Azure krediti | yiliga 2 000 AQSh dollari |
 | Power Apps | 10 foydalanuvchigacha bepul |
 | Windows 11 Pro | 50 tagacha litsenziya, TechSoup orqali |
@@ -80,7 +82,7 @@ K04 ga yordamchi: assotsiatsiya xodimlari pochta, hujjat va onlayn yig'ilish vos
 | Ariza beruvchi mosligi (20) | 15 | NNT qabul qilinadi; «assotsiatsiya» shakli savol tug'dirishi mumkin |
 | Geografiya (15) | 9 | 200 dan ortiq mamlakat, lekin O'zbekiston nomma-nom yo'q |
 | Grant hajmi (10) | 10 | Pulsiz litsenziya va yillik kredit, miqdori e'lon qilingan |
-| Muddat qulayligi (10) | 9 | Oxirgi muddat ko'rsatilmagan, ro'yxat ochiq |
+| Muddat qulayligi (10) | 9 | Oxirgi muddat ko'rsatilmagan, ro'yxat ochiq; «doimiy» — taxmin |
 | Yutish ehtimoli (10) | 8 | Tanlov yo'q, maqom tekshiruvi bor; yakuniy qaror Microsoft ixtiyorida |
 | Ariza mehnati (5) | 4 | Onlayn ro'yxat; hujjat so'ralishi mumkin |
 | **Jami** | **73** | |

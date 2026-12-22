@@ -12,7 +12,7 @@ grant_min: null
 grant_max: null
 valyuta: null
 hamkor_moliya: null
-muddat_turi: doimiy
+muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [noaniq]
 ariza_usuli: "tashkilot arizasi ko'rinmadi: tinglovchi saytda o'zi ro'yxatdan o'tadi"
@@ -21,9 +21,10 @@ manbalar:
   - "https://www.life-global.org/"
 tekshirilgan: 2026-12-22
 ishonch: past
-moslik_bali: 80
-mehnat_hajmi: past
-holat: yangi
+moslik_bali: 71
+mehnat_hajmi: orta
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K12, K03, K01]
 ---
 
@@ -59,7 +60,7 @@ Topilmadi.
 
 ## UZTIRA uchun
 
-K12 va K03 ga mos: biznes boshlash va raqamli ko'nikma kurslari yoshlarga hamda o'zini o'zi band qilmoqchi ayollarga foydali. K01 da hamkor markazlar ularni kasb kursiga (masalan, sartaroshlik yoki vizaj) tadbirkorlik moduli qilib qo'shishi mumkin. Pul bermaydi, lekin boshqa donorga yoziladigan loyihada o'quv dasturi xarajatini kamaytirishi mumkin.
+**Ariza tayyorlanmaydi:** markazlar tinglovchini to'g'ridan-to'g'ri saytga yo'naltirishi mumkin. K12 va K03 ga mos: biznes boshlash va raqamli ko'nikma kurslari yoshlarga hamda o'zini o'zi band qilmoqchi ayollarga foydali. K01 da hamkor markazlar ularni kasb kursiga (masalan, sartaroshlik yoki vizaj) tadbirkorlik moduli qilib qo'shishi mumkin. Pul bermaydi, lekin boshqa donorga yoziladigan loyihada o'quv dasturi xarajatini kamaytirishi mumkin.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
@@ -67,10 +68,10 @@ K12 va K03 ga mos: biznes boshlash va raqamli ko'nikma kurslari yoshlarga hamda 
 | Ariza beruvchi mosligi (20) | 11 | Kurslar hammaga ochiq, tashkilot bilan hamkorlik sharti noaniq |
 | Geografiya (15) | 12 | Dunyo bo'ylab, cheklov ko'rsatilmagan; O'zbekiston nomma-nom yo'q |
 | Grant hajmi (10) | 9 | Pulsiz resurs: kurs va sertifikat |
-| Muddat qulayligi (10) | 9 | Doim ochiq platforma |
-| Yutish ehtimoli (10) | 8 | Tinglovchi uchun tanlov yo'q; hamkorlik tartibi noma'lum |
-| Ariza mehnati (5) | 5 | Ariza yo'q, faqat onlayn ro'yxat |
-| **Jami** | **80** | |
+| Muddat qulayligi (10) | 5 | Platforma doim ochiq, lekin tashkilot uchun qabul tartibi ko'rsatilmagan |
+| Yutish ehtimoli (10) | 5 | Tinglovchi uchun tanlov yo'q; hamkor qanday tanlanishi noma'lum |
+| Ariza mehnati (5) | 3 | Tashkilot arizasi shakli ko'rinmadi, o'rtacha baho |
+| **Jami** | **71** | |
 
 ## Xavf va cheklovlar
 

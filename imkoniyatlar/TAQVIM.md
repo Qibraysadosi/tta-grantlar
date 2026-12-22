@@ -6,6 +6,7 @@ Skript yaratadi — qo'lda tahrirlamang. Yangilangan: 2026-12-22.
 
 | Muddat | Qolgan kun | Tanlov | Moslik | Tayyorlik |
 |---|---|---|---|---|
+| 2027-01-27 | 36 | [NED: nodavlat tashkilotlar uchun grant arizalari (27-yanvar muddati)](2027-01-27-ned-nodavlat-tashkilotlar-grantlari.md) | 57 | hujjat-yetishmaydi |
 | 2027-01-29 | 38 | [O'zbekistonda fuqarolik jamiyati, inson huquqlari va demokratiyani qo'llab-quvvatlash (2026–2027)](2027-01-29-yevropa-ittifoqi-fuqarolik-jamiyati.md) | 61 | hujjat-yetishmaydi |
 | 2027-05-01 | 130 | [HundrED Global Collection 2028: maktab ta'limidagi 100 ta yangilik](2027-05-01-hundred-global-collection-2028.md) | 64 | hujjat-yetishmaydi |
 

@@ -28,6 +28,7 @@ Repo ochiq turgan paytda bank rekvizitlari va shaxsiy hujjatlarni bu yerga yozma
 - Nega kerak: donor bu ikkisini ajratadi. Markazlar natijasi assotsiatsiyaniki deb yozilsa, tekshiruvda muammo chiqadi.
 - Javob (assotsiatsiya):
 - Javob (hamkor markazlar):
+- «Hamkorlik maydoni»dan foydalangan odam va tashkilotlar soni, o'tgan seminarlar soni, qayerda qayd etiladi (donor birinchi so'raydigan dalil):
 
 ### 7. Ijtimoiy buyurtmadan tashqari oldin grant yoki homiylik olinganmi? Kimdan?
 - Javob:
@@ -69,5 +70,6 @@ Repo ochiq turgan paytda bank rekvizitlari va shaxsiy hujjatlarni bu yerga yozma
 - Hamkor markazlar bilan yozma hujjat bormi (shartnoma yoki memorandum):
 - Hozir qaysi kurslar davom etyapti:
 - Kovorking markazini buyurtma tugagach kim yuritadi:
+- uztira.uz domeni kimning nomida (Google dasturi domen tashkilotniki bo'lishini so'raydi):
 - «Hamkorlik markazi» taklifi qaysi vazirlikka va yuborilganmi:
 - Ichki siyosat hujjatlarini qaysi oyda tasdiqlay olasiz:

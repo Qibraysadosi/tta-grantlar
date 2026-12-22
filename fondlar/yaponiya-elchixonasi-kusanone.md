@@ -20,19 +20,21 @@ royxatdan_otish: null
 manbalar:
   - "https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html"
   - "https://www.uz.emb-japan.go.jp/itpr_ja/cooperation.html"
+  - "https://www.uz.emb-japan.go.jp/itpr_ja/kusanone-anzen.html"
   - "https://www.uz.emb-japan.go.jp/itpr_ru/kusanonesigning2023.html"
   - "https://www.mofa.go.jp/files/100334465.pdf"
 tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 70
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K02, K09]
 ---
 
 ## Qisqacha
 
-«Kusanone» — Yaponiya hukumatining kichik ijtimoiy loyihalarga granti; O'zbekistonda uni Toshkentdagi elchixona boshqaradi. Pul asosan ta'lim va tibbiyot muassasalarining jihoz va uskunasiga ketadi. Dastur ishlayapti: oxirgi grant shartnomasi 2026-yil 25-martda imzolangan ([elchixona ro'yxati](https://www.uz.emb-japan.go.jp/itpr_ja/cooperation.html), 2026-yil 28-sentabrda yangilangan). Shu ro'yxatda ariza qabuli haqida e'lon yo'q.
+«Kusanone» — Yaponiya hukumatining kichik ijtimoiy loyihalarga granti; O'zbekistonda uni Toshkentdagi elchixona boshqaradi. Pul asosan ta'lim va tibbiyot muassasalarining jihoz va uskunasiga ketadi. Dastur ishlayapti: oxirgi grant shartnomasi 2026-yil 25-martda imzolangan, oxirgi uskuna 2026-yil 3-sentabrda topshirilgan ([elchixona ro'yxati](https://www.uz.emb-japan.go.jp/itpr_ja/cooperation.html), 2026-yil 28-sentabrda yangilangan). Shu ro'yxatda ariza qabuli haqida e'lon yo'q.
 
 ## Kim ariza bera oladi
 
@@ -48,7 +50,7 @@ O'zbekistonning notijorat tashkilotlari, tibbiyot muassasalari va mahalliy hokim
 
 ## Qanday ariza beriladi
 
-Arizani Toshkentdagi elchixonaning o'zi qabul qiladi. Topshirishdan oldin loyihaning dastur shartlariga mosligi tekshiriladi va hujjatlar to'plami yig'iladi ([dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html)). Grant shartnomalari 2020–2026-yillarda faqat oktabr–mart oylarida imzolangan ([elchixona ro'yxati](https://www.uz.emb-japan.go.jp/itpr_ja/cooperation.html)).
+Arizani Toshkentdagi elchixonaning o'zi qabul qiladi. **Birinchi qadam — maslahat:** loyiha aniq bo'lgach, avval elchixonaning grant bo'yicha mas'uli bilan gaplashiladi, keyin hujjatlar yig'iladi ([yaponcha dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ja/kusanone-anzen.html), 2016-yilgi matn). Aloqa telefoni shu sahifada bor, kodi ikki sahifada ikki xil (71 va 78): qo'ng'iroqdan oldin tekshiring. Grant shartnomalari 2020–2026-yillarda faqat oktabr–mart oylarida imzolangan ([elchixona ro'yxati](https://www.uz.emb-japan.go.jp/itpr_ja/cooperation.html)).
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
