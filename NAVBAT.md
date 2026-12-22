@@ -10,7 +10,7 @@ Tartib yuqoridan pastga; bir bosqich ichidagi bandlar parallel bajariladi. Band 
 
 ## G1 — huquqiy va tashkiliy asos
 - [x] G1-01 — huquqiy/xorijiy-mablag-tartibi.md
-- [ ] G1-02 — huquqiy/soliq-va-hisobot.md
+- [x] G1-02 — huquqiy/soliq-va-hisobot.md
 - [ ] G1-03 — huquqiy/davlat-grantlari-tartibi.md
 - [ ] G1-04 — tashkilot/royxatdan-otish/: asosiy portallar bo'yicha yo'riqnomalar
 

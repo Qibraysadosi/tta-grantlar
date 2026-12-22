@@ -6,7 +6,7 @@ Tekshirilgan sana: 2026-12-22. Stavkalar — 2026-yil holati. NNT — nodavlat n
 
 ## Bir qarashda
 
-- **Grant pulidan foyda solig'i olinmaydi, agar ikki shart bajarilsa:** pul alohida hisobda yuritiladi va maqsadiga sarflanadi. Shart buzilsa, pul daromadga qo'shiladi ([SK 318][sk]); umumiy stavka 15 foiz ([SK 337][sk]).
+- **Grant pulidan foyda solig'i olinmaydi, agar ikki shart bajarilsa:** pul alohida hisobda yuritiladi va maqsadiga sarflanadi. Shart buzilsa, pul daromadga qo'shiladi ([SK 304, 318, 297][sk]); umumiy stavka 15 foiz ([SK 337][sk]). Bu qoida ijtimoiy sohada ishlaydigan NNTga qo'llanmaydi: ular uchun 0 foizli alohida tartib bor (1-bo'lim).
 - **Ish haqi va xizmat haqidan soliq bor:** 12 foiz daromad solig'i ushlanadi, ustiga 12 foiz ijtimoiy soliq to'lanadi ([SK 381, 405][sk]). Jamoat fondi granti va davlat ijtimoiy buyurtmasida ikkala stavka 2027-yil 1-oktabrgacha 50 foizga kamaytirilgan ([PF-124, 5-band][pf124]¹).
 - **Xaridda QQS uchun umumiy imtiyoz topilmadi:** sotuvchi QQS to'lovchisi bo'lsa, narxga 12 foiz kiradi ([SK 237, 258][sk]). Import faqat Vazirlar Mahkamasi qarorlari belgilagan hollarda ozod ([SK 246][sk]).
 - **Adliya organiga hisobot — har yili 1-fevralgacha** ([57-son qaror, 47-band][vm57]).
@@ -26,13 +26,13 @@ Bu moddada xulosa yoki ro'yxat talabi yo'q. Ijtimoiy buyurtma puli ham alohida t
 
 | Soliq | Grant puliga ta'siri | Shart | Asos |
 |---|---|---|---|
-| Foyda solig'i | grant va maqsadli tushum daromadga kirmaydi | alohida hisob, maqsadli sarf; tashkilot foyda ko'zlamaydi va daromadni a'zolariga bo'lmaydi | [SK 58, 304, 318][sk] |
+| Foyda solig'i | grant va maqsadli tushum daromadga kirmaydi; valyuta kursining musbat farqi ham (manfiy farqdan ortgan qismi) | alohida hisob, maqsadli sarf; tashkilot foyda ko'zlamaydi va daromadni a'zolariga bo'lmaydi | [SK 58, 304, 318][sk] |
 | Shart buzilsa | pul jami daromadga qo'shiladi, umumiy tartibda soliqqa tortiladi | byudjet puliga byudjet qonunchiligi qo'llanadi | [SK 297, 318][sk] |
 | NNTning boshqa daromadi | umumiy tartibda soliqqa tortiladi | xarajatlar ikki xil daromad o'rtasida ajratiladi | [SK 318][sk] |
-| Ijtimoiy sohadagi tashkilot | foyda solig'i 0 foiz | yillik daromadning kamida 90 foizi ta'lim, ijtimoiy himoya kabi sohalardan | [SK 59, 337][sk] |
+| Ijtimoiy sohadagi tashkilot | foyda solig'i 0 foiz; 318-modda qo'llanmaydi | ta'lim, ijtimoiy himoya kabi sohalardagi daromad tekin olingan mol-mulk bilan birga yillik jami daromadning kamida 90 foizi | [SK 59, 318, 337][sk] |
 | QQS, ichki xarid | grant uchun umumiy ozodlik topilmadi | soliqqa tortilmaydigan ishga olingan tovarning QQSi hisobga olinmaydi, narxga qo'shiladi | [SK 243, 266, 267][sk] |
 | QQS, import | xayriya va texnik ko'mak (grant) uchun tovar ozod | hollarini Vazirlar Mahkamasi qarorlari belgilaydi | [SK 246, 3-band][sk] |
-| Aylanmadan olinadigan soliq | NNTga qo'llanmaydi | NNT ro'yxatdan o'tgan kundan QQS va foyda solig'iga o'tadi | [SK 461, 462][sk] |
+| Aylanmadan olinadigan soliq | NNTga qo'llanmaydi | umumiy soliqlar tartibi ishlaydi; tovar yoki xizmat sotmaydigan NNT ham QQS to'lovchisimi — [TEKSHIRILSIN] (237-modda QQSni sotuv va tadbirkorlik bilan bog'laydi) | [SK 237, 461, 462][sk] |
 | Mol-mulk, yer, suv soliqlari | soliq ob'ekti emas | notijorat faoliyatda ishlatiladi | [SK 411, 426, 442][sk] |
 
 **Imtiyozlar muddati.** Jadvaldagi NNT qoidalarida tugash sanasi ko'rsatilmagan. Muddatlisi bitta topildi: PF-124 chegirmasi (2-bo'lim). Kodeksning vaqtinchalik imtiyozlar yig'ilgan 483-moddasida NNT uchun alohida band topilmadi; undagi grantga oid QQS imtiyozi (2028-yil 1-yanvargacha) davlat infratuzilma loyihalariga tegishli ([SK 483][sk]).
@@ -41,7 +41,7 @@ Bu moddada xulosa yoki ro'yxat talabi yo'q. Ijtimoiy buyurtma puli ham alohida t
 
 | To'lov | Matnda nima yozilgan | Asos |
 |---|---|---|
-| Xodim ish haqi | 12 foiz daromad solig'i haqdan ushlanadi, 12 foiz ijtimoiy soliqni tashkilot to'laydi | [SK 381, 403–405][sk] |
+| Xodim ish haqi | 12 foiz daromad solig'i haqdan ushlanadi, 12 foiz ijtimoiy soliqni tashkilot to'laydi | [SK 381, 403–405][sk]; chet ellik mutaxassis uchun 382-modda, stavka ham 12 foiz |
 | Shartnoma bo'yicha o'qituvchi, ekspert | xuddi shunday: ish va xizmat shartnomasi haqi ham mehnat haqiga kiradi | [SK 371, 404][sk] |
 | Yakka tartibdagi tadbirkor | haqi mehnat haqiga kirmaydi | [SK 371][sk] |
 | Stipendiya | qonunchilik belgilagan miqdor va tartibda to'lansa, daromad emas | [SK 369][sk] |
@@ -59,13 +59,16 @@ Bu moddada xulosa yoki ro'yxat talabi yo'q. Ijtimoiy buyurtma puli ham alohida t
 | Hisobot | Kimga | Muddat | Usul | Asos |
 |---|---|---|---|---|
 | Yillik faoliyat hisoboti: pul harakati, grantlar, xorijiy mablag', tadbirlar | adliya organi | 1-fevralgacha, o'tgan yil uchun | adliya organi saytida elektron imzo bilan topshirish mumkin | [57-son, 47-band][vm57]; [3027-son shakl][f3027] |
-| Xorijiy mablag' ishlatilishi | ommaga: sayt, matbuot, ijtimoiy tarmoq yoki davlat platformasi | har chorakda | Adliya vazirligi shaklida | [NNT qonuni, 8-modda][nnt] |
+| Rejalashtirilgan tadbirlar (seminar, trening, konferensiya) haqida axborot | adliya organi | oldindan: [muddatlar](xorijiy-mablag-tartibi.md) 5-bo'limda | elektron | [57-son, 47-band][vm57] |
+| Rahbar organ saylangani yoki tarkibi o'zgargani haqida qaror nusxasi | adliya organi | bir oy ichida | — | [57-son, 47-band][vm57] |
+| Xorijiy mablag' ishlatilishi | ommaga: davlat platformasi (portal) yoki sayt va ijtimoiy tarmoq | har chorakda | Adliya vazirligi shaklida | [NNT qonuni, 8-modda][nnt] |
 | Xorijiy pulga qilingan loyiha natijasi | NNT portali | loyiha tugagach bir oyda | nizomning 4-ilovasi | [527-son nizom, 30-band][n527]¹ |
 | Daromad solig'i va ijtimoiy soliq | soliq organi | keyingi oyning 15-sanasigacha; yillik — 15-fevralgacha | elektron | [SK 82, 389, 407][sk] |
-| QQS | soliq organi | keyingi oyning 20-sanasigacha | elektron | [SK 82, 273][sk] |
-| Foyda solig'i | soliq organi | NNT faqat yil yakuni bo'yicha, 1-martgacha | elektron | [SK 82, 339][sk] |
+| Moddiy naf olgan, solig'i ushlanmagan odamlar haqida ma'lumotnoma (masalan, o'qishi to'langan qatnashchi) | soliq organi | yil tugagach 30 kun ichida | elektron | [SK 389][sk] |
+| QQS (to'lovchi bo'lsa) | soliq organi | keyingi oyning 20-sanasigacha | elektron | [SK 82, 273][sk] |
+| Foyda solig'i | soliq organi | NNT faqat yil yakuni bo'yicha, 1-martgacha; jami daromad bo'lmasa, talab qilinmaydi | elektron | [SK 82, 339][sk] |
 | Maqsadli mablag' ishlatilishi | soliq organi | soliq davri tugagach; sanasi [TEKSHIRILSIN] | soliq organi shaklida | [SK 80][sk] |
-| Moliyaviy hisobot | soliq va statistika organlari | har chorakda; sanasi [TEKSHIRILSIN] | elektron mumkin | [Buxgalteriya qonuni, 25-modda][bux] |
+| Moliyaviy hisobot | soliq va statistika organlari | har chorakda (kichik korxona va mikrofirma — yillik); sanasini Moliya vazirligi belgilaydi [TEKSHIRILSIN] | elektron mumkin | [Buxgalteriya qonuni, 25-modda][bux] |
 | Statistika hisoboti | statistika organi | shakli va sanasi [TEKSHIRILSIN] | — | [NNT qonuni, 33-modda][nnt] |
 | Davlat granti | Jamoat fondi | loyiha tugagach 15 kunda | — | [nizom][grant]¹ |
 | Ijtimoiy buyurtma | buyurtmachi organ va fond | shartnomada; umumiy qoidasi [TEKSHIRILSIN] | — | [batafsil](davlat-grantlari-tartibi.md) |
@@ -76,18 +79,19 @@ Bu moddada xulosa yoki ro'yxat talabi yo'q. Ijtimoiy buyurtma puli ham alohida t
 **Topshirilmasa:**
 
 - Soliq yoki moliyaviy hisobot muddatdan keyin 10 kun ichida kelmasa, soliq organi bankdagi chiqim operatsiyalarini to'xtatishi mumkin; e'tiroz bo'lsa, sud hal qiladi ([SK 111][sk]).
-- Soliq hisobotini bermaslik ma'muriy javobgarlikka sabab bo'ladi ([SK 220][sk]); miqdori [TEKSHIRILSIN]. To'lanmagan soliq uchun jarima — summaning 20 foizi ([SK 224][sk]).
+- Soliq hisobotini bermaslik ma'muriy javobgarlikka sabab bo'ladi ([SK 220][sk]); miqdori [TEKSHIRILSIN]. To'lanmagan soliq uchun jarima — summaning 20 foizi; soliq bazasi yashirilgan bo'lsa — yashirilgan bazaning 20 foizi ([SK 223, 224][sk]).
 - NNT haqidagi qonunchilik buzilsa, adliya organi yoki prokuratura tuzatish muddatini beradi; tuzatilmasa, sud faoliyatni 6 oygacha to'xtatishi mumkin ([NNT qonuni, 34-modda][nnt]). Hisobot bermaslik bu moddada alohida yozilmagan.
 
 ## 4. Buxgalteriya va hujjat saqlash
 
-Maqsadli mablag' olgan tashkilot uning kirimi va chiqimini alohida yuritadi ([SK 80][sk]). Hisobni rahbar tashkil qiladi: o'z buxgalteri, shartnoma bo'yicha buxgalter yoki ixtisoslashgan firma orqali ([Buxgalteriya qonuni, 11–12-moddalar][bux]).
+Maqsadli mablag' olgan tashkilot uning kirimi va chiqimini alohida yuritadi ([SK 80][sk]). Hisobni rahbar tashkil qiladi: o'z buxgalteri, shartnoma bo'yicha buxgalter, ixtisoslashgan firma orqali yoki o'zi yuritadi ([Buxgalteriya qonuni, 11–12-moddalar][bux]).
 
 | Hujjat | Eng kam muddat | Asos |
 |---|---|---|
 | Birlamchi hujjat, registr, moliyaviy va boshqa hisobot | hisobot yilidan keyin **5 yil** | [Buxgalteriya qonuni, 29-modda][bux] |
 | Soliq hisoboti va ilovalari | topshirilgan yildan keyin 3 yil | [SK 84][sk] |
 | Imtiyoz shartini tasdiqlovchi hujjat | shart tugagan yildan keyin 3 yil | [SK 84][sk] |
+| Soliq hisobi hujjatlari | soliq bo'yicha da'vo muddati tugaguncha, muddati [TEKSHIRILSIN] | [SK 79, 88][sk] |
 
 Ayrim hujjatlar uchun qonunchilikdagi muddat uzoqroq bo'lishi mumkin [TEKSHIRILSIN].
 
@@ -97,7 +101,7 @@ Ayrim hujjatlar uchun qonunchilikdagi muddat uzoqroq bo'lishi mumkin [TEKSHIRILS
 
 1. **Haqni soliqlari bilan yozing.** Odam qo'liga 1 000 000 so'm olishi uchun 1 272 727 so'm kerak: 1 000 000 ÷ 0,88 × 1,12 (TAXMINIY, 2026-yil to'liq stavkalari).
 2. **Narxni QQS bilan hisoblang.** Donor QQSni xarajat deb qabul qiladimi — shartnomadan oldin aniqlang.
-3. **Chet el xizmatiga QQS qo'shing.** O'zbekistonda soliq hisobida turmagan xorijiy firma xizmatidan QQSni xaridor o'zi hisoblab to'laydi ([SK 255][sk]).
+3. **Chet el xizmatiga QQS qo'shing.** O'zbekistonda soliq hisobida turmagan xorijiy firma xizmatidan QQSni xaridor o'zi hisoblab to'laydi: xizmat joyi O'zbekiston bo'lsa va u ozod qilinmagan bo'lsa, QQS to'lovchisi bo'lmagan xaridor ham ([SK 255, 273][sk]). Shartnomada narx QQS bilan yoki QQSsiz ekanini yozing.
 4. **Import imtiyoziga oldindan tayanmang:** tovaringiz Vazirlar Mahkamasi qaroriga tushishini avval tekshiring.
 5. **Pul maqsadini shartnomada aniq yozdiring:** soliq sharti shu maqsadga bog'langan ([SK 48, 318][sk]).
 6. **Adliya kelishuviga vaqt ajrating.** Kelishuv xatining raqami va sanasi yillik hisobotga yoziladi ([3027-son shakl, 15-band][f3027]).
@@ -124,11 +128,11 @@ Qolganlari lex.uz dagi ruscha nusxadan o'qildi. So'nggi o'zgarishlarning ruschas
 
 1. NNT bevosita olgan xorijiy pul «grant»mi yoki «maqsadli tushum»mi va qaysi hujjat bilan tasdiqlanadi (48-modda)?
 2. Ijtimoiy buyurtma puli maqsadli mablag'mi yoki xizmat haqimi? Foyda solig'i va QQS shunga bog'liq.
-3. Yil davomida faqat grant puli tushsa, QQS va foyda solig'i hisobotlari baribir topshiriladimi?
+3. Yil davomida faqat grant puli tushsa, bu «jami daromad yo'q» deganimi (339-modda) va QQS hisoboti kerakmi?
 4. Qatnashchiga yo'lkira, ovqat, stipendiya va tekin o'qishdan daromad solig'i ushlanadimi?
 5. O'zini o'zi band qilgan o'qituvchi haqidan ijtimoiy soliq to'lanadimi?
-6. Toshkent viloyati bo'linmasi alohida hisobot topshiradimi?
-7. UZTIRA ijtimoiy sohaning 90 foizlik shartiga to'g'ri keladimi?
+6. Toshkent viloyati bo'linmasi alohida soliq hisoboti topshiradimi (adliya hisobotini topshiradi)?
+7. UZTIRA ijtimoiy sohaning 90 foizlik shartiga to'g'ri keladimi va grant puli «tekin olingan mol-mulk»ga kiradimi (59-modda)?
 8. [TEKSHIRILSIN] belgili sana, shakl va jarima miqdorlari.
 
 [sk]: https://www.lex.uz/acts/4674893
