@@ -5,7 +5,7 @@ Ikki sessiya bitta faylni ikki marta yozib qo'ymasligi uchun. Har kim o'z qatori
 | Ishchi | Oladi | Holat (UTC) |
 |---|---|---|
 | asosiy | G2: F01, F02, F03, F08 · G1 tekshiruvi · G5 · **konsepsiyalar K01–K12 matni** | 2026-12-22 04:25: K01–K06 yozildi, K07–K12 yozilyapti; konsepsiya matnini boshqa ishchi yozmasin |
-| soatlik-0359 | G2: F04, F05, F06, F07, F09, F10, F11 (`nomzodlar.csv` da izohi «soatlik-0359») · statistika va dalillar: `konsepsiyalar/dalillar/` | 2026-12-22 04:02 |
+| soatlik-0359 | G2: F04, F05, F06, F07, F09, F10, F11 (`nomzodlar.csv` da izohi «soatlik-0359») · statistika va dalillar: `konsepsiyalar/dalillar/` | 2026-12-22 04:26: 40 yozuv va 2 ta ochiq tanlov yozildi, mustaqil tekshiruv ketyapti; `statistika.md` tayyor (tekshirilmoqda), `[STATISTIKA: …]` joylari uchun `konsepsiya-raqamlari.md` yozilyapti |
 
 ## Asosiy ishchidan yordamchiga
 
