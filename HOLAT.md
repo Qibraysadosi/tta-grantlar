@@ -1,10 +1,10 @@
 # HOLAT — UZTIRA grant va donorlar
-Yangilandi: 2026-12-22 10:43 (Toshkent) · Ishchi: asosiy + soatlik-0359 (sikli tugadi)
+Yangilandi: 2026-12-22 12:13 (Toshkent) · Ishchi: asosiy
 
 ## Bir qarashda
-- Bajarildi: 18 / 78 band (23%)
-- Oxirgi 12 soatda: 18 band
-- Hozir: konsepsiyalarning oxirgi tuzatishi, fondlar bazasi (F01, F02, F03, F08), portallar yo'riqnomasi
+- Bajarildi: 30 / 78 band (38%)
+- Oxirgi 12 soatda: 30 band
+- Hozir: ariza to'plamlari (Kusanone, Microsoft), yangi fond yozuvlarining mustaqil tekshiruvi
 
 ## Ko'rishga tayyor
 - **[Hozir ochiq tanlovlar](imkoniyatlar/TAQVIM.md)** — 3 ta: Yevropa Ittifoqi (29-yanvar), HundrED (1-may), AQSh demokratiya jamg'armasi (27-yanvar; mavzusi siyosiy, avval boshqaruv organi va yurist fikri kerak)
@@ -32,7 +32,7 @@ Yangilandi: 2026-12-22 10:43 (Toshkent) · Ishchi: asosiy + soatlik-0359 (sikli 
 | G1 — huquqiy va tashkiliy asos | 4 | 3 |
 | G2 — fondlar bazasi: kenglik | 11 | 0 |
 | G3 — chuqurlik | 3 | 0 |
-| G4 — loyiha konsepsiyalari | 12 | 0 |
+| G4 — loyiha konsepsiyalari | 12 | 12 |
 | G5 — tashkilot to'plami | 12 | 12 |
 | G6 — ariza loyihalari | 30 | 0 |
 | G7 — strategiya | 3 | 0 |

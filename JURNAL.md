@@ -33,3 +33,13 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - G4: K01–K12 yozildi, rasmiy raqamlar kiritildi, mustaqil tekshiruvdan o'tdi; 23-qarordagi umumiy qoidalar bo'yicha oxirgi tuzatish keyingi siklda, shundan keyin bandlar yopiladi.
 - Ikkinchi ishchi (`soatlik-0359`): F04–F07, F09–F11 dan 46 yozuv, statistika to'plami, Yevropa Ittifoqi tanlovi ma'lumotnomasi.
 - Veb-so'rovlar: 76. Ochilmadi: davlat granti nizomi (ngo.gov.uz PDF), Yevropa Ittifoqi portali — egasining ruxsatini so'raydi.
+
+## 2026-12-22 05:45–07:15 UTC · asosiy (4-sikl)
+- G4-K01 … K12 yopildi (oxirgi tuzatish va qayta ko'rikdan keyin). Konsepsiyalar indeksi: `konsepsiyalar/README.md`.
+- G2: F01 dan 8, F08 dan 8, F02 dan 6 ta yangi yozuv, F03 yozuvlari tekshirildi. Baza 90 ta. Yangi yozuvlarning mustaqil tekshiruvi — keyingi siklda.
+- G1-04: olti portal yo'riqnomasi yozildi; 05 (SAM.gov) va 06 (Yevropa Ittifoqi) veb-tekshiruvdan keyin yopiladi.
+- G6: yetti to'plam yozildi va mustaqil baholandi: Yevropa Ittifoqi (sherik) 66 → 74, Google 61 → 71, Chexiya 65 → 71, davlat granti 61 → 68, DataCamp 64 → 67, tashabbusli loyiha 62, GEF 58. Birortasi 75 dan o'tmadi: sababi — tashkilot haqidagi ma'lumot yo'qligi (26-qaror). Shu sababli G6-01, G6-02, G6-03 — `[!]`. Kusanone va Microsoft to'plamlari yozilyapti.
+- Tekshiruv foydasi: arizalarda bo'lib turgandek yozilgan kelgusi ishlar, markazga ikki marta to'lash xavfi, kursantlar uchun elektr va is gazi xavfsizligi, 30 foizlik chegaradan oshish ehtimoli topilib, tuzatildi.
+- Egasi 07:03 UTC da «Necha % ish bitdi?» deb so'radi: 38 foiz (78 banddan 30 tasi) deb javob berildi.
+- Veb-so'rovlar: 99.
+
