@@ -33,6 +33,8 @@ konsepsiyalar: [K12, K06]
 
 Yoshlar ishlari agentligi yoshlar uchun ikki yirik dasturga mas'ul: «Yangi avlod tadbirkorlari» va «Kelajak kasblari» ([Prezident qarori, PQ-148, 2026-yil 20-aprel](https://lex.uz/docs/-8154679)). Ikkinchisida nodavlat ta'lim tashkilotlari hamkor bo'ladi. Nodavlat notijorat tashkiloti (NNT) uchun grant yoki ijtimoiy buyurtma tanlovi bu qarorda yo'q. Agentlikning [«Tanlovlar» sahifasida](https://gov.uz/oz/yoshlar/contest) e'lon bor-yo'qligi noma'lum [TEKSHIRILSIN].
 
+Agentlikning uch dasturi alohida yozuvda: [«Kelajak kasblari»](kelajak-kasblari-yoshlar-daftari.md) (kasb kursi haqi), [«2+6»](ikki-plus-olti-til-subsidiyasi.md) (til kursi haqi), [volontyorlik grantlari](volontyorlik-jamgarmasi-grantlari.md).
+
 ## Kim ariza bera oladi
 
 Ikkala dastur yoshlarning o'zini o'qitishga qaratilgan. Hamkor o'quv markazlari uchun eng muhimi: «Kelajak kasblari» nodavlat qo'shimcha ta'lim tashkilotlari bilan hamkorlikda o'tkaziladi (PQ-148, 7-band «a»). Markazni tanlash tartibi va kurs haqi matnda yo'q.
@@ -45,7 +47,7 @@ NNT uchun umumiy qoida bor: vazirlik va idoralar har yili fuqarolik jamiyati ins
 
 NNT loyihasi uchun summa topilmadi. PQ-148 dagi raqamlar yoshlar va tadbirkorlarga tegishli:
 
-- har yili 20 ming yoshni zamonaviy kasbga o'qitish; «Kelajak kasblari» dasturini ishga tushirish muddati — 2026-yil 1-oktabr (7-band «a»), bugun ishlayaptimi — tekshirilmagan;
+- har yili 20 ming yoshni zamonaviy kasbga o'qitish; «Kelajak kasblari» dasturini ishga tushirish muddati — 2026-yil 1-oktabr (7-band «a»), eski tartibda ishlab turibdi ([yozuv](kelajak-kasblari-yoshlar-daftari.md)), yangilangani ko'rinmadi;
 - 2030-yilgacha 20 ming yoshni tadbirkorlikka o'qitish;
 - «Yangi avlod tadbirkorlari»ni eng yaxshi tugatib sertifikat olgan 1 ming yoshga imtiyozli ssuda (3-band): 500 bazaviy hisoblash miqdorigacha, hozir 220 mln so'm ([hisob](../huquqiy/xorijiy-mablag-tartibi.md)).
 
