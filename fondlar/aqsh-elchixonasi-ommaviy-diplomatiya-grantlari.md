@@ -24,13 +24,14 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 55
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K12]
 ---
 
 ## Qisqacha
 
-Toshkentdagi AQSh elchixonasining ommaviy diplomatiya bo'limi (Public Diplomacy Section) O'zbekistondagi loyihalarga tanlov orqali grant beradi; topilgan ikkala e'lon ham bitta aniq mavzuga bag'ishlangan. Dastur 2026-yilda ishlagan: ingliz tilini o'qitish bo'yicha tanlov 15-avgustda yopilgan ([2026-yilgi e'lon](https://files.simpler.grants.gov/opportunities/2ef0f182-123c-479b-bd98-68a561e4c2ba/attachments/8a424245-5478-430a-a715-0dbcd0310e37/NOFO_English_Language_Teaching_and_Learning_Program.pdf)). **Hozir ochiq tanlov bor-yo'qligi aniqlanmadi.**
+Toshkentdagi AQSh elchixonasining ommaviy diplomatiya bo'limi (Public Diplomacy Section) O'zbekistondagi loyihalarga tanlov orqali grant beradi; topilgan ikkala e'lon ham bitta aniq mavzuga bag'ishlangan. Dastur 2026-yilda ishlagan: ingliz tilini o'qitish bo'yicha tanlov 15-avgustda yopilgan ([2026-yilgi e'lon](https://files.simpler.grants.gov/opportunities/2ef0f182-123c-479b-bd98-68a561e4c2ba/attachments/8a424245-5478-430a-a715-0dbcd0310e37/NOFO_English_Language_Teaching_and_Learning_Program.pdf)). 2026-yilda elchixona uch tanlov e'lon qilgan: ingliz tili, [bitiruvchilar jamg'armasi](aqsh-aeif-bitiruvchilar-fondi.md) va faqat AQSh tashkilotlari uchun madaniy meros loyihasi. 2027-yil uchun e'lon topilmadi.
 
 ## Kim ariza bera oladi
 
@@ -92,4 +93,6 @@ To'liq mos konsepsiya yo'q, chunki 2026-yilgi tanlov faqat ingliz tili haqida ed
 - **Tajriba kam.** Ma'lum tajriba — bitta davlat ijtimoiy buyurtmasi. [EGASI TO'LDIRADI: oldingi grantlar]
 - **Shartlar siyosatga bog'liq.** 2026-yilgi e'lon hozirgi AQSh ma'muriyati ustuvorliklariga tayanadi; Davlat departamenti grantni o'z qarori bilan to'xtata oladi.
 
-Aniqlash kerak: hozirgi va 2027-yilgi tanlovlar; 50 000 dollargacha kichik grant turi bormi; 2026-yilda ham Amerika bilan bog'liq unsur shart bo'lganmi (shart bo'lsa, hamkor topish kerak bo'lishi mumkin); 2026-yil g'oliblari; tijorat shaklidagi markaz yordamchi ijrochi bo'la oladimi; xorijiy mablag' olish tartibi (yurist).
+Kichikroq grant ham bo'lgan: 2024-yil dekabrda O'zbekiston fuqarolik jamiyati uchun 10 000–50 000 dollarlik tanlov ochilgan, 12 ta grant rejalangan ([e'lon](https://simpler.grants.gov/opportunity/357864)); 2026-yilda bunday tanlov ko'rinmadi.
+
+Aniqlash kerak: 2027-yilgi tanlovlar; 50 000 dollargacha grantlar qaytadimi; 2026-yilda ham Amerika bilan bog'liq unsur shart bo'lganmi (shart bo'lsa, hamkor topish kerak bo'lishi mumkin); 2026-yil g'oliblari; tijorat shaklidagi markaz yordamchi ijrochi bo'la oladimi; xorijiy mablag' olish tartibi (yurist).
