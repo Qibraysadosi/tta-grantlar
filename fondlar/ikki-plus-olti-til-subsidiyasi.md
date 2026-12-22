@@ -64,7 +64,7 @@ Saytda eski BHM bo'yicha summa turgan edi (1,5 BHM — 618 000 so'm).
 
 ## UZTIRA uchun
 
-Hamkor markazda yuqori darajali ingliz tili guruhi bo'lsagina foydali. Nogironligi bor yoshlar uchun [341-son qaror](vm-341-nogironligi-bor-yoshlar.md) qulayroq: unda sertifikat so'ralmaydi, kurs haqini to'liq qoplaydi.
+Hamkor markazda yuqori darajali ingliz tili guruhi bo'lsagina foydali. Nogironligi bor yoshlar uchun [341-son qaror](vm-341-nogironligi-bor-yoshlar.md) qulayroq: til sertifikati talabi ko'rinmadi, bir odamga 22 mln so'mgacha.
 
 | Mezon | Ball | Dalil |
 |---|---|---|

@@ -12,6 +12,7 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 78 | [Google Ad Grants: notijorat tashkilotlar uchun bepul qidiruv reklamasi](google-ad-grants.md) | F08 | in-kind | ha | 10 000 USD | doimiy | tekshirildi |
 | 78 | [Nogironligi bor yoshlarga o'qish subsidiyasi (341-son qaror)](vm-341-nogironligi-bor-yoshlar.md) | F01 | subsidiya | sherik-bilan | — | yillik | tekshirildi |
 | 77 | [Kasb va xorijiy tilga o'qitish vaucheri](kasbga-oqitish-vaucheri.md) | F01 | subsidiya | sherik-bilan | — | doimiy | tekshirildi |
+| 76 | [«Kelajak kasblari»: yoshlarning kasb kursi haqini davlat to'laydi (o'quv markazi orqali)](kelajak-kasblari-yoshlar-daftari.md) | F01 | subsidiya | sherik-bilan | — | noaniq | yangi |
 | 76 | [Ijtimoiy reyestrdagi o'quvchilar uchun to'garaklar (365-son qaror)](vm-365-togaraklar.md) | F01 | subsidiya | sherik-bilan | — | doimiy | tekshirildi |
 | 74 | [«Besh million sun'iy intellekt yetakchilari»: bepul kurslar platformasi va milliy tanlov](besh-million-suniy-intellekt-yetakchilari.md) | F01 | in-kind | noaniq | — | doimiy | yangi |
 | 74 | [Jamoat fondi: davlat granti](jamoat-fondi-davlat-granti.md) | F01 | grant | ha | 200 000 000 UZS | yillik | tekshirildi |
@@ -37,6 +38,7 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 67 | [Latviya: taraqqiyot hamkorligi grant tanlovi (Latviya tashkiloti orqali)](latviya-taraqqiyot-hamkorligi-grantlari.md) | F02 | sheriklik | sherik-bilan | 40 000–80 000 EUR | yillik | yangi |
 | 67 | [MIT Solve: global tanlovlar (2027-yil davri, ta'lim yo'nalishi)](mit-solve-global-challenges.md) | F10 | mukofot | ha | 10 000 USD | yillik | yangi |
 | 66 | [Ta'lim va ilm-fan vazirligi (sobiq Oliy ta'lim vazirligi): NNTlar uchun ijtimoiy buyurtma](oliy-talim-vazirligi-nnt-buyurtmasi.md) | F01 | ijtimoiy-buyurtma | ha | 2 640 000 000 UZS | noaniq | yangi |
+| 66 | [Volontyorlikni qo'llab-quvvatlash jamg'armasi: yoshlar loyihalariga 100 mln so'mgacha grant](volontyorlik-jamgarmasi-grantlari.md) | F01 | grant | noaniq | 100 000 000 UZS | noaniq | yangi |
 | 66 | [Yevropa Ittifoqi va UNDP: korrupsiyaga qarshi tashabbuslar uchun kichik grantlar](yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar.md) | F04 | grant | ha | 6 000 USD | yillik | tekshirildi |
 | 65 | [UNESCOning Qirol Hamad mukofoti: ta'limda axborot texnologiyalari](unesco-king-hamad-mukofoti.md) | F10 | mukofot | sherik-bilan | 25 000–25 000 USD | yillik | tekshirildi |
 | 64 | [AQSh: almashinuv dasturlari bitiruvchilarining innovatsiya jamg'armasi (AEIF 2026), O'zbekiston](aqsh-aeif-bitiruvchilar-fondi.md) | F02 | grant | sherik-bilan | 5 000–35 000 USD | noaniq | yangi |
@@ -51,8 +53,10 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 63 | [UNESCOning qizlar va ayollar ta'limi mukofoti](unesco-qizlar-va-ayollar-talimi-mukofoti.md) | F10 | mukofot | sherik-bilan | 50 000–50 000 USD | yillik | tekshirildi |
 | 63 | [Yoshlar ishlari agentligi: yoshlar dasturlari va ijtimoiy buyurtma](yoshlar-ishlari-agentligi-tanlovlari.md) | F01 | ijtimoiy-buyurtma | sherik-bilan | — | noaniq | tekshirildi |
 | 62 | [EQUALS in Tech mukofoti: ayollar va raqamli tenglik](equals-in-tech-mukofoti.md) | F10 | mukofot | ha | — | noaniq | tekshirildi |
+| 62 | [«2+6» dasturi: yoshlarning xorijiy til kursiga davlat subsidiyasi (o'quv markazi orqali)](ikki-plus-olti-til-subsidiyasi.md) | F01 | subsidiya | sherik-bilan | — | doimiy | yangi |
 | 62 | [Slack: notijorat tashkilotlarga bepul yoki 85 foiz arzon ish chati](slack-nonprofits.md) | F08 | in-kind | noaniq | — | doimiy | tekshirildi |
 | 62 | [Yevropa demokratiya jamg'armasi (EED): kichik grantlar](yevropa-demokratiya-jamgarmasi-eed.md) | F04 | grant | ha | — | doimiy | tekshirildi |
+| 61 | [Ehtiyojmand yoshlarni bepul o'qitadigan o'quv markazlariga yengilliklar: soliq va kommunal to'lov](bepul-oqitadigan-markazlarga-yengilliklar.md) | F01 | subsidiya | sherik-bilan | — | noaniq | yangi |
 | 61 | [Britaniya kengashi: nogironlik inklyuziyasi bo'yicha sheriklik grantlari (DIP)](britaniya-kengashi-ozbekiston.md) | F04 | grant | sherik-bilan | 25 000 GBP | yillik | yangi |
 | 61 | [Shveytsariya (SDC): O'zbekistonda mahalliy fuqarolik jamiyati va muloqot maydonlari loyihasi](shveytsariya-fuqarolik-jamiyati-loyihasi.md) | F04 | sheriklik | noaniq | — | noaniq | yangi |
 | 61 | [UNESCOning Emir Jaber mukofoti: nogironligi bor shaxslar uchun raqamli imkoniyatlar](unesco-emir-jaber-mukofoti.md) | F10 | mukofot | sherik-bilan | 20 000–20 000 USD | noaniq | tekshirildi |
