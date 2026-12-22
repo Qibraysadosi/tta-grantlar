@@ -23,8 +23,9 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 53
 mehnat_hajmi: orta
-holat: yangi
-konsepsiyalar: [K03]
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
+konsepsiyalar: [K03, K06]
 ---
 
 ## Qisqacha
@@ -35,7 +36,7 @@ Niderlandiyaning Ostonadagi elchixonasi Inson huquqlari jamg'armasi (Human Right
 
 Ariza beruvchiga talablar e'lon qilinmagan: tashkilot turi, yoshi, qaysi davlatda ro'yxatdan o'tgani, moliyaviy hisoboti — hech biri aytilmagan. Oldingi ijrochilar orasida jamoat fondi va xalqaro tashkilot bor ([elchixona sahifasi](https://www.netherlandsandyou.nl/web/kazakhstan/human-rights)).
 
-**Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.** O'zbekiston hududi kiradi, lekin O'zbekiston NNTi bevosita ariza bera olishi yozilmagan.
+**Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.** Jamg'arma Markaziy Osiyoning beshala davlatini qamraydi, ammo O'zbekiston nomma-nom aytilmagan va uning NNTi bevosita ariza bera olishi ham yozilmagan.
 
 ## Nimani moliyalashtiradi va qancha
 
@@ -43,7 +44,7 @@ Ariza beruvchiga talablar e'lon qilinmagan: tashkilot turi, yoshi, qaysi davlatd
 
 | Yo'nalish | Masalan |
 |---|---|
-| Matbuot | so'z erkinligi, jurnalistlar xavfsizligi, faktlarni tekshirish |
+| Matbuot | so'z erkinligi, jurnalistlar xavfsizligi, yolg'on axborotga qarshi kurash, media savodxonligi |
 | Gender | ayollarning iqtisodiy huquqlari, zo'ravonlikka qarshi ish, LGBTIQ+ huquqlari |
 | Qonun ustuvorligi | sud mustaqilligi, odil sudlovdan foydalanish, fuqarolik jamiyati uchun erkin muhit |
 
@@ -51,11 +52,11 @@ Summa, valyuta, o'z hissa va taqiqlangan xarajatlar ko'rsatilmagan. Oldingi loyi
 
 ## Qanday ariza beriladi
 
-1. Tashkilot qisqa konsept-nota topshiradi.
+1. Tashkilot konsept-nota topshiradi.
 2. Tanlanganlar bilan elchixona o'zi bog'lanadi.
 3. Ular jamg'arma qoidalari asosida to'liq loyiha taklifini yuboradi.
 
-Ariza shakli, tili, hujjatlar ro'yxati, muddat va baholash mezonlari e'lon qilinmagan ([elchixona sahifasi](https://www.netherlandsandyou.nl/web/kazakhstan/human-rights)).
+Konsept-nota hajmi, ariza shakli, tili, hujjatlar ro'yxati, muddat va baholash mezonlari e'lon qilinmagan ([elchixona sahifasi](https://www.netherlandsandyou.nl/web/kazakhstan/human-rights)).
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -70,7 +71,7 @@ O'zbekistondagi loyiha ham, summalar ham ko'rsatilmagan ([elchixona sahifasi](ht
 
 ## UZTIRA uchun
 
-Eng yaqini — K03 (ayollar uchun kasb va o'zini o'zi band qilish): 2025-yilgi ustuvorliklarda ayollarning iqtisodiy huquqlari bor. Jamg'arma huquqlarga qaratilgan, shuning uchun loyihani oddiy kasb kursi emas, ayollarning mehnat va daromad huquqi sifatida asoslash kerak bo'ladi.
+Eng yaqini — K03 (ayollar uchun kasb va o'zini o'zi band qilish): 2025-yilgi ustuvorliklarda ayollarning iqtisodiy huquqlari bor. Jamg'arma huquqlarga qaratilgan, shuning uchun loyihani oddiy kasb kursi emas, ayollarning mehnat va daromad huquqi sifatida asoslash kerak bo'ladi. K06 (sun'iy intellekt savodxonligi) — zaxira variant: matbuot yo'nalishida media savodxonligi bor, loyihaga shunday modul qo'shish kerak bo'ladi.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
@@ -80,7 +81,7 @@ Eng yaqini — K03 (ayollar uchun kasb va o'zini o'zi band qilish): 2025-yilgi u
 | Grant hajmi (10) | 5 | Hajm e'lon qilinmagan |
 | Muddat qulayligi (10) | 1 | 2025-yilda yangi ariza olinmagan, keyingisi noma'lum |
 | Yutish ehtimoli (10) | 3 | Mintaqaviy raqobat, byudjet cheklangan |
-| Ariza mehnati (5) | 3 | Avval qisqa konsept-nota, keyin to'liq taklif |
+| Ariza mehnati (5) | 3 | Avval konsept-nota, keyin to'liq taklif |
 | **Jami** | **53** | |
 
 ## Xavf va cheklovlar

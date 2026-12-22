@@ -495,8 +495,13 @@ F02-46,F02,1,AQSh: Alumni Engagement Innovation Fund (AEIF) 2026,navbatda,,,
 F04-44,F04,1,"Yevropa Ittifoqi: korrupsiyaga qarshi tashabbuslar uchun kichik grantlar (O'zbekiston, 2026)",navbatda,,https://www.eeas.europa.eu/delegations/uzbekistan/small-grants-competition-anti-corruption-initiatives-among-civil-society-institutions_en,"vakolatxona sayti qidiruvida ko'rindi (2026-04-13), ochilmagan"
 F04-45,F04,2,British Council: English and Inclusion Partnerships grants,navbatda,,,"qidiruvda ko'rindi, ochilmagan; O'zbekiston kirishi noma'lum"
 F06-41,F06,1,Islom taraqqiyot banki: Local Civil Society Grant,navbatda,,,"Tadamon o'rganilganda risolasi ko'rindi, ochilmagan"
-F02-47,F02,1,"Fransiya: FID (Fund for Innovation in Development), tayyorlov bosqichi 50 000 yevrogacha",navbatda,,,
+F02-47,F02,1,"Fransiya: FID (Fund for Innovation in Development), tayyorlov bosqichi 50 000 yevrogacha",yozildi,fransiya-fid-innovatsiya-jamgarmasi,,
 F03-43,F03,1,UNDP/GEF SGP: Call for Project Proposals from NGOs (undp.org/node/609711) — davlati va muddati tekshirilsin,navbatda,,,
-F03-44,F03,1,UNDP O'zbekiston: Low Value Grants Programme (call for applications),navbatda,,,
-F04-46,F04,1,"Yevropa Ittifoqi: korrupsiyaga qarshi kichik grantlar tanlovi (eeas.europa.eu, O'zbekiston)",navbatda,,,
-F03-45,F03,2,GEF SGP CSO Challenge Program (IUCN),navbatda,,,
+F03-44,F03,1,UNDP O'zbekiston: Low Value Grants Programme (call for applications),yozildi,undp-bepul-yuridik-yordam-grantlari,,
+F04-46,F04,1,"Yevropa Ittifoqi: korrupsiyaga qarshi kichik grantlar tanlovi (eeas.europa.eu, O'zbekiston)",yozildi,yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar,,
+F03-45,F03,2,GEF SGP CSO Challenge Program (IUCN),yozildi,gef-iucn-cso-challenge,,
+F03-46,F03,1,"UNGM 315237: ochiq ma'lumotlar islohoti uchun ijrochi hamkor (O'zbekiston), muddati tekshirilsin",navbatda,,,
+F11-37,F11,1,GCERF: O'zbekistondagi dasturi (gcerf.org),navbatda,,,
+F02-48,F02,2,Fransiya: I-OSC mexanizmi (rivojlanish yordami oladigan davlatlar tashkilotlariga),navbatda,,,
+F08-59,F08,2,Google.org Impact Challenge: AI for Science,navbatda,,,
+F02-49,F02,2,Shveytsariya elchixonasi: madaniyat tanlovi (2023-yilgi yo'riqnoma),navbatda,,,

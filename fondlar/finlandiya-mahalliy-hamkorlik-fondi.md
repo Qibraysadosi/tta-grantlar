@@ -1,11 +1,11 @@
 ---
-nomi: "Finlandiya: mahalliy hamkorlik jamg'armasi (FLC), Markaziy Osiyo"
+nomi: "Finlandiya: mahalliy hamkorlik jamg'armasi (FLC), Qirg'iziston e'loni bo'yicha"
 nomi_asl: "Fund for Local Cooperation (FLC), Embassy of Finland"
 toifa: F02
 turi: grant
 mamlakat: "Finlandiya"
 sayt: "https://finlandabroad.fi/web/kgz/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/call-for-flc-project-proposals-2024-2025-in-kyrgyzstan/384951"
-yonalishlar: [fuqarolik-jamiyati, raqamli, yashil]
+yonalishlar: [fuqarolik-jamiyati, raqamli, yashil, ayollar]
 geografiya_mos: noaniq
 ariza_beruvchi_mos: noaniq
 grant_min: null
@@ -23,8 +23,9 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 41
 mehnat_hajmi: yuqori
-holat: yangi
-konsepsiyalar: [K06, K11]
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
+konsepsiyalar: [K06, K11, K03]
 ---
 
 ## Qisqacha
@@ -36,8 +37,8 @@ FLC (Fund for Local Cooperation) — Finlandiya elchixonasining mahalliy fuqarol
 Qirg'iziston tanlovida ([e'lon](https://finlandabroad.fi/web/kgz/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/call-for-flc-project-proposals-2024-2025-in-kyrgyzstan/384951)):
 
 - rasmiy ro'yxatdan o'tgan mahalliy fuqarolik jamiyati tashkiloti;
-- yangi tashkilotdan ta'sischi yoki xodimlarining loyiha tajribasi so'ralgan;
 - oxirgi yillik va moliyaviy hisobot topshirilgan;
+- yangi tashkilot yillik hisobot o'rniga o'zining va ta'sischilarining tajribasi haqida yozma bayonot bergan;
 - davlat idoralari, hokimiyatlar va Finlandiya tashkilotlari qatnasha olmagan.
 
 **O'zbekistondagi nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.** Bu yerda tanlov o'tishi tasdiqlanmadi.
@@ -46,12 +47,13 @@ Qirg'iziston tanlovida ([e'lon](https://finlandabroad.fi/web/kgz/current-affairs
 
 | Shart | Qirg'iziston, 2024–2025 (O'zbekiston sharti emas) |
 |---|---|
-| Hajm | ikki loyiha, har biri 25 000–30 000 yevro |
+| Hajm | ikki loyiha, har biri 25 000–30 000 yevro; jami 60 000 yevrogacha |
 | Mavzular | iqlim, tabiiy resurslar, yashil o'sish; ta'lim, demokratiya, raqamli xizmatlar |
 | Davomiyligi | 1–1,5 yil tavsiya qilingan |
 | O'z hissa | shart emas |
 | Ma'muriy xarajat | 10 foizgacha |
-| Qoplanmaydi | stipendiya va shaxsiy yordam, gumanitar yordam, yer, mikrokredit, asosiy maqsadi uskuna olish bo'lgan loyiha |
+| Tashqi xarid | loyiha qiymatining 10 foizigacha |
+| Qoplanmaydi | stipendiya va shaxsiy yordam, gumanitar yordam, yer, mikrokredit, tashkilotning doimiy xarajatlari (xodimlarni o'qitish va strategik rejadan tashqari), asosiy maqsadi uskuna olish bo'lgan loyiha |
 
 ## Qanday ariza beriladi
 
@@ -63,7 +65,7 @@ Topilmadi: e'londa oldingi oluvchilar yo'q.
 
 ## UZTIRA uchun
 
-O'zbekiston uchun shunday tanlov ochilsa, birinchi nomzod — K06 (sun'iy intellekt savodxonligi): ta'lim va raqamli xizmatlar bitta mavzuda turgan. K11 (yashil ko'nikmalar) ikkinchi variant. Faqat jihoz olishga qurilgan loyiha to'g'ri kelmaydi.
+O'zbekiston uchun shunday tanlov ochilsa, birinchi nomzod — K06 (sun'iy intellekt savodxonligi): ta'lim va raqamli xizmatlar bitta mavzuda turgan. K11 (yashil ko'nikmalar) ikkinchi variant. K03 (ayollar uchun kasb) ham zaxirada: elchixonaning umumiy ustuvorliklarida xotin-qizlar huquqlari, iqtisodiy o'sish va ish o'rinlari bor. Faqat jihoz olishga qurilgan loyiha to'g'ri kelmaydi.
 
 | Mezon | Ball | Dalil |
 |---|---|---|

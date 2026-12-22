@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 34
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-Germaniyaning Toshkentdagi elchixonasi kichik loyihalarga (Kleinstprojekte) grant berishi **rasmiy manbada tasdiqlanmadi**. Elchixona saytining xizmatlar sahifasida viza, konsullik va umumiy ma'lumotlar bor; grant yoki loyiha arizasi haqida hech narsa yo'q ([sahifa](https://taschkent.diplo.de/uz-de/service)). Dasturning o'z sahifasi ochilmadi. Shu sabab bu yozuv — to'ldirilishi kerak bo'lgan joy, ariza tayyorlash uchun asos emas.
+Germaniyaning Toshkentdagi elchixonasi kichik loyihalarga (Kleinstprojekte — nomi taxminiy, sahifada uchramadi) grant berishi **rasmiy manbada tasdiqlanmadi**. Elchixona saytining xizmatlar sahifasida viza, konsullik va umumiy ma'lumotlar bor; grant yoki loyiha arizasi haqida hech narsa yo'q ([sahifa](https://taschkent.diplo.de/uz-de/service)). Sayt menyusida ham bunday bo'limga havola yo'q. Shu sabab bu yozuv — to'ldirilishi kerak bo'lgan joy, ariza tayyorlash uchun asos emas.
 
 ## Kim ariza bera oladi
 

@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 40
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: []
 ---
 
@@ -68,7 +69,7 @@ Konsepsiya tanlashga hali asos yo'q: sohalar noma'lum. Avval ikki narsa aniqlana
 
 ## Xavf va cheklovlar
 
-- **Ma'lumot eski.** Hujjatdagi eng so'nggi voqea 2022-yil avgustga tegishli; mablag' taqsimlab bo'lingan bo'lishi mumkin.
+- **Ma'lumot eski.** Hujjatdagi eng so'nggi voqea mazmuniga ko'ra 2022-yil avgustga tegishli (yili matnda yozilmagan); mablag' taqsimlab bo'lingan bo'lishi mumkin.
 - **Xorijiy mablag' tartibi.** Yiliga 44 mln so'mdan ko'p olish adliya organi bilan oldindan kelishiladi. O'zbekistonning xalqaro shartnomasida aniq ko'rsatilgan mablag' uchun esa xabarnoma yetadi ([tartib](../huquqiy/xorijiy-mablag-tartibi.md)). Bu memorandumlar shu istisnoga kiradimi — yurist aniqlaydi.
 
 Aniqlash kerak: dastur hozir ochiqmi; kim ariza bera oladi; sohalar va bitta loyiha summasi; O'zbekistonda bajarilgan loyihalar; tanlash tartibi va muddati.

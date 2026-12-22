@@ -49,13 +49,13 @@ Toshkentdagi AQSh elchixonasining ommaviy diplomatiya bo'limi (Public Diplomacy 
 | Shart | 2023-yil ([e'lon](https://apply07.grants.gov/grantsws/rest/opportunity/att/download/330727)) | 2026-yil ([e'lon](https://files.simpler.grants.gov/opportunities/2ef0f182-123c-479b-bd98-68a561e4c2ba/attachments/8a424245-5478-430a-a715-0dbcd0310e37/NOFO_English_Language_Teaching_and_Learning_Program.pdf)) |
 |---|---|---|
 | Mavzu | NNTlarga grant arizasi yozishni o'rgatish | Ingliz tili: o'qituvchilar malakasi, soha uchun til kurslari |
-| Kimlar uchun | NNT, ta'lim va madaniyat tashkilotlari, mustaqil matbuot | O'qituvchilar, talabalar; energetika, texnologiya, savdo, qishloq xo'jaligi kabi sohalarning yosh mutaxassislari |
+| Kimlar uchun | NNT, ta'lim va madaniyat tashkilotlari, mustaqil matbuot, jismoniy shaxslar | O'qituvchilar, talabalar; energetika, texnologiya, savdo, qishloq xo'jaligi kabi sohalarning yosh mutaxassislari |
 | Jami mablag' | 60 000 dollar, 1–2 grant | 500 000 dollar, 2–3 grant |
 | Bitta grant | ko'rsatilmagan | 200 000–500 000 dollar |
 | Loyiha muddati | 12 oygacha | 12 oy |
 | Qabul tugagan | 28-avgust | 15-avgust |
 
-2026-yilda ijtimoiy xizmat va xayriya, qurilish, tijorat loyihasi, so'rovnoma hamda tashkilotning o'zini rivojlantirish xarajati qoplanmagan.
+2026-yilda ijtimoiy xizmat va xayriya, qurilish, tijorat loyihasi, so'rovnoma hamda tashkilotning o'zini rivojlantirish xarajati qoplanmagan. 2023-yilgi tanlovda loyihada Amerika bilan bog'liq unsur bo'lishi shart edi.
 
 ## Qanday ariza beriladi
 
@@ -92,4 +92,4 @@ To'liq mos konsepsiya yo'q, chunki 2026-yilgi tanlov faqat ingliz tili haqida ed
 - **Tajriba kam.** Ma'lum tajriba — bitta davlat ijtimoiy buyurtmasi. [EGASI TO'LDIRADI: oldingi grantlar]
 - **Shartlar siyosatga bog'liq.** 2026-yilgi e'lon hozirgi AQSh ma'muriyati ustuvorliklariga tayanadi; Davlat departamenti grantni o'z qarori bilan to'xtata oladi.
 
-Aniqlash kerak: hozirgi va 2027-yilgi tanlovlar; 50 000 dollargacha kichik grant turi bormi; 2026-yil g'oliblari; tijorat shaklidagi markaz yordamchi ijrochi bo'la oladimi; xorijiy mablag' olish tartibi (yurist).
+Aniqlash kerak: hozirgi va 2027-yilgi tanlovlar; 50 000 dollargacha kichik grant turi bormi; 2026-yilda ham Amerika bilan bog'liq unsur shart bo'lganmi (shart bo'lsa, hamkor topish kerak bo'lishi mumkin); 2026-yil g'oliblari; tijorat shaklidagi markaz yordamchi ijrochi bo'la oladimi; xorijiy mablag' olish tartibi (yurist).

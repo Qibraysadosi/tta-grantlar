@@ -13,6 +13,7 @@ manbalar:
 tekshirilgan: 2026-12-22
 ishonch: orta
 holat: yopiq
+birinchi_tekshiruv: 2026-12-22
 qayta_korish: 2027-04
 ---
 
@@ -22,4 +23,4 @@ Toshkentdagi Britaniya elchixonasi ikki tomonlama dasturlar byudjetidan (Bilater
 
 Yopiq, chunki ariza 2013-yil 16-maygacha olingan, loyihalar esa 2014-yil 31-martda tugashi kerak edi ([2013-yilgi e'lon](https://www.gov.uk/government/news/british-embassy-tashkent-invites-applications-for-grants)). Undan keyingi tanlov topilmadi; elchixonaning bugungi loyiha jamg'armasi bor-yo'qligi aniqlanmagan.
 
-Yangi tanlov chiqsa, qayta ko'rish arziydi: o'shanda istalgan tashkilot qatnasha olgan. E'lon aprelda chiqqani uchun qayta ko'rish vaqti ham aprelga qo'yildi.
+Yangi tanlov chiqsa, qayta ko'rish arziydi: o'shanda istalgan shaxs va tashkilot qatnasha olgan. E'lon aprelda chiqqani uchun qayta ko'rish vaqti ham aprelga qo'yildi.
