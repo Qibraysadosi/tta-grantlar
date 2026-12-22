@@ -111,3 +111,14 @@ Tayyor shakllar bor: kovorking natijalari, jamoa ma'lumoti, markaz xati, bayonno
 - Nega kerak: DataCamp, Google va Microsoft kabi pulsiz dasturlar shunga bog'liq. Rasmiy matnda nima yozilgani — [yo'riqnomada](huquqiy/xorijiy-mablag-tartibi.md).
 - Hozirgi taxmin: javob kelguncha ariza topshirilmaydi.
 - Javob:
+
+
+### 20. Nogironligi bor shaxslar tashkilotidan tanish hamkoringiz bormi?
+- Nega kerak: 1–10-yanvarda 1 000 dollarlik kichik grant qabuli ochiladi ([Awesome Foundation](fondlar/awesome-foundation.md)), u nogironligi bor odamlar boshqaradigan loyihani afzal ko'radi. Yaponiya elchixonasi arizasida ham shunday hamkor xati ballni oshiradi.
+- Hozirgi taxmin: hali yo'q; izlashni Toshkent viloyatidagi nogironligi bor tadbirkor ayollar assotsiatsiyasidan boshlash taklif qilinadi.
+- Javob:
+
+### 21. Jamoangiz, a'zolaringiz yoki hamkorlaringiz orasida AQSh hukumatining almashinuv dasturini bitirgan kamida ikki kishi bormi?
+- Nega kerak: [AEIF tanlovi](fondlar/aqsh-aeif-bitiruvchilar-fondi.md) 5 000–35 000 dollar beradi. Arizani faqat shunday bitiruvchilar beradi, assotsiatsiya esa sherik bo'lib, grantni o'z nomiga olishi mumkin.
+- Hozirgi taxmin: noma'lum; ariza to'plami javobingizdan keyin yoziladi. Ism yozmang, «bor» yoki «yo'q» yetadi.
+- Javob:

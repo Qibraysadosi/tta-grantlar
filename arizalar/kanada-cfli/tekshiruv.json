@@ -1,103 +1,110 @@
 {
-  "ball": 67,
+  "ball": 72,
   "hukm": "otmadi",
-  "mezonlar": {"moslik": 17, "muammo": 7, "yondashuv": 14, "salohiyat": 5, "tasir": 9, "byudjet": 7, "monitoring": 4, "shakl": 4},
-  "majburiy": {"faktlar": false, "statistika": true, "byudjet_belgisi": true, "shakl": true},
+  "mezonlar": {"moslik": 18, "muammo": 8, "yondashuv": 15, "salohiyat": 5, "tasir": 10, "byudjet": 8, "monitoring": 4, "shakl": 4},
+  "majburiy": {"faktlar": true, "statistika": true, "byudjet_belgisi": true, "shakl": true},
   "kuchli_tomonlar": [
-    "Loyiha kasb kursiga aylanib qolmagan: 2- va 3-natija ayolning daromadi, ochiq ishlashi va qarorda qatnashishi haqida; kurs o'qituvchisi va sinf grantdan to'lanmaydi, kursdan keyin uch oy ustoz, mijoz va bolalar xonasi bor (03, 5- va 6-bo'lim).",
-    "Natija boshlagan 28 ayolning hammasiga nisbatan o'lchanadi: ketgan yoki topilmagan ayol ham hisobda qoladi. Mustaqil baholovchi daromad topgan deb yozilgan har bir ayol bilan o'zi gaplashadi (07).",
-    "Markazga va rais bilan bog'liq tashkilotlarga 0 dollar degan da'vo 01, 02, 03, 05, 08 va 10-fayllarda bir xil. Markazning bilvosita foydasi (vaucher tushumi, 896 dollarlik bolalar xonasi jihozi) ham ochiq aytilgan (03, 8-bo'lim).",
-    "Byudjet skript bilan tekshirildi: 22 satr, md va csv bir xil, jami 42 761 dollar. Ma'muriy ulush 4,69 foiz, loyiha rahbarining butun haqi qo'shilsa 14,52 foiz: ikkalasi ham 15 foizdan past.",
-    "Xavfsizlik aniq qadamlar bilan yozilgan: yakka suhbat, oilaga hech narsa aytilmasligi, shu kunning o'zida yordam va alohida pul (E2), raisga tegishli shikoyat uchun alohida yo'l, bolalar yonida doim ikki tekshirilgan odam (03, 9-bo'lim; 08).",
-    "Taqvim hisobi to'g'ri: 37 dars kuni, 36 ertalab, hafta kunlari va adliya organi uchun 45 kun mos chiqdi. Pul kechiksa, uchta zaxira reja bor (06).",
-    "Zaif joylar yashirilmagan: maqsadlar taxmin ekani, bola qaroviga keyin pul yo'qligi, ayollar loyihasi tajribasi ko'rsatilmagani va shakl ko'rilmagani ochiq yozilgan."
+    "Mavzuga moslik endi pul bilan isbotlangan: grantning 43 foizi (18 491 dollar) kursdan keyingi ishga, 16 foizi (6 795 dollar) kursga kelishga yordamga ketadi, kasb o'qituvchisiga hech narsa to'lanmaydi (03, 2-bo'lim). Hisob skript bilan tasdiqlandi.",
+    "Natija halol ko'rsatilgan: 28 ayolning hammasiga nisbatan o'lchanadi, chegara pastligi (oyiga 160 000 so'm, 19 dollar) va narxi (bir daromadli ayolga 3 563 dollar, 37 oylik) ochiq aytilgan (03, 5- va 13-bo'lim).",
+    "Byudjet toza: 22 satr, md va csv bir xil, jami 42 761 dollar, arifmetik xato yo'q. Yangi avans jadvali to'g'ri: 20,6 mln so'm (2 455 dollar) va 38,4 mln so'm (4 587 dollar). Ma'muriy ulush 4,69 foiz, rahbar haqi bilan 14,52 foiz.",
+    "440 mln so'mlik chegara ochiq yozilgan: vauchersiz 407,2 mln, vaucher bilan taxminan 530 mln so'm; davlat tashkilotini oldindan taklif qilish rejasi 01, 05, 06, 08 va 09 da bir xil.",
+    "Bo'linma va assotsiatsiya farqi 02, 03 va 10 da to'g'ri: buyurtmani Toshkent viloyati bo'linmasi olgani aytilgan. Markazga 0 dollar da'vosi hamma inglizcha matnda bir xil.",
+    "Ayollar xavfsizligi kuchaydi: zo'ravonlik bo'yicha hamkorsiz ariza berilmaydi, ayol elchixonaga yoki davlat idorasiga to'g'ridan-to'g'ri yoza oladi, Himoya mas'ulining 70 soati taqsimlangan (03, 9-bo'lim; 05; 08).",
+    "Dalillar bo'rttirilmagan: kurslar samarasi aralash ekani, asbob foydasi isbotlanmagani va Ruanda misoli ochiq yozilgan (03, 3-bo'lim)."
   ],
   "zaif_tomonlar": [
     {
+      "fayl": "02-konsept-nota.md",
+      "joy": "3-bo'lim, 3-band; 1-bo'lim oxiri. Shu bilan birga: 03-toliq-ariza.md, 1-bo'lim va 2.2 ning birinchi xatboshisi; 06-ish-rejasi.md, 17- va 24-hafta",
+      "muammo": "03 ning 2.2-bandida asbob vaqtincha beriladi, lekin elchixona birinchi o'qiydigan konsept-notada «Each graduate will receive a basic tool set» deyilgan, 03 ning xulosasida «receive tools», 06 da «handed over». Bu «sovg'a» deb o'qiladi va grantning 29 foizini xavfga qo'yadi. 02 dagi «covered by vouchers or the host» esa hali tasdiqlanmagan narsani tayyordek ko'rsatadi.",
+      "tavsiya": "02, 3-band: «3. **Equip in two steps.** Each graduate will get a basic tool set on loan (up to CAD 358) and in December will choose further tools (up to CAD 239) from her own ledger. Durable tools stay on UZTIRA's register and become hers only if the Embassy agrees in writing. No cash will be paid.»\n02, 1-bo'lim oxiri: «It is not an education project: the course is the entry step, to be paid for by vouchers or by the host, not by the grant.»\n03, 1-bo'lim: «receive tools» o'rniga «get tools on loan».\n03, 2.2: «A woman who finishes will get on loan a basic set worth up to CAD 358 (UZS 3 million).»\n06, 17-hafta: «basic sets lent out»; 24-hafta: «Further tools lent out by 18 December»."
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "D1 satri (05-byudjet.csv da ham). Shu bilan birga: 03-toliq-ariza.md, 1.2 va 7-bo'lim; 06-ish-rejasi.md, «Course timetable» oxiri va «Client days»; 08-xavflar.md, «Child-safety rules», 4-band",
+      "muammo": "Noyabr–yanvarda bolalar xonasi haftasiga uch ertalab, taxminan 12 soat ochiq, D1 da esa ikki qarovchiga 60 foiz (haftasiga 24 soat) yozilgan: donor farqini so'raydi. Uchinchi katta odam sifatida 36 ertalabning hammasida koordinator yoki rahbar binoda turishi kerak, holbuki koordinatorning asosiy ishi mijoz topish. 7 ayoldan haftasiga 20 soat ish kutiladi, 12 soatlik bola qarovi bunga yetmasligi aytilmagan.",
+      "tavsiya": "Pul o'zgarmaydi: 3 qarovchi × 3 oy × 40% = 3,6 — hozirgi 2 × 3 × 60% bilan bir xil.\n05 va csv, D1 asosi: «price list N17; 3 carers × 2 months from 1 September, then 3 carers × 3 months × 40% (three mornings a week, about 16 hours with setting up and handover); activity 1.2»\n03, 7-bo'lim: «rota in September and October; then three mornings a week»\n03, 1.2, «or meet their mentor» dan keyin: «That is about 12 hours a week, less than the 20-hour working week we hope seven women will reach, so the plan each woman presents on 29 October will also say who looks after her children in the other hours.»\n06, «Course timetable» oxiri: «on Tuesday, Thursday and Saturday mornings, about four hours each,»\n06, «Client days»: «All four fall on Saturdays, when the room is open too. The coordinator will run the event with the mentors. The three carers will be with the children as usual; if one is away, the project manager will stand in.»\n08, 4-band: «**A third adult in the building.** This will be the third carer, who will stay with the group when a colleague takes a child to the toilet. If a carer is away, the coordinator will stand in, and on client days the project manager; both will be checked and trained in the same way.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "1-bo'lim, birinchi xatboshi; 3-bo'lim, «A course alone is not an income»; 2.3 oxiri. Shu bilan birga: 05-byudjet.md, «No double payment»; 10-kuzatuv-xati.md, ikkinchi xatboshi",
+      "muammo": "«We found no support with the next step» degan da'vo juda keng: faqat vaucher qarori qaralgan. fondlar/vm-341-nogironligi-bor-yoshlar.md ga ko'ra, nogironligi bor 14–30 yoshlilar uchun kurs, yo'l va asbob-uskuna subsidiyasi bor. Loyihada 4 o'rin nogironligi bor yoki nogironligi bor bolasi bor ayollarga ajratilgan: ular uchun da'vo noto'g'ri bo'lishi mumkin, bir narsaga ikki marta to'lash xavfi ham bor. Uch tomonlama shartnoma esa oktabr–yanvar ishiga yozilgan, u paytda kurs tugagan bo'ladi.",
+      "tavsiya": "03, 1-bo'lim: «For a woman who then has to start from home, its rules offer nothing we could find on the next step: childcare, tools, a first client, help with setting a price.»\n03, 3-bo'lim, xatboshi oxiriga: «One group has more: people with a disability aged 14 to 30 can apply each January for a state subsidy for a course, travel and equipment ([Resolution 341 of 2022][R341]) [TEKSHIRILSIN: who qualifies for equipment]. We will ask the women concerned whether they receive it, and the project will pay only for what it leaves out.» Havolalar ro'yxatiga: «[R341]: https://lex.uz/docs/6076304»\n03, 2.3, oxirgi gap: «Women who want one will get help with applications and the Tashkent vacancy portal run by partner centres. Already at enrolment we will ask the host and the employment office whether the three-party voucher contract can be used for them [TEKSHIRILSIN].»\n05, «No double payment» oxiriga: «The same check applies to the state subsidy for people with a disability aged 14 to 30 (Resolution 341 of 2022): lines C1, C2, D5 and D7 will not pay for anything it already covers.»\n10: «For a woman who has to start from home we found nothing in those rules on childcare, tools or clients.»"
+    },
+    {
       "fayl": "10-kuzatuv-xati.md",
-      "joy": "«Our most recent contract…» bilan boshlangan xatboshi",
-      "muammo": "MAJBURIY band shu yerda bajarilmadi. Bu buyurtma «eng so'nggi shartnoma» ekani faktlar.yaml da yo'q (oldingi grantlar noma'lum). Oluvchi — Toshkent viloyati bo'linmasi, xatda esa bo'linma aytilmagan.",
-      "tavsiya": "Birinchi gap o'rniga: «Our Tashkent region branch won a 2026 state social order of UZS 340 million for a coworking centre. It is similar in size to this request but did not involve women's employment or childcare.» Xatboshining qolgan qismi o'zgarmaydi."
+      "joy": "Ikkinchi xatboshi. Shu bilan birga: 03-toliq-ariza.md, 1-bo'lim va 5-bo'lim («What \"earning\" means»); 04-mantiqiy-ramka.md, Outcome 2, (d); 07-monitoring.md, «Median income band» qatori",
+      "muammo": "03 va 07 da «12 hech qachon yolg'iz yozilmaydi» deyilgan, lekin xatda 12 yolg'iz turibdi, 03 ning xulosasida 6 ham, chegara ham yo'q. Median ko'rsatkichi yaroqsiz, bu mening birinchi bahodagi tavsiyam xatosi: 28 ayoldan 12 nafari daromad topsa, o'rtadagi ayolning daromadi baribir nol, ya'ni hamma maqsad bajarilsa ham natija «none» chiqadi.",
+      "tavsiya": "10: «We expect 21 of them to finish and at least 12 to be earning three months later: 7 of these for 20 hours a week or more, and 6 keeping at least UZS 800,000 a month (about CAD 96).»\n03, 1-bo'lim: «We expect 21 women to finish and at least 12 to be earning three months later (at least four paid orders, or a paid job, in four weeks). Of these, 7 should work 20 hours a week or more and 6 should keep at least UZS 800,000 a month.»\n03, 5-bo'lim: «We will therefore never report the 12 alone, but always with the 7, the 6 and a count of all 28 women by income: none, below UZS 800,000, and UZS 800,000 or more. Anyone we cannot reach counts as none.»\n04, (d): «all 28 women by income: none, below UZS 800,000, UZS 800,000 or more»\n07, qator o'rniga: «| All 28 women by income: no target | how many had none, how many kept less than UZS 800,000 and how many kept that or more over the four weeks; anyone we cannot reach counts as none; printed beside the three figures above, and the 12 will never be reported alone | interview | August and last week of January | coordinator, then evaluator | trade |»"
     },
     {
-      "fayl": "06-ish-rejasi.md",
-      "joy": "«When the money arrives» jadvali, 1-qator; 7–9-hafta. Shu bilan birga: 05, «The first six weeks»; 00, «Sizdan kerak», 8-band; 08, 16-xavf",
-      "muammo": "Pul 3-sentabrda kelsa ham reja o'zgarmaydi deyilgan, lekin bolalar xonasi 23–29-avgustda jihozlanadi. Unda oldindan 19,4 emas, taxminan 38 mln so'm kerak: iyul–avgust haqi, D2, D3, baholovchining 3 kuni, G1 va G2. 19,4 mln so'mga avgustning birinchi yarmidagi buxgalter va aloqa xarajati (1,2 mln) ham kirmagan. Qarovchilar 16–22-avgustda yollanadi, D1 esa sentabrdan hisoblangan.",
-      "tavsiya": "06, 1-qator o'rniga ikki qator:\n| by 22 August | the plan above |\n| 23 August to 3 September | the plan above only if UZTIRA can advance about UZS 38 million (CAD 4,500) by the end of August; if it cannot, the next row applies |\n06, 7-hafta: «carers chosen, contracts from 1 September»; «carers trained» 9-haftaga o'tadi.\n05: «**Before the first transfer.** From 1 July to 15 August, pay for A1, A2 and E1 (UZS 19.4 million) and lines G1 and G2 (UZS 1.2 million) will come to about UZS 20.6 million (CAD 2,455). If the money arrives only on 3 September, the figure is about UZS 38 million (CAD 4,500), because the children's room and the evaluator's first three days fall in late August: [EGASI TO'LDIRADI: how much UZTIRA can advance, and from what source]. If it cannot, these contracts will set payment after the transfer, if labour law allows it [TEKSHIRILSIN], and the courses will start by 20 September.»\n00, 8-band: «Pul kelguncha ishlatiladigan mablag': to'lov 15-avgustda kelsa 20,6 mln so'm, 3-sentabrga qolsa taxminan 38 mln so'm (05).»\n08, 16-xavf: «UZS 20.6 to 38 million secured before we apply»."
+      "fayl": "01-talablar.md",
+      "joy": "«To'xtatuvchi shartlar», 5-band. Shu bilan birga: 05-byudjet.md, «Money needed before the first transfer» oxiri; 08-xavflar.md, reyestrdan keyingi gap; 03-toliq-ariza.md, 10-bo'lim; 10-kuzatuv-xati.md, «once they are ready»; 00-xulosa-uz.md, «Sizdan kerak»",
+      "muammo": "Nimasiz ariza berilmasligi har faylda har xil: 01 da beshta shart, 08 ning yakuniy gapida avans va siyosatlar yo'q, 03 ning 10-bo'limida faqat ikkitasi. 05 esa avans bo'lmasa ham yo'l qoldiradi. Xatda hujjatlar «tayyor bo'lgach» yuboriladi deyilgan, holbuki ularsiz ariza berilmaydi. 05 dagi «20 September at the latest» 06 ga mos emas: 10-sentabrdan keyingi to'lovda kurs 18-oktabrgacha boshlanadi.",
+      "tavsiya": "01, 5-band: «pul kelguncha ishlatiladigan 20,6 mln so'm yoki yuristning «haqni birinchi to'lovdan keyin berish mumkin» degan yozma javobi (05). 38,4 mln so'm shart emas: u bo'lmasa, kechikkan to'lovda kurs keyinroq boshlanadi (06).»\n05, oxirgi ikki gap: «If it cannot advance the first sum, we will apply only with the lawyer's written answer that these contracts may set payment after the transfer [TEKSHIRILSIN]. If it cannot advance the second, a transfer between 23 August and 10 September will move the start of the courses to 20 September at the latest; [file 06](06-ish-rejasi.md) covers later transfers.»\n08: «Risks 1, 8, 10, 12, 14 and 16 can be settled before the application, and we will not apply until 1, 8, 12 and 16 are and the governing body has approved the three policies.»\n03, 10-bo'lim: «We will not apply until five things are in place: the host's signed letter, a partner organization for women facing violence, a lawyer's answers on the children's room and vouchers, approved policies, and cover for pay before the first transfer.»\n10: «The host's letter, the partner organization's letter, a summary of our interviews with women and our approved policies can be sent on request [EGASI TO'LDIRADI: send this letter only when all four are ready].»\n00: sarlavha «## Sizdan kerak (1, 5–7-bandlarsiz ariza berilmaydi)»; 5-banddan «busiz ariza berilmaydi», yuqoridagi izohdan «oldindan» so'zi olinadi (300 so'z saqlanadi)."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "6-bo'lim, 4.2",
+      "muammo": "Vaucher puli sanalsa, loyihaga davlat tashkiloti biriktiriladi. Bu 05, 06, 08 va 09 da bor, asosiy arizada yo'q: fuqarolik jamiyatiga pul beradigan elchixona buni ilovadan emas, arizaning o'zidan bilishi kerak. Birinchi to'lovgacha 20,6 mln so'mni UZTIRA o'zi ko'tarishi ham 03 da aytilmagan.",
+      "tavsiya": "4.2 ga, «no purchase or course day before mid-August» gapidan keyin: «If the project's total value, vouchers included, passes UZS 440 million, the authority will also name a state body to assist, and we will propose one ourselves. By the resolution it may arrange meetings, bring in experts and give advice, but may not interfere, give orders, change our documents or ask for payment (paragraphs 22, 27 and 28). Until the first transfer UZTIRA will have to carry about UZS 20.6 million (CAD 2,455) of costs itself, so we ask the Embassy to make the transfer as soon as consent is given, if possible by 22 August.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "4-bo'lim, «These trades can start from home…» xatboshisi",
+      "muammo": "Uch kasbdan ikkitasi, sartaroshlik va vizaj, odatda ayollar ishi deb qaraladi. «Growth that works for everyone» mavzusida donor so'raydi: loyiha ayollarni yana kam haq to'lanadigan ishga yo'naltirmayaptimi? Matnda bu savol ham, javobi ham yo'q.",
+      "tavsiya": "Xatboshi oxiriga: «Hairdressing and make-up are usually seen as women's work, and such work can be poorly paid. We have no pay data for these trades yet; in education, health and social services average pay in 2022 was about half of that in construction and transport ([World Bank, 2024][WB]). So the digital trade will open in any case, prices will be checked with working tradeswomen before we apply, and results will be reported by trade. A trade that earns clearly less will not be offered again.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "2-bo'lim, «Still to be added» ro'yxati",
+      "muammo": "Bo'linma nomi to'g'ri aytilgan, lekin u assotsiatsiyaning bir qismimi yoki alohida yuridik shaxsmi, yozilmagan (SAVOLLAR.md, 2-savol). Alohida bo'lsa, 340 mln so'mlik ish arizachining o'z tajribasi bo'lmaydi, donor buni hujjatlardan ko'radi.",
+      "tavsiya": "Ro'yxatga qo'shing: «- the branch: [EGASI TO'LDIRADI: part of the Association or a separate legal entity; if separate, add \"The order was awarded to our branch, which is a legal entity of its own\"];»"
     },
     {
       "fayl": "05-byudjet.md",
-      "joy": "«Total value of the project» xatboshisi; 01-talablar.md, 14-qator",
-      "muammo": "Vaucher puli sanalsa, 440 mln so'mlik chegara bir ayolga 2,1 mln so'mda o'tiladi, deyilgan. Lekin shu faylning o'zida qisqa kurs narxi kishi boshiga taxminan 5,3 mln so'm deb keltirilgan: shu narxda 28 vaucher 149 mln, loyiha jami taxminan 530 mln so'm bo'ladi. 01 dagi «bajarilgan» holati asossiz.",
-      "tavsiya": "05: «**Total value of the project.** UZS 358.0 million from the grant and UZS 49.2 million expected from others make UZS 407.2 million. From UZS 440 million (1,000 base calculation units) the justice authority names a state body to assist the project ([foreign-funding resolution][R527], paragraph 22). Our sum prices teaching and classrooms at UZS 26.4 million. If the lawyer says that voucher payments to the host count instead [TEKSHIRILSIN], we pass the threshold at about UZS 2.1 million per woman. We do not know the voucher price yet. At the only price we have seen, about UZS 5.3 million per person in a 2026 state order, 28 vouchers would come to UZS 149 million and the whole project, with the children's room, to about UZS 530 million. We therefore plan for passing it: our request to the justice authority will propose a state body. A Canadian dollar more than 9% stronger would have the same effect. The body is named in the same review; no separate permit from it is needed.»\n01, 14-qator: holat «noaniq»; izoh «vauchersiz 407,2 mln so'm; vaucher puli ham sanalsa, 5,3 mln so'mlik narxda taxminan 530 mln. Murojaatnomada ko'maklashuvchi davlat tashkiloti oldindan taklif qilinadi [TEKSHIRILSIN]»."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "3-bo'lim, «A course alone is not an income»; 6-bo'lim, 2.3; 02-konsept-nota.md, 1-bo'lim («they stop at the exam»)",
-      "muammo": "Loyihaning asosiy dalili — vaucher imtihonda tugaydi — jamoaning o'z yozuviga zid. fondlar/kasbga-oqitish-vaucheri.md da uch tomonlama shartnoma bor: unda ish beruvchi kamida 6 oy ish bilan ta'minlashni zimmasiga oladi (qarorning 17-bandi). Buni biladigan baholovchi butun muammo tahliliga shubha qiladi.",
-      "tavsiya": "03, 3-bo'lim: «The rules name the course fee ([voucher resolution][VOU], paragraph 22) and allow a three-party contract in which an employer takes on at least six months of work (paragraph 17). That can help a woman who is free to take a fixed job. For one who has to start from home we found nothing on childcare, travel, tools or clients [TEKSHIRILSIN].»\n02, 1-bo'lim: «The rules let an employer promise six months of work, but we found nothing in them on childcare, tools or help for a woman who starts on her own [TEKSHIRILSIN].»\n03, 2.3 oxiriga: «For women who want a paid job, we will ask the host and the employment office to use the three-party voucher contract [TEKSHIRILSIN].»"
-    },
-    {
-      "fayl": "08-xavflar.md",
-      "joy": "Reyestrdan keyingi gap («Risks 1, 8, 10, 12 and 14…»); «Complaints»; 03-toliq-ariza.md, 9-bo'lim, «Complaints»",
-      "muammo": "Uydagi zo'ravonlik xavfining ta'siri «high», lekin yordam beradigan hamkorsiz ham ariza berish mumkin bo'lib qolgan: bu shart to'xtatuvchi shartlar orasida yo'q, davlat ishonch telefoni ham aytilmagan. Ayol elchixonaga to'g'ridan-to'g'ri yoza olishi matnda yo'q, holbuki shikoyat siyosati loyihasi bunga ruxsat beradi.",
-      "tavsiya": "08, reyestrdan keyingi gap oxiriga: «The same goes for risk 5: we will not apply until an organization that helps women facing violence has agreed in writing to take our referrals, and no woman will be enrolled until we can give her its contact and the state helpline number [TEKSHIRILSIN].»\n03 va 08, «Complaints» oxiriga: «She does not have to come to us first: she may write to the Embassy or to a state body at any time, and nobody may be punished for doing so.»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "6-bo'lim, 2.2, ikkinchi xatboshi; 05-byudjet.md, «Tool sets» izohi",
-      "muammo": "Grantning 29,3 foizi (C1 va C2, 12 541 dollar) «sovg'a» deb rad etilishi mumkin. «Reyestrda turadi, vaqtincha beriladi» degan himoya sarf bo'ladigan narsaga to'g'ri kelmaydi: 05 dagi ro'yxatda tonal krem, palitra, bir martalik aplikator, dezinfeksiya vositasi va ilova obunasi bor. Elchixona shaxsiy to'plamni umuman rad etsa nima qilinishi yozilmagan.",
-      "tavsiya": "2.2, ikkinchi xatboshi o'rniga: «The 2026 terms exclude gifts and micro-credit funds, and CAD 12,541 (29% of the grant) depends on how the Embassy reads this, so we will ask before we apply. Durable items (dryers, clippers, chairs, lights, tripods, phones) will be work equipment on UZTIRA's register, lent under a signed form until the end of January. They will pass to the women only with the Embassy's written consent; without it, UZTIRA will go on lending them free of charge. Things that get used up (disinfectant, make-up, applicators, colouring products, an app subscription) will be project materials for mentored work and a separate lot in the tender. If the Embassy refuses personal sets altogether, the same money will buy a shared pool from which graduates borrow by the day.»\n05, «Tool sets» ga: «Durable items and materials will be listed separately.»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "2-bo'lim, «Fit with the 2026 terms»",
-      "muammo": "«Growth that works for everyone» mavzusiga moslik ikki qisqa gap bilan aytilgan. Donor 120 soatlik kurs va asbob to'plamini ko'rib, buni oddiy kasb kursi deb o'ylashi mumkin. Eng kuchli dalil — pulning kattaroq qismi kursdan keyingi ishga ketishi — matnda yo'q.",
-      "tavsiya": "Xatboshi oxiriga: «We judge ourselves by income and work, not by certificates: Outcomes 2 and 3 are about earning and about working openly. The money follows. About 43% of the grant (CAD 18,500) pays for what happens after the course: tools, internet, mentors, the lawyer, advertising, and travel and childcare from November. About 16% (CAD 6,800) helps women attend the course: childcare, travel, interpreting, devices and guest trainers. No teacher of the trade course is paid from the grant.»\n(Hisob: C, B2, B3, B5 hamda D1 va D5 ning noyabrdan keyingi qismi = 18 491; B1, D6, D7 hamda D1 va D5 ning kurs davridagi qismi = 6 795.)"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "5-bo'lim, «How we set the targets» dan keyin; 13-bo'lim oxiri; 02-konsept-nota.md, 4-bo'lim jadvali osti",
-      "muammo": "«Daromad topdi» degani to'rt haftada to'rtta buyurtma: arizadagi narx bilan oyiga 160 000 so'm (19 dollar). Bosh natija (12 ayol) shu past chegaraga tayanadi, 03 ning xulosasida esa bu aytilmagan. Donor yana hisoblaydi: daromad topgan bir ayolga 3 563 dollar — 800 ming so'mlik oylik daromadning 37 oyligi.",
-      "tavsiya": "5-bo'limga: «**What \"earning\" means.** Three months is short, so the threshold is low: four paid orders at UZS 40,000 make UZS 160,000 a month (about CAD 19). We will therefore never report the 12 alone. Beside it will stand the women working at least 20 hours a week (target 7), those keeping UZS 800,000 or more (target 6) and the median income band of all 28 women, with anyone we cannot reach counted as zero.»\n13-bo'lim oxiriga: «CAD 3,563 is about 37 months of the UZS 800,000 threshold. This is a high price for a first group: it pays for a test as well as a service, and the February note will show which items can be dropped.»\n02, jadval ostiga: «Four orders can mean as little as UZS 160,000 a month (about CAD 19), so the 12 will always be reported together with the 7 and the 6.»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "3-bo'lim, «What research tells us»; 5-bo'lim, «How we set the targets»; 06-ish-rejasi.md, «Before we apply» jadvali",
-      "muammo": "Daromad bozorga bog'liq, lekin tumanda shu uch kasbga talab borligi ko'rsatilmagan: ustalar so'rovi shartnomadan keyin, iyulda. Asbob eng katta xarajat, foydasiga esa dalil yo'q; eng yaqin misol (Ruanda) salbiy, matnda undan asbob foydasiga xulosa chiqarilgan. J-PAL ko'rgan 28 tadqiqotning natijasi aralash ekani tushib qolgan. 23 ayol raqami yonida yil va havola yo'q.",
-      "tavsiya": "«What research tells us» o'rniga: «By World Bank estimates, every new state kindergarten in Uzbekistan drew about 23 women into the labour market ([World Bank, 2024][WB]). Job training has a mixed record: in 28 randomized studies many programs raised work and income a little, and some gains faded. But in all six that were designed for women or included empowerment, women's results improved ([J-PAL, 2023][JPAL]). So we plan childcare and a women-only course. For tools, our largest cost, we found no direct evidence, and the nearest example is a warning: in Rwanda, cash added to training brought no further gain. We treat tools as an assumption to test. They come in two steps, and in January we will report how many sets are in use and what their users earn.»\nUndan keyin: «**What the local market says.** [EGASI TO'LDIRADI: prices, clients a month and costs named by ten working tradeswomen in the district, by trade].»\n5-bo'lim: «will replace it in July» o'rniga «will replace it before we apply».\n06, «Before we apply» ga qator:\n| March | Prices and demand checked with ten working tradeswomen and ten small firms | survey sheet |"
-    },
-    {
-      "fayl": "08-xavflar.md",
-      "joy": "«Child-safety rules», 3- va 4-band; 05-byudjet.md, «Notes» (E1 satri)",
-      "muammo": "Noyabrdan binodagi uchinchi katta odam — koordinator. Lekin to'rt mijozlar kuni (6, 13, 20 va 27-noyabr) shanbaga tushadi, bolalar xonasi ham shanba ertalab ochiq: koordinator ikki joyda bo'la olmaydi. Himoya mas'uliga 70 soat (haftasiga taxminan 2,3 soat) berilgan, soatlar taqsimoti yo'q, u esa 73 kunlik xona, suhbat va shikoyatlarga javobgar. Xonaga 14 tadan ko'p bola kelsa, kim kirishi ham yozilmagan.",
-      "tavsiya": "4-band o'rniga: «**A third adult in the building.** In September and October this will be the third carer. From November it will be the coordinator, whose visits to firms will be planned around the 36 mornings; on the four client days the project manager will take this place. Both will be checked and trained in the same way. This person will stay with the group when a carer takes a child to the toilet.»\n3-band oxiriga: «If more than 14 children need the room at once, the youngest and children with a disability come first; for the others we will look for a kindergarten place together with the mother before the course starts.»\n05, «Notes» ga: «**Safeguarding lead (E1), 70 hours.** Private talks with 28 women, 45 minutes each: 21; choosing and training carers: 8; risk checks before opening and before four client days: 5; a weekly visit to the children's room for 20 weeks: 20; council meetings: 5; reports and complaints: 11. Carers keep the daily register. If reports take more time, we will ask the Embassy to move money from line B5.»"
+      "joy": "D6 satri uchun izoh, «Notes»",
+      "muammo": "Imo-ishora tili tarjimoniga 60 soat yozilgan, bitta guruhning kursi, moduli va sinovi esa 148 soat. 60 soat nimaga yetishi va tarjimon hech kimga kerak bo'lmasa, 1 075 dollar nimaga ketishi aytilmagan.",
+      "tavsiya": "«Notes» ga: «**Interpreter (D6), 60 hours.** Enough for the start-up module (24), the test (4) and 32 of the 120 trade hours, when new techniques are shown; written task cards will cover the rest. If nobody needs an interpreter, we will ask the Embassy to use the money for the access needs that the women name.»"
     },
     {
       "fayl": "05-byudjet.md",
-      "joy": "«The 15% limit on administrative costs»; «If the Canadian dollar falls or prices rise» izohi",
-      "muammo": "To'liq summada 15 foizlik chegara bajariladi, lekin rahbar haqi bilan zaxira atigi 204 dollar. Kurs tushganda taklif qilingan qisqartirishdan (2 365 dollar) keyin shu ulush 15,37 foizga, 24 ayollik variantda taxminan 16,3 foizga chiqadi. «The budget stays below the limit either way» degan gap faqat to'liq summaga to'g'ri.",
-      "tavsiya": "Shu gap o'rniga: «At the full amount the budget stays below the limit either way, but the stricter reading leaves only CAD 204 to spare. If further tools and advertising are cut (see Notes), it would rise to 15.4%; the project manager would then work one day a week in February, which brings it back to 14.8%. Before moving to 24 women we would agree the manager's days with the Embassy.»\nJadvalda «Strictest» o'rniga «Stricter»."
-    },
-    {
-      "fayl": "00-xulosa-uz.md",
-      "joy": "«Yuborish qadamlari» va «Zaif joylari»",
-      "muammo": "02, 03, 05, 06 va 08 da jami 17 joyda «before we apply», «we will not apply until» kabi gap bor: topshirilgan arizada ular g'alati o'qiladi. 00 da buni almashtirish kerakligi, 440 mln so'mlik chegara va bog'liq markazning bilvosita foydasi aytilmagan.",
-      "tavsiya": "«Yuborish qadamlari» ga: «4. Topshirishdan oldin 02, 03, 05, 06 va 08 dagi «before we apply» gaplarini bajarilgan ish va sanasi bilan almashtiring (masalan: «We interviewed 12 women in March 2027»). [TEKSHIRILSIN] va [EGASI TO'LDIRADI] belgilari, repo ichidagi havolalar qolmasin.»\n«Zaif joylari» ga: «- Markazga grantdan pul o'tmaydi, lekin u vaucher tushumi oladi: donor buni so'raydi.\n- Vaucher puli ham sanalsa, loyiha qiymati 440 mln so'mdan oshishi mumkin: unda adliya organi ko'maklashuvchi davlat tashkilotini belgilaydi.»"
+      "joy": "«Exchange rate used»; 01-talablar.md, «Valyuta» qatori",
+      "muammo": "Kurs manbasini tekshirib bo'lmaydi: «393,5 mln so'm ≈ 47 000 dollar» nisbati fond yozuvida yo'q, rasmiy manba ham ko'rsatilmagan. Grant Kanada dollarida, xarajat so'mda: kurs 1 foiz o'zgarsa, byudjet taxminan 430 dollarga siljiydi.",
+      "tavsiya": "05: «**Exchange rate used:** CAD 1 ≈ UZS 8,372.34, our working rate of 22 December 2026, **ESTIMATE (TAXMINIY)**. On the day of application it will be replaced by the rate of the Central Bank of Uzbekistan: [EGASI TO'LDIRADI: rate and date, cbu.uz].»\n01, «Valyuta» qatori: «Kanada dollari. Hozir ishchi kurs: 1 dollar ≈ 8 372 so'm, **TAXMINIY**; ariza kuni Markaziy bank kursi va sanasi yoziladi»."
     }
   ],
   "egasidan_kerak": [
-    "Markaz: nomi, raisning undagi lavozimi, imzolangan xat (28 joy, ikki sinf, bolalar xonasi, vauchersiz ayollar), vaucher narxi tarkibi va kutilayotgan tushum (03, 7- va 8-bo'lim; 05): +3 ball (yondashuv, salohiyat, byudjet)",
-    "Jamoa tajribasi (loyiha rahbari, koordinator, Himoya mas'uli, hisobchi), xodimlar soni, ikki yillik byudjet, oldingi grantlar (03, 2- va 7-bo'lim): +3 ball (salohiyat)",
-    "Ayollar bilan tajriba, bo'lmasa «yo'q» deb yoziladi; «Hamkorlik maydoni» natijasi: tugaganmi, hisobot qabul qilinganmi, nechta odam va NNTga xizmat ko'rsatilgan (02, 5-bo'lim; 03, 2-bo'lim): +2 ball (salohiyat)",
-    "Kamida 10 ayol bilan suhbat xulosasi: soni, oyi, uch asosiy to'siq, reja nimada o'zgargani (03, 3-bo'lim): +2 ball (muammo)",
-    "Hamkorlar xati: zo'ravonlikka uchragan ayollarga yordam beradigan tashkilot, mahalla, bandlik bo'limi (03, 7-bo'lim): +1 ball (yondashuv)",
+    "Markazning imzolangan xati (shakl: tashkilot/namunalar/01-markaz-majburiyati.md, 1–6- va 8–10-bandlar), nomi, raisning undagi lavozimi, vaucher narxi tarkibi va tushumi (03, 7- va 8-bo'lim; 05): +3 ball (yondashuv, salohiyat, byudjet)",
+    "Jamoa tajribasi (shakl: namunalar/06-jamoa-malumoti.md), xodimlar soni, ikki yillik byudjet, oldingi grantlar (03, 2- va 7-bo'lim): +3 ball (salohiyat)",
+    "Ayollar bilan tajriba, bo'lmasa «yo'q» deb yoziladi; «Hamkorlik maydoni» natijasi (shakl: namunalar/04-kovorking-natijalari.md); bo'linma alohida yuridik shaxsmi (03, 2-bo'lim): +2 ball (salohiyat)",
+    "Tanlangan tumanda 10 ayol va 10 usta bilan suhbat (savollar: namunalar/05-tinglovchilar-sorovi.md; ustalardan narx, oyiga mijoz soni, xarajat) (03, 3-bo'lim): +2 ball (muammo, tasir)",
+    "Xatlar: zo'ravonlikka uchragan ayollarga yordam beradigan tashkilot, mahalla, bandlik bo'limi (shakl: namunalar/02-qollab-quvvatlash-xati.md; 03, 7-bo'lim): +1 ball (yondashuv)",
     "Shahar va tuman, ustav bandi, inglizcha rasmiy nom, portaldagi shakl va byudjet fayli (02 jadvali; 03, 1- va 2-bo'lim): +1 ball (shakl)",
-    "Pul kelguncha ishlatiladigan mablag' va uning manbasi: 20,6 mln so'm, to'lov kechiksa taxminan 38 mln so'm (05): ball qo'shmaydi, lekin usiz iyulda ish boshlanmaydi",
-    "Boshqaruv organining markazlarga bog'liq bo'lmagan a'zolari soni va siyosatlar tasdiqlangan sana (03, 8- va 9-bo'lim): ball qo'shmaydi, lekin usiz ariza berilmaydi",
-    "Yurist javobi: bolalar xonasi, asbob, vaucher puli va 440 mln so'm, 17-banddagi shartnoma (09, 12-qator); mustaqil baholovchi (07); xatdagi sana, elchixona nomi va aloqa (10): ball qo'shmaydi, arizadan oldin shart",
-    "Umumiy hisob: hozir 67 → faqat matn tuzatilsa 74 → faqat egasi ma'lumoti to'ldirilsa 79 → ikkalasi 85 (birga hisoblanganda muammo mezoni 9 dan oshmaydi)"
+    "Avans: 20,6 mln so'm va uning manbasi yoki yuristning «haq to'lovdan keyin» degan javobi (05): ball qo'shmaydi, lekin usiz ariza berilmaydi",
+    "Bayonnoma (shakl: namunalar/03-boshqaruv-organi-bayonnomasi.md): markazni tanlagan bog'liqsiz a'zolar soni, uch siyosat tasdiqlangan sana (03, 8- va 9-bo'lim): ball qo'shmaydi, lekin usiz ariza berilmaydi",
+    "Yurist javobi (09, 12-qator), mustaqil baholovchi (07), Markaziy bank kursi (05), xatdagi sana, elchixona nomi va aloqa (10): ball qo'shmaydi",
+    "Umumiy hisob: hozir 72 → faqat matn tuzatilsa 74 → faqat egasi ma'lumoti to'ldirilsa 84 → ikkalasi 86. Faqat matn bilan 75 ga yetmaydi."
   ],
   "tekshirilgan": "2026-12-22",
-  "urinish": 1
+  "urinish": 2,
+  "oldingi": {
+    "urinish": 1,
+    "ball": 67,
+    "hukm": "otmadi",
+    "kamchiliklar": [
+      "1. 10, «Our most recent contract»: yopildi, bo'linma 02, 03 va 10 da aytilgan",
+      "2. Avans va 3-sentabr (06, 05, 00, 08): yopildi, 20,6 va 38,4 mln so'm to'g'ri; 05 dagi bitta gap 06 ga mos emas (yangi 5-kamchilik)",
+      "3. 440 mln so'mlik chegara (05, 01): yopildi, 407,2 va 530 mln to'g'ri; 03 da hali yo'q (yangi 6-kamchilik)",
+      "4. Vaucher qarorining 17-bandi (03, 02, 10): yopildi",
+      "5. Zo'ravonlik bo'yicha hamkor va elchixonaga bevosita yozish (08, 03): yopildi",
+      "6. Asbob «sovg'a» xavfi: 03 ning 2.2-bandi, 05 va 08 da yopildi, 02, 03 ning xulosasi va 06 da izi qolgan (yangi 1-kamchilik)",
+      "7. Mavzu isboti, 43 va 16 foiz (03): yopildi",
+      "8. «Daromad» chegarasi (03, 02): yopildi, lekin tavsiya qilingan median yaroqsiz chiqdi (yangi 4-kamchilik)",
+      "9. Bozor talabi va tadqiqotlar (03, 06): yopildi",
+      "10. Uchinchi katta odam, 70 soat, 14 o'rin (08, 06, 05): yopildi; pulni o'zgartirmasdan yaxshiroq yechim bor (yangi 2-kamchilik)",
+      "11. Qat'iy ma'muriy ulush (05, 01): yopildi, 14,5, 15,4 va 14,8 foiz to'g'ri",
+      "12. 00: «before we apply», vaucher tushumi, 440 mln: yopildi"
+    ]
+  }
 }

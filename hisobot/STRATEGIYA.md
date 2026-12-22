@@ -43,6 +43,7 @@ Maqsad: tajribali tashkilotga sherik bo'lish. Yetakchi bo'lish hali erta: ma'lum
 - **Chexiya elchixonasi** — o'z nomimizdan, oktabrda (taxmin): [to'plam tayyor](../arizalar/chexiya-elchixonasi-kichik-loyihalar/00-xulosa-uz.md), 426 406 krona (TAXMINIY).
 - **Yaponiya elchixonasi** — maslahat ijobiy bo'lsa: [to'plam](../arizalar/yaponiya-elchixonasi-kusanone/00-xulosa-uz.md), 26 587 dollar (TAXMINIY).
 - **Yevropa Ittifoqi** — hozirgi tanlovda 8-yanvargacha yetakchi topilmasa, tayyor matn keyingi turga saqlanadi.
+- **Latviya tanlovi** — arizani Latviya tashkiloti beradi, O'zbekistondan sherik bo'lishi shart: [yozuv](../fondlar/latviya-taraqqiyot-hamkorligi-grantlari.md). O'tgani 12-fevral – 15-martda bo'lgan, 40–80 ming yevro. 2027-yilda ham shunday bo'lsa, sherik yanvar oxirigacha topilishi kerak.
 - **Sheriklik izlanadigan loyihalar** (ochiq tanlov emas, tanishuvdan boshlanadi):
   - Shveytsariyaning [Toshkent viloyatidagi nodavlat tashkilotlar koalitsiyasi](../fondlar/shveytsariya-fuqarolik-jamiyati-loyihasi.md): kovorking yig'ilish joyi bo'la oladi;
   - [GIZ](../fondlar/giz-ozbekiston-grant-shartnomalari.md), [Helvetas](../fondlar/helvetas-ozbekiston.md) va [DVV International](../fondlar/dvv-international-ozbekiston.md): kasb ta'limi loyihalari;
