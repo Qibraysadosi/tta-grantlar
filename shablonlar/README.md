@@ -8,6 +8,7 @@
 | [fond-qisqa.md](fond-qisqa.md) | mos emas yoki yopiq dastur uchun qisqa yozuv |
 | [tanlov.md](tanlov.md) | muddatli ochiq tanlov |
 | [konsepsiya.md](konsepsiya.md) | loyiha konsepsiyasi (K01–K12) |
+| [narxlar.md](narxlar.md) | byudjet uchun yagona birlik narxlar (TAXMINIY) |
 | [siyosat.md](siyosat.md) | ichki siyosat hujjatlari: tuzilma, umumiy rollar, muddatlar, chegaralar |
 | [ariza/](ariza/) | ariza to'plamining 11 fayli, byudjet CSV va tekshiruv natijasi |
 | [topshiriqlar/](topshiriqlar/) | subagentlarga beriladigan tayyor topshiriqlar |

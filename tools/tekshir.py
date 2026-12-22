@@ -461,6 +461,8 @@ def umumiy_matn_tekshir(h: Hisobot) -> None:
                 h.ogoh(f, "matnda kirill harflari ko'p — natija lotin yozuvida bo'lishi kerak")
             if q := QOLDIQ.search(matn):
                 h.xato(f, f"to'ldirilmagan shablon joyi: {q.group(0)[:60]}")
+            if "[STATISTIKA" in matn:
+                h.ogoh(f, f"to'ldirilmagan statistika joyi: {matn.count('[STATISTIKA')} ta")
             for naqsh, nima in SHAXSIY:
                 if naqsh.search(matn):
                     h.ogoh(f, f"shaxsiy ma'lumot bo'lishi mumkin: {nima}")

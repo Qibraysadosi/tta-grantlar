@@ -54,5 +54,6 @@ Raqamlar va dalillar uchun havolalar ro'yxati (nashr, yil, havola, ochilgan sana
 Qoidalar:
 
 - Statistika: O'zbekiston statistika agentligi, vazirliklar, Jahon banki, XMT, BMT agentliklari, OTB. Har raqam — manba, yil, havola.
-- Kutilgan natija va byudjet — `TAXMINIY`; ular reja, tashkilotning o'tgan natijasi emas.
+- Statistika hali topilmagan bo'lsa: `[STATISTIKA: aniq qaysi ko'rsatkich — qaysi manbadan]`. Umumiy raqamlar banki — `konsepsiyalar/README.md` da; avval shu yerdan olinadi.
+- Kutilgan natija va byudjet — `TAXMINIY`; ular reja, tashkilotning o'tgan natijasi emas. Narxlar — [narxlar.md](narxlar.md) dan, hisobi ko'rsatiladi.
 - Hamkor nomi faqat egasi bergan bo'lsa yoziladi; aks holda «hamkor turi» (masalan, «nogironligi bor shaxslar tashkiloti»).
