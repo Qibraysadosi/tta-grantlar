@@ -1,18 +1,18 @@
 kod,guruh,satr,birlik,miqdor,birlik_narxi,jami,valyuta,asos,belgi
 A1,A,"Koordinator, yarim stavka",oy,5,3500000,17500000,UZS,iyul–noyabr; N02 ning yarmi; 1–4-ish,TAXMINIY
-A2,A,Halollik bo'yicha ekspert,kun,11,900000,9900000,UZS,"shakllar 2, mashg'ulotga tayyorgarlik 1, mashg'ulot 2, yakka yordam 6 (15 NNT × 3 soat); taxmin, N25 bilan bir xil; 2.1–2.4-ish",TAXMINIY
-A3,A,Yurist,kun,7,900000,6300000,UZS,"shakllar 2, mashg'ulot 1 (ikki marta yarim kun), yakka yordam 4 (15 NNT × 2 soat); N25; 2.1–2.5-ish",TAXMINIY
+A2,A,Halollik bo'yicha ekspert,kun,11,900000,9900000,UZS,"shakllar 2, mashg'ulotga tayyorgarlik 1, mashg'ulot 2, yakka yordam 6 (15 NNT × 3 soat, asosan onlayn); taxmin, N25 bilan bir xil; 2.1–2.4-ish",TAXMINIY
+A3,A,Yurist,kun,7,900000,6300000,UZS,"shakllar 2, mashg'ulot 1 (ikki marta yarim kun), yakka yordam 4 (15 NNT × 2 soat, asosan onlayn); N25; 2.1–2.5-ish",TAXMINIY
 A4,A,"Buxgalter, oyiga 16 soat",oy,4,800000,3200000,UZS,avgust–noyabr; soati 50 000 (N03: 4 mln ÷ 80 soat); 5-ish,TAXMINIY
-A5,A,Mustaqil kuzatuvchi,kun,4,900000,3600000,UZS,"boshlang'ich varaqlar 1, sinov savollari 1, yakuniy tekshiruv va xulosa 2; N04; 1.4, 3.4, 4.2-ish",TAXMINIY
-B1,B,"Zal ijarasi: 35–40 o'rin, zinasiz kirish, ekran",kun,3,600000,1800000,UZS,"ikki mashg'ulot va yakuniy uchrashuv; taxmin; 2.2, 2.4, 4.4-ish",TAXMINIY
+A5,A,Mustaqil kuzatuvchi,kun,4,900000,3600000,UZS,"boshlang'ich varaqlar 0,5 (5 tasi, surat bo'yicha), sinov savollari 0,5, joyida tekshiruv 2 (kuniga qo'shni tumanlardagi 3 ta NNT), qolgan hujjatlar, to'lovlar ro'yxati va xulosa 1; N04; 1.4, 3.4, 4.2-ish",TAXMINIY
+B1,B,"Zal ijarasi: 35–40 o'rin, zinasiz kirish, ekran",kun,3,1200000,3600000,UZS,"ikki mashg'ulot va yakuniy uchrashuv; N44 × 2 (N44 — 15–20 kishilik zal); 2.2, 2.4, 4.4-ish",TAXMINIY
 B2,B,Choy va yengil ovqat,kishi-kun,110,35000,3850000,UZS,"2 kun × 35 kishi, yakuniy uchrashuv 40 kishi; N16; 2.2, 2.4, 4.4-ish",TAXMINIY
-B3,B,"Mahalla uchrashuvi: suv, savol kartasi, varaqa",kishi,240,5000,1200000,UZS,12 uchrashuv × 20 kishi; taxmin; 3.3-ish,TAXMINIY
-C1,C,"To'plamni sahifalash, 20 bet",to'plam,1,2000000,2000000,UZS,"4 qoida, ish shakllari, halollik varag'i; taxmin; 4.3-ish",TAXMINIY
-C2,C,Chop etish: mashg'ulot varaqlari va yakuniy to'plam,nusxa,40,35000,1400000,UZS,"varaqlar 10 000 + to'plam 25 000; taxmin; 2.2, 2.4, 4.3-ish",TAXMINIY
-C3,C,"E'lon taxtasi, QR-kod va murojaat qutisi",to'plam,15,200000,3000000,UZS,taxta 120 000 + quti 80 000; taxmin; 3.2-ish,TAXMINIY
+B3,B,"Mahalla uchrashuvi: suv, savol kartasi, varaqa",kishi,240,5000,1200000,UZS,12 uchrashuv × 20 kishi; N48; 3.3-ish,TAXMINIY
+C1,C,"To'plamni sahifalash, 20 bet",to'plam,1,2000000,2000000,UZS,"4 qoida, ish shakllari, halollik varag'i; N45; 4.3-ish",TAXMINIY
+C2,C,Chop etish: mashg'ulot varaqlari va yakuniy to'plam,nusxa,40,35000,1400000,UZS,"varaqlar 10 000 + to'plam 25 000; N46; 2.2, 2.4, 4.3-ish",TAXMINIY
+C3,C,"E'lon taxtasi, QR-kod va murojaat qutisi",to'plam,15,200000,3000000,UZS,taxta 120 000 + quti 80 000; N47; 3.2-ish,TAXMINIY
 C4,C,Ochiqlik sahifasi va onlayn varaqni dasturlash,soat,40,100000,4000000,UZS,mavjud saytga bo'lim qo'shiladi; N06 dagi soat narxi; 3.1-ish,TAXMINIY
-C5,C,"Qisqa video, 5 daqiqadan",dona,4,750000,3000000,UZS,"har qoidaga bittadan; N18: 10 daqiqa 1,5 mln; 4.3-ish",TAXMINIY
+C5,C,"Qisqa video, 3 daqiqadan",dona,4,450000,1800000,UZS,"har qoidaga bittadan; N18: 10 daqiqa 1,5 mln; 4.3-ish",TAXMINIY
 D1,D,"Qatnashchilar yo'lkirasi, borib-kelish",safar,60,60000,3600000,UZS,"30 kishi × 3 kun, uchdan ikkisi boshqa tumandan; N38; 2.2, 2.4, 4.4-ish",TAXMINIY
-D2,D,"Koordinator, ekspert va kuzatuvchi safarlari",safar,33,60000,1980000,UZS,"NNTlarga 15, uchrashuvlarga 12, tekshiruvga 6; N38; 2.3, 3.3, 4.2-ish",TAXMINIY
+D2,D,Koordinator va kuzatuvchi safarlari,safar,33,60000,1980000,UZS,"NNTlarga 15 va uchrashuvlarga 12 (koordinator), tekshiruvga 6 (kuzatuvchi); N38; 2.3, 3.3, 4.2-ish",TAXMINIY
 E1,E,"Moslashtirish: imo-ishora tarjimoni, yirik shrift, yordamchi yo'lkirasi",soat,15,150000,2250000,UZS,"3 kun, 6 + 6 + 3 soat; N08. Tarjimon kerak bo'lmasa, shu summa boshqa moslashtirishga ketadi; 2.2, 2.4, 4.4-ish",TAXMINIY
 E2,E,Aloqa va bank xarajati,oy,4,400000,1600000,UZS,avgust–noyabr; N42; 5-ish,TAXMINIY

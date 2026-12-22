@@ -16,7 +16,7 @@ Ariza shakli: ochiq. Nizomning 1-ilovasi (loyiha arizasi) va 2-ilovasi (ma'muriy
 | 4 | Loyihani o'zi yuritadi, vositachi bo'lmaydi; hamkor mumkin | 3.5-band | bajarilgan | hamkorga pul o'tkazilmaydi |
 | 5 | To'rt yo'nalishdan biriga mos | 2.2-band | bajarilgan | 4-yo'nalish, asosi pastda |
 | 6 | Muddat 6 oygacha | 1-ilova | bajarilgan | 5,5 oy |
-| 7 | 6 000 dollargacha | e'lon | bajarilgan | 70 180 000 so'm ≈ 5 814 dollar (TAXMINIY) |
+| 7 | 6 000 dollargacha | e'lon | bajarilgan | 70 780 000 so'm ≈ 5 864 dollar (TAXMINIY) |
 | 8 | Ikki shakl, o'zbek yoki rus tilida, e-pochta orqali | 7.3-, 7.4-bandlar | egasidan kerak | loyiha arizasi matni tayyor (03, 1–11-bo'limlar), ma'muriy shaklda sizning ma'lumotingiz yetishmaydi (09, B qism) |
 | 9 | Loyiha matnidan tashkilotni tanib bo'lmaydi | 3.4-, 7.3-bandlar | bajarilgan | nima yozilmasligi nizomda sanab berilmagan, hudud nomini esa shaklning o'zi so'raydi; tekshiruv ro'yxati pastda |
 | 10 | Onlayn axborot yig'ilishida qatnashish | e'londa majburiy; nizom, 6.5-bandda faqat ball teng kelganda hisobga olinadi | egasidan kerak | qattiqrog'i olinadi: yig'ilishga kiring |
@@ -32,11 +32,11 @@ Tijorat tashkiloti va jismoniy shaxs qatnasha olmaydi (e'lon). Bitta tashkilot n
 | **4. Joylarda, mahalla darajasida oldini olish** | mahallada aholi bilan ishlaydigan 15 ta NNT; 12 ta uchrashuv; eshikdagi taxta va quti; qoida aynan yordam va xarid qarorini qamraydi | mahalla yig'inining o'z ishi o'zgarmaydi | **tanlandi:** butun byudjet shu yo'nalishga ishlaydi |
 | 2. Raqamli yechimlar va ochiqlik vositalari | ochiqlik sahifasi, onlayn varaq, QR-kod, video | dasturlashga pulning 5,7 foizi ketadi, asosiy ish raqamli emas; bu yo'nalishda ilova va platformalar bilan raqobat bo'ladi (taxmin) | zaxira |
 | 3. Halollik va ayollarning iqtisodiy faolligi | 15 ayol qatnashchi, kamida 5 ta ayol rahbarli NNT | ayol tadbirkor duch keladigan to'siq bilan ishlanmaydi | mos emas |
-| 1. Qonun yaratishda ishtirok | NNTlar ko'p adashgan 10 ta savol adliya organiga beriladi | qonun loyihasi bilan ish yo'q | mos emas |
+| 1. Qonun yaratishda ishtirok | NNTlar ko'p xato qiladigan 10 ta masala adliya organiga beriladi | qonun loyihasi bilan ish yo'q | mos emas |
 
 4-yo'nalishda raqamli vosita qo'shimcha kuch beradi: «Innovatsiya» mezoni 15 ball, u hamma yo'nalishga bir xil qo'llanadi.
 
-**2027-yilda yo'nalishlar o'zgarsa** (2025- va 2026-yilda har xil bo'lgan): «joylarda» yo'nalishi bo'lmasa, 2-yo'nalish olinadi. Unda 03 ning 1-, 3- va 7-bo'limida sahifa birinchi o'ringa chiqadi, C5 dagi 3 mln so'm C4 ga o'tadi (dasturlash 40 o'rniga 70 soat).
+**2027-yilda yo'nalishlar o'zgarsa** (2025- va 2026-yilda har xil bo'lgan): «joylarda» yo'nalishi bo'lmasa, 2-yo'nalish olinadi. Unda 03 ning 1-, 3- va 7-bo'limida sahifa birinchi o'ringa chiqadi, C5 dagi 1,8 mln so'm C4 ga o'tadi (dasturlash 40 o'rniga 58 soat).
 
 ## Ariza bo'limlari va chegaralar
 
@@ -45,14 +45,14 @@ Loyiha arizasi 11 bo'limdan iborat, 03-faylda raqamlari bir xil. Umumiy bet, bel
 | Bo'lim | Nima so'raladi | Chegara | Bizda |
 |---|---|---|---|
 | 1 | nomi, yo'nalishi, hududi, davri, summasi | 6 oygacha; so'mda | 5,5 oy |
-| 2 | muammo, korrupsiya xavflari, guruh uchun ahamiyati, hudud | qisqa tavsif 150 so'zgacha | 2.1-band, 130 so'zdan kam |
+| 2 | muammo, korrupsiya xavflari, guruh uchun ahamiyati, hudud | qisqa tavsif 150 so'zgacha | 2.1-band, 141 so'z; bo'sh joylar to'lgach qayta sanaladi |
 | 3 | bitta maqsad, o'lchanadigan vazifalar | 3 vazifagacha | 1 va 3 |
 | 4 | guruh, nega u, qamrov | — | 15 NNT, 30 kishi, 240 aholi |
 | 5 | tadbirlar jadvali | shaklda 4 bo'sh qator | 4 tadbir |
 | 6 | miqdor va sifat natijalari, ta'sir | — | 8 ko'rsatkich |
 | 7 | yangiligi, raqamli yechim, usullar | — | bor |
 | 8 | davlat organlari bilan hamkorlik (bo'lsa) | — | taklif, kelishuv hali yo'q |
-| 9 | xavf va choralar | — | 6 ta |
+| 9 | xavf va choralar | — | 8 ta |
 | 10 | natijadan keyingi foydalanish, kengayish | — | bor |
 | 11 | soddalashtirilgan byudjet, 5 modda | so'mda | bor |
 
@@ -62,18 +62,20 @@ Ma'muriy shakl 6 bo'limdan iborat: 09-fayl, B qism. 02, 04, 06, 07 va 08-fayllar
 
 Ikki bosqich ballari qo'shiladi. O'tish bali yozilmagan, batafsil ballar arizachiga aytilmaydi, qaror qat'iy (nizom, 6-bo'lim).
 
-| Mezon | Ball | Nimaga qaraladi | Javob qayerda | Hozirgi kuchi (ishchi baho) |
+| Mezon | Ball | Nimaga qaraladi | Javob qayerda | 1-mustaqil baho (tuzatishgacha) |
 |---|---|---|---|---|
-| *Texnik ko'rik (kotib)* | *30* | | | |
-| Moslik va to'liqlik | 10 | shakl, to'liqlik, nomsizlik | 03 va 09 butunicha; quyidagi ro'yxat | kuchli, 09 to'ldirilsa |
-| Tashkiliy va boshqaruv salohiyati | 10 | tajriba, xodimlar, moliya, hisobdorlik | 09, B qism, 2–5-bandlar | **zaif:** egasining ma'lumoti kerak |
-| Byudjet va muddat realligi | 10 | asos, tadbirga moslik, vaqt, tejamkorlik | 03, 5- va 11-bo'lim; 05; 06 | kuchli, narx takliflari yo'q |
-| *Komissiya bahosi* | *70* | | | |
-| Muammoning dolzarbligi | 15 | tanlov maqsadi, hudud, korrupsiya xavfi, guruh uchun ahamiyati | 03, 2- va 4-bo'lim | o'rta: viloyat raqami va so'rov yo'q |
-| Innovatsiya va yondashuv | 15 | yangilik, raqamli vosita, amaliy usul, yangi ochiqlik mexanizmi | 03, 7-bo'lim (5-bo'lim, 3-tadbir) | kuchli |
-| Sifat va bajariluvchanlik | 15 | mantiq, aniq maqsad, real reja, xavflar | 03, 3-, 5- va 9-bo'lim; 04, 06, 08 | kuchli |
-| Ta'sir va qamrov | 15 | oldini olishga hissa, guruhlar, chuqurlik, aniq mahsulot | 03, 4- va 6-bo'lim; 07 | kuchli |
-| Barqarorlik va institutsional ta'sir | 10 | moliyadan keyin, mavjud jarayonga kirish, davlat organi salohiyati, kengayish | 03, 8- va 10-bo'lim | o'rta: adliya boshqarmasining fikri yo'q |
+| *Texnik ko'rik (kotib)* | *30* | | | *16* |
+| Moslik va to'liqlik | 10 | shakl, to'liqlik, nomsizlik | 03 va 09 butunicha; quyidagi ro'yxat | 6: ma'muriy shakl to'lmagan |
+| Tashkiliy va boshqaruv salohiyati | 10 | tajriba, xodimlar, moliya, hisobdorlik | 09, B qism, 2–5-bandlar | **3:** tajriba, jamoa va moliya dalili yo'q |
+| Byudjet va muddat realligi | 10 | asos, tadbirga moslik, vaqt, tejamkorlik | 03, 5- va 11-bo'lim; 05; 06 | 7: narx takliflari yo'q |
+| *Komissiya bahosi* | *70* | | | *50* |
+| Muammoning dolzarbligi | 15 | tanlov maqsadi, hudud, korrupsiya xavfi, guruh uchun ahamiyati | 03, 2- va 4-bo'lim | 10: viloyat raqami va so'rov yo'q |
+| Innovatsiya va yondashuv | 15 | yangilik, raqamli vosita, amaliy usul, yangi ochiqlik mexanizmi | 03, 7-bo'lim (5-bo'lim, 3-tadbir) | 12 |
+| Sifat va bajariluvchanlik | 15 | mantiq, aniq maqsad, real reja, xavflar | 03, 3-, 5- va 9-bo'lim; 04, 06, 08 | 11: vaqt taqsimoti va tekshiruv tartibi, tuzatildi |
+| Ta'sir va qamrov | 15 | oldini olishga hissa, guruhlar, chuqurlik, aniq mahsulot | 03, 4- va 6-bo'lim; 07 | 10: amaldagi o'zgarish isboti, tuzatildi |
+| Barqarorlik va institutsional ta'sir | 10 | moliyadan keyin, mavjud jarayonga kirish, davlat organi salohiyati, kengayish | 03, 8- va 10-bo'lim | 7: adliya boshqarmasining javobi yo'q |
+
+Jami 66 ball. Baholovchi hisobicha, matn tuzatilsa 71, egasining ma'lumoti ham to'ldirilsa 83 bo'ladi; bizning chegara — 75.
 
 Komissiyada UNDP, Agentlik va jamoatchilik kengashi vakillari, kamida 7 kishi (4.2-band). Ball teng kelsa, axborot yig'ilishida qatnashgani hisobga olinadi (6.5-band).
 
@@ -81,7 +83,7 @@ Komissiyada UNDP, Agentlik va jamoatchilik kengashi vakillari, kamida 7 kishi (4
 
 | Qoida (2026) | Bizda |
 |---|---|
-| Eng ko'pi 6 000 dollar (e'lon); shakl so'mda | 70 180 000 so'm; kurs zaxirasi 3,1 foiz |
+| Eng ko'pi 6 000 dollar (e'lon); shakl so'mda | 70 780 000 so'm; kurs zaxirasi 2,3 foiz |
 | Besh modda: xodim va ekspertlar, tadbirlar, materiallar, safarlar, boshqa | 05, 1-bo'lim shu tartibda |
 | Modda foizi, taqiqlangan xarajat, o'z hissa — yozilmagan | jihoz, rahbar haqi va ma'muriy foiz so'ralmadi |
 | Pul UNDP tartibi va qonun bo'yicha sarflanadi (3.6-band) | xarid tartibi 05, 5-bo'limda |
@@ -124,6 +126,7 @@ E'londan ariza muddatigacha uch hafta bo'lgan. Shuning uchun quyidagilar oldin q
 4. Agentlik yoki Adliya vazirligining NNTlar uchun tayyor ichki qoida namunasi bormi [TEKSHIRILSIN]. Bo'lsa, 03 ning 7-bo'limida nomi yoziladi.
 5. Viloyatda NNTlar soni: bitta qidiruvda topilmadi, adliya boshqarmasidan so'raladi.
 6. Pul nechta bo'lib to'lanadi: yozilmagan. Bo'lib to'lansa, 06-fayldagi reja qayta ko'riladi.
+7. Taxtaga yoziladigan agentlik murojaat manzili va telefoni [TEKSHIRILSIN]: agentlik saytidan olinadi.
 
 [n]: https://www.undp.org/sites/g/files/zskgke326/files/2026-04/ru_regulations_lv_grants_ac-26_approved.pdf
 [e]: https://www.eeas.europa.eu/delegations/uzbekistan/small-grants-competition-anti-corruption-initiatives-among-civil-society-institutions_en

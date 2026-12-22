@@ -3,35 +3,34 @@
 | | |
 |---|---|
 | Tanlov | [oylik kichik grant](https://www.awesomefoundation.org/en/chapters/disability) |
-| Summa | 1 000 dollar ≈ 12,07 mln so'm; taqsimoti TAXMINIY |
+| Summa | 1 000 dollar ≈ 12,07 mln so'm (TAXMINIY) |
 | Muddat | 2027-yil 1–10-fevral; tezkor yo'l: 1–10-yanvar |
-| Yutish ehtimoli | past: 2026-yil mayigacha 13 500 dan ortiq arizadan 113 tasi olgan, 120 tadan biri |
+| Yutish ehtimoli | past: 13 500 dan ortiq arizadan 113 tasi olgan, 120 tadan biri |
 | Tayyorlik | matn tayyor; hamkor va eshitmaydigan rahbar yo'q |
-| Donor ko'zi bilan tekshiruv | 64 ball (1-mustaqil baho, chegara 75); kamchiliklar tuzatildi, 2-baho kutilyapti |
+| Donor ko'zi bilan tekshiruv | 64 → 72 ball (ikki mustaqil baho, chegara 75); qolgan kamchiliklar tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 90 (baholovchi hisobi) |
 
 ## Bugun bitta ish
-[Tayyor xatni](10-kuzatuv-xati.md) to'ldirib, ikki tashkilotga bir kunda yuboring: eshitmaydiganlar tashkiloti va nogironligi bor tadbirkor ayollarning viloyat assotsiatsiyasi. Aloqalarini Nurafshondagi «NNT va do'stlik uyi»dan so'rang.
+1. **Avval ikki qaror:** UZTIRA 30 soatcha haqsiz yordam beradimi; eshitmaydigan rahbarning arizaga ketadigan 4 soatiga 400 ming so'm to'laysizmi.
+2. **Aloqa:** Nurafshondagi «NNT va do'stlik uyi»dan eshitmaydiganlar tashkiloti va nogironligi bor tadbirkor ayollarning viloyat assotsiatsiyasini so'rang.
+3. **Xat:** [tayyor matnni](10-kuzatuv-xati.md) ikkalasiga bir kunda yuboring.
 
 ## Keyin
-- **28-dekabrgacha** rahbar yozma «ha» desa, 5–8-yanvarda topshiriladi (tezkor yo'l).
-- **25-yanvargacha:** uchrashuvlar, rahbarning yozma «ha»si.
-- **5-fevralgacha:** matn, ikki kichik sinov, narx, xona.
-- **8-fevralgacha:** hamkor yoki rahbarning o'zi topshiradi.
+- **25-yanvargacha:** uchrashuvlar, eshitmaydigan rahbarning yozma «ha»si. 28-dekabrgacha bo'lsa, 5–8-yanvar ham mumkin.
+- **5-fevralgacha:** matn, ikki sinov, narx, xona.
+- **1–8-fevral:** hamkor yoki rahbar topshiradi, bir marta. 1–10-sanadan tashqari kelgani ko'rilmaydi.
 
 ## Sizdan kerak
-1. Rahbar: roziligi va o'z so'zi ([ariza](03-toliq-ariza.md), 1- va 3-javob): +9 ball.
+1. Eshitmaydigan rahbar: roziligi, o'z so'zi ([ariza](03-toliq-ariza.md), 1- va 3-javob): +9 ball.
 2. Hamkorning «ha»si (o'sha fayl, «Applicant»): +4 ball.
-3. Uchrashuvga tarjimon haqi: 300 ming so'mcha, TAXMINIY.
-4. Videograf va tarjimon narxi ([byudjet](05-byudjet.md)); zinasiz bepul xona (ariza, 5-javob).
-5. Qaroringiz (xatdagi qavslar): UZTIRA 30 soatcha haqsiz yordam beradimi; rahbarning arizaga ketgan vaqtiga 400 ming so'm to'laysizmi.
-6. Rahbarning o'zi topshirsa: soliq bo'yicha yurist javobi ([talablar](01-talablar.md), B yo'li).
+3. Uchrashuvga tarjimon haqi, 300 ming so'mcha (TAXMINIY): xat va'da qiladi.
+4. Videograf va tarjimon narxi ([byudjet](05-byudjet.md)); zinasiz bepul xona.
+5. Rahbarning o'zi topshirsa: soliq haqida yurist javobi ([talablar](01-talablar.md)).
 
-## Loyiha va nega shu fond
-Fond nogironligi bor odamlar boshqaradigan ishni afzal ko'radi. Eshitmaydigan rahbar va ikki yosh 12 haftada o'zbek imo-ishora tilida to'rtta uch daqiqalik ochiq dars tayyorlaydi: sun'iy intellekt va onlayn ishda birinchi qadamlar. O'n bir eshitmaydigan odam haq oladi (473 dollar); qaror va kanal ularniki. Maqsad: 300 ko'rish.
+## Loyiha, nega shu fond
+Fond nogironligi bor odamlar boshqaradigan ishni afzal ko'radi. Eshitmaydigan rahbar va ikki yosh 12 haftada o'zbek imo-ishora tilida to'rtta uch daqiqalik dars tayyorlaydi: sun'iy intellekt va onlayn ishda birinchi qadamlar. O'n bir eshitmaydigan odam haq oladi (473 dollar); qaror va kanal ularniki. Maqsad: 300 ko'rish.
 
 ## Zaif joylari
 - Matnni eshitmaydigan odam ko'rmagan. Rahbarsiz topshirmang.
-- Pul qanday kelishi rasmiy sahifalarda yozilmagan.
-- Shakl ko'rilmagan.
+- Pul yo'li va shakl maydonlari noma'lum.
 
-Hech narsa yuborilmagan. [Ish rejasi](06-ish-rejasi.md).
+Hech narsa yuborilmagan. [Reja](06-ish-rejasi.md).

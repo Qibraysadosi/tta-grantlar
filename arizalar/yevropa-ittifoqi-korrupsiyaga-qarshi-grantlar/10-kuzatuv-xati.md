@@ -8,7 +8,7 @@
 
 Hurmatli tanlov kotibiyati!
 
-O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) «Halol tashkilot» loyihasi bilan tanlovda qatnashadi. Yo'nalish — joylarda korrupsiyaning oldini olish. So'raladigan summa — 70 180 000 so'm, muddat — 5,5 oy.
+O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) «Halol tashkilot» loyihasi bilan tanlovda qatnashadi. Yo'nalish — joylarda korrupsiyaning oldini olish. So'raladigan summa — 70 780 000 so'm, muddat — 5,5 oy.
 
 Kichik nodavlat tashkilotda pul, xarid va yordam ro'yxati haqidagi qaror bir-ikki kishining qo'lida qolishi mumkin. Loyiha Toshkent viloyatidagi 15 ta shunday tashkilotga to'rtta qisqa qoidani yozib, amalda ishlatishga yordam beradi. Rejaga ko'ra kamida 12 tasi qoidalarni tasdiqlaydi, tushum va sarfini aholiga ochiq ko'rsatadi va o'z mahallasida uchrashuv o'tkazadi. Natijani mustaqil kuzatuvchi tekshiradi, shakllar hammaga bepul ochiladi.
 

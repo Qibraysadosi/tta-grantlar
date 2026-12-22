@@ -13,11 +13,11 @@ To'ldirilgan hujjat, manzil, telefon va bank ma'lumotini bu repoga yuklamang: u 
 | 5 | Hisobvaraq haqida bank ma'lumotnomasi | shu | bank blankida | noma'lum | hisobchi |
 | 6 | Rahbar shaxsini tasdiqlovchi hujjat nusxasi | shu | faqat tashkilotchiga beriladi | noma'lum | rahbar |
 | 7 | To'rt siyosat va tasdiqlash bayonnomasi | so'ralmagan; 03 va 08 shunga tayanadi | o'zbekcha | loyiha, tasdiqlanmagan | [siyosatlar](../../tashkilot/siyosatlar/README.md), [bayonnoma namunasi](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md) |
-| 8 | Adliya boshqarmasining fikri | ixtiyoriy | xat | noma'lum | egasi so'raydi |
+| 8 | Adliya boshqarmasining javobi: shakllarga fikr berishi, viloyatdagi NNTlar soni | ixtiyoriy | xat; sanasi, raqami va imzolagan odam 03 ga yozilmaydi | noma'lum | egasi so'raydi |
 | 9 | Jamoa ma'lumoti: koordinator, ekspert, yurist, buxgalter | ichki, B2 va B4 uchun | bir odam — bir bet | noma'lum | [shakl](../../tashkilot/namunalar/06-jamoa-malumoti.md) |
 | 10 | «Hamkorlik maydoni» natijalari | ichki, B3 uchun | son va isboti | noma'lum | [shakl](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
 | 11 | 10 ta NNT so'rovi jadvali | ichki, 03 ning 2.1-bandi uchun | ismsiz | hali o'tkazilmagan | 07-fayl, 5-bo'lim |
-| 12 | Narx takliflari: ekspert, yurist, sahifa, video, taxta | ichki | ekspert va yuristga uchtadan, qolganiga ikkitadan | yo'q | sotuvchilar |
+| 12 | Narx takliflari: ekspert, yurist, 35–40 o'rinli zal, sahifa, video, taxta | ichki | ekspert va yuristga uchtadan, qolganiga ikkitadan | yo'q | sotuvchilar |
 | 13 | Yurist javobi: ustavga moslik; UNDP puli kelishuvdan ozodmi | ichki | yozma | noma'lum | yurist |
 
 ## B qism. Ma'muriy shakl
@@ -59,7 +59,7 @@ Vazifalar: koordinator tashkilotlar bilan ishlaydi, sanaydi va hisobot yozadi; e
 |---|---|
 | Buxgalter | [EGASI TO'LDIRADI: shtatdami yoki shartnoma bilanmi, necha yil tajribasi, NNT yoki grant hisobini yuritganmi] |
 | Grant boshqarish tajribasi | bo'linmaning yuqoridagi 340 000 000 so'mlik davlat buyurtmasi. Boshqa mablag'lar: [EGASI TO'LDIRADI: grant nomi, summasi, yili yoki «bo'lmagan»; oxirgi ikki yilgi yillik byudjet] |
-| Pul nazorati | to'lovni koordinator so'raydi, rais tasdiqlaydi, buxgalter o'tkazadi; grant uchun alohida hisob yuritiladi |
+| Pul nazorati | loyihada to'lovni koordinator so'raydi, rais tasdiqlaydi, buxgalter o'tkazadi; grant uchun alohida hisob yuritiladi. Raisga tegishli to'lovni boshqaruv organining unga bog'liq bo'lmagan a'zosi tasdiqlaydi |
 
 ### 5. Hamkorlar
 
@@ -78,6 +78,8 @@ Loyihadan pul oladigan hamkor yo'q. Viloyat adliya boshqarmasidan fikr so'raladi
 ## C qism. Egasi uchun eslatma
 
 - **Kim nomidan.** Ariza assotsiatsiyaning o'zidan beriladi (tavsiya). Buyurtmani esa bo'linma yutgan, shuning uchun B3 da shunday yozilgan. Bo'linma maqomi — [2-savol](../../SAVOLLAR.md).
+- **To'rt siyosat.** Shartnomani kutmang, arizadan oldin tasdiqlang: NNTlarga o'rgatiladigan qoida avval o'zingizda ishlashi kerak. Tasdiqlangach, 03-faylning 5-bo'limidagi «Izoh» bo'yicha matn o'zgaradi.
+- **Sizga bog'liq bo'lmagan a'zo.** Boshqaruv organida bunday odam bo'lmasa, uch kishilik hay'at (03, 4-bo'lim) va raissiz qaror (08) ishlamaydi: sizga aloqasi yo'q tashqi mutaxassis kerak bo'ladi.
 - **Takror bo'lmasin.** [Hokimlikka taklif](../tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) ham 10 ta NNTning ichki tartibini tasdiqlashni ko'zda tutadi. Ikkalasi ham qabul qilinsa, NNTlar ro'yxati va yurist soatlari yozma ajratiladi. «Hamkorlik maydoni» seminarlari bu byudjetga yozilmagan.
 - **So'rov.** 07-faylning 5-bo'limidagi qo'ng'iroqni sizga taklif bergan NNTlardan boshlang: ular o'nga yaqin.
 - **Zal.** Kovorking markazi 2027-yilda ishlab tursa, 35 kishi sig'sa va zinasiz kirilsa, mashg'ulot bepul o'tadi: 05-faylning 4-bo'limidagi «Zal» bandi.

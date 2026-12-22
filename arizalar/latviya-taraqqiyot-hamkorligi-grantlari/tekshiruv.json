@@ -1,0 +1,126 @@
+{
+  "ball": 63,
+  "hukm": "otmadi",
+  "mezonlar": {
+    "moslik": 15,
+    "muammo": 7,
+    "yondashuv": 14,
+    "salohiyat": 5,
+    "tasir": 9,
+    "byudjet": 6,
+    "monitoring": 4,
+    "shakl": 3
+  },
+  "majburiy": {
+    "faktlar": true,
+    "statistika": true,
+    "byudjet_belgisi": true,
+    "shakl": true
+  },
+  "kuchli_tomonlar": [
+    "Byudjet arifmetikasi to'g'ri: 27 satr skript bilan qayta hisoblandi, md va csv bir xil, jami 20 771 yevro. A, B, C to'lov yo'llari, 1 296 yevrolik guruh narxi va matndagi summalar ham mos.",
+    "Zaif joylar ochiq aytilgan: yetakchi topilmagan, nizom va shakl o'qilmagan, kichik biznes loyihasi hujjatlashtirilmagan, buyurtmani bo'linma yutgan. Rais bilan bog'liq markazlarga vazifa ham, pul ham berilmaydi.",
+    "Adliya organi kelishuviga ketadigan 45 kun rejaga kiritilgan: uchta kechikish holati, zaxira dars davri, uchta to'lov yo'li.",
+    "Statistika manbali va chegarasi bilan berilgan: Jahon banki so'rovida 5 dan kam xodimli firmalar yo'qligi aytilgan. Tekshirilgan raqamlar (14,2; 19,3; 36,2; 12,3; 17,3; 90; 77 foiz) statistika.md va K12 bilan mos.",
+    "Natija ish joyida tekshiriladi: 3 soatlik yordam, imzolangan varaq, 9 biznesga mustaqil tashrif, 35 foizlik qaror chegarasi.",
+    "Yetakchi uchun tayyor yetti band (03, 18-bo'lim) va uning sohasiga moslash jadvali (8-bo'lim) bor.",
+    "Xat qisqa: 162 so'z va bitta moslashuvchi gap. «NOT SENT» deb belgilangan, oluvchilarning O'zbekiston bo'yicha rejasi noma'lumligi aytilgan."
+  ],
+  "zaif_tomonlar": [
+    {
+      "fayl": "01-talablar.md",
+      "joy": "boshidagi izoh va «Pul yo'li» bo'limi; natijasi 02 (5-bo'lim, uchinchi band) va 03 (12-bo'lim) ga ko'chadi",
+      "muammo": "Eng katta ochiq savol — grantning bir qismini O'zbekistondagi sherikka o'tkazish mumkinmi. Javob 2026-yilgi nizom yoki savol-javoblarda bo'lishi mumkin. Ikkala havola bizda bor, lekin hujjatlar ochilmagan, taklif esa savolni yetakchidan vazirlikka berishni so'raydi. Latviya tashkiloti hujjatni o'zi ochadi; javob o'sha yerda bo'lsa, tayyorgarligimizga ishonmaydi. Ma'muriy foiz, audit, ariza shakli va tili ham shu sababli noma'lum.",
+      "tavsiya": "11-yanvardan oldin nizom va savol-javoblarni o'qing. Keyin 02, 5-bo'limning uchinchi bandi («ask the Ministry whether a partner may receive part of the grant…») natijaga qarab shu uch matndan biriga almashadi. Ruxsat bo'lsa: «The 2026 regulations (point …) allow part of the grant to go to a partner in the project country. We plan two payments; please check that the 2027 rules say the same.» Taqiq bo'lsa: «The 2026 regulations (point …) do not allow payments to a partner in the project country. You would pay the trainers, rooms and staff here directly; the budget shows the split.» Javob topilmasa: «We read the 2026 announcement, regulations and questions and answers and found no rule on paying a partner in the project country. Please ask the Ministry when the call opens. If the answer is no, you would pay the trainers, rooms and staff here directly; the budget shows the split.» Band raqami hujjatdan yoziladi. Hujjat o'qilmasdan bu matnlardan birortasi qo'yilmaydi."
+    },
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "boshidagi jadvaldan keyin va 5-bo'lim («What we ask of you, and what you would get»)",
+      "muammo": "Yetakchi bu matn bilan ikki kunda qaror qila olmaydi. Vazifasi va foydasi yozilgan, lekin necha kunlik ish ekani yo'q: ekspert kuni ham, boshqaruv kuni ham aytilmagan. Qaror uchun kerak to'rt narsa (nima so'raladi, qancha pul qoladi, qaysi xavflar bor, qachongacha javob) hujjat bo'ylab sochilgan.",
+      "tavsiya": "Jadvaldan keyin qo'shing: «**In short.** *We ask* you to be the applicant, hold the contract with the Ministry and give about 10 expert days. *You would have* about €39,200 of a €60,000 project for your own work; the total is yours to set. *Know three things first:* the 2026 announcement does not say whether a partner may be paid; classes cannot start before September; we have no documented small-business project. *Reply:* a 30-minute call by 29 January, a written yes or no by 5 February.» 5-bo'limning birinchi ro'yxatidan keyin: «**Your time, by our own count:** about 10 expert days (outline and course review 2, preparing the training 2, eight hours online 1, the visit to Nurafshon with travel 4, two question sessions and the review after round 1 together 1) and about 2 days a month for management, reports, expense checks and the seat on the selection panel. Please correct this with your own rates.» Kunlar rejadagi ishlardan chiqarilgan taxmin: yozuvchi 03, 7- va 8-bo'lim bilan solishtirsin. Uzunlik oshmasligi uchun 9-bo'limning birinchi ikki bandi olib tashlanadi, ular qutida bor."
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "«Our part inside the whole project» va «Cost per business»; shu gap 02 (6-bo'lim) va 03 (16-bo'lim) da ham",
+      "muammo": "231 yevro — faqat bizning qism. Vazirlik baholovchisi butun loyihani bo'ladi: 60 000 ÷ 90 = 667 yevro. Pulning 65 foizi (39 229 yevro) Latviyada qoladi va u nimaga ketishi hisoblanmagan. 60 000 ish hajmidan emas, 2026-yilgi oraliqning o'rtasidan olingan. Kichik xato: B12 asosida ro'yxatda og'zaki tarjimon narxi yo'q deyilgan, u bor (N49).",
+      "tavsiya": "02, 6-bo'lim, «About €39,200 would remain for your team, expert, visit, audit and publicity.» o'rniga: «The €60,000 is only the middle of the 2026 range. Counted over the whole project, one business would then cost about €667. At the €40,000 minimum, with the same six groups, it would be about €444, and about €19,200 would be left for your team, expert, visit, audit and publicity. We suggest starting from your real costs, not from the range.» 05 va 03 dagi «Cost per business» bandiga: «This is our part only: over a whole project of €60,000 it is about €667, over €40,000 about €444.» B12 asosida (md va csv) «N08 used as a proxy: the list has no rate for spoken interpretation» → «N49», izohda «N01–N41» → «N01–N51». Summa o'zgarmaydi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "12-bo'lim («How our part can be paid»); 05, «Payment routes»; 08, 2-xavf",
+      "muammo": "Pul o'tkazib bo'lmaydigan variant bor, lekin unda «the work and the total stay the same» deyish asossiz. Uch narsa ochiq: chet eldan to'langan haqning solig'ini kim to'laydi (01 da yuristga 4-savol, yetakchiga aytilmagan), 20 ga yaqin oluvchiga bank haqi, qayta kelishiladigan 7 foiz. Yetakchining birinchi savoli ham javobsiz: vazirlik bizning xarajatni qabul qilmasa, pulni kim qaytaradi.",
+      "tavsiya": "«We have prepared three routes; the work and the total stay the same.» → «We have prepared three routes; the work stays the same.» Jadvaldan keyin: «On routes B and C the total may change. The budget rates include the 12% social tax that UZTIRA would pay as the employer; who declares and pays tax when a foreign organisation pays people in Uzbekistan is an open question for the lawyer. Bank charges for about 20 payees are not in the budget, and the 7% would be agreed again. On route A the second payment is made only after the lead has accepted our interim report, and the lead may see any invoice. Costs on our side that the Ministry rejects: [EGASI TO'LDIRADI: would UZTIRA repay them? Decision of the governing body].» 05: «The costs stay the same on every route; only the payer changes.» → «The work is the same on every route; tax, bank charges and the 7% may change the total on routes B and C.» 03, 13-bo'lim va 08, 2-xavfdagi «total» so'zi ham olib tashlanadi. 02, 7-bo'limga oxirgi gapning javobi qo'shiladi."
+    },
+    {
+      "fayl": "00-xulosa-uz.md",
+      "joy": "«Qadamlar» va «Sizdan kerak» (almashtirilgach hujjat 299 so'z, chegara 300)",
+      "muammo": "Egasi 11-yanvargacha nima shartligini ajrata olmaydi: 22 ta bo'sh joyning hammasi «4–8-yanvar»ga qo'yilgan, holbuki xat uchun to'rt-besh narsa yetadi, yurist javobi va jamoa esa yetakchi «ha» degach kerak. Ro'yxatga olti narsa kirmagan: inglizcha nom, aloqa uchun odam, shikoyat uchun odam, adliya organi, oldindan to'lanadigan summa, xatdagi aloqa ma'lumoti. Manzil qayerdan olinishi va PDF ham aytilmagan.",
+      "tavsiya": "«Qadamlar» o'rniga:\n\n## 11-yanvargacha\n\n- Inglizcha nom ustavda qanday?\n- Kim gaplashadi, inglizchami yoki ruschami?\n- Kovorkingdan necha kishi va tashkilot foydalandi?\n- 2028-yil apreldagi so'rovga rozimisiz?\n- 4–8-yanvar: o'n tadbirkorga besh savol (09).\n- **11-yanvar:** uch tashkilotga [xat](10-kuzatuv-xati.md) va [taklif](02-konsept-nota.md) (PDF): axborot texnologiyalari klasteri, «Laiks Jauniešiem», «Centrs MARTA». Manzil rasmiy saytida. Faqat siz yuborasiz; hali hech narsa yuborilmagan.\n\n## Keyin\n\n- **20-yanvar:** eslatma. **29-yanvar:** javob muddati.\n- **5-fevral:** yozma rozilik bo'lmasa, 2027-yilni o'tkazib yuboramiz.\n- **E'lon chiqsa:** 3 kunda shartlarni tekshiramiz ([01](01-talablar.md)), 14 kunda qismimiz yetakchida.\n\n«Sizdan kerak» o'rniga:\n\n## 5-fevralgacha sizdan\n\n03, 3-bo'lim: ustav bandi, bo'linma maqomi, byudjet, xodimlar, grantlar, siyosatlar sanasi. 5, 9: maslahatchi beradigan tashkilotlar, jamoa. 10, 11: xona, shikoyat uchun odam, markazlar nomi, boshqaruv a'zolari. 12: yurist javobi, adliya organi, yevro hisobi. 05: oldindan to'lanadigan summa."
+    },
+    {
+      "fayl": "10-kuzatuv-xati.md",
+      "joy": "«The letter», ikkinchi xatboshi, va «The sentence that changes»",
+      "muammo": "Nega aynan shu uch tashkilot — yozilmagan: to'qqiz g'olibdan tanlash mezoni ham, navbat ham yo'q. Klasterga asos kuchli (kichik biznes, Tojikiston). «Centrs MARTA»da raqamli yoki biznes eksperti borligi bizga noma'lum, taklif esa aynan shunday ekspertni so'raydi. Uchalasi 2026-yil g'olibi, «yangi arizachi» uchun qo'shimcha ballni olmasligi mumkin: buni hech bir fayl aytmaydi. Xatda «The call required…» qaysi tanlov ekani bilinmaydi, «SENTENCE FOR THIS RECIPIENT» esa belgisiz turadi va o'chmay ketishi mumkin.",
+      "tavsiya": "Jadvaldan oldin: «**Nega shu uchtasi.** 1) Axborot texnologiyalari klasteri: 2026-yilda Tojikistonda kichik va o'rta biznesni raqamlashtirish loyihasiga pul olgan, mavzu ham, mintaqa ham yaqin. 2) «Laiks Jauniešiem»: yoshlar va raqamli o'qitish; kichik biznes tajribasi bizga noma'lum. 3) «Centrs MARTA»: ayollar bilan ishlaydi; raqamli yoki biznes eksperti borligi noma'lum. Ikkitasi rozi bo'lsa, shu tartibda tanlanadi. Uchalasi 2026-yilda shu tanlovda pul olgan: tartibni biladi, lekin «yangi arizachi» qo'shimcha balini olmasligi mumkin (ta'rifi nizomdan tekshiriladi).» Xatning ikkinchi xatboshisi: «The Ministry's 2026 call required a partner from the project country, and Uzbekistan was on its list. The 2027 call has not been announced. If its terms are similar, would you consider leading a joint application with us?» O'rin belgisi alohida qatorda: «[SENTENCE FOR THIS RECIPIENT: one line from the table below]». Natijalar sahifasidan qolgan olti g'olib ham solishtirilsin, jadvaldagi gapga loyihaning aniq nomi qo'shilsin. Zaxira: Latviya taraqqiyot hamkorligi platformasi (LAPAS) a'zolari [TEKSHIRILSIN: umumiy bilimdan, veb ochilmadi]."
+    },
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "boshidagi izoh va jadval; 10-fayl, «Ilova» bandi; 01-fayldagi «2 bet»",
+      "muammo": "Yuboriladigan nusxa tayyor emas. Oluvchi «DRAFT, not sent» degan izohni va tushuntirilmagan o'zbekcha «TAXMINIY» so'zini ko'radi. Aloqa uchun odam, uning tili va ro'yxatdan o'tgan yil yo'q. Oddiy shakl bilan PDF ga o'girilganda 4 bet chiqdi, 01 esa «2 bet» deydi. PDF ni kim tayyorlashi yozilmagan: egasi buni telefonda qila olmaydi.",
+      "tavsiya": "10, «Egasi uchun»ga: «Taklifning PDF nusxasini 8-yanvargacha ishchi tayyorlaydi; unda telefon va pochta bo'lmaydi, ular faqat xatda turadi.» PDF da «DRAFT, not sent…» xatboshisi o'rniga: «Offer from UZTIRA, January 2027. The 2027 call has not been announced; every condition quoted here is from 2026 [1].», «ESTIMATE (TAXMINIY)» o'rniga «ESTIMATE». Jadvalga: «| Partner in Uzbekistan | Uzbekistan Education and Innovation Development Association (UZTIRA), a non-profit association registered in 2021 and re-registered in 2022; uztira.uz |» va «| Contact | [EGASI TO'LDIRADI: post and name; English or Russian] |». 01 dagi «Yetakchiga taklif, 2 bet» → «Yetakchiga taklif, 3–4 bet»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "18-bo'lim, A bandi; 3-bo'lim, «No record in this field»",
+      "muammo": "02 (7-bo'lim) uch kamchilikni halol aytadi: kichik biznes loyihasi, o'z sun'iy intellekt kursi va xorijiy grant hujjatlashtirilmagan. Vazirlik arizasiga qo'yiladigan A bandida esa faqat birinchisi bor. Kovorking ochilgani yozilgan, undan necha kishi foydalangani yo'q.",
+      "tavsiya": "A bandining oxirgi gapi («It has no documented project for small businesses, so…») o'rniga: «It has no documented project for small businesses, no AI course of its own and no documented foreign grant. The applicant's expert will therefore review the course and train the advisers, and the applicant will check the partner's results and expenses every month. Use of the coworking centre by 31 December 2026: [EGASI TO'LDIRADI: people, NGOs, seminars].» 3-bo'lim, «No record in this field» bandiga: «Nor can we document a foreign grant.» 02, 7-bo'lim, «What we can show» oxiriga ham kovorking gapi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "10-bo'lim, «Safety»; 05-fayl, B9, C4 va C5",
+      "muammo": "Bola qarovi va'dasi byudjetga mos emas. Darslar ikki joyda parallel o'tadi, byudjetda esa bitta qarovchi 2 oyga (C4) va bitta xavfsizlik to'plami (C5) bor. Bolalar xonasida ikki katta odam va'da qilingan, lekin trener va maslahatchi darsda bo'ladi, koordinatorga esa 36 darsga 12 safar hisoblangan (B9). Bu — bolalar xavfsizligi masalasi.",
+      "tavsiya": "Eng arzon yo'l — dars kunlarini ajratish. «In the children's room there will be two adults, the paid carer and a member of the team.» o'rniga: «The two groups of a round will meet on different days, so one paid carer and one safety kit can serve both places. The coordinator will be the second adult in the children's room, and no child will be accepted on a day when only one adult is present.» 05, C4 asosiga: «one carer for two months; the two venues have classes on different days». Koordinator Nurafshonda ishlasa, tumandagi 18 darsga borishi kerak: B9 da uning safari 12 dan 18 ga chiqadi, +28 yevro, jami 20 801 (hamma faylda yangilanadi). Kunlarni ajratib bo'lmasa, ikkinchi qarovchi va to'plam 7 foiz bilan +952 yevro."
+    },
+    {
+      "fayl": "06-ish-rejasi.md",
+      "joy": "«Key dates» va «What the 45 days mean»; 03-fayl, 7-bo'lim, 1- va 4-faoliyat, 4.3-jadval",
+      "muammo": "Uch nomuvofiqlik. 1) 1-faoliyat natijasi «two rooms chosen» (15-iyul), 4-faoliyatda esa ikkinchi joy 27-avgustda tanlanadi: 20 kompyuterli, zinasiz xonaga shartnoma uchun 10 kun qoladi. 2) Yetakchi eksperti bilan onlayn mashg'ulot 9-avgustdan, xabar esa 30-iyulda; kurslar tadbir deb olinsa, chet ellik qatnashganda 20 kun kerak, ya'ni 20-iyul. Kurslar haqidagi 10 kunlik xabar asosiy sanalarda yo'q. 3) «20 days for papers» va «10 June: papers handed» bir-biriga to'g'ri kelmaydi.",
+      "tavsiya": "03, 1-faoliyat: «*Output:* approval received, the Nurafshon room chosen, step-free rooms with computers checked in three district centres.» 4-faoliyat: «The second venue will be one of these three district centres, the one with the most eligible applications by 27 August.» 06, «Key dates»ga: «| 20 July | notice of the training with the lead's expert, online from 9 August and in Nurafshon on 26–27 August (at least 20 days ahead with foreign participants [2]) | notice |» va «| 26 August | notice of round 1 (at least 10 days ahead [2]); the same for rounds 2 and 3 | notice |»; 30-iyul qatoridan xabar olib tashlanadi, 03, 4.3 da «by 30 July» → «by 20 July». «We allow about 20 days for papers and up to 25 for the decision.» → «Papers are handed in between 10 and 21 June and the decision takes up to 25 days, so the money can be expected between 5 and 16 July; the plan uses the later date.» Onlayn mashg'ulot tadbir hisoblanishini yurist aytadi."
+    },
+    {
+      "fayl": "07-monitoring.md",
+      "joy": "«The test»; 03-fayl, 14-bo'lim",
+      "muammo": "Ikkala sinov «with names and dates hidden» baholanadi deyilgan, lekin kirish sinovi tanlov uchun kursdan oldin baholanadi (60 va undan yuqori ball olgan qabul qilinmaydi): mutaxassis uning kirish sinovi ekanini biladi. Variant doim bir tartibda berilsa, u ham sanani oshkor qiladi. R3 (ball o'sishi) asosiy natija bo'lgani uchun bu uning ishonchini kamaytiradi.",
+      "tavsiya": "«The independent expert will mark both tests with names and dates hidden; no AI tool will be used for marking.» o'rniga: «For selection, the coordinator will mark the entry test with the trainers' key. After each round the independent expert will mark again, in mixed order and with names and dates hidden, the entry and final tests of everyone who took both; only these marks count for R2 and R3. Half of each group will take version A first and the other half version B, so the version does not show which test is which. No AI tool will be used for marking.» 03, 14-bo'lim: «The independent expert will mark both tests without seeing names or dates.» o'rniga shu matnning birinchi uch gapi. Byudjet yetadi: ko'pi bilan 180 ish 4 kunda, har biriga 11 daqiqacha."
+    },
+    {
+      "fayl": "04-mantiqiy-ramka.md",
+      "joy": "«Goal» qatori; 03 (6-bo'lim), 07 va 02 (4-bo'lim) jadvallari",
+      "muammo": "Grant 2027-yil 31-dekabrda tugaydi, vosita hali ishlatilayotgani (R6) esa 2028-yil aprelda, grantdan tashqarida o'lchanadi. Dekabrdagi qo'ng'iroq rejada bor, lekin maqsad raqami yo'q. Natijada grant davrida faqat qatnashish, sinov va maslahatchining o'zi imzolagan varaq (R4) ko'rinadi.",
+      "tavsiya": "Dekabr qo'ng'irog'iga maqsad qo'ying, yangi xarajat yo'q. 03, 6-bo'limga R5 dan keyin: «| R6a | Graduates of rounds 1 and 2 who still use the tool every week, 7–12 weeks after their course | asked at entry | 24 of about 48 | 13–17 December 2027, by phone; coordinator |». 04 va 07 ga shu qator, 02, 4-bo'lim jadvaliga: «| Graduates of rounds 1 and 2 still using the tool every week in mid-December 2027 | 24 of about 48 |». Hisob: 72 bitiruvchining uchdan ikkisi — 48, yarmi — 24, R6 dagi nisbat bilan bir xil (taxmin)."
+    }
+  ],
+  "egasidan_kerak": [
+    "03, 3-bo'lim — «Hamkorlik maydoni» natijalari: foydalangan odamlar va NNTlar, seminarlar, tugash sanasi, hisobot qabul qilingani, markaz ochiqmi. To'ldirilsa: salohiyat +2.",
+    "03, 9-bo'lim — jamoa: loyiha rahbari, hisobchi, ikki trener va ularning tajribasi. Salohiyat +1.",
+    "03, 3-bo'lim — uch yillik byudjet va xodimlar soni; oldingi grantlar yoki «none» (2 ta belgi). Salohiyat +1.",
+    "03, 3-bo'lim — ustavdagi mos band; bo'linma alohida yuridik shaxsmi (2 ta belgi). Salohiyat +0,5.",
+    "03, 3-bo'lim — to'qqiz siyosat tasdiqlangan sana. Salohiyat +0,5.",
+    "03, 4.1-bo'lim — o'n tadbirkorning javoblari va sanasi. Muammo +1.",
+    "03, 12-bo'lim — yurist xulosasi (01 dagi to'rt savol). Yondashuv +0,5.",
+    "03, 10-bo'lim — Nurafshondagi xona: bepulmi, zinasiz kirish bormi, xat bormi. Yondashuv +0,5; bepul bo'lsa, 1 490 yevro tejaladi.",
+    "03, 5-bo'lim — maslahatchi berishga rozi tashkilotlar nomi. Ta'sir +0,5.",
+    "07 — 2028-yil apreldagi so'rovni o'z hisobidan o'tkazishga rozilik. Ta'sir +0,5. Taklifda (02) va'da qilingan, shuning uchun 11-yanvargacha kerak.",
+    "03, 3-bo'lim — ustavdagi inglizcha nom. Ball qo'shmaydi, lekin xat va taklif shu nom bilan ketadi: 11-yanvargacha kerak.",
+    "03, 8-bo'lim — aloqa uchun odam, lavozimi, tili (ingliz yoki rus). Ball qo'shmaydi, lekin 30 daqiqalik suhbat shusiz bo'lmaydi: 11-yanvargacha kerak.",
+    "03, 11-bo'lim — markazlarning rasmiy nomi va raisning lavozimi; boshqaruv a'zolari soni, shundan markazlarga aloqasizlari (2 ta belgi). Ball qo'shmaydi; aloqasiz a'zo bo'lmasa, va'da qilingan uch kishilik hay'at tuzilmaydi.",
+    "03, 10-bo'lim — shikoyat uchun rais bo'lmagan odam. Ball qo'shmaydi, himoya chorasi uchun shart.",
+    "03, 12-bo'lim — ro'yxatdan o'tkazgan adliya organi; yevro hisobvarag'i bor-yo'qligi (2 ta belgi). Ball qo'shmaydi; A va C yo'lida hisobvaraqsiz pul kelmaydi.",
+    "05, «Payment routes» — oldindan to'lay oladigan summa yoki «none». Ball qo'shmaydi; yetakchi pul oqimini shunga qarab rejalaydi.",
+    "10 — yuborish sanasi, pochta va telefon (2 ta belgi). Faqat yuboriladigan nusxaga yoziladi, repoga emas.",
+    "Belgi emas, lekin eng katta o'sish shunda: Latviya tashkilotining yozma roziligi va ekspertining ismi. Taxminan +4 (salohiyat +3, moslik +1); pastdagi hisobga kirmagan.",
+    "Umumiy hisob: hozir 63 → faqat matn tuzatilsa 73 → faqat egasi ma'lumoti to'ldirilsa 71 → ikkalasi 81."
+  ],
+  "tekshirilgan": "2026-12-22",
+  "urinish": 1
+}

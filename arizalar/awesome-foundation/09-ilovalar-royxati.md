@@ -12,7 +12,7 @@ Fond yozuvida ilova talabi yo'q, shakl esa ko'rilmagan: rasm yoki havola so'rash
 | 6 | Narx takliflari: ikkita videograf (taglavha va soliq bilan), bitta tarjimon | ichki, byudjet uchun | o'zbekcha, yozma | yo'q | hamkor va UZTIRA, 5-fevral |
 | 7 | Ikki kichik sinov natijasi: shunday darslar bormi va ilova o'zbekchani qanchalik to'g'ri yozadi (06) | ichki, 03 ning 1-javobiga yoziladi | qisqa qayd: sana, sonlar | yo'q | rahbar va UZTIRA, 5-fevral |
 | 8 | Pul oluvchi tashkilotning ro'yxatdan o'tganlik guvohnomasi | fond yozuvida yo'q; adliya portalida kerak bo'lishi mumkin [TEKSHIRILSIN] | nusxa | noma'lum | hamkor, yutilsa |
-| 9 | Adliya organiga xabarnoma va fond qarorining nusxasi | qonun talabi, yutilsa | elektron portal | vaqti kelmagan | pul kimning hisobiga tushsa, o'sha tashkilot; pul kelishidan kamida 3 ish kuni oldin |
+| 9 | Adliya organiga xabarnoma va fondning yozma tasdig'i: kim, qancha, nima uchun beradi (03, «Anything else») | qonun talabi, yutilsa | elektron portal | vaqti kelmagan | pul kimning hisobiga tushsa, o'sha tashkilot; pul kelishidan kamida 3 ish kuni oldin |
 | 10 | Shartnomalar (14 ta); suratga olish va e'lon qilishga rozilik varag'i | yutilsa, ish boshlanishidan oldin | o'zbekcha; tarjimon bilan tushuntiriladi | yo'q | hamkor (rahbar o'zi topshirsa, rahbar), birinchi reja uchrashuvida |
 
 Tezkor yo'lda (yanvar) 25-yanvar o'rniga 28-dekabr, 5-fevral o'rniga 31-dekabr.

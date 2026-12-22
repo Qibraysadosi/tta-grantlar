@@ -1,10 +1,10 @@
 # Budget: In Our Hands
 
-> **ESTIMATE — TAXMINIY.** Every figure is a planning estimate, not a quote. To confirm before submission: [EGASI TO'LDIRADI: two written quotes for filming with subtitles and tax included, and one for the interpreter]
+> **ESTIMATE — TAXMINIY.** Every figure is a planning estimate, not a quote. To confirm before submission: [EGASI TO'LDIRADI: two written quotes for filming with subtitles and tax included, and one for the interpreter]. They only check the prices: the deaf team chooses whom to hire later.
 
 Currency: US dollars. Rate: $1 = UZS 12,071 (Central Bank, 22 December 2026), so the grant is about UZS 12.07 million. N-codes are lines in our [price list](../../shablonlar/narxlar.md); the dollar prices are its rounded figures.
 
-The fund's rules: a fixed $1,000; own contribution not mentioned; no treatment, rent, home or car costs of one person; as a rule, no day-to-day costs of an organisation.
+The fund's rules: a fixed $1,000; own contribution not mentioned; no treatment, rent, home or car costs of one person; as a rule, no project that helps only its author, and no existing work that $1,000 would hardly change.
 
 | Code | Budget line | Unit | Qty | Unit cost, $ | Total, $ | Basis | Mark |
 |---|---|---|---|---|---|---|---|
@@ -48,6 +48,7 @@ The deaf team decides how long a lesson is. If they want longer lessons, we make
 - **Who is not paid.** UZTIRA, its chair, the partner's own staff, and any training centre or firm linked to the chair. Course places paid by the state are not part of this project.
 - **The room** has to be lent free of charge (file 03, answer 5).
 - **Other access needs** are asked about before contracts are signed. If they cost money, the deaf team decides which line pays.
+- **If the lead applies alone (way B in file 01).** Before any money moves, a lawyer tells us three things [TEKSHIRILSIN]: whether income tax is due on the grant itself (up to $120, 12% of $1,000, if the authorised body gives no conclusion; [summary](../../huquqiy/soliq-va-hisobot.md), section 2); who pays the tax on the other people's fees (line D2); whether people with a registered disability pay less income tax. If the $120 is due, we make three lessons, which frees about $121.
 
 **For the owner to decide; not a promise in any text yet:**
 

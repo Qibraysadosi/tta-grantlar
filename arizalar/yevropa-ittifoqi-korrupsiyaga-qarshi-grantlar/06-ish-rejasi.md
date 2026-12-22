@@ -13,24 +13,36 @@ NNT — nodavlat notijorat tashkilot. Har oy ikkiga bo'lingan: 1 — oyning 1–
 | 1.5 | Ekspert, yurist, kuzatuvchi va sotuvchilarni tanlash | | ■ | ■ | | | | | | | | | koordinator, rahbar |
 | 2.1 | To'rt qisqa shakl, ikkita NNTda sinov: 2–13-avgust | | | | ■ | | | | | | | | ekspert, yurist |
 | 2.2 | Birinchi mashg'ulot kuni: 18-avgust | | | | | ■ | | | | | | | ekspert, yurist |
-| 2.3 | Ekspertning yakka yordami: 15 NNT × 3 soat | | | | | ■ | ■ | | | | | | ekspert |
+| 2.3 | Yakka yordam: ekspert, 15 NNT × 3 soat, asosan onlayn; koordinator har NNTga bir marta boradi | | | | | ■ | ■ | ■ | | | | | ekspert, koordinator |
 | 2.4 | Ikkinchi mashg'ulot kuni: 8-sentabr | | | | | | ■ | | | | | | ekspert, yurist |
-| 2.5 | Yurist ko'rigi, 15 NNT × 2 soat; boshqaruv organlari qarori: 30-sentabrgacha | | | | | | ■ | ■ | | | | | yurist, NNTlar |
+| 2.5 | Yurist ko'rigi, 15 NNT × 2 soat, asosan onlayn; boshqaruv organlari qarori: 30-sentabrgacha | | | | | | ■ | ■ | | | | | yurist, NNTlar |
 | 3.1 | Ochiqlik sahifasi va onlayn varaqni dasturlash | | | | | ■ | ■ | ■ | | | | | dasturchi, koordinator |
 | 3.2 | Sahifa, taxta va quti ochiladi, III chorak ma'lumoti: 20-oktabrgacha | | | | | | | | ■ | ■ | | | NNTlar, koordinator |
-| 3.3 | 12 ta mahalla uchrashuvi: 11-oktabr – 5-noyabr, haftada 3 ta | | | | | | | | ■ | ■ | ■ | | NNTlar, koordinator |
-| 3.4 | Sinov savollari: 11–29-oktabr | | | | | | | | ■ | ■ | | | kuzatuvchi |
-| 4.1 | Juft tekshiruv: 1–5-noyabr | | | | | | | | | | ■ | | NNTlar |
-| 4.2 | Mustaqil tekshiruv va xulosa: 8–15-noyabr | | | | | | | | | | ■ | | kuzatuvchi |
+| 3.3 | 12 ta mahalla uchrashuvi: 11-oktabr – 5-noyabr, haftada 3 ta, har biri shu NNTning sahifasi va taxtasi ochilgandan keyin | | | | | | | | ■ | ■ | ■ | | NNTlar, koordinator |
+| 3.4 | Sinov savollari: murojaat yo'li ochilgach, 26-oktabrgacha; javob 29-oktabrgacha kutiladi | | | | | | | | ■ | ■ | | | kuzatuvchi |
+| 4.1 | Halqa bo'yicha tekshiruv, tartibi qur'a bilan: 1–5-noyabr | | | | | | | | | | ■ | | NNTlar |
+| 4.2 | Mustaqil tekshiruv: 6 ta NNT joyida, qolganlarining hujjati, to'lovlar ro'yxati, xulosa: 8–15-noyabr | | | | | | | | | | ■ | | kuzatuvchi |
 | 4.3 | Video, sahifalash, chop etish | | | | | | | | ■ | ■ | ■ | | koordinator |
 | 4.4 | Yakuniy uchrashuv: 18-noyabr; onlayn tushuntirish: 23-noyabr | | | | | | | | | | | ■ | koordinator |
 | 4.5 | Yakuniy hisobot: 30-noyabrgacha | | | | | | | | | | | ■ | koordinator, buxgalter |
 | 5 | Boshqaruv, hisob, to'lovlar | | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | koordinator, buxgalter |
 
+## Vaqt nimaga ketadi
+
+| Kim | Haq to'lanadigan vaqt | Taqsimoti |
+|---|---|---|
+| Ekspert | 11 kun, 88 soat | shakllar 16, mashqlarni tayyorlash 8, ikki mashg'ulot 16, yakka yordam 45, zaxira 3 |
+| Yurist | 7 kun, 56 soat | shakllar 16, mashg'ulot 8, NNTlar matnini ko'rish 30, zaxira 2 |
+| Mustaqil kuzatuvchi | 4 kun, 32 soat | 5 ta boshlang'ich varaq 4, 12 ta sinov savoli 4, oltita NNTda joyida tekshiruv 16, qolgan hujjatlar, to'lovlar ro'yxati va xulosa 8 |
+| Koordinator | 5 oy, 400 soat | iyul 60: e'lon, saralash, 15 ta varaq; avgust 70: birinchi mashg'ulot, 8 ta NNTga safar; sentabr 70: ikkinchi mashg'ulot, 7 ta safar, qarorlarni kuzatish; oktabr 110: 9 ta uchrashuv, 12 ta sahifa, videolar; noyabr 90: 3 ta uchrashuv, yakuniy varaqlar, ikki yakuniy tadbir, hisobot |
+
+Koordinatorga har oy teng haq to'lanadi, soati esa teng emas: eng og'ir oy — oktabr.
+
 ## Bosqichlar
 
 | Bosqich | Sana | Isboti |
 |---|---|---|
+| Ariza beruvchining o'z to'rt siyosati tasdiqlanadi | shartnomagacha, 15-iyun | boshqaruv organi bayonnomasi |
 | 15 ta NNT tanlanadi | 9-iyul | hay'at bayonnomasi, 15 ta kelishuv |
 | Boshlang'ich o'lchov tugaydi | 30-iyul | 15 ta to'ldirilgan varaq |
 | Birinchi to'lov keladi | 30-iyul | adliya organi javobi, bank xabari |
@@ -44,7 +56,7 @@ NNT — nodavlat notijorat tashkilot. Har oy ikkiga bo'lingan: 1 — oyning 1–
 
 ## Birinchi 45 kun: pulsiz ishlar
 
-Shartnoma 15-iyunda imzolansa, birinchi to'lov 30-iyulgacha kutiladi. Bu davrda faqat 1.1–1.5-ishlar bor: ular uchun hech narsa sotib olinmaydi. Koordinatorning iyul oyidagi haqi shartnomaga ko'ra grant tushgach to'lanadi.
+Shartnoma 15-iyunda imzolansa, birinchi to'lov 30-iyulgacha kutiladi. Bu davrda faqat 1.1–1.5-ishlar bor: ular uchun hech narsa sotib olinmaydi. Koordinatorning iyul oyidagi haqi shartnomaga ko'ra grant tushgach to'lanadi. Ariza beruvchining o'z to'rt siyosati tasdiqlanmaguncha grant puli sarflanmaydi va 2-ish boshlanmaydi.
 
 ## Adliya organi bilan bog'liq sanalar
 
@@ -64,7 +76,7 @@ Shartnoma 15-iyunda imzolansa, birinchi to'lov 30-iyulgacha kutiladi. Bu davrda 
 |---|---|
 | 15-iyulgacha | shakllar iyulda tayyorlanadi, mashg'ulotlar 4- va 25-avgustda bo'ladi; qoidani amalda sinashga yana ikki hafta qoladi |
 | 30-iyulgacha | asosiy reja |
-| 31-avgustgacha | mashg'ulotlar ketma-ket, 15- va 16-sentabrda; tasdiqlash 15-oktabrgacha, uchrashuvlar 25-oktabr – 12-noyabr, tekshiruv 15–19-noyabr, yakuniy uchrashuv 24-noyabr. Maqsad 12 emas, 10 ta NNT: bu tanlov tashkilotchisi bilan yozma kelishiladi |
+| 31-avgustgacha | mashg'ulotlar ketma-ket, 15- va 16-sentabrda; tasdiqlash 15-oktabrgacha, uchrashuvlar 25-oktabr – 12-noyabr, tekshiruv 15–19-noyabr, yakuniy uchrashuv 24-noyabr. Maqsad 12 emas, 10 ta NNT, amalda qo'llagani 10 emas, 8 ta: bu tanlov tashkilotchisi bilan yozma kelishiladi |
 | undan keyin | muddatni uzaytirish so'raladi; rozilik bo'lmasa, loyiha boshlanmaydi va pul qaytariladi |
 
 [n]: https://www.undp.org/sites/g/files/zskgke326/files/2026-04/ru_regulations_lv_grants_ac-26_approved.pdf

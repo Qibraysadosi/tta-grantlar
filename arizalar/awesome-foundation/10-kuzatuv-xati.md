@@ -1,12 +1,18 @@
-# Offer to a partner organisation (instead of a cover letter)
+# Hamkor tashkilotga taklif (offer to a partner organisation)
 
-> DRAFT — NOT SENT. Yuborilmagan loyiha: faqat tashkilot rahbari o'zi yuboradi.
+> LOYIHA, YUBORILMAGAN (DRAFT, NOT SENT). Faqat o'zingiz yuborasiz.
 >
-> The fund takes only the online form, so a cover letter is not needed. This letter invites a partner to submit a joint application. Send the Uzbek text; the English one is the same letter for reference.
+> **Kimga.** Bir kunda ikki tashkilotga: birinchisi — eshitmaydiganlar tashkiloti, ikkinchisi — nogironligi bor tadbirkor ayollarning Toshkent viloyati assotsiatsiyasi. Rasmiy nomi va aloqasini avval aniqlang [TEKSHIRILSIN]: ikkinchisining nomi [manbada](../../fondlar/shveytsariya-fuqarolik-jamiyati-loyihasi.md) faqat inglizcha.
 >
-> It goes to two organisations on the same day: an organisation of deaf people (first choice) and the Tashkent region association of women entrepreneurs with disabilities. We do not have the first name, and our [source](../../fondlar/shveytsariya-fuqarolik-jamiyati-loyihasi.md) gives the second only in English: check both before sending [TEKSHIRILSIN]. Two points are for the owner to decide (hours of help, pay for the lead's time); nothing is promised until those brackets are filled in.
+> **Yuborishdan oldin ikki qaror sizdan:** (1) UZTIRA necha soat haqsiz yordam beradi, hisobimizcha 30 soatcha kerak; (2) eshitmaydigan rahbarning arizaga ketadigan 4 soatiga 400 ming so'm to'laysizmi. Xat yana bitta xarajatni va'da qiladi: birinchi uchrashuvga tarjimon haqi, 300 ming so'mcha (TAXMINIY). Rozi bo'lmasangiz, o'sha gapni o'chiring.
+>
+> Fondga kuzatuv xati kerak emas: u faqat onlayn shaklni qabul qiladi. Inglizcha matn faqat ma'lumot uchun.
 
-## O'zbekcha matn (yuboriladigan nusxa)
+## Qisqa xabar (xat shunga ilova qilinadi)
+
+Assalomu alaykum! Men Shohrux Yerjanov, UZTIRA raisiman. Eshitmaydigan odamlar o'zi boshqaradigan kichik loyiha uchun 1 000 dollarlik grantga birga ariza berishni taklif qilamiz: imo-ishora tilida to'rtta qisqa video dars, qabul 1–10-fevral. Siz boshqarasiz, biz hujjat ishida haqsiz yordam beramiz. Batafsil xat ilovada. Qiziq bo'lsa, qisqa javob yozing yoki imo-ishora tilida video yuboring: tarjimon bilan uchrashamiz.
+
+## Xat
 
 **Mavzu:** eshitmaydigan yoshlar tayyorlaydigan to'rtta video dars: birga ariza berish taklifi
 
@@ -20,16 +26,16 @@ O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) n
 
 **Nimani siz hal qilasiz.** Arizani siz topshirasiz va loyiha rahbarini eshitmaydigan a'zolaringiz bilan birga tanlaysiz; rahbar eshitmaydigan odam bo'ladi. Istasa, u arizani o'z nomidan ham topshira oladi. Darsni ko'rsatadigan ikki eshitmaydigan yoshni rahbar tanlaydi. Mavzu va imo-ishoralar, kim yollanishi, byudjetdagi o'zgarishlar, dars qachon tayyor bo'lishi — buni shu uch kishi ovoz berib hal qiladi. Video kanal ham ularniki. Ariza matnining istalgan joyini o'zgartirishingiz mumkin.
 
-**Biz nima qilamiz.** Arizaning inglizcha loyihasini yozib qo'ydik. Hujjat, fayl va hisobot ishlarida haqsiz yordam beramiz [EGASI TO'LDIRADI: necha soat; hisobimizcha, 30 soatcha kerak]. Grantdan UZTIRAga, uning raisiga va rais bilan bog'liq o'quv markazlariga pul o'tmaydi. 1 000 dollarning 473 dollari — o'n bir nafar eshitmaydigan odamning mehnat haqi (taxminiy).
+**Biz nima qilamiz.** Arizaning inglizcha loyihasini yozib qo'ydik. Hujjat, fayl va hisobot ishlarida haqsiz yordam beramiz [EGASI TO'LDIRADI: necha soat; hisobimizcha, 30 soatcha kerak]. Grantdan UZTIRAga, uning raisiga va rais bilan bog'liq o'quv markazlariga pul o'tmaydi. 1 000 dollarning 473 dollari — o'n bir nafar eshitmaydigan odamning mehnat haqi (taxminiy, daromad solig'i ushlanmasdan oldin).
 
 **Oldindan bilib qo'ying.**
 
 - Raqobat katta: 2026-yil mayigacha 13 500 dan ortiq arizadan 113 tasi grant olgan, taxminan 120 tadan biri.
-- Tashkilotingizga alohida haq ko'zda tutilmagan, chunki fond odatda tashkilotning kundalik xarajatini to'lamaydi. Hujjat ishi esa bor: 14 ta shartnoma, soliq, adliya organiga xabarnoma, hisobotlar.
+- Tashkilotingizga alohida haq ko'zda tutilmagan: 1 000 dollar odamlar haqi, tarjimon va suratga olishga zo'rg'a yetadi. Buni ham o'zgartirishingiz mumkin. Hujjat ishi esa bor: 14 ta shartnoma, soliq, adliya organiga xabarnoma, hisobotlar.
 - Ariza ustida ishlash rahbarning 4 soatcha vaqtini oladi, grant bu vaqtga haq to'lamaydi. [EGASI TO'LDIRADI: shu vaqt uchun UZTIRA haq to'laydimi (4 soat, 400 ming so'm, TAXMINIY)? Qaroringizni shu yerga yozing]
 - Fond pulni O'zbekistonga qanday o'tkazishi noma'lum. Pul qaysi tashkilotning hisobiga tushsa, o'sha tashkilot kamida 3 ish kuni oldin adliya organiga xabarnoma beradi.
 
-**Sizdan iltimos.** Qiziq bo'lsa, qisqa xabar yuboring: uchrashamiz, imo-ishora tarjimonini biz topamiz, haqini ham biz to'laymiz. Shoshilish shart emas: 25-yanvargacha kelishsak, 1–10-fevral qabuliga topshiramiz. 28-dekabrgacha kelishsak, yanvar qabuliga ham ulguramiz. Shu taklifni yana bir tashkilotga yubordik: [EGASI TO'LDIRADI: nomi]. Orangizda eshitmaydigan odam bo'lmasa, loyihani boshqara oladigan eshitmaydigan odamni tavsiya qilsangiz, minnatdor bo'lamiz. Javobni yozma yoki imo-ishora tilidagi video ko'rinishida yuborish mumkin.
+**Sizdan iltimos.** Qiziq bo'lsa, qisqa xabar yuboring: uchrashamiz, imo-ishora tarjimonini biz topamiz, haqini ham biz to'laymiz. Shoshilish shart emas: 25-yanvargacha kelishsak, 1–10-fevral qabuliga topshiramiz. 28-dekabrgacha kelishsak, yanvar qabuliga ham ulgurishimiz mumkin. Shu taklifni yana bir tashkilotga yubordik: [EGASI TO'LDIRADI: nomi]. Ikkalangiz ham rozi bo'lsangiz, birga uchrashamiz: arizani kim topshirishini eshitmaydigan qatnashchilar hal qiladi. Orangizda eshitmaydigan odam bo'lmasa, loyihani boshqara oladigan eshitmaydigan odamni tavsiya qilsangiz, minnatdor bo'lamiz. Javobni yozma yoki imo-ishora tilidagi video ko'rinishida yuborish mumkin.
 
 Hurmat bilan,
 Shohrux Yerjanov, UZTIRA raisi
@@ -49,16 +55,16 @@ I am writing on behalf of UZTIRA, the Uzbekistan Education and Innovation Develo
 
 **What you decide.** You submit the application and choose the project lead together with your deaf members; the lead is deaf. If they prefer, the lead can also apply in their own name. The lead chooses the two deaf presenters. These three people vote on topics and signs, who is hired, changes to the budget and when a lesson is ready. The video channel is theirs too. You may change any part of the application.
 
-**What we do.** We have drafted the application in English. We help with paperwork, files and reports, unpaid [hours: the owner decides; about 30 are needed by our estimate]. No grant money goes to UZTIRA, its chair or training centres linked to the chair. Of the $1,000, $473 is pay for eleven deaf people (estimate).
+**What we do.** We have drafted the application in English. We help with paperwork, files and reports, unpaid [hours: the owner decides; about 30 are needed by our estimate]. No grant money goes to UZTIRA, its chair or training centres linked to the chair. Of the $1,000, $473 is pay for eleven deaf people (estimate, before income tax).
 
 **What you should know first.**
 
 - The competition is strong: by May 2026, 113 of more than 13,500 applications had received a grant, about one in 120.
-- There is no separate fee for your organisation, because the fund does not usually pay running costs. There is paperwork: 14 contracts, tax, a notice to the justice authority, reports.
+- There is no separate fee for your organisation: US$1,000 only just covers people's pay, the interpreter and filming. You may change this too. There is paperwork: 14 contracts, tax, a notice to the justice authority, reports.
 - Work on the application takes about 4 hours of the lead's time, and the grant does not pay for it. [The owner decides before sending whether UZTIRA pays.]
 - We do not know how the fund can send money to Uzbekistan. The organisation whose account receives it must notify the justice authority at least 3 working days before.
 
-**Our request.** If this interests you, a short message is enough: we will meet, and we will find and pay the sign-language interpreter. There is no need to hurry: if we agree by 25 January, we will apply between 1 and 10 February. If we agree by 28 December, we can make the January window as well. We have sent the same offer to one more organisation: [its name]. If nobody in your organisation is deaf, we would be grateful if you could suggest a deaf person who could lead the project. You can answer in writing or with a signed video.
+**Our request.** If this interests you, a short message is enough: we will meet, and we will find and pay the sign-language interpreter. There is no need to hurry: if we agree by 25 January, we will apply between 1 and 10 February. If we agree by 28 December, we may make the January window as well. We have sent the same offer to one more organisation: [its name]. If you both agree, we will all meet, and the deaf people at the meeting will decide who applies. If nobody in your organisation is deaf, we would be grateful if you could suggest a deaf person who could lead the project. You can answer in writing or with a signed video.
 
 Yours faithfully,
 Shohrux Yerjanov, Chair, UZTIRA

@@ -1,14 +1,14 @@
 # Application answers: In Our Hands
 
-> Status: DRAFT, not submitted. **The online form has not been seen.** The five questions below come from our [note on the chapter's published terms](../../fondlar/awesome-foundation.md). Compare them with the real form before pasting anything.
+> Status: DRAFT, not submitted. This repository is public: names, contact details and personal stories are typed only into the online form. EGASI TO'LDIRADI (Uzbek for "owner to complete") marks what is still open.
 >
-> **No deaf person has read this text yet.** "We" is a deaf-led team and its organisation, which still have to be found. The lead goes through every answer first, in written Uzbek or on a signed video, and UZTIRA translates. Without a deaf lead, the application is not sent.
->
-> The lead also tells us what their community calls the language and whether young people in Tashkent use another sign language as well [TEKSHIRILSIN]. The title, file 02 and the letter follow the lead's words.
->
-> The trial and the search in answer 1 have not been done yet ([file 06](06-ish-rejasi.md)). Those two paragraphs stay only when both are done and the real results are filled in.
->
-> Fields marked EGASI TO'LDIRADI (Uzbek for "owner to complete") are still open. This repository is public: names, contact details and personal stories are typed only into the online form.
+> - **The online form has not been seen.** The five questions below come from our [note on the chapter's published terms](../../fondlar/awesome-foundation.md). Compare them with the real form before pasting anything.
+> - **No deaf person has read this text yet.** "We" is a deaf-led team and its organisation, which still have to be found. The lead goes through every answer first, in written Uzbek or on a signed video, and UZTIRA translates. Without a deaf lead, the application is not sent.
+> - **Open question for the lead, not part of the form:** "What is hardest for you when you work or look for work, and how do you deal with it now?" We do not suggest an answer. What the lead says goes into answer 1 in their own words. If letters are not the problem, lesson 2 changes.
+> - **Name of the language.** The lead tells us what their community calls it and whether young people in Tashkent use another sign language as well [TEKSHIRILSIN]. The title, file 02 and the letter follow the lead's words.
+> - **Trial paragraph (answer 1).** Not done yet ([file 06](06-ish-rejasi.md)). It stays only if the trial has been done and its real numbers are in, good or bad. If the app got fewer than seven sentences right, the paragraph says so and names the new topic.
+> - **Search paragraph (answer 1).** Not done yet either. It stays only if the search has been done and its real result is in. It does not depend on the trial.
+> - **Last sentence of answer 4.** If the lead changed nothing in the draft, it is left out. Nobody is asked to change something for the form's sake.
 
 | Field | Text to paste | Note for us |
 |---|---|---|
@@ -20,7 +20,7 @@
 
 ## 1. What do you want to do, and why?
 
-[EGASI TO'LDIRADI: the lead, in the first person, three sentences: what I last tried to learn online; what stopped me; which of the four topics my deaf friends would drop and what they would put in its place]
+[EGASI TO'LDIRADI: the lead, in the first person, three or four sentences: the answer to the open question above; what I last tried to learn online and what stopped me; which of the four topics my deaf friends would drop and what they would put in its place]
 
 So we want to make four short videos in Uzbek Sign Language, about three minutes each. In every video a deaf person shows one first step:
 
@@ -36,8 +36,6 @@ Before we sent this, we tried the tools in Uzbek. A free speech-to-text app got 
 We also looked for what is already there. On [EGASI TO'LDIRADI: date] our lead searched YouTube, Telegram and Instagram for lessons on these four topics in Uzbek Sign Language and found [EGASI TO'LDIRADI: how many, and what was missing].
 
 About 1.06 million people were on Uzbekistan's official disability register in 2025. The figures we have read do not say how many of them are deaf, so we do not give a number. We would rather start with four lessons, test them and see what helps.
-
-> *Only if the lead says it is true for them, right after their own sentences:* Sign is my first language. For me, a letter in written Uzbek is the hardest part of a job. An AI assistant can help with that, if you know how to check it. *If it is not true, this is left out.*
 
 ## 2. Who will benefit?
 
@@ -67,6 +65,8 @@ Deaf people make the decisions. The lead and the two presenters vote, and two vo
 - any change to the budget;
 - when a lesson is ready. Nothing goes online without their yes.
 
+Until the presenters are chosen, the lead decides alone.
+
 The video channel belongs to the deaf team: the lead holds the password and uploads the lessons. Presenters can have their own video taken down at any time, without giving a reason.
 
 Our organisation pays only what the team has approved. If it cannot carry out a decision, for example because of the law, it says why in writing and the team votes again.
@@ -77,41 +77,80 @@ UZTIRA wrote the first draft of this application. Before we sent it, our lead ch
 
 ## 5. What will the money pay for?
 
-- $473: pay for eleven deaf people. The lead (19 hours) and the presenters (30 hours together) earn the same hourly rate as the AI trainer, about $8.30, and corrections are paid too. Each of the eight testers gets about $8.30 for one two-hour meeting, city travel included.
-- $174: a sign-language interpreter, 14 hours. Interpreters set their own price, and about $12.40 an hour is what we expect to be asked. That is more than the deaf team earns. If the real price is lower, the difference goes to the deaf team's pay.
-- $149: filming, editing and subtitles, 12 finished minutes. We will look for a deaf videographer first.
-- $33: an AI trainer who shows the tools and checks the facts, 4 hours.
-- $29: local travel, including three testers from outside the city.
-- $82: the 12% social tax that comes on top of fees.
-- $60, the rest: bank charges, changes in the exchange rate and a second test if a lesson has to be corrected. If anything is left, the deaf team decides how to use it.
+This is a new project, and the $1,000 pays for all of it except two things: the room, which is lent to us, and the paperwork, which our organisation and UZTIRA do unpaid.
 
-These are estimates. If prices go up, or the team wants longer lessons, we will make three instead of four; we will not cut anyone's pay. Nothing goes to rent, equipment or the running of an organisation. We will work in a step-free room lent to us free of charge [EGASI TO'LDIRADI: which room and who lends it]. Afterwards the videos stay on free platforms, so there is nothing more to pay. If people ask for more lessons, that will be a new project with its own money.
+- $473: pay for eleven deaf people. The lead (19 hours) and the presenters (30 hours together) earn what the AI trainer earns, about $8.30 an hour. Each tester gets about $8.30 for one two-hour meeting, city travel included.
+- $174: a sign-language interpreter, 14 hours at about $12.40, the price we expect to be asked. That is more than the deaf team earns, so if it is lower, the difference goes to them. The team can also choose three lessons and pay the lead the same rate.
+- $149: filming, editing and subtitles, 12 finished minutes. We will look for a deaf videographer first.
+- $33: an AI trainer, 4 hours, who shows the tools and checks the facts.
+- $29: local travel, including three testers from outside the city.
+- $82: the 12% social tax on fees.
+- $60, the rest: bank charges, exchange rate, a second test if a lesson has to be corrected. The deaf team decides how to use anything left.
+
+These are estimates. If prices go up, we make three lessons, not four; we do not cut anyone's pay. The room is step-free [EGASI TO'LDIRADI: which room, and who lends it free of charge]. Afterwards the videos stay online at no cost.
 
 ## Anything else (if the form has a box for it)
 
-One practical point. If you choose us, please write before you send the money. We need to agree on a way to pay that works in Uzbekistan, and the organisation that receives the money has to notify the justice authority at least three working days before it arrives. We will do that part.
+One practical point. If you choose us, please write before you send the money. We need to agree on a way to pay that works in Uzbekistan. We also need a short written confirmation from you: who gives the money, how much and what for. The organisation that receives it has to notify the justice authority, with a copy, at least three working days before the money arrives. We will do that part.
 
 ## Lengths, and short versions for small boxes
 
-Limits are unknown. Lengths are in characters, without the bracketed fields and the optional sentences.
+Limits are unknown. Lengths are in characters, without the bracketed fields.
 
 | Question | Full answer | Short answer (up to 280 characters) |
 |---|---|---|
-| 1 | 1208 | Four videos of about three minutes in Uzbek Sign Language, with subtitles, made and signed by deaf people. Each shows one first step: speech to text, help from an AI assistant, staying safe online, a first message to a client. Free for everyone. |
+| 1 | 1208 | [EGASI TO'LDIRADI: the lead, one sentence of their own, up to 100 characters] Four three-minute videos in Uzbek Sign Language, made by deaf people: speech to text, an AI assistant, staying safe online, a first message to a client. Free, with subtitles. |
 | 2 | 1049 | Deaf and hard-of-hearing people aged 18 to 30 in and around Tashkent, and deaf people in other regions. Eleven deaf people are paid for their work. In three months we hope for 300 views and 20 viewers who tried what they saw. |
 | 3 | 724 | A deaf lead, paid for the work, who chooses two deaf presenters. Our organisation signs contracts and looks after the money. UZTIRA, an education association, helps with paperwork and files. It does not lead and takes nothing from the grant. |
-| 4 | 1069 | Three deaf people decide on topics, signs, hiring, budget changes and when a lesson is ready. Two votes out of three are enough. Nothing goes online without their yes. The hearing people in the project advise but do not vote. The channel is theirs. |
-| 5 | 1412 | Pay for eleven deaf people $473; interpreter $174; filming, editing, subtitles $149; fact check $33; travel $29; social tax $82; bank, exchange rate and a second test $60. These are estimates. Please write to us before you send the money. |
+| 4 | 1127 | Three deaf people decide on topics, signs, hiring, budget changes and when a lesson is ready. Two votes out of three are enough. Nothing goes online without their yes. The hearing people in the project advise but do not vote. The channel is theirs. |
+| 5 | 1241 | Pay for eleven deaf people $473; interpreter $174; filming, editing, subtitles $149; fact check $33; travel $29; social tax $82; bank, exchange rate and a second test $60. These are estimates. Please write to us before you send the money. |
 
 ## If the deaf lead applies in their own name
 
-Only if the lead wants this, for example because no organisation has decided in time. First the lead is told, with an interpreter, that the tax and the paperwork would then be in their own name. In answer 3 the paragraph about our organisation becomes:
+Only if the lead wants this, for example because no organisation has decided in time. First the lead is told, with an interpreter, that the paperwork and the tax, possibly up to $120 on the grant itself ([file 05](05-byudjet.md), Notes), would then be in their own name. The applicant is the lead; the name is typed only into the form. Answers 3 and 4 are replaced as a whole:
 
+**Answer 3**
+
+> [The same lines about the lead as above, in the first person.]
+>
+> I am deaf, I lead the project and I will be paid for my work. The two deaf presenters will be paid too. I will choose them through an open call once the money arrives: people aged 18 to 30 who sign fluently, have an idea for a lesson and want to be on camera. They do not need to know AI. At least one will be a woman.
+>
 > I am applying in my own name. I will sign the agreements with everyone who works on the videos and show how the money was spent. UZTIRA, an education association, suggested the idea and will help me with paperwork, files and English subtitles, unpaid. It is not an organisation of disabled people and has no vote. It takes nothing from the grant, and neither do the training centres linked to its chair.
 
-In the other answers "our organisation" becomes "I". "Anything else" becomes:
+**Answer 4**
 
-> Please write before you send the money. I need to check how a private person can receive it in Uzbekistan and what tax is due.
+> Deaf people make the decisions. The two presenters and I vote, and two votes out of three are enough. We decide:
+>
+> - which topics we teach, in what order, and who signs each one;
+> - which sign we use for a new word, such as "artificial intelligence" or "password";
+> - who we hire as interpreter, AI trainer and videographer;
+> - any change to the budget;
+> - when a lesson is ready. Nothing goes online without our yes.
+>
+> Until the presenters are chosen, I decide alone.
+>
+> The video channel belongs to the three of us: I hold the password and upload the lessons. Presenters can have their own video taken down at any time, without giving a reason.
+>
+> I pay only for what the three of us have approved. If I cannot carry out a decision, for example because of the law, I say why in writing and we vote again.
+>
+> The hearing people in the project advise on facts, cameras and paperwork. They do not vote. A paid interpreter is at both planning meetings and on both filming days, so nobody has to lip-read or guess.
+>
+> UZTIRA wrote the first draft of this application. Before I sent it, I changed [the same real change as in answer 4 above].
+
+**Sentences that change in the other answers**
+
+| Answer | In the text above | Text for this way |
+|---|---|---|
+| 1 | our lead searched YouTube | I searched YouTube |
+| 2 | the lead will send it with the links to deaf people's own chat groups, and our organisation will ask | I will send it with the links to deaf people's own chat groups and ask |
+| 2 | the lead, two presenters and eight people who test each lesson before it goes public | two presenters, eight people who test each lesson before it goes public, and me |
+| 5 | which our organisation and UZTIRA do unpaid | which UZTIRA and I do unpaid |
+| 5 | The lead (19 hours) and the presenters (30 hours together) earn what the AI trainer earns, about $8.30 an hour. | My 19 hours and the presenters' 30 hours are paid at the AI trainer's rate, about $8.30 an hour. |
+| 5 | pay the lead the same rate | pay me the same rate |
+
+**Anything else:** Please write before you send the money. I need to check how a private person can receive it in Uzbekistan and what tax is due. I will also need a short written confirmation of the grant from you.
+
+**Short answer 3:** I am deaf and I lead the project. I choose two deaf presenters. UZTIRA, an education association, helps me with paperwork and files. It does not lead and takes nothing from the grant.
 
 ## If UZTIRA has to apply itself
 
@@ -119,7 +158,7 @@ Only if the deaf lead and the partner ask for it in writing, for example because
 
 > UZTIRA is an education association, not an organisation of disabled people. In 2026 its Tashkent region branch won a state order to set up a coworking space for NGOs and young people. We suggested the idea for this project, and we sign the contracts, make the payments and write the reports. We are not the right people to lead it, so we do not. The deaf lead and the two deaf presenters make every decision listed in the next answer, and the video channel is theirs. We have no vote and cannot publish a video. We take nothing from the grant, and neither do the training centres linked to our chair.
 
-The other answers stay the same.
+In answer 5, "which our organisation and UZTIRA do unpaid" becomes "which UZTIRA does unpaid". The other answers stay the same.
 
 ## Where the figures come from
 

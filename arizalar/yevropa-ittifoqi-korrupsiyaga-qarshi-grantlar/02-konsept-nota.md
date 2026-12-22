@@ -7,7 +7,7 @@
 | Tanlov | Yevropa Ittifoqi puli, UNDP (BMT Taraqqiyot dasturi) va Korrupsiyaga qarshi kurashish agentligi, [2026-yilgi e'lon][e] asosida |
 | Yo'nalish | joylarda korrupsiyaning oldini olish |
 | Joy va muddat | Toshkent viloyati, kamida 5 ta tuman yoki shahar; 2027-yil 15-iyun – 30-noyabr |
-| So'raladigan summa | 70 180 000 so'm ≈ 5 814 AQSh dollari — TAXMINIY |
+| So'raladigan summa | 70 780 000 so'm ≈ 5 864 AQSh dollari — TAXMINIY |
 
 ## Muammo
 
@@ -21,8 +21,8 @@ Doimiy xodimi 5 kishidan oshmaydigan 15 ta NNT, har biridan ikki kishi: rahbar v
 
 1. **Iyun–iyul.** Tanlov va boshlang'ich o'lchov: 10 bandli halollik varag'i.
 2. **Avgust–sentabr.** To'rt qisqa qoida: korrupsiyaga qarshi, manfaatlar to'qnashuvi, xarid, murojaatlar. Ikki kunlik mashg'ulot va har NNTga 5 soat yakka yordam. Qoidani NNTning o'z boshqaruv organi tasdiqlaydi.
-3. **Oktabr – noyabr boshi.** Har NNTga bir xil ochiqlik sahifasi, eshigida taxta va murojaat qutisi, mahallada bitta uchrashuv.
-4. **Noyabr.** Juft va mustaqil tekshiruv, shakllar va to'rtta video hammaga bepul ochiladi.
+3. **Oktabr – noyabr boshi.** Har NNTga bir xil ochiqlik sahifasi, eshigida taxta va murojaat qutisi, mahallada bitta uchrashuv. Qutini rahbar ochmaydi, ismsiz murojaat ham qabul qilinadi.
+4. **Noyabr.** Boshqa NNTning va mustaqil kuzatuvchining tekshiruvi; shakllar va to'rtta video hammaga bepul ochiladi.
 
 ## Nima o'zgaradi
 
@@ -30,16 +30,16 @@ Doimiy xodimi 5 kishidan oshmaydigan 15 ta NNT, har biridan ikki kishi: rahbar v
 |---|---|
 | To'rt qoidani tasdiqlagan NNT | 15 tadan 12 tasi, 30-sentabr |
 | III chorak ma'lumoti bor sahifa va taxta | 12 ta, 20-oktabr |
-| Qoidani amalda qo'llagan NNT | 10 ta, 15-noyabr |
+| Qoidani amalda qo'llagan NNT (sinov savoli sanalmaydi) | 10 ta, 15-noyabr |
 | Uch oydan keyin ham yangilangan sahifa | 9 ta, 2028-yil fevral |
 
 ## Kim bajaradi
 
-Koordinator, halollik bo'yicha ekspert, yurist va buxgalter; natijani mustaqil kuzatuvchi tekshiradi. Ariza beruvchida shu mavzularda siyosat loyihalari bor, hali tasdiqlanmagan: u to'rttasini shartnomagacha o'zida tasdiqlaydi. Rahbar haq olmaydi, unga bog'liq tashkilotlarga pul o'tmaydi.
+Koordinator, halollik bo'yicha ekspert, yurist va buxgalter; natijani mustaqil kuzatuvchi tekshiradi. Ariza beruvchida shu mavzularda siyosat loyihalari bor, hali tasdiqlanmagan: u to'rttasini shartnomagacha o'zida tasdiqlaydi; tasdiqlanmasa, grant puli sarflanmaydi. Rahbar haq olmaydi, unga bog'liq tashkilotlarga pul o'tmaydi.
 
 ## Pul nimaga ketadi (TAXMINIY)
 
-Mutaxassislar — 57,7 foiz, materiallar va sahifa — 19,1, tadbirlar — 9,8, safarlar — 8,0, moslashtirish, aloqa va bank — 5,5 foiz.
+Mutaxassislar — 57,2 foiz, materiallar va sahifa — 17,2, tadbirlar — 12,2, safarlar — 7,9, moslashtirish, aloqa va bank — 5,4 foiz.
 
 ## Loyihadan keyin
 

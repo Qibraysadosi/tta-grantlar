@@ -12,15 +12,15 @@ Ariza shakli: [onlayn shakl][F], ingliz tilida. **Shakl maydonlari ko'rilmagan, 
 | 3 | Nogironligi bor odamlar boshqaradigan loyiha ustun | [B] | hamkordan kerak | hamkor ham, eshitmaydigan rahbar ham hali yo'q |
 | 4 | Arizani nogironligi yo'q odam bersa, o'z o'rnini va nogironligi bor odamlar qarorda qanday qatnashishini tushuntiradi | [B] | bajarilgan | matn tayyor: 03, 4-javob va «If UZTIRA has to apply itself» |
 | 5 | Faqat onlayn shakl; e-mail orqali kelgan ariza ko'rilmaydi | [B] | hamkordan kerak | tartibi 06 da |
-| 6 | Qabul har oyning 1–10-kuni; kechikkani ko'rilmaydi | [B] | hamkordan kerak | o'zimizga muddat — 8-fevral (tezkor yo'lda 8-yanvar): qaysi soat mintaqasi hisoblanishi noma'lum |
-| 7 | Berilmaydi: bir odamning davolanishi, ijarasi, uy va mashina xarajati; odatda tashkilotning kundalik xarajati va mavhum g'oya ham | [B], [S] | bajarilgan | 05 da bunday satr yo'q |
+| 6 | Qabul har oyning 1–10-kuni; boshqa kuni kelgan ariza ko'rilmaydi | [B] | hamkordan kerak | 1–8-fevralda yuboriladi (tezkor yo'lda 5–8-yanvarda), 1-sanadan oldin ham yubormang: qaysi soat mintaqasi hisoblanishi noma'lum |
+| 7 | Berilmaydi: bir odamning davolanishi, ijarasi, uy va mashina xarajati; odatda faqat muallifning o'ziga foydali loyiha va 1 000 dollar deyarli hech narsani o'zgartirmaydigan mavjud ish ham | [B], [S] | bajarilgan | 05 da bunday satr yo'q; loyiha yangi, uni shu pul boshlaydi |
 
 ## Arizani kim beradi
 
 | Yo'l | Qachon | Nega |
 |---|---|---|
 | **A. Hamkor tashkilot** (asosiy) | nogironligi bor odamlar boshqaradigan tashkilot «ha» desa | fond ustun qo'yadigan loyihaga mos; pul, shartnoma va xabarnoma bitta tashkilotda bo'ladi |
-| **B. Eshitmaydigan rahbarning o'zi** | rahbar shuni istasa yoki tashkilot vaqtida qaror qilmasa | fond jismoniy shaxsdan ham oladi, bu yo'l eng tezi. Lekin soliq va hujjatlar rahbarning nomida bo'ladi: buni unga oldindan, tarjimon bilan tushuntiramiz. Xorijiy fonddan odamning o'ziga kelgan grant vakolatli organ xulosasi bo'lsagina soliqdan ozod ([soliq](../../huquqiy/soliq-va-hisobot.md), 2-bo'lim). Yutilsa, yurist javobigacha pul olinmaydi [TEKSHIRILSIN]. Matn: 03, «If the deaf lead applies in their own name» |
+| **B. Eshitmaydigan rahbarning o'zi** | rahbar shuni istasa yoki tashkilot vaqtida qaror qilmasa | fond jismoniy shaxsdan ham oladi, bu yo'l eng tezi. Lekin soliq va hujjatlar rahbarning nomida bo'ladi: buni unga oldindan, tarjimon bilan tushuntiramiz. Xorijiy fonddan odamning o'ziga kelgan grant vakolatli organ xulosasi bo'lsagina soliqdan ozod ([soliq](../../huquqiy/soliq-va-hisobot.md), 2-bo'lim); bo'lmasa, 120 dollargacha soliq chiqishi mumkin (05, Notes). Yutilsa, yurist javobigacha pul olinmaydi [TEKSHIRILSIN]. Matn: 03, «If the deaf lead applies in their own name» |
 | C. UZTIRA | hamkor va rahbar buni yozma so'rasa | ruxsat bor, lekin ustunlik kamayadi; matn 03 oxirida |
 
 Eshitmaydigan rahbar bo'lmasa, ariza hech qaysi yo'l bilan topshirilmaydi.
@@ -43,7 +43,7 @@ Ball yoki mezonlar jadvali fond yozuvida yo'q. Bitta ustunlik ma'lum: loyihani n
 
 - **Summa:** 1 000 dollar, taxminan 12,07 mln so'm. O'z hissa haqida talab yozilmagan. Fond loyihaga egalik da'vo qilmaydi.
 - **Pul qanday kelishi noma'lum.** To'lov usuli rasmiy sahifalarda yozilmagan (mustaqil tekshirildi, 2026-12-22); valyutasi va O'zbekistonga o'tkazib bo'lish-bo'lmasligi ham noma'lum. Yutilsa, pul yuborilishidan oldin fond bilan yozma kelishiladi (03, «Anything else»). Qonuniy yo'l topilmasa, grantdan voz kechiladi: birovning shaxsiy kartasi ishlatilmaydi.
-- **Xabarnoma.** Bitta chet el manbasidan yiliga 44 mln so'mgacha pul kelsa, adliya organi bilan kelishish shart emas, lekin kamida 3 ish kuni oldin portal orqali xabarnoma beriladi ([tartib](../../huquqiy/xorijiy-mablag-tartibi.md), 3-bo'lim). **Pul kimning hisobiga tushsa, xabarnomani o'sha tashkilot beradi:** A yo'lida hamkor, C yo'lida UZTIRA. Bu tartib nodavlat notijorat tashkilotlari uchun yozilgan; B yo'lida nima qilishni yurist aytadi.
+- **Xabarnoma.** Bitta chet el manbasidan yiliga 44 mln so'mgacha pul kelsa, adliya organi bilan kelishish shart emas, lekin kamida 3 ish kuni oldin portal orqali xabarnoma beriladi ([tartib](../../huquqiy/xorijiy-mablag-tartibi.md), 3-bo'lim). Unga shartnoma yoki qaror nusxasi qo'shiladi. Bo'limlarning ko'pi rasman ro'yxatdan o'tmagan, nogironlik bo'limi qandayligi aytilmagan [S]: yutilsa, yozma tasdiqni darrov so'raymiz (03, «Anything else»). **Pul kimning hisobiga tushsa, xabarnomani o'sha tashkilot beradi:** A yo'lida hamkor, C yo'lida UZTIRA. Bu tartib nodavlat notijorat tashkilotlari uchun yozilgan; B yo'lida nima qilishni yurist aytadi.
 - **Pul kelgandan keyin:** har chorakda sarf haqida axborot, loyiha tugagach bir oy ichida natija e'lon qilinadi (shu tartib, 4-bo'lim).
 - **Soliq:** xizmat haqidan 12 foiz daromad solig'i ushlanadi, ustiga 12 foiz ijtimoiy soliq to'lanadi ([soliq](../../huquqiy/soliq-va-hisobot.md), 2-bo'lim). 05 da hisobga olingan.
 
@@ -53,9 +53,10 @@ Shakl sahifasi ochilmadi. Noma'lum: savollarning aniq matni, belgi chegarasi, ma
 
 ## Bilib qo'ying
 
-- Arizani tarmoqdagi boshqa bo'limlar ham ko'ra oladi: unga tashxis, telefon va manzil yozmang.
-- Tanlanmaganlarga alohida xat kelmaydi. Mart boshida (tezkor yo'lda fevral boshida) xabar bo'lmasa, keyingi qabulni ko'ring; o'sha arizani qayta berish mumkinmi, yozilmagan.
-- Tarmoqda Toshkent bo'limi ham bor, lekin ishlayaptimi va shartlari qanday — noma'lum. Ishlayotgan bo'lsa, shu matn unga ham yaraydi.
+- **Ariza bir marta yuboriladi.** Tarmoqning umumiy qoidasiga ko'ra, oldingi oylarda kelgan arizalar ham ko'riladi, yangisi faqat g'oya o'zgarganda kerak [S]. Xom matn bilan shoshilmang, javob kelmasa ham qayta yubormang.
+- Rad etilganlarga izoh berilmaydi.
+- Arizaga tashxis, telefon va manzil yozmang: aloqa faqat shaklning o'z maydoniga.
+- Toshkent bo'limi ham bor, ishlayaptimi — noma'lum. Unga ham berilsa, arizada ikkala bo'lim aytiladi [S].
 
 ## Taxminlarimiz
 
@@ -66,5 +67,5 @@ Shakl sahifasi ochilmadi. Noma'lum: savollarning aniq matni, belgi chegarasi, ma
 5. Narxlar bozor so'rovi emas, [narxlar jadvalidan](../../shablonlar/narxlar.md).
 
 [B]: https://www.awesomefoundation.org/en/chapters/disability
-[S]: https://blog.awesomefoundation.org/faq/
+[S]: https://www.awesomefoundation.org/en/faq
 [F]: https://www.awesomefoundation.org/en/submissions/new?chapter=disability
