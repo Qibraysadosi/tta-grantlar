@@ -1,5 +1,37 @@
-# tta-grantlar
+# UZTIRA: grant va donorlar bazasi
 
-UZTIRA grant va donorlar bazasi (TZ-4)
+UZTIRA assotsiatsiyasi uchun grant olish imkoniyatlari: tekshirilgan fondlar bazasi, ochiq tanlovlar taqvimi, tashkilot hujjatlari to'plami va ariza loyihalari.
 
-To'liq texnik topshiriq: `TZ.md` (tez orada qo'shiladi).
+- Hozirgi holat: [HOLAT.md](HOLAT.md)
+- To'liq topshiriq: [TZ.md](TZ.md)
+- Ish navbati: [NAVBAT.md](NAVBAT.md)
+- Egasiga savollar: [SAVOLLAR.md](SAVOLLAR.md)
+- Fondlar indeksi: `fondlar/_INDEKS.md` · Taqvim: `imkoniyatlar/TAQVIM.md` · Eng muhim imkoniyatlar: `hisobot/TOP-20.md`
+
+Bu yerdagi hamma ariza — **loyiha**: hech biri hech qayerga yuborilmagan. Byudjet raqamlari taxminiy. `[EGASI TO'LDIRADI]` belgisi turgan joylarni tashkilot rahbari to'ldiradi.
+
+## Raqamlar
+
+<!-- RAQAMLAR:BOSHI -->
+
+- Fond yozuvlari: **0** ()
+- Ochiq tanlovlar (oldinda): **0**
+- Konsepsiyalar: **0** / 12
+- Ariza loyihalari: **0** (75 balldan o'tgan: 0)
+- Tekshiruv: 0 xato, 0 ogohlantirish
+
+| Toifa | Nomi | Yozuvlar |
+|---|---|---|
+| F01 | O'zbekiston ichki manbalari | 0 |
+| F02 | Elchixonalar va hukumat agentliklari | 0 |
+| F03 | BMT va xalqaro moliya institutlari | 0 |
+| F04 | Yevropa | 0 |
+| F05 | Osiyo | 0 |
+| F06 | Islom va arab dunyosi | 0 |
+| F07 | Xususiy fondlar | 0 |
+| F08 | Korporativ va texnologik | 0 |
+| F09 | Ixtisoslashgan fondlar | 0 |
+| F10 | Mukofot va tanlovlar | 0 |
+| F11 | Konsorsiumlar | 0 |
+
+<!-- RAQAMLAR:OXIRI -->

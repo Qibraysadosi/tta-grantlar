@@ -1,0 +1,102 @@
+# NAVBAT — UZTIRA grant va donorlar
+
+Qoidalar: `TZ.md` 6-bo'lim. Belgilar: `[ ]` bajarilmagan · `[x]` tayyor · `[!]` chiqmadi (sababi `JURNAL.md` da).
+Tartib yuqoridan pastga; bir bosqich ichidagi bandlar parallel bajariladi. Band matni o'zgartirilmaydi; yangi bandlar tegishli bosqich ostiga qo'shiladi.
+
+## G0 — tayyorgarlik
+- [ ] G0-01 — tashkilot/faktlar.yaml ni tekshirish; SAVOLLAR.md ni TZ 2.2-band bo'yicha to'ldirish
+- [ ] G0-02 — shablonlar/: fond yozuvi, tanlov yozuvi, konsepsiya, ariza to'plami
+- [ ] G0-03 — uchta namunaviy fond yozuvi (har xil toifadan), eng yuqori sifatda
+
+## G1 — huquqiy va tashkiliy asos
+- [ ] G1-01 — huquqiy/xorijiy-mablag-tartibi.md
+- [ ] G1-02 — huquqiy/soliq-va-hisobot.md
+- [ ] G1-03 — huquqiy/davlat-grantlari-tartibi.md
+- [ ] G1-04 — tashkilot/royxatdan-otish/: asosiy portallar bo'yicha yo'riqnomalar
+
+## G2 — fondlar bazasi: kenglik (har toifada kamida 30 yozuv)
+- [ ] G2-F01 — O'zbekiston ichki manbalari
+- [ ] G2-F02 — Elchixonalar va hukumat agentliklari
+- [ ] G2-F03 — BMT va xalqaro moliya institutlari
+- [ ] G2-F04 — Yevropa
+- [ ] G2-F05 — Osiyo donorlari
+- [ ] G2-F06 — Islom va arab dunyosi fondlari
+- [ ] G2-F07 — Xususiy xayriya fondlari
+- [ ] G2-F08 — Korporativ va texnologik dasturlar
+- [ ] G2-F09 — Ixtisoslashgan fondlar: nogironlik, ayollar, yoshlar
+- [ ] G2-F10 — Mukofot va tanlovlar
+- [ ] G2-F11 — Konsorsium imkoniyatlari
+
+## G3 — chuqurlik
+- [ ] G3-01 — eng yuqori ballli 100 ta yozuvni ikkinchi, mustaqil tekshiruv
+- [ ] G3-02 — ochiq tanlovlar: har mos fond bo'yicha joriy tanlovlarni imkoniyatlar/ ga yozish
+- [ ] G3-03 — TAQVIM.md, _INDEKS.md, fondlar.csv (python3 tools/tekshir.py --indeks)
+
+## G4 — loyiha konsepsiyalari
+- [ ] G4-K01 — Ishsiz va Ijtimoiy reyestrdagi fuqarolarni bepul kasbga o'qitish va ishga joylashtirish
+- [ ] G4-K02 — Nogironligi bor yoshlar uchun raqamli ko'nikmalar, ingliz tili va masofaviy ish
+- [ ] G4-K03 — Kam ta'minlangan ayollar uchun kasb va o'zini o'zi band qilish
+- [ ] G4-K04 — «Hamkorlik maydoni»ni kengaytirish
+- [ ] G4-K05 — Norasmiy tajribaga ega ishchilar malakasini baholash va tan olish
+- [ ] G4-K06 — Sun'iy intellekt savodxonligi
+- [ ] G4-K07 — Qaytgan mehnat migrantlarini qayta kasbga o'qitish
+- [ ] G4-K08 — O'zbek tilida ochiq onlayn kasb kurslari
+- [ ] G4-K09 — Ijtimoiy himoyaga muhtoj oilalar farzandlari uchun IT va til to'garaklari
+- [ ] G4-K10 — «Hamkorlik markazi» modeli
+- [ ] G4-K11 — Yashil ish o'rinlari uchun ko'nikmalar
+- [ ] G4-K12 — Yoshlar bandligi va tadbirkorligi
+
+## G5 — tashkilot to'plami
+- [ ] G5-01 — profillar: o'zbek, ingliz, rus (1 betlik va 3 betlik)
+- [ ] G5-02 — tashkilot/tayyorlik-bahosi.md
+- [ ] G5-03 — tashkilot/hujjatlar-royxati.md
+- [ ] G5-04 — siyosat hujjati loyihasi: korrupsiya va firibgarlikka qarshi siyosat
+- [ ] G5-05 — siyosat hujjati loyihasi: manfaatlar to'qnashuvi
+- [ ] G5-06 — siyosat hujjati loyihasi: xaridlar tartibi
+- [ ] G5-07 — siyosat hujjati loyihasi: moliyaviy boshqaruv tartibi
+- [ ] G5-08 — siyosat hujjati loyihasi: bolalar va zaif guruhlarni himoya qilish
+- [ ] G5-09 — siyosat hujjati loyihasi: shaxsiy ma'lumotlarni himoya qilish
+- [ ] G5-10 — siyosat hujjati loyihasi: gender tengligi va inklyuziya
+- [ ] G5-11 — siyosat hujjati loyihasi: shikoyatlarni ko'rib chiqish
+- [ ] G5-12 — siyosat hujjati loyihasi: monitoring va baholash
+
+## G6 — ariza loyihalari (eng mos 30 ta imkoniyat)
+Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
+- [ ] G6-01 — ariza to'plami
+- [ ] G6-02 — ariza to'plami
+- [ ] G6-03 — ariza to'plami
+- [ ] G6-04 — ariza to'plami
+- [ ] G6-05 — ariza to'plami
+- [ ] G6-06 — ariza to'plami
+- [ ] G6-07 — ariza to'plami
+- [ ] G6-08 — ariza to'plami
+- [ ] G6-09 — ariza to'plami
+- [ ] G6-10 — ariza to'plami
+- [ ] G6-11 — ariza to'plami
+- [ ] G6-12 — ariza to'plami
+- [ ] G6-13 — ariza to'plami
+- [ ] G6-14 — ariza to'plami
+- [ ] G6-15 — ariza to'plami
+- [ ] G6-16 — ariza to'plami
+- [ ] G6-17 — ariza to'plami
+- [ ] G6-18 — ariza to'plami
+- [ ] G6-19 — ariza to'plami
+- [ ] G6-20 — ariza to'plami
+- [ ] G6-21 — ariza to'plami
+- [ ] G6-22 — ariza to'plami
+- [ ] G6-23 — ariza to'plami
+- [ ] G6-24 — ariza to'plami
+- [ ] G6-25 — ariza to'plami
+- [ ] G6-26 — ariza to'plami
+- [ ] G6-27 — ariza to'plami
+- [ ] G6-28 — ariza to'plami
+- [ ] G6-29 — ariza to'plami
+- [ ] G6-30 — ariza to'plami
+
+## G7 — strategiya
+- [ ] G7-01 — hisobot/TOP-20.md
+- [ ] G7-02 — hisobot/STRATEGIYA.md
+- [ ] G7-03 — hisobot/EGASI-UCHUN.md
+
+## G8 — navbat tugasa
+TZ.md 6.9-band bo'yicha to'ldiriladi.

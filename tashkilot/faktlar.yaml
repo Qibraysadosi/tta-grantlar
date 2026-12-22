@@ -1,0 +1,38 @@
+# Tashkilot haqida egasi bergan faktlar (TZ.md 2.1-band va 10-bo'lim D-ilova).
+# Ariza va profillarda faqat shu yerdagi narsalar fakt sifatida ishlatiladi.
+nomi_uz: "O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi"
+qisqa: "UZTIRA"
+nomi_en_ishchi: "Uzbekistan Education and Innovation Development Association"
+shakli: "nodavlat notijorat tashkilot (assotsiatsiya)"
+royxatdan_otgan: 2021
+qayta_royxatdan_otgan: 2022
+rais: "Shohrux Yerjanov"
+sayt: "uztira.uz"
+boshqa_domen: "uzeida.uz"
+yutuqlar:
+  - nima: "Davlat ijtimoiy buyurtmasi g'olibi"
+    asos: "Parlament komissiyasining 2026-08-19 dagi 01-10/90-son qarori"
+    loyiha: "«Hamkorlik maydoni» — Nurafshon shahridagi «NNT va do'stlik uyi» negizida kovorking markazi"
+    voqealar:
+      - "2026-09-22: «Nurafshon TV»da ko'rsatuv"
+      - "2026-09-29: ochilish marosimi"
+    tasdiqlanishi_kerak: "loyiha aynan UZTIRA nomidanmi"
+hamkor_oquv_markazlari_faoliyati:
+  - "ishsiz va Ijtimoiy reyestrdagi fuqarolarni davlat vaucheri hisobidan bepul kasbga o'qitish"
+  - "nogironligi bor 18–30 yoshli yoshlar uchun IT (sun'iy intellekt) va ingliz tili kurslari"
+  - "maktab o'quvchilari uchun IT va xorijiy til to'garaklari"
+  - "bitiruvchilar uchun vakansiyalar portali"
+  - "o'zbek tilidagi onlayn kurslar platformasi (ishlab chiqilmoqda)"
+  - "malakani baholash markazi (rejada)"
+tashabbuslar:
+  - "«Hamkorlik markazi»: vazirlikka taklif, yiliga 500 kishini bepul o'qitish majburiyati bilan (taklif bosqichida)"
+nomalum:
+  - yillik_byudjet
+  - xodimlar_soni
+  - azolar_soni
+  - oqitilganlar_soni
+  - oldingi_grantlar
+  - ustav_maqsadlari
+  - yuridik_manzil_va_rekvizitlar
+  - ichki_siyosat_hujjatlari
+  - xalqaro_portallarda_royxat
