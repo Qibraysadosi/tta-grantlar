@@ -167,7 +167,7 @@ Siyosatlar arizadan oldin tasdiqlanishi kerak. [EGASI TO'LDIRADI: platforma qach
 
 | Fond | Nega mos | Qaysi variant |
 |---|---|---|
-| [Fransiya innovatsiyalar jamg'armasi (FID)](../fondlar/fransiya-fid-innovatsiya-jamgarmasi.md) | sinovga tayyorlov granti, 50 000 yevrogacha, yil bo'yi ochiq; kursga emas, sinov arizasini tayyorlashga; O'zbekiston davlatlar ro'yxatining ko'chirmasida bor, arizadan oldin rasmiysi qaraladi | kichikdan oldin |
+| [Fransiya innovatsiyalar jamg'armasi (FID)](../fondlar/fransiya-fid-innovatsiya-jamgarmasi.md) | sinovga tayyorlov granti, 50 000 yevrogacha, qabuli hozir yopiq, 2027-yilda qayta ochiladi; kursga emas, sinov arizasini tayyorlashga; O'zbekiston davlatlar ro'yxatining ko'chirmasida bor, arizadan oldin rasmiysi qaraladi | kichikdan oldin |
 | [Google Ad Grants](../fondlar/google-ad-grants.md) | oyiga 10 000 dollarlik bepul e'lon, faqat uztira.uz sahifalariga | hammasi |
 | [MIT Solve](../fondlar/mit-solve-global-challenges.md) | sekin internetga mos yechim so'ralgan, 10 000 dollardan; prototip kerak, 2027-yil davri yopilgan | kichikdan keyin |
 | [YUNESKO mukofoti](../fondlar/unesco-king-hamad-mukofoti.md) | kamida bir yil ishlagan loyihaga 25 000 dollar; ariza Milliy komissiya yoki YUNESKO hamkori orqali | o'rtadan keyin, sherik bilan |

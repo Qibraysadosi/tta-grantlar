@@ -9,7 +9,7 @@
 | 1 | Davlat organiga tashabbusli loyiha | 440 mln so'mgacha | istalgan payt | [bor](../arizalar/tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) |
 | 2 | Kanada mahalliy tashabbuslar jamg'armasi | 20–60 ming Kanada dollari | 2027-yil bahori (taxmin) | yozilyapti |
 | 3 | Davlat ijtimoiy buyurtmasi | 340 mln – 2 mlrd so'm | yil davomida | e'lon chiqqach |
-| 4 | Fransiya innovatsiya jamg'armasi (FID) | 50 000 yevrogacha | istalgan payt | yozilyapti |
+| 4 | Fransiya innovatsiya jamg'armasi (FID) | 50 000 yevrogacha | 2027-yilda qayta ochiladi | yozilyapti |
 | 5 | Davlat granti | 200 mln so'mgacha | 2027-yil may–iyun (taxmin) | [bor](../arizalar/jamoat-fondi-davlat-granti/00-xulosa-uz.md) |
 | 6 | Chexiya elchixonasi | 200–500 ming chex kronasi | kuz | [bor](../arizalar/chexiya-elchixonasi-kichik-loyihalar/00-xulosa-uz.md) |
 | 7 | GEF ekologik kichik grantlari | 50 000 dollargacha | 2027-yil may (taxmin) | [bor](../arizalar/gef-kichik-grantlar-dasturi/00-xulosa-uz.md) |
@@ -35,7 +35,7 @@
 
 **3. Davlat ijtimoiy buyurtmasi.** Siz bir marta yutgansiz: tajriba bor. 2026-yilda 29 ta buyurtma chiqqan, orasida ayollarni kasbga o'qitish ham bo'lgan. Hozir ochig'i yo'q, e'lonlar ngo.gov.uz da. Kerak: oldingi buyurtmani vaqtida yopish. [Yozuv](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md)
 
-**4. Fransiya innovatsiya jamg'armasi (FID).** Yil bo'yi ochiq, mahalliy NNT yolg'iz bera oladi, tajriba yili va audit talabi ko'rinmadi. Pul kurs o'tishga emas, yangi yechimni sinashga tayyorlanishga beriladi; keyin 200 000 yevrogacha sinov grantiga yo'l ochiladi. Eng mos g'oya — o'zbekcha onlayn kasb kurslari. To'siq: xarajat samarasi qattiq baholanadi; ariza shakli va davlatlarning rasmiy ro'yxati hali ochib ko'rilmagan. [Yozuv](../fondlar/fransiya-fid-innovatsiya-jamgarmasi.md)
+**4. Fransiya innovatsiya jamg'armasi (FID).** Bizga mos tayyorlov grantiga qabul hozir yopiq, 2027-yilda qayta ochiladi: sahifani har oy ko'rish kerak. Mahalliy NNT yolg'iz bera oladi, tajriba yili va audit talabi ko'rinmadi. Pul kurs o'tishga emas, yangi yechimni sinashga tayyorlanishga beriladi; keyin 200 000 yevrogacha sinov grantiga yo'l ochiladi. Eng mos g'oya — o'zbekcha onlayn kasb kurslari. To'siq: xarajat samarasi qattiq baholanadi; ariza shakli va davlatlarning rasmiy ro'yxati hali ochib ko'rilmagan. [Yozuv](../fondlar/fransiya-fid-innovatsiya-jamgarmasi.md)
 
 **5. Davlat granti.** 2025- va 2026-yillarda uch martadan tanlov o'tgan; hududiy tanlovda ariza ancha kam bo'lgan. Ariza tashkilot nomi yashirilgan holda baholanadi. Ish haqi va jihoz kabi xarajatlar 30 foizdan oshmaydi. Kerak: oldingi buyurtma yopilgani, o'z hissa. [Yozuv](../fondlar/jamoat-fondi-davlat-granti.md)
 

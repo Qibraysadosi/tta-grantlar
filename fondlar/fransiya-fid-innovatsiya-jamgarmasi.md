@@ -15,16 +15,17 @@ hamkor_moliya: "foizi yozilmagan; pul yoki natura hissasi baholashda hisobga oli
 muddat_turi: doimiy
 keyingi_muddat: null
 ariza_tili: [en, fr]
-ariza_usuli: "onlayn platforma orqali, yil davomida"
+ariza_usuli: "onlayn platforma orqali; tayyorlov grantiga qabul 2027-yilda qayta ochiladi"
 royxatdan_otish: null
 manbalar:
   - "https://fundinnovation.dev/en/launch-project"
   - "https://fundinnovation.dev/en/approach"
+  - "https://fundinnovation.wiin.io/en/applications/application"
   - "https://back.fundinnovation.dev/uploads/FID_CALL_FOR_PROPOSAL_EN_maj_juillet_25_a101b574d9.pdf"
   - "https://www.oecd.org/en/topics/official-development-assistance-oda.html"
 tekshirilgan: 2026-12-22
 ishonch: orta
-moslik_bali: 76
+moslik_bali: 72
 mehnat_hajmi: orta
 holat: tekshirildi
 birinchi_tekshiruv: 2026-12-22
@@ -33,7 +34,7 @@ konsepsiyalar: [K08, K02]
 
 ## Qisqacha
 
-FID — Fransiyaning rivojlanish uchun innovatsiyalar jamg'armasi. U kambag'allik va tengsizlikni kamaytiradigan yangi yechimlarga grant beradi. **Qabul yil bo'yi ochiq, oxirgi muddat yo'q** ([ariza sahifasi](https://fundinnovation.dev/en/launch-project), 2026-yil 22-dekabrdagi nusxa). Bizga eng yaqini — 50 000 yevrogacha sinovga tayyorlov granti (Preparation for a pilot): u 200 000 yevrogacha sinov grantiga ariza tayyorlash uchun beriladi ([bosqichlar sahifasi](https://fundinnovation.dev/en/approach), 2026-yil 21-dekabrdagi nusxa). Pul olishi mumkin bo'lgan davlatlar ro'yxatining rasmiy fayli va ariza shakli hali ko'rilmagan, shu sababli ishonch o'rta.
+FID — Fransiyaning rivojlanish uchun innovatsiyalar jamg'armasi. U kambag'allik va tengsizlikni kamaytiradigan yangi yechimlarga grant beradi. Katta bosqichlarga qabul yil bo'yi ochiq ([ariza sahifasi](https://fundinnovation.dev/en/launch-project), 2026-yil 22-dekabrdagi nusxa), **bizga mos tayyorlov grantiga esa hozir yopiq: 2027-yilda qayta ochiladi**, aniq sanasi yozilmagan ([ariza platformasi](https://fundinnovation.wiin.io/en/applications/application), 2026-yil 22-dekabr). Bizga eng yaqini — 50 000 yevrogacha sinovga tayyorlov granti (Preparation for a pilot): u 200 000 yevrogacha sinov grantiga ariza tayyorlash uchun beriladi ([bosqichlar sahifasi](https://fundinnovation.dev/en/approach), 2026-yil 21-dekabrdagi nusxa). Pul olishi mumkin bo'lgan davlatlar ro'yxatining rasmiy fayli va ariza shakli hali ko'rilmagan, shu sababli ishonch o'rta.
 
 ## Kim ariza bera oladi
 
@@ -85,10 +86,10 @@ Eng yaqini — K08 (chekka tumanlar uchun o'zbekcha onlayn kasb kurslari): ta'li
 | Ariza beruvchi mosligi (20) | 18 | NNT nomma-nom, yakka ham bera oladi; tayyorlov granti aynan mahalliy tashkilotlarga; ariza shakli va undagi hujjatlar ko'rilmagan |
 | Geografiya (15) | 13 | Past va o'rta daromadli davlatlar, uchta istisno bilan; O'zbekiston OECD ro'yxatining ko'chirmasida bor, rasmiy fayli ochilmagan |
 | Grant hajmi (10) | 8 | Tayyorlov granti 50 000 yevrogacha, taxminan 53 500 dollar; eng kami yozilmagan |
-| Muddat qulayligi (10) | 10 | Doimiy qabul |
+| Muddat qulayligi (10) | 6 | Tayyorlov granti hozir yopiq, 2027-yilda qayta ochiladi, sanasi yo'q |
 | Yutish ehtimoli (10) | 2 | Butun dunyo bo'yicha raqobat, dalilga qattiq talab |
 | Ariza mehnati (5) | 3 | Tayyorlov grantiga soddalashtirilgan ariza; shakl va byudjet jadvali inglizcha |
-| **Jami** | **76** | |
+| **Jami** | **72** | |
 
 ## Xavf va cheklovlar
 
