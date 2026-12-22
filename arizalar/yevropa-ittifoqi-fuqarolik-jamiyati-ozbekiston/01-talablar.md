@@ -32,7 +32,7 @@ Qavsdagi bo'lim raqamlari Ugandadagi 2024-yilgi shunday tanlov [yo'riqnomasidan]
 3. **2-lot summasi (1.3).** Eng kami va eng ko'pi. Shunga qarab yadro yoki to'liq variant tanlanadi.
 4. **Yevropa Ittifoqi ulushi va o'z hissa (1.3).** Foizi; sherikdan ham so'raladimi; natura (joy, mehnat) sanaladimi? O'zgarsa: 05.
 5. **Davomiylik (2.1.3).** Eng kam va eng ko'p oy. 24 oy to'g'ri kelmasa, 05 dagi «Prices for resizing our share» jadvali bo'yicha qayta hisoblanadi.
-6. **Sherik nima topshiradi va imzolaydi.** Bayonot yoki mandat, PADOR, himoya so'rovnomasi; qaysi bosqichda? O'zgarsa: 09.
+6. **Sherik nima topshiradi va imzolaydi.** Bayonot yoki mandat, himoya so'rovnomasi; qaysi bosqichda? PADOR bo'yicha umumiy qoida ma'lum: sherik ham ro'yxatdan o'tib, EuropeAid ID raqamini oladi ([qadamlar](../../tashkilot/royxatdan-otish/06-yevropa-ittifoqi-portali.md)). O'zgarsa: 09.
 7. **Xarajat qoidalari (2.1.4).** Ma'muriy xarajat chegarasi, taqiqlangan xarajatlar, kichik grantlar (subgrant) mumkinmi? O'zgarsa: 05.
 8. **Shakl, ballar va savol berish kuni.** Konsept-nota bo'limlari, bet chegarasi, baholash mezonlari. Ugandada savollar muddatdan 21 kun oldin tugagan: bu yerda ham shunday bo'lsa, oxirgi kun — 8-yanvar.
 

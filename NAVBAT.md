@@ -12,7 +12,7 @@ Tartib yuqoridan pastga; bir bosqich ichidagi bandlar parallel bajariladi. Band 
 - [x] G1-01 — huquqiy/xorijiy-mablag-tartibi.md
 - [x] G1-02 — huquqiy/soliq-va-hisobot.md
 - [x] G1-03 — huquqiy/davlat-grantlari-tartibi.md
-- [ ] G1-04 — tashkilot/royxatdan-otish/: asosiy portallar bo'yicha yo'riqnomalar
+- [x] G1-04 — tashkilot/royxatdan-otish/: asosiy portallar bo'yicha yo'riqnomalar
 
 ## G2 — fondlar bazasi: kenglik (har toifada kamida 30 yozuv)
 - [ ] G2-F01 — O'zbekiston ichki manbalari
