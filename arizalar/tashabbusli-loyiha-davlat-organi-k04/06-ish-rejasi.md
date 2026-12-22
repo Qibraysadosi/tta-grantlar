@@ -1,6 +1,6 @@
 # Ish rejasi: «Hamkorlik maydoni», 12 oy
 
-1-oy — shartnoma kuchga kirgandan keyingi birinchi oy; misolda 2027-yil mart (taxmin). Klinika oylari 2026-yilgi grant tanlovlari ochilgan davrga (may, avgust, oktabr) qarab qo'yilgan. Boshlanish kuni o'zgarsa, klinikalar suriladi, lekin har chorakda bittadan qoladi.
+Taklifga 3-ilova. 1-oy — shartnoma kuchga kirgandan keyingi birinchi oy; misolda 2027-yil mart, eng erta kun (taxmin). Dastlabki uch klinika 2026-yilgi grant tanlovlari ochilgan davrga (may, avgust, oktabr) qarab qo'yilgan, to'rtinchisi tashabbusli loyihalar uchun. Loyiha aprelda boshlansa, klinikalar 1-, 4-, 7- va 10-oyga (aprel oxiri, iyul, oktabr boshi, yanvar) tushadi: har chorakda baribir bittadan.
 
 ## Shartnomagacha
 
@@ -8,14 +8,17 @@
 |---|---|---|
 | Birinchi buyurtma hisoboti topshiriladi va qabul qilinadi | taklifdan oldin | viloyat bo'linmasi, hokimlik |
 | Hokimlikda byudjetdan tashqari mablag' borligi aniqlanadi | taklifdan oldin | assotsiatsiya raisi |
+| Viloyatda ro'yxatdan o'tgan NNTlar soni adliya organidan so'raladi | taklifdan oldin | assotsiatsiya |
 | Boshqaruv organi taklifni ma'qullaydi | taklifdan oldin | boshqaruv organi |
 | Taklif va ilovalar topshiriladi | muddat ko'rsatilmagan | assotsiatsiya raisi |
 | Jamoatchilik kengashi baholaydi | 10 ish kuni (30⁴-band) | kengash |
-| Shartnoma tuziladi; mutaxassislar va 12 oylik joy kelishuvi shungacha tayyor bo'ladi | kengash qaroridan keyin 10 ish kuni (31–32-bandlar) | hokimlik, assotsiatsiya |
+| Mutaxassislar tanlanadi: koordinator — ochiq e'lon va komissiya orqali, qolganlari — kamida uch nomzoddan | shartnomagacha | assotsiatsiya |
+| Pul qaytarish manbasi tasdiqlanadi | shartnomagacha | boshqaruv organi |
+| Shartnoma va 12 oylik joy kelishuvi imzolanadi | kengash qaroridan keyin 10 ish kuni (31–32-bandlar) | hokimlik, assotsiatsiya |
 
 ## 12 oylik jadval
 
-Birinchi raqam — 03-fayldagi ish raqami.
+Birinchi raqam — taklifning 3.3-bandidagi ish raqami.
 
 | № | Ish | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | Mas'ul |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -32,7 +35,8 @@ Birinchi raqam — 03-fayldagi ish raqami.
 | 7.1 | Oylik hisob | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | koordinator, buxgalter |
 | 7.2 | Mustaqil tekshiruv: 2 kundan, oxirida 3 kun | | | ■ | | | ■ | | | ■ | | | ■ | mustaqil mutaxassis |
 | 7.3 | Hokimlikka hisobot | | | ■ | | | ■ | | | ■ | | | ■ | koordinator |
-| 7.4 | Keyingi yil uchun hisob-kitob va qaror | | | | | | | | ■ | ■ | | | | assotsiatsiya raisi, hokimlik |
+| 7.4 | Tadbirlarni ommaga yoritish: chorakda kamida 15 ta | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | koordinator |
+| 7.5 | Keyingi yil uchun hisob-kitob va qaror | | | | | | | | ■ | ■ | | | | assotsiatsiya raisi, hokimlik |
 
 ## Bosqichlar
 
@@ -41,13 +45,15 @@ Sonlar — boshidan beri jami, TAXMINIY.
 | Bosqich | Oy | Tasdiqlovchi hujjat |
 |---|---|---|
 | Boshlang'ich qiymatlar yozilgan | 1 | so'rov jadvali, jihoz ro'yxati |
-| 10 NNT, 1 klinika, 1 uchrashuv, bandlik 20 foiz: 2-to'lov sharti | 3 | 1-chorak hisoboti, tekshiruvchi xulosasi |
-| 20 NNT, 2 klinika, 2 uchrashuv, 4 ariza, 3 NNT ichki tartibi, bandlik 25 foiz: 3-to'lov sharti | 6 | 2-chorak hisoboti, tekshiruvchi xulosasi |
+| 10 NNT, 30 maslahat, 1 klinika, 1 uchrashuv, bandlik 20 foiz: 2-to'lov sharti | 3 | 1-chorak hisoboti, tekshiruvchi xulosasi |
+| 20 NNT, 75 maslahat, 2 klinika, 2 uchrashuv, 4 ariza, 3 NNT ichki tartibi, bandlik 25 foiz: 3-to'lov sharti | 6 | 2-chorak hisoboti, tekshiruvchi xulosasi |
 | Keyingi yil uchun uch yo'l hisoblangan | 8 | hisob-kitob jadvali |
-| 30 NNT, 3 klinika, 3 uchrashuv, 8 ariza, 6 NNT ichki tartibi, bandlik 30 foiz: 4-to'lov sharti; keyingi yil qarori | 9 | 3-chorak hisoboti, bayonnoma |
-| 40 NNT, 4 klinika, 4 uchrashuv, 16 ariza, 10 NNT ichki tartibi, bandlik 35 foiz | 12 | yakuniy hisobot |
+| 30 NNT, 125 maslahat, 3 klinika, 3 uchrashuv, 8 ariza, 6 NNT ichki tartibi, bandlik 30 foiz: 4-to'lov sharti; keyingi yil qarori | 9 | 3-chorak hisoboti, bayonnoma |
+| 40 NNT, 180 maslahat, 4 klinika, 4 uchrashuv, 16 ariza, 10 NNT ichki tartibi, bandlik 35 foiz | 12 | yakuniy hisobot |
 | Yakuniy hujjatlar topshirilgan | 12-oydan keyin 5 ish kuni (33²-band) | topshirish xati |
 | Hokimlik natijani baholagan | keyingi 1 oy (33³-band) | hokimlik xulosasi |
+
+**Muddat haqida.** Nizomning yakuniy o'lchovida shartnoma uzaytirilsa ham kechikish sanaladi. Shuning uchun shartnomaga real boshlanish kuni yoziladi: hisobot qabul qilinmagan bo'lsa, mart emas, aprel.
 
 ## Ish hajmi yetadimi
 

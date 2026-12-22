@@ -2,26 +2,81 @@
 
 > **LOYIHA — TOPSHIRILMAGAN.** Tashabbusli loyiha taklifi. Kvadrat qavsdagi joylarni ariza beruvchi to'ldiradi. Hamma summa va maqsad — TAXMINIY reja.
 
-| | |
-|---|---|
-| Kimga | Toshkent viloyati hokimligi va uning huzuridagi jamoatchilik kengashi |
-| Ariza beruvchi | O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA), nodavlat notijorat tashkiloti (NNT) |
-| Joy | Nurafshon shahri, «NNT va do'stlik uyi» |
-| Muddat | 12 oy; 2026-yilgi buyurtma yopilgandan keyin boshlanadi |
-| So'ralgan summa | 240 964 000 so'm — TAXMINIY |
-| Asos | «Ijtimoiy sheriklik to'g'risida»gi Qonun, [21-modda][qonun]; Vazirlar Mahkamasining [135-son nizomi][n135] (keyingi o'rinlarda — nizom), 30²–30⁵-bandlar |
+Taklif «Ijtimoiy sheriklik to'g'risida»gi Qonunning [21-moddasi][qonun] va Vazirlar Mahkamasining [135-son nizomi][n135] (keyingi o'rinlarda — nizom), 30²–30⁵-bandlar asosida beriladi. Matn ikki qismdan iborat:
 
-Matn nizomning 30⁴-bandidagi besh mezon tartibida yozilgan: 1–5-bo'limlarning har biri bitta mezonga javob beradi.
+- **A qism** — nizomning 2²-ilovasidagi taklif shakli, maydonlari o'sha tartibda. Nomlari qisqartirilgan, topshirishda asl nomlar qo'yiladi.
+- **B qism** — 30³-band so'ragan asoslash va ishlarning batafsil tavsifi, kengash baholaydigan besh mezon tartibida.
 
-## Qisqacha
+Taklif ilovalari: 1 — byudjet, 2 — ko'rsatkichlar jadvali, 3 — ish rejasi, 4 — monitoring rejasi, 5 — xavflar ro'yxati, 6 — hujjatlar ro'yxati.
 
-2026-yilda Toshkent viloyati hokimligi buyurtmasi bilan Nurafshonda NNTlar, yoshlar va fuqarolik jamiyati institutlari uchun kovorking markazi (umumiy ish joyi) ochilgan. Buyurtma puli 4 oyga berilgan, keyingi oylar unga kirmaydi.
+## A qism. Taklif shakli
 
-Taklif: markaz yana 12 oy ishlaydi va unga to'rt xizmat qo'shiladi — buxgalter va yurist qabuli, ariza yozish mashg'uloti (ariza klinikasi), hujjat namunalari, davlat organlari bilan uchrashuv.
+| № | Maydon | Javob |
+|---|---|---|
+| 1 | Nodavlat notijorat tashkiloti (NNT) va loyiha nomi | O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA); «Hamkorlik maydoni»ni 12 oy ushlab turish va NNTlarga maslahat xizmati |
+| 2 | Loyiha mazmuni | hokimlik buyurtmasi bilan ochilgan kovorking markazi (umumiy ish joyi) yana 12 oy ishlaydi, unga to'rt xizmat qo'shiladi: buxgalter va yurist qabuli, ariza yozish mashg'uloti (ariza klinikasi), hujjat namunalari, davlat organlari bilan uchrashuv |
+| 3 | Davlat organi | Toshkent viloyati hokimligi |
+| 4 | Yo'nalish | yoshlar, ta'lim; NNTlarni qo'llab-quvvatlash |
+| 5 | Taklif nomi | 1-maydondagidek |
+| 6 | Taqdim etuvchi tashkilot | UZTIRA, ya'ni assotsiatsiyaning o'zi, viloyat bo'linmasi emas (5.1-band) |
+| 7 | Hudud | Toshkent viloyati, Nurafshon shahri, «NNT va do'stlik uyi» |
+| 8–10 | Yuridik manzil va aloqa; rahbar; buxgalter | [EGASI TO'LDIRADI: faqat qog'oz nusxada yoziladi] |
+| 11 | Tasdiqlangan shtat birliklari | [EGASI TO'LDIRADI: soni] |
+| 12 | Muddat | 12 oy; birinchi buyurtma yopilgandan keyin boshlanadi |
+| 13 | So'ralgan mablag' | 240 964 000 so'm — TAXMINIY |
+| 14 | Jalb qilinadigan mablag' | 0 so'm; tasdiqlangan mablag' bo'lsa, shu yerga yoziladi |
 
-12 oyda 40 NNT yordam oladi, 10 NNT ichki tartib hujjatini tasdiqlaydi, klinika yordamida 16 ta ariza topshiriladi. Oxirgi chorakda 20 NNT va 30 yakka odam markazda doimiy ishlaydi, 20 o'rinning 35 foizi band bo'ladi.
+### Muammo bayoni (1 betgacha)
 
-Jihoz va ijara uchun pul so'ralmaydi. Pul to'rt bosqichda, har chorak natijasiga qarab beriladi.
+2026-yilda Toshkent viloyati hokimligining davlat ijtimoiy buyurtmasi (keyingi o'rinlarda — birinchi buyurtma) bilan Nurafshonda NNTlar, yoshlar va fuqarolik jamiyati institutlari uchun kovorking markazi ochilgan. Unga 340 000 000 so'm 4 oyga ajratilgan, keyingi oylar bu pulga kirmaydi. Navbatdagi buyurtma ham avgustda tasdiqlansa, orada 8 oy mablag'siz qoladi (taxmin).
+
+NNTning ishi esa har yili qaytadi: 1-fevralgacha adliya organiga hisobot, yil davomida grant tanlovlari. Oliy Majlis huzuridagi Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondining (keyingi o'rinlarda — Jamoat fondi) 2026-yil 3-tanlovida, respublika qismida, 360 arizadan 32 tasi, ya'ni 9 foizi yutgan. Yoshlar tashabbus guruhi davlat grantini o'zi so'ray olmaydi: ariza beruvchi ro'yxatdan o'tgan tashkilot bo'lishi kerak.
+
+Viloyatda nechta NNT borligi va nechtasida buxgalter, yurist yo'qligi hali ma'lum emas. Birinchisi taklifdan oldin adliya organidan, ikkinchisi 1-oydagi so'rovda aniqlanadi. Manbalar — 2.1-bandda.
+
+### Maqsadlar (3 tagacha)
+
+1. Davlat buyurtmasi bilan ochilgan markaz 12 oy ishlab turadi, natijasi saqlanadi.
+2. Viloyatdagi NNTlar hujjatini tartibda yuritadi va o'z loyihasiga mablag' so'rab ariza topshira oladi.
+3. NNTlarning savoli davlat organiga yetadi va yozma javob oladi.
+
+### Asosiy vazifalar (3 tagacha)
+
+1. 20 ish o'rnini har ish kuni bepul ochiq tutish, oyiga 5 kun buxgalter va yurist qabulini yo'lga qo'yish.
+2. To'rtta ariza klinikasi o'tkazish, uztira.uz da 6 ta hujjat namunasi va tanlovlar taqvimini chiqarish.
+3. Har chorakda davlat organlari bilan uchrashuv o'tkazish, natijani mustaqil tekshirtirish va ommaga yoritish.
+
+### Amalga oshirish shakli va mexanizmi
+
+Bitta shartnoma tuziladi: assotsiatsiya imzolaydi va javob beradi, Nurafshondagi ishni uning viloyat bo'linmasi yuritadi (taklif, 5.1-band). Joy va maslahat onlayn navbat bilan beriladi, kelganlar kunlik varaqqa imzo qo'yadi, maslahat qabul jurnaliga yoziladi. Pul to'rt teng bosqichda, ikkinchisidan boshlab oldingi natija qabul qilingach o'tkaziladi (4.3-band). Ishlar va oylar — 3.3- va 3.4-bandlarda.
+
+### Kutilayotgan natijalar
+
+12 oy oxirida: 40 NNT va 10 yoshlar tashabbus guruhi yordam olgan; 10 NNT ichki tartib hujjatini tasdiqlagan; klinika yordamida 16 ta ariza topshirilgan; oxirgi chorakda 20 NNT va 30 yakka odam doimiy ishlagan, 20 o'rinning 35 foizi band bo'lgan; savollarning 50 foiziga 30 kunda yozma javob olingan.
+
+### Sohadagi tajriba
+
+Birinchi buyurtma tanlovida 8 arizadan faqat assotsiatsiyaning Toshkent viloyati bo'linmasiniki qo'llab-quvvatlangan. Markazning ochilish marosimi 2026-yil 29-sentabrda o'tgan. Foydalanuvchilar soni va yakuniy hisobot holati — 5.2- va 2.1-bandlarda.
+
+### Hamkorlar va ularning vazifasi
+
+- **Toshkent viloyati hokimligi:** buyurtmachi; mablag', mas'ul xodim, davlat organlarini uchrashuvga chaqirish (1.4-band).
+- **«NNT va do'stlik uyi»:** 12 oyga bepul joy.
+- **Adliya va soliq organlari:** uchrashuvda va yozma ravishda NNT savollariga javob (taklif).
+
+Bu loyiha uchun yozma tasdiqlar shartnomagacha olinadi. Assotsiatsiya raisi bilan bog'liq o'quv markazlari hamkor emas va pul olmaydi (5.4-band).
+
+### Tashkilot va hamkorlar hissasi
+
+- **Assotsiatsiya:** umumiy rahbarlik haqsiz, uztira.uz sayti, birinchi buyurtmadan qolgan jihozdan foydalanish (kimning balansida ekani aniqlangach).
+- **«NNT va do'stlik uyi»:** bepul joy; ijara so'ralsa, 12 oyga 77 040 000 so'm kerak bo'lardi (1-ilova, 1-izoh).
+- **Hokimlik:** e'lonlar uchun o'z kanallari.
+
+Pul hissasi ko'rsatilmaydi: nizomda bunday talab ko'rinmadi, tasdiqlangan mablag' haqida ma'lumot yo'q.
+
+## B qism. Asoslash va ishlarning batafsil tavsifi
+
+1–5-bo'limlarning har biri jamoatchilik kengashi baholaydigan bitta mezonga javob beradi (30⁴-band).
 
 ## 1. Organ ustuvorligiga moslik
 
@@ -29,7 +84,7 @@ Jihoz va ijara uchun pul so'ralmaydi. Pul to'rt bosqichda, har chorak natijasiga
 
 ### 1.1. Hokimlik ishi bilan bog'liqligi
 
-- **Birinchi buyurtma.** 2026-yilgi davlat ijtimoiy buyurtmasida buyurtmachi — Toshkent viloyati hokimligi, summa — 340 000 000 so'm, muddat — 4 oy ([15/23-tanlov][t118]). Tanlovni Oliy Majlis huzuridagi Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondi (keyingi o'rinlarda — Jamoat fondi) o'tkazgan. Talablari: bir vaqtda 20 kishi ishlaydigan jihozlangan joy va 40 dan ortiq fuqarolik jamiyati instituti jalb qilinadigan seminarlar.
+- **Birinchi buyurtma.** 2026-yilgi davlat ijtimoiy buyurtmasida buyurtmachi — Toshkent viloyati hokimligi, summa — 340 000 000 so'm, muddat — 4 oy ([15/23-tanlov][t118]). Tanlovni Jamoat fondi o'tkazgan. Talablari: bir vaqtda 20 kishi ishlaydigan jihozlangan joy va 40 dan ortiq fuqarolik jamiyati instituti jalb qilinadigan seminarlar.
 - **Davlat rejasi.** Prezident Murojaatnomasida fuqarolik jamiyati institutlarini moliyalashtirish hajmini ikki baravar oshirish aytilgan ([hukumat portali, 2026-yil 10-yanvar][murojaat]). Yili va summasi sahifada ko'rsatilmagan.
 - **Nizomdagi sohalar.** 4-bandda ta'lim va yoshlar bor. NNTlarni qo'llab-quvvatlash alohida aytilmagan, lekin qonun taqiqlamagan boshqa soha ham mumkin ([nizom][n135]).
 - **Hokimlikning o'z rejasi.** [EGASI TO'LDIRADI: hokimlikning 2027-yilgi dasturi yoki rejasidagi tegishli band; topilmasa, shu qator o'chiriladi]
@@ -38,6 +93,9 @@ Jihoz va ijara uchun pul so'ralmaydi. Pul to'rt bosqichda, har chorak natijasiga
 
 1. **Davlat pulining natijasi saqlanadi.** Markaz to'xtasa, davlat buyurtmasi bilan tashkil etilgan ish o'rinlari bo'sh turadi. Keyin uni qayta ochish uchun joy, mutaxassis va foydalanuvchilarni yana yig'ish kerak bo'ladi.
 2. **Uzilish uzoq bo'lishi mumkin.** 2026-yilda buyurtma arizalari 22-iyundan 22-iyulgacha qabul qilingan, qaror 19-avgustda chiqqan. 2027-yilda ham shunday bo'lsa, ikki buyurtma orasida 8 oy mablag'siz qoladi (taxmin).
+
+   **Nega 8 emas, 12 oy.** NNT ishining bir aylanishi — 12 oy: 1-fevralgacha yillik hisobot va yil davomida uch grant tanlovi (2026-yilda may, avgust va oktabrda ochilgan). 2027-yilda markaz uchun yangi buyurtma bo'ladimi, hali noma'lum. Bo'lsa, bitta xarajat ikki shartnomaga yozilmaydi (taklif): yangi buyurtma to'laydigan satrlar, avvalo koordinator va aloqa-kommunal (A1, B1), u boshlangan kundan bu shartnomada to'xtaydi, qolgan puli hokimlikka qaytariladi. Misol hisob — 1-ilova, 2-izoh.
+
 3. **Xizmat bitta tashkilotga emas, viloyatdagi hamma NNTga ochiq.** Navbat va mezon oldindan e'lon qilinadi.
 4. **Pul natijaga bog'langan.** To'rt to'lovdan uchtasi oldingi natija qabul qilingach beriladi (4.3- va 4.4-bandlar).
 
@@ -46,20 +104,20 @@ Jihoz va ijara uchun pul so'ralmaydi. Pul to'rt bosqichda, har chorak natijasiga
 | | Birinchi buyurtma | Shu taklif |
 |---|---|---|
 | Davr | shartnoma tugagan kungacha | faqat keyingi kundan, yangi shartnoma bilan |
-| Jihoz | 20 ish o'rni va smetadagi hamma xarid | 0 so'm |
+| Jihoz | 20 ish o'rni (buyurtma talabi) va smetadagi hamma xarid | 0 so'm |
 | O'qitish | 40 dan ortiq institut uchun seminarlar (buyurtma talabi) | yangi ariza klinikalari, qatnashchilar ro'yxati alohida |
-| Ish haqi, aloqa, kommunal | smetada bo'lsa, faqat o'sha oylar | faqat yangi shartnoma oylari |
+| Ish haqi, aloqa, kommunal | smetada bo'lsa, faqat o'sha oylar | faqat yangi shartnoma oylari; kommunalni uyning o'zi to'layotgan bo'lsa, u B1 satridan chiqariladi |
 | Natija | shu davrda kelganlar — boshlang'ich qiymat | faqat keyingi kelishlar |
 
-Imzolashdan oldin ikki smeta satrma-satr solishtiriladi: [EGASI TO'LDIRADI: birinchi buyurtma smetasi; jihoz kimning balansida]. Har xarajat hujjatiga loyiha kodi yoziladi, bitta xarajat faqat bitta manbaga kiradi. Yangi shartnomagacha o'tgan kunlar uchun pul so'ralmaydi.
+Imzolashdan oldin ikki smeta satrma-satr solishtiriladi: [EGASI TO'LDIRADI: birinchi buyurtma smetasi; jihoz kimning balansida; kommunalni hozir kim to'layapti]. Har xarajat hujjatiga loyiha kodi yoziladi, bitta xarajat faqat bitta manbaga kiradi. Yangi shartnomagacha o'tgan kunlar uchun pul so'ralmaydi.
 
 ### 1.4. Hokimlikning vazifasi
 
 | Nima kerak | Qachon | Nega |
 |---|---|---|
-| Pul byudjetdan tashqari mablag'dan ekanini tasdiqlash, to'lov jadvalini kelishish | shartnomagacha | nizom faqat shu manbaga yo'l qo'yadi (30⁵-band) |
+| Pul byudjetdan tashqari mablag'dan ekanini tasdiqlash, to'lov jadvalini kelishish | taklifdan oldin aniqlanadi, shartnomada yoziladi | nizomda pul manbasi sifatida shu mablag' aytilgan, boshqasi ko'rsatilmagan (30⁵-band) |
 | «NNT va do'stlik uyi»dagi joyni 12 oyga bepul qoldirish haqida yozma kelishuv | shartnomagacha | byudjetda ijara yo'q |
-| Viloyatda ro'yxatdan o'tgan NNTlar sonini adliya organidan olishga yordam | 1-oy | qamrov rejasi shu songa qarab aniqlanadi |
+| Viloyatda ro'yxatdan o'tgan NNTlar sonini adliya organidan olishga yordam | taklifdan oldin | qamrov rejasi shu songa qarab aniqlanadi |
 | Mas'ul xodim tayinlash | 1-oy | hisobotni qabul qiladi, markazni xohlagan kuni ko'radi |
 | Davlat organlari vakillarini uchrashuvga chaqirish, javob muddatini kuzatish | 3-, 6-, 9- va 11-oy | assotsiatsiyaning bunga vakolati yo'q |
 | E'lonlarni hokimlik kanallarida tarqatish | klinika oylarida | uzoq tumanlardagi NNTlarga yetadi |
@@ -72,7 +130,7 @@ Imzolashdan oldin ikki smeta satrma-satr solishtiriladi: [EGASI TO'LDIRADI: biri
 
 **Markaz mablag'siz qolishi mumkin.** 2026-yil 19-avgustdagi qarordan sanalsa, birinchi buyurtma muddati 19-dekabrda tugagan (taxmin). Aniq holat: [EGASI TO'LDIRADI: shartnoma tugagan sana; yakuniy hisobot topshirilgan va qabul qilingan sana]. Undan keyin: [EGASI TO'LDIRADI: markaz ishlayaptimi, xarajatini kim to'layapti].
 
-**NNTning majburiyati har yili qaytadi.** Faoliyat hisoboti har yili 1-fevralgacha adliya organiga topshiriladi ([57-son qaror, 47-band][vm57]). Bitta xorijiy manbadan yiliga 44 mln so'mdan ko'p mablag' olish oldindan kelishiladi ([527-son nizom][n527]), ishlatilishi har chorakda e'lon qilinadi ([NNT qonuni, 8-modda][nnt]). Bu ishlar buxgalter va yurist bilimini talab qiladi.
+**NNTning majburiyati har yili qaytadi.** Faoliyat hisoboti har yili 1-fevralgacha adliya organiga topshiriladi ([57-son qaror, 47-band][vm57]). Bitta xorijiy manbadan yiliga 44 mln so'mdan ko'p mablag' olish oldindan kelishiladi ([527-son nizom][n527]), ishlatilishi har chorakda e'lon qilinadi ([527-son nizom, 31-1-band][n527]; [NNT qonuni, 8-modda][nnt]). Bu ishlar buxgalter va yurist bilimini talab qiladi.
 
 **Ariza ko'p, yutgani kam.** Jamoat fondining 2026-yil 3-grant tanlovida, respublika qismida, 360 arizadan 32 tasi, ya'ni 9 foizi yutgan ([natijalar][t144]). 2026-yilda jami 52 grant tanlovi o'tgan, 33 tasini hududiy bo'linmalar o'tkazgan ([tanlovlar][grantlar]): imkoniyat bor, unga tayyor ariza kerak.
 
@@ -81,22 +139,22 @@ Imzolashdan oldin ikki smeta satrma-satr solishtiriladi: [EGASI TO'LDIRADI: biri
 ### 2.2. Kimga xizmat qilinadi
 
 - **Kim:** Toshkent viloyatida ro'yxatdan o'tgan NNTlar va 18–30 yoshli tashabbus guruhlari.
-- **Qancha:** 12 oyda 40 NNT xizmat oladi; oxirgi chorakda 20 NNT va 30 yakka odam markazda doimiy ishlaydi.
-- **Tanlash:** joy va maslahat — navbat bilan. Klinika uchun uch shart: viloyatda ro'yxatdan o'tgan, qaysi tanlovga topshirishi aniq, ikki kishi ikki kun qatnasha oladi. O'rinlarning kamida yarmi — ayollarga.
+- **Qancha:** 12 oyda 40 NNT va 10 yoshlar tashabbus guruhi xizmat oladi; oxirgi chorakda 20 NNT va 30 yakka odam markazda doimiy ishlaydi.
+- **Tanlash:** joy va maslahat — navbat bilan. Klinika uchun uch shart: viloyatda ro'yxatdan o'tgan, qaysi tanlov yoki davlat organiga topshirishi aniq, ikki kishi ikki kun qatnasha oladi. O'rinlarning kamida yarmi — ayollarga.
 - **Uzoq tumanlar:** buxgalter va yurist onlayn ham qabul qiladi.
-- **Nogironligi bor odamlar:** klinika va uchrashuvda imo-ishora tili tarjimoni bo'ladi. Binoga aravachada kirish: [EGASI TO'LDIRADI: mumkin yoki yo'q].
+- **Nogironligi bor odamlar:** klinika yoki uchrashuvga yozilishda so'ralsa, imo-ishora tili tarjimoni chaqiriladi. Binoga aravachada kirish: [EGASI TO'LDIRADI: mumkin yoki yo'q].
 
 ### 2.3. Hali nimani bilmaymiz
 
-Viloyatda va Nurafshonda nechta NNT ro'yxatdan o'tgani, ulardan nechtasida buxgalter va yurist yo'qligi bizga hali ma'lum emas. Birinchi son adliya organidan olinadi. Ikkinchisi 1-oyda 30 NNT va 10 yoshlar guruhidan so'raladi. Natija rejadan farq qilsa, xizmat jadvali hokimlik bilan qayta kelishiladi.
+Viloyatda va Nurafshonda nechta NNT ro'yxatdan o'tgani, ulardan nechtasida buxgalter va yurist yo'qligi bizga hali ma'lum emas. Birinchi son taklifdan oldin adliya organidan so'raladi: [EGASI TO'LDIRADI: viloyatda ro'yxatdan o'tgan NNTlar soni, sanasi]. 40 NNT shu sonning necha foizi ekani ham yoziladi. Ikkinchisi 1-oyda 30 NNT va 10 yoshlar guruhidan so'raladi. Natija rejadan farq qilsa, xizmat jadvali hokimlik bilan qayta kelishiladi.
 
 ## 3. Yechimning ilmiy asosi, samarasi va o'ziga xosligi
 
-> **3-mezon: yechimning ilmiy asosi, samarasi va o'ziga xosligi.** Qisqa javob: yechim uchta aniq taxminga tayanadi, har biri loyiha davomida o'lchanadi; tadqiqot dalili hali yig'ilmagani ochiq aytiladi.
+> **3-mezon: yechimning ilmiy asosi, samarasi va o'ziga xosligi.** Qisqa javob: yechim uchta aniq taxminga tayanadi, har biri loyiha davomida o'lchanadi. Chetdagi tadqiqot dalili kuchsiz, bu 3.2-bandda ochiq aytiladi.
 
 ### 3.1. Maqsad va natijalar
 
-**Maqsad:** Toshkent viloyatidagi NNTlar hujjatini tartibda yuritadi va o'z loyihasiga mablag' so'rab ariza topshira oladi.
+**Asosiy maqsad** (A qismdagi 2-maqsad): Toshkent viloyatidagi NNTlar hujjatini tartibda yuritadi va o'z loyihasiga mablag' so'rab ariza topshira oladi. Quyidagi 1-natija 1-maqsadga, 2- va 3-natija 2-maqsadga, 4-natija 3-maqsadga xizmat qiladi.
 
 | Natija | Ko'rsatkich | 12 oy oxirida |
 |---|---|---|
@@ -104,10 +162,13 @@ Viloyatda va Nurafshonda nechta NNT ro'yxatdan o'tgani, ulardan nechtasida buxga
 | | ish o'rinlari bandligi | 35 foiz: 20 o'rindan kuniga o'rtacha 7 tasi |
 | 2. NNTlar hujjatini tartibga keltiradi | xizmat olgan NNT, takrorsiz | 40 |
 | | ichki tartib hujjatini (masalan, xarid yoki manfaatlar to'qnashuvi tartibi) tasdiqlagan NNT | 10 |
+| | maslahat olgan yoshlar tashabbus guruhi, takrorsiz | 10 |
 | 3. NNTlar ariza topshiradi | klinika yordamida topshirilgan ariza, assotsiatsiyanikidan tashqari | 16 |
 | 4. Davlat organlari NNT savollariga javob beradi | 30 kunda yozma javob olgan savollar | 50 foiz |
 
 Yutgan arizalar soni va'da qilinmaydi: qarorni tanlov komissiyasi qabul qiladi. Ularning ulushi sanaladi va respublikadagi 9 foiz bilan solishtiriladi.
+
+**Maqsad oldingi natijadan past bo'lmaydi.** Birinchi buyurtma davridagi bandlik yoki foydalanuvchilar soni rejadagidan yuqori chiqsa, maqsad shartnomagacha o'sha songa ko'tariladi. Son bo'lmasa, 1-chorak natijasi asos bo'ladi va 2–4-chorak maqsadi hokimlik bilan yozma qayta kelishiladi. 35 foiz ehtiyot bilan olingan: doimiy foydalanuvchilar soni hali noma'lum (taxmin).
 
 ### 3.2. Nega ishlashi kerak va bu qanday tekshiriladi
 
@@ -117,7 +178,12 @@ Yutgan arizalar soni va'da qilinmaydi: qarorni tanlov komissiyasi qabul qiladi. 
 | Bitta umumiy mutaxassis ko'p NNTga yetadi | oyiga 5 qabul kuni, kuniga 6 tagacha maslahat: 12 oyda 360 tagacha, reja — uning yarmi (hisob) | bo'sh qolgan qabul vaqti | onlayn qabul ko'paytiriladi |
 | O'z arizasini mashg'ulotda yozgan NNT uni topshiradi | 10 NNTdan 4 tasi topshiradi deb olindi (taxmin) | topshirish xatlari | klinikadan keyingi yakka maslahat ko'paytiriladi |
 
-**Ilmiy asos haqida.** Kovorkingning NNTlarga foydasi haqidagi tadqiqotlar bu taklif uchun hali ko'rib chiqilmagan [TEKSHIRILSIN]. Shuning uchun foyda oldindan aytilmaydi, o'lchanadi:
+**Ilmiy asos.** Ikki manba ko'rildi, ikkalasi ham bu loyihaning foydasini to'g'ridan-to'g'ri isbotlamaydi:
+
+- **Umumiy joy va inkubatorlar.** «Urban Studies» ilmiy jurnalidagi 2021-yilgi sharh biznes-inkubator va akseleratorlar ta'sirini o'lchagan 14 tadqiqotni solishtirgan ([Madaleno va hammualliflar][sharh]). Akseleratorda qatnashgan firmalarda bandlik o'sgani bir necha tadqiqotda chiqqan, inkubatorlarning o'zi bo'yicha natijalar esa zid. Kovorkingni alohida baholagan tadqiqot ular orasida yo'q, yordamning qaysi turi ko'proq foyda berishi ham ochiq savol. Cheklovi: gap asosan firmalar va Iqtisodiy hamkorlik va taraqqiyot tashkiloti (OECD) davlatlari haqida, tasodifiy tanlov usuli ishlatilmagan.
+- **NNTlarga o'qitish va maslahat.** Mazmuni bizga eng yaqini — AQShda vositachi tashkilotlar orqali NNTlarga o'qitish, texnik yordam va kichik mablag' bergan davlat dasturining 2010-yilgi ta'sir bahosi ([AQSh Bolalar va oilalar ishlari idorasi][ccf]). Uni tashqi tashkilotlar o'tkazgan. Ko'rilgan sahifada natija yozilmagan, shuning uchun u foyda isboti sifatida keltirilmaydi.
+
+Xulosa: joyning o'zi natija beradi deb olinmaydi, shuning uchun unga xizmat qo'shiladi. Foyda va'da qilinmaydi, loyihaning o'zi uni quyidagi tartibda o'lchaydi:
 
 1. 1-oyda 30 NNT va 10 yoshlar guruhidan so'rov olinadi: hisobotini kim tayyorlaydi, qaysi hujjati bor, oxirgi yilda nechta ariza topshirgan.
 2. 12-oyda o'sha savollar o'sha tashkilotlarga qayta beriladi.
@@ -132,17 +198,17 @@ Yutgan arizalar soni va'da qilinmaydi: qarorni tanlov komissiyasi qabul qiladi. 
 |---|---|---|---|---|---|
 | 1 | Tayyorgarlik | birinchi buyurtma yopilgani va joy kelishuvi tekshiriladi, jihoz ro'yxati tuziladi (buyurtma talabi — 20 ish o'rni), ehtiyoj so'raladi | 1-oy | koordinator | A1 |
 | 2 | Kovorking | 20 ish o'rni, bepul; onlayn yozilish, kunlik imzo varag'i | har ish kuni | koordinator | A1, B1 |
-| 3 | Maslahat | hisobot, soliq, shartnoma, xorijiy mablag' murojaatnomasi; jami 60 qabul kuni, kamida 180 maslahat | har oy: buxgalter 4 kun, yurist 1 kun | buxgalter, yurist | A2, A3 |
+| 3 | Maslahat | hisobot, soliq, shartnoma, xorijiy mablag' murojaatnomasi; jami 60 qabul kuni, kamida 180 maslahat; yoshlar guruhiga — ro'yxatdan o'tish yoki NNTga sherik bo'lish yo'li | har oy: buxgalter 4 kun, yurist 1 kun | buxgalter, yurist | A2, A3 |
 | 4 | Ariza klinikasi | 2 kun, 16 akademik soat: 10 NNT, har biridan ikki kishi; NNT o'z arizasini yozadi, qoralamasi ko'rib beriladi | 2-, 5-, 7- va 10-oy | trener | B2, B3, B5, D1 |
 | 5 | Bilim bazasi | uztira.uz da 6 ta hujjat namunasi va tanlovlar taqvimi | 2-oydan | koordinator | A1 |
 | 6 | Davlat organlari bilan uchrashuv | 25 kishi va davlat organlari, masalan adliya va soliq; savollar oldindan yig'iladi, javoblar saytda chiqadi | 3-, 6-, 9- va 11-oy | koordinator, hokimlik mas'uli | B4, B5 |
-| 7 | Monitoring va hisobot | oylik hisob, mustaqil tekshiruv, chorak hisoboti | har oy, har chorak | koordinator, buxgalter, mustaqil mutaxassis | A1, A2, D2 |
+| 7 | Monitoring, hisobot, ommaga yoritish | oylik hisob, mustaqil tekshiruv, chorak hisoboti; har chorakda kamida 15 tadbir sayt, ijtimoiy tarmoq yoki ommaviy axborot vositasida yoritiladi | har oy, har chorak | koordinator, buxgalter, mustaqil mutaxassis | A1, A2, D2 |
 
-Dastlabki uch klinika grant tanlovidan 3–5 hafta oldin o'tadi, to'rtinchisi — keyingi yil boshidagi tanlovlar va tashabbusli loyihalar uchun. Klinika va uchrashuvdan kamida 10 kun oldin adliya organiga xabar beriladi ([tadbirlar haqidagi nizom][tadbir]).
+Dastlabki uch klinika grant tanlovidan 3–5 hafta oldin o'tadi. To'rtinchisi (dekabr) tashabbusli loyihalar uchun: ular davlat organiga bevosita beriladi, topshirish muddati nizomda ko'rsatilmagan. NNT qaysi organga topshirishini yozilishda aytadi. Ko'rsatkichga faqat 12 oy ichida topshirilgan ariza kiradi. Klinika va uchrashuvdan kamida 10 kun oldin adliya organiga xabar beriladi ([tadbirlar haqidagi nizom][tadbir]).
 
 ### 3.4. Oyma-oy natija
 
-Jadval shartnoma 2027-yil 1-martda boshlanadi degan taxmin bilan tuzilgan. Boshqa kunda boshlansa, klinikalar tanlov davriga qarab suriladi, lekin har chorakda bittadan qoladi. Sonlar boshidan beri jami, TAXMINIY.
+Jadval shartnoma 2027-yil 1-martda boshlanadi degan taxmin bilan tuzilgan. Bu — eng erta kun: birinchi buyurtma hisoboti yanvar boshida topshirilib, bir oyda qabul qilinsa, kengash va shartnomaga yana bir oy ketadi (taxmin). Kechiksa, loyiha 1-aprelda boshlanadi, klinikalar aprel oxiri, iyul, oktabr boshi va yanvarga tushadi: har chorakda baribir bittadan. Sonlar boshidan beri jami, TAXMINIY.
 
 | Oy | Nima qilinadi | Oy oxiridagi natija | Isboti |
 |---|---|---|---|
@@ -151,13 +217,13 @@ Jadval shartnoma 2027-yil 1-martda boshlanadi degan taxmin bilan tuzilgan. Boshq
 | 3 (may) | 1-uchrashuv, 1-chorak hisoboti | 10 NNT xizmat olgan, bandlik 20 foiz | qabul jurnali, kunlik varaq, bayonnoma |
 | 4 (iyun) | klinikadan keyingi yordam | 4 ariza topshirilgan | topshirish xatlari |
 | 5 (iyul) | 2-klinika | yana 10 NNTda qoralama; saytda 4 namuna | imzo varag'i, sahifa havolasi |
-| 6 (avgust) | 2-uchrashuv, 2-chorak hisoboti | 20 NNT xizmat olgan, 3 NNT ichki tartibini tasdiqlagan, bandlik 25 foiz | jurnal, NNT bayonnomalari, kunlik varaq |
+| 6 (avgust) | 2-uchrashuv, 2-chorak hisoboti | 20 NNT xizmat olgan, 5 yoshlar guruhi maslahat olgan, 3 NNT ichki tartibini tasdiqlagan, bandlik 25 foiz | jurnal, NNT bayonnomalari, kunlik varaq |
 | 7 (sentabr) | 3-klinika | 8 ariza topshirilgan; saytda 6 namuna | topshirish xatlari, sahifa havolasi |
 | 8 (oktabr) | keyingi yil uchun uch yo'l hisoblanadi (3.7-band) | hisob-kitob hokimlikka berilgan | hisob-kitob jadvali |
 | 9 (noyabr) | 3-uchrashuv, 3-chorak hisoboti | 30 NNT xizmat olgan, 6 NNT ichki tartibini tasdiqlagan, bandlik 30 foiz; keyingi yil bo'yicha qaror | jurnal, bayonnoma, kunlik varaq |
-| 10 (dekabr) | 4-klinika | 12 ariza topshirilgan | topshirish xatlari |
+| 10 (dekabr) | 4-klinika: tashabbusli loyihalar | 12 ariza topshirilgan | topshirish xatlari |
 | 11 (yanvar 2028) | 4-uchrashuv; NNTlarning yillik hisoboti (1-fevralgacha) | buxgalter qabuli shu hisobotga berilgan | qabul jurnali, bayonnoma |
-| 12 (fevral 2028) | qayta so'rov, yakuniy hisobot | 40 NNT, 10 NNT ichki tartibi, 16 ariza, 20 NNT va 30 yakka odam doimiy, bandlik 35 foiz, savollarning 50 foiziga javob | yakuniy hisobot, tekshiruvchi xulosasi |
+| 12 (fevral 2028) | qayta so'rov, yakuniy hisobot | 40 NNT, 10 yoshlar guruhi, 10 NNT ichki tartibi, 16 ariza, 20 NNT va 30 yakka odam doimiy, bandlik 35 foiz, savollarning 50 foiziga javob | yakuniy hisobot, tekshiruvchi xulosasi |
 
 ### 3.5. O'ziga xosligi
 
@@ -168,7 +234,7 @@ Jadval shartnoma 2027-yil 1-martda boshlanadi degan taxmin bilan tuzilgan. Boshq
 
 ### 3.6. Monitoring
 
-Asosiy hujjat uchta: kunlik imzo varag'i, qabul jurnali, topshirish xati. Mustaqil mutaxassis har chorakda yozuvlarning 10 foizini, lekin kamida 5 tasini tekshiradi. Hokimlik har chorakda 2–3 betlik hisobot oladi, unda «Nima chiqmadi» qismi ham bor. To'liq reja — 07-faylda.
+Asosiy hujjat uchta: kunlik imzo varag'i, qabul jurnali, topshirish xati. Mustaqil mutaxassis har chorakda yozuvlarning 10 foizini, lekin kamida 5 tasini tekshiradi. Hokimlik har chorakda 2–3 betlik hisobot oladi, unda «Nima chiqmadi» qismi ham bor. To'liq reja — 4-ilovada.
 
 ### 3.7. 12 oydan keyin
 
@@ -178,7 +244,11 @@ Asosiy hujjat uchta: kunlik imzo varag'i, qabul jurnali, topshirish xati. Mustaq
 2. eng kam rejim: haftada 3 kun, oyiga 6,5 mln so'm (yarim stavkali koordinator 3,5 mln, aloqa, kommunal va tozalash 3 mln — TAXMINIY);
 3. yopish: jihoz va hujjatlar dalolatnoma bilan topshiriladi.
 
+Loyihaning davom etishi nizomning yakuniy o'lchovida ham baholanadi: 6 yoki 0 ball (4.4-band).
+
 **O'z daromadi.** Doimiy o'rin uchun a'zolik badali olinsa, 15 NNT × 150 000 so'm = oyiga 2,25 mln so'm. Bu asosiy oylik xarajatning (14,9 mln so'm: A1, A2, A3 va B1 satrlari) 15 foizi, eng kam rejimning esa 35 foizi. Kunlik joy va maslahat bepul qoladi. Badal faqat hokimlik yozma rozi bo'lsa, ustav va joy kelishuvi yo'l qo'ysa olinadi, alohida hisobda turadi va loyihadan keyingi xarajatga ketadi.
+
+**Oraliq oylar (TAXMINIY).** Shartnoma 2028-yil fevralda tugab, keyingi buyurtma avgust oxirida boshlansa, oraliq 6 oy bo'ladi. Eng kam rejim shu davrda 39 mln so'm turadi (6 × 6,5 mln). Eng yaxshi holatda, ya'ni badal 7-oydan to'liq olinsa, loyiha oxirigacha 13,5 mln, keyingi 6 oyda yana 13,5 mln so'm yig'iladi. Yetmagan 12 mln so'm manbasi: [EGASI TO'LDIRADI: o'z mablag'i, homiy yoki hokimlik]. Badalga rozilik bo'lmasa, 39 mln so'mning hammasiga manba kerak; u topilmasa, 3-yo'l, ya'ni tartibli yopish tanlanadi. Hisob 8-oyda amaldagi sonlar bilan yangilanadi.
 
 ## 4. Xarajat asosi
 
@@ -195,7 +265,7 @@ Asosiy hujjat uchta: kunlik imzo varag'i, qabul jurnali, topshirish xati. Mustaq
 | E. Ma'muriy xarajat: to'g'ridan-to'g'ri xarajatning 7 foizi | 15 764 000 | 6,5 |
 | **Jami** | **240 964 000** | **100** |
 
-To'liq jadval — 05-faylda. Video, audit, assotsiatsiya raisiga haq va rais bilan bog'liq o'quv markazlariga to'lov ham 0 so'm.
+To'liq jadval — 1-ilovada. Video, audit, assotsiatsiya raisiga haq va rais bilan bog'liq o'quv markazlariga to'lov ham 0 so'm.
 
 ### 4.2. Summa asoslimi
 
@@ -209,12 +279,12 @@ To'liq jadval — 05-faylda. Video, audit, assotsiatsiya raisiga haq va rais bil
 | To'lov | Qachon | Summa, so'm | Sharti: boshidan beri jami natija |
 |---|---|---|---|
 | 1 | shartnoma kuchga kirgach | 60 241 000 | birinchi buyurtma yopilgan, joy kelishuvi imzolangan |
-| 2 | 3-oy oxirida | 60 241 000 | 10 NNT xizmat olgan, 1 klinika, 1 uchrashuv, bandlik 20 foiz |
-| 3 | 6-oy oxirida | 60 241 000 | 20 NNT, 2 klinika, 2 uchrashuv, 4 ariza, 3 NNT ichki tartibi, bandlik 25 foiz |
-| 4 | 9-oy oxirida | 60 241 000 | 30 NNT, 3 klinika, 3 uchrashuv, 8 ariza, 6 NNT ichki tartibi, bandlik 30 foiz |
-| Yakun | 12-oydan keyin 5 ish kunida hujjatlar | — | 40 NNT, 4 klinika, 4 uchrashuv, 16 ariza, 10 NNT ichki tartibi, bandlik 35 foiz |
+| 2 | 3-oy oxirida | 60 241 000 | 10 NNT xizmat olgan, 30 maslahat, 1 klinika, 1 uchrashuv, bandlik 20 foiz |
+| 3 | 6-oy oxirida | 60 241 000 | 20 NNT, 75 maslahat, 2 klinika, 2 uchrashuv, 4 ariza, 3 NNT ichki tartibi, bandlik 25 foiz |
+| 4 | 9-oy oxirida | 60 241 000 | 30 NNT, 125 maslahat, 3 klinika, 3 uchrashuv, 8 ariza, 6 NNT ichki tartibi, bandlik 30 foiz |
+| Yakun | 12-oydan keyin 5 ish kunida hujjatlar | — | 40 NNT, 180 maslahat, 4 klinika, 4 uchrashuv, 16 ariza, 10 NNT ichki tartibi, bandlik 35 foiz |
 
-Har to'lov keyingi chorak xarajatini qoplaydi (05-fayl). Chorak hisoboti shu chorak oxirgi oyining 20-sanasigacha beriladi, hokimlik uni 10 kunda ko'radi. Shartnoma 2027-yil martda boshlansa, to'rtala to'lov 2027-yil ichida tugaydi; kechroq boshlansa, oxirgisi 2028-yilga o'tadi va hokimlik buni oldindan rejalashtiradi. Oldindan to'lovga chegara bo'lsa, jadval hokimlik moliya bo'limi bilan moslanadi [TEKSHIRILSIN].
+Har to'lov keyingi chorak xarajatini qoplaydi (1-ilova). Chorak hisoboti shu chorak oxirgi oyining 20-sanasigacha beriladi, unda 15-sanagacha bo'lgan natija ko'rsatiladi, hokimlik uni 10 kunda ko'radi. Shartnoma 2027-yil martda boshlansa, to'rtala to'lov 2027-yil ichida tugaydi; aprelda boshlansa, oxirgisi dekabr oxiriga to'g'ri keladi, undan kech boshlansa, 2028-yilga o'tadi. Hokimlik buni oldindan rejalashtiradi. Oldindan to'lovga chegara bo'lsa, jadval hokimlik moliya bo'limi bilan moslanadi.
 
 Hokimlik xohlasa, 4-to'lovdan 24 096 400 so'm (jamining 10 foizi) yakuniy hisobot qabul qilingach beriladi. Bu holda: [EGASI TO'LDIRADI: shu pul kelguncha xarajatni qaysi mablag' qoplaydi].
 
@@ -228,7 +298,11 @@ Hokimlik xohlasa, 4-to'lovdan 24 096 400 so'm (jamining 10 foizi) yakuniy hisobo
 | Yakuniy natija 30 ballik o'lchovda 1–14 ball | mablag'ning 50 foizi qaytariladi: 120 482 000 so'm | [nizom][n135], 33⁵–33⁶-bandlar |
 | Pul maqsadsiz ishlatilgan | hammasi qaytariladi | [nizom][n135], 33⁵–33⁶-bandlar |
 
-Yakuniy baho aniq sonlarga tayanishi uchun 04-fayldagi ko'rsatkichlar jadvalini shartnomaga ilova qilish taklif etiladi.
+**Qaytarish manbasi.** Natija past baholansa, 120 482 000 so'm qaytariladi: [EGASI TO'LDIRADI: qaysi mablag'dan]. Manba boshqaruv organi qarori bilan tasdiqlanmaguncha shartnoma imzolanmaydi (taklif).
+
+**Bu holat qanchalik ehtimol.** Nizomning 3-ilovasidagi 30 ballik o'lchov besh mezondan iborat, har biri eng ko'pi 6 ball: maqsadlar bajarilishi, pulning maqsadli sarfi, tadbirlarni har chorakda ommaga yoritish, muddatga rioya, loyihaning davom etishi. Reja bo'yicha 29 ball chiqadi, markaz 12 oydan keyin davom etmasa — 23 (TAXMINIY). Hisobi — 4-ilovada.
+
+Yakuniy baho aniq sonlarga tayanishi uchun 2-ilovadagi ko'rsatkichlar jadvalini shartnomaga ilova qilish taklif etiladi.
 
 ## 5. Tashkilot qobiliyati
 
@@ -238,7 +312,16 @@ Yakuniy baho aniq sonlarga tayanishi uchun 04-fayldagi ko'rsatkichlar jadvalini 
 
 UZTIRA — assotsiatsiya shaklidagi NNT. U 2021-yilda ro'yxatdan, 2022-yilda qayta ro'yxatdan o'tgan. Ustavdagi tegishli maqsad: [EGASI TO'LDIRADI: ustavdan bir gap, bandi bilan].
 
-**Birinchi buyurtmani assotsiatsiyaning o'zi emas, uning Toshkent viloyati bo'linmasi olgan** ([15/23-tanlov][t118]). Bu taklifni assotsiatsiya beradi, Nurafshondagi ishni bo'linma yuritadi (taklif). Pul va hisob assotsiatsiyada turadi, bo'linma har oy xarajat hujjatlarini topshiradi (taklif). Bo'linma maqomi: [EGASI TO'LDIRADI: alohida yuridik shaxsmi]. Shartnomani kim imzolashi shunga qarab yurist bilan aniqlanadi.
+**Birinchi buyurtmani assotsiatsiyaning o'zi emas, uning Toshkent viloyati bo'linmasi olgan** ([15/23-tanlov][t118]). Bu taklifni assotsiatsiya beradi, Nurafshondagi ishni bo'linma yuritadi (taklif).
+
+**Hokimlik oldida bitta tomon javob beradi — assotsiatsiya (taklif).** U shartnomani imzolaydi, pulni oladi, hisobot topshiradi va 4.4-band bo'yicha pulni qaytaradi. Bo'linma har oy xarajat hujjatlarini assotsiatsiyaga topshiradi. Bo'linma bilan ish uning maqomiga qarab rasmiylashtiriladi, matnini yurist imzodan oldin ko'radi:
+
+| Bo'linma maqomi | Ish qanday rasmiylashtiriladi |
+|---|---|
+| alohida yuridik shaxs emas | assotsiatsiya nomidan, yozma vakolat bilan ishlaydi |
+| alohida yuridik shaxs | assotsiatsiya bilan yozma shartnoma asosida bajaruvchi bo'ladi, byudjetda unga alohida satr yo'q; birinchi buyurtma jihozidan foydalanish dalolatnoma bilan rasmiylashtiriladi; 5.2-banddagi tajriba uniki deb ko'rsatiladi |
+
+Hozirgi holat: [EGASI TO'LDIRADI: bo'linma alohida yuridik shaxsmi; hokimlik va «NNT va do'stlik uyi» bilan kelishuvlarni assotsiatsiya imzolaganmi yoki bo'linma].
 
 ### 5.2. Tajriba
 
@@ -247,7 +330,7 @@ UZTIRA — assotsiatsiya shaklidagi NNT. U 2021-yilda ro'yxatdan, 2022-yilda qay
 | Birinchi buyurtma tanlovida 8 arizadan faqat bo'linma arizasi qo'llab-quvvatlangan | [tanlov sahifasi][t118] |
 | 2026-yil 19-avgustdagi qarordan (01-10/90-son) 41 kun o'tib, 29-sentabrda markazning ochilish marosimi bo'lgan | Jamoat fondi mablag'larini boshqarish bo'yicha Parlament komissiyasi qarori |
 | Hokimlik va «NNT va do'stlik uyi» bilan kelishuvlar imzolangan | [EGASI TO'LDIRADI: qaysi hokimlik — viloyat yoki shahar, sanasi, joy qaysi muddatga berilgan] |
-| NNTlardan o'nga yaqin taklif olingan; 22-sentabrda «Nurafshon TV»da ko'rsatuv chiqqan | 09-fayl, 16- va 17-qatorlar |
+| NNTlardan o'nga yaqin taklif olingan; 22-sentabrda «Nurafshon TV»da ko'rsatuv chiqqan | 6-ilova, 16- va 17-qatorlar |
 
 Markazdan foydalanish natijasi: [EGASI TO'LDIRADI: ochilgandan beri kelgan NNT va odamlar soni, o'tgan seminarlar va qatnashgan institutlar soni, qaysi hujjatda qayd etilgani].
 
@@ -262,7 +345,19 @@ Markazdan foydalanish natijasi: [EGASI TO'LDIRADI: ochilgandan beri kelgan NNT v
 | Imo-ishora tili tarjimoni | 72 soat | klinika va uchrashuvlar |
 | Mustaqil monitoring mutaxassisi | 9 kun | sonlarni tekshiradi; uni boshqaruv organi raissiz tayinlaydi |
 
-Hozirgi holat: [EGASI TO'LDIRADI: koordinator va buxgalter bormi, tajribasi necha yil; ism yozilmaydi]. Yetishmagan mutaxassis shartnomagacha tanlab qo'yiladi: kamida uch nomzodning malakasi va haqi solishtiriladi. Loyihaga umumiy javobgar: [EGASI TO'LDIRADI: lavozimi; loyihadan haq olmaydi].
+Hozirgi holat: [EGASI TO'LDIRADI: koordinator va buxgalter bormi, tajribasi necha yil; ism yozilmaydi]. Loyihaga umumiy javobgar: [EGASI TO'LDIRADI: lavozimi; loyihadan haq olmaydi].
+
+Eng kam talab (taklif):
+
+| Mutaxassis | Talab |
+|---|---|
+| Koordinator | jamoat tashkiloti, markaz yoki loyihada kamida 2 yil ish; jadval va hisobot yuritgan |
+| Buxgalter | buxgalteriya ma'lumoti, kamida 3 yil ish, NNT hisobotini topshirgan |
+| Yurist | oliy yuridik ma'lumot, shartnoma yoki NNT ishlarida kamida 3 yil |
+| Klinika treneri | kamida 3 ta loyiha arizasini yozgan, kamida bittasi qo'llab-quvvatlangan |
+| Monitoring mutaxassisi | assotsiatsiyada, bo'linmada va rais bilan bog'liq markazlarda ishlamaydi |
+
+Koordinator (84 mln so'm) ochiq e'lon va kamida uch kishilik komissiya orqali, qolganlari kamida uch nomzodning malakasi va haqi solishtirilib tanlanadi. Hammasi shartnomagacha tugaydi.
 
 ### 5.4. Manfaatlar to'qnashuvi
 
@@ -282,7 +377,8 @@ Qatnashchilar jins va yosh bo'yicha sanaladi. Nogironlik kunlik varaqda so'ralma
 |---|---|
 | Birinchi buyurtmaning qabul qilingan yakuniy hisoboti | topshirishdan oldin |
 | Markazdan foydalanganlar hisobi | topshirishdan oldin |
-| Narx takliflari | topshirishdan oldin |
+| Viloyatdagi NNTlar soni; narx takliflari | topshirishdan oldin |
+| Pul qaytarish manbasi | shartnomagacha, boshqaruv organi qarori bilan |
 | Ichki tartib hujjatlari: manfaatlar to'qnashuvi, xarid, moliya, monitoring. Hozir loyiha holatida, tasdiqlanmagan | shartnomagacha, boshqaruv organida |
 
 ### 5.7. Asosiy xavflar
@@ -292,7 +388,9 @@ Qatnashchilar jins va yosh bo'yicha sanaladi. Nogironlik kunlik varaqda so'ralma
 - **Joy qaytarib olinadi yoki ijara so'raladi.** Shartnomadan oldin 12 oylik yozma kelishuv olinadi.
 - **To'lov kechikadi.** Eng kam rejimga o'tiladi, muhim qabul kunlari saqlanadi.
 
-To'liq ro'yxat — 08-faylda.
+- **Natija past baholanadi va pulning yarmi qaytariladi.** Har chorakda tuzatish rejasi bor, qaytarish manbasi imzodan oldin tasdiqlanadi (4.4-band).
+
+To'liq ro'yxat — 5-ilovada.
 
 ## Manbalar
 
@@ -312,6 +410,8 @@ Hamma sahifa 2026-yil 22-dekabrda ochilgan.
 12. Prezident Farmoni, PF-115-son, 2026 (bazaviy hisoblash miqdori): https://lex.uz/docs/-8283656
 13. Prezidentning Oliy Majlis va xalqqa Murojaatnomasi, hukumat portalida 2026-yil 10-yanvarda e'lon qilingan: https://digital.gov.uz/en/miit/news/view/118635
 14. Markaziy bank. «Mehnat bozori sharhi, 2026-yil II chorak»: https://cbu.uz/upload/iblock/eea/byt31227jtfblyu22kxqeqj4ogmzvy15/Mehnat-bozori-2026_2-_-lotin-_2_.pdf
+15. Madaleno M., Nathan M., Overman H., Waights S. «Incubators, accelerators and urban economic development», Urban Studies, 2021, DOI 10.1177/00420980211004209. Ochiq nusxasi: https://discovery-pp.ucl.ac.uk/10130291/1/Nathan_00420980211004209.pdf
+16. AQSh Bolalar va oilalar ishlari idorasi (ACF). «Improving Capacity Among Non-Profits», Compassion Capital Fund Demonstration dasturining ta'sir bahosi, 2010; baholovchilar — Abt Associates va Branch Associates: https://acf.gov/opre/report/improving-capacity-among-non-profits-impact-study-compassion-capital-fund-demonstration
 
 [t118]: https://ngo.gov.uz/contests/social-orders/118
 [buyurtmalar]: https://ngo.gov.uz/contests/social-orders
@@ -325,5 +425,7 @@ Hamma sahifa 2026-yil 22-dekabrda ochilgan.
 [nnt]: https://www.lex.uz/docs/10863
 [tadbir]: https://lex.uz/mact/-3775212
 [bhm]: https://lex.uz/docs/-8283656
+[sharh]: https://discovery-pp.ucl.ac.uk/10130291/1/Nathan_00420980211004209.pdf
+[ccf]: https://acf.gov/opre/report/improving-capacity-among-non-profits-impact-study-compassion-capital-fund-demonstration
 [murojaat]: https://digital.gov.uz/en/miit/news/view/118635
 [mb]: https://cbu.uz/upload/iblock/eea/byt31227jtfblyu22kxqeqj4ogmzvy15/Mehnat-bozori-2026_2-_-lotin-_2_.pdf
