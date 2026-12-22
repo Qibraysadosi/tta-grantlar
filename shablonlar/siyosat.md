@@ -51,6 +51,7 @@ Bir kishi bir necha rolni olishi mumkin, lekin:
 - to'lovni so'ragan kishi uni o'zi tasdiqlamaydi;
 - to'lovni tasdiqlagan kishi buxgalteriya yozuvini o'zi yuritmaydi;
 - Halollik mas'uli va Himoya mas'uli Rais bo'lmaydi;
+- Halollik mas'uli Loyiha rahbari yoki Moliya mas'uli ham bo'lmaydi (taklif): aks holda u o'zi haqidagi xabarni o'zi oladi. Odam yetmasa, bu rolni Boshqaruv organi a'zosi oladi;
 - ish Raisga tegishli bo'lsa — Boshqaruv organi ko'radi.
 
 ## 3. Umumiy muddatlar (taklif)
@@ -62,7 +63,7 @@ Bir kishi bir necha rolni olishi mumkin, lekin:
 | Yakuniy javob | 30 kalendar kun; cho'zilsa — sababi yozma aytiladi |
 | Bola yoki zaif shaxs xavfsizligiga tahdid haqida Himoya mas'uliga xabar | shu kunning o'zida, eng kechi 24 soat |
 | Firibgarlik gumoni haqida donorga xabar | grant shartnomasidagi muddatda; ko'rsatilmagan bo'lsa — darhol |
-| Hujjatlarni saqlash | grant shartnomasidagi muddat, lekin kamida 5 yil (taklif); qonundagi eng kam muddat — [TEKSHIRILSIN] |
+| Hujjatlarni saqlash | grant shartnomasidagi muddat, lekin loyiha yoki ish yopilgach kamida 5 yil (taklif); loyiha donor yakuniy hisobotni qabul qilganda yopiladi; qonundagi eng kam muddat — [TEKSHIRILSIN] |
 
 ## 4. Xarid chegaralari (taklif — tashkilot o'zgartiradi)
 

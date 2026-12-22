@@ -24,8 +24,10 @@ Repo ochiq turgan paytda bank rekvizitlari va shaxsiy hujjatlarni bu yerga yozma
 - Nega kerak: ko'p donor grant hajmini tashkilot byudjetiga qarab cheklaydi.
 - Javob:
 
-### 6. Shu paytgacha (hamkor markazlar bilan birga) necha kishi o'qitilgan, nechtasi ishga joylashgan?
-- Javob:
+### 6. Shu paytgacha necha kishi o'qitilgan, nechtasi ishga joylashgan? Ikkita alohida son kerak: assotsiatsiyaning o'zi va hamkor markazlar
+- Nega kerak: donor bu ikkisini ajratadi. Markazlar natijasi assotsiatsiyaniki deb yozilsa, tekshiruvda muammo chiqadi.
+- Javob (assotsiatsiya):
+- Javob (hamkor markazlar):
 
 ### 7. Ijtimoiy buyurtmadan tashqari oldin grant yoki homiylik olinganmi? Kimdan?
 - Javob:
@@ -61,3 +63,11 @@ Repo ochiq turgan paytda bank rekvizitlari va shaxsiy hujjatlarni bu yerga yozma
 - Nega kerak: davlat granti va ko'p xalqaro dasturlarda bu — majburiy shart.
 - Hozirgi taxmin: noma'lum; arizalarda «egasidan kerak» deb belgilanadi.
 - Javob:
+
+### 15. Profil uchun qisqa ma'lumotlar (bir-ikki so'z yetadi)
+- 2022-yilda nega qayta ro'yxatdan o'tilgan:
+- Hamkor markazlar bilan yozma hujjat bormi (shartnoma yoki memorandum):
+- Hozir qaysi kurslar davom etyapti:
+- Kovorking markazini buyurtma tugagach kim yuritadi:
+- «Hamkorlik markazi» taklifi qaysi vazirlikka va yuborilganmi:
+- Ichki siyosat hujjatlarini qaysi oyda tasdiqlay olasiz:
