@@ -12,7 +12,7 @@ grant_min: null
 grant_max: null
 valyuta: null
 hamkor_moliya: null
-muddat_turi: noaniq
+muddat_turi: doimiy
 keyingi_muddat: null
 ariza_tili: [noaniq]
 ariza_usuli: "onlayn, Canva hisobi orqali"
@@ -21,9 +21,10 @@ manbalar:
   - "https://www.canva.com/canva-for-nonprofits/eligibility-guidelines/"
 tekshirilgan: 2026-12-22
 ishonch: past
-moslik_bali: 58
+moslik_bali: 60
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K04, K08]
 ---
 
@@ -33,7 +34,7 @@ Canva — plakat, taqdimot va ijtimoiy tarmoq rasmlarini brauzerda tayyorlash vo
 
 ## Kim ariza bera oladi
 
-Rasman ro'yxatdan o'tgan, asosiy maqsadi xayriya bo'lgan va jamoatchilikka yoki muhtojlarga xizmat qiladigan tashkilot. Davlat mablag'i olsa, u faqat grant bo'lishi kerak.
+Rasman ro'yxatdan o'tgan, asosiy maqsadi xayriya bo'lgan va jamoatchilikka yoki muhtojlarga xizmat qiladigan tashkilot. Davlat mablag'i olsa, u faqat grant bo'lishi kerak: davlat bilan xizmat shartnomasi yoki to'g'ridan-to'g'ri byudjet mablag'i olgan tashkilot rad etiladi.
 
 Qabul qilinmaydi:
 
@@ -44,7 +45,7 @@ Qabul qilinmaydi:
 
 Maktab va oliygohlar uchun Canva'ning boshqa dasturlari bor.
 
-**Mahalliy NNT uchun xulosa: noaniq.** Ikki savol ochiq: O'zbekiston ro'yxatda bormi va «assotsiatsiya» shakli qabul qilinadimi.
+**Mahalliy NNT uchun xulosa: noaniq.** Uch savol ochiq: ijtimoiy buyurtma puli xizmat shartnomasi hisoblanadimi, «assotsiatsiya» shakli qabul qilinadimi va O'zbekiston ro'yxatda bormi.
 
 ## Nimani moliyalashtiradi va qancha
 
@@ -58,7 +59,7 @@ Maktab va oliygohlar uchun Canva'ning boshqa dasturlari bor.
 2. Canva'ga onlayn ariza yuboriladi.
 3. Canva qolgan mezonlarni o'zi baholaydi va yakuniy qarorni o'z ixtiyoriga ko'ra chiqaradi.
 
-Goodstack [Google'ning notijorat dasturida](google-ad-grants.md) ham tekshiruvchi, shuning uchun hujjatlarni ikkalasiga birga tayyorlash qulay. Qabul davri va ko'rib chiqish vaqti ko'rsatilmagan.
+Goodstack [Google'ning notijorat dasturida](google-ad-grants.md) ham tekshiruvchi, shuning uchun hujjatlarni ikkalasiga birga tayyorlash qulay. Qabul davri va ko'rib chiqish vaqti ko'rsatilmagan; qabul doimiy deb olindi (taxmin).
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -71,17 +72,17 @@ K04 va K08 ga yordamchi: «Hamkorlik maydoni» e'lonlari, ijtimoiy tarmoq postla
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 18 | NNTning o'ziga ish vositasi; ta'lim yoki bandlik ustuvorlik emas |
-| Ariza beruvchi mosligi (20) | 9 | A'zolikka asoslangan assotsiatsiyalar rad etiladi, UZTIRA — assotsiatsiya |
+| Ariza beruvchi mosligi (20) | 7 | Davlat xizmat shartnomasi olgan va a'zolikka asoslangan tashkilot rad etiladi; ikkalasi bizga tegishi mumkin |
 | Geografiya (15) | 6 | Mamlakatlar ro'yxati ko'rinmadi, O'zbekiston tasdiqlanmagan |
 | Grant hajmi (10) | 9 | 50 tagacha bepul o'rin; muddati aytilmagan |
-| Muddat qulayligi (10) | 5 | Qabul davri haqida ma'lumot yo'q |
+| Muddat qulayligi (10) | 9 | Onlayn ariza tartibi bor, muddat yozilmagan; «doimiy» — taxmin |
 | Yutish ehtimoli (10) | 7 | Tanlov yo'q, lekin tekshiruv ikki bosqichli va qaror Canva ixtiyorida |
 | Ariza mehnati (5) | 4 | Onlayn ariza va maqom hujjatlari |
-| **Jami** | **58** | |
+| **Jami** | **60** | |
 
 ## Xavf va cheklovlar
 
-- **Tashkiliy shakl — asosiy to'siq.** Nomdagi «assotsiatsiya» so'zi rad etishga sabab bo'lishi mumkin. Ijtimoiy maqsadni ustav bilan ko'rsatish kerak: [EGASI TO'LDIRADI: ustavdagi maqsad va a'zolik tartibi].
-- **Davlat mablag'i.** Assotsiatsiyaning Toshkent viloyati bo'linmasi davlat ijtimoiy buyurtmasini bajaryapti; Canva uni grant deb hisoblaydimi, noma'lum.
+- **Davlat puli — birinchi to'siq.** Assotsiatsiyaning Toshkent viloyati bo'linmasi davlat ijtimoiy buyurtmasini bajaryapti. Bu buyurtma davlat bilan xizmat shartnomasi deb topilsa, ariza rad etiladi.
+- **Tashkiliy shakl — unga teng to'siq.** Nomdagi «assotsiatsiya» so'zi ham rad etishga sabab bo'lishi mumkin. Ijtimoiy maqsadni ustav bilan ko'rsatish kerak: [EGASI TO'LDIRADI: ustavdagi maqsad va a'zolik tartibi].
 
-Aniqlash kerak: O'zbekiston ro'yxatda bormi va qaysi hujjat so'raladi; litsenziya muddati; tinglovchilarga berish mumkinmi; ariza tili; bepul litsenziya NNTlar uchun tashqi yordam tartibiga kiradimi (yurist bilan).
+Aniqlash kerak: ijtimoiy buyurtma shartnomasi grantmi yoki xizmat shartnomasimi (yurist bilan); O'zbekiston ro'yxatda bormi va qaysi hujjat so'raladi; litsenziya muddati; tinglovchilarga berish mumkinmi; ariza tili; bepul litsenziya NNTlar uchun tashqi yordam tartibiga kiradimi (yurist bilan).

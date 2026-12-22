@@ -24,7 +24,8 @@ tekshirilgan: 2026-12-22
 ishonch: orta
 moslik_bali: 74
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K06, K02]
 ---
 
@@ -53,7 +54,7 @@ Academy'da boshlang'ich kurslar, o'qituvchi va talabalar uchun qisqa kurslar bor
 ## Qanday ariza beriladi
 
 1. NNT onlayn shaklni ChatGPT hisobi uchun ishlatiladigan pochta bilan to'ldiradi.
-2. Maqomni Percent tizimi tekshiradi.
+2. Maqomni Percent tizimi tekshiradi. U Google va [Anthropic](anthropic-notijorat.md) ishlatadigan Goodstack bilan bitta tizim bo'lishi mumkin (taxmin): Anthropic'ning Goodstack shakli Percent domenida turadi.
 3. Tasdiqdan keyin Team tarifi chegirma bilan ulanadi.
 
 Hujjatlar, javob vaqti va oxirgi muddat yozilmagan; qabul doimiy deb olindi (taxmin). Academy uchun ariza kerak emas.
@@ -83,4 +84,4 @@ K06 va K02 ga mos: Academy'ning boshlang'ich kurslari sun'iy intellekt darslarig
 - **Pullik majburiyat.** Besh foydalanuvchi yillik to'lovda ham oyiga 100 dollar turadi (5 × 20).
 - **Til.** Kurslar tili aytilmagan; o'zbekcha yoki ruscha bo'lmasa, boshlovchilarga qiyin.
 
-Aniqlash kerak: joriy narx va tarif nomlari; O'zbekiston ChatGPT ishlaydigan mamlakatlar ro'yxatida bormi; Percent O'zbekistondagi NNTni tekshira oladimi; so'raladigan hujjat; Academy tillari va yosh chegarasi.
+Aniqlash kerak: joriy narx va tarif nomlari (Team hozir «ChatGPT Business» deb ataladimi); O'zbekiston ChatGPT ishlaydigan mamlakatlar ro'yxatida bormi; Percent O'zbekistondagi NNTni tekshira oladimi; so'raladigan hujjat; Academy tillari va yosh chegarasi.

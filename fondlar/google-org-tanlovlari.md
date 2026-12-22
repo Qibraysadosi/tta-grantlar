@@ -24,7 +24,8 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 37
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: []
 ---
 
@@ -47,10 +48,10 @@ Chetlatilgan mamlakatlar alohida shartlar hujjatida; savol-javoblarda O'zbekisto
 
 ## Nimani moliyalashtiradi va qancha
 
-- **Mavzu:** sog'liqni saqlash, ofat va inqirozlarga bardoshlilik, iqtisodiyot. Kasbga o'qitish yo'nalishlar orasida yo'q.
+- **Mavzu:** sog'liqni saqlash, ofat va inqirozlarga bardoshlilik, iqtisodiyot; «boshqa» toifasi ham bor. Kasbga o'qitish alohida yo'nalish sifatida yo'q.
 - **Hajm:** bitta loyihaga 1 mln dan 3 mln AQSh dollarigacha va undan ortiq, 36 oygacha. Tanlov jamg'armasi — 30 mln dollar.
 - **Qo'shimcha:** akselerator, Google xodimlarining bepul yordami, 200 ming dollargacha bulut krediti.
-- **Olinmaydi:** faqat idora ichki ishini yengillashtiradigan loyihalar.
+- **Olinmaydi:** faqat idora ichki ishini yengillashtiradigan loyihalar va ilmiy tadqiqot loyihalari.
 
 O'z hissa talabi va bilvosita xarajat chegarasi yozilmagan.
 
@@ -83,4 +84,4 @@ Hozirgi konsepsiyalarning birortasi bevosita mos emas. Eng yaqini — K06, lekin
 - **Shartlar o'tgan turniki.** Har tanlovning mavzusi va talabi alohida e'lon qilinadi.
 - **Vaqt.** Qabul olti hafta davom etgan: sherik va g'oya oldindan tayyor bo'lishi kerak.
 
-Aniqlash kerak: hozir ochiq tanlov bormi ([Google.org imkoniyatlar sahifasi](https://google.org/intl/en_uk/opportunities)); chetlatilgan mamlakatlar ro'yxati; 2027-yilgi mavzular; ko'nikmalar bo'yicha mintaqaviy dasturlar O'zbekistonni qamraydimi.
+Aniqlash kerak: hozir ochiq tanlov bormi ([Google.org imkoniyatlar sahifasi](https://google.org/intl/en_uk/opportunities)); ilm-fanga bag'ishlangan alohida tanlov ([AI for Science](https://www.google.org/impact-challenges/ai-science/)) qabuli ochiqmi; chetlatilgan mamlakatlar ro'yxati; 2027-yilgi mavzular; ko'nikmalar bo'yicha mintaqaviy dasturlar O'zbekistonni qamraydimi.

@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 63
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K08]
 ---
 
@@ -45,7 +46,7 @@ Amazon Web Services (AWS) — server, ma'lumot saqlash va boshqa bulut xizmatlar
 - **Hajm:** 5 000 AQSh dollarigacha kredit, har moliya yilida (1-iyul – 30-iyun) bir marta.
 - **Amal qilishi:** kamida bir yil yoki mablag' tugaguncha.
 - **Qoplaydi:** ishlatganga qarab to'lanadigan xizmatlar.
-- **Qoplamaydi:** oldindan to'lov va band qilingan quvvat, AWS Marketplace xaridlari, domen ro'yxatdan o'tkazish, kriptovalyuta qazish.
+- **Qoplamaydi:** oldindan to'lov va band qilingan quvvat, AWS Marketplace xaridlari, domen ro'yxatdan o'tkazish, kriptovalyuta qazish, Amazon Mechanical Turk xizmati va AWS Support'ning ayrim texnik yordam rejalari.
 
 ## Qanday ariza beriladi
 
@@ -53,7 +54,7 @@ Amazon Web Services (AWS) — server, ma'lumot saqlash va boshqa bulut xizmatlar
 2. TechSoup elektron pochtaga promokod yuboradi.
 3. Kod AWS hisobining to'lovlar bo'limida faollashtiriladi.
 
-Oxirgi muddat, hujjatlar va ko'rib chiqish vaqti ko'rsatilmagan.
+Oxirgi muddat, hujjatlar va ko'rib chiqish vaqti ko'rsatilmagan; qabul doimiy deb olindi (taxmin).
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -69,7 +70,7 @@ K08 ga yordamchi: kredit o'zbek tilidagi onlayn kurslar platformasining server x
 | Ariza beruvchi mosligi (20) | 10 | NNTlar uchun, lekin AQShdan tashqaridagi shart ko'rinmadi |
 | Geografiya (15) | 8 | Global deyilgan, O'zbekiston tasdiqlanmagan |
 | Grant hajmi (10) | 10 | 5 000 dollargacha kredit |
-| Muddat qulayligi (10) | 9 | Oxirgi muddat ko'rsatilmagan, har moliya yilida bir marta |
+| Muddat qulayligi (10) | 9 | Oxirgi muddat ko'rsatilmagan; «doimiy» — taxmin; har moliya yilida bir marta |
 | Yutish ehtimoli (10) | 8 | Tanlov haqida gap yo'q, mos tashkilotlarga tarqatiladi |
 | Ariza mehnati (5) | 3 | Avval TechSoup ro'yxati, keyin kredit so'rovi |
 | **Jami** | **63** | |

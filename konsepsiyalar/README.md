@@ -18,7 +18,7 @@ Summa — uch variant: kichik / o'rta / katta, mln so'm (TAXMINIY). 100 mln so'm
 | [K08. Ochiq onlayn kasb kurslari](K08-ozbekcha-ochiq-onlayn-kasb-kurslari.md) | chekka tumanlar | 348 / 932 / 2 681 | aniq mos fond hali topilmagan |
 | [K09. Bolalar to'garaklari](K09-bolalar-uchun-it-va-til-togaraklari.md) | 10–16 yosh | 384 / 742 / 1 833 | [365-son qaror](../fondlar/vm-365-togaraklar.md) (markaz orqali); qolganiga — Chexiya, Yaponiya |
 | [K10. «Hamkorlik markazi» modeli](K10-hamkorlik-markazi-modeli.md) | ishsizlar | 208 / 1 028 / 3 839 | davlat to'lovni yozma tasdiqlasa |
-| [K11. Yashil ko'nikmalar](K11-yashil-ish-orinlari-konikmalari.md) | elektrikchilar | 303 / 603 / 1 501 | [Kanada](../fondlar/kanada-cfli.md), [Schneider jamg'armasi](../fondlar/schneider-electric-foundation.md), [GEF](../fondlar/gef-kichik-grantlar-dasturi.md) |
+| [K11. Yashil ko'nikmalar](K11-yashil-ish-orinlari-konikmalari.md) | elektrikchilar | 303 / 603 / 1 501 | [Kanada](../fondlar/kanada-cfli.md), [Schneider jamg'armasi](../fondlar/schneider-electric-foundation.md) (faqat ikki yildan uzun loyihaga), [GEF](../fondlar/gef-kichik-grantlar-dasturi.md) |
 | [K12. Yoshlar bandligi va tadbirkorligi](K12-yoshlar-bandligi-va-tadbirkorligi.md) | 18–30 yosh | 389 / 815 / 1 605 | tashabbusli loyiha |
 
 **Qaysi biridan boshlash (tavsiya):** K04 kichik varianti — markaz ochilgan, hokimlik bilan kelishuv bor, summa tanlovsiz shartnoma chegarasidan (440 mln so'm) past. Keyin K02 va K06: o'quv bazasi hamkor markazlarda tayyor, pulsiz vositalarga hozir ariza bersa bo'ladi.

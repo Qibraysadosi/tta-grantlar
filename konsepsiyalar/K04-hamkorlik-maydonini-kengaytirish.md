@@ -151,7 +151,7 @@ Yiliga 128 mln so'm (≈ 10 600 dollar) yetishmaydi: doimiy buyurtmachi topilmas
 | [Ijtimoiy buyurtma](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) | Markaz shu dasturda ochilgan; mavzuni hokimlik belgilaydi | kichik; kattada ikkinchi markaz |
 | [Davlat subsidiyasi](../fondlar/jamoat-fondi-subsidiya.md) | Tashkilotning o'ziga beriladi; amalda berilgani ko'rinmaydi | kichik |
 | [Google Ad Grants](../fondlar/google-ad-grants.md) | Oyiga 10 000 dollarlik bepul e'lon, pul emas | hammasi |
-| [Microsoft](../fondlar/microsoft-nonprofits.md), [Canva](../fondlar/canva-nonprofits.md) | Bepul ofis va dizayn dasturlari; Microsoftning O'zbekistonda ochiqligi noaniq, Canvaga assotsiatsiya shakli to'siq bo'lishi mumkin | hammasi |
+| [Microsoft](../fondlar/microsoft-nonprofits.md), [Canva](../fondlar/canva-nonprofits.md) | Bepul ofis va dizayn dasturlari; Microsoftning O'zbekistonda ochiqligi noaniq, Canvaga assotsiatsiya shakli va davlat buyurtmasi puli to'siq bo'lishi mumkin | hammasi |
 | [Yevropa Ittifoqi tanlovi, 2-lot](../fondlar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston.md) | Fuqarolik jamiyati tashkilotlariga; qabul 2027-yil 29-yanvargacha, shartlari rasman tasdiqlanmagan | o'rta, katta: faqat sherik sifatida |
 | Demokratiya jamg'armalari: [Yevropa](../fondlar/yevropa-demokratiya-jamgarmasi-eed.md), [AQSh](../fondlar/aqsh-demokratiya-jamgarmasi-ned.md), [Birlashgan Millatlar Tashkiloti](../fondlar/undef-demokratiya-fondi.md) | NNTlar va yoshlar salohiyati mavzusi; boshqaruv organi qarori bilan; siyosiy xavf | o'rta; uchinchisi (kamida 100 000 dollar) — katta |
 

@@ -2,9 +2,9 @@
 
 ## 1. Bir qarashda
 
-- **Nimaga:** Goodstack — tekshiruvchi. Google va Canva bepul xizmat berishdan oldin tashkilotning notijorat ekanini u orqali aniqlaydi. Bazada: [Google Ad Grants](../../fondlar/google-ad-grants.md) (oyiga 10 000 dollarlik qidiruv reklamasi) va [Canva](../../fondlar/canva-nonprofits.md).
+- **Nimaga:** Goodstack — tekshiruvchi. Google, Canva va Anthropic imtiyoz berishdan oldin tashkilotning notijorat ekanini u orqali aniqlaydi. Bazada: [Google Ad Grants](../../fondlar/google-ad-grants.md) (oyiga 10 000 dollarlik qidiruv reklamasi), [Canva](../../fondlar/canva-nonprofits.md) va [Anthropic](../../fondlar/anthropic-notijorat.md). [OpenAI](../../fondlar/openai-notijorat.md) ishlatadigan tizim ham shu bo'lishi mumkin (taxmin).
 - **Kimga ochiq:** rasman ro'yxatdan o'tgan nodavlat notijorat tashkilotga (NNT). Ro'yxatdan o'tishi shart bo'lmagan tuzilmalar hozircha tekshirilmaydi ([talab][d]).
-- **O'zbekiston NNTi:** Google uchun ha, mamlakat ro'yxatda bor. Canva uchun noaniq [TEKSHIRILSIN].
+- **O'zbekiston NNTi:** Google uchun ha, mamlakat ro'yxatda bor. Anthropic uchun ham ha: O'zbekiston uning mamlakatlar ro'yxatida bor. Canva uchun noaniq [TEKSHIRILSIN].
 - **Narxi va vaqti:** o'qilgan maqolada yozilmagan [TEKSHIRILSIN].
 
 ## 2. Oldindan tayyorlang

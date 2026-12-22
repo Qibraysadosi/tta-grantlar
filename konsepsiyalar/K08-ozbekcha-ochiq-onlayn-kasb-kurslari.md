@@ -171,7 +171,7 @@ Siyosatlar arizadan oldin tasdiqlanishi kerak. [EGASI TO'LDIRADI: platforma qach
 | [MIT Solve](../fondlar/mit-solve-global-challenges.md) | sekin internetga mos yechim so'ralgan, 10 000 dollardan; prototip kerak, 2027-yil davri yopilgan | kichikdan keyin |
 | [YUNESKO mukofoti](../fondlar/unesco-king-hamad-mukofoti.md) | kamida bir yil ishlagan loyihaga 25 000 dollar; ariza Milliy komissiya yoki YUNESKO hamkori orqali | o'rtadan keyin, sherik bilan |
 | [World Summit Awards](../fondlar/world-summit-awards.md) | ishlab turgan raqamli mahsulotga, pul mukofoti aytilmagan; ariza milliy ekspert orqali, O'zbekistonda bunday ekspert yo'q | o'rtadan keyin, ekspert tayinlansa |
-| [AWS krediti](../fondlar/aws-nonprofit-kredit.md), [Canva](../fondlar/canva-nonprofits.md) | yiliga 5 000 dollargacha server, O'zbekistonga ochiqligi noaniq; slayd va muqova, assotsiatsiya shakli to'siq bo'lishi mumkin | hammasi |
+| [AWS krediti](../fondlar/aws-nonprofit-kredit.md), [Canva](../fondlar/canva-nonprofits.md) | yiliga 5 000 dollargacha server, O'zbekistonga ochiqligi noaniq; slayd va muqova, assotsiatsiya shakli va davlat buyurtmasi puli to'siq bo'lishi mumkin | hammasi |
 | [Wikimedia](../fondlar/wikimedia-community-fund.md) | ochiq litsenziyali ishga 10 000 dollardan, lekin Wikimedia bilan ishlaydigan tashkilotga; shartlari eski (2023–24) | kichik, sherik bilan |
 
 Loyihani boshlashga pul beradigan aniq mos fond bazada hali yo'q.

@@ -15,7 +15,7 @@ hamkor_moliya: null
 muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [noaniq]
-ariza_usuli: "onlayn shakl, Benevity tizimi orqali"
+ariza_usuli: "hozir faqat qiziqish bildirish shakli (Benevity); ariza davri hali e'lon qilinmagan"
 royxatdan_otish: "Benevity Causes Portal ro'yxatida turish shart"
 manbalar:
   - "https://www.coursera.org/social-impact/learn-more"
@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-22
 ishonch: past
 moslik_bali: 63
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K03, K12]
 ---
 
 ## Qisqacha
 
-Coursera — universitet va kompaniyalarning onlayn kurslari joylashgan platforma. Ijtimoiy ta'sir dasturida u kurs litsenziyalarini nodavlat notijorat tashkilotlar (NNT) orqali muhtoj odamlarga yetkazadi. [Hamkor bo'lish sahifasi](https://www.coursera.org/social-impact/learn-more) ishlayapti va yangi ariza davri bo'lishini aytadi, lekin sanasini ko'rsatmaydi.
+Coursera — universitet va kompaniyalarning onlayn kurslari joylashgan platforma. Ijtimoiy ta'sir dasturida u kurs litsenziyalarini nodavlat notijorat tashkilotlar (NNT) orqali muhtoj odamlarga yetkazadi. [Hamkor bo'lish sahifasi](https://www.coursera.org/social-impact/learn-more) ishlayapti va yangi ariza davri bo'lishini aytadi, lekin sanasini ko'rsatmaydi. Hozir faqat qiziqish bildirish mumkin.
 
 ## Kim ariza bera oladi
 
@@ -41,7 +42,7 @@ Tashkilotga qo'yilgan talablar:
 - kamida 250 ta litsenziyani tarqata olish;
 - tinglovchiga o'qish davomida yordam ko'rsatish.
 
-Mo'ljaldagi tinglovchilar: qochqinlar, imkoniyati kam talabalar, ayollar va qizlar, iqtisodiy ahvolini yaxshilamoqchi bo'lgan muhtoj guruhlar.
+Mo'ljaldagi tinglovchilar: qochqinlar, veteranlar, imkoniyati kam talabalar (maktabning yuqori sinf yoshidan boshlab), ayollar va qizlar, iqtisodiy ahvolini yaxshilamoqchi bo'lgan muhtoj guruhlar.
 
 **Mahalliy NNT uchun xulosa:** tashkilot turi bo'yicha bera oladi. Ikki shart ochiq qoladi: Benevity O'zbekistondagi tashkilotni ro'yxatga oladimi va 250 kishi yig'iladimi.
 
@@ -56,9 +57,9 @@ Naqd pul haqida gap yo'q.
 ## Qanday ariza beriladi
 
 1. Tashkilot Benevity ro'yxatida borligi tekshiriladi, bo'lmasa, avval shu yerda ro'yxatdan o'tiladi.
-2. Benevity'dagi [ariza shakli](https://forms.benevity.org/2be1eb71-6ed8-4653-bde1-fe9ec7c56af9) to'ldiriladi.
+2. Benevity'dagi [qiziqish bildirish shakli](https://forms.benevity.org/2be1eb71-6ed8-4653-bde1-fe9ec7c56af9) to'ldiriladi. Tugmasi ariza deb nomlangan, lekin sahifa uni kelgusi ariza davri uchun deb tushuntiradi.
 
-Hujjatlar, ariza tili, oxirgi muddat va javob vaqti ko'rsatilmagan.
+Ariza davri hali e'lon qilinmagan. Hujjatlar, ariza tili va javob vaqti ham ko'rsatilmagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -76,7 +77,7 @@ K03 va K12 ga mos: ayollar va yoshlar kasb o'rganish bilan birga onlayn kurs o't
 | Grant hajmi (10) | 5 | Litsenziya narxi va qiymati yozilmagan |
 | Muddat qulayligi (10) | 5 | Ariza davri bo'lishi aytilgan, sanasi yo'q |
 | Yutish ehtimoli (10) | 4 | Tanlash mezoni yo'q; alohida xodim va katta guruh talab qilinadi |
-| Ariza mehnati (5) | 3 | Avval Benevity ro'yxati, keyin onlayn shakl |
+| Ariza mehnati (5) | 3 | Avval Benevity ro'yxati, keyin qiziqish shakli; to'liq ariza hali ochilmagan |
 | **Jami** | **63** | |
 
 ## Xavf va cheklovlar
