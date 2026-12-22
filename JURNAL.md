@@ -69,3 +69,11 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Awesome Foundation bo'yicha tuzatish: raqobat 120 tadan bitta, shuning uchun TOP-20 da pastga tushdi.
 - gov.uz sahifalari subagentlarda ochilmadi: ular qidiruv natijasidagi parchalardan olindi, yozuvlarda shunday deyilgan.
 - Veb-so'rovlar: 99.
+
+## 2026-12-22 09:14–09:22 UTC · asosiy (8-sikl, chala)
+- G2: 5 yangi davlat yozuvi («Kelajak kasblari», «2+6», volontyorlik grantlari, sun'iy intellekt kurslari, bepul o'qitadigan markazlarga yengilliklar). Baza 152 ta. F02 va F04 dan 12 yozuv mustaqil tekshiruvdan o'tdi.
+- Vazirliklar birlashgani (PF-213, 2026-yil 3-oktabr) hujjatlarga kiritildi. Latviya tanlovida O'zbekistonda ishlayotgan sherik topildi.
+- G6: Awesome 64 → 72 yakunlandi; K01 va korrupsiyaga qarshi to'plam tuzatildi; «Ayollar daftari» yozildi; Latviya 63.
+- 09:22 UTC: haftalik limit tugadi, sakkiz yordamchi ishini tugatmay to'xtadi (qoldiq — `holat/TAQSIMOT.md`).
+- 10:22 UTC: egasi «hozircha to'xtat hammasini» dedi. Soatlik vazifa o'chirib qo'yildi, ijara yopildi, o'z-o'ziga xabar yo'q.
+- Veb-so'rovlar: 16 (asosiy), yordamchilarniki hisoblanmadi.

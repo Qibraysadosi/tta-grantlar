@@ -5,7 +5,17 @@ Ikki sessiya bitta faylni ikki marta yozib qo'ymasligi uchun. Har kim faqat o'z 
 ## asosiy
 
 - **Oladi:** hamma ochiq bandlar (hozir bitta ishchi ishlayapti). Soatlik ishchi ijarani olsa, quyidagi rejadan davom etadi.
-- **Holat:** 2026-12-22 09:10 UTC — baza 147, to'plamlar 16 (G6-17 va G6-18 yozilyapti).
+- **Holat:** 2026-12-22 10:25 UTC — **TO'XTATILDI, egasi so'rovi bilan. Egasi «davom et» demaguncha hech kim ishlamaydi.** Baza 152, to'plamlar 17.
+
+### Davom etganda birinchi qilinadigan ishlar (limit sabab chala qolgan)
+
+- G6-13 korrupsiyaga qarshi: 1-baho 66, tuzatildi (70 780 000 so'm) → 2-baho.
+- G6-15 vazirlikka K01: 1-baho 64, tuzatildi → 2-baho.
+- G6-16 Latviya: 1-baho 63, **tuzatish boshlanmagan**. Yangi birinchi sherik — Baltic Education and Development Centre (O'zbekistonda loyihasi bor; fond yozuvida). «Asosiy mavzular» gapi olib tashlansin, yozda tayyorgarlik safari granti zaxira yo'l bo'lsin.
+- G6-17 «Ayollar daftari»: yozildi (26 268 000 so'm) → 1-baho.
+- G6-18 nogironlik buyurtmasi: faqat ariza matnining qoralamasi bor, `holat/qoralamalar/G6-18-nogironlik-buyurtmasi/`; tekshirilmagan, qolgan 11 fayl yo'q.
+- FID: 2-bahodagi 8 kamchilik (68 ball) onlayn kurslar ko'rigi bilan birga tuzatiladi.
+- Hisobotlarni (TOP-20, 15 harakat, strategiya) mustaqil solishtirish boshlanmagan.
 
 ### Keyingi sikl rejasi (veb jami 100 dan oshmaydi)
 
