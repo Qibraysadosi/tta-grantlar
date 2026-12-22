@@ -46,6 +46,8 @@ Kurs: 1 AQSh dollari = 12 071 so'm (Markaziy bank, 2026-12-22; `moslik-bali.md`)
 | N38 | Tumandan markazga borib-kelish (yakuniy sinov uchun) | kishi | 60 000 | 5 | taxmin |
 | N39 | Bolaga yengil ovqat (dars kunida) | bola/kun | 12 000 | 1 | taxmin |
 | N40 | O'z ishini boshlash uchun asbob to'plami (tadbirkorlik loyihasi) | dona | 5 000 000 | 414 | taxmin |
+| N41 | Bolalar xonasi xavfsizlik to'plami (to'siq, birinchi yordam, o't o'chirgich) | xona, bir marta | 2 500 000 | 207 | taxmin |
+| N42 | Aloqa va bank xarajati | oy | 400 000 | 33 | taxmin |
 
 ## Qoidalar
 

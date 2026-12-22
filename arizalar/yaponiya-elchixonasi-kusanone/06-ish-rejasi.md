@@ -11,10 +11,10 @@ Month 1 = first month after the grant contract is signed. All purchases and work
 | 1.3 | Equipment and power: bids (M2–M4), delivery and installation (M5–M8) | | ■ | ■ | ■ | ■ | ■ | ■ | ■ | | | | | project manager |
 | 1.4 | Accessibility check and corrections | | | | | | | | ■ | ■ | | | | three testers, engineer |
 | 2.1 | Use agreement (M2), opening (M10) | | ■ | | | | | | | | ■ | | | governing body without the chair |
-| 2.2 | First course group and open practice | | | | | | | | | | ■ | ■ | ■ | host of the room, training provider |
+| 2.2 | Open practice; a first course group if places are granted in time | | | | | | | | | | ■ | ■ | ■ | host of the room, training provider |
 | 2.3 | Management, quarterly information, reports | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | project manager, accountant |
 
-These steps come **before** the application and are therefore not in the table: consultation with the Embassy, open call for the place, accessibility check of the rooms used now, two price quotes for every budget line.
+These steps come **before** the application and are therefore not in the table: consultation with the Embassy, letter from the partner organisation, measurements added to the checklist by the engineer, accessibility check of the rooms used now, open call for the place, two price quotes for every budget line.
 
 ## Milestones
 
@@ -24,15 +24,15 @@ These steps come **before** the application and are therefore not in the table: 
 | Application to the justice authority | 1, first week | portal receipt |
 | Use agreement signed for UZTIRA by a member other than the chair | 2 | agreement, minutes |
 | First transfer received, no earlier than day 45 | 2 | bank statement |
-| Devices tried by three testers, list fixed | 2 | test notes |
+| Devices and live captions in Uzbek tried by three testers, list fixed | 2 | test notes |
 | Bids for access works compared, contract signed | 3 | comparison sheet, contract |
 | Bids for equipment compared, contracts signed | 4 | comparison sheets, contracts |
 | Access works accepted | 6 | engineer's certificate, photographs |
 | Interim note to the Embassy | 6 | note |
 | Equipment installed, 75 items labelled and registered | 8 | delivery notes, asset register |
-| Accessibility check passed: 4 of 4 critical points, at least 13 of 15 in all | 9 | signed checklist |
+| Accessibility check passed: 7 of 7 critical points, at least 13 of 15 in all | 9 | signed checklist |
 | Room opened | 10 | photographs, sign-in register |
-| At least 8 learners started in the first group of 10 | 12 | sign-in register |
+| At least 8 people have come three times or more, for open practice or a course | 12 | sign-in register |
 | Final report with photographs, invoices and inventory | 12 | report |
 | Result reported on the justice authority's portal | within one month of the end | portal receipt |
 | Information on the use of the grant published | after each quarter | link |
@@ -53,4 +53,6 @@ As a rule, foreign funding above 100 base calculation units a year from one sour
 
 From 2020 to 2026 grant contracts in Uzbekistan were signed only between October and March ([Embassy list](https://www.uz.emb-japan.go.jp/itpr_ja/cooperation.html)). If that holds, the access works would fall between February and September, and the opening between August and January.
 
-Applications for state-paid course places open on 10 January each year ([Resolution No. 341](https://lex.uz/docs/6076304), paragraph 3). If the room opens late in the year, the first course group may have to wait until those places are granted. Open practice will begin at once.
+Applications for state-paid course places open on 10 January each year ([Resolution No. 341](https://lex.uz/docs/6076304), paragraph 3). They are met in the order received until the 500 places are taken, and a reply takes 15 working days. A state-paid group can therefore start within the project only if the grant contract is signed in February or March. If it is signed between October and January, the training provider will either pay for a first group itself or start it in February, after the project has ended: [EGASI TO'LDIRADI: which].
+
+Open practice will not wait for any of this: it will begin as soon as the room opens.

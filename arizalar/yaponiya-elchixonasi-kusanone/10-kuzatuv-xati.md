@@ -16,14 +16,15 @@ The Uzbekistan Education and Innovation Development Association (UZTIRA) is a no
 
 The project would pay only for equipment and adaptation: ten learner places, height-adjustable desks, assistive devices, a ramp, an adapted toilet and backup power. We estimate the cost at USD 26,587. Teaching, salaries, rent, internet and repairs are not included.
 
-Before we prepare an application, we would be grateful for your advice on four points:
+Before we prepare an application, we would be grateful for your advice on five points:
 
 1. whether the Embassy is accepting applications, in which language and on which form;
 2. whether an NGO like ours may apply, and whether two years of work in the field and audited accounts are required;
 3. the largest possible amount and the costs that the grant does not cover, for example installation, small building works, software or value added tax;
-4. whether the equipment may stand in a training centre linked to our chair.
+4. whether the equipment may stand in a training centre linked to our chair;
+5. whether the grant is paid before delivery, after it or directly to suppliers, how many price quotes are needed for each item, and for how many years the equipment must be kept.
 
-The last point concerns me directly. I run or am linked to training centres in Uzbekistan, and one of them may offer a place for this room. If it does, members of our governing body with no such link will decide, without me. We are equally ready to work in a place that has no link to me.
+The fourth point concerns me directly. I run or am linked to training centres in Uzbekistan, and one of them may offer a place for this room. If it does, members of our governing body with no such link will decide, without me. We are equally ready to work in a place that has no link to me.
 
 A short concept note is enclosed. Thank you for your time.
 
@@ -47,7 +48,7 @@ Dear Sir or Madam,
 
 Following our consultation of [EGASI TO'LDIRADI: date], UZTIRA applies for USD 26,587 to set up one accessible digital learning room for people with disabilities aged 18 to 30. Purchases and works will be finished within 12 months of the grant contract.
 
-The state in Uzbekistan pays for courses for 500 young people with disabilities a year, but, as far as we know, not for the adaptation of buildings or for assistive devices. The grant would close that gap in one place. We expect 36 people to use the room in the first year after it opens and 52 in each later year. The equipment will belong to UZTIRA for at least five years and will not be sold, pledged or used for another purpose.
+The state in Uzbekistan pays for courses for 500 young people with disabilities a year, but, as far as we know, not for the adaptation of buildings or for the equipment of a shared room. The grant would close that gap in one place. We expect 36 people to use the room in the first year after it opens and 52 in each later year. The equipment will belong to UZTIRA for at least five years and will not be sold, pledged or used for another purpose.
 
 In August 2026 our Tashkent region branch won a state social order of UZS 340 million to set up a coworking centre in Nurafshon. We have not yet shown the same record in work with people with disabilities, so an organisation of people with disabilities will help to choose the devices and will check the room before it opens. I should also say openly that I run or am linked to training centres, and that one of them may host the room; the application explains how the decision will be taken without me.
 

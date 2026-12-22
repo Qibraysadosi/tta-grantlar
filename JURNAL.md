@@ -43,3 +43,11 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Egasi 07:03 UTC da «Necha % ish bitdi?» deb so'radi: 38 foiz (78 banddan 30 tasi) deb javob berildi.
 - Veb-so'rovlar: 99.
 
+## 2026-12-22 07:14–08:05 UTC · asosiy (5-sikl)
+- Mustaqil tekshiruv: F01 (8), F02 (10), F08 (10) va 4 yangi yozuv. Kanada 74 → 82, FID 72 → 76, Yoshlar agentligi 55 → 63, Samsung 74 → 70. Vaucher, 341-, 365-son qaror va tashabbusli loyiha qoidalari yo'riqnoma, konsepsiya va arizalarga ko'chirildi (K09 da jiddiy tuzatish: davlat IT va tilga faqat 15–18 yoshda to'laydi).
+- G2: 10 yangi yozuv (FID, Yevropa Ittifoqi korrupsiyaga qarshi grantlar, UNDP yuridik yordam, IUCN, GCERF, YBI, YXHT, WFA, Equality Fund, Light for the World). Baza 100 ta.
+- G6: tashabbusli loyiha 62 → 69 (nizomning o'z shakli topildi), Microsoft 63 → 69, GEF 58 → 65, Kusanone 60 (tuzatildi), Kanada to'plami yozildi, FID yozilyapti.
+- G7: TOP-20 va egasi uchun 15 harakat — birinchi nusxasi; G7 bandlari baza to'lguncha ochiq qoladi.
+- Bitta agent ruxsat so'rab to'xtadi (havola o'tkazib yuborildi). OECD ro'yxati va IOM sahifasi ochilmadi.
+- Veb-so'rovlar: 98.
+

@@ -5,7 +5,7 @@ Ikki sessiya bitta faylni ikki marta yozib qo'ymasligi uchun. Har kim faqat o'z 
 ## asosiy
 
 - **Oladi:** G2: F01, F02, F03, F08 · G1 (tekshiruv va portallar) · G5 · konsepsiyalar K01–K12 matni.
-- **Holat:** 2026-12-22 07:15 UTC — G4 yopildi; G6 bo'yicha 01–09 menda. Keyingi: F01-2, F02-2, F08-2 mustaqil tekshiruvi, G1-04, so'ng F03-2 va F04–F07, F09–F11 dan yangi yozuvlar.
+- **Holat:** 2026-12-22 08:05 UTC — tekshirilmagan yozuvlar deyarli qolmadi; G6 bo'yicha 01–11 menda. Keyingi: G1-04, G2 yangi yozuvlar (F04–F07, F09–F11), G6-10, G6-11.
 
 ### Asosiy ishchidan yordamchiga
 

@@ -20,7 +20,7 @@ Ariza tili: **noma'lum**, rus yoki ingliz bo'lishi mumkin (taxmin). 02–08 va 1
 | 4 | Loyiha sohasida ikki yillik ish va ikki yillik audit shartmi? Tajribali sherik bilan bo'ladimi? | davom etamizmi, yo'qmi (08, 1-qator) |
 | 5 | Eng ko'p summa qancha, qaysi valyutada? | 05 |
 | 6 | Nima qoplanmaydi: o'rnatish, kichik qurilish ishi, dasturiy ta'minot, qo'shilgan qiymat solig'i (QQS), audit? | 05, B, D, E va F guruhlari |
-| 7 | Jihoz rais bilan bog'liq markazda tursa bo'ladimi yoki mustaqil joy shartmi? | joy tanlash (03, 8-bo'lim) |
+| 7 | Jihoz rais bilan bog'liq markazda tursa bo'ladimi yoki mustaqil joy shartmi? Mustaqil joyda kurs o'tuvchidan xona xarajati uchun pul olish mumkinmi? | joy tanlash (03, 8-bo'lim) |
 | 8 | Har narsaga nechta narx taklifi kerak? | 05, 09 |
 | 9 | Pul oldindan to'lanadimi, keyinmi yoki yetkazib beruvchining o'zigami? | davom etamizmi, yo'qmi (08, 16-qator) |
 | 10 | Muddat 12 oymi, uzaytirsa bo'ladimi? | 06 |
@@ -52,10 +52,10 @@ Elchixona telefonining kodi ikki sahifada ikki xil yozilgan (71 va 78): qo'ng'ir
 | № | Talab | Manba | Holat | Izoh |
 |---|---|---|---|---|
 | 9 | Bitta chet el manbasidan yiliga 44 mln so'mdan ko'p mablag' oldindan adliya organi bilan kelishiladi | [527-son Nizom][N], 3- va 8-bandlar | egasidan kerak | so'rov taxminan 321 mln so'm; shartnomadan birinchi to'lovgacha 45 kun qo'yildi ([tartib](../../huquqiy/xorijiy-mablag-tartibi.md), 6-bo'lim) |
-| 10 | Loyihaning umumiy qiymati 440 mln so'mga yetsa, adliya organi ko'maklashuvchi davlat tashkilotini belgilaydi | [527-son Nizom][N], 22-band | bajarilgan (hisob) | 378,7 mln so'm; audit, birinchi kurs va uch oylik joriy xarajat bilan taxminan 425,5 mln. Nima sanalishini yurist aytadi |
+| 10 | Loyihaning umumiy qiymati 440 mln so'mga yetsa, adliya organi ko'maklashuvchi davlat tashkilotini belgilaydi | [527-son Nizom][N], 22-band | bajarilgan (hisob) | 378,7 mln so'm; audit, birinchi kurs va uch oylik joriy xarajat bilan taxminan 426,5 mln. Nima sanalishini yurist aytadi |
 | 11 | Sarf haqida har chorakda axborot, loyiha tugagach bir oyda natija e'lon qilinadi | [527-son Nizom][N], 30- va 31-1-bandlar | egasidan kerak | 06 va 07 da bor |
 | 12 | Elchixona pulni yetkazib beruvchining o'ziga to'lasa ham kelishish kerakmi | [TEKSHIRILSIN] | noaniq | jihoz — mol-mulk; yuristga savol ([SAVOLLAR](../../SAVOLLAR.md), 19-savol) |
-| 13 | Kursni litsenziyali markaz o'tadi, davlat yiliga 500 kishiga to'laydi, ariza 10-yanvardan boshlanadi | [341-son qaror][Q], 1-ilova | hamkordan kerak | [yozuvdan](../../fondlar/vm-341-nogironligi-bor-yoshlar.md) olindi, u bir marta o'qilgan: asl matn bilan solishtiring |
+| 13 | Kursni ta'lim faoliyatiga huquqi bor nodavlat tashkilot o'tadi. Davlat yiliga 500 kishiga to'laydi: ariza 10-yanvardan, navbat kelgan tartibda. Asbob-uskuna uchun alohida subsidiya ham bor, bir odam ikkalasini ololmaydi | [341-son qaror][Q], 3-band; 1-ilova, 2-, 5- va 16-bandlar | hamkordan kerak | [mustaqil tekshirilgan yozuvdan](../../fondlar/vm-341-nogironligi-bor-yoshlar.md) olindi; shartnomadan oldin yurist asl matn bilan solishtiradi. Yoshlar daftaridagilarning til kursiga bu tartib qo'llanmasligi mumkin [TEKSHIRILSIN] |
 | 14 | Rampa, eshik va hojatxona uchun qurilish me'yori, ishlarga ruxsat | [TEKSHIRILSIN] | noaniq | muhandis va yurist |
 
 ## Ariza bo'limlari va chegaralar
@@ -91,9 +91,9 @@ E'lon qilinmagan. Oldingi oluvchilardan ko'rinadigani: pul jihoz, uskuna va sani
 **Grantga kirmaydi, kim to'lashi tasdiqlanmagan** (TAXMINIY):
 
 - kurs va trener — har guruhga 12 mln so'm;
-- elektr, internet, xona yordamchisi va ta'mir — yiliga 41,0–49,9 mln so'm;
+- elektr, internet, xona yordamchisi va ta'mir — yiliga 45,2–54,1 mln so'm;
 - jihoz sug'urtasi — yiliga 2,8 mln so'm;
-- boshqaruv, muhandis, sinovchilar va yurist — 12 oyga 57,6 mln so'm.
+- boshqaruv, muhandis, sinovchilar va yurist — tayyorgarlik va 12 oyga 57,6 mln so'm.
 
 ## Shakl ko'rinmagan joylar
 
@@ -103,11 +103,13 @@ Shaklning birorta qismi ko'rilmagan. U olingach solishtiring: bo'limlar tartibi 
 
 Bularni yozuvchi tanladi, egasi tasdiqlashi kerak:
 
-- xona 10 o'rinli, taxminan 45 m²; haftada besh kun ochiq;
+- xona faqat birinchi qavatda (liftga tayanilmaydi), 10 o'rinli, taxminan 45 m²; haftada besh kun ochiq, yordamchi haftasiga 12 soat;
+- qulaylik varag'idagi 15 banddan yettitasi hal qiluvchi: kirish, eshiklar, birinchi qavat, stol va yo'lak, hojatxona, o'zbekcha o'qiydigan ekran o'quvchi, sinalgan chiqish yo'li;
 - kurs uch oy, 40 kun, 120 akademik soat ([K02](../../konsepsiyalar/K02-nogironligi-bor-yoshlar-raqamli-kasb.md) taxmini);
 - o'rinlarning 80 foizi to'ladi; kurssiz mashq qiladiganlar birinchi yili 12, keyin yiliga 20 kishi;
 - joy ochiq tanlov bilan tanlanadi: bog'liq markazga 50 mln so'mdan ko'p o'tsa, shunday qilinadi ([23-qaror](../../QARORLAR.md)); bu qoida jihoz qiymatiga ham qo'llandi;
-- foydalanish shartnomasi besh yillik; joy beradigan tashkilot elektr, internet, yordamchi va ta'mirni to'laydi;
+- foydalanish shartnomasi besh yillik; joy beradigan tashkilot elektr, internet, yordamchi va ta'mirni to'laydi. Mustaqil joyda buni kurs o'tuvchilar har guruh uchun teng ulushda qoplaydi (11,9–15,1 mln so'm);
+- **ikki taklif egasining qarorini kutadi:** bog'liq markazda qoladigan davlat puli (yiliga 116 mln so'mgacha) faqat shu xonaga sarflanadi (03, 8-bo'lim); ochiq mashq 30 yoshdan katta nogironligi bor odamlarga ham ochiladi (03, 4-bo'lim);
 - K02 da shu fond uchun 13 300 dollarlik variant bor (faqat noutbuk va yordamchi vosita). Bu to'plamga stol, rampa, hojatxona va zaxira quvvat qo'shildi, summa shuning uchun kattaroq.
 
 [D]: https://www.uz.emb-japan.go.jp/itpr_ru/small_grants.html
