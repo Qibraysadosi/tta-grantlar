@@ -44,3 +44,19 @@ Repo ochiq turgan paytda bank rekvizitlari va shaxsiy hujjatlarni bu yerga yozma
 ### 11. Xalqaro portallarda (BMT hamkorlar portali, Yevropa Ittifoqi portali va boshqalar) ro'yxatdan o'tganmisiz?
 - Hozirgi taxmin: yo'q; yo'riqnomalar tayyorlanadi.
 - Javob:
+
+### 12. Yuridik manzil, STIR va bank hisobvarag'i bormi va amaldami? Chet el valyutasida hisobvaraq bormi?
+- Nega kerak: deyarli har donor ariza paytida so'raydi; valyuta hisobvarag'i bo'lmasa, xorijiy grant pulini olish cho'ziladi.
+- Muhim: raqamlarning o'zini bu yerga yozmang (repo ochiq). «Bor, amalda» yoki «yo'q» deb yozish yetadi.
+- Hozirgi taxmin: noma'lum; arizalarda `[EGASI TO'LDIRADI]`.
+- Javob:
+
+### 13. Siz qaysi o'quv markazlarining rasmiy rahbari yoki ta'sischisisiz va arizalarda ularning nomini ochiq yozish mumkinmi?
+- Nega kerak: loyihalarda shu markazlar «hamkor ijrochi» bo'ladi. Donor puli rais bilan bog'liq tashkilotga o'tsa, buni arizada ochiq aytish shart (manfaatlar to'qnashuvi). Yashirilsa, grant qaytarib olinishi mumkin.
+- Hozirgi taxmin: nomlar yozilmaydi — «rais bilan bog'liq o'quv markazlari» deyiladi va himoya choralari ko'rsatiladi.
+- Javob:
+
+### 14. Assotsiatsiya Adliya organiga yillik faoliyat hisobotini va soliq hisobotlarini vaqtida topshirib kelyaptimi, qarzdorlik yo'qmi?
+- Nega kerak: davlat granti va ko'p xalqaro dasturlarda bu — majburiy shart.
+- Hozirgi taxmin: noma'lum; arizalarda «egasidan kerak» deb belgilanadi.
+- Javob:

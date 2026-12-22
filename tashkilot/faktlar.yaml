@@ -1,22 +1,30 @@
 # Tashkilot haqida egasi bergan faktlar (TZ.md 2.1-band va 10-bo'lim D-ilova).
 # Ariza va profillarda faqat shu yerdagi narsalar fakt sifatida ishlatiladi.
+# Manba: agar boshqacha yozilmagan bo'lsa — egasi (TZ.md 2.1-band, 2026-12-22).
 nomi_uz: "O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi"
 qisqa: "UZTIRA"
-nomi_en_ishchi: "Uzbekistan Education and Innovation Development Association"
+nomi_en_ishchi: "Uzbekistan Education and Innovation Development Association"   # ustavdagi yozilishi tasdiqlanishi kerak: SAVOLLAR.md, 1-savol
 shakli: "nodavlat notijorat tashkilot (assotsiatsiya)"
 royxatdan_otgan: 2021
 qayta_royxatdan_otgan: 2022
 rais: "Shohrux Yerjanov"
 sayt: "uztira.uz"
+sayt_izoh: "ko'p tilli"
 boshqa_domen: "uzeida.uz"
 yutuqlar:
   - nima: "Davlat ijtimoiy buyurtmasi g'olibi"
     asos: "Parlament komissiyasining 2026-08-19 dagi 01-10/90-son qarori"
     loyiha: "«Hamkorlik maydoni» — Nurafshon shahridagi «NNT va do'stlik uyi» negizida kovorking markazi"
+    hudud: "Toshkent viloyati, Nurafshon shahri"
+    kimlar_uchun: "NNTlar, yoshlar va fuqarolik jamiyati institutlari"
     voqealar:
       - "2026-09-22: «Nurafshon TV»da ko'rsatuv"
       - "2026-09-29: ochilish marosimi"
-    tasdiqlanishi_kerak: "loyiha aynan UZTIRA nomidanmi"
+      - "hokimlik va «NNT va do'stlik uyi» bilan kelishuvlar imzolangan"
+      - "NNTlardan o'nga yaqin taklif olingan"
+    tasdiqlanishi_kerak: "loyiha aynan UZTIRA nomidanmi (SAVOLLAR.md, 2-savol)"
+# Rais boshqaradigan yoki u bilan bog'liq markazlar. Arizalarda «hamkor ijrochi» deb ko'rsatiladi,
+# assotsiatsiyaning o'z ishi deb yozilmaydi.
 hamkor_oquv_markazlari_faoliyati:
   - "ishsiz va Ijtimoiy reyestrdagi fuqarolarni davlat vaucheri hisobidan bepul kasbga o'qitish"
   - "nogironligi bor 18–30 yoshli yoshlar uchun IT (sun'iy intellekt) va ingliz tili kurslari"
@@ -24,9 +32,14 @@ hamkor_oquv_markazlari_faoliyati:
   - "bitiruvchilar uchun vakansiyalar portali"
   - "o'zbek tilidagi onlayn kurslar platformasi (ishlab chiqilmoqda)"
   - "malakani baholash markazi (rejada)"
+hamkor_markazlar_tafsiloti:
+  bepul_kurs_yonalishlari: [buxgalteriya, marketing, mobilografiya, "kompyuter savodxonligi", massaj, vizaj, sartaroshlik, elektromontyorlik, hamshiralik]
+  nogironligi_bor_yoshlar_kurslari_asosi: "Vazirlar Mahkamasining 2022-yil 21-iyundagi 341-son qarori"
+  vakansiyalar_portali: "Toshkent bo'yicha, 15 mingdan ortiq vakansiya, Bandlik vazirligi bazasi asosida"
+  malakani_baholash_markazi: "ochish rejalashtirilgan, uch kasb bo'yicha"
 tashabbuslar:
   - "«Hamkorlik markazi»: vazirlikka taklif, yiliga 500 kishini bepul o'qitish majburiyati bilan (taklif bosqichida)"
-nomalum:
+nomalum:   # egasi to'ldiradi — taxmin qilinmaydi
   - yillik_byudjet
   - xodimlar_soni
   - azolar_soni

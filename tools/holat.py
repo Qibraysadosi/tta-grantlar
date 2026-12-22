@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""NAVBAT.md dagi belgilarni sanab, HOLAT.md dagi raqamlarni yangilaydi (faqat standart kutubxona).
+
+Ishlatish:
+    python3 tools/holat.py                      # faqat ekranga chiqarish
+    python3 tools/holat.py --yoz --ishchi asosiy --hozir "G2 — fondlar bazasi"
+
+Yangilanadigan joylar: «Yangilandi … · Ishchi», «Bajarildi», «Oxirgi 12 soatda», «Hozir» va «Bosqichlar» jadvali.
+Qolgan bo'limlar (Ko'rishga tayyor, Sizdan kerak, Muammolar) qo'lda yoziladi. Format: TZ.md 9-bo'lim.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import re
+import subprocess
+from pathlib import Path
+
+ILDIZ = Path(__file__).resolve().parent.parent
+BAND = re.compile(r"^- \[([ x!])\] (\S+)", re.MULTILINE)
+BOSQICH = re.compile(r"^## (G\d+ — [^(\n]+?)(?:\s*\(.*\))?\s*$")
+
+
+def sana(matn: str):
+    """{bosqich: [jami, tayyor, chiqmagan]} — NAVBAT.md matnidan."""
+    natija: dict[str, list[int]] = {}
+    joriy = None
+    for q in matn.splitlines():
+        m = BOSQICH.match(q)
+        if m:
+            joriy = m.group(1).strip()
+            natija[joriy] = [0, 0, 0]
+            continue
+        b = BAND.match(q)
+        if b and joriy:
+            natija[joriy][0] += 1
+            natija[joriy][1] += b.group(1) == "x"
+            natija[joriy][2] += b.group(1) == "!"
+    return {k: v for k, v in natija.items() if v[0]}
+
+
+def git(*a: str) -> str:
+    r = subprocess.run(["git", "-C", str(ILDIZ), *a], capture_output=True, text=True)
+    return r.stdout if r.returncode == 0 else ""
+
+
+def oldingi_tayyor(soat: int) -> int:
+    """Bundan `soat` soat oldingi NAVBAT.md dagi tayyor bandlar soni (git tarixidan)."""
+    chegara = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=soat)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    rev = git("rev-list", "-1", f"--before={chegara}", "HEAD").strip()
+    if not rev:
+        return 0
+    return sum(v[1] for v in sana(git("show", f"{rev}:NAVBAT.md")).values())
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description="HOLAT.md raqamlarini yangilash")
+    ap.add_argument("--yoz", action="store_true")
+    ap.add_argument("--ishchi", default=None)
+    ap.add_argument("--hozir", default=None)
+    a = ap.parse_args()
+
+    bosqichlar = sana((ILDIZ / "NAVBAT.md").read_text(encoding="utf-8"))
+    jami = sum(v[0] for v in bosqichlar.values())
+    tayyor = sum(v[1] for v in bosqichlar.values())
+    chiqmagan = sum(v[2] for v in bosqichlar.values())
+    yangi = tayyor - oldingi_tayyor(12)
+    foiz = round(100 * tayyor / jami) if jami else 0
+    toshkent = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5)
+    bajarildi = f"- Bajarildi: {tayyor} / {jami} band ({foiz}%)" + (f", chiqmagani: {chiqmagan}" if chiqmagan else "")
+    jadval = ["| Bosqich | Jami | Tayyor |", "|---|---|---|"] + [f"| {k} | {v[0]} | {v[1]} |" for k, v in bosqichlar.items()]
+
+    print(bajarildi)
+    print(f"- Oxirgi 12 soatda: {yangi} band")
+    print("\n".join(jadval))
+    if not a.yoz:
+        return
+    fayl = ILDIZ / "HOLAT.md"
+    m = fayl.read_text(encoding="utf-8")
+    ishchi = a.ishchi or (re.search(r"Ishchi: (.+)", m) or [None, "—"])[1]
+    m = re.sub(r"^Yangilandi: .*$", f"Yangilandi: {toshkent:%Y-%m-%d %H:%M} (Toshkent) · Ishchi: {ishchi}", m, count=1, flags=re.MULTILINE)
+    m = re.sub(r"^- Bajarildi: .*$", lambda _: bajarildi, m, count=1, flags=re.MULTILINE)
+    m = re.sub(r"^- Oxirgi 12 soatda: .*$", f"- Oxirgi 12 soatda: {yangi} band", m, count=1, flags=re.MULTILINE)
+    if a.hozir:
+        m = re.sub(r"^- Hozir: .*$", lambda _: f"- Hozir: {a.hozir}", m, count=1, flags=re.MULTILINE)
+    m = re.sub(r"\| Bosqich \| Jami \| Tayyor \|\n\|---\|---\|---\|\n(?:\|.*\|\n?)*", lambda _: "\n".join(jadval) + "\n", m, count=1)
+    fayl.write_text(m, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

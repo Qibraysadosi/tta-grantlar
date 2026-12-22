@@ -1,0 +1,11 @@
+{
+  "ball": 0,
+  "hukm": "otmadi",
+  "mezonlar": {"moslik": 0, "muammo": 0, "yondashuv": 0, "salohiyat": 0, "tasir": 0, "byudjet": 0, "monitoring": 0, "shakl": 0},
+  "majburiy": {"faktlar": false, "statistika": false, "byudjet_belgisi": false, "shakl": false},
+  "kuchli_tomonlar": [],
+  "zaif_tomonlar": [{"fayl": "03-toliq-ariza.md", "joy": "", "muammo": "", "tavsiya": ""}],
+  "egasidan_kerak": [],
+  "tekshirilgan": "YYYY-MM-DD",
+  "urinish": 1
+}
