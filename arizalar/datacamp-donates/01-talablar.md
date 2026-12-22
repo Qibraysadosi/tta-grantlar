@@ -39,6 +39,7 @@ Belgi chegarasi noma'lum, shuning uchun har javob ikki xil: 500 va 1 000 belgiga
 | Nega pullik tarif imkonsiz | noma'lum | 03, 6-savol |
 | Oldingi tajriba | noma'lum | 03, 7-savol |
 | Aloqa | noma'lum | 03, 8-savol |
+| Qo'shimcha ma'lumot | noma'lum | 03, 9-savol |
 
 ## Baholash mezonlari
 
@@ -57,9 +58,10 @@ Shaklning birorta qismi ko'rilmagan: 03-fayl savol-javoblar sahifasidagi shartla
 1. ariza tili va belgi chegarasi;
 2. so'raladigan hujjat (09-fayl);
 3. o'rinlar soni qanday kiritiladi, koordinator va trenerga alohida o'rin kerakmi;
-4. belgilanadigan kataklar: shartlarni o'qing; reklama xatlariga rozilik ixtiyoriy bo'lsa, belgilamang;
-5. DataCamp katalogidagi boshlang'ich kurslar: 3–5 tasining nomini 03, 5-savolga yozing.
+4. belgilanadigan kataklar: shartlarni o'qing; reklama xatlariga rozilik ixtiyoriy bo'lsa, belgilamang.
 
-DataCamp'dan so'raladi (10-fayl): kurslar tili; ekran o'quvchi (matnni ovozda o'qiydigan dastur) bilan ishlashi; o'rinni yil ichida boshqa odamga o'tkazish (08-fayl, 9-qator); yoqish sanasini kelishish. Guruh hisobotida kirish sanasi ko'rinadimi — litsenziya yoqilgach ko'riladi.
+Arizadan oldin DataCamp saytining ochiq sahifalaridan kamida 3 ta boshlang'ich kursning nomi va tili yozib olinadi (06-fayl, 1-qator) va 03, 5-savolga qo'yiladi.
+
+DataCamp'dan so'raladi (10-fayl; shaklda bo'sh maydon bo'lsa — 03, 9-savol): kurslar tili; ekran o'quvchi (matnni ovozda o'qiydigan dastur) bilan ishlashi; o'rinni yil ichida boshqa odamga o'tkazish (08-fayl, 9-qator); yoqish sanasini kelishish. Guruh hisobotida kirish sanasi ko'rinadimi — litsenziya yoqilgach ko'riladi.
 
 [S]: https://support.datacamp.com/hc/en-us/articles/360051596574-DataCamp-Donates-Frequently-Asked-Questions

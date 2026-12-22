@@ -77,7 +77,7 @@ Litsenziya olishdan oldin yuristdan so'rang: u xorijiy mablag' [tartibiga](../hu
 |---|---|---|
 | **30 kun**, 21-yanvargacha | 1. Buyurtma shartnomasidagi sanalarni ko'rish, hisobotni topshirish | topshirilgani tasdig'i |
 | | 2. Yevropa Ittifoqi yo'riqnomasini o'qish ([tanlov rejasi](../imkoniyatlar/2027-01-29-yevropa-ittifoqi-fuqarolik-jamiyati.md)) | 30-dekabrgacha qaror: o'zimiz, sherik bilan yoki yo'q |
-| | 3. SAVOLLAR.md dagi 15 savolga javob yozish | «Javob» qatorlari to'lgan |
+| | 3. [SAVOLLAR.md](../SAVOLLAR.md) boshidagi sakkizta asosiy savolga javob yozish, keyin qolganlariga | «Javob» qatorlari to'lgan |
 | | 4. Ustav, guvohnoma, balans va soliq ma'lumotnomasini yig'ish | [hujjatlar ro'yxatida](hujjatlar-royxati.md) to'rtta ☑ |
 | | 5. DataCamp'ga ariza (o'zingiz topshirasiz) | javob xati |
 | **90 kun**, 22-martgacha | 6. Buyurtmani yopish, bo'linma maqomini aniqlash | yopilgani haqida hujjat va yuristning yozma javobi |

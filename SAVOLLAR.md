@@ -4,6 +4,21 @@ Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz, ishchi keyingi sikl
 
 Repo ochiq turgan paytda bank rekvizitlari va shaxsiy hujjatlarni bu yerga yozmang.
 
+## Avval shu 8 tasi: hamma arizaga bir yo'la ta'sir qiladi
+
+Mustaqil baholovchilar birinchi besh to'plamni o'qidi (2026-12-22): hozir har biri 61–67 ball. O'tish chegarasi — 75. Matnni tuzatish 72–74 gacha olib boradi, qolgani faqat sizning javobingizda: javoblar bilan 84–86 ball chiqadi (baholovchilar hisobi).
+
+1. «Hamkorlik maydoni»: foydalangan odam va tashkilotlar, o'tgan seminarlar soni; tugagan sana; hisobot qabul qilinganmi — 2- va 6-savollar. Har arizaga 2–4 ball.
+2. Ustavdagi maqsadlar — 3-savol.
+3. Yillik byudjet, xodimlar soni — 4- va 5-savollar.
+4. Hamkor markazlar o'qitgan odamlar soni, davri, qaysi shaharda — 6-savol.
+5. Loyiha rahbari, hisobchi va trenerning tajribasi — 17-savol.
+6. Boshqaruv organida markazlarga aloqasi yo'q a'zolar soni — 16-savol.
+7. Qaysi tumanlarda ishlaysiz, kimdan qo'llab-quvvatlash xati olsa bo'ladi — 18-savol.
+8. Yurist javobi: pulsiz litsenziya va jihoz ham xorijiy mablag' tartibiga tushadimi — 19-savol.
+
+---
+
 ### 1. Tashkilotning ustavdagi rasmiy nomi (o'zbek, rus, ingliz tillarida) va inglizcha qisqartmasi qanday?
 - Hozirgi taxmin: «O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi», UZTIRA; inglizcha: Uzbekistan Education and Innovation Development Association.
 - Javob:
@@ -73,3 +88,24 @@ Repo ochiq turgan paytda bank rekvizitlari va shaxsiy hujjatlarni bu yerga yozma
 - uztira.uz domeni kimning nomida (Google dasturi domen tashkilotniki bo'lishini so'raydi):
 - «Hamkorlik markazi» taklifi qaysi vazirlikka va yuborilganmi:
 - Ichki siyosat hujjatlarini qaysi oyda tasdiqlay olasiz:
+
+### 16. Boshqaruv organida necha a'zo bor? Ulardan nechtasi o'quv markazlaringizga umuman aloqasi yo'q?
+- Nega kerak: markazga pul yoki litsenziya o'tadigan har loyihada qarorni siz emas, shunday a'zolar qabul qilishi kerak. [Siyosat loyihasida](tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md) kamida ikki kishi deyilgan.
+- Hozirgi taxmin: kamida ikki kishi topiladi; arizalarda bu kelgusi ish deb yozilgan.
+- Javob:
+
+### 17. Loyihani kim boshqaradi, hisobini kim yuritadi, kim dars beradi?
+- Ism yozmang (repo ochiq): lavozimi, necha yil tajribasi, shu sohada nima qilgani yetadi.
+- Nega kerak: salohiyat bahosining katta qismi shu.
+- Javob (loyiha rahbari):
+- Javob (hisobchi):
+- Javob (trenerlar, yo'nalishi bilan):
+
+### 18. Qaysi tuman yoki shaharlarda ishlay olasiz? Hokimlik, maktab yoki bandlik bo'limidan qo'llab-quvvatlash xati olish mumkinmi?
+- Hozirgi taxmin: Toshkent viloyati, Nurafshon; tuman nomlari `[EGASI TO'LDIRADI]`.
+- Javob:
+
+### 19. Yuristga beriladigan savol: bepul litsenziya, reklama krediti va jihoz ham xorijiy mablag'ni kelishish tartibiga tushadimi?
+- Nega kerak: DataCamp, Google va Microsoft kabi pulsiz dasturlar shunga bog'liq. Rasmiy matnda nima yozilgani — [yo'riqnomada](huquqiy/xorijiy-mablag-tartibi.md).
+- Hozirgi taxmin: javob kelguncha ariza topshirilmaydi.
+- Javob:

@@ -62,7 +62,7 @@ Tartib yuqoridan pastga; bir bosqich ichidagi bandlar parallel bajariladi. Band 
 
 ## G6 — ariza loyihalari (eng mos 30 ta imkoniyat)
 Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
-- [ ] G6-01 — ariza to'plami
+- [!] G6-01 — ariza to'plami: DataCamp Donates (67 ball; matn tayyor, egasi ma'lumoti kerak)
 - [ ] G6-02 — ariza to'plami
 - [ ] G6-03 — ariza to'plami
 - [ ] G6-04 — ariza to'plami

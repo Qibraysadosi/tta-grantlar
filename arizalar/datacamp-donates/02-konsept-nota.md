@@ -12,10 +12,10 @@
 
 **Who.** Group A: 20 people with disabilities. Group B: 20 unemployed people, with at least two seats held for people with disabilities. All are aged 18–30. The open call will state the criteria, and lots will be drawn if there are too many applicants; at least half of the seats are meant for women. The room must be step-free, and an online link is planned for learners who cannot travel (the centre has to confirm both).
 
-**What.** Eight starter lessons in Uzbek, the first two before activation; 36 weekly practice meetings with self-study on DataCamp; a final project in DataLab. If DataCamp allows it, a seat not used for 14 days goes to the next person on the waiting list.
+**What.** Eight starter lessons in Uzbek, the first two before activation; 36 weekly practice meetings with self-study on DataCamp; a final project in DataLab. If DataCamp allows it, a seat not used for 14 days will go to the next person on the waiting list.
 
-**Result by month 12.** On average 32 of 40 seats are active, 28 learners complete at least two courses (a cautious floor, see `04`), 24 finish a final project. Jobs are not promised.
+**Target for month 12.** On average 32 of 40 seats will be active, 28 learners will complete at least two courses (a cautious floor, see `04`) and 24 will finish a final project. Jobs are not promised.
 
-**Who delivers.** UZTIRA will hold the licence, assign seats and count results. Lessons will take place at a training centre run by or linked to UZTIRA's chair, in free groups. Safeguards: the governing body chooses the centre without the chair, the chair takes no part in the counting or in the check, a person from outside the centre checks the figures, and nobody charges learners.
+**Who delivers.** UZTIRA will hold the licence, assign seats and count results. Lessons will take place at a training centre run by or linked to UZTIRA's chair, in free groups. Safeguards: the governing body will choose the centre without the chair, the chair will take no part in the counting or in the check, a person from outside the centre will check the figures, and nobody will charge learners.
 
-**After the year.** The Uzbek lessons and exercises stay in use without the licence, and graduates can look for work through the partner centres' job portal (vacancies in Tashkent). In month 11 UZTIRA decides whether to apply again.
+**After the year.** The Uzbek lessons and exercises will stay in use without the licence, and graduates can look for work through the partner centres' job portal (vacancies in Tashkent). In month 11 UZTIRA will decide whether to apply again.

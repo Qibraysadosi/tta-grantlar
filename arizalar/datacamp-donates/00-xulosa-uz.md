@@ -3,37 +3,37 @@
 | | |
 |---|---|
 | Tanlov | DataCamp Donates, doimiy dastur ([rasmiy savol-javoblar](https://support.datacamp.com/hc/en-us/articles/360051596574-DataCamp-Donates-Frequently-Asked-Questions)) |
-| Summa | pul emas: 40 o'rin, bir yil; odatdagi qiymati 15 960 dollar — TAXMINIY |
+| Summa | pul emas: 40 o'rin, bir yil; qiymati 15 960 dollar — TAXMINIY |
 | O'z xarajatimiz | 72,3 mln so'm — TAXMINIY (05) |
-| Muddat | oxirgi sana ko'rsatilmagan; javob bir haftada keladi |
-| Yutish ehtimoli | o'rta — O'zbekistondagi nodavlat notijorat tashkilotlarga ochiq, mezoni e'lon qilinmagan |
+| Muddat | oxirgi sana ko'rsatilmagan; javob bir haftada |
+| Yutish ehtimoli | o'rta — O'zbekiston tashkilotlariga ochiq, mezoni e'lon qilinmagan |
 | Tayyorlik | matn tayyor; sizdan 8 narsa kerak |
-| Donor ko'zi bilan tekshiruv | 64 ball, o'tmadi; tuzatildi, qayta baholanadi |
+| Donor ko'zi bilan tekshiruv | 64 → 67 ball (ikki mustaqil baho); matn yana tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 86 (baholovchi hisobi) |
 
 ## Nega aynan shu fond
-Pullik o'quv platformasini bir yilga bepul beradi: hamkor markazlardagi sun'iy intellekt kurslariga amaliyot qo'shiladi.
+Pullik o'quv platformasini bir yilga bepul beradi: markazlardagi sun'iy intellekt kurslariga amaliyot qo'shiladi.
 
 ## Loyiha bir xatboshida
-18–30 yoshli 40 kishi (20 nogironligi bor, 20 ishsiz) sun'iy intellekt va ma'lumotlar bilan ishlashni bepul o'rganadi: 8 o'zbekcha dars, 36 haftalik mashg'ulot, yakuniy loyiha. Reja: 32 faol o'rin, 28 kishi ikkitadan kurs, 24 loyiha.
+18–30 yoshli 40 kishi (20 nogironligi bor, 20 ishsiz) sun'iy intellekt va ma'lumotlar bilan ishlashni bepul o'rganadi: 8 o'zbekcha dars, 36 haftalik mashg'ulot, yakuniy loyiha. Reja: 32 faol o'rin, 28 kishi kamida ikkitadan kurs, 24 loyiha.
 
-## Sizdan kerak (savollar — 03-faylda)
-1. Yurist javobi, arizadan oldin: litsenziya xorijiy mablag' tartibiga kiradimi, ism va e-mailni chet elga berish mumkinmi (08, 1-, 6-qator).
-2. Yillik byudjet raqami (6-savol).
-3. 40 o'rinni tasdiqlash, hozirgi tinglovchilar soni (4-savol); markazlar shu paytgacha o'qitgan odam soni va davri, trener malakasi (7-savol).
-4. Markaz nomi, shahri, undagi vazifangiz (1-, 3-savol).
-5. Boshqaruv organining sizsiz qarori; markazning yozma tasdig'i: 360 akademik soat trener vaqti, zinasiz xona, onlayn ulanish (3-savol; 05).
-6. Tinglovchilardan 5 savollik so'rov (2a-savol).
-7. Ustavdagi maqsad, inglizcha nom (1-, 2-savol).
-8. Koordinator, rasmiy e-mail, telefon — faqat shaklga (8-savol).
+## Sizdan kerak (+ball)
+1. Yurist javobi, arizadan oldin: xorijiy mablag' tartibi, ma'lumotni chet elga berish (08, 1-, 6-qator).
+2. Boshqaruv organining sizsiz qarori; markaz nomi, shahri, undagi vazifangiz, yozma tasdig'i: trener vaqti, zinasiz xona, onlayn ulanish (03, 1-, 3-savol; 05): +3.
+3. Yillik byudjet (03, 6-savol; 10): +2.
+4. Markazlar o'qitgan va hozir o'qiyotganlar soni (03, 4-, 7-savol): +2.
+5. Tinglovchilar so'rovi (03, 2a-savol): +2.
+6. Trener malakasi, koordinator lavozimi (03, 7-, 8-savol): +2.
+7. «Hamkorlik maydoni»ga kelganlar, tadbirlar soni (03, 7-savol): +1.
+8. Ustavdagi maqsad, inglizcha nom, shahar (03, jadval, 2-savol): +1.
 
 ## Yuborish qadamlari
-1. 03-fayldagi belgilarni to'ldiring: qisqa javoblarda 7, jadvalda 2, kuzatuv xatida 4, byudjetda 1 ta; uzun javoblar kerak bo'lsa — yana 12 ta.
+1. Belgilarni to'ldiring: qisqa javoblarda 8, jadvalda 2, xatda 4, byudjetda 3; uzun javoblarda yana 15.
 2. [Shaklni](https://www.datacamp.com/donates/apply) ochib, savollarni solishtiring.
 3. O'zingiz yuboring: hali yuborilmagan.
 4. Ma'qullansa, ro'yxat, roziliklar, ikki dars tayyor bo'lgach yoqing: yil shundan sanaladi.
 
 ## Zaif joylari
+- 75 ballga yetmadi, chunki sizdagi ma'lumot hali yo'q: matnning o'zi ≈ 73 beradi.
 - Byudjet raqami va so'rov bo'lmasa, ehtiyoj isbotsiz.
-- Noma'lum: kurslar tili, bo'sh o'rinni boshqaga o'tkazish (08, 2-, 9-qator).
+- Noma'lum: kurslar tili, bo'sh o'rinni o'tkazish (08, 2-, 9-qator).
 - Markaz siz bilan bog'liq: ariza buni ochiq aytadi.
-- Litsenziya bir yillik; o'zbekcha darslar qoladi.
