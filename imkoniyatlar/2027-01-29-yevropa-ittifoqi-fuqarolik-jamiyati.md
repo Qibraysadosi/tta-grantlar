@@ -52,8 +52,8 @@ Topshirish usuli, tili, belgi chegaralari va oldindan ro'yxatdan o'tish talabi q
 
 Taklif etiladigan reja (sanalar — bizning taklif, tanlov sharti emas):
 
-1. **25-dekabrgacha:** egasi [portal sahifasini](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN) o'z brauzerida ochib, yo'riqnoma (Guidelines) va, bo'lsa, tuzatish (corrigendum) fayllarini `kirish/` papkasiga tashlaydi. Norasmiy portal yozuvi 11-dekabrda yangilangan: muddat yoki shart o'zgargan bo'lishi mumkin.
-2. **27-dekabrgacha:** egasi qaror qiladi — yetakchi tashkilot izlaymizmi yoki bu turni o'tkazib yuboramizmi. Izlansa, 2–3 tashkilotga o'zi murojaat qiladi ([kimdan boshlash](../holat/topilmalar/yi-187607.md#6-xulosa-va-reja)).
+1. **23-dekabr:** egasi [portal sahifasini](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN) o'z brauzerida ochib, yo'riqnoma (Guidelines) va, bo'lsa, tuzatish (corrigendum) fayllarini `kirish/` papkasiga tashlaydi. Norasmiy portal yozuvi 11-dekabrda yangilangan: muddat yoki shart o'zgargan bo'lishi mumkin.
+2. **24-dekabr** (bayram ta'tilidan oldin): egasi qaror qiladi — yetakchi tashkilot izlaymizmi yoki bu turni o'tkazib yuboramizmi. Izlansa, 2–3 tashkilotga o'zi yozadi ([kimdan boshlash](../holat/topilmalar/yi-187607.md#6-xulosa-va-reja)); xat, konsept va byudjet loyihasi [tayyor](../arizalar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md). Javob bo'lmasa, 5-yanvarda bir marta eslatadi.
 3. **8-yanvargacha:** yetakchidan yozma rozilik. Bo'lmasa, bu tur o'tkazib yuboriladi.
 4. **20-yanvargacha:** yetakchiga ustav, guvohnoma, oxirgi balans, tajriba bayoni, vazifamiz va byudjet ulushimiz beriladi; tizimda ro'yxat talab qilinsa, u ham tayyor bo'ladi.
 5. **28-yanvar:** arizani yetakchi topshiradi.
