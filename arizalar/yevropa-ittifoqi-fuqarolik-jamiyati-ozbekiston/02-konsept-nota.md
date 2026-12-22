@@ -1,6 +1,6 @@
 # Concept Note: Practical Support for Small NGOs and Youth Groups in Tashkent Region
 
-> DRAFT, not submitted. Text that a lead applicant can copy into its own concept note. The call guidelines have not been read: the duration and the budget rules are assumptions.
+> DRAFT, not submitted. Background note for a possible lead applicant; a short text for copying is at the end of our letter. The call guidelines have not been read: the duration and the budget rules are assumptions.
 
 | | |
 |---|---|
@@ -19,17 +19,17 @@ A small NGO may need an accountant or a lawyer for only a few hours, but the nee
 
 ## 2. Who we will work with
 
-The core package covers 40 registered NGOs, small ones first, and 10 youth groups (members aged 18–30); the full package covers 80 and 20. At least half will be based outside Nurafshon. Advice is open to all, in order of booking. Clinic places are given through an open call: at least half go to women, and two in every 20 are held for people with disabilities. NGOs registered in the region: [EGASI TO'LDIRADI: number from the Ministry of Justice].
+The core package will cover 40 registered NGOs, small ones first, and 10 youth groups (members aged 18–30); the full package 80 and 20. At least half will be based outside Nurafshon. Advice will be open to all, in order of booking; when slots run short, organisations with up to five paid staff will be seen first. Clinic places will be given through an open call: at least half will go to women, and two in every 20 will be held for people with disabilities. NGOs registered in the region: [EGASI TO'LDIRADI: number from the Ministry of Justice].
 
 ## 3. What we will do
 
-1. **Set-up and survey (months 1–3).** Agree the funding with the justice authority, confirm the venue, survey 30 NGOs and 10 youth groups.
-2. **Advice point (months 4–24).** An accountant and a lawyer advise on reports, tax, contracts and internal policies, in Nurafshon and online; in the full package also one day a month in a district.
-3. **Application clinics.** Ten organisations work for two days on their own applications, and a trainer reviews each draft. Four clinics (core) or eight (full).
-4. **Quarterly meetings with public bodies.** NGOs send questions in advance, and answers are published. Seven meetings.
-5. **Local participation in districts.** Residents and a local NGO or youth group choose one practical issue, such as step-free access to a public building, write a one-page proposal and get a reply from the office responsible. Two months later we check what has been done. Four cycles (core) or ten (full).
+1. **Set-up and survey (months 1–3).** Agree the funding with the justice authority, sign the venue agreement, survey 30 NGOs and 10 youth groups.
+2. **Advice point (months 4–24).** An accountant and a lawyer will advise on reports, tax, contracts and internal policies, in Nurafshon and online; in the full package also one day a month in a district.
+3. **Application clinics.** Ten organisations will work for two days on their own applications, and a trainer will review each draft. Four clinics (core) or eight (full).
+4. **Quarterly meetings with public bodies.** NGOs will send questions in advance, and answers will be published. Seven meetings.
+5. **Local participation in districts.** Residents and a local NGO or youth group will choose one practical issue, such as step-free access to a public building, and put a one-page proposal to the office responsible. Two months later we will check what has been done. Four cycles (core) or ten (full).
 
-These activities answer three themes of the call: civic participation, inclusion, and the role of civil society in governance and development [1]. Vocational training is not included.
+These activities answer three themes of the call: civic participation, inclusion, and the role of civil society in governance and development [1]. On human rights and democracy, they would help people use two rights in practice: to form and run an association, and to take part in public affairs. We would not monitor violations or represent people in court. Vocational training is not included.
 
 ## 4. What will change
 
@@ -46,27 +46,22 @@ The success rate of these applications will be compared with the 9% above, not p
 
 ## 5. What UZTIRA brings, and its limits
 
-- **A base outside the capital.** The centre opened on 29 September 2026. Agreements with the hokimlik (local administration) and the NGO and Friendship House, where it is based, are signed. NGOs have sent about ten proposals.
+- **A base outside the capital.** The coworking centre opened on 29 September 2026. Agreements with the hokimlik (local administration) and the NGO and Friendship House, where it is based, are signed; whether they cover this project is to be confirmed. NGOs have sent about ten proposals.
 - **A public contract.** Our Tashkent region branch was awarded the state social order for the centre: UZS 340 million (about €26,300), one of eight applications [7].
-- **Limits.** The branch held the order, and its four months may have ended on 19 December 2026: [EGASI TO'LDIRADI: contract end date and report status]. Users so far: [EGASI TO'LDIRADI: number of NGOs and people]. We cannot document experience with EU grants, and our internal policies are still drafts.
+- **Limits.** The branch held the order, and its four months may have ended on 19 December 2026: [EGASI TO'LDIRADI: contract end date and report status]. Users so far: [EGASI TO'LDIRADI: number of NGOs and people]. We cannot document experience with EU grants, and our nine internal policies are still drafts.
 - **Related parties.** UZTIRA's chair runs or is linked to several vocational training centres. None of them has a role or a budget share here.
 
 ## 6. Why Tashkent region
 
-The region surrounds the capital but is not part of it: the work stays outside Tashkent city, and advisers can still reach districts on a day trip (our assumption). The regional administration has itself commissioned support for NGOs, which gives the meetings a starting point. In 2026 the Fergana administration commissioned a similar centre for UZS 400 million [8], so what works in Nurafshon could be used there too.
+The region surrounds the capital but is not part of it: the work will stay outside Tashkent city, and advisers can still reach districts on a day trip (our assumption). The regional administration has itself commissioned support for NGOs, which gives the meetings a starting point. In 2026 the Fergana administration commissioned a similar centre for UZS 400 million [8], so what works in Nurafshon could be used there too.
 
 ## 7. Budget at a glance
 
-ESTIMATE (TAXMINIY). EUR 1 = UZS 12,923.36 (Central Bank of Uzbekistan, 22 December 2026).
-
-- **Core, €34,638:** personnel 58%, direct activity costs 27%, monitoring and communication 8%, administration 7%, equipment under 1%.
-- **Full, €80,143:** personnel 61%, direct activity costs 19%, monitoring, communication and audit 11%, administration 7%, equipment 2%.
-
-UZTIRA has not pledged a cash contribution.
+ESTIMATE (TAXMINIY). Core €34,638 (58% personnel) or full €80,143 (61% personnel); the cost groups are in the enclosed budget. EUR 1 = UZS 12,923.36 (Central Bank of Uzbekistan, 22 December 2026). UZTIRA has not pledged a cash contribution.
 
 ## 8. After the grant
 
-Model documents and published answers stay online. A reduced service would cost about €1,280 a month. Fees might cover about a third, an estimate we have not tested; the rest would need a new state social order or another project. We plan to settle this with the regional administration by month 18.
+Model documents and published answers will stay online. A reduced service would cost about €1,280 a month. Fees might cover about a third, an estimate we have not tested; the rest would need a new state social order or another project. We will put this question to the regional administration in writing before the grant contract and aim to settle it by month 18.
 
 ## Sources
 

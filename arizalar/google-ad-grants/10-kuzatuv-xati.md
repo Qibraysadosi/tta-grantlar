@@ -10,7 +10,7 @@ Subject: Is Google Ad Grants available to non-profits registered in Uzbekistan?
 
 Dear Google for Nonprofits team,
 
-The Uzbekistan Education and Innovation Development Association (UZTIRA) is a non-governmental, non-profit organisation registered in Uzbekistan in 2021 and re-registered in 2022. Our website is uztira.uz. We would like to use Ad Grants to help people find our coworking centre for NGOs and young people, guidance for NGOs, free vocational courses taught by partner centres, and volunteering.
+The Uzbekistan Education and Innovation Development Association (UZTIRA) is a non-governmental, non-profit organisation registered in Uzbekistan in 2021 and re-registered in 2022. Our website is uztira.uz. In September 2026 our Tashkent region branch opened a coworking centre in Nurafshon for NGOs and young people. We would like to use Ad Grants to help people find it. Once the services and their pages are ready, we plan to add guidance for NGOs and volunteering. If our governing body approves it, we would also present free vocational courses taught by partner centres (question 4).
 
 Your [eligibility page for Uzbekistan](https://support.google.com/nonprofits/answer/3215869?hl=en&co=GENIE.CountryCode%3DUZ) covers Google for Nonprofits membership. We did not find a clear statement about Ad Grants itself. Could you please answer four questions?
 

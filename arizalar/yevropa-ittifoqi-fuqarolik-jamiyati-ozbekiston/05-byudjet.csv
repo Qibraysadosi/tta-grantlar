@@ -9,7 +9,7 @@ B4,B (core),Travel between districts and Nurafshon,round trip,182,4.64,844,EUR,"
 B5,B (core),Sign-language interpreter,hour,80,11.61,929,EUR,"UZS 150,000 an hour (N08); 15 public events × 3 hours = 45, on request 35",TAXMINIY
 B6,B (core),"Running costs of the centre: internet, utilities, cleaning",month,22,232.14,5107,EUR,"UZS 3,000,000 a month (N26); months 3–24",TAXMINIY
 C1,C (core),Assistive aids for the advice point,set,4,38.69,155,EUR,"UZS 500,000 a set (N29)",TAXMINIY
-D1,D (core),Independent monitoring expert,day,18,69.64,1254,EUR,"UZS 900,000 a day (N04); baseline 3, spot checks 4 × 2.5, mid-term review 2, final review 3",TAXMINIY
+D1,D (core),Independent monitoring expert,day,18,69.64,1254,EUR,"UZS 900,000 a day (N04); month 3 survey 3, spot checks 4 × 2.5, mid-term review 2, final review 3",TAXMINIY
 D2,D (core),Announcements and outreach,month,6,232.14,1393,EUR,"UZS 3,000,000 a month (N21); 6 months with open calls",TAXMINIY
 E1,E (core),"Administrative costs, 7% of direct costs",flat rate,0.07,32372.00,2266,EUR,own planning assumption; the ceiling in the call is to be verified,TAXMINIY
 A4,A (full only),"Component manager, half time",full-time month,11,851.17,9363,EUR,"UZS 11,000,000 a month (N01); 50% × 22 months",TAXMINIY
@@ -22,7 +22,7 @@ B9,B (full only),Refreshments at the additional events,person-day,460,2.71,1247,
 B10,B (full only),Travel for the additional events and advice days,round trip,170,4.64,789,EUR,"UZS 60,000 (N38); clinics 4 × 10 people × 2 days = 80, team 12 sessions × 4 = 48, advice days 21 × 2 = 42",TAXMINIY
 B11,B (full only),"Sign-language interpreter, additional hours",hour,90,11.61,1045,EUR,"UZS 150,000 an hour (N08); 12 sessions × 3 hours = 36, on request 54",TAXMINIY
 B12,B (full only),Captioned videos of up to 10 minutes,video,12,116.07,1393,EUR,"UZS 1,500,000 a video (N18)",TAXMINIY
-B13,B (full only),Childcare on clinic days,day,16,15.83,253,EUR,"UZS 4,500,000 a month (N17) ÷ 22 working days; 8 clinics × 2 days",TAXMINIY
+B13,B (full only),Childcare on clinic days,day,16,15.83,253,EUR,"UZS 4,500,000 a month (N17) ÷ 22 working days; 8 clinics × 2 days; one carer, the second adult is the outreach officer (A5)",TAXMINIY
 C2,C (full only),Portable assistive aids for districts,set,4,38.69,155,EUR,"UZS 500,000 a set (N29)",TAXMINIY
 C3,C (full only),Laptops for district advice days,item,2,502.97,1006,EUR,"UZS 6,500,000 each (N11)",TAXMINIY
 C4,C (full only),Equipping a children's corner,one-off,1,386.90,387,EUR,"UZS 5,000,000 (N27)",TAXMINIY

@@ -23,13 +23,18 @@ In practice the full credit is often not used (assumption). With precise keyword
 | B4 | First campaigns: keywords, ads, test requests | hour | 16 | 40,000 | 640,000 | 4 campaigns × 4 hours; N02 ÷ 173 hours, rounded | TAXMINIY |
 | B5 | Weekly work after launch: check, changes, answers to requests | hour | 129 | 40,000 | 5,160,000 | 43 weeks × 3 hours; N02 ÷ 173 hours, rounded | TAXMINIY |
 | B6 | Lawyer: rules on foreign support and personal data | day | 1 | 900,000 | 900,000 | before Ad Grants is switched on; N25 | TAXMINIY |
-| | **Total B** | | | | **12,140,000** | about USD 1,006 | TAXMINIY |
+| B7 | Two NGO guides, a sample application and a checklist, Uzbek and Russian | hour | 24 | 40,000 | 960,000 | 4 texts × 6 hours (assumption); N02 ÷ 173 hours, rounded | TAXMINIY |
+| B8 | Lawyer: check of the NGO guides | day | 1 | 900,000 | 900,000 | before campaign 2 starts; N25 | TAXMINIY |
+| B9 | English translation of the certificate and charter clauses | hour | 4 | 40,000 | 160,000 | assumption: translated in-house, no translator's rate in our price list; N02 ÷ 173 hours, rounded | TAXMINIY |
+| | **Total B** | | | | **14,160,000** | about USD 1,173 | TAXMINIY |
 
 ## Notes
 
-- **Staff time:** weeks 1–13 take 104 hours, about 8 hours a week (B1–B4: 92 hours, plus 4 weeks × 3 hours). After that, 3 hours a week.
+- **Staff time:** weeks 1–13 take 132 hours, about 10 hours a week (B1–B4, B7 and B9: 120 hours, plus 4 weeks × 3 hours). After that, 3 hours a week.
+- B7 and B8 are needed only if guidance for NGOs becomes a real service (`03`, campaign 2). Without them total B is UZS 12,300,000 (about USD 1,019).
 - A and B are not added together. A is the value of free advertising; B is work on our side.
 - The seven pages in B2: home, about us with the mission, projects with results, and the four campaign pages.
-- B shows what the plan needs, not a confirmed contribution: [EGASI TO'LDIRADI: who does B1–B5 and who pays for them].
+- B shows what the plan needs, not a confirmed contribution: [EGASI TO'LDIRADI: who does this work and who pays for it].
+- Of A2, at most 30%, about USD 60 a month, goes to course ads (`08`, risk 8).
 - **Valuing the credit.** At the ceiling A1 is about UZS 1,207.1 million, at expected use (A2) about UZS 24.1 million. Prior agreement is needed above UZS 44 million a year from one foreign source, if the rule applies to ad credit at all: a question for the lawyer (`08`, risk 7). If only used credit counts, the limit equals about USD 3,645 in a calendar year, so clicks that cost more than we assume could pass it.
 - No paid advertising is planned, and no bank card is linked to the account.

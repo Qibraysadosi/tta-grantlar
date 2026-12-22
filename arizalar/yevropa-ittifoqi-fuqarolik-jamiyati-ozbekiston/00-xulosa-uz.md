@@ -2,48 +2,40 @@
 
 | | |
 |---|---|
-| Tanlov | [O'zbekistonda fuqarolik jamiyati, inson huquqlari va demokratiyani qo'llab-quvvatlash (2026–2027)](https://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launched-support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_en), 2-lot |
-| Bizning o'rnimiz | sherik (co-applicant). **Yetakchi tashkilot hali yo'q** |
-| Summa | bizning ulush: yadro 34 638 yevro (≈ 448 mln so'm) yoki to'liq 80 143 yevro (≈ 1,04 mlrd so'm) — TAXMINIY |
-| Muddat | 2027-yil 29-yanvar; soati e'londa yo'q, shuning uchun reja — 28-yanvar |
-| Yutish ehtimoli | past: avval yetakchi topilishi, keyin uning arizasi yutishi kerak. Yetakchi bo'lmasa, ariza ham yo'q |
-| Tayyorlik | matn va byudjet loyihasi yozildi; yo'riqnoma o'qilmagan. Sizdan: 31 ta bo'sh joy (takrorlari bilan; eng muhimi — pastdagi 8 band) va [hujjatlar](09-ilovalar-royxati.md) |
-| Donor ko'zi bilan tekshiruv | hali baholanmagan |
+| Tanlov | [Fuqarolik jamiyati, inson huquqlari va demokratiya](https://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launched-support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_en), 2-lot |
+| O'rnimiz | sherik; **yetakchi hali yo'q** |
+| Summa | yadro 34 638 yoki to'liq 80 143 yevro — TAXMINIY |
+| Muddat | 2027-yil 29-yanvar |
+| Yutish ehtimoli | past: avval yetakchi topilishi, keyin arizasi yutishi kerak |
+| Tayyorlik | 35 ta bo'sh joy va [hujjatlar](09-ilovalar-royxati.md) sizdan |
+| Baho | birinchi baho: 66 ball; matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 86 ball (baholovchi hisobi) |
 
 ## Qaror sanalari
 
-Bu — bizning reja, tanlov sharti emas.
+Reja bizniki; xatni faqat siz yuborasiz.
 
-| Sana | Nima qilasiz |
-|---|---|
-| 25-dekabr | [Portal sahifasidan](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN) yo'riqnomani (Guidelines) olib, `kirish/` papkasiga tashlaysiz |
-| 27-dekabr | Qaror: yetakchi izlaymizmi? «Ha» bo'lsa, 2–3 tashkilotga [xatni](10-kuzatuv-xati.md) o'zingiz yuborasiz, [konsept](02-konsept-nota.md) va [byudjetni](05-byudjet.md) qo'shasiz. [Kimdan boshlash](../../holat/topilmalar/yi-187607.md) |
-| 8-yanvar | Yetakchidan yozma rozilik. Bo'lmasa — to'xtaymiz, to'plam keyingi turga qoladi |
-| 20-yanvar | Hujjatlar va to'ldirilgan matn yetakchida |
-| 28-yanvar | Arizani yetakchi topshiradi |
+- **23-dekabr, chorshanba:** [portaldan](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN) yo'riqnomani `kirish/` ga tashlaysiz.
+- **24-dekabr, payshanba:** qaror; «ha» bo'lsa, [xat](10-kuzatuv-xati.md), [konsept](02-konsept-nota.md) va [byudjetni](05-byudjet.md) 2–3 tashkilotning mahalliy idorasiga (bo'lsa) o'zingiz yuborasiz ([kimga](../../holat/topilmalar/yi-187607.md)).
+- **5-yanvar, seshanba:** javob bermaganlarga bir marta eslatasiz.
+- **8-yanvar, juma:** yozma rozilik bo'lmasa, to'xtaymiz.
+- **20-yanvar:** hujjatlar yetakchida; **28-yanvar:** u arizani topshiradi.
 
-## Nega aynan shu fond
+## Loyiha
 
-2-lot fuqarolik jamiyati tashkilotlari uchun, bizda esa Nurafshondagi «Hamkorlik maydoni» bor. Eng kam grant (norasmiy: 311 500 yevro) yagona ma'lum loyihamizdan qariyb 12 baravar katta, shuning uchun yetakchi emas, sherik bo'lamiz.
+24 oyda Toshkent viloyatidagi 50 (to'liqda 100) tashkilotga maslahat, ariza yozishda yordam, davlat organlari bilan uchrashuv. Grant hajmi tajribamizdan katta, shuning uchun sherikmiz.
 
-## Loyiha bir xatboshida
+## Sizdan kerak (qavsda — ball)
 
-24 oyda Toshkent viloyatidagi 50 ta (to'liqda 100 ta) kichik nodavlat notijorat tashkilot (NNT) va yoshlar guruhiga hisobot, moliya va huquq bo'yicha maslahat beramiz, ariza yozishga yordamlashamiz, davlat organlari bilan har chorakda uchrashuv, tumanlarda aholi bilan muhokama o'tkazamiz. Natija: 400 (800) maslahat, 16 (32) topshirilgan ariza.
-
-## Sizdan kerak
-
-1. Yo'riqnoma fayli — `kirish/` ga.
-2. Yetakchi tashkilot nomi — 02, 03 va 10-fayllarga.
-3. «Hamkorlik maydoni»: tugash sanasi, hisobot qabul qilinganmi, markazni kim yuritadi — 03, 2-bo'lim.
-4. Markazdan foydalangan NNT va odamlar soni — 02, 03, 04.
-5. Bo'linma alohida yuridik shaxsmi — 03, 2-bo'lim; 08.
-6. Ustav maqsadi, uch yillik byudjet, xodimlar soni — 03, 2-bo'lim.
-7. O'z hissa: «yo'q» yoki summa va manbasi — 05.
-8. To'qqiz ichki siyosatni tasdiqlash oyi — 03, 2-bo'lim.
+1. «Hamkorlik maydoni» shartnomasi, tugash sanasi, hisobot qabul qilinganmi (2) — 03, 2-bo'lim jadvali.
+2. Markazdan foydalanganlar va seminarlar soni (2) — shu jadval; 02, 5-bo'lim; 04.
+3. Bo'linma maqomi, uch yillik byudjet, xodimlar soni (2) — 03, 2-bo'lim.
+4. To'qqiz siyosatni 20-yanvargacha tasdiqlash (1) — 03, 2-bo'lim.
+5. Viloyatdagi NNTlar soni, kelgan takliflar mavzusi (2) — 03, 4-bo'lim; 02.
+6. Uchrashuvga rozi idoralar, joyning 24 oyga xati, haq olish mumkinligi (3) — 03, 7- va 15-bo'limlar; 09, 12-qator.
 
 ## Zaif joylari
 
-- E'longa olti hafta bo'ldi: kuchli yetakchilar jamoasini tuzib bo'lgan bo'lishi mumkin (taxmin).
-- Yo'riqnoma o'qilmagan: davomiylik, o'z hissa va xarajat qoidalari — taxmin.
-- Hujjat bilan ko'rsata oladigan tajriba hozircha bitta: buyurtmani bo'linma olgan, muddati 19-dekabrda tugagan bo'lishi mumkin. Buni yashirmadik: yetakchi baribir so'raydi.
-- Ichki siyosatlar tasdiqlanmagan. Buni 20-yanvargacha tuzatish mumkin.
+- Yetakchilar jamoasini tuzib bo'lgan bo'lishi mumkin (taxmin).
+- Yo'riqnoma o'qilmagan: davomiylik, o'z hissa noma'lum.
+- Ma'lum tajriba bitta, uni bo'linma olgan; muddati 19-dekabrda tugagan bo'lishi mumkin.
+- 24 oydan keyingi xarajatning 65 foiziga pul topilmagan.

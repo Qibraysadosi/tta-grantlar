@@ -18,7 +18,7 @@ Ariza shakli: onlayn, Google for Nonprofits hisobi orqali; ichi ko'rilmagan.
 | 4 | Mamlakat a'zolik ro'yxatida bor | [shartlar][U] | bajarilgan | O'zbekiston bor |
 | 5 | Notijorat maqomini Goodstack tasdiqlaydi | [shartlar][U], [hujjatlar][G] | egasidan kerak | bitta rasmiy hujjat; tartibi [yo'riqnomada](../../tashkilot/royxatdan-otish/03-goodstack.md) |
 | 6 | Google for Nonprofits hisobi | [dastur][P] | egasidan kerak | ochilgan-ochilmagani noma'lum |
-| 7 | Ad Grants shu mamlakatda yoqiladi | tasdiqlanmagan | noaniq | mahsulotlar mamlakatga qarab farq qilishi mumkin; javob a'zolik hisobida ko'rinadi, savol 10-faylda |
+| 7 | Ad Grants shu mamlakatda yoqiladi | tasdiqlanmagan | noaniq | **eng katta noaniqlik.** Mahsulotlar mamlakatga qarab farq qilishi mumkin; javob a'zolik hisobida ko'rinadi, savol 10-faylda |
 
 ### Sayt: uztira.uz
 
@@ -41,7 +41,7 @@ Google talabi emas, lekin kampaniyalar uchun kerak:
 
 | № | Nima kerak | Holat | uztira.uz da shuni tekshiring |
 |---|---|---|---|
-| 18 | To'rtta sahifa: kovorking, NNTlarga yo'l-yo'riq, bepul kurslar, ko'ngillilar | noma'lum | qaysi biri bor. Kurslar sahifasida kursni kim o'tishi va markaz siz bilan bog'liqligi ochiq yozilganmi |
+| 18 | To'rttagacha sahifa: kovorking, NNTlarga yo'l-yo'riq, ko'ngillilar, bepul kurslar | noma'lum | qaysi biri bor. NNTlarga yo'l-yo'riq va ko'ngillilar xizmati faktlar.yaml da yo'q: avval xizmatning o'zi borligini tasdiqlang. Kurslar sahifasi boshqaruv organining raissiz qaroridan keyin ochiladi; unda kursni kim o'tishi va markaz siz bilan bog'liqligi yoziladi |
 | 19 | O'zbekcha va ruscha variant | noma'lum | sayt qaysi tillarda, ikkalasida ma'lumot bir xilmi |
 | 20 | Ariza shakli, «rahmat» sahifasi, rozilik matni | noma'lum | ariza ketgach alohida sahifa ochiladimi; shakl ostida rozilik matni bormi ([namuna](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), 6-ilova) |
 

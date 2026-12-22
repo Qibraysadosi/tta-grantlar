@@ -11,12 +11,12 @@
 | № | Talab | Rasmiy ma'lum | Norasmiy (tasdiqlanmagan) | Holat | Izoh |
 |---|---|---|---|---|---|
 | 1 | Muddat | 2027-yil 29-yanvar | soat 14:00 Bryussel vaqti, Toshkentda 18:00; 11-dekabrda tuzatish chiqqan bo'lishi mumkin | noaniq | reja — 28-yanvar |
-| 2 | Lot va mavzu | 2-lot — fuqarolik jamiyati tashkilotlari; mavzular: inson huquqlari, demokratiya, fuqarolik ishtiroki, inklyuziya, fuqarolik jamiyatining boshqaruv va taraqqiyotdagi ishtiroki | salohiyatni oshirish qismi shart; ustuvorliklar orasida yoshlar, ayollar, poytaxtdan tashqari hududlar | bajarilgan | matn rasmiy mavzularga yozildi |
+| 2 | Lot va mavzu | 2-lot — fuqarolik jamiyati tashkilotlari; mavzular: inson huquqlari, demokratiya, fuqarolik ishtiroki, inklyuziya, fuqarolik jamiyatining boshqaruv va taraqqiyotdagi ishtiroki | salohiyatni oshirish qismi shart; ustuvorliklar orasida yoshlar, ayollar, poytaxtdan tashqari hududlar | bajarilgan | har mavzuga moslik jadvali: [03](03-toliq-ariza.md), 3-bo'lim |
 | 3 | Hudud | O'zbekiston | viloyatlar ro'yxati topilmadi | bajarilgan | Toshkent viloyati |
 | 4 | Kim yetakchi bo'la oladi | e'londa yo'q | O'zbekiston tashkiloti ham bo'lishi mumkin | hamkordan kerak | biz yetakchi bo'lmaymiz |
 | 5 | Kim sherik bo'la oladi | e'londa yo'q | yetakchi chet ellik bo'lsa, kamida bitta O'zbekiston sherigi kerak (manba matni uzilgan) | noaniq | bizga eshik ochadigan shart shu |
 | 6 | Tajriba va moliyaviy salohiyat | e'londa yo'q | topilmadi | egasidan kerak | ma'lum tajriba — bo'linma olgan 340 mln so'mlik buyurtma |
-| 7 | Bitta grant summasi | e'londa yo'q | 311 500–500 000 yevro, ikki lotga jami 2 123 000 yevro | noaniq | bizning ulush: 34 638 yoki 80 143 yevro (TAXMINIY) |
+| 7 | Bitta grant summasi | e'londa yo'q | 311 500–500 000 yevro, ikki lotga jami 2 123 000 yevro | noaniq | bizning ulush: 34 638 yoki 80 143 yevro (≈ 448 mln yoki 1,04 mlrd so'm; TAXMINIY) |
 | 8 | O'z hissa | e'londa yo'q | topilmadi; 2025-yilgi turda Yevropa Ittifoqi ulushi 50–95 foiz bo'lgan | egasidan kerak | pul va'da qilinmadi |
 | 9 | Davomiylik | e'londa yo'q | topilmadi | noaniq | 24 oy — taxmin |
 | 10 | Ariza tili | e'londa yo'q | inglizcha | bajarilgan | 02–08 va 10 inglizcha |

@@ -43,7 +43,7 @@ Personnel is the largest group because advice time is what the component deliver
 | B5 | Sign-language interpreter | hour | 80 | 11.61 | 929 | UZS 150,000 an hour (N08); 15 public events × 3 hours = 45, on request 35 | TAXMINIY |
 | B6 | Running costs of the centre: internet, utilities, cleaning | month | 22 | 232.14 | 5,107 | UZS 3,000,000 a month (N26); months 3–24 | TAXMINIY |
 | C1 | Assistive aids for the advice point | set | 4 | 38.69 | 155 | UZS 500,000 a set (N29) | TAXMINIY |
-| D1 | Independent monitoring expert | day | 18 | 69.64 | 1,254 | UZS 900,000 a day (N04); baseline 3, spot checks 4 × 2.5, mid-term review 2, final review 3 | TAXMINIY |
+| D1 | Independent monitoring expert | day | 18 | 69.64 | 1,254 | UZS 900,000 a day (N04); month 3 survey 3, spot checks 4 × 2.5, mid-term review 2, final review 3 | TAXMINIY |
 | D2 | Announcements and outreach | month | 6 | 232.14 | 1,393 | UZS 3,000,000 a month (N21); 6 months with open calls | TAXMINIY |
 | E1 | Administrative costs, 7% of direct costs | flat rate | 7% | 32,372.00 | 2,266 | own planning assumption; the ceiling in the call is to be verified | TAXMINIY |
 
@@ -63,7 +63,7 @@ Direct costs 32,372 + administration 2,266 = **34,638**.
 | B10 | Travel for the additional events and advice days | round trip | 170 | 4.64 | 789 | UZS 60,000 (N38); clinics 4 × 10 people × 2 days = 80, team 12 sessions × 4 = 48, advice days 21 × 2 = 42 | TAXMINIY |
 | B11 | Sign-language interpreter, additional hours | hour | 90 | 11.61 | 1,045 | UZS 150,000 an hour (N08); 12 sessions × 3 hours = 36, on request 54 | TAXMINIY |
 | B12 | Captioned videos of up to 10 minutes | video | 12 | 116.07 | 1,393 | UZS 1,500,000 a video (N18) | TAXMINIY |
-| B13 | Childcare on clinic days | day | 16 | 15.83 | 253 | UZS 4,500,000 a month (N17) ÷ 22 working days; 8 clinics × 2 days | TAXMINIY |
+| B13 | Childcare on clinic days | day | 16 | 15.83 | 253 | UZS 4,500,000 a month (N17) ÷ 22 working days; 8 clinics × 2 days; one carer, the second adult is the outreach officer (A5) | TAXMINIY |
 | C2 | Portable assistive aids for districts | set | 4 | 38.69 | 155 | UZS 500,000 a set (N29) | TAXMINIY |
 | C3 | Laptops for district advice days | item | 2 | 502.97 | 1,006 | UZS 6,500,000 each (N11) | TAXMINIY |
 | C4 | Equipping a children's corner | one-off | 1 | 386.90 | 387 | UZS 5,000,000 (N27) | TAXMINIY |
@@ -87,7 +87,22 @@ ESTIMATE (TAXMINIY), administration included.
 | One meeting with public bodies more or less | 159 | 25 person-days of refreshments, 10 trips, interpreter 3 hours |
 | One month of the core service | 1,234 | coordinator, accountant, lawyer 1 day, running costs |
 | One month of the full service | 2,684 | the core month plus manager, outreach officer, adviser accountant, second lawyer day, one district trip for two |
+| Coordinator's rate: each extra UZS 1,000,000 a month | 1,822 | 22 months; the outreach officer (A5) adds 1,739 more in the full package |
 | No separate audit (D5), if the lead's own verification covers our accounts | −4,140 | two audits |
+
+## One month of the reduced service after month 24
+
+ESTIMATE (TAXMINIY), euro. Costs are taken from the planning list; the fees are our assumption and have not been tested. Totals are calculated before rounding.
+
+| Income | € | Cost | € |
+|---|---|---|---|
+| 15 membership fees of UZS 150,000 | 174 | Coordinator and half-time accountant | 851 |
+| Room hire, 30 hours at UZS 60,000 | 139 | Running costs of the centre | 232 |
+| One training, 12 people at UZS 150,000 | 139 | Lawyer, 1 day | 70 |
+| | | Training costs and value added tax | 125 |
+| **Total** | **453** | **Total** | **1,278** |
+
+Fees would cover about 35% of the cost. The gap of about €825 a month has no confirmed source yet.
 
 ## Not included
 
@@ -101,6 +116,7 @@ ESTIMATE (TAXMINIY), administration included.
 
 - **Own contribution.** UZTIRA pledges no cash: [EGASI TO'LDIRADI: confirm "none", or give the amount and its source]. EU grants typically cover only part of the costs, and contributions in kind often do not count (typical EU practice, to be verified). Free use of the venue is therefore an assumption, not a contribution.
 - **No double funding.** Nothing paid for by the state social order is charged here. Spending starts only after that order has closed: [EGASI TO'LDIRADI: contract end date and list of equipment bought under the order].
-- **Running costs (B6)** are those of the whole centre. If the regional administration or another funder pays part of them, the line falls by the same amount.
+- **Running costs (B6)** are those of the whole centre. If the centre also serves other activities, or another funder pays part of the bills, only this component's share is charged, based on opening days: at 50% our share falls by €2,732, administration included.
+- **Coordinator's rate (A1).** UZS 7.0 million a month is the full cost with taxes, so the pay itself is below the average monthly wage of UZS 7.1 million (January–June 2026, [Central Bank of Uzbekistan](https://cbu.uz/upload/iblock/eea/byt31227jtfblyu22kxqeqj4ogmzvy15/Mehnat-bozori-2026_2-_-lotin-_2_.pdf)). The post needs English and reporting skills. The rate will be checked against current vacancies before the figures go into the lead's budget form.
 - **Related parties.** No line goes to an organisation linked to the chair. If such a purchase were ever needed, it would be marked "related party", compared with at least two independent quotes, decided without the chair and reported to the lead before anything is signed.
 - **Place in an EU budget form** (typical headings, to be verified): A — human resources; B4 and B10 — travel; C — equipment and supplies; B6 — local office; other B and D lines — other costs and services; E — indirect costs.

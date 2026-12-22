@@ -23,7 +23,8 @@ Rasmiy ro'yxat ko'rilmagan: u yo'riqnomada. Quyidagi ro'yxat — taxmin. «Kutil
 | 17 | Konsept-nota, bayon, mantiqiy ramka, byudjet, ish rejasi, monitoring, xavflar | kutiladi | inglizcha | bor (loyiha) | shu papka: 02–08 |
 | 18 | Yetakchining ta'sis hujjati va shartnoma nusxasi | adliya kelishuvi uchun | nusxa | noma'lum | yetakchidan, shartnoma bosqichida |
 | 19 | Bank rekvizitlari xati | shartnoma bosqichida | bank blankida | noma'lum | bankdan; repoga yozilmaydi |
+| 20 | Hokimlikdan bir betlik xat: uchrashuvlarda qatnashadigan idoralar; 25-oydan yangi buyurtma berish ehtimoli | ixtiyoriy | o'zbekcha, inglizcha tarjima | noma'lum | hokimlikdan; [03](03-toliq-ariza.md), 7- va 15-bo'limlar uchun |
 
-**Repo ochiq:** 1–6, 10–15 va 19-hujjatlar nusxasini bu yerga yuklamang, yetakchiga o'zingiz yuborasiz. Ustav matnini `kirish/` ga qo'ysa bo'ladi, avval unda shaxsiy ma'lumot yo'qligini tekshiring.
+**Repo ochiq:** 1–6, 10–15, 19 va 20-hujjatlar nusxasini bu yerga yuklamang, yetakchiga o'zingiz yuborasiz. Ustav matnini `kirish/` ga qo'ysa bo'ladi, avval unda shaxsiy ma'lumot yo'qligini tekshiring.
 
 **Birinchi navbatda:** 2, 4, 5, 6 va 10. Shu beshtasi bo'lmasa, yetakchi bizni sherik qilib ola olmasligi mumkin.
