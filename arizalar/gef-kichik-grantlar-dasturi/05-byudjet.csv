@@ -1,0 +1,25 @@
+code,group,line,unit,qty,unit_cost,total,currency,basis,mark
+A1,A,"Project manager, half time",full-time month,5,911.26,4556,USD,"UZS 11,000,000 a month (N01); 50% × 10 months, months 3–12",TAXMINIY
+A2,A,"Accountant, quarter time",month,10,165.68,1657,USD,"UZS 2,000,000 a month, half of the rate for a half-time post (N03); months 3–12",TAXMINIY
+A3,A,"Community coordinator, two days a week",full-time month,4,579.90,2320,USD,"UZS 7,000,000 a month (N02); 40% × 10 months, months 3–12",TAXMINIY
+B1,B,"Trainers and specialists: energy, solar, height safety",hour,244,8.28,2020,USD,"UZS 100,000 an hour (N31); classes 2 groups × 80 = 160, building audit 24, home checks 36, supervision on the roof 24",TAXMINIY
+B2,B,Licensed electrician: second instructor and site supervisor,hour,108,4.97,537,USD,"UZS 60,000 an hour (N05); second instructor in practical classes 48, supervision in the building 10 days × 6 hours = 60",TAXMINIY
+B3,B,"Training materials, gloves, goggles, helmets",person,24,20.71,497,USD,"UZS 250,000 a person (N14)",TAXMINIY
+B4,B,Travel for trainees who need it,person-day,360,1.24,446,USD,"UZS 15,000 a day (N15); up to 12 people × 30 days (20 class days and 10 practice days)",TAXMINIY
+B5,B,Accident insurance,person,24,8.28,199,USD,"UZS 100,000 a person (N35); all practice days, home visits included",TAXMINIY
+B6,B,Independent assessor for the practical test,day,4,57.99,232,USD,"UZS 700,000 a day (N23); 2 groups × 2 days",TAXMINIY
+B7,B,Refreshments at community meetings,person,160,2.90,464,USD,"UZS 35,000 a person (N16); 4 meetings × 40 people",TAXMINIY
+B8,B,Sign-language interpreter,hour,72,12.43,895,USD,"UZS 150,000 an hour (N08); community meetings 4 × 3 hours = 12, trainees on request 60",TAXMINIY
+B9,B,Announcements and printed results,month,2,248.53,497,USD,"UZS 3,000,000 a month (N21); printed announcements in month 3, printed results in month 12",TAXMINIY
+B10,B,Starter kits for homes,home,36,16.57,597,USD,"UZS 200,000 a home, own estimate; LED lamps and draught strip",TAXMINIY
+C1,C,"5 kW solar system, installed and connected by a licensed company",system,1,4142.11,4142,USD,"UZS 50,000,000 (N34); at least three written quotes",TAXMINIY
+C2,C,Energy-saving materials and parts for the building,lump sum,1,4142.11,4142,USD,"UZS 50,000,000, own estimate; planning split in the budget notes, final list from the audit",TAXMINIY
+C3,C,Meters and loggers,set,1,662.74,663,USD,"UZS 8,000,000, own estimate; generation meter, logger on the main line, four temperature loggers",TAXMINIY
+C4,C,Energy measuring instruments,set,1,828.42,828,USD,"UZS 10,000,000 (N33); thermal camera, light meter, clamp meter, plug-in power meters",TAXMINIY
+C5,C,Fall-protection sets,set,6,124.26,746,USD,"UZS 1,500,000 a set (N32); four trainees, the supervisor, one spare for the verifier",TAXMINIY
+C6,C,Ground-level practice frame and panel covers,set,1,248.53,249,USD,"UZS 3,000,000, own estimate; replaces a training stand",TAXMINIY
+C7,C,Check of the roof and the wiring,check,1,414.21,414,USD,"UZS 5,000,000, own estimate; licensed specialists, month 3",TAXMINIY
+C8,C,Safe disposal of old lamps and waste,lump sum,1,124.26,124,USD,"UZS 1,500,000, own estimate; old lamps and other waste, authorised collector",TAXMINIY
+D1,D,Independent verifier,day,12,74.56,895,USD,"UZS 900,000 a day (N04); baseline and target sheet 3, commissioning 2, mid-term check 2, final report 5",TAXMINIY
+D2,D,Lawyer,day,5,74.56,373,USD,"UZS 900,000 a day (N25); agreement with the owner, connection papers, installer's contract, consent forms",TAXMINIY
+E1,E,"Administrative costs, 7% of direct costs",flat rate,0.07,27493.00,1925,USD,"own planning assumption; bank fees, communication, office supplies; a lower SGP limit would apply",TAXMINIY

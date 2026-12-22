@@ -1,133 +1,105 @@
 {
-  "ball": 64,
+  "ball": 67,
   "hukm": "otmadi",
-  "mezonlar": {"moslik": 16, "muammo": 5, "yondashuv": 13, "salohiyat": 7, "tasir": 8, "byudjet": 7, "monitoring": 4, "shakl": 4},
-  "majburiy": {"faktlar": false, "statistika": true, "byudjet_belgisi": true, "shakl": true},
+  "mezonlar": {"moslik": 16, "muammo": 5, "yondashuv": 15, "salohiyat": 6, "tasir": 10, "byudjet": 7, "monitoring": 4, "shakl": 4},
+  "majburiy": {"faktlar": true, "statistika": true, "byudjet_belgisi": true, "shakl": true},
   "kuchli_tomonlar": [
-    "Halollik (03, 1-, 2- va 7-savol): darsni UZTIRA emas, rais bilan bog'liq markaz o'tishi ochiq aytilgan, ish va'da qilinmagan, assotsiatsiya ishi va markazlar ishi ajratilgan.",
-    "Dasturga moslik (03, 3- va 6-savol): ariza beruvchi — nodavlat notijorat tashkilot, o'rinlar faqat bepul guruhlarga, tinglovchidan ham, davlatdan ham pul olinmaydi.",
-    "Foydalanish tartibi aniq (03, 5-savol; 06): haftalik mashg'ulot, nogironligi bor guruh 10 kishidan bo'linadi, 7 va 14 kunlik qoida, navbat ro'yxati.",
-    "Byudjet skript bilan tekshirildi: 9 satrning arifmetikasi to'g'ri, jami B 65 400 000 so'm, md va csv bir xil, har satrda TAXMINIY; davlat to'lagan soatni ikki marta sanamaslik aytilgan (05).",
-    "Shakl: 16 javobning haqiqiy belgi soni yozilganiga teng va 500 / 1 000 chegarasida; 02, 04, 06, 07, 08 — 11–13 qator, 00 — 299 so'z.",
-    "Statistika: 02 dagi ikki raqam statistika.md dagi S21 va S49 ga, 04 dagi 70–80 foiz K02 va K06 ga mos.",
-    "Shaxsiy ma'lumot himoyasi (03, 5-savol; 07): DataCamp'ga faqat ism va e-mail, nogironlik haqida hech narsa, guruh nomi — betaraf kod.",
-    "Huquqiy xavf (527-son Nizom, 44 mln so'm chegarasi) oldindan topilib, yuristga savol qilib qo'yilgan (01, 9-qator; 08, 1-qator)."
+    "Oldingi 16 kamchilikdan 15 tasi to'liq tuzatilgan, shu jumladan uchta majburiy «faktlar» kamchiligi (03, 3-, 4- va 6-savol). Bittasi qisman: 5-savolga natija raqamlari va DataLab qo'shilgan, kurs nomlari hali yo'q.",
+    "Halollik (03): hali qilinmagan ish «will», «would» yoki «plan» bilan yozilgan, bo'lib o'tgandek ko'rsatilgan ish yo'q; hozirgi zamon faqat 2-savol Short va 5-savolda qolgan. Rais bilan bog'liqlik 1-, 2a- va 7-savolda hamda 10-xatda ochiq, markazni boshqaruv organi raissiz tanlaydi.",
+    "Raqamlar bir xil: 40 o'rin — 00–07 va 10 da; 32 / 28 / 24 — 00, 02, 03, 04 va 07 da. Qolgan fayllarda ular tilga olinmagan.",
+    "Belgi soni skript bilan sanaldi: 18 javobning hammasida yozilgan son haqiqiysiga teng, 500 va 1 000 dan oshgani yo'q (eng uzuni 498 va 993). Shakl ko'rilmagani 01 va 03 da ochiq aytilgan.",
+    "Byudjet skript bilan tekshirildi: 10 satrning arifmetikasi to'g'ri, md va csv bir xil, birlik narxlar narxlar.md ga mos, jami B 72 300 000 so'm, har satrda TAXMINIY; matndagi 15 960 dollar, 193 mln va 72,3 mln so'm mos.",
+    "Statistika: 1 063 100 (S21), 11,4 % (S03), 4,6 % (S01) va 90 % (S49) statistika.md ga mos, «Arizaga yozilmaydi» raqamlari ishlatilmagan; 18–30 yosh bo'yicha son topilmagani ochiq yozilgan.",
+    "Reja ehtiyot choralari bilan: ikki dars litsenziya yoqilishidan oldin, 7 va 14 kunlik qoida; o'rin kam berilsa, boshqaga o'tkazib bo'lmasa yoki yoqish kechiktirilmasa nima qilinishi ham yozilgan (03, 4-savol; 06; 08).",
+    "Ma'lumot himoyasi: DataCamp'ga faqat ism va e-mail, nogironlik haqida hech narsa; yurist javobigacha ro'yxat yuklanmaydi (03, 07, 08)."
   ],
   "zaif_tomonlar": [
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "4-savol, Short va Long",
-      "muammo": "MAJBURIY «faktlar» (1/3). «we have not yet tested the courses with beginners who study in Uzbek» — tashkilot haqidagi bu gap faktlar.yaml da yo'q. Shu faylning jadvalida «Used DataCamp before?» hali egasidan so'ralyapti, ya'ni javob noma'lum.",
-      "tavsiya": "Ikkala versiyada almashtiring: «we do not yet know how well the courses suit beginners who study in Uzbek» (Short 469, Long 897 belgi bo'ladi)."
+      "joy": "6-savol, Long (byudjet belgisi Short va 10-xatda ham bor)",
+      "muammo": "Dasturning asosiy sharti — pullik tarifga qurbi yetmasligi — isbotsiz: yillik byudjet yozilmagan. Yana bir savol javobsiz: o'rinlardan rais bilan bog'liq markazning guruhlari foydalanadi, nega markazning o'zi to'lay olmaydi?",
+      "tavsiya": "Long'da uch joy (987 belgi bo'ladi). 1) «a year. That is about UZS 193 million at the Central Bank rate of 22 December 2026 (USD 1 = UZS 12,071).» o'rniga: «a year, or about UZS 193 million at the Central Bank rate of 22 December 2026.» 2) «that could pay for licences.» dan keyin qo'shing: «The partner centre would give the trainer and the room; it cannot pay for seats because [EGASI TO'LDIRADI: one reason with a figure].» 3) «One year of 40 paid seats would equal more than half of that sum.» gapini olib tashlang. Markaz to'lay olsa, 2-gapni yozmang."
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "6-savol, Long: «Without a donated licence the groups would still meet…»",
-      "muammo": "MAJBURIY «faktlar» (2/3). «have no shared platform for practice between lessons» isbotsiz: 02 da bu «assumption» deyilgan. faktlar.yaml da esa hamkor markazlar o'zbekcha onlayn kurslar platformasini ishlab chiqayotgani yozilgan, ariza buni hech qayerda aytmaydi. Donor o'zi topsa, ishonch pasayadi.",
-      "tavsiya": "Butun gapni almashtiring: «Without a donated licence the groups would use free tools only: the partner centres' own online course platform in Uzbek is still being developed.» (javob 936 belgi bo'ladi)."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "3-savol, Short va Long",
-      "muammo": "MAJBURIY «faktlar» (3/3). «The selection criteria are published» — mezonlar hali e'lon qilinmagan, 06 ning 1-qatorida bu ariza ma'qullangandan keyingi ish. «People without a computer at home can practise in the centre's computer room» — markaz tasdiqlamagan, 05 dagi B5 esa faqat dars soatlarini (288 akademik soat) hisoblagan.",
-      "tavsiya": "Short, «The selection criteria are published…» dan «…what support a learner needs.» gacha o'rniga (498 belgi): «We will publish the selection criteria and draw lots if there are more applicants than seats. We will not ask for a diagnosis, only what support a learner needs. Those who cannot travel can join online.» Long (976 belgi): «The call states the criteria:» o'rniga «The open call will state the criteria:», oxirgi gap o'rniga «People without a computer can use the centre's computer room at set hours. The room must be step-free, and learners who cannot travel can join online.» Xona va onlayn ulanishni avval markaz tasdiqlasin."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "5-savol, Short va Long",
-      "muammo": "Natija raqamlari javoblarda yo'q: 32 faol o'rin, 28 kishi va 24 loyiha faqat 02, 04 va 07 da turibdi, ularni DataCamp ko'rmaydi. Platformada nima o'rganilishi ham aytilmagan: kurs yo'nalishi va litsenziyaga kiradigan DataLab tilga olinmagan.",
-      "tavsiya": "Short (497 belgi): «Each seat goes to one named learner who came to the first two starter lessons. After 7 days without a sign-in the coordinator contacts the learner; after 14 days, if your platform allows it, the seat passes to the next person on the waiting list, unless there is a good reason. Targets: on average 32 of 40 seats active, 28 learners with two or more completed courses, 24 finished projects. DataCamp gets only a name and an e-mail address, with written consent, never information about disability.» Long (992 belgi): «Before activation we prepare a list of 40 learners, a waiting list and signed consent forms, and hold the first two of eight starter lessons in Uzbek; a seat goes only to a learner who has come to both. Months 3-11: a weekly practice meeting with a trainer, using beginner data and AI courses, plus self-study. Months 9-11: a final project in DataLab. After 7 days without a sign-in the coordinator contacts the learner; after 14 days, if your platform allows it, the seat passes to the next person on the waiting list, unless there is a good reason. Targets: on average 32 of 40 seats active, 28 learners with two or more completed courses, 24 finished projects. UZTIRA does the counting, not the centre that teaches; someone from outside the centre checks the figures in months 6 and 12. DataCamp gets only a name and an e-mail address, with written consent, never information about disability. We will put the DataCamp Donates logo on uztira.uz and send you the results in months 6 and 12.» Shaklni ochganda katalogdan 3–5 kurs nomini ham tanlab yozing (hozir manbada yo'q)."
-    },
-    {
-      "fayl": "08-xavflar.md",
-      "joy": "yangi 9-qator; bog'liq joylar: 03, 4-savol (Long) va 5-savol, 06, 5-qator",
-      "muammo": "O'rinni boshqa odamga o'tkazish 03 da qat'iy va'da qilingan, 10 ning 3-savolida esa DataCamp'dan bu mumkinmi, deb so'ralyapti. «O'rin bo'sh turmaydi» rejasi butunlay shunga tayanadi, lekin xavflar ro'yxatida bu yo'q.",
-      "tavsiya": "Qator: «| 9 | **Seats cannot be moved.** DataCamp may not let a seat pass to another learner during the year | medium | high | DataCamp's answer to question 3 in `10` | Give seats only to learners who came to the first two starter lessons; report idle seats openly | Coordinator |». Tepadagi izohga 9 ni qo'shing: «(1, 5, 6, 8, 9)». 03, 4-savol Long (birinchi tavsiya bilan birga 925 belgi): «If your platform allows it, idle seats pass to a waiting list, so more than 40 people may use the licence during the year.»"
+      "joy": "5-savol, Long va Short",
+      "muammo": "Donor o'z mahsulotini ko'rmaydi: bironta kurs nomi yo'q, o'zbekcha o'qiydigan boshlovchi boshqa tildagi kursni qanday tushunishi aytilmagan. Kurs nomini qo'shish eslatmasi bor, lekin joy yo'q: Long'da 11, Short'da 14 belgi qolgan. «Ikkita kurs» past maqsad, sababi faqat 04 da. «we contact», «the seat passes», «DataCamp gets» — reja, lekin hozirgi zamonda.",
+      "tavsiya": "Long, to'liq matn (968 belgi, kurs nomlariga 88 belgi joy): «Before activation we will choose 40 learners and a waiting list, collect consent forms and hold two starter lessons in Uzbek; only those who came to both will get a seat. Months 1-2: six more lessons. Months 3-11: weekly practice with a trainer, who will explain terms in Uzbek, and self-study on [TEKSHIRILSIN: names and language of 3 beginner courses]. Months 9-11: a final project in DataLab. After 7 days without a sign-in we will contact the learner; after 14 days, if your platform allows it, the seat will pass to the waiting list, unless there is a good reason. Targets: on average 32 of 40 seats active, 28 learners with two or more completed courses (a floor, reviewed after month 3), 24 finished projects. UZTIRA's coordinator, not the centre or our chair, will count; an outside person will check. DataCamp will get only names and e-mail addresses, never information about disability. We will put your logo on uztira.uz and send results in months 6 and 12.» Short'da uch joy (479 belgi bo'ladi): «we contact the learner» → «we will contact the learner»; «the seat passes to the next person on the waiting list» → «the seat will pass to the waiting list»; «DataCamp gets only» → «DataCamp will get only»."
     },
     {
       "fayl": "06-ish-rejasi.md",
-      "joy": "1- va 4-qator",
-      "muammo": "O'rinlarning yarmi nogironligi bor yoshlarga, lekin 44 ta mashg'ulot (8 + 36) faqat markazda o'tadi: zinasiz kirish, uydan ulanish va yo'l haqida hech narsa yo'q. O'z konsepsiyangiz (K02, «Uydan o'qish») va 07-siyosat loyihasi (2-ilova, xona qulayligi varag'i) buni ko'zda tutgan.",
-      "tavsiya": "1-qatorga: «The room is checked for step-free access, and an online link is set up for learners who cannot travel.» 4-qatorga: «Learners may join the weekly meeting online.»"
+      "joy": "1-qator («Before applying») va 2-qator; 08, 2-qator",
+      "muammo": "Eng katta xavf — kurslar tili (08: ehtimoli ham, ta'siri ham high) — va ekran o'quvchi faqat litsenziya yoqilgach, 1-oyda tekshiriladi: bu paytda yil ketayotgan bo'ladi. Markazning yozma tasdig'i 01, 03, 05, 08 va 09 da kerak deyilgan, bu qatorning «Before applying» qismida esa yo'q.",
+      "tavsiya": "1-qatorda «current learners answer a five-question survey.» o'rniga: «the centre confirms the trainer's hours, the step-free room and the online link in writing, current learners answer a five-question survey, the coordinator writes down the names and language of at least three beginner courses from the public catalogue, and a learner who uses a screen reader tries the site's public pages.» 2-qatorda «the language of the courses is checked» o'rniga: «the trainer checks how well learners follow the courses». 08, 2-qator, Mitigation boshiga: «Course language checked in the public catalogue before applying; if it is English only, the open call says so and group A is offered the partner centres' English course (the centre confirms);»"
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "yangi savol, 3-savoldan oldin: «Why do these learners need DataCamp?»; 02, Problem",
-      "muammo": "Javoblarda ehtiyoj tahlili yo'q. 02 dagi asosiy da'vo («no shared place to practise») taxmin, dalili yo'q. 1 063 100 — hamma yoshdagi nogironligi bor odamlar soni, 18–30 yosh haqida emas.",
-      "tavsiya": "Hozirgi tinglovchilardan 5 savollik so'rov oling, keyin qo'shing (478 belgi): «In 2025 Uzbekistan had 1,063,100 registered people with disabilities (National Statistics Committee, 2026). Unemployment was 11.4% among people aged 15-24, against 4.6% for all ages (ILO model, 2025; ETF and World Bank, 2026). Partner centres already teach AI to young people with disabilities. In our short survey, [EGASI TO'LDIRADI: number] of [EGASI TO'LDIRADI: number] learners said they cannot practise between lessons. DataCamp would give them exercises at their own pace.» Manbalar: statistika.md, S21, S03, S01 — «Sources» ga ham yozing. So'rovsiz to'rtinchi gapni qo'ymang."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "1-savol, Short va Long; 5-savol, Long",
-      "muammo": "Eng kuchli himoya chorasi — markazni boshqaruv organi raissiz tanlashi — faqat 02, 06, 08 va 10 da bor, javoblarda yo'q. «UZTIRA does the counting, not the centre that teaches» mustaqillikni isbotlamaydi: rais UZTIRA'ni ham boshqaradi, markaz ham u bilan bog'liq.",
-      "tavsiya": "Long, qavsli belgidan keyin (989 belgi): «Our governing body will choose the centre without the chair.» Short, oxirgi gap o'rniga (484 belgi): «Free lessons would take place at a partner training centre run by or linked to our chair; our governing body will choose it without the chair.» 07, «Data quality» bandiga: «The chair takes no part in the counting or in the check.»"
+      "joy": "2a-savol, Short va Long",
+      "muammo": "Asosiy ehtiyoj (dars orasida mashq yetishmasligi) hali taxmin: so'rov o'tkazilmagan. Savolning o'ziga ham to'liq javob yo'q: nega bepul vositalar yetmaydi, aytilmagan.",
+      "tavsiya": "Short, oxirgi gap o'rniga (496 belgi bo'ladi): «Instead of scattered free tools, DataCamp would give exercises, group tools and DataLab.» Long, «DataCamp would give learners exercises to do at their own pace, and the weekly meeting would give them a trainer to ask.» o'rniga (997 belgi bo'ladi): «Instead of several free sites, DataCamp would give them one set of exercises to do at their own pace, group management tools for the trainer and DataLab for the final project.» So'rov natijasi — egasidan."
     },
     {
       "fayl": "03-toliq-ariza.md",
       "joy": "7-savol, Short va Long",
-      "muammo": "Ko'rsatilgan dalil — bitta ijtimoiy buyurtma va kovorking markazi; o'qitish bo'yicha bironta raqam yo'q. Trenerning sun'iy intellekt yoki ma'lumotlar bo'yicha malakasi hech bir faylda aytilmagan. Short versiyada o'qitilganlar soni uchun joy ham qoldirilmagan.",
-      "tavsiya": "Short oxiriga (482 belgi): «So far they have trained [EGASI TO'LDIRADI: number and period].» Long, «Agreements were signed…» gapi o'rniga (934 belgi): «The trainer of the DataCamp groups has [EGASI TO'LDIRADI: years and field of AI or data teaching].»"
+      "muammo": "UZTIRA'ning o'z tajribasi — bitta kovorking markazi. U 29-sentabrda ochilgan, lekin shu paytgacha nima qilgani yozilmagan, buning uchun joy ham qoldirilmagan. Short'da markazlar «linked to our chair» deyilgan, 1-savolda esa «run by or linked to».",
+      "tavsiya": "Short, to'liq matn (473 belgi): «In August 2026 our Tashkent region branch won a state social order of UZS 340 million (one of eight applications) and on 29 September opened Hamkorlik maydoni, a coworking centre for NGOs and young people in Nurafshon. So far it has hosted [EGASI TO'LDIRADI: people, events, date]. Partner training centres run by or linked to our chair teach AI and English to people aged 18-30 with disabilities: their work, not ours. They have trained [EGASI TO'LDIRADI: number, period].» Long'da (986 belgi bo'ladi) «for NGOs, young people and civil society institutions in Nurafshon, on 29 September 2026.» o'rniga: «for NGOs and young people in Nurafshon, on 29 September 2026. So far the centre has hosted [EGASI TO'LDIRADI: people, events, date].»"
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "2-savol, Long",
-      "muammo": "Yildan keyin nima qolishi va bitiruvchi keyin qayerga borishi aytilmagan: o'zbekcha darslar qolishi faqat 02 da, hamkor markazlarning bitiruvchilar uchun vakansiyalar portali (faktlar.yaml) hech qayerda yo'q. Kovorking haqidagi gap 1-savolni takrorlaydi.",
-      "tavsiya": "«The coworking centre that our Tashkent region branch opened…» gapini olib tashlang, keyingisini «The DataCamp groups have a limited and practical aim: 40 young people…» deb boshlang va «We do not promise jobs.» dan oldin qo'shing: «After the year the Uzbek lessons stay in use, and graduates can look for work through the partner centres' job portal.» (javob 860 belgi bo'ladi)."
-    },
-    {
-      "fayl": "04-mantiqiy-ramka.md",
-      "joy": "Output 1.2 va jadval ostidagi 1-izoh; 07, 2-ko'rsatkich",
-      "muammo": "Maqsad past va izohsiz: yil davomida 54 soat uchrashuv va haftasiga to'rt soatcha vaqt (03, 3-savol), natija esa ikkita kurs. Baholovchi bundan o'rinlar kam ishlatiladi, degan xulosa chiqaradi.",
-      "tavsiya": "Izoh qo'shing: «Two courses is a cautious floor, because many learners will read the courses slowly in a second language. We will raise it after month 3 if the median learner has finished one course.» Yoki maqsadni uchta kursga ko'taring va 02, 03, 07 da bir xil yozing."
-    },
-    {
-      "fayl": "05-byudjet.md",
-      "joy": "B4, B6 va yangi B9; 05-byudjet.csv da ham",
-      "muammo": "B6: 11–12-oyda bir kunda 40 tagacha loyihani baholash va yozuvlarni tekshirish kerak, 20 daqiqadan 40 ish esa 13 soat. B4: faqat yoqilgandan keyingi 12 oy sanalgan, e'lon, tanlov va roziliklar davri yo'q. 08 ning 4-qatorida va'da qilingan yordamchi vosita uchun satr yo'q.",
-      "tavsiya": "CSV satrlari: «B4,B,Coordinator,month,1.7,7000000,11900000,UZS,12 months × 10% of full time + 1 month × 50% before activation; N02,TAXMINIY»; «B6,B,Person from outside the centre: marks projects and checks figures,day,3,900000,2700000,UZS,\"one day in month 6, two in months 11–12; N04\",TAXMINIY»; «B9,B,\"Assistive tools (headphones, keyboard, software), only if a learner asks\",learner,5,500000,2500000,UZS,5 learners × one set; N29,TAXMINIY». Yangi jami B: 72,300,000 UZS, about USD 5,990; tarjimonsiz 61,500,000 UZS, about USD 5,095. «who covers B1–B8» ni «B1–B9» qiling."
-    },
-    {
-      "fayl": "06-ish-rejasi.md",
-      "joy": "1–3-qatorlar va oxirgi xatboshi; 03, 5-savol (Long)",
-      "muammo": "Tayyorgarlik qancha davom etishi yozilmagan. DataCamp bir haftada javob berib, litsenziyani darrov yoqsa nima bo'lishi ham aytilmagan. «so that no month of the licence is lost» oshirib aytilgan: 1–2-oy kirish darslariga ketadi, 12-oyda mashg'ulot yo'q.",
-      "tavsiya": "1-qator, When: «Before activation, about 8 weeks (TAXMINIY)». Oxiriga: «If DataCamp cannot delay activation, learners already in the centres' AI groups join first and the other seats are filled within 8 weeks.» 2- va 3-qatorni 5-savolning yangi matniga moslang: ikki dars yoqishdan oldin, olti dars 1–2-oyda (soat va byudjet o'zgarmaydi)."
+      "joy": "8-savoldan keyin, yangi 9-savol",
+      "muammo": "DataCamp'ga to'rt savol (kurslar tili, ekran o'quvchi, o'rinni o'tkazish, yoqish sanasi) faqat 10-xatda turibdi. Xat esa so'ralsagina yuboriladi: so'ralmasa, reja tayanadigan javoblar olinmay qoladi.",
+      "tavsiya": "Qo'shing: «## 9. Anything else?» «*Use only if the form has a free field; otherwise ask after approval, before activation.*» Javob (400 belgi): «Four answers would help us plan. 1. In which languages are the beginner courses on AI and data available? 2. Do the courses and DataLab work with screen readers? 3. Can a seat be moved to another learner during the year? 4. Can we agree the activation date in advance? We want the learner list, the first two lessons and a lawyer's check of Uzbek rules on donated licences to be complete by that day.»"
     },
     {
       "fayl": "07-monitoring.md",
-      "joy": "1-ko'rsatkich (Active seats)",
-      "muammo": "Ko'rsatkich qisman o'zini o'zi bajaradi: 14 kun kirilmagan o'rin boshqaga beriladi, «faol» degani ham 14 kunda bir marta kirish. U navbat ro'yxati ishini ko'rsatadi, o'qishni emas.",
-      "tavsiya": "Jadval ostiga: «Also reported: how many of the first 40 learners still hold a seat in month 11 (seat log).» Guruh hisobotida ko'rinsa, yana: «average learning hours per active seat per month»."
+      "joy": "«Also reported» bandi; 04, Outcome 1, Baseline",
+      "muammo": "Birinchi darsdagi topshiriq yig'iladi, lekin yakuniy loyiha bilan solishtirilmaydi: o'sish ko'rinmaydi. Ko'nikma kursdan keyin ishlatilgani ham so'ralmaydi.",
+      "tavsiya": "07 ga qo'shing: «The starter task and the final project will be marked on the same 100-point sheet by the same outside person, so the report will also show how many learners improved. In month 12 the coordinator will ask every learner one question: have you used these skills in work, study or a job search? The answers will be counted without a target.» 04, Baseline o'rniga: «Starter task in lesson 1, before activation, marked in month 6 on the same 100-point sheet». Byudjet o'zgarmaydi: 40 ish 8 daqiqadan — 5 soatcha, 6-oydagi bir kunga (B6) sig'adi."
     },
     {
-      "fayl": "00-xulosa-uz.md",
-      "joy": "«Sizdan kerak», 3-band; «Yuborish qadamlari», 1-qadam",
-      "muammo": "Salohiyat uchun eng kuchli dalil — markazlar o'qitgan odam soni (03, 7-savol) — egasining ro'yxatida yo'q, trener malakasi ham yo'q. Faqat qisqa javoblardagi 5 ta va jadvaldagi 2 ta belgi sanalgan; uzun javoblarda yana 10 ta, xatda 4 ta, byudjetda 1 ta bor.",
-      "tavsiya": "3-band oxiriga: «markazlar shu paytgacha o'qitgan odam soni va davri, trenerning malakasi (03, 7-savol)». 1-qadamga: «uzun javoblar kerak bo'lsa — yana 10 ta, kuzatuv xatida 4 ta, byudjetda 1 ta»."
+      "fayl": "05-byudjet.md",
+      "joy": "Notes, «B shows what the plan needs, not a confirmed contribution» bandi",
+      "muammo": "72,3 mln so'mlik o'z xarajatini kim qoplashi noma'lum. Uning 43,5 mln so'mi (60 foizi) rais bilan bog'liq markazdan kutilyapti, yozma tasdig'i yo'q.",
+      "tavsiya": "Yozma tasdiqdan keyin shu bandni almashtiring: «B1, B2, B3 and B5 (UZS 43,500,000) will be covered by the partner centre under its written confirmation of [EGASI TO'LDIRADI: date]; B4, B6 and B8 (UZS 15,500,000) by [EGASI TO'LDIRADI: who]; B7 and B9 (UZS 13,300,000), only if a learner asks, by [EGASI TO'LDIRADI: who].» Uch summa birga — 72,300,000."
     },
     {
-      "fayl": "01-talablar.md",
-      "joy": "«Kim ariza bera oladi» jadvali, 6- va 7-qator",
-      "muammo": "Holat «bajarilgan» deb turibdi, lekin bular kelgusi ish: logotip qo'yilmagan, natija xabari yuborilmagan, qayta ariza qarori yo'q.",
-      "tavsiya": "Holatni «egasidan kerak» qiling. 7-qator izohi: «ma'qullangach: logotip — 1-oyda, xabar — 6- va 12-oyda; javobgar — koordinator»."
+      "fayl": "04-mantiqiy-ramka.md",
+      "joy": "Outcome 1, Assumptions",
+      "muammo": "«Such a person is found before month 9» 07 ga (birinchi tekshiruv 6-oyda) va 05 ga (B6: bir kun 6-oyda) zid: tashqi odam uch oy oldin kerak.",
+      "tavsiya": "«Such a person is found before month 6, when the first check is due»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "2-savol, Short",
+      "muammo": "Hali boshlanmagan ish hozirgi zamonda yozilgan: «get a year of guided practice…, and are asked to finish». «We promise… a weekly meeting with a trainer» — trener vaqtini markaz hali tasdiqlamagan (05, Notes). Long'da bu «would» bilan to'g'ri yozilgan.",
+      "tavsiya": "«get a year of guided practice in AI and data, and are asked to finish» o'rniga: «would get a year of guided practice in AI and data, and would be asked to finish». «We promise a free seat, first lessons in Uzbek and a weekly meeting with a trainer.» o'rniga: «With the licence each learner will get a free seat, first lessons in Uzbek and a weekly meeting with a trainer.» (479 belgi bo'ladi, ustav maqsadiga 84 belgi joy; sig'masa, birinchi gapni olib tashlang)."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "1-savol, Long",
+      "muammo": "993 belgi: hamma markazning nomi va raisning vazifasi uchun 73 belgi joy bor. Ikki-uch markaz yozilsa, javob 1 000 dan oshadi.",
+      "tavsiya": "«for NGOs, young people and civil society institutions» o'rniga: «for NGOs and young people» (965 belgi bo'ladi, nomlarga 101 belgi joy)."
+    },
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "«Result by month 12» va «Safeguards»; 00, «Loyiha bir xatboshida»",
+      "muammo": "Reja natijadek o'qiladi: «32 of 40 seats are active, 28 learners complete», «the governing body chooses». 00 da «28 kishi ikkitadan kurs» — «kamida» tushib qolgan.",
+      "tavsiya": "«**Target for month 12.** On average 32 of 40 seats will be active, 28 learners will complete at least two courses (a cautious floor, see `04`) and 24 will finish a final project. Jobs are not promised.» «Safeguards: the governing body will choose the centre without the chair, the chair will take no part in the counting or in the check, a person from outside the centre will check the figures, and nobody will charge learners.» 00: «28 kishi kamida ikkitadan kurs»."
     }
   ],
   "egasidan_kerak": [
-    "Yurist javobi (08, 1- va 6-qator): litsenziya (192,7 mln so'm) xorijiy mablag' tartibiga kiradimi, ism va e-mailni chet elga berish mumkinmi. Ball qo'shmaydi, lekin arizadan oldingi shart.",
-    "Yillik byudjet: summa va yil (03, 6-savol; 10-xat). Dasturning asosiy sharti — pullik tarifga qurbi yetmasligi — hozir isbotsiz. To'ldirilsa: moslik +2.",
-    "Hamkor markazlar o'qitgan odam soni va davri; alohida — nogironligi borlar va sun'iy intellekt kursini tugatganlar (03, 7-savol). To'ldirilsa: salohiyat +2.",
-    "Trenerning malakasi (AI yoki ma'lumotlarni necha yil o'rgatgan) va koordinatorning lavozimi (03, 7- va 8-savol; ochiq repoga ism emas, faqat lavozim va tajriba). To'ldirilsa: salohiyat +1.",
-    "O'z xarajatlarini kim qoplaydi: markazning 360 akademik soat trener vaqti va xona bo'yicha yozma tasdig'i (05, «Notes»). To'ldirilsa: salohiyat +1, byudjet +1.",
-    "Markaz nomi, shahri va raisning undagi vazifasi (03, 1- va 3-savol; SAVOLLAR.md, 13-savol). To'ldirilsa: salohiyat +1.",
-    "40 o'rinni tasdiqlash va hozir sun'iy intellekt hamda kompyuter savodxonligi guruhlarida o'qiyotganlar soni (03, 4-savol). To'ldirilsa: yondashuv +1.",
-    "Xona: zinasiz kirish bormi, uydan ulanish mumkinmi, darsdan tashqari kompyuter haftasiga necha soat ochiq (03, 3-savol). To'ldirilsa: yondashuv +1.",
-    "Hozirgi tinglovchilardan 5 savollik so'rov: darsdan tashqari mashq, kompyuter, internet, ingliz tili darajasi, yordamchi dastur (02 va yangi savol). To'ldirilsa: muammo +2.",
-    "Boshqaruv organining raissiz qarori; markazlarga bog'liq bo'lmagan kamida ikki a'zo bormi (02-siyosat loyihasi shuni talab qiladi). Ball qo'shmaydi, lekin usiz 10-xatdagi va'da bajarilmaydi.",
-    "DataCamp ilgari ishlatilganmi (03, jadval). Ball qo'shmaydi, «faktlar» tekshiruvi uchun kerak.",
+    "Yillik byudjet: summa va yil (03, 6-savol; 10-xat). Dasturning asosiy sharti shu bilan isbotlanadi. To'ldirilsa: moslik +2.",
+    "Hamkor markazlar o'qitgan odam soni va davri, alohida — nogironligi borlar; hozir sun'iy intellekt va kompyuter savodxonligi guruhlarida o'qiyotganlar soni (03, 7- va 4-savol). To'ldirilsa: salohiyat +2.",
+    "Trener malakasi: sun'iy intellekt yoki ma'lumotlar bilan ishlashni necha yil o'rgatgan (03, 7-savol, Long). To'ldirilsa: salohiyat +1.",
+    "Koordinator: lavozimi, tajribasi va markazda ishlamasligi (03, 8-savol; ismi faqat shaklga yoziladi). To'ldirilsa: salohiyat +1.",
+    "«Hamkorlik maydoni» natijasi: kelgan odam va o'tgan tadbirlar soni, sanasi, qayerda qayd etilgani (03, 7-savolga yangi joy; SAVOLLAR.md, 6-savol). To'ldirilsa: salohiyat +1.",
+    "Hozirgi tinglovchilardan 5 savollik so'rov natijasi (03, 2a-savol). To'ldirilsa: muammo +2.",
+    "Boshqaruv organining raissiz qarori (02-siyosat loyihasi markazlarga bog'liq bo'lmagan kamida ikki a'zoni talab qiladi — bormi?) va tanlangan markaz: nomi, shahri, raisning undagi vazifasi, yozma tasdig'i — 360 akademik soat trener vaqti, zinasiz xona, darsdan tashqari kompyuter soati, onlayn ulanish (03, 1- va 3-savol; 05). To'ldirilsa: yondashuv +1, byudjet +2.",
+    "Qolgan maydonlar: ustavdagi maqsad, inglizcha rasmiy nom, ro'yxatdan o'tgan shahar, DataCamp oldin ishlatilganmi, litsenziya boshqarish yangi ish ekani, 40 o'rin tasdig'i, guvohnoma va ustav tarjimasi (03, 10); e-mail va telefon — faqat shaklga. To'ldirilib, shakl bilan solishtirilsa: shakl +1.",
+    "Yurist javobi: litsenziya (192,7 mln so'm) xorijiy mablag' tartibiga kiradimi, ism va e-mailni chet elga berish mumkinmi (08, 1- va 6-qator). Ball qo'shmaydi, lekin arizadan oldingi shart.",
     "Toshkent viloyati bo'linmasi alohida yuridik shaxsmi (SAVOLLAR.md, 2-savol). Ball qo'shmaydi; alohida bo'lsa, 03, 7-savoldagi «UZTIRA's own work» degan gap tuzatiladi.",
-    "Ustavdagi maqsad, inglizcha rasmiy nom, ro'yxatdan o'tgan shahar (03, 2-savol va jadval; SAVOLLAR.md, 1- va 3-savol). Ball qo'shmaydi.",
-    "Rasmiy e-mail va telefon — faqat shaklning o'ziga yoziladi (03, 8-savol). Ball qo'shmaydi.",
-    "Umumiy hisob (taxminan): egasi ma'lumoti to'ldirilsa 64 → 76; faqat matn tavsiyalari bajarilsa 64 → 74; ikkalasi ham bo'lsa → 86. «otdi» uchun matndagi uchta «faktlar» kamchiligi har holda tuzatilishi shart."
+    "Umumiy hisob (taxminan): hozir 67 → faqat matn tuzatilsa 73 (moslik, muammo, yondashuv va monitoring +1 tadan, tasir +2) → faqat egasi ma'lumoti to'ldirilsa 80 → ikkalasi ham bo'lsa 86."
   ],
   "tekshirilgan": "2026-12-22",
-  "urinish": 1
+  "urinish": 2
 }

@@ -1,0 +1,122 @@
+{
+  "ball": 61,
+  "hukm": "otmadi",
+  "mezonlar": {
+    "moslik": 13,
+    "muammo": 6,
+    "yondashuv": 13,
+    "salohiyat": 6,
+    "tasir": 8,
+    "byudjet": 7,
+    "monitoring": 4,
+    "shakl": 4
+  },
+  "majburiy": {
+    "faktlar": false,
+    "statistika": true,
+    "byudjet_belgisi": true,
+    "shakl": true
+  },
+  "kuchli_tomonlar": [
+    "Ochiqlik: ikkala shakl ko'rilmagani, sayt ochilmagani va Ad Grants O'zbekistonda tasdiqlanmagani 01, 02, 03, 06 va 08 da aniq yozilgan; 10-fayldagi birinchi savol ham shu haqda.",
+    "Belgi chegaralari skript bilan sanaldi: 18 javob (300/700) va 74 e'lon matni (30/90/25) — xato yo'q. 72 kalit so'zning hammasi kamida ikki so'zli, takror yo'q.",
+    "Byudjet arifmetikasi to'g'ri: 8 qator, B jami 12 140 000 so'm (≈ 1 006 dollar), md va csv bir xil, har qatorda TAXMINIY. Shift (100 000 dollar) kutilgan sarfdan (2 000 dollar) ochiq ajratilgan.",
+    "Raqamlar solishtirildi va mos keldi: oyiga 10 000 dollar, CTR 5 foiz va ikki oy qoidasi, kamida ikki havola (fond yozuvi); 8 arizadan 1 tasi, 29-sentabr (faktlar.yaml); 44 mln so'm, 1-fevral (huquqiy/); 12 071 so'mlik kurs, N02, N06, N25 (narxlar.md); may, avgust, oktabr (K04). Manbasiz 0,50 dollar, 5% va 40% taxmin deb belgilangan.",
+    "Har kampaniyaning boshlanish sharti bor: xizmat ochiq bo'lmasa, reklama chiqmaydi. Har o'zbekcha e'lonning ruschasi tayyor.",
+    "Tijorat reklamasi aralashmagan: narx, pullik kurs, do'kon va markaz brendi taqiqlangan, «pullik / платные» istisno so'zlarda. Nogironligi bor yoshlar e'lonida «bepul» so'zi dalilsiz ishlatilmagan.",
+    "Rais bilan bog'liqlik A1, A2, B2 va B6 ning uzun javoblarida, 02, 08 va Google'ga xatda ochiq aytilgan; kurslar kampaniyasi oxirida turadi."
+  ],
+  "zaif_tomonlar": [
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "B1 Short va Long (59-, 63-qatorlar), B2 Short (69-qator), B6 Long oxirgi gapi (115-qator)",
+      "muammo": "Shu javoblarda kurslar shunchaki «partner centres»niki deyilgan, raisga bog'liqligi aytilmagan: shaklda faqat qisqa maydon bo'lsa, bog'liqlik Google'dan yashirin qoladi. B6 da «are approved by our governing body without the chair» — hali yo'q tartib ishlayotgandek yozilgan (02-siyosat — tasdiqlanmagan loyiha): «faktlar» majburiy sharti shu yerda buziladi. B1 Long sayt mazmunini fakt deb aytadi, sayt esa ochib ko'rilmagan.",
+      "tavsiya": "**B1 Short** (287 characters)\n\n> On uztira.uz people can ask for a workspace in our coworking centre, find guidance for NGOs, apply for free courses at partner centres run by or linked to our chair and offer to volunteer [EGASI TO'LDIRADI: keep only live pages]. Each page says who provides the service and how to apply.\n\n**B1 Long** (654 characters)\n\n> Our multilingual website, uztira.uz, presents the association, its projects and its contact details [EGASI TO'LDIRADI: confirm after checking the site]. Four pages let people act: ask for a workspace at our coworking centre in Nurafshon; get guidance on NGO reports and grant applications; apply for free vocational courses taught by partner centres run by or linked to our chair; offer to volunteer [EGASI TO'LDIRADI: keep only the pages that are live]. Each page says who provides the service, who can use it, what it costs and how to apply. Selling is not the purpose of the site [EGASI TO'LDIRADI: confirm that it offers no paid courses or services].\n\n**B2 Short** (251 characters)\n\n> NGOs, young people and civil society institutions, mainly in Tashkent region. Our courses page also informs unemployed people and young people aged 18-30 with disabilities about courses taught by partner training centres run by or linked to our chair.\n\n**B6 Long**, oxirgi gap (butun javob 621 characters bo'ladi): Ads for courses at centres linked to the chair will start only after our governing body has approved them without the chair."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "A1 Long (39-qator) va A2 Long (49-qator): «Our main project…»",
+      "muammo": "«Main project» faktlar.yaml da yo'q («faktlar» sharti). A1 da odamlar markazda hozir ishlay oladi («can work») deyilgan, lekin 4 oylik buyurtma 19-avgustdan sanalsa, 19-dekabrda tugagan (K04 taxmini) va markaz ochiqligi noma'lum: bu javobda belgi ham yo'q. Buyurtmani Toshkent viloyati bo'linmasi olgan; u alohida yuridik shaxs bo'lsa (SAVOLLAR, 2-savol), yagona dalil assotsiatsiyaning o'ziniki emas.",
+      "tavsiya": "**A1 Long** (602 characters)\n\n> UZTIRA, the Uzbekistan Education and Innovation Development Association, is a non-governmental, non-profit organisation registered in 2021 and re-registered in 2022. Our field, as our name says, is education and innovation in Uzbekistan. [EGASI TO'LDIRADI: main purpose from the charter, one sentence]. In September 2026 our Tashkent region branch opened a coworking centre in Nurafshon for NGOs, young people and civil society institutions [EGASI TO'LDIRADI: is it open today]. We apply in the name of the association only, not on behalf of the training centres that are run by or linked to our chair.\n\n**A2 Long** (655 characters)\n\n> Hamkorlik maydoni (Cooperation Space) is a coworking centre in Nurafshon, Tashkent region, for NGOs, young people and civil society institutions. Our Tashkent region branch set it up under a state social order: public work that the state commissions from an NGO. One of eight applications was supported (public record: ngo.gov.uz/contests/social-orders/118). The centre opened on 29 September 2026 [EGASI TO'LDIRADI: is it open today]. It has been used by [EGASI TO'LDIRADI: number of organisations and people, up to which date]. Vocational courses are taught by partner training centres run by or linked to our chair. That is the centres' work, not ours."
+    },
+    {
+      "fayl": "10-kuzatuv-xati.md",
+      "joy": "birinchi xatboshining oxirgi gapi (13-qator)",
+      "muammo": "Xat NNTlarga yo'l-yo'riq va ko'ngillilar dasturini bor xizmatdek sanaydi; faktlar.yaml da ikkalasi ham yo'q («faktlar» sharti). Google'ga birinchi xatdagi noaniq da'vo keyin o'zimizga qarshi savol bo'ladi.",
+      "tavsiya": "«We would like to use Ad Grants to help people find…» gapi o'rniga:\n\nIn September 2026 our Tashkent region branch opened a coworking centre in Nurafshon for NGOs and young people. We would like to use Ad Grants to help people find it. Once the pages and the services are ready, we plan to add guidance for NGOs, free vocational courses taught by partner centres, and volunteering."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "Annex, Campaign 3: «Starts last, and only if all three are true» (209–213-qatorlar); 06 ning 2- va 9-qadami, 09 ning 9-qatori",
+      "muammo": "Manfaatlar to'qnashuvi kech hal qilinadi. Boshqaruv organining raissiz qarori faqat reklamadan oldin (06: 11–12-hafta) so'raladi, kurslar sahifasi esa 1–4-haftada ochilib, arizalarni rais bilan bog'liq markazlarga uzata boshlaydi; B1–B3 javoblari ham 8–9-haftada, qarordan oldin ketadi. Yana bir xavf: 1-, 2- va 4-kampaniya sharti bajarilmasa, yolg'iz 3-kampaniya qoladi va butun kredit bog'liq markazlarga ishlaydi.",
+      "tavsiya": "209–213-qatorlarni shu bilan almashtiring:\n\n**Starts last, and only if all five are true:**\n\n1. The governing body has decided, without the chair and in signed minutes, that uztira.uz may present these courses, pass on applications and advertise them ([draft policy](../../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md), 4.2 and 4.4): the page and the ads may bring learners, and with them state voucher money, to centres linked to the chair. Until then the page stays offline and answers B1–B6 do not mention the courses.\n2. uztira.uz has its own page about these courses. It says that partner training centres run by or linked to the chair teach them, who may apply and who pays, and it links to the official list of other centres that accept the state voucher [TEKSHIRILSIN: address].\n3. The centres have confirmed in writing that the advertised groups are free for learners and have places.\n4. The association and each centre have signed a data agreement ([draft policy](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), annex 7).\n5. At least one of campaigns 1, 2 and 4 is running: campaign 3 never runs alone.\n\n09, 9-qator, «Talab» ustuni: ichki, kurslar sahifasi ochilishidan va Ad Grants so'rovidan oldin.\n00, 41-qator: «uch shart» → «besh shart»."
+    },
+    {
+      "fayl": "06-ish-rejasi.md",
+      "joy": "jadvalning hammasi (5–17-qatorlar), 3- va 19-qatorlar",
+      "muammo": "Eng katta noaniqlik — Ad Grants O'zbekistonda ochiqmi — faqat 7-haftada ma'lum bo'ladi; ungacha B1 va B2 ishi (5 120 000 so'm, TAXMINIY) bajarib bo'linadi. Fond yozuvida a'zolik va Goodstack tekshiruvi Ad Grants so'rovidan oldin turadi, sayt kamchiligi esa tuzatib qayta yuboriladi: a'zolikni sayt tugashini kutmay so'rash mumkin (taxmin). Maqsad «uchinchi to'liq oy»ga qo'yilgan, reja esa 90-kunda, 3–4 haftalik reklama bilan tugaydi: maqsadni tekshiradigan qadam yo'q.",
+      "tavsiya": "Jadvalni shu bilan almashtiring (qadamlar soni 11 ligicha qoladi, 04 dagi «Activities 1–11» o'zgarmaydi):\n\n| No. | Week | Step | Responsible | Done when |\n|---|---|---|---|---|\n| 1 | 1 | **Check.** Go through the list in `01`; find out who owns the domain; name the account manager; send the question in `10`; put two questions to a lawyer (`08`, risks 7 and 11); type ten of our keywords into Google and Google Trends (from general practice, verify): does any page answer the question, does anybody search | Chair, account manager | Checklist filled in, question sent |\n| 2 | 1–5 | **Membership first.** Certificate, English translation, charter page with the purpose, official e-mail (`09`), all kept outside this repository. As soon as they are ready, request the Google for Nonprofits account in the association's name; Goodstack checks the status; answer extra questions the same day. When the account opens, look for Ad Grants; if it is not offered, stop after step 4 | Chair | Ad Grants visible or not: written down |\n| 3 | 1–3 | **Related-party decision.** May uztira.uz present and advertise courses of centres linked to the chair (`03`, campaign 3)? | Governing body without the chair | Signed minutes: yes or no |\n| 4 | 1–4 | **Repair the site.** Ten requirements; home, mission and contacts first, because Goodstack may look at them (assumption). The 2026 activity report is due at the justice authority by 1 February 2027 anyway: publish it on the site too | Web developer, account manager | Ten times \"yes\" |\n| 5 | 6–7 | **Campaign pages, only if Ad Grants is visible.** Coworking, guidance for NGOs, volunteers; the course page only after a \"yes\" in step 3. Two languages, forms with a consent text and a thank-you page | Web developer, account manager | A test request arrives |\n| 6 | 8–9 | **Ad Grants.** Request activation, but only after the lawyer has answered | Chair, account manager | Ad Grants account open |\n| 7 | 8–9 | **Prepare the campaigns.** Check the monthly searches of all 72 keywords in Keyword Planner (from general practice, verify) and replace the empty ones; then ads, sitelinks, conversions, one test request in each language (`07`) | Account manager | Expected clicks per campaign written down; test conversion visible |\n| 8 | 10 | **Start campaigns 1 and 2** | Account manager | Ads approved |\n| 9 | 11–12 | **Start campaign 4, then 3**, each only if its start conditions are met (`03`, annex) | Account manager | Conditions ticked off in writing |\n| 10 | 10–13 | **Weekly control.** 15 minutes, fixed checklist (`07`) | Account manager | Four log entries |\n| 11 | 13 | **Day-90 review.** Keep, change or stop each campaign; replace the estimates with real figures. Repeat it after the third full month of ads, when the targets in `04` fall due | Chair, account manager; for campaign 3 the governing body without the chair | One-page note, twice |\n\n3-qatorda «weeks 5–9» → «weeks 3–9». 19-qator o'rniga:\n\n- **Example.** If day 1 is Monday, 4 January 2027, the ten requirements are met by 31 January, the campaign pages by 21 February, the first ads start in the week of 8 March and the review falls in the week of 29 March; it is repeated in early July, after June, the third full month. The ads on grant calls are then running before May, when calls opened in 2026."
+    },
+    {
+      "fayl": "08-xavflar.md",
+      "joy": "jadval oxiriga yangi 12-xavf",
+      "muammo": "Talab hech qayerda tekshirilmagan: 72 kalit so'zning yarmi (1- va 2-kampaniya) kovorking yoki NNT haqida, ba'zilari bitta shahar nomi bilan (nurafshon kovorking markazi). Oyiga 400 bosishning asosi yo'q; «Enough people search for these topics» faqat 04 da taxmin bo'lib turibdi, xavflar ro'yxatida yo'q. 2.1-guruh (yillik hisobot) namunaviy sanada 8-martda, ya'ni 1-fevral muddatidan keyin boshlanadi.",
+      "tavsiya": "| 12 | **Too few people search.** Many keywords name one small city or a narrow topic; Google may not show ads for rarely searched words (from general practice, verify). Group 2.1 starts after the 1 February report deadline, when interest is probably lowest (assumption) | high | high | Keyword Planner shows few or no monthly searches; fewer than 100 clicks in the first four weeks (proposal) | Check all 72 keywords before the launch (`06`, step 7); replace empty ones with wider phrases of two or three words; write down the expected clicks per campaign and correct the target of 400 | Account manager |"
+    },
+    {
+      "fayl": "08-xavflar.md",
+      "joy": "8-xavf (14-qator), «Mitigation» ustuni; 03 ning 140-qatori",
+      "muammo": "«At most 30% of the daily budget» amalda hech narsani cheklamaydi: shiftning 30 foizi oyiga 3 000 dollar, butun hisobdan kutilgan sarf esa 200 dollar (05, A2) — 15 baravar kam. Boshqa kampaniyalar kam ko'rsatilsa, 3-kampaniya kreditning deyarli hammasini ishlatadi. 90-kundagi «keep, change or stop» qarorini ham rais qabul qiladi (06, 11-qadam).",
+      "tavsiya": "«Mitigation» ustuniga: The link is stated on the page and in every answer that mentions the courses; the governing body decides without the chair before the page goes live and again at each review; campaign 3 starts last and never runs alone. It may use at most 30% of the credit the account really spends in a month, not 30% of the ceiling: about USD 60 of the expected USD 200, so its budget is USD 2 a day (TAXMINIY). Only the governing body may raise it. The monthly note shows its clicks, spend and applications on a separate line\n\n03, 140-qator o'rniga:\n- Daily budget (proposal): campaign 3 has a fixed USD 2 a day (`08`, risk 8). Campaigns 1 and 2 get 45% each of the rest, campaign 4 gets 10%. The share of a campaign that has not started stays unused."
+    },
+    {
+      "fayl": "04-mantiqiy-ramka.md",
+      "joy": "«How the figures connect» bandidan keyin (15-qator)",
+      "muammo": "400/20/8 maqsadi to'rt kampaniya ham, o'zbekcha e'lon ham ishlaydi degan taxminga qurilgan, ikkalasi ham tasdiqlanmagan. Natijaning qanchasi 3-kampaniyaga (rais bilan bog'liq markazlar) tayanishi ko'rinmaydi. Kursga joylashgan odam «real help» deb sanaladi: markaz natijasi assotsiatsiyanikiga qo'shilib ketadi.",
+      "tavsiya": "- **If not everything works** (TAXMINIY; assumptions: campaign 3 brings 30% of the clicks, Russian ads bring half of them):\n\n| Third full month of ads | Clicks | Requests (5%) | Real help (40%, rounded down) |\n|---|---|---|---|\n| All four campaigns, both languages | 400 | 20 | 8 |\n| Without campaign 3 | 280 | 14 | 5 |\n| Russian ads only | 200 | 10 | 4 |\n| Russian ads only, without campaign 3 | 140 | 7 | 2 |\n\n- A place on a course is the partner centre's result: it is reported on a separate line as a referral, not as the association's own help."
+    },
+    {
+      "fayl": "00-xulosa-uz.md",
+      "joy": "fayl boshi (1–8-qatorlar) va «Sizdan kerak», 5-band (23-qator)",
+      "muammo": "Ad Grants O'zbekistonda yoqilishi tasdiqlanmagani «Yuborish qadamlari» va «Zaif joylari»da birinchi turadi, lekin fayl boshida emas: egasi avval «oyiga 10 000 dollar»ni o'qiydi, shartni esa jadvalning to'rtinchi qatorida. Kovorking buyurtmasining taxminiy tugash sanasi va bo'linma maqomi 00 da yo'q (SAVOLLAR, 2-savolda bor).",
+      "tavsiya": "Sarlavhadan keyin:\n\n> **Avval shuni biling.** Ad Grants O'zbekistonda yoqilishi hali tasdiqlanmagan. Google for Nonprofits a'zoligi ochiq, lekin bepul reklama bor-yo'qligi faqat a'zolik hisobida yoki Google javobida ko'rinadi. Shuning uchun birinchi ish — 10-fayldagi savol va a'zolik; reklama sahifalari undan keyin.\n\n«Yutish ehtimoli» qatori: | Yutish ehtimoli | hozircha noma'lum: Ad Grants ochiqligi tasdiqlanmagan. Ochiq bo'lsa — o'rta: tanlov yo'q, lekin sayt ko'rilmagan |\n\n«Sizdan kerak», 5-band: 5. Kovorking hozir ochiqmi, kim yuritadi, ish vaqti, bepulmi (03, 1-kampaniya): 4 oylik buyurtma 19-avgustdagi qarordan sanalsa, 19-dekabrda tugagan (taxmin, K04). Uni olgan Toshkent viloyati bo'linmasi alohida yuridik shaxsmi (SAVOLLAR, 2-savol)."
+    },
+    {
+      "fayl": "07-monitoring.md",
+      "joy": "«Personal data» bandi (38-qator); 09 ga yangi qator",
+      "muammo": "«The list of requests stays with the association» 03 dagi B2 Long ga zid: u yerda sayt arizalarni markazlarga uzatadi («passes on applications»). Kimga, qanday rozilik bilan berilishi yozilmagan, markaz bilan ma'lumot kelishuvi 09 da yo'q. Fayl ham ixcham qoidadan uzun: 26 qator (README: 5–15).",
+      "tavsiya": "38-qator o'rniga:\n- **Personal data.** No name, phone number or note on disability in page addresses, event names or Google Ads. The list of requests stays with the association, with one exception: a course application (name and phone number) goes to the centre that teaches the course, only with the applicant's consent ([draft policy](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), annex 6) and after a written data agreement with the centre (annex 7). Before the Analytics tag is installed, the person responsible for data checks it under 4.5 of the same policy.\n\n09 ga:\n| 13 | Hamkor markaz bilan ma'lumot kelishuvi | ichki, kurslar sahifasi ochilishidan oldin | o'zbekcha | loyihasi bor, imzolanmagan | [06-siyosat loyihasi](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), 7-ilova |\n\nIxchamlash: «Setting it up in Google Analytics» xatboshisini (20-qator) 03 dagi «How to build it» ro'yxatiga ko'chiring."
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "B jadvali, B6 dan keyin (25–26-qatorlar) va 30-qator; 05-byudjet.csv oxiri",
+      "muammo": "O'z xarajatimiz to'liq emas. 2-kampaniya sharti — o'z yo'riqnomalarimiz, ariza namunasi, tekshiruv ro'yxati va yurist tekshiruvi (03, 177-qator); 09 da guvohnoma va ustav bandlari tarjimasi bor. Byudjetda bularning birortasi yo'q, B6 dagi bir kun esa faqat xorijiy mablag' va shaxsiy ma'lumotga.",
+      "tavsiya": "md:\n| B7 | Two NGO guides, a sample application and a checklist, Uzbek and Russian | hour | 24 | 40,000 | 960,000 | 4 texts × 6 hours (assumption); N02 ÷ 173 hours, rounded | TAXMINIY |\n| B8 | Lawyer: check of the NGO guides | day | 1 | 900,000 | 900,000 | before campaign 2 starts; N25 | TAXMINIY |\n| B9 | English translation of the certificate and charter clauses | hour | 4 | 40,000 | 160,000 | assumption: translated in-house, no translator's rate in our price list; N02 ÷ 173 hours, rounded | TAXMINIY |\n| | **Total B** | | | | **14,160,000** | about USD 1,173 | TAXMINIY |\n\ncsv:\nB7,B,\"Two NGO guides, a sample application and a checklist, Uzbek and Russian\",hour,24,40000,960000,UZS,\"4 texts × 6 hours (assumption); N02 ÷ 173 hours, rounded\",TAXMINIY\nB8,B,\"Lawyer: check of the NGO guides\",day,1,900000,900000,UZS,\"before campaign 2 starts; N25\",TAXMINIY\nB9,B,\"English translation of the certificate and charter clauses\",hour,4,40000,160000,UZS,\"assumption: translated in-house, no translator's rate in our price list; N02 ÷ 173 hours, rounded\",TAXMINIY\n\n30-qator: - **Staff time:** weeks 1–13 take 132 hours, about 10 hours a week (B1–B4, B7 and B9: 120 hours, plus 4 weeks × 3 hours). After that, 3 hours a week.\nShunga mos: 00, 13-qator «haftasiga 8 soat» → «haftasiga 10 soat»; 02, 19-qator «about eight hours a week» → «about ten hours a week»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "B3 Long (83-qator)",
+      "muammo": "Muammo dalilsiz: odamlar xizmatni topa olmayotgani haqida bitta ham raqam yoki kuzatuv yo'q. Kamida bitta manbali raqam (statistika.md, S49) va 06 ning 1-qadamidagi qidiruv sinovi natijasi kerak.",
+      "tavsiya": "**B3 Long** (639 characters)\n\n> A free service helps only those who know about it. In 2024, 90% of people in Uzbekistan used the internet (World Bank). Someone who types \"free courses for unemployed people\" or \"NGO annual report\" into Google, in Uzbek or in Russian, already knows what they need; our ads would take them straight to the page that answers. We plan four small campaigns: the coworking centre, guidance for NGOs, free courses at partner centres run by or linked to our chair, and volunteering. Each one starts only when the service behind it is really open. We will not advertise paid courses, goods, political content or the brand names of partner centres.\n\n«Sources» ga: Internet use: World Bank, [World Development Indicators](https://data.worldbank.org/country/uzbekistan), 2024 figure, read on 22 December 2026 (`konsepsiyalar/dalillar/statistika.md`, S49)."
+    }
+  ],
+  "egasidan_kerak": [
+    "Izoh: ballar faqat matn tuzatilgandagi taxminiy 73 dan hisoblangan; hammasi ijobiy javob bilan to'ldirilsa — taxminan 85.",
+    "uztira.uz domeni assotsiatsiya nomidami (01, 8-qator) — moslik +1",
+    "Saytni o'n talab bo'yicha ko'rib chiqish, har qatorga «ha» yoki «yo'q» (01, 8–17-qatorlar; hozir hammasi «noma'lum») — moslik +1",
+    "To'rt sahifadan qaysi biri ochiq, haqiqiy manzillari, o'zbekcha va ruscha varianti bormi (03: B1 Short va Long, B5 Long, 141-qator) — moslik +1",
+    "Saytda pullik kurs yoki xizmat yo'qligini tasdiqlash (03, B1 Long) — ball qo'shmaydi; bo'lsa, 17-talab bo'yicha rad xavfi",
+    "Ustavdagi asosiy maqsad, bir gap (03, A1 Short va Long) — moslik +1",
+    "Kovorkingdan foydalangan tashkilot va odamlar soni, qaysi sanagacha, markazni qayerdan bilgani (03, A2 Long va B2 Long) — salohiyat +2, muammo +1",
+    "Kovorking hozir ochiqmi, ish vaqti, kim kutib oladi, bepulmi (03, 1-kampaniya, 146-qator) — salohiyat +1, tasir +1",
+    "Buyurtmani olgan Toshkent viloyati bo'linmasi alohida yuridik shaxsmi (SAVOLLAR, 2-savol) — salohiyat +1",
+    "Reklama hisobi mas'uli: ismi, vazifasi, Google Ads tajribasi (03, B6 Short va Long); B1–B5 ishini kim bajaradi va kim to'laydi (05, 33-qator) — salohiyat +1",
+    "NNTlarga kim, qaysi kunlari maslahat beradi, seminar sanalari (03, 2-kampaniya, 177-qator); ko'ngillilar ishi, soati va mas'uli (03, 4-kampaniya, 248-qator) — salohiyat +1; bo'lmasa, shu kampaniyalar olib tashlanadi",
+    "Hamkor markazlar kurs o'tadigan shaharlar (03, B5 Short va Long) va ularning o'z raqamlari alohida (03, B2 Long) — ball qo'shmaydi, lekin 3-kampaniya busiz boshlanmaydi",
+    "Boshqaruv organining raissiz qarori: sayt rais bilan bog'liq markazlar kursini ko'rsatadimi va reklama qiladimi (03, 3-kampaniya; 09, 9-qator) — ball qo'shmaydi, lekin kurslar sahifasi busiz ochilmaydi",
+    "Yuristning yozma javobi: reklama krediti xorijiy mablag' tartibiga tushadimi, sayt ma'lumotini chet eldagi xizmatga berish mumkinmi (08, 7- va 11-xavf) — ball qo'shmaydi, lekin Ad Grants yoqilishidan oldin shart",
+    "Rasmiy nom (guvohnoma bilan harfma-harf), manzil, ro'yxat raqami, rasmiy e-mail va telefon (03, A qism), xat sanasi va e-mail (10) — ball qo'shmaydi, topshirish uchun shart; nom farq qilsa, Goodstack rad etishi mumkin. Raqam va aloqa ma'lumoti faqat jonli shaklga yoziladi, repoga emas"
+  ],
+  "tekshirilgan": "2026-12-22",
+  "urinish": 1
+}
