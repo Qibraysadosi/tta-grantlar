@@ -5,7 +5,7 @@
 ## Bir qarashda
 
 - **Tartib:** avval «Hamkorlik maydoni» buyurtmasini yopib, natijani raqam bilan yozish. Yopilgan degani: yakuniy hisobot qabul qilinib, fond loyihani yakunlangan deb topgan. Keyin tanlovsiz va kichik pul, so'ng xorijiy grant, oxirida katta loyihada sherik bo'lish.
-- **Nega shunday:** arizalarni hozir matn emas, tashkilot haqidagi ma'lumot to'xtatib turibdi. Baholangan 13 to'plam 64–74 ball, ichki chegaramiz 75: asosiy sabab shu ([26-qaror](../QARORLAR.md)). Yana beshtasining bahosi yangilanyapti.
+- **Nega shunday:** arizalarni hozir matn emas, tashkilot haqidagi ma'lumot to'xtatib turibdi. 30 to'plam baholangan, eng yuqorisi 74 ball, ichki chegaramiz 75: asosiy sabab shu ([26-qaror](../QARORLAR.md)).
 - **Yil maqsadi (taklif):** 7–8 ta ariza topshirish. Oylar jadvalida 20 ta imkoniyat bor: hammasi emas, saralangani topshiriladi. Ko'pida yutish ehtimoli past: 2026-yilgi davlat granti 3-tanlovining respublika qismida 360 arizadan 32 tasi, Latviya tanlovida 54 tadan 9 tasi yutgan. Shuning uchun bitta donorga suyanib bo'lmaydi.
 - **Yo'nalish:** uchta mavzu bilan boramiz — [kovorking markazi](../konsepsiyalar/K04-hamkorlik-maydonini-kengaytirish.md), [ayollar uchun kasb](../konsepsiyalar/K03-ayollar-kasb-va-ozini-ozi-band-qilish.md), [nogironligi bor yoshlar](../konsepsiyalar/K02-nogironligi-bor-yoshlar-raqamli-kasb.md). Qolgan g'oyalar faqat aniq mos tanlov chiqsa ishga tushadi.
 
@@ -16,16 +16,17 @@ Maqsad: hujjatlar tayyor, bepul vositalar ishlayapti. Hokimlik yoki vazirlikda p
 | Ish | Nima beradi | Tugagan belgisi |
 |---|---|---|
 | «Hamkorlik maydoni» buyurtmasini yopish, foydalanganlarni sanash | davlat granti va subsidiya yo'li ochiladi, har arizaga asosiy dalil | yopilgani haqida hujjat, [2 betlik natija](../tashkilot/namunalar/04-kovorking-natijalari.md) |
-| [«Ayollar daftari» granti](../arizalar/daftar-jamgarmalari-loyiha-grantlari/00-xulosa-uz.md), 29-yanvargacha | 26,4 mln so'mgacha, bitta mahallada uch ayolga ish; to'plam bahosi yangilanyapti | loyiha mahalla faoliga topshirilgan: ayol nomidan (tavsiya; unga pul emas, jihoz beriladi) yoki, mumkin bo'lsa, assotsiatsiya nomidan; 2027-yilga pul yo'q bo'lsa, to'xtaymiz |
-| Tashabbusli loyiha: [hokimlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) yoki [vazirlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md) | tanlov kutilmaydi, 440 mln so'mgacha; hokimlikka loyihamiz 241 mln so'm (TAXMINIY), vazirlikka loyiha yangilanyapti | kengash bahosi: 25 balldan 21 kerak, hokimlik loyihasi hozir 16 (o'z hisobimiz); avval buyurtma hisoboti qabul qilinadi |
+| [«Ayollar daftari» granti](../arizalar/daftar-jamgarmalari-loyiha-grantlari/00-xulosa-uz.md), 29-yanvargacha | 26,4 mln so'mgacha, bitta mahallada uch ayolga ish; to'plam bahosi 68 ball | loyiha mahalla faoliga topshirilgan: ayol nomidan (tavsiya; unga pul emas, jihoz beriladi) yoki, mumkin bo'lsa, assotsiatsiya nomidan; 2027-yilga pul yo'q bo'lsa, to'xtaymiz |
+| Tashabbusli loyiha: [hokimlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) yoki [vazirlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md) | tanlov kutilmaydi, 440 mln so'mgacha; hokimlikka loyihamiz 241 mln so'm (TAXMINIY), vazirlikka loyiha 245,9 mln so'm (TAXMINIY) | kengash bahosi: 25 balldan 21 kerak, hokimlik loyihasi hozir 16 (o'z hisobimiz); avval buyurtma hisoboti qabul qilinadi |
 | [Latviya tanlovi](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/00-xulosa-uz.md), sherik sifatida, fevral–mart (2026-yildagidek bo'lsa) | butun loyihaga 40–80 ming yevro, bizga bir qismi; pul O'zbekistonga o'tkazilishi mumkinligi noma'lum | Latviya tashkilotining yozma roziligi, 5-fevralgacha; bo'lmasa, 2027-yil o'tkazib yuboriladi |
 | [Yevropa Ittifoqi tanlovi](../arizalar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md), sherik sifatida, 29-yanvar | ulushimiz 35–80 ming yevro (TAXMINIY), lekin ehtimoli endi past | 5-yanvarda qaror; «ha» bo'lsa, yetakchining yozma roziligi 12-yanvargacha |
 | [Awesome Foundation](../arizalar/awesome-foundation/00-xulosa-uz.md), 1–10-fevral | nogironligi bor odamlar tashkiloti bilan birinchi umumiy ish; 1 000 dollar yutish ehtimoli past (120 tadan bittasi) | ariza hamkor nomidan topshirilgan |
 | [DataCamp](../arizalar/datacamp-donates/00-xulosa-uz.md), [Google](../arizalar/google-ad-grants/00-xulosa-uz.md), [Microsoft](../arizalar/microsoft-nonprofits/00-xulosa-uz.md) | pul emas: litsenziya, reklama, dastur. DataCamp'ni ishlatishga 72,3 mln so'mgacha kerak (TAXMINIY) | javob xatlari |
+| [UNESCO-UNEVOC mukofoti](../arizalar/unesco-unevoc-tvet-innovatsiya-mukofoti/00-xulosa-uz.md), 28-fevralgacha, hamkor markaz nomidan | xalqaro tanilish, pul yo'q | 8-yanvarda bir yil sharti, 12-fevralda sonlar bo'yicha qaror; bo'lmasa o'tkazib yuboriladi |
 | Raqamli loyihalar uchun xalqaro [WSIS mukofoti](../arizalar/wsis-mukofotlari/00-xulosa-uz.md), 12-martgacha | xalqaro tanilish, pul yo'q | 26-fevralda sanalgan natija bo'lsa topshiriladi, bo'lmasa o'tkazib yuboriladi |
 | Markazlar orqali: [341-son qaror](../fondlar/vm-341-nogironligi-bor-yoshlar.md), qabul 10-yanvardan; [«Kelajak kasblari»](../fondlar/kelajak-kasblari-yoshlar-daftari.md), chaqiruvda tugash sanasi yo'q | markazda o'qish haqini davlat to'laydi | shartnomalar soni |
 
-**Latviya bo'yicha tartib:** arizani Latviya tashkiloti beradi, O'zbekistondan sherik bo'lishi shart. O'tgani 2026-yil 12-fevral – 15-martda bo'lgan. Xatlar 11-yanvarda ketadi, birinchisi O'zbekistondagi loyihaga pul olgan Baltic Education and Development Centre uyushmasiga. To'plam bahosi yangilanyapti.
+**Latviya bo'yicha tartib:** arizani Latviya tashkiloti beradi, O'zbekistondan sherik bo'lishi shart. O'tgani 2026-yil 12-fevral – 15-martda bo'lgan. Xatlar 11-yanvarda ketadi, birinchisi O'zbekistondagi loyihaga pul olgan Baltic Education and Development Centre uyushmasiga. To'plam bahosi 67 ball.
 
 **Yevropa Ittifoqi bo'yicha ishchi fikri:** sherik izlash qarori 24-dekabrga rejalangan edi, u kun o'tdi. Bir oy qoldi, orada bayram bor. Yo 5-yanvargacha qaror qilinadi, yo tayyor matn keyingi tanlovga saqlanadi. U qachon bo'lishi noma'lum; oldingisi 2026-yil 11-noyabrda e'lon qilingan.
 
@@ -36,12 +37,12 @@ Maqsad: birinchi xorijiy grant yoki birinchi davlat granti.
 | Tanlov | So'raladigan summa (TAXMINIY) | Qachon | Holat |
 |---|---|---|---|
 | [Kanada jamg'armasi](../arizalar/kanada-cfli/00-xulosa-uz.md) | 42 761 Kanada dollari | aprel (taxmin) | matn tayyor; markaz xati, hamkor va yurist javobi mart oxirigacha kerak |
-| [Yevropa Ittifoqi va BMT Taraqqiyot dasturi (UNDP): korrupsiyaga qarshi](../arizalar/yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar/00-xulosa-uz.md) | 6 000 dollargacha | aprel–may (taxmin) | matn yozilgan, bahosi yangilanyapti |
-| [«Yoshlar daftari» granti](../imkoniyatlar/2027-04-30-yoshlar-daftari-loyiha-granti.md) | 26,4 mln so'mgacha | 30-aprelgacha (nizom), rejamiz 28-aprel | uch yosh va mahalla kerak |
-| [Davlat subsidiyasi](../fondlar/jamoat-fondi-subsidiya.md) | hajmi e'lon qilinmagan | 15-maygacha, har yili (nizom); 2027-yilda shanba, rejamiz 7-may | markazni ushlab turish uchun; yillik dastur kerak |
+| [Yevropa Ittifoqi va BMT Taraqqiyot dasturi (UNDP): korrupsiyaga qarshi](../arizalar/yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar/00-xulosa-uz.md) | 6 000 dollargacha | aprel–may (taxmin) | matn tayyor (70 ball) |
+| [«Yoshlar daftari» granti](../arizalar/yoshlar-daftari-loyiha-granti/00-xulosa-uz.md) | 26,4 mln so'mgacha | 30-aprelgacha (nizom), rejamiz 28-aprel | matn tayyor (71 ball); uch yosh va mahalla kerak |
+| [Davlat subsidiyasi](../arizalar/jamoat-fondi-subsidiya/00-xulosa-uz.md) | hajmi e'lon qilinmagan | 15-maygacha, har yili (nizom); 2027-yilda shanba, rejamiz 7-may | matn tayyor (68 ball); markazni ushlab turish uchun |
 | [Davlat granti](../arizalar/jamoat-fondi-davlat-granti/00-xulosa-uz.md) | 167 mln so'm, ustiga o'z hissamiz 26,3 mln | may–iyun, avgust–sentabr, oktabr–noyabr (taxmin) | matn bor, hujjatlar va o'z hissaga rozilik kerak |
-| [Global ekologik jamg'arma (GEF)](../arizalar/gef-kichik-grantlar-dasturi/00-xulosa-uz.md) | 29 525 dollar | may–iyun (taxmin), 2026-yilda atigi 16 kun | matn yozilgan, 42 bo'sh joy; texnik hamkor va ustav bandi kerak |
-| [Fransiya jamg'armasi (FID)](../arizalar/fransiya-fid-tayyorlov-granti/00-xulosa-uz.md) | 30 800 yevro | 2027-yilda qayta ochiladi, oyi noma'lum | matn tuzatilyapti, ilmiy hamkor kerak |
+| [Global ekologik jamg'arma (GEF)](../arizalar/gef-kichik-grantlar-dasturi/00-xulosa-uz.md) | 29 525 dollar | may–iyun (taxmin), 2026-yilda atigi 16 kun | matn tayyor (65 ball); texnik hamkor va ustav bandi kerak |
+| [Fransiya jamg'armasi (FID)](../arizalar/fransiya-fid-tayyorlov-granti/00-xulosa-uz.md) | 30 800 yevro | 2027-yilda qayta ochiladi, oyi noma'lum | matn tayyor (68 ball), ilmiy hamkor kerak |
 | [UNDP](../fondlar/undp-ozbekiston-kichik-grantlar.md) va [BMTning ayollar bo'yicha tuzilmasi (UN Women)](../fondlar/un-women-hamkorlar.md) kichik grantlari | 8 000 dollargacha | iyul–avgust (taxmin) | 2026-yilda ayollar sohasida tajriba shart edi: bo'lmasa, topshirilmaydi |
 
 Kanada va davlat granti bir-biriga xalaqit bermaydi: birida ayollar kasbi, ikkinchisida sun'iy intellekt savodxonligi. Bitta xarajat ikki donorga yozilmaydi.

@@ -24,7 +24,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 65
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K02, K06, K12]
 ---
 
@@ -74,7 +75,7 @@ Loyiha madaniyat bilan bog'langan bo'lishi kerak: oddiy kasb kursi o'tmaydi. Mos
 | Geografiya (15) | 15 | O'zbekiston |
 | Grant hajmi (10) | 7 | 1–1,5 mlrd so'mgacha (taxminan 83–124 ming dollar) |
 | Muddat qulayligi (10) | 5 | Yiliga kamida bir marta, hozir ochiq tanlov ko'rinmadi |
-| Yutish ehtimoli (10) | 5 | Yangi dastur, qatnashchi hali oz; madaniyat tashkilotlari kuchliroq |
+| Yutish ehtimoli (10) | 5 | Yangi dastur, qatnashchi hali oz; madaniyat tashkilotlari kuchliroq (taxmin) |
 | Ariza mehnati (5) | 3 | Onlayn ariza va himoya |
 | **Jami** | **65** | |
 

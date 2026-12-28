@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 64
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K11]
 ---
 
 ## Qisqacha
 
-Prezident qarori bilan 2030-yilgacha ekologik madaniyat konsepsiyasi tasdiqlangan. Unda davlat organlari va tashkilotlari o'zining budjetdan tashqari puli hisobidan nodavlat notijorat tashkilotlariga (NNT) har yili ijtimoiy buyurtma berishi yozilgan, u to'g'ridan-to'g'ri shartnoma bilan tuziladi ([qaror matni](https://lex.uz/en/docs/-7528761), konsepsiyaning 3-bo'limi). Konsepsiya 2027-yildan «yo'l xaritasi» orqali bajariladi, uni Vazirlar Mahkamasi har ikki yilda tasdiqlaydi.
+Prezident qarori bilan 2030-yilgacha ekologik madaniyat konsepsiyasi tasdiqlangan. Unda davlat organlari va tashkilotlari o'zining budjetdan tashqari puli hisobidan nodavlat notijorat tashkilotlariga (NNT) har yili ijtimoiy buyurtma berishi yozilgan, u to'g'ridan-to'g'ri shartnoma bilan tuziladi ([qaror matni](https://lex.uz/en/docs/-7528761)). 2025–2026-yillar uchun «yo'l xaritasi» qarorga ilova qilingan, 2027-yildan esa Vazirlar Mahkamasi har ikki yilga yangisini tasdiqlaydi.
 
 Bu — niyat va asos. E'lon qilingan tanlov, summa yoki sana ko'rinmadi.
 
@@ -58,7 +59,7 @@ K11 (yashil ish o'rinlari uchun ko'nikmalar) dan aholi va yoshlar mashg'ulotlari
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 14 | Ekologik madaniyat — ikkinchi darajali yo'nalish (yashil ko'nikmalar) |
-| Ariza beruvchi mosligi (20) | 18 | NNT qarorda nomma-nom |
+| Ariza beruvchi mosligi (20) | 18 | NNTlar qarorda aniq aytilgan |
 | Geografiya (15) | 15 | O'zbekiston |
 | Grant hajmi (10) | 5 | Summa yozilmagan |
 | Muddat qulayligi (10) | 4 | «Har yili» deyilgan, e'lon ko'rinmadi |
@@ -69,6 +70,6 @@ K11 (yashil ish o'rinlari uchun ko'nikmalar) dan aholi va yoshlar mashg'ulotlari
 ## Xavf va cheklovlar
 
 - Qaror majburiyatning o'zini aytadi, buyurtmachi idorani va pulni emas.
-- Matnning birinchi yarmi o'qildi: «yo'l xaritasi» jadvalida NNTlar bo'yicha summa va ijrochi bo'lishi mumkin.
+- Matnning faqat bir qismi o'qildi: «yo'l xaritasi» jadvalida NNTlar bo'yicha summa va ijrochi bo'lishi mumkin.
 
 Aniqlash kerak: 2027–2028-yil «yo'l xaritasi» tasdiqlanganmi; qaysi idora buyurtma beradi va qancha; to'g'ridan-to'g'ri shartnoma chegarasi.

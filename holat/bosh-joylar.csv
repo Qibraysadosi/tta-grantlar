@@ -1,0 +1,673 @@
+id,papka,fayllar,bosh_joy,kod
+1,awesome-foundation,03,partner organisation run by deaf or disabled people: official name and town,S20
+2,awesome-foundation,03,"the lead, in the first person, three or four sentences: the answer to the open question above; what I last tried to learn online and what stopped me; which of the four topics my deaf friends would drop and what they would put in its place",B
+3,awesome-foundation,03,number,B
+4,awesome-foundation,03,date,B
+5,awesome-foundation,03,"how many, and what was missing",B
+6,awesome-foundation,03,"the lead's first name and one or two lines about them, with their consent; typed only into the online form",J
+7,awesome-foundation,03,"how many hours, and who does this, role only; by our estimate about 30 hours are needed",T24
+8,awesome-foundation,03,"one or two real changes, for example a topic, a rate of pay or the length of a lesson",B
+9,awesome-foundation,03,"which room, and who lends it free of charge",B
+10,awesome-foundation,03,"the lead, one sentence of their own, up to 100 characters",B
+11,awesome-foundation,05,"two written quotes for filming with subtitles and tax included, and one for the interpreter",B
+12,awesome-foundation,10,"necha soat; hisobimizcha, 30 soatcha kerak",B
+13,awesome-foundation,10,"shu vaqt uchun UZTIRA haq to'laydimi (4 soat, 400 ming so'm, TAXMINIY)? Qaroringizni shu yerga yozing",B
+14,awesome-foundation,10,nomi,B
+15,awesome-foundation,10,"sana; yozma xabar va video qabul qiladigan aloqa. Xatning o'ziga yoziladi, repoga emas",J
+16,bandlik-jamgarmasi-nogironlik-buyurtmasi,03,"8–10-maydonlar, faqat topshiriladigan nusxada",J
+17,bandlik-jamgarmasi-nogironlik-buyurtmasi,03,"vazirlikning yozma javobi — bu buyurtmaga 2027-yilda mablag' bormi, 200 bazaviy hisoblash miqdori bitta buyurtma pulimi yoki jamimi, javob sanasi",T36
+18,bandlik-jamgarmasi-nogironlik-buyurtmasi,03,"vazirlikdan — nogironligi bor 18–30 yoshlilar, ulardan ishlayotganlar va vaucher olganlar soni, sanasi",T34
+19,bandlik-jamgarmasi-nogironlik-buyurtmasi,03,"nogironligi bor 5–10 yosh bilan qisqa suhbat sanasi; nechtasi yo'l, tarjimon, markaz tanlash yoki nafaqani to'siq deb aytgani; kamida yarmi hamkor tashkilot orqali topiladi, birortasi rais bilan bog'liq markaz tinglovchisi emas; ism va tashxis yozilmaydi",T35
+20,bandlik-jamgarmasi-nogironlik-buyurtmasi,03,"hamkorning yozma roziligi, sanasi",S20
+21,bandlik-jamgarmasi-nogironlik-buyurtmasi,03,43 709 500 so'm qaysi mablag'dan qaytariladi,T38
+22,bandlik-jamgarmasi-nogironlik-buyurtmasi,03,"nogironlik yoki ijtimoiy himoyaga oid maqsad, bandi bilan; faoliyat hududi Toshkent shahrini qamraydimi",T03
+23,bandlik-jamgarmasi-nogironlik-buyurtmasi,03,hisobot qabul qilingan sana,T08
+24,bandlik-jamgarmasi-nogironlik-buyurtmasi,03,"nomi, shahri, shu sohadagi ishi, yozma rozilik sanasi",S20
+25,bandlik-jamgarmasi-nogironlik-buyurtmasi,03,to'rt lavozimga nomzod bormi; maslahatchi va yurist nomzodlarining tajribasi; umumiy javobgarning lavozimi; ism yozilmaydi,S17
+26,bandlik-jamgarmasi-nogironlik-buyurtmasi,03,"markazlar nomi, raisning har biridagi vazifasi",S13
+27,bandlik-jamgarmasi-nogironlik-buyurtmasi,03,"raisning shu tartibga yozma roziligi, sanasi",B
+28,bandlik-jamgarmasi-nogironlik-buyurtmasi,05,"borib-kelish narxi, manba, sana",B
+29,bandlik-jamgarmasi-nogironlik-buyurtmasi,05,"narx takliflari va ish haqi solishtirmasi, manbasi va sanasi; farq qilsa, jadval qayta hisoblanadi",B
+30,bandlik-jamgarmasi-nogironlik-buyurtmasi,10,"sana va raqam, yuborish kuni",J
+31,bepul-raqamli-vositalar,03,"English name in the charter, if there is one",S01
+32,bepul-raqamli-vositalar,03,"is there an official mailbox, best on uztira.uz; write the address only in the live form",T06
+33,bepul-raqamli-vositalar,03,the same in US dollars,A:byudjet_2025
+34,bepul-raqamli-vositalar,03,"free or paid, renewal date",B
+35,bepul-raqamli-vositalar,03,"number for each, after the day 1 count",B
+36,bepul-raqamli-vositalar,03,is it open today,T09
+37,bepul-raqamli-vositalar,03,"main purpose from the charter, one sentence in English",S03
+38,bepul-raqamli-vositalar,03,"pages open today, for example about us, projects, contacts",T07
+39,bepul-raqamli-vositalar,03,"the association, or who else",S15
+40,bepul-raqamli-vositalar,03,number,B
+41,bepul-raqamli-vositalar,03,"number of online meetings, people in the largest one",B
+42,bepul-raqamli-vositalar,03,staff member or contractor; where the code is kept now,B
+43,bepul-raqamli-vositalar,03,which chat; what is hard to find or control there,T06
+44,bepul-raqamli-vositalar,03,who our members are and what membership gives them,T05
+45,bepul-raqamli-vositalar,03,exact title,B
+46,bepul-raqamli-vositalar,03,is or is not,S02
+47,bepul-raqamli-vositalar,03+10,issuing body exactly as written on the certificate,T01
+48,bepul-raqamli-vositalar,05,which funds of the association,B
+49,bepul-raqamli-vositalar,05,USD,B
+50,bepul-raqamli-vositalar,06,"mas'ulning lavozimi, inglizcha yoza oladimi",T28
+51,bepul-raqamli-vositalar,08,"chet elga dollarda to'lay oladigan karta yoki hisob bormi, «bor» yoki «yo'q»",S12
+52,bepul-raqamli-vositalar,10,date; number of the verifier's request,B
+53,bepul-raqamli-vositalar,10,who,S15
+54,bepul-raqamli-vositalar,10,"official e-mail and phone, only in the copy you send",J
+55,chexiya-elchixonasi-kichik-loyihalar,02+03,city and district,S18
+56,chexiya-elchixonasi-kichik-loyihalar,02,"projects with women or childcare; if none, say that this is the first",T02
+57,chexiya-elchixonasi-kichik-loyihalar,03,"completed or still running, with the date; whether the final report has been accepted",T08
+58,chexiya-elchixonasi-kichik-loyihalar,03,"what, when, how many women; if none, write ""This is our first project of this kind""",T02
+59,chexiya-elchixonasi-kichik-loyihalar,03,previous grants,S07
+60,chexiya-elchixonasi-kichik-loyihalar,03,confirm after a lawyer has read the model contract,B
+61,chexiya-elchixonasi-kichik-loyihalar,03,"number of women interviewed, at least 10, and how many named childcare, travel or tools as the main obstacle",T33
+62,chexiya-elchixonasi-kichik-loyihalar,03,date; what the host has and in what condition; what is missing and why the course needs it,B
+63,chexiya-elchixonasi-kichik-loyihalar,03,who fills the first three posts and how their time is paid,T24
+64,chexiya-elchixonasi-kichik-loyihalar,03,"letter confirming 24 places on vouchers or at its own cost, two rooms free of charge for four months and the conditions in section 11, including pay for one carer after the grant",T16
+65,chexiya-elchixonasi-kichik-loyihalar,03,"mahalla, an organisation that helps women facing violence, an organisation of people with disabilities; attach letters if they have agreed",S18
+66,chexiya-elchixonasi-kichik-loyihalar,03,"name and role; if the host is independent, say so",S13
+67,chexiya-elchixonasi-kichik-loyihalar,03,"if fewer than two, the outside specialist's name and how they were chosen",S16
+68,chexiya-elchixonasi-kichik-loyihalar,03,number of places and amount per place,T17
+69,chexiya-elchixonasi-kichik-loyihalar,03,date of approval,S15
+70,chexiya-elchixonasi-kichik-loyihalar,03,amount a year,B
+71,chexiya-elchixonasi-kichik-loyihalar,05,who pays for each of the four lines and which document proves it,B
+72,chexiya-elchixonasi-kichik-loyihalar,07,who; not employed by UZTIRA or the host,B
+73,chexiya-elchixonasi-kichik-loyihalar,08,local organisation that supports women facing violence,B
+74,chexiya-elchixonasi-kichik-loyihalar,10,date,J
+75,chexiya-elchixonasi-kichik-loyihalar,10,year and reference of the call,J
+76,chexiya-elchixonasi-kichik-loyihalar,10,confirm that all three are ready,T29
+77,chexiya-elchixonasi-kichik-loyihalar,10,contact details,J
+78,daftar-jamgarmalari-loyiha-grantlari,02,"03, 1-bo'limdan — ismisiz, har biri haqida uch-to'rt so'z",B
+79,daftar-jamgarmalari-loyiha-grantlari,02,"03, 3-bo'limdan — 30 xonadondan nechtasi «kelaman» degani, kutilgan tashrif",B
+80,daftar-jamgarmalari-loyiha-grantlari,03,mahalla nomi,S22
+81,daftar-jamgarmalari-loyiha-grantlari,03,"ishsiz ayollar va «Ayollar daftari»ga kiritilganlar soni, faoldan, sanasi bilan",B
+82,daftar-jamgarmalari-loyiha-grantlari,03,"har biri haqida bitta qator, ismisiz — oilasining ahvoli, bolalari, kasbi, tajribasi",B
+83,daftar-jamgarmalari-loyiha-grantlari,03,"tanlov sanasi, nechta ayol xohlagani",B
+84,daftar-jamgarmalari-loyiha-grantlari,03,bo'lim tan oladigan bittasi qoldiriladi,B
+85,daftar-jamgarmalari-loyiha-grantlari,03,"manzili, maydoni, kimniki; 12 oy bepul berishga yozma rozilik; suv, elektr va zinasiz kirish bormi",B
+86,daftar-jamgarmalari-loyiha-grantlari,03,kimda nima bor,B
+87,daftar-jamgarmalari-loyiha-grantlari,03,"rozimisiz; bo'lmasa, shu gap o'chiriladi",T40
+88,daftar-jamgarmalari-loyiha-grantlari,03,"mahalla ixtisosi, hokim yordamchisidan",B
+89,daftar-jamgarmalari-loyiha-grantlari,03,"qayerga, necha kilometr",B
+90,daftar-jamgarmalari-loyiha-grantlari,03,"1 km ichidagi ayollar salonlari soni, soch kesish va alohida qosh narxi",B
+91,daftar-jamgarmalari-loyiha-grantlari,03,xonadonlar soni; nechtasi hozir oyiga bir marta salonga boradi; nechtasi «kelaman» degani; kutilgan tashrif,B
+92,daftar-jamgarmalari-loyiha-grantlari,03,"hisobot qabul qilinganmi, sanasi",T08
+93,daftar-jamgarmalari-loyiha-grantlari,03,"ikkalasining tajribasi, yozma roziligi",B
+94,daftar-jamgarmalari-loyiha-grantlari,03,lavozimi,S17
+95,daftar-jamgarmalari-loyiha-grantlari,05,A1–B3 satrlariga uchta do'kon narxi; assotsiatsiya raisi va xodimlariga bog'liq do'kon olinmaydi,B
+96,daftar-jamgarmalari-loyiha-grantlari,06,"B yo'l maslahatchisi, lavozimi",B
+97,daftar-jamgarmalari-loyiha-grantlari,06,"o'nta mahalla va tumani, ayollar ismisiz",B
+98,daftar-jamgarmalari-loyiha-grantlari,10,faqat qog'oz nusxada,J
+99,datacamp-donates,03,city of registration,B
+100,datacamp-donates,03,yes or no,B
+101,datacamp-donates,03,name of each centre and the chair's role in it,S13
+102,datacamp-donates,03,"main purpose from the charter, one sentence",S03
+103,datacamp-donates,03,"survey result, ""N of M learners cannot practise between lessons""",B
+104,datacamp-donates,03,"survey result, ""N of M learners cannot practise between lessons, K have no computer at home""",B
+105,datacamp-donates,03,city or cities,T18
+106,datacamp-donates,03,confirm 40; add how many people now study in the centres' AI and computer literacy groups,B
+107,datacamp-donates,03,"add what percent of it USD 15,960 makes",A:byudjet_2025
+108,datacamp-donates,03,"why it cannot pay for the seats too, one reason with a figure",B
+109,datacamp-donates,03+10,date,T10
+110,datacamp-donates,03,period,T20
+111,datacamp-donates,03,AI or data: how many years,S17
+112,datacamp-donates,03,confirm,S17
+113,datacamp-donates,03,official e-mail of the association,J
+114,datacamp-donates,03,office phone,J
+115,datacamp-donates,03,name and job title,J
+116,datacamp-donates,03,"name and job title of the coordinator, who should not work at a training centre",T26
+117,datacamp-donates,05,date of the confirmation,T16
+118,datacamp-donates,05,who,B
+119,datacamp-donates,10,keep the rest of this sentence only if the real figure supports it,A:byudjet_2025
+120,datacamp-donates,10,"confirm that both, with English translations, are ready",T29
+121,datacamp-donates,10,contact details,J
+122,dubai-cares,02,confirmation and document,B
+123,dubai-cares,02+03+05,"where, how many, written confirmation",B
+124,dubai-cares,02,date these procedures were approved and the purchase threshold,S15
+125,dubai-cares,02,name and written consent; delete this sentence if there is none,T31
+126,dubai-cares,02,names and the chair's role in each,S13
+127,dubai-cares,03,day and month from the registration certificate,B
+128,dubai-cares,03,"completed or running, date, whether the final report was accepted",T08
+129,dubai-cares,03,"what, when, how many; if none, write ""none yet""",T04
+130,dubai-cares,03,"donor, year, amount; or ""none""",S07
+131,dubai-cares,03,2025 and 2026 income from the accounts,S05
+132,dubai-cares,03,"what they named as the main obstacle, and whether businesses would pay for these three services",B
+133,dubai-cares,03,the neighbouring district,S18
+134,dubai-cares,03,"which centres in these districts teach the three trades with state payment, and how many places a year",B
+135,dubai-cares,03,"names or positions of the manager and coordinator, or ""open recruitment""",S17
+136,dubai-cares,03,"mahallas, youth affairs department or an organisation of people with disabilities that have agreed in writing; do not list others",S18
+137,dubai-cares,03,centre names and the chair's role in each,S13
+138,dubai-cares,03,approval date,S15
+139,dubai-cares,08,whether it stays open after the social order and may host the project,T12
+140,dubai-cares,10,date,J
+141,dubai-cares,10,contact details,J
+142,fransiya-fid-tayyorlov-granti,02+03,names,S18
+143,fransiya-fid-tayyorlov-granti,02+03+10,"describe, or write ""none""",B
+144,fransiya-fid-tayyorlov-granti,03,purpose that covers this work,S03
+145,fransiya-fid-tayyorlov-granti,03,is the order closed and the report accepted,T08
+146,fransiya-fid-tayyorlov-granti,03,"donor, year, sum; or ""none""",S07
+147,fransiya-fid-tayyorlov-granti,03,month,S15
+148,fransiya-fid-tayyorlov-granti,03,post in UZTIRA,S17
+149,fransiya-fid-tayyorlov-granti,03,field,S17
+150,fransiya-fid-tayyorlov-granti,03,"project, year, sum",S17
+151,fransiya-fid-tayyorlov-granti,03,"""does no paid work for a training centre"", or the centre and the post",S17
+152,fransiya-fid-tayyorlov-granti,03,"last project, or ""to be recruited by open call in month 1""",S17
+153,fransiya-fid-tayyorlov-granti,03,"state or donor funds accounted for, with sums",S17
+154,fransiya-fid-tayyorlov-granti,03,"institution, date, answer",B
+155,fransiya-fid-tayyorlov-granti,03,"school, mahalla, workshop or administration; date of letter",S18
+156,fransiya-fid-tayyorlov-granti,03,"name of each centre, the chair's role, the chair's income from it and any pay from this project",S13
+157,fransiya-fid-tayyorlov-granti,10,date,J
+158,fransiya-fid-tayyorlov-granti,10,"confirm that both exist, with English translations",T29
+159,fransiya-fid-tayyorlov-granti,10,contact details,J
+160,gef-kichik-grantlar-dasturi,02+03,"name of the building, mahalla and district",B
+161,gef-kichik-grantlar-dasturi,02,exact wording,S03
+162,gef-kichik-grantlar-dasturi,02,"organisation with experience in energy audits and solar systems, signed letter",B
+163,gef-kichik-grantlar-dasturi,02,date and number of people,B
+164,gef-kichik-grantlar-dasturi,03,title and date of the new call,J
+165,gef-kichik-grantlar-dasturi,03,electricity in kWh and gas in cubic metres for each of the last 24 months,B
+166,gef-kichik-grantlar-dasturi,03,earlier energy projects named by SGP,B
+167,gef-kichik-grantlar-dasturi,03,exact wording and clause number,S03
+168,gef-kichik-grantlar-dasturi,03,contract end date; whether the final report has been accepted; whether the branch is a separate legal entity,T08
+169,gef-kichik-grantlar-dasturi,03,"names and qualifications, or ""none""",B
+170,gef-kichik-grantlar-dasturi,03,"donor, year, amount, or ""none""",S07
+171,gef-kichik-grantlar-dasturi,03,month and year,S15
+172,gef-kichik-grantlar-dasturi,03,organisation with experience in energy audits and solar systems,B
+173,gef-kichik-grantlar-dasturi,03,name of the organisation,B
+174,gef-kichik-grantlar-dasturi,03,"names, or ""none: open notice""",S17
+175,gef-kichik-grantlar-dasturi,03,official name of each centre and the chair's position in it,S13
+176,gef-kichik-grantlar-dasturi,03,"date, number of people and of women, main requests, minutes attached",B
+177,gef-kichik-grantlar-dasturi,03,numbers,B
+178,gef-kichik-grantlar-dasturi,03,"step-free entrance and accessible toilet, yes or no",B
+179,gef-kichik-grantlar-dasturi,03,name of a second building,B
+180,gef-kichik-grantlar-dasturi,03,confirm,B
+181,gef-kichik-grantlar-dasturi,03,owner's letter,B
+182,gef-kichik-grantlar-dasturi,03,body that registered UZTIRA,T01
+183,gef-kichik-grantlar-dasturi,03,post or name,T27
+184,gef-kichik-grantlar-dasturi,04,kWh from the bills,B
+185,gef-kichik-grantlar-dasturi,04,gas in cubic metres or other fuel,B
+186,gef-kichik-grantlar-dasturi,05,owner's letter that a classroom is free of charge for two months,B
+187,gef-kichik-grantlar-dasturi,05,confirm that management can give two unpaid days a month,B
+188,gef-kichik-grantlar-dasturi,05,"amount, or ""none""",T37
+189,gef-kichik-grantlar-dasturi,07,where the files will be stored,B
+190,gef-kichik-grantlar-dasturi,08,date and position of the person who signed,B
+191,gef-kichik-grantlar-dasturi,08,names of both,B
+192,gef-kichik-grantlar-dasturi,10,date,J
+193,gef-kichik-grantlar-dasturi,10,title and reference number of the call,J
+194,gef-kichik-grantlar-dasturi,10,"building, mahalla and district",B
+195,gef-kichik-grantlar-dasturi,10,name of the technical partner,B
+196,gef-kichik-grantlar-dasturi,10,"contact details, only in the copy that is sent",J
+197,google-ad-grants,03,check letter by letter against the certificate,S01
+198,google-ad-grants,03,address as on the certificate,J
+199,google-ad-grants,03,"number, only in the live form",J
+200,google-ad-grants,03,the association's own e-mail and office phone,J
+201,google-ad-grants,03,"main purpose from the charter, one sentence",S03
+202,google-ad-grants,03,is it open today,T09
+203,google-ad-grants,03,up to which date,T10
+204,google-ad-grants,03,keep only what is open; guidance for NGOs and volunteering are not in our facts file,T07
+205,google-ad-grants,03,confirm after checking the site,T07
+206,google-ad-grants,03,keep only live pages; guidance and volunteering are not in our facts file,T07
+207,google-ad-grants,03,confirm that it offers no paid courses or services,B
+208,google-ad-grants,03,delete this sentence until the page is approved,B
+209,google-ad-grants,03,delete this part until the page is approved,B
+210,google-ad-grants,03,delete if there is no volunteer programme,B
+211,google-ad-grants,03,keep only what is open,B
+212,google-ad-grants,03,number,B
+213,google-ad-grants,03,keep only forms that exist,B
+214,google-ad-grants,03,keep only the forms that exist,B
+215,google-ad-grants,03,cities,T18
+216,google-ad-grants,03,cities and districts,T18
+217,google-ad-grants,03,confirm that the site has both versions,B
+218,google-ad-grants,03,name and role of the account manager,T26
+219,google-ad-grants,03,"name and role of the account manager; Google Ads experience, if any",T26
+220,google-ad-grants,03,real addresses of the four pages,B
+221,google-ad-grants,03,"is it open now, who runs it, opening hours, who receives visitors, is the workspace free",T09
+222,google-ad-grants,03,"who advises NGOs, on which days, seminar dates",B
+223,google-ad-grants,03,"tasks, hours a week, coordinator; if there is no volunteer programme, leave this campaign out",B
+224,google-ad-grants,05,who does this work and who pays for it,T24
+225,google-ad-grants,07,person responsible for data,B
+226,google-ad-grants,10,date,J
+227,google-ad-grants,10,official e-mail,J
+228,hundred-global-collection,03,"the centre or UZTIRA; the owner's decision, compared in `01`",B
+229,hundred-global-collection,03,official English name of the centre that runs the clubs,S13
+230,hundred-global-collection,03,city or district where the clubs meet,T18
+231,hundred-global-collection,03,month and year of the first club class,B
+232,hundred-global-collection,03,"number of different children with at least 8 classes, all years together",B
+233,hundred-global-collection,03,youngest and oldest age; share of girls,B
+234,hundred-global-collection,03,for how many of these children the state paid 80% of the fee; 0 if none,B
+235,hundred-global-collection,03,"what the other families pay a month, or that they pay nothing",B
+236,hundred-global-collection,03,"languages taught; children in a group, classes a week, minutes",B
+237,hundred-global-collection,03,number of families in which a parent took a trade course at the centre in the same months; 0 if none,B
+238,hundred-global-collection,03,"month and year when the centre first offered both courses to one family on purpose, or ""never""",B
+239,hundred-global-collection,03,the most common reason parents gave; how many said it,B
+240,hundred-global-collection,03,2025/26: how many of all children came to at least 80% of classes; the same for children whose parent studied at the centre,B
+241,hundred-global-collection,03,"one measured result: which test, how many children took it twice, both average scores; or ""not measured yet""",B
+242,hundred-global-collection,03,how many of the 60 families answered; the most common answer of the children and of the parents,B
+243,hundred-global-collection,03,"different children in 2024/25, 2025/26, 2026/27",B
+244,hundred-global-collection,03,"places in the first year and now, in the form ""one place and now run in three""",B
+245,hundred-global-collection,03,"one thing the centre changed in the clubs, when and why",B
+246,hundred-global-collection,03,"step-free entrance and toilet, yes or no; what is missing",T15
+247,hundred-global-collection,03,date the governing body approved the child protection and data rules; date the centre accepted them in writing,S15
+248,hundred-global-collection,03,the chair's position and share in the centre,S13
+249,hundred-global-collection,10,"date, official e-mail and phone of the sender",J
+250,iom-ozbekiston-nnt-tanlovlari,03,guvohnomadagi maqom — respublika yoki hududiy; bo'linma qaysi viloyatlarda bor,T03
+251,iom-ozbekiston-nnt-tanlovlari,03,oldingi grantlar,S07
+252,iom-ozbekiston-nnt-tanlovlari,03,"texnikum, universitet yoki yoshlar tashkiloti bilan o'tkazilgan ish — nima, qachon, necha kishi",T04
+253,iom-ozbekiston-nnt-tanlovlari,03,"tugagan sanasi, hisobot qabul qilingani",T08
+254,iom-ozbekiston-nnt-tanlovlari,03,"kamida 10 nafar yosh va qaytgan odam bilan suhbat sanasi; nechtasi chet eldan taklif olgan, nechtasi uni qayerda tekshirishni bilgan, nechtasi vaucher haqida eshitgan",B
+255,iom-ozbekiston-nnt-tanlovlari,03,UZTIRA ijtimoiy tarmoq sahifalari va kuzatuvchilari soni,B
+256,iom-ozbekiston-nnt-tanlovlari,03,"kim, shunga o'xshash loyihalari",S17
+257,iom-ozbekiston-nnt-tanlovlari,03,"nomi, migratsiya bo'yicha ishlari yili va natijasi bilan, rozilik xati sanasi",B
+258,iom-ozbekiston-nnt-tanlovlari,03,har viloyat uchun tashkilot nomi va rozilik xati sanasi,S18
+259,iom-ozbekiston-nnt-tanlovlari,03,yo'nalishlar bo'yicha,T17
+260,iom-ozbekiston-nnt-tanlovlari,03,kim; Rais emas,T25
+261,iom-ozbekiston-nnt-tanlovlari,03,Boshqaruv organi tasdiqlagan sana,S15
+262,iom-ozbekiston-nnt-tanlovlari,03,UZTIRA «Qonuniy yo'l» varag'ini yarim yilda bir marta yangilashga rozimi,B
+263,iom-ozbekiston-nnt-tanlovlari,03,"tasdiqlaysizmi, mablag' manbasi va qaror",S09
+264,iom-ozbekiston-nnt-tanlovlari,05,"11 850 000 so'm va 4 ish kunini UZTIRA o'z zimmasiga oladimi; yana qanday o'z ulush bor, hujjati bilan",S09
+265,iom-ozbekiston-nnt-tanlovlari,10,topshirish kuni,J
+266,iom-ozbekiston-nnt-tanlovlari,10,yangi e'lon nomi va raqami,J
+267,iom-ozbekiston-nnt-tanlovlari,10,tashkilot nomlari va rozilik xati sanalari; xatlar olinmaguncha ariza yuborilmaydi,S18
+268,iom-ozbekiston-nnt-tanlovlari,10,"aloqa telefoni va e-pochta, faqat yuboriladigan nusxada",J
+269,jamoat-fondi-davlat-granti,03,sana,T08
+270,jamoat-fondi-davlat-granti,03,"yili, mavzusi, summasi; bo'lmasa «yo'q»",S07
+271,jamoat-fondi-davlat-granti,03,bir gap va band raqami,S03
+272,jamoat-fondi-davlat-granti,03,"a'zolik badali, o'z mablag'i yoki trenerning bepul soati",S09
+273,jamoat-fondi-davlat-granti,03,"kimdan olindi, sanasi va raqami",S18
+274,jamoat-fondi-davlat-granti,03,"asosiy vositalar ro'yxatidan kompyuter, mebel, xona",T11
+275,jamoat-fondi-davlat-granti,03,"pul yoki mehnat, qaysi hisobdan, tasdiqlovchi hujjat",S09
+276,jamoat-fondi-davlat-granti,03,"necha kishidan so'raldi; uyida kompyuteri yo'qlar, SI javobini tekshirmaydiganlar va firibgar xabar olganlar ulushi",B
+277,jamoat-fondi-davlat-granti,03,tumanlar nomi,S18
+278,jamoat-fondi-davlat-granti,03,"ma'lumoti, ismsiz",S17
+279,jamoat-fondi-davlat-granti,03,shtatdagi yoki shartnoma asosidagi hisobchi,S17
+280,jamoat-fondi-davlat-granti,03,«yo'q» yoki vazifasi va summasi,B
+281,jamoat-fondi-davlat-granti,05,oldin yutilgan davlat granti va ijtimoiy buyurtmalar soni,S07
+282,jamoat-fondi-davlat-granti,05,har buyumga ikkitadan taklif,B
+283,jamoat-fondi-davlat-granti,10,sana va chiqish raqami,J
+284,jamoat-fondi-davlat-granti,10,"tanlov nomi va raqami, e'lon chiqqach",J
+285,jamoat-fondi-davlat-granti,10,"aloqa ma'lumoti, faqat yuboriladigan nusxada",J
+286,jamoat-fondi-ijtimoiy-buyurtma,02+03,son,B
+287,jamoat-fondi-ijtimoiy-buyurtma,02,"bandlik bo'limi xati, sanasi",B
+288,jamoat-fondi-ijtimoiy-buyurtma,03,viloyat va tuman; e'lon chiqqach — buyurtmada ko'rsatilgani,S18
+289,jamoat-fondi-ijtimoiy-buyurtma,03,assotsiatsiyaning o'zi yoki Toshkent viloyati bo'linmasi; bo'linma alohida yuridik shaxsmi,S02
+290,jamoat-fondi-ijtimoiy-buyurtma,03,tugagan sana; hisobot qabul qilingani va buyurtma yopilganini ko'rsatadigan hujjat,T08
+291,jamoat-fondi-ijtimoiy-buyurtma,03,"nima qilingan, yili, necha kishi; bo'lmasa — «bu yo'nalishdagi birinchi loyihamiz»",B
+292,jamoat-fondi-ijtimoiy-buyurtma,03,javob — qaysi sanadan beriladi yoki hali berilmaydi,B
+293,jamoat-fondi-ijtimoiy-buyurtma,03,"tuman bandlik bo'limi bergan shu besh son, sanasi va xat raqami",T34
+294,jamoat-fondi-ijtimoiy-buyurtma,03,foiz,B
+295,jamoat-fondi-ijtimoiy-buyurtma,03,"tumandagi kamida 10 ishsiz ayol bilan suhbat: bola, yo'l, asbob, oila va boshqa to'siqni necha nafari aytgan",T33
+296,jamoat-fondi-ijtimoiy-buyurtma,03,ularning shu sohada qilgan ishi; maslahatchilar — ismsiz: necha yil va qayerda ishlagan,S17
+297,jamoat-fondi-ijtimoiy-buyurtma,03,"assotsiatsiyadagi lavozimi, bolalar yoki ayollar bilan ish tajribasi",T25
+298,jamoat-fondi-ijtimoiy-buyurtma,03,soat,B
+299,jamoat-fondi-ijtimoiy-buyurtma,03,"qaysi hamkor xat bergan va sanasi; topshirishdan oldin kamida bandlik bo'limi, bog'cha, nogironligi bor shaxslar tashkiloti, ishga joylashtirish tajribasi bor tashkilot va uch ish beruvchi",S18
+300,jamoat-fondi-ijtimoiy-buyurtma,03,"qaysi markazlar, raisning vazifasi, qaysi biri shu tumanda ishlay oladi",S13
+301,jamoat-fondi-ijtimoiy-buyurtma,03,bayonnoma sanasi va raqami,T19
+302,jamoat-fondi-ijtimoiy-buyurtma,03,"ikkitadan kam bo'lsa, qaysi tashqi mutaxassis qo'shiladi",S16
+303,jamoat-fondi-ijtimoiy-buyurtma,03,boshqaruv organi tasdiqlagan sana,S15
+304,jamoat-fondi-ijtimoiy-buyurtma,05,"tarjimon, qarovchi, sug'urta, bosma, asbob, ekspert, tekshiruvchi va audit bo'yicha kamida uchtadan narx taklifi, sanasi bilan; B1–B3 uchun tumandagi kurs narxlari",B
+305,jamoat-fondi-ijtimoiy-buyurtma,05,"yozma rozilik bergan tashkilot, nima beradi, qiymati va xat sanasi; bo'lmasa — «yo'q»",B
+306,jamoat-fondi-ijtimoiy-buyurtma,06,necha kun,B
+307,jamoat-fondi-ijtimoiy-buyurtma,10,xat sanasi va chiqish raqami,J
+308,jamoat-fondi-ijtimoiy-buyurtma,10,hisobot qabul qilingan sana,T08
+309,jamoat-fondi-ijtimoiy-buyurtma,10,"aloqa uchun telefon va e-mail — faqat yuboriladigan nusxada, repoga yozilmaydi",J
+310,jamoat-fondi-subsidiya,03,ustav bandi raqami va matni,S03
+311,jamoat-fondi-subsidiya,03,"birinchi buyurtma tugagandan beri haftasiga necha kun ochiq, kim yuritadi, xarajatini kim to'laydi",T09
+312,jamoat-fondi-subsidiya,03,"NNTlar, yoshlar yoki ta'limga oid maqsad va vazifa, bandi bilan",S03
+313,jamoat-fondi-subsidiya,03,"oldin olingan davlat granti va subsidiya, bo'lmasa «yo'q»",S07
+314,jamoat-fondi-subsidiya,03,qaysi sanagacha sanalgani,T10
+315,jamoat-fondi-subsidiya,03,shartnoma tugagan sana; yakuniy hisobot qabul qilingan sana va hujjati; fonddan qarz bor yoki yo'q,T08
+316,jamoat-fondi-subsidiya,03,"viloyatdagi soni va sanasi, adliya organidan",T32
+317,jamoat-fondi-subsidiya,03,"nechta tashkilotdan, nima so'ralgan",T13
+318,jamoat-fondi-subsidiya,03,"sanasi; 15 NNTdan nechtasida buxgalter yo'q, nechtasiga ariza yozishda yordam kerak",B
+319,jamoat-fondi-subsidiya,03,«NNT va do'stlik uyi» joyni 2028-yil 31-dekabrgacha bepul berishi haqidagi xat sanasi; kommunalni kim to'laydi,T12
+320,jamoat-fondi-subsidiya,03,"solishtirilgan sana, jihoz kimning balansida",T11
+321,jamoat-fondi-subsidiya,03,"shartnoma bor yoki yo'q, qaysi oyda tugaydi",B
+322,jamoat-fondi-subsidiya,03,"yetakchi tashkilot bormi, ariza topshirilgan sana va natijasi; topshirilmasa, shu, oldingi va keyingi gap o'chiriladi",T30
+323,jamoat-fondi-subsidiya,03,shtat o'rinlari soni; koordinator va buxgalter bormi,S04
+324,jamoat-fondi-subsidiya,03,bo'linma alohida yuridik shaxsmi,S02
+325,jamoat-fondi-subsidiya,03,"pog'ona soni va balandligi, eshik kengligi, xona qavati, hojatxonaga aravachada kirsa bo'ladimi",T14
+326,jamoat-fondi-subsidiya,03,"o'z mablag'i, homiy yoki hokimlik",T39
+327,jamoat-fondi-subsidiya,05,summa,B
+328,jamoat-fondi-subsidiya,05,qaysi satrga nechta taklif olindi,B
+329,jamoat-fondi-subsidiya,06,ustav bo'yicha yiliga necha marta,B
+330,jamoat-fondi-subsidiya,06,"ustavdagi yana 2–3 ish, oyi va manbasi",B
+331,jamoat-fondi-subsidiya,10,sana va chiquvchi raqam,J
+332,jamoat-fondi-subsidiya,10,"topshirilgan sana va natijasi; topshirilmagan bo'lsa, shu va keyingi gap o'chiriladi",T30
+333,jamoat-fondi-subsidiya,10,"imzo va aloqa ma'lumoti, faqat yuboriladigan nusxada",J
+334,kanada-cfli,02+03,city and district,S18
+335,kanada-cfli,02,"what, when, how many women; if none, say so",T02
+336,kanada-cfli,03,"part of the Association, or a separate legal entity that won the order itself",B
+337,kanada-cfli,03,clause and wording,S03
+338,kanada-cfli,03,"finished or running, date, report accepted or not",T08
+339,kanada-cfli,03,"what, when, how many; if none, ""This is our first project for women""",T02
+340,kanada-cfli,03,earlier grants,S07
+341,kanada-cfli,03,"month; the three obstacles women named most often and what we changed because of them; prices, clients a month and costs, by trade",T33
+342,kanada-cfli,03,experience of the safeguarding lead,T25
+343,kanada-cfli,03,"signed letter on 28 places, rooms, trial sessions and women without a voucher",T16
+344,kanada-cfli,03,"organization that helps women facing violence, mahalla, employment office; letters",S18
+345,kanada-cfli,03,"name and position, or ""independent""",S13
+346,kanada-cfli,03,amount expected,T17
+347,kanada-cfli,03,"if fewer than two, the outside specialist who will join them",S16
+348,kanada-cfli,03+10,date,S15
+349,kanada-cfli,05,"rate and date, cbu.uz",B
+350,kanada-cfli,05,who provides each item and which document proves it,B
+351,kanada-cfli,05,"how much UZTIRA can advance, and from what source",T37
+352,kanada-cfli,07,"who; no tie to UZTIRA, the host or the chair",B
+353,kanada-cfli,10,name of the embassy that runs the 2027 call; the 2026 page does not name it,J
+354,kanada-cfli,10,contact details,J
+355,kelajak-kasblari-yoshlar-daftari,02,"markazning to'liq nomi — faqat yuboriladigan nusxaga, bu yerga yozilmaydi",J
+356,kelajak-kasblari-yoshlar-daftari,02,"shahar yoki tuman, mahalla",B
+357,kelajak-kasblari-yoshlar-daftari,02,"litsenziya yoki xabarnoma, sanasi",B
+358,kelajak-kasblari-yoshlar-daftari,02,yil,B
+359,kelajak-kasblari-yoshlar-daftari,02,kursni boshlaganlar va tugatganlar soni,B
+360,kelajak-kasblari-yoshlar-daftari,02,"soni, qachon va qanday sanalgan",B
+361,kelajak-kasblari-yoshlar-daftari,02,"har kursga nechta, ish va dars tajribasi, ismsiz",B
+362,kelajak-kasblari-yoshlar-daftari,02,"nechta sinf, har birida nechta o'rin, zinasiz kirish bormi",B
+363,kelajak-kasblari-yoshlar-daftari,02,"ishlaydigan kompyuterlar soni, internet, suratga olish asboblari",B
+364,kelajak-kasblari-yoshlar-daftari,02,"vaucher reyestrida bormi; 341-son qaror bilan nechta yosh o'qigan; «Kelajak kasblari»da oldin qatnashganmi, nechta yosh bilan",B
+365,kelajak-kasblari-yoshlar-daftari,02,"rais markazda kim — rahbar, ta'sischi yoki boshqa",S13
+366,kelajak-kasblari-yoshlar-daftari,02,"«Yoshlar daftari»da turgan ishsiz yoshlar soni va sanasi, tuman yoshlar ishlari bo'limidan",B
+367,kelajak-kasblari-yoshlar-daftari,03,sana,B
+368,kelajak-kasblari-yoshlar-daftari,03,soni,B
+369,kelajak-kasblari-yoshlar-daftari,03,hudud va manba,B
+370,kelajak-kasblari-yoshlar-daftari,03,"markaz rahbari guruhdan ortib qoladigan pulga chegara qo'yishga rozimi. Rozi bo'lsagina shu yerga gap qo'shiladi (matni 06, 6-bo'limda), rozi bo'lmasa, bu belgi o'chiriladi",B
+371,kelajak-kasblari-yoshlar-daftari,05,"markaz rahbari bu summaga chegara qo'yishga rozimi — ochiq savol, [06",B
+372,kelajak-kasblari-yoshlar-daftari,05,"markaz shuncha pulni oldindan ajrata oladimi; mikrofon, chiroq, shtativ va telefondan nimasi bor",B
+373,kelajak-kasblari-yoshlar-daftari,05,"shu kurslarning pullik guruhdagi oylik narxi; pullik guruh bo'lmasa, mustaqil ikki markaz narxi",B
+374,kelajak-kasblari-yoshlar-daftari,05,"o'qituvchining bir soatlik haqi, xonaning oylik xarajati, koordinator oyligi",B
+375,kelajak-kasblari-yoshlar-daftari,06,"lavozimi, haftasiga necha soat ajrata oladi",S17
+376,kelajak-kasblari-yoshlar-daftari,06,markazga piyoda yoki bitta avtobusda borsa bo'ladigan beshta mahalla,B
+377,kelajak-kasblari-yoshlar-daftari,10,"sana; markaz rahbarining lavozimi, ismi va telefoni — faqat yuboriladigan nusxaga",J
+378,latviya-taraqqiyot-hamkorligi-grantlari,02,post and name; English or Russian,T28
+379,latviya-taraqqiyot-hamkorligi-grantlari,02,decision of the governing body,T37
+380,latviya-taraqqiyot-hamkorligi-grantlari,03,as written in the charter,S01
+381,latviya-taraqqiyot-hamkorligi-grantlari,03,wording from the charter,S03
+382,latviya-taraqqiyot-hamkorligi-grantlari,03,"end date, whether the final report has been accepted, whether the centre is open today",T08
+383,latviya-taraqqiyot-hamkorligi-grantlari,03,yes or no,S02
+384,latviya-taraqqiyot-hamkorligi-grantlari,03,"donor, year, amount; or ""none""",S07
+385,latviya-taraqqiyot-hamkorligi-grantlari,03,"date, before the application",S15
+386,latviya-taraqqiyot-hamkorligi-grantlari,03,main answers of the ten owners and the date,B
+387,latviya-taraqqiyot-hamkorligi-grantlari,03,"names, or ""none yet""",B
+388,latviya-taraqqiyot-hamkorligi-grantlari,03,post and name,T28
+389,latviya-taraqqiyot-hamkorligi-grantlari,03,"role and current post of each; or ""to be recruited""",S17
+390,latviya-taraqqiyot-hamkorligi-grantlari,03,"yes or no to each, and whether there is a letter",T15
+391,latviya-taraqqiyot-hamkorligi-grantlari,03,post or name,T27
+392,latviya-taraqqiyot-hamkorligi-grantlari,03,official name of each centre and the chair's position in it,S13
+393,latviya-taraqqiyot-hamkorligi-grantlari,03,would UZTIRA repay them? Decision of the governing body,T37
+394,latviya-taraqqiyot-hamkorligi-grantlari,03,date and conclusion,B
+395,latviya-taraqqiyot-hamkorligi-grantlari,03,name,T01
+396,latviya-taraqqiyot-hamkorligi-grantlari,03,"yes or no, without numbers",S12
+397,latviya-taraqqiyot-hamkorligi-grantlari,03,year,B
+398,latviya-taraqqiyot-hamkorligi-grantlari,05,"sum, or ""none""",T37
+399,latviya-taraqqiyot-hamkorligi-grantlari,07,confirm that UZTIRA will make these calls at its own cost,T24
+400,latviya-taraqqiyot-hamkorligi-grantlari,10,date of sending,J
+401,latviya-taraqqiyot-hamkorligi-grantlari,10,"e-mail and telephone, only in the copy that is sent",J
+402,microsoft-nonprofits,02,how many of them will use an account,B
+403,microsoft-nonprofits,02,where official mail and documents are kept now,T06
+404,microsoft-nonprofits,02,"how many from uztira.uz, from private mailboxes, by messenger or on paper",B
+405,microsoft-nonprofits,02,place; who can open them,T06
+406,microsoft-nonprofits,02,"what exactly, or nothing",B
+407,microsoft-nonprofits,03,check letter by letter against the certificate,S01
+408,microsoft-nonprofits,03,"as on the certificate, only in the live form",J
+409,microsoft-nonprofits,03,is the domain registered to the association,S15
+410,microsoft-nonprofits,03,"confirm ""no"" by the list of activities in the charter",S03
+411,microsoft-nonprofits,03,job title,T26
+412,microsoft-nonprofits,03,number of users,B
+413,microsoft-nonprofits,03,"main purpose from the charter, up to 130 characters",S03
+414,microsoft-nonprofits,03,"main purpose from the charter, one sentence",S03
+415,microsoft-nonprofits,03,open or closed,T09
+416,microsoft-nonprofits,03,up to which date,T10
+417,microsoft-nonprofits,03,who they are; up to 65 characters,T05
+418,microsoft-nonprofits,03,"purpose clause in English, up to 180 characters",S03
+419,microsoft-nonprofits,03,people or organisations; how many of them are companies or training centres; up to 95 characters,T05
+420,microsoft-nonprofits,03,"what exactly, by the charter; up to 80 characters",T05
+421,microsoft-nonprofits,03,are or are not,T05
+422,microsoft-nonprofits,03,number = paid staff + chair + governing body members who will use an account,B
+423,microsoft-nonprofits,03,is the branch a separate legal entity,S02
+424,microsoft-nonprofits,03,is there one,S16
+425,microsoft-nonprofits,03,which service; private or official addresses,T06
+426,microsoft-nonprofits,03,job titles; experience with such work,T26
+427,microsoft-nonprofits,03+10,number,B
+428,microsoft-nonprofits,03,date of approval,S15
+429,microsoft-nonprofits,03,date and number of the minutes,S15
+430,microsoft-nonprofits,04,how many of the last 20 official letters,B
+431,microsoft-nonprofits,05,who does the work and who pays for it,T24
+432,microsoft-nonprofits,06,registered owner of the domain; who has access,S15
+433,microsoft-nonprofits,10,date,J
+434,microsoft-nonprofits,10,delete this question if it is not,S02
+435,microsoft-nonprofits,10,official e-mail,J
+436,schneider-electric-foundation,03,"completed or running, date, report accepted or not",T08
+437,schneider-electric-foundation,03,"list, or ""none""",S07
+438,schneider-electric-foundation,03,"what and when, or ""none""",T04
+439,schneider-electric-foundation,03,results of talks with at least 5 installer companies and 10 young electricians,B
+440,schneider-electric-foundation,03,number of electrician graduates per year at the partner centres,B
+441,schneider-electric-foundation,03,district,S18
+442,schneider-electric-foundation,03,"building type and district, whether the owner agrees in principle",B
+443,schneider-electric-foundation,03,"role holder and relevant experience, no personal data",S17
+444,schneider-electric-foundation,03,"trainers, installer companies and licensed organisation that agreed in writing, or ""none yet""",B
+445,schneider-electric-foundation,03,"available or not, where",B
+446,schneider-electric-foundation,03,centre name and the chair's role in it,S13
+447,schneider-electric-foundation,03,date the governing body approves them,S15
+448,schneider-electric-foundation,05,"which local contributions UZTIRA and partners will actually give, and their value in UZS",S09
+449,schneider-electric-foundation,10,date,J
+450,schneider-electric-foundation,10,contact details,J
+451,tashabbusli-loyiha-davlat-organi-k01,03,faqat qog'oz nusxada yoziladi,J
+452,tashabbusli-loyiha-davlat-organi-k01,03,soni,S04
+453,tashabbusli-loyiha-davlat-organi-k01,03,"vazirlikning yozma javobi — 2027-yilda tashabbusli loyihaga byudjetdan tashqari mablag' bormi, qaysi manbadan, javob sanasi",T36
+454,tashabbusli-loyiha-davlat-organi-k01,03,"vazirlikdan — Toshkent shahrida 2026-yilda vaucher olgan, kursni tugatgan va ishga kirganlar soni, sanasi; berilmasa, hamkor markazlarning o'z sonlari, kim sanagani bilan",T34
+455,tashabbusli-loyiha-davlat-organi-k01,03,vazirlik javobidan — Toshkent shahrida 2026-yilda vaucher bilan eng ko'p o'qilgan olti kasb,T34
+456,tashabbusli-loyiha-davlat-organi-k01,03,qaysi mablag'dan qaytariladi,T38
+457,tashabbusli-loyiha-davlat-organi-k01,03,"bandlik yoki ta'limga oid maqsad, bandi bilan; faoliyat hududi Toshkent shahrini qamraydimi",T03
+458,tashabbusli-loyiha-davlat-organi-k01,03,tugagan va hisoboti qabul qilingan sana,T08
+459,tashabbusli-loyiha-davlat-organi-k01,03,qaysi hujjatda qayd etilgani,S06
+460,tashabbusli-loyiha-davlat-organi-k01,03,"bandlik xizmati tajribasi bor hamkor yoki maslahatchi, yozma roziligi bilan; bo'lmasa, shu belgi va undan keyingi hamkor haqidagi gaplar o'chiriladi",T31
+461,tashabbusli-loyiha-davlat-organi-k01,03,"shu vazirlikka yuborilganmi, sanasi",S15
+462,tashabbusli-loyiha-davlat-organi-k01,03,"topshirilganmi, sanasi",B
+463,tashabbusli-loyiha-davlat-organi-k01,03,"koordinator, maslahatchi va buxgalterga nomzod bormi; bu tajriba shu sohadami, maslahatchiniki necha yil; ism yozilmaydi",S17
+464,tashabbusli-loyiha-davlat-organi-k01,03,lavozimi; loyihadan haq olmaydi,S17
+465,tashabbusli-loyiha-davlat-organi-k01,03,"nomi, tumani, raisning vazifasi va ulushi, reyestrda bor-yo'qligi, bir tinglovchiga vaucher narxi",T17
+466,tashabbusli-loyiha-davlat-organi-k01,03,"bor yoki yo'q; bo'lsa, u bu taklifni baholamaydi",B
+467,tashabbusli-loyiha-davlat-organi-k01,03,"portal kimning nomida, vazirlik bazasidan qaysi asosda foydalanadi",T21
+468,tashabbusli-loyiha-davlat-organi-k01,05,"narx takliflari va ish haqi solishtirmasi, manbasi va sanasi; farq qilsa, jadval qayta hisoblanadi",B
+469,tashabbusli-loyiha-davlat-organi-k01,10,"sana va raqam, yuborish kuni",J
+470,tashabbusli-loyiha-davlat-organi-k04,02+10,sana,T08
+471,tashabbusli-loyiha-davlat-organi-k04,03,faqat qog'oz nusxada yoziladi,J
+472,tashabbusli-loyiha-davlat-organi-k04,03,soni,S04
+473,tashabbusli-loyiha-davlat-organi-k04,03,"soni va sanasi, adliya organidan",T32
+474,tashabbusli-loyiha-davlat-organi-k04,03,"hokimlikning 2027-yilgi dasturi yoki rejasidagi tegishli band; topilmasa, shu qator o'chiriladi",B
+475,tashabbusli-loyiha-davlat-organi-k04,03,birinchi buyurtma smetasi; jihoz kimning balansida; kommunalni hozir kim to'layapti,T11
+476,tashabbusli-loyiha-davlat-organi-k04,03,shartnoma tugagan sana; yakuniy hisobot topshirilgan va qabul qilingan sana,T08
+477,tashabbusli-loyiha-davlat-organi-k04,03,"markaz ishlayaptimi, xarajatini kim to'layapti",T09
+478,tashabbusli-loyiha-davlat-organi-k04,03,"nechta NNTdan, nimani so'ragan yoki taklif qilgan",T13
+479,tashabbusli-loyiha-davlat-organi-k04,03,mumkin yoki yo'q,T14
+480,tashabbusli-loyiha-davlat-organi-k04,03,"viloyatda ro'yxatdan o'tgan NNTlar soni, sanasi",T32
+481,tashabbusli-loyiha-davlat-organi-k04,03,"o'z mablag'i, homiy yoki hokimlik",T39
+482,tashabbusli-loyiha-davlat-organi-k04,03,shu pul kelguncha xarajatni qaysi mablag' qoplaydi,T39
+483,tashabbusli-loyiha-davlat-organi-k04,03,qaysi mablag'dan,T38
+484,tashabbusli-loyiha-davlat-organi-k04,03,"ustavdan bir gap, bandi bilan",S03
+485,tashabbusli-loyiha-davlat-organi-k04,03,bo'linma alohida yuridik shaxsmi; hokimlik va «NNT va do'stlik uyi» bilan kelishuvlarni assotsiatsiya imzolaganmi yoki bo'linma,T12
+486,tashabbusli-loyiha-davlat-organi-k04,03,"qaysi hokimlik — viloyat yoki shahar, sanasi, joy qaysi muddatga berilgan",T12
+487,tashabbusli-loyiha-davlat-organi-k04,03,"shundan NNTlar soni, qatnashgan institutlar soni, qaysi hujjatda qayd etilgani",S06
+488,tashabbusli-loyiha-davlat-organi-k04,03,koordinator va buxgalter bormi; ism yozilmaydi,S17
+489,tashabbusli-loyiha-davlat-organi-k04,03,lavozimi; loyihadan haq olmaydi,S17
+490,tashabbusli-loyiha-davlat-organi-k04,03,"bor yoki yo'q; bo'lsa, u bu taklifni baholamaydi",B
+491,tashabbusli-loyiha-davlat-organi-k04,04,hisob bo'lmasa «1-chorakda o'lchanadi»,B
+492,tashabbusli-loyiha-davlat-organi-k04,05,"A2, A3, B1, B2, B5, D1 va D2 satrlari uchun narx takliflari yoki nomzodlar so'ragan haq",B
+493,tashabbusli-loyiha-davlat-organi-k04,10,sana va chiquvchi raqam,J
+494,tashabbusli-loyiha-davlat-organi-k04,10,"imzo, F.I.Sh. va aloqa ma'lumoti, faqat qog'oz nusxada",J
+495,undp-ozbekiston-kichik-grantlar,03,"district and three rural mahallas; distance to the regional centre, number of women registered as looking for work, and why these; a different district from the applicant's other projects",S18
+496,undp-ozbekiston-kichik-grantlar,03,"how many have a skill but no paid work, how many work without a contract, what they say stands in the way",T33
+497,undp-ozbekiston-kichik-grantlar,03,"the three services or jobs asked for most often, usual prices, number of suitable vacancies in the district",B
+498,undp-ozbekiston-kichik-grantlar,03,"projects that helped women earn in the last five years: years, number of women, result; no names and no district",T02
+499,undp-ozbekiston-kichik-grantlar,03,"years of the coordinator, the lawyer (in labour law) and the accountant, and two relevant results for each, without names",S17
+500,undp-ozbekiston-kichik-grantlar,03,"confirm who does this unpaid; without this, remove this sentence and indicators 7 and 8",T24
+501,undp-ozbekiston-kichik-grantlar,03,"keep the next paragraph only if the applicant agrees to this and name who does it, unpaid; otherwise delete it",B
+502,undp-ozbekiston-kichik-grantlar,03,"name as in the charter, and the clauses that cover women's employment, legal information and support of vulnerable people",S03
+503,undp-ozbekiston-kichik-grantlar,03,"funder, year, amount; if none, say so",S07
+504,undp-ozbekiston-kichik-grantlar,03,exact words,S03
+505,undp-ozbekiston-kichik-grantlar,03+10,date,B
+506,undp-ozbekiston-kichik-grantlar,03,"end date, whether the final report was accepted, whether the branch is a separate legal entity",T08
+507,undp-ozbekiston-kichik-grantlar,03,"name, funder, years, district, number of women, result, supporting document; if there are none, say so",T02
+508,undp-ozbekiston-kichik-grantlar,03,"if there are fewer than two in fact, the outside specialist who joins the decisions",S16
+509,undp-ozbekiston-kichik-grantlar,03,position and training of each,T25
+510,undp-ozbekiston-kichik-grantlar,03,dates and minutes,S15
+511,undp-ozbekiston-kichik-grantlar,03,"name, registration, years of work with women who face violence, services and hours; a signed letter accepting 36 hours, the talks with referred women and the rules in the risk and safety annex",B
+512,undp-ozbekiston-kichik-grantlar,03,letter: it will invite women from its lists and share vacancies,S18
+513,undp-ozbekiston-kichik-grantlar,03,"three rooms: address, free or rented, step-free entrance and toilet",B
+514,undp-ozbekiston-kichik-grantlar,03,"name and letter, if it has agreed",S20
+515,undp-ozbekiston-kichik-grantlar,04,"confirm who makes the month-14 calls unpaid; without this, remove indicators 7 and 8",T24
+516,undp-ozbekiston-kichik-grantlar,05,"time, or delete this row",B
+517,undp-ozbekiston-kichik-grantlar,05,"who does each task, and that this person agrees to do it unpaid, or which other source pays",T24
+518,undp-ozbekiston-kichik-grantlar,06,confirm who does this unpaid,T24
+519,undp-ozbekiston-kichik-grantlar,07,confirm who makes the calls unpaid,T24
+520,undp-ozbekiston-kichik-grantlar,10,number and years,T02
+521,undp-ozbekiston-kichik-grantlar,10,contact details,J
+522,unesco-unevoc-tvet-innovatsiya-mukofoti,02,"counted from contracts, this centre only",B
+523,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"official name, legal form and ownership of the training centre",S13
+524,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"teaching language (the claim assumes Uzbek), hours and AI tools",B
+525,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"one real work task, the AI tool used, what the learner produces",B
+526,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"one or two concrete changes, or ""no difference yet""",B
+527,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"whether English is practised inside AI tasks, with one example; if they are taught separately, write ""AI and English are separate courses""",B
+528,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"month, year and the dated document that shows it",T20
+529,unesco-unevoc-tvet-innovatsiya-mukofoti,03,number and months,T20
+530,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"learners on this course at the applicant centre only, counted from contracts",B
+531,unesco-unevoc-tvet-innovatsiya-mukofoti,03,per cent of lessons attended,B
+532,unesco-unevoc-tvet-innovatsiya-mukofoti,03,counted number,B
+533,unesco-unevoc-tvet-innovatsiya-mukofoti,03,per cent,B
+534,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"counted number, and how many could be reached",B
+535,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"after a lawyer has checked the contracts: ""AI and English are one course under one contract"" or ""each learner takes one of the two""; if one is paid in another way, who pays",B
+536,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"how learners or a disability organisation have shaped the course so far, or ""not yet""",B
+537,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"month, year, dated record; also its legal owner, basis for using the ministry's data, yearly cost and who pays it",T23
+538,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"one confirmed form of cooperation, or ""none yet""",B
+539,unesco-unevoc-tvet-innovatsiya-mukofoti,03,exact role and any share,S13
+540,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"only after the governing body has met: ""On (date) UZTIRA's governing body decided on this support without the chair."" If it has not met, delete this line.",T19
+541,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"what exists today, such as step-free entry, screen reader, captions, sign language or extra time, and what is missing",T15
+542,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"whether the portal can filter remote or adapted jobs, and what help a graduate gets",B
+543,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"what the centre does for a person who is not eligible, or ""nothing yet""",B
+544,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"what changed, up to 50 words, no name or health details, only with written consent",T22
+545,unesco-unevoc-tvet-innovatsiya-mukofoti,03,"the roles that exist today, with the number of women and men in each, and in leading roles",B
+546,unesco-unevoc-tvet-innovatsiya-mukofoti,03,a real difficulty and what the centre changed,B
+547,unesco-unevoc-tvet-innovatsiya-mukofoti,10,"name, post, contacts of the signatory and the centre's legal form, added only in the letter that is sent",J
+548,vm-341-nogironligi-bor-yoshlar,02,"tuman; zinasiz kirish va mos hojatxona bormi, nima yo'q",T15
+549,vm-341-nogironligi-bor-yoshlar,02,telefon va yozish uchun manzil — bosma nusxada va yoshga yuboriladigan matnda; repoga yozilmaydi,J
+550,vm-341-nogironligi-bor-yoshlar,03,"qaysi yildan beri, necha kishi o'qigan, nechtasi tugatgan",A:markaz_nogironligi_bor
+551,vm-341-nogironligi-bor-yoshlar,03,shu shaharda IT yoki til o'qitadigan kamida ikki markaz,B
+552,vm-341-nogironligi-bor-yoshlar,03,aloqa,J
+553,vm-341-nogironligi-bor-yoshlar,03,"javon qayerda, kalit kimda",B
+554,vm-341-nogironligi-bor-yoshlar,03,shahar va tuman; xona markazdami yoki kovorkingda,B
+555,vm-341-nogironligi-bor-yoshlar,03,ikkalasining lavozimi; markazda ishlamasin,S17
+556,vm-341-nogironligi-bor-yoshlar,03,shulardan qaysilari bor,B
+557,vm-341-nogironligi-bor-yoshlar,03,to'rttadan qaysi biri bor,B
+558,vm-341-nogironligi-bor-yoshlar,04,hozir nechta nomzod bor,B
+559,vm-341-nogironligi-bor-yoshlar,05,nechta,B
+560,vm-341-nogironligi-bor-yoshlar,05,markazda shuncha zaxira bormi,B
+561,vm-341-nogironligi-bor-yoshlar,05,uni kim to'laydi — markaz yoki assotsiatsiya,B
+562,vm-341-nogironligi-bor-yoshlar,10,sana va bo'limning to'liq nomi,J
+563,vm-341-nogironligi-bor-yoshlar,10,imzo va aloqa,J
+564,wsis-mukofotlari,03,name and web address of the portal,B
+565,wsis-mukofotlari,03,official name and legal form; in whose name the domain is registered,T21
+566,wsis-mukofotlari,03,"""heads"", ""founded"" or ""is linked to"", whichever is exact; the chair's share, if any",S13
+567,wsis-mukofotlari,03,post of the person who runs the portal,B
+568,wsis-mukofotlari,03,month and year the site went online,T23
+569,wsis-mukofotlari,03,"one function that works today, up to 15 words",B
+570,wsis-mukofotlari,03,"only what really works: how the data reach the site and how often; search by occupation, district or pay; languages; phone version; free for whom; any adverts or paid services; up to 45 words",B
+571,wsis-mukofotlari,03,"open-data terms or a letter from the ministry, date, up to 15 words",T21
+572,wsis-mukofotlari,03,number,B
+573,wsis-mukofotlari,03,counted number for these dates,A:portal_tashrif_oy
+574,wsis-mukofotlari,03,"X of Y, answered out of called",B
+575,wsis-mukofotlari,03,total confirmed; women (R7a); under 30 (R7b); with a disability (R7c); reported but not confirmed (R7d),B
+576,wsis-mukofotlari,03,"occupation learned, days from first search to first working day, what changed; no name, written consent; up to 45 words",T22
+577,wsis-mukofotlari,03,"the answer and how many people gave it, up to 15 words",B
+578,wsis-mukofotlari,03,"their posts and since when, up to 20 words",B
+579,wsis-mukofotlari,03,"field of work, how many people, one sentence, written consent, up to 25 words",B
+580,wsis-mukofotlari,03,"one difficulty the centre itself met and what it did about it, up to 40 words",B
+581,wsis-mukofotlari,03,"who pays and roughly how much a year, up to 12 words",B
+582,wsis-mukofotlari,03,"when the order ended, was the final report accepted, who runs the centre now and who pays",T08
+583,wsis-mukofotlari,03,"what really works and since when, e.g. online booking, digital-skills seminars, online advice; up to 25 words",B
+584,wsis-mukofotlari,03,"how many digital seminars were held, how many people came, up to which date; up to 15 words",B
+585,wsis-mukofotlari,03,"date of the letter, form 1 in `09`",B
+586,wsis-mukofotlari,03,date of the minutes,T19
+587,wsis-mukofotlari,10,"""heads"", ""founded"" or ""is linked to"", whichever is exact",S13
+588,wsis-mukofotlari,10,"date; post and name of the person who signs for the centre; the centre's official name, e-mail and phone. Only in the letter you send, not in this public file",J
+589,yaponiya-elchixonasi-kusanone,02+03+10,city and district,S18
+590,yaponiya-elchixonasi-kusanone,02,"results, with dates",B
+591,yaponiya-elchixonasi-kusanone,02+03,"the governing body, yes or no",B
+592,yaponiya-elchixonasi-kusanone,02+10,whether the branch is a separate legal entity,S02
+593,yaponiya-elchixonasi-kusanone,02,"our own experience in this field, if any",B
+594,yaponiya-elchixonasi-kusanone,02,"name, years of work, letter",S20
+595,yaponiya-elchixonasi-kusanone,02+03+08,"the chair and the centre, in writing",B
+596,yaponiya-elchixonasi-kusanone,03,"whether the branch is a separate legal entity; if it is, this is the branch's record, not the applicant's.",S02
+597,yaponiya-elchixonasi-kusanone,03,"equipment installed, whether the final report has been accepted",T08
+598,yaponiya-elchixonasi-kusanone,03,"what, when, how many people; if none, write ""none""",B
+599,yaponiya-elchixonasi-kusanone,03,"accounts for the last two years, any audit, previous grants",S05
+600,yaponiya-elchixonasi-kusanone,03,"date, result of the 15-point accessibility check, computers and desks already there",B
+601,yaponiya-elchixonasi-kusanone,03,"number, main obstacles, how many would come",T35
+602,yaponiya-elchixonasi-kusanone,03,"number, source, date",B
+603,yaponiya-elchixonasi-kusanone,03,"name, years of work, similar projects, letter",S20
+604,yaponiya-elchixonasi-kusanone,03,"who, source of pay",S17
+605,yaponiya-elchixonasi-kusanone,03,"name, address, letter accepting the conditions in sections 6 and 11",T16
+606,yaponiya-elchixonasi-kusanone,03,"name, document that entitles it to teach, the chair's role in each",S13
+607,yaponiya-elchixonasi-kusanone,03,places asked and their answers,B
+608,yaponiya-elchixonasi-kusanone,03,who pays,B
+609,yaponiya-elchixonasi-kusanone,03+10,date,S15
+610,yaponiya-elchixonasi-kusanone,03,which income,B
+611,yaponiya-elchixonasi-kusanone,03+05,who will pay for each line and which document proves it,B
+612,yaponiya-elchixonasi-kusanone,04,"result for the chosen building before the works, and for the rooms used for courses now",B
+613,yaponiya-elchixonasi-kusanone,05,"quotes received, with dates",B
+614,yaponiya-elchixonasi-kusanone,05,from which income,B
+615,yaponiya-elchixonasi-kusanone,05,"who pays, and from which income",B
+616,yaponiya-elchixonasi-kusanone,06,which,B
+617,yaponiya-elchixonasi-kusanone,07,name of the organisation,S20
+618,yaponiya-elchixonasi-kusanone,07,who will do it and from which income,T24
+619,yaponiya-elchixonasi-kusanone,08,source and amount,T37
+620,yaponiya-elchixonasi-kusanone,10,contact details,J
+621,yaponiya-elchixonasi-kusanone,10,confirm that every enclosure is ready,T29
+622,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,02+03+10,lead organisation,T30
+623,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,02,number from the Ministry of Justice,T32
+624,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,02,contract end date and report status,T08
+625,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,wording from the charter,S03
+626,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,contract date,S02
+627,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,end date,S02
+628,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,"date, or ""not yet""",T08
+629,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,"institutions present at the seminars, and where the records are kept",S06
+630,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,name of the organisation,S15
+631,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,"source, or ""nobody yet""",T09
+632,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,yes or no,S02
+633,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,"donor, year, amount; or ""none""",S07
+634,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,month and year,S15
+635,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,topics and numbers,T13
+636,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,"number registered in Tashkent region and in Nurafshon, from the Ministry of Justice",T32
+637,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,"names of offices, or ""none yet""",S18
+638,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,"roles and names, or ""none""",S17
+639,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,"step-free entrance and accessible toilet, yes or no",T14
+640,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03+07,post or name,T27
+641,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,official name of each centre and the chair's position in it,S13
+642,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,body that registered UZTIRA,T01
+643,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,"amount UZTIRA could advance, or ""none""",T37
+644,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,03,confirm,B
+645,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,05,"confirm ""none"", or give the amount and its source",S09
+646,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,05,contract end date and list of equipment bought under the order,T11
+647,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,08,answers with document dates,B
+648,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,08,"keep, or the new rate",B
+649,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,10,date,J
+650,yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston,10,contact details,J
+651,yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar,03,"soni va sanasi, viloyat adliya boshqarmasidan",T32
+652,yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar,03,"… tasida tasdiqlangan xarid qoidasi, … tasida rahbarga yaqin firma bilan shartnomani kim hal qilishi, … tasida murojaat tartibi yozilgan; … tasi mashg'ulotga ikki kishi yuborishga tayyor",B
+653,yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar,03,"viloyat adliya boshqarmasi javob bergan bo'lsa, mazmuni bir gapda, masalan, shakllarga fikr berishga tayyorligi; javob bo'lmasa, shu qavs o'chiriladi. Xat sanasi, raqami va imzolagan odam faqat 09 da",B
+654,yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar,10,tanlovning 2027-yilgi nomi,J
+655,yoshlar-daftari-loyiha-granti,03,mahalla nomi,B
+656,yoshlar-daftari-loyiha-granti,03,"ishsiz yoshlar va «Yoshlar daftari»ga kiritilganlar soni, yoshlar yetakchisidan, sanasi bilan",B
+657,yoshlar-daftari-loyiha-granti,03,"tanlangandan keyin har biri haqida bitta qator — oilasining ahvoli, kasbni qayerda o'rgangani, qancha ishlagani; ism faqat qog'oz nusxada",B
+658,yoshlar-daftari-loyiha-granti,03,"31-martdan keyin — nechta yosh murojaat qilgani, nechtasi sinovga kelgani, sinov sanasi",B
+659,yoshlar-daftari-loyiha-granti,03,bo'lim tan oladigan bittasi qoldiriladi,B
+660,yoshlar-daftari-loyiha-granti,03,qaysi biri va manzili; 12 oy bepul berish va unda haq olib ishlash mumkinligi haqida yozma rozilik,S22
+661,yoshlar-daftari-loyiha-granti,03,"kimda yaraydigan telefon, noutbuk yoki mikrofon bor",B
+662,yoshlar-daftari-loyiha-granti,03,assotsiatsiya shu xarajatni ko'tarishini tasdiqlaydi; tasdiqlamasa gap o'chiriladi,T40
+663,yoshlar-daftari-loyiha-granti,03,"mahalla ixtisosi va faol tadbirkorlar soni, hokim yordamchisidan",B
+664,yoshlar-daftari-loyiha-granti,03,shunday xizmat ko'rsatadiganlar soni va uchtasining narxi,B
+665,yoshlar-daftari-loyiha-granti,03,oylik va bir martalik niyatlar soni alohida; nechtasi oxirgi bir yilda video yoki reklamaga pul to'lagan; aytilgan o'rtacha narx,B
+666,yoshlar-daftari-loyiha-granti,03,"hisobot qabul qilinganmi, sanasi; markazdan foydalangan yoshlar soni",T08
+667,yoshlar-daftari-loyiha-granti,03,"topshirildimi va natijasi, 8-martdan keyin; topshirilmagan bo'lsa, shu band o'chiriladi",B
+668,yoshlar-daftari-loyiha-granti,03,boshqa odam yoki o'sha odam; ikkala loyihaga haftasiga necha soat,B
+669,yoshlar-daftari-loyiha-granti,03,"tajribasi, uchta ishi, yozma roziligi",B
+670,yoshlar-daftari-loyiha-granti,03,lavozimi,S17
+671,yoshlar-daftari-loyiha-granti,05,A1–B3 satrlariga uchta do'kon narxi; assotsiatsiya raisi va xodimlariga bog'liq do'kon olinmaydi,B
+672,yoshlar-daftari-loyiha-granti,10,"faqat qog'oz nusxada, 2- va 3-xat uchun",J

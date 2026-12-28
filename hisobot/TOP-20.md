@@ -46,13 +46,13 @@ Pastda NNT — nodavlat notijorat tashkilot. Buyurtma «yopilgan» degani: yakun
 
 ## A. Pul so'rash mumkin bo'lgan yo'llar (1–8, 10–14-raqamlar)
 
-**1. Davlat organiga tashabbusli loyiha.** Loyiha bevosita hokimlik yoki vazirlikka beriladi, jamoatchilik kengashi 10 ish kunida baholaydi. 25 balldan kamida 21 olsa, shartnoma tanlovsiz tuzilishi mumkin. Nega birinchi: tanlov kutilmaydi, raqobat yo'q. **Hozir topshirsak, o'tmaymiz:** hokimlikka taklifimiz 16 ball (o'z hisobimiz), hujjatlar bilan 21–22. Vazirlikka taklifning bahosi yangilanyapti.
+**1. Davlat organiga tashabbusli loyiha.** Loyiha bevosita hokimlik yoki vazirlikka beriladi, jamoatchilik kengashi 10 ish kunida baholaydi. 25 balldan kamida 21 olsa, shartnoma tanlovsiz tuzilishi mumkin. Nega birinchi: tanlov kutilmaydi, raqobat yo'q. **Hozir topshirsak, o'tmaymiz:** hokimlikka taklifimiz 16 ball (o'z hisobimiz), hujjatlar bilan 21–22. Ikkala to'plamning ichki bahosi 100 dan 69.
 
 To'siq: pul organning byudjetdan tashqari mablag'idan beriladi, borligini avval og'zaki bilish kerak. «Hamkorlik maydoni» hisoboti qabul qilinmaguncha topshirilmaydi. Yakuniy baho past chiqsa, pulning yarmi qaytariladi: hokimlik loyihasida 120 mln so'mcha (TAXMINIY). Kerak: kovorking natijalari, buyurtma yopilgani haqida hujjat, ustav, guvohnoma, soliq ma'lumotnomasi. [Yozuv](../fondlar/tashabbusli-loyiha-davlat-organi.md)
 
-Vazirlikda ikkinchi, kichikroq yo'l ham bor. 203-son qaror nogironligi bor odamlar bilan ishlaydigan NNTlarga 88 mln so'mgacha buyurtmani nazarda tutadi. Amalda ishlayotgani tekshirilmagan, to'plami yozilyapti. Vazirlikka ikkalasidan bittasi beriladi ([yozuv](../fondlar/bandlik-jamgarmasi-nogironlik-buyurtmasi.md)).
+Vazirlikda ikkinchi, kichikroq yo'l ham bor. 203-son qaror nogironligi bor odamlar bilan ishlaydigan NNTlarga 88 mln so'mgacha buyurtmani nazarda tutadi. Amalda ishlayotgani tekshirilmagan, [to'plami](../arizalar/bandlik-jamgarmasi-nogironlik-buyurtmasi/00-xulosa-uz.md) tayyor (68 ball). Vazirlikka ikkalasidan bittasi beriladi ([yozuv](../fondlar/bandlik-jamgarmasi-nogironlik-buyurtmasi.md)).
 
-**2. «Ayollar daftari» va «Yoshlar daftari» grantlari.** Loyiha bitta mahallada kamida uch ayol yoki uch yoshga ish berishi kerak. Pul kichik, lekin har mahallada alohida g'olib bo'ladi. Ayollar tanlovi 2026-yilda o'tgan va 25 mingdan ortiq loyiha yig'gan. 2027-yil e'loni hali yo'q, muddat nizomdan: ayollarga yanvar oxiri (31-yanvar — yakshanba, amalda 29-yanvar), yoshlarga aprel oxiri. To'siq: qarorda «nodavlat tashkilotlar» deyilgan, NNT alohida aytilmagan. Buni tuman xotin-qizlar bo'limi tasdiqlashi kerak. Shuning uchun to'plam ayolning o'zi ariza berishini tavsiya qiladi: unga pul emas, jihoz beriladi, assotsiatsiya maslahat beradi. To'plam bahosi yangilanyapti. Kerak: mahalla, uch rozi odam, smeta. [Yozuv](../fondlar/daftar-jamgarmalari-loyiha-grantlari.md)
+**2. «Ayollar daftari» va «Yoshlar daftari» grantlari.** Loyiha bitta mahallada kamida uch ayol yoki uch yoshga ish berishi kerak. Pul kichik, lekin har mahallada alohida g'olib bo'ladi. Ayollar tanlovi 2026-yilda o'tgan va 25 mingdan ortiq loyiha yig'gan. 2027-yil e'loni hali yo'q, muddat nizomdan: ayollarga yanvar oxiri (31-yanvar — yakshanba, amalda 29-yanvar), yoshlarga aprel oxiri. To'siq: qarorda «nodavlat tashkilotlar» deyilgan, NNT alohida aytilmagan. Buni tuman xotin-qizlar bo'limi tasdiqlashi kerak. Shuning uchun to'plam ayolning o'zi ariza berishini tavsiya qiladi: unga pul emas, jihoz beriladi, assotsiatsiya maslahat beradi. To'plam bahosi 68 ball. Kerak: mahalla, uch rozi odam, smeta. [Yozuv](../fondlar/daftar-jamgarmalari-loyiha-grantlari.md)
 
 Uchinchi shunday jamg'arma — «Saxovat va ko'mak»: uch muhtoj odamga ish, muddati ham o'sha. 2027-yilda tanlov o'tishi tasdiqlanmagan ([yozuv](../imkoniyatlar/2027-01-31-saxovat-va-komak-loyiha-granti.md)).
 
@@ -74,7 +74,7 @@ Uchinchi shunday jamg'arma — «Saxovat va ko'mak»: uch muhtoj odamga ish, mud
 
 **12. Yevropa Ittifoqi, fuqarolik jamiyati tanlovi.** Hozir ochiq eng katta tanlov, muddati 29-yanvar, juma. Yetakchi emas, sherik bo'lish tavsiya etiladi: bitta grant hajmi tajribamizdan ancha katta. **Ishchi fikri: endi ehtimoli past.** Sherik izlash qarori 24-dekabrga rejalangan edi, u kun o'tdi. Bir oy qoldi, orada yangi yil bayrami; kuchli yetakchilar jamoasini tuzib bo'lgan bo'lishi mumkin (taxmin). Qarorni 5-yanvargacha qiling: yo 2–3 tashkilotga xat ketadi, yo tayyor matn keyingi tanlovga qoladi. Xat ketsa, yozma rozilikni 12-yanvargacha kutamiz. Keyingi tanlov sanasi noma'lum. [Tanlov yozuvi](../imkoniyatlar/2027-01-29-yevropa-ittifoqi-fuqarolik-jamiyati.md)
 
-**13. Latviya taraqqiyot hamkorligi tanlovi.** Arizani Latviya tashkiloti beradi, lekin loyiha davlatidan sherik bo'lishi shart; O'zbekiston 2026-yilgi ro'yxatda bor edi. Birinchi qadam — 11-yanvarda taklif xatlari. Birinchisi Baltic Education and Development Centre uyushmasiga: 2026-yilda u O'zbekistondagi loyihasiga shu tanlovdan pul olgan. 5-fevralgacha yozma rozilik bo'lmasa, 2027-yil o'tkazib yuboriladi. Pul O'zbekistonga o'tkazilishi mumkinligi noma'lum. To'plam bahosi yangilanyapti. [Yozuv](../fondlar/latviya-taraqqiyot-hamkorligi-grantlari.md)
+**13. Latviya taraqqiyot hamkorligi tanlovi.** Arizani Latviya tashkiloti beradi, lekin loyiha davlatidan sherik bo'lishi shart; O'zbekiston 2026-yilgi ro'yxatda bor edi. Birinchi qadam — 11-yanvarda taklif xatlari. Birinchisi Baltic Education and Development Centre uyushmasiga: 2026-yilda u O'zbekistondagi loyihasiga shu tanlovdan pul olgan. 5-fevralgacha yozma rozilik bo'lmasa, 2027-yil o'tkazib yuboriladi. Pul O'zbekistonga o'tkazilishi mumkinligi noma'lum. To'plam bahosi 67 ball. [Yozuv](../fondlar/latviya-taraqqiyot-hamkorligi-grantlari.md)
 
 **14. Awesome Foundation, nogironlik bo'limi.** Istalgan davlatdan ariza olinadi, shakli qisqa. Lekin raqobat kuchli: 2026-yil mayigacha taxminan 120 arizadan bittasi pul olgan. Matn tayyor, rejamiz — 1–10-fevral. To'siq: nogironligi bor odamlar boshqaradigan loyiha ustun turadi, bunday hamkor hali yo'q. Foydasi pulda emas: katta loyihalarga kerak hamkorni kichik ishda sinab ko'ramiz. [Yozuv](../fondlar/awesome-foundation.md)
 
@@ -113,13 +113,14 @@ Hammasida bitta savol ochiq: bular xorijiy mablag'ni kelishish tartibiga tushadi
 **Pul bermaydi, tanitadi:**
 
 - Raqamli loyihalar uchun xalqaro WSIS mukofoti, **12-martgacha**: vakansiyalar portali uchun, [matn tayyor](../arizalar/wsis-mukofotlari/00-xulosa-uz.md). Portalni markaz topshirgani ma'qul. Sanalgan natija bo'lmasa, topshirilmaydi.
-- HundrED, **1-maygacha**: to'garak kamida bir yil ishlagan va 1000 dan ortiq bolani qamragan bo'lishi shart ([yozuv](../fondlar/hundred-global-collection.md)).
+- HundrED, **1-maygacha**: to'garak kamida bir yil ishlagan va 1000 dan ortiq bolani qamragan bo'lishi shart ([to'plam](../arizalar/hundred-global-collection/00-xulosa-uz.md)).
+- UNESCO-UNEVOC kasb ta'limi mukofoti, **28-fevralgacha**: nogironligi bor yoshlar uchun sun'iy intellekt kursi. Bir yil ishlagani hujjat bilan tasdiqlansa, markaz topshiradi ([to'plam](../arizalar/unesco-unevoc-tvet-innovatsiya-mukofoti/00-xulosa-uz.md)).
 - AI for Good mukofoti, 15-yanvar – **31-mart**: foydasi isbotlangan sun'iy intellekt yechimlariga; hozir topshiradigan ishimiz ko'rinmaydi ([yozuv](../fondlar/ai-for-good-impact-awards.md)).
 - Zero Project: nogironlik bo'yicha ishlayotgan yechimlarga, oxirgi qabul 2026-yil may–iyunda bo'lgan ([yozuv](../fondlar/zero-project-mukofoti.md)).
 
 **Pul beradi, hozir yopiq:**
 
-- Yevropa Ittifoqi va BMT Taraqqiyot dasturining (UNDP) korrupsiyaga qarshi kichik grantlari, 6 000 dollargacha: bahorda kutiladi (taxmin). [Matn yozilgan](../arizalar/yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar/00-xulosa-uz.md), bahosi yangilanyapti.
+- Yevropa Ittifoqi va BMT Taraqqiyot dasturining (UNDP) korrupsiyaga qarshi kichik grantlari, 6 000 dollargacha: bahorda kutiladi (taxmin). [Matn tayyor](../arizalar/yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar/00-xulosa-uz.md), bahosi 70 ball.
 - UNDPning boshqa kichik grantlari, 8 000 dollargacha: mavzusi ayollar bandligi, lekin 2026-yilda shu sohada besh yillik tajriba so'ralgan ([yozuv](../fondlar/undp-ozbekiston-kichik-grantlar.md)).
 - AQSh almashinuv dasturlari bitiruvchilari jamg'armasi (AEIF), 5 000–35 000 dollar: arizani kamida ikki bitiruvchi beradi, assotsiatsiya sherik bo'ladi. 2026-yilda 8-aprel – 6-may ([yozuv](../fondlar/aqsh-aeif-bitiruvchilar-fondi.md)).
 - Xalqaro migratsiya tashkiloti: 2024-yildan beri nodavlat tashkilotlarga besh e'lon chiqqan ([yozuv](../fondlar/iom-ozbekiston-nnt-tanlovlari.md)).
@@ -128,8 +129,6 @@ Hammasida bitta savol ochiq: bular xorijiy mablag'ni kelishish tartibiga tushadi
 
 ## Arizalarimiz qanchalik tayyor
 
-13 ariza to'plami mustaqil baholangan: hozir 64–74 ball. 75 — bizning ichki chegaramiz, donorniki emas.
-
-Yana beshtasining bahosi yangilanyapti: vazirlikka tashabbusli loyiha, nogironlik buyurtmasi, «Ayollar daftari», Latviya va korrupsiyaga qarshi grant.
+30 ariza to'plamining hammasi mustaqil baholangan: 28 tasi 61–74 ball, ikki mukofot (HundrED va UNESCO-UNEVOC) 53–54 ball. 75 — bizning ichki chegaramiz, donorniki emas. [Hammasi bitta jadvalda](../arizalar/README.md).
 
 Qolgan ball ikki narsaga bog'liq: tashkilot haqidagi [sakkizta javob](../SAVOLLAR.md) va har arizaning o'z hujjatlari (markaz majburiyati, hamkor xati, narx takliflari). Nima qilish kerakligi — [15 ta harakat](EGASI-UCHUN.md).

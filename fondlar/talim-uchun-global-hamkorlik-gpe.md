@@ -17,7 +17,7 @@ keyingi_muddat: null
 ariza_tili: [noaniq]
 ariza_usuli: null
 royxatdan_otish: null
-manbalar: 
+manbalar:
   - "https://www.globalpartnership.org/where-we-work/uzbekistan"
 tekshirilgan: 2026-12-29
 ishonch: past

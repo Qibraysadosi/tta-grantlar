@@ -23,12 +23,13 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 59
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01]
 ---
 
 ## Qisqacha
-WorldSkills — kasb mahorati bo'yicha xalqaro harakat va chempionatlar tashkiloti. Uning 2020-yil 30-noyabrdagi yangiligiga ko'ra, Bosh assambleya O'zbekistonni yangi a'zo qilib tasdiqlagan. Bu olti yil oldingi ma'lumot: a'zolikning hozirgi tartibi tekshirilmadi.
+WorldSkills — kasb mahorati bo'yicha xalqaro harakat va chempionatlar tashkiloti. Uning 2020-yil 30-noyabrdagi yangiligiga ko'ra, O'zbekiston uchta yangi a'zoning biri bo'lgan. Bu olti yil oldingi ma'lumot: a'zolikning hozirgi tartibi tekshirilmadi.
 
 ## Kim ariza bera oladi
 A'zolik WorldSkills Uzbekistan va ishchi kasblarni rivojlantirish hamda ommalashtirish uyushmasi (Association of Development and Popularization of Working Professions) orqali yuritilishi yozilgan. Boshqa NNTlar qanday qatnashishi aytilmagan.
@@ -36,16 +37,16 @@ A'zolik WorldSkills Uzbekistan va ishchi kasblarni rivojlantirish hamda ommalash
 **Mahalliy NNT uchun xulosa: noaniq.**
 
 ## Nimani moliyalashtiradi va qancha
-Bu grant dasturi emas: summa, o'z hissa va ariza haqida ma'lumot yo'q. Foydasi — xalqaro kasb standartlari, chempionatlar va o'qituvchilar tajribasi. Maqolada mamlakatda olti ko'nikma bo'yicha birinchi milliy chempionat o'tgani va Toshkentda sinov o'quv markazi rejasi aytilgan.
+Bu grant dasturi emas: summa, o'z hissa va ariza haqida ma'lumot yo'q. Foydasi xalqaro kasb standartlari va chempionatlarga yaqinlashish bo'lishi mumkin (taxmin). Maqolada mamlakatda olti ko'nikma bo'yicha birinchi milliy chempionat o'tgani va Toshkentda sinov o'quv markazi rejasi aytilgan.
 
 ## Qanday ariza beriladi
 Ariza tartibi yo'q. Qatnashish uchun milliy a'zo tashkilotning hozirgi chempionat va hamkorlik shartlarini topish kerak.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
-O'zbekistonga a'zolikka o'tishda WorldSkills Russia yordam bergani yozilgan (2020).
+Birinchi milliy chempionatni WorldSkills Russia qo'llab-quvvatlagani yozilgan (2020).
 
 ## UZTIRA uchun
-K01 (kasbga o'qitish): UZTIRA o'quvchilarini milliy chempionatga tayyorlashda milliy a'zo bilan hamkorlik qilishi mumkin. Bu pul keltirmaydi, obro' va standart beradi.
+K01 (kasbga o'qitish): hamkor o'quv markazlari o'quvchilarini milliy chempionatga tayyorlashda milliy a'zo bilan hamkorlik qilishi mumkin. Bu pul keltirmaydi.
 
 | Mezon | Ball | Dalil |
 |---|---|---|

@@ -177,11 +177,11 @@ Sanalgan son bo'lmasa, mukofotga topshirmaymiz.
 **Yanvar:**
 
 - 4–8-yanvar — Latviya arizasi uchun o'n tadbirkorga besh savol.
+- 8-yanvar, juma — [UNESCOning kasb ta'limi mukofoti](../arizalar/unesco-unevoc-tvet-innovatsiya-mukofoti/00-xulosa-uz.md) uchun markaz bitta hujjatni topadi: nogironligi bor yoshlarga sun'iy intellekt darslari 2026-yil 28-fevraldan oldin boshlanganmi. Boshlangan bo'lsa, 5-fevralgacha natija sanaladi, markaz 26-fevralda topshiradi. Bo'lmasa, to'xtaymiz.
 - 11-yanvar, dushanba — Latviya tashkilotlariga [taklif xati](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/10-kuzatuv-xati.md). Birinchisi — Baltic Education and Development Centre: u O'zbekistondagi loyihaga pul olgan. 5-fevralgacha (juma) rozilik bo'lmasa, to'xtaymiz.
 - 20-yanvar, chorshanba — [Fransiya jamg'armasining](../fondlar/fransiya-fid-innovatsiya-jamgarmasi.md) inglizcha onlayn savol-javobi. Bitta savol: tayyorlov granti qachon ochiladi. O'zbekiston ro'yxatda bor, bu 29-dekabrda tasdiqlandi ([manba](../konsepsiyalar/dalillar/onlayn-kurslar-korigi.md)).
 - 22-yanvar, juma — Google'ga [savol xati](../arizalar/google-ad-grants/10-kuzatuv-xati.md): bepul reklama O'zbekistonda ochiqmi. Oldin uztira.uz domeni kimning nomida ekanini tekshiring.
 - 20-yanvar, chorshanba — [«Yashil tashabbuslar» jamg'armasi](../fondlar/yashil-tashabbuslar-jamgarmasi.md) sahifasi: ekologik loyihalar tanlovi 2026-yilda 20-yanvarda ochilgan edi (norasmiy manba).
-- 29-yanvar, juma — hamkor markaz bitta kurs natijasini sanab beradi: nechta odam bitirgan, nechtasi ishga kirgan. Son bo'lsa, markaz 26-fevralgacha [UNESCOning kasb ta'limi mukofotiga](../imkoniyatlar/2027-02-28-unesco-unevoc-tvet-mukofoti.md) topshiradi.
 - Har hafta — [Kanada jamg'armasi](../fondlar/kanada-cfli.md) sahifasi (2026-yilda qabul 30-aprelda yopilgan). Har oy — Fransiya jamg'armasi sahifasi.
 
 **Fevraldan maygacha:**
@@ -194,4 +194,4 @@ Sanalgan son bo'lmasa, mukofotga topshirmaymiz.
 
 ---
 
-Qaysi imkoniyat nima beradi — [TOP-20](TOP-20.md). Butun yil rejasi — [strategiya](STRATEGIYA.md). Har loyiha g'oyasiga qaysi fond mos — [jadvallar](MOS-FONDLAR.md).
+Inglizcha xatga imzo qo'yishdan oldin [o'zbekcha matnini](../arizalar/XATLAR-OZBEKCHA.md) o'qing. Qaysi imkoniyat nima beradi — [TOP-20](TOP-20.md). Butun yil rejasi — [strategiya](STRATEGIYA.md). Har loyiha g'oyasiga qaysi fond mos — [jadvallar](MOS-FONDLAR.md).

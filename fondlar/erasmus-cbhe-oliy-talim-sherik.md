@@ -17,7 +17,7 @@ keyingi_muddat: 2027-02-09
 ariza_tili: [noaniq]
 ariza_usuli: "Yevropa Ittifoqining moliyalash va tanlovlar portali"
 royxatdan_otish: null
-manbalar: 
+manbalar:
   - "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-higher-education"
 tekshirilgan: 2026-12-29
 ishonch: orta

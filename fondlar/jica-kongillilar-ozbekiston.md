@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 69
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K06, K12]
 ---
 
@@ -45,7 +46,7 @@ Sahifada tartib hujjati hamda ingliz va rus tilidagi Word shakllari berilgan. Mu
 O'zbekistonga 2024-yil aprelgacha 362 ko'ngilli yuborilgan (277 nafari yosh, 85 nafari tajribali). Qaysi tashkilotlarda ishlagani sahifada topilmadi.
 
 ## UZTIRA uchun
-K06 (sun'iy intellekt savodxonligi) va K12 (yoshlar bandligi va tadbirkorligi) mos kelishi mumkin: axborot texnologiyalari, marketing yoki biznes bo'yicha ko'ngilli kurslarga yordam beradi. Hamkorlik dasturi (JPP) boshqa yozuvda.
+K06 (sun'iy intellekt savodxonligi) va K12 (yoshlar bandligi va tadbirkorligi) mos kelishi mumkin: axborot texnologiyalari, marketing yoki biznes bo'yicha ko'ngilli kurslarga yordam berishi mumkin. Hamkorlik dasturi (JPP) boshqa yozuvda.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
@@ -59,6 +60,6 @@ K06 (sun'iy intellekt savodxonligi) va K12 (yoshlar bandligi va tadbirkorligi) m
 | **Jami** | **69** | |
 
 ## Xavf va cheklovlar
-NNT qabul qiluvchi tashkilot bo'la olmasligi mumkin. Ko'ngilli kelishi uzoq davom etishi mumkin (taxmin). Ochilgan nusxa 2026-yil noyabrda saqlangan.
+NNT qabul qiluvchi tashkilot bo'la olmasligi mumkin. Ko'ngilli kelishi uzoq davom etishi mumkin (taxmin). Sahifa oxirgi marta 2025-yil 12-iyunda o'zgartirilgan, ko'ngillilar soni eskirgan bo'lishi mumkin.
 
 Aniqlash kerak: NNT yoki nodavlat o'quv markazi so'rov bera oladimi; qabul muddati; qabul qiluvchining xarajati; o'quv dasturlariga kim yuboriladi.

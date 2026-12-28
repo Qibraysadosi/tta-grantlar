@@ -17,7 +17,7 @@ keyingi_muddat: null
 ariza_tili: [noaniq]
 ariza_usuli: "platforma; ro'yxatdan o'tish shartlari ko'rilmadi"
 royxatdan_otish: null
-manbalar: 
+manbalar:
   - "https://epale.ec.europa.eu/en"
 tekshirilgan: 2026-12-29
 ishonch: past

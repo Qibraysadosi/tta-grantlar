@@ -17,7 +17,7 @@ keyingi_muddat: null
 ariza_tili: [noaniq]
 ariza_usuli: "nemis sherik tashkilot FöPro dasturi orqali topshiradi"
 royxatdan_otish: null
-manbalar: 
+manbalar:
   - "https://bengo.engagement-global.de/"
 tekshirilgan: 2026-12-29
 ishonch: past
