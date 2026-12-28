@@ -1,6 +1,6 @@
 # Mantiqiy ramka: «Kasb va ish: ishsiz va ehtiyojmand ayollar uchun qisqa kurslar»
 
-> TAXMINIY reja. Ko'rsatkich raqami (1–8) [03](03-toliq-ariza.md)-, 5-bo'lim va [07-fayldagi](07-monitoring.md) bilan bir xil. Ish raqamlari — 03-fayl, 6-bo'lim.
+> TAXMINIY reja. Ko'rsatkich raqami (1–8) arizaning 5-bo'limidagi va Monitoring ilovasidagi bilan bir xil. Ish raqamlari — arizaning 6-bo'limida.
 
 | Daraja | Mazmuni | Ko'rsatkich | Boshlanishi | Maqsad | Nima tasdiqlaydi | Shart |
 |---|---|---|---|---|---|---|
@@ -24,16 +24,17 @@
 
 ## Ishlar va resurs
 
-| Natija | Ishlar | Byudjet satrlari |
+| Natija | Ishlar | Byudjetdagi xarajat |
 |---|---|---|
-| 1 | 1.1 talab ko'rigi · 1.2 markazlar tanlovi · 1.3 qabul · 1.4 kurs · 1.5 sharoit · 1.6 sinov | B1–B4, B7, C2–C8, D1, D2 |
-| 2 | 2.1 modul · 2.2 amaliyot · 2.3 asbob · 2.4 kuzatuv | A2, B5, B6, B8, C1 |
-| 3 | 3.1 tekshiruv · 3.2 hisobot va topshirish | A3, D3, D4, E1, E2 |
+| 1 | 1.1 talab ko'rigi · 1.2 markazlar tanlovi · 1.3 qabul · 1.4 kurs · 1.5 sharoit · 1.6 sinov | kurs, material, xona, sinov; bolalar xonasi, yo'lkira, sug'urta, moslashuv; uchrashuv va e'lon |
+| 2 | 2.1 modul · 2.2 amaliyot · 2.3 asbob · 2.4 kuzatuv | maslahatchilar, ish boshlash moduli va daftari, amaliyot ustozi, asbob |
+| 3 | 3.1 tekshiruv · 3.2 hisobot va topshirish | buxgalter, mustaqil tekshiruvchi, audit, aloqa, safar |
 
-Loyiha rahbari (A1) hamma natijaga ishlaydi.
+Loyiha rahbari hamma natijaga ishlaydi.
 
 ## Izohlar
 
 - **Sakkizta asosiy ko'rsatkich** raqam bilan berilgan, qolganlari — ish bajarilganini ko'rsatadigan oddiy sanoq.
-- **Boshlanishi.** Qabul sharti bo'yicha qatnashchida muntazam ish bo'lmaydi, shuning uchun 5- va 6-ko'rsatkich noldan boshlanadi. Loyihasiz ham ish topadiganlar bor: ular zaxira ro'yxatidagilar bilan solishtirib taxmin qilinadi (07-fayl).
+- **Boshlanishi.** Qabul sharti bo'yicha qatnashchida muntazam ish bo'lmaydi, shuning uchun 5- va 6-ko'rsatkich noldan boshlanadi. Loyihasiz ham ish topadiganlar bor: ular zaxira ro'yxatidagilar bilan solishtirib taxmin qilinadi (Monitoring ilovasi).
+- **Oldin davlat puliga o'qiganlar** uch shart birga bajarilsa qabul qilinadi: oldingi kursi tugaganiga kamida 12 oy o'tgan; bandlik bo'limi ro'yxatida hozir ham ishsiz; loyihada boshqa kasbni tanlaydi. Bunday qatnashchilar 150 kishidan 30 nafardan oshmaydi, soni har hisobotda alohida satrda beriladi.
 - **Ajratish.** Odam haqidagi har bir son jinsi, yoshi (18–30, 31–45, 46 va katta), nogironligi va kasbi bo'yicha beriladi. Guruhda 5 kishidan kam chiqsa, son boshqa guruhga qo'shib ko'rsatiladi.

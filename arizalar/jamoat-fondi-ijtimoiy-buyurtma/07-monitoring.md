@@ -13,7 +13,7 @@ Raqamlar 03-, 04- va 06-fayllardagi bilan bir xil.
 | 3 | Kursni tugatganlar: 120 | 30 dars kunining kamida 24 tasiga kelgan va sinovda 100 dan kamida 71 ball olgan | davomat; amaliy sinov varag'i | 19- va 31-hafta | mustaqil ekspert |
 | 4 | Kelishuvdagi o'rinlar: 60, kamida 8 ish beruvchi | ish beruvchi imzolagan qog'ozda soni va kasbi yozilgan o'rin | kelishuvlar | 3-oy oxiri, 5-oyda yangilanadi | rahbar, tekshiruvchi tasdiqlaydi |
 | 5 | Loyiha yakunida ishlayotganlar: 48 | quyidagi to'rt shartga mos bitiruvchi | qo'ng'iroq, uchrashuv, ish hujjati | 39-hafta | mustaqil tekshiruvchi |
-| 6 | Kursdan olti oy keyin ishlayotganlar: 36 | o'sha ta'rif | qo'ng'iroq va hujjat | loyihadan 1 oy keyin (1-oqim) va 4 oy keyin (2-oqim) | assotsiatsiya, o'z vaqti hisobidan |
+| 6 | Kursdan olti oy keyin ishlayotganlar: 36 | o'sha ta'rif | qo'ng'iroq va hujjat | loyihadan 1 oy keyin (1-oqim) va 4 oy keyin (2-oqim) | assotsiatsiya, o'z vaqti hisobidan; rozilik berganlar ro'yxatini bandlik bo'limi rasmiy ish yozuvi bilan solishtiradi |
 | 7 | Vaucher bilan ustma-ust tushganlar: 0 | loyiha davrida vaucher yoki boshqa davlat puli bilan ham o'qigan qatnashchi | bandlik bo'limi ro'yxati bilan solishtirish | qabuldan oldin, kursning 2-haftasi, yakuniy to'lovdan oldin | bo'lim va tekshiruvchi |
 | 8 | So'rovga javob berganlar: 96 | uch xil kundagi qo'ng'iroqning biriga javob bergan bitiruvchi | qo'ng'iroqlar jurnali | 39-hafta | mustaqil tekshiruvchi |
 
@@ -22,6 +22,8 @@ Raqamlar 03-, 04- va 06-fayllardagi bilan bir xil.
 20 soatdan kam yoki hujjatsiz ishlayotganlar alohida satrda, sababi bilan ko'rsatiladi: ular maqsadga qo'shilmaydi, lekin yashirilmaydi ham. Mavsumiy ish to'rt shartga mos kelsa sanaladi va «mavsumiy» deb belgilanadi.
 
 **Hisob.** Foiz hamma bitiruvchidan olinadi: 48 ÷ 120 = 40 foiz. Javob bermagan odam ayirib tashlanmaydi. Boshqacha hisoblansa (48 ÷ 96), foiz sun'iy ravishda 50 ga chiqadi.
+
+**Oldin davlat puliga o'qiganlar** uch shart birga bajarilsa qabul qilinadi: oldingi kursi tugaganiga kamida 12 oy o'tgan; bandlik bo'limi ro'yxatida hozir ham ishsiz; loyihada boshqa kasbni tanlaydi. Bunday qatnashchilar 150 kishidan 30 nafardan oshmaydi, soni har hisobotda alohida satrda beriladi.
 
 ## Loyihasiz nima bo'lar edi
 

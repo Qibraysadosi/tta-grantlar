@@ -1,26 +1,26 @@
 kod,guruh,satr,birlik,miqdor,birlik_narxi,jami,valyuta,asos,belgi
-A1,A,"Loyiha rahbari, to'liq stavka",oy,9,11000000,99000000,UZS,"N01, soliqlar bilan; hamma ish",TAXMINIY
-A2,A,Ishga joylashtirish maslahatchilari,stavka/oy,10,6500000,65000000,UZS,"N09; biri to'liq stavkada 8 oy (2–9-oy), ikkinchisi yarim stavkada 4 oy (2-, 3-, 7- va 8-oy): 8 + 2; 1.3-, 2.1–2.4-ishlar",TAXMINIY
-A3,A,"Buxgalter, yarim stavka",oy,9,4000000,36000000,UZS,"N03, soliqlar bilan; 3.2-ish",TAXMINIY
-B1,B,Kasb o'qituvchisi (markaz shartnomasida),akademik soat,1350,60000,81000000,UZS,N05; 10 guruh × 135 soat; 1.4-ish,TAXMINIY
-B2,B,"O'quv xonasi, jihozi bilan (markaz shartnomasida)",xona/oy,12.5,6000000,75000000,UZS,N10; 5 kasb × yarim xona (haftasiga 3 kun) × 5 oy; 1.4-ish,TAXMINIY
-B3,B,O'quv materiali (markaz shartnomasida),kishi,150,250000,37500000,UZS,N14; 1.4-ish,TAXMINIY
-B4,B,"Mashq, modul, sinov va maslahat xonasi",xona/oy,2.5,6000000,15000000,UZS,"N10; yarim xona × 5 oy; 1.6-, 2.1-ishlar",TAXMINIY
-B5,B,Ish boshlash moduli: amaliyotchi trenerlar,akademik soat,150,60000,9000000,UZS,N05; 10 guruh × 15 soat; 2.1-ish,TAXMINIY
-B6,B,"Ish boshlash daftari, chop etish",nusxa,150,35000,5250000,UZS,N46; 2.1-ish,TAXMINIY
-B7,B,Yakuniy sinov eksperti (markazda ishlamaydi),kun,12,700000,8400000,UZS,N23; 10 guruh × 1 kun + qayta sinov 2 kun; 1.6-ish,TAXMINIY
-B8,B,Ish joyidagi amaliyot ustozi,soat,200,60000,12000000,UZS,"N05; 60 kishi, 6 kishiga bitta ustoz: 10 × 5 kun × 4 soat; 2.2-ish",TAXMINIY
-C1,C,Kasb asboblari to'plami,to'plam,90,1200000,108000000,UZS,"N13; sartarosh, vizajist va tikuvchi: 6 guruh × 15 kishi; 2.3-ish",TAXMINIY
-C2,C,"Yo'lkira, kelgan kuni uchun",kishi/kun,3300,15000,49500000,UZS,N15; 100 kishi × 30 dars kuni + 60 kishi × 5 amaliyot kuni; 1.5-ish,TAXMINIY
-C3,C,Bolalar xonasi qarovchisi,xona/oy,10,4500000,45000000,UZS,"N17; 2 xona × 5 oy, bittadan qarovchi; ikkinchi katta odam loyihadan haq olmaydi; 1.5-ish",TAXMINIY
-C4,C,Bolalar xonasi jihozi va xavfsizlik to'plami,xona,2,7500000,15000000,UZS,N27 + N41: 5 000 000 + 2 500 000; 1.5-ish,TAXMINIY
-C5,C,Baxtsiz hodisadan sug'urta,kishi,150,100000,15000000,UZS,N35; kurs va amaliyot davri; 1.5-ish,TAXMINIY
-C6,C,Imo-ishora tili tarjimoni,soat,150,150000,22500000,UZS,N08; bitta guruhning hamma darsi: 135 + 15 soat; 1.5-ish,TAXMINIY
-C7,C,"Yordamchi vosita: quloqchin, klaviatura, dastur",kishi,10,500000,5000000,UZS,N29; 1.5-ish,TAXMINIY
+A1,A,"Loyiha rahbari, to'liq stavka",oy,9,11000000,99000000,UZS,"soliqlar bilan; hamma ish",TAXMINIY
+A2,A,Ishga joylashtirish maslahatchilari,stavka/oy,10,6500000,65000000,UZS,"biri to'liq stavkada 8 oy (2–9-oy), ikkinchisi yarim stavkada 4 oy (2-, 3-, 7- va 8-oy): 8 + 2; 1.3-, 2.1–2.4-ishlar",TAXMINIY
+A3,A,"Buxgalter, yarim stavka",oy,9,4000000,36000000,UZS,"soliqlar bilan; 3.2-ish",TAXMINIY
+B1,B,Kasb o'qituvchisi (markaz shartnomasida),akademik soat,1350,60000,81000000,UZS,10 guruh × 135 soat; 1.4-ish,TAXMINIY
+B2,B,"O'quv xonasi, jihozi bilan (markaz shartnomasida)",xona/oy,12.5,6000000,75000000,UZS,5 kasb × yarim xona (haftasiga 3 kun) × 5 oy; 1.4-ish,TAXMINIY
+B3,B,O'quv materiali (markaz shartnomasida),kishi,150,250000,37500000,UZS,1.4-ish,TAXMINIY
+B4,B,"Mashq, modul, sinov va maslahat xonasi",xona/oy,2.5,6000000,15000000,UZS,"yarim xona × 5 oy; 1.6-, 2.1-ishlar",TAXMINIY
+B5,B,Ish boshlash moduli: amaliyotchi trenerlar,akademik soat,150,60000,9000000,UZS,10 guruh × 15 soat; 2.1-ish,TAXMINIY
+B6,B,"Ish boshlash daftari, chop etish",nusxa,150,35000,5250000,UZS,2.1-ish,TAXMINIY
+B7,B,Yakuniy sinov eksperti (markazda ishlamaydi),kun,12,700000,8400000,UZS,10 guruh × 1 kun + qayta sinov 2 kun; 1.6-ish,TAXMINIY
+B8,B,Ish joyidagi amaliyot ustozi,soat,200,60000,12000000,UZS,"60 kishi, 6 kishiga bitta ustoz: 10 × 5 kun × 4 soat; 2.2-ish",TAXMINIY
+C1,C,Kasb asboblari to'plami,to'plam,90,1200000,108000000,UZS,"sartarosh, vizajist va tikuvchi: 6 guruh × 15 kishi; 2.3-ish",TAXMINIY
+C2,C,"Yo'lkira, kelgan kuni uchun",kishi/kun,3300,15000,49500000,UZS,100 kishi × 30 dars kuni + 60 kishi × 5 amaliyot kuni; 1.5-ish,TAXMINIY
+C3,C,Bolalar xonasi qarovchisi,xona/oy,10,4500000,45000000,UZS,"2 xona × 5 oy, bittadan qarovchi; ikkinchi katta odam loyihadan haq olmaydi; 1.5-ish",TAXMINIY
+C4,C,Bolalar xonasi jihozi va xavfsizlik to'plami,xona,2,7500000,15000000,UZS,5 000 000 + 2 500 000; 1.5-ish,TAXMINIY
+C5,C,Baxtsiz hodisadan sug'urta,kishi,150,100000,15000000,UZS,kurs va amaliyot davri; 1.5-ish,TAXMINIY
+C6,C,Imo-ishora tili tarjimoni,soat,150,150000,22500000,UZS,bitta guruhning hamma darsi: 135 + 15 soat; 1.5-ish,TAXMINIY
+C7,C,"Yordamchi vosita: quloqchin, klaviatura, dastur",kishi,10,500000,5000000,UZS,1.5-ish,TAXMINIY
 C8,C,Ko'chma pandus va olinadigan tutqich,to'plam,1,5000000,5000000,UZS,"taxmin, narx jadvalida yo'q; 1.5-ish",TAXMINIY
-D1,D,"Ish beruvchilar uchrashuvi va «ish kuni»: choy, yengil ovqat",kishi/kun,120,35000,4200000,UZS,"N16; 4 tadbir × 30 kishi; 1.1-, 2.1-ishlar",TAXMINIY
-D2,D,E'lon va targ'ibot,oy,3,3000000,9000000,UZS,"N21; 2-, 3- va 4-oy; 1.3-ish",TAXMINIY
-D3,D,Mustaqil tekshiruvchi,kun,20,900000,18000000,UZS,N04; 3.1-ish,TAXMINIY
-D4,D,Tashqi audit,loyiha,1,25000000,25000000,UZS,N20; 3.2-ish,TAXMINIY
-E1,E,Aloqa va bank,oy,9,400000,3600000,UZS,N42; 3.2-ish,TAXMINIY
-E2,E,"Rahbarning viloyat markaziga safari: hokimlik, bank",safar,39,60000,2340000,UZS,"N38; haftasiga bir marta, 39 hafta; jamoa tumanda ishlaydi",TAXMINIY
+D1,D,"Ish beruvchilar uchrashuvi va «ish kuni»: choy, yengil ovqat",kishi/kun,120,35000,4200000,UZS,"4 tadbir × 30 kishi; 1.1-, 2.1-ishlar",TAXMINIY
+D2,D,E'lon va targ'ibot,oy,3,3000000,9000000,UZS,"2-, 3- va 4-oy; 1.3-ish",TAXMINIY
+D3,D,Mustaqil tekshiruvchi,kun,20,900000,18000000,UZS,3.1-ish,TAXMINIY
+D4,D,Tashqi audit,loyiha,1,25000000,25000000,UZS,3.2-ish,TAXMINIY
+E1,E,Aloqa va bank,oy,9,400000,3600000,UZS,3.2-ish,TAXMINIY
+E2,E,"Rahbarning viloyat markaziga safari: hokimlik, bank",safar,39,60000,2340000,UZS,"haftasiga bir marta, 39 hafta; jamoa tumanda ishlaydi",TAXMINIY

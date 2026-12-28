@@ -1,6 +1,6 @@
 # Kuzatuv xati: ijtimoiy buyurtma mavzusi bo'yicha taklif
 
-> LOYIHA — YUBORILMAGAN. Faqat tashkilot rahbari o'zi yuboradi: «Hamkorlik maydoni» buyurtmasi yopilgach, mart oyida, 15-apreldan kechiktirmay. Bo'sh chiziqlarga (____) tuman nomi va sonlar [03-fayldan](03-toliq-ariza.md) (bosh jadval va 3.3-band) ko'chiriladi. Sonlar hali olinmagan bo'lsa, ikkinchi xatboshining birinchi gapi o'chiriladi; olingan bo'lsa, 2-so'rov o'chiriladi. Bu xat pul so'ramaydi: mavzu taklif qiladi.
+> LOYIHA — YUBORILMAGAN.
 
 [EGASI TO'LDIRADI: xat sanasi va chiqish raqami]
 
@@ -16,12 +16,14 @@ Tumanda ____ nafar ayol ishsiz sifatida ro'yxatda turibdi, 2026-yilda ulardan __
 
 2026-yilda shunga yaqin buyurtmalarni Navoiy viloyati hokimligi (150 kishi, 800 mln so'm, 14 ariza), Surxondaryo viloyati hokimligi (1,5 mlrd so'm, 7 ariza) va Kambag'allikni qisqartirish va bandlik vazirligi (1,5 mlrd so'm, 18 ariza) bergan ([fond ro'yxati](https://ngo.gov.uz/contests/social-orders)).
 
-Assotsiatsiyaning Toshkent viloyati bo'linmasi hokimligingiz buyurtmasi bilan Nurafshon shahrida «Hamkorlik maydoni» kovorking markazini ochgan. Ikki narsani oldindan aytamiz: raisimiz o'quv markazlariga rahbarlik qiladi yoki ular bilan bog'liq; tanlov e'lon qilinsa, assotsiatsiya boshqa tashkilotlar qatori ariza bermoqchi. Shuning uchun tavsifga faqat bizga yoki shu markazlarga mos keladigan shart kiritmadik.
+Hokimlikdan pul so'ralmaydi: buyurtmani Jamoat fondi moliyalashtiradi, hokimlik o'z ulushini faqat xohlasa qo'shadi. Hokimlikning ishi — mavzuni platformaga kiritish, markazlar tanloviga kuzatuvchi ajratish va natijani har chorakda ko'rish. Yakunda hokimlik mustaqil tekshirilgan uch javobni oladi: qaysi kasbda necha kishi ishlayapti, bir kishi qanchaga tushdi, vaucher kimga yetmadi. Qonunga ko'ra buyurtma kelgusi moliya yili uchun beriladi. 2026-yilda tanlov 22-iyunda e'lon qilingan; bu mavzu 2027-yil yozida chiqadimi yoki 2028-yilda, fonddan aniqlanadi. Ikkala holda ham tavsif o'zgarmaydi, narx va sanalar yangilanadi.
+
+Assotsiatsiyaning Toshkent viloyati bo'linmasi hokimligingiz buyurtmasi bilan Nurafshon shahrida «Hamkorlik maydoni» kovorking markazini ochgan. Undan [TAXMIN 150 · kovorking_odam] kishi va [TAXMIN 12 · kovorking_tashkilot] tashkilot foydalangan. [EGASI TO'LDIRADI: hisobot qabul qilingan sana]. Bir betlik ma'lumot ilova qilinadi. Ikki narsani oldindan aytamiz: raisimiz o'quv markazlariga rahbarlik qiladi yoki ular bilan bog'liq (taklif qilinayotgan besh kasbdan to'rttasi u yerda ham o'qitiladi); tanlov e'lon qilinsa, assotsiatsiya boshqa tashkilotlar qatori ariza bermoqchi. Shuning uchun tavsifga faqat bizga yoki shu markazlarga mos keladigan shart kiritmadik.
 
 Sizdan so'raymiz:
 
 1. mavzuni ko'rib chiqish va ma'qul bo'lsa, 15-maygacha fond platformasi orqali yuborish;
-2. tuman bandlik bo'limidan to'rtta sonni aniqlashda yordam berish: ishsiz ayollar, vaucher olganlar, rad etilganlar, reyestrdagi markazlar;
+2. tuman bandlik bo'limidan beshta sonni aniqlashda yordam berish: ishsiz ayollar, vaucher olganlar, rad etilganlar, reyestrdagi markazlar, vaucher bilan kurs tugatganlardan olti oydan keyin ishlayotganlar;
 3. savollar uchun mas'ul xodimni belgilash.
 
 Hurmat bilan,
@@ -46,19 +48,7 @@ O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA)
 | **Natija** | 120 kishi kursni tugatadi; loyiha yakunida 48 nafari hujjatli ishda; olti oydan keyin kamida 36 nafari ishlaydi |
 | **Muddat** | 9 oy. Mablag' shu moliya yilida ishlatilishi shart bo'lsa — 4 oy, bir oqimda |
 | **Summa** | 800 mln so'mgacha (TAXMINIY) |
-| **Summa asosi** | kishi boshiga 5,3 mln so'm: Navoiy viloyati hokimligining 2026-yilgi 150 kishilik buyurtmasi darajasi. Bizning hisob — 770,3 mln so'm: kurs va sinov 28 foiz, qatnashish sharoiti 20, kasb asbobi 14, ishga yo'l 12, boshqaruv va nazorat 25 foiz |
+| **Summa asosi** | kishi boshiga 5,3 mln so'm: Navoiy viloyati hokimligining 2026-yilgi 150 kishilik buyurtmasi darajasi. Bizning hisob — 770,3 mln so'm: kurs va sinov 28,2 foiz, qatnashish sharoiti 20,4, kasb asbobi 14,0, ishga yo'l 12,4, boshqaruv va nazorat 25,0 foiz |
 | **Buyurtmachi hissasi** | ixtiyoriy: byudjetdan tashqari mablag'dan 20 foizgacha ([qonun, 21-modda](https://lex.uz/docs/-2468214)) yoki o'quv xonasi va bolalar xonasi |
 | **Ijrochiga shartlar** | nodavlat notijorat tashkilot; o'quv markazlari ochiq tanlov bilan olinadi; ularga bog'liqligini oshkor qiladi; vaucher bilan o'qiyotgan odam qabul qilinmaydi |
 | **Ishni qabul qilish** | davomat, sinov varaqasi va ish hujjati bo'yicha; sonlarni ijrochiga va markazga bog'liq bo'lmagan odam tekshiradi |
-
----
-
-## Vazirlikka yuborilsa
-
-| Joyi | O'zgarish |
-|---|---|
-| Kimga | Kambag'allikni qisqartirish va bandlik vazirligiga |
-| Uchinchi xatboshi | boshiga: «Vazirlik 2026-yilda qishloq ayollarini kasbga o'qitishga buyurtma bergan (15/4). Shu ishni vaucher yetmaydigan ayollar bilan davom ettirishni taklif qilamiz» |
-| To'rtinchi xatboshi | «hokimligingiz buyurtmasi bilan» o'rniga «Toshkent viloyati hokimligi buyurtmasi bilan» |
-| Hudud | bitta tuman yoki vazirlik tanlagan hududlar; 150 kishidan ko'p bo'lsa, summa 05-fayldagi jadvaldan |
-| Tashabbusli loyiha (K01) ham berilgan bo'lsa | bir gap qo'shiladi: u loyiha vaucher bilan o'qiydiganlarga yordam, bu mavzu vaucher yetmaydiganlarga kurs |

@@ -1,13 +1,13 @@
-# Ariza qolipi: «Kasb va ish: ishsiz va ehtiyojmand ayollar uchun qisqa kurslar»
+# Kasb va ish: ishsiz va ehtiyojmand ayollar uchun qisqa kurslar
 
-> Holati: LOYIHA, topshirilmagan. 2027-yilgi buyurtma hali e'lon qilinmagan (2026-12-29), platformadagi ariza shakli ko'rilmagan. E'lon chiqqach, matn bir hafta ichida moslanadi: [01-fayl](01-talablar.md), «Moslash». Hamma maqsad va summa — TAXMINIY reja, erishilgan natija emas.
+> LOYIHA, topshirilmagan. Hamma maqsad va summa — TAXMINIY reja, erishilgan natija emas.
 
 | | |
 |---|---|
 | Tanlov | davlat ijtimoiy buyurtmasi, 2027; raqami va nomi e'londan olinadi |
 | Hudud | [EGASI TO'LDIRADI: viloyat va tuman; e'lon chiqqach — buyurtmada ko'rsatilgani]. Matnda — «tuman» |
 | Qatnashchilar | 150 kishi: ishsiz va ehtiyojmand, kamida 120 nafari ayol |
-| Muddat | 9 oy, Parlament komissiyasi qarori kunidan (taxmin: 2026-yilgi kasb kurslari buyurtmalarining muddati ko'rinmadi) |
+| Muddat | 9 oy, Parlament komissiyasi qarori kunidan |
 | So'raladigan summa | 770 290 000 so'm — TAXMINIY |
 
 ## 1. Qisqacha
@@ -24,11 +24,11 @@ So'raladigan summa — 770 290 000 so'm (TAXMINIY), kishi boshiga 5,14 mln so'm.
 
 O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) — nodavlat notijorat tashkilot (NNT). 2021-yilda ro'yxatdan o'tgan, 2022-yilda qayta ro'yxatdan o'tgan. Raisi — Shohrux Yerjanov, sayti — uztira.uz. Arizani beradi: [EGASI TO'LDIRADI: assotsiatsiyaning o'zi yoki Toshkent viloyati bo'linmasi; bo'linma alohida yuridik shaxsmi].
 
-**Shu dasturdagi tajriba.** 2026-yilda assotsiatsiyaning Toshkent viloyati bo'linmasi 15/23-buyurtmani yutgan: Nurafshon shahridagi «Hamkorlik maydoni» kovorking markazi, 340 mln so'm, 4 oy, 8 arizadan bittasi ([tanlov sahifasi][t118]). Qaror 19-avgustda chiqqan, markaz 29-sentabrda ochilgan. Natijasi: [EGASI TO'LDIRADI: tugagan sana; hisobot qabul qilingani va buyurtma yopilganini ko'rsatadigan hujjat; markazdan foydalangan odam va tashkilotlar soni]. Bu tajriba buyurtmani yutish va ishga tushirishni ko'rsatadi, kasbga o'qitishni emas.
+**Shu dasturdagi tajriba.** 2026-yilda assotsiatsiyaning Toshkent viloyati bo'linmasi 15/23-buyurtmani yutgan: Nurafshon shahridagi «Hamkorlik maydoni» kovorking markazi, 340 mln so'm, 4 oy, 8 arizadan bittasi ([tanlov sahifasi][t118]). Qaror 19-avgustda chiqqan, markaz 29-sentabrda ochilgan, ya'ni qarordan ochilishgacha 41 kun o'tgan. Hokimlik va «NNT va do'stlik uyi» bilan kelishuvlar imzolangan, nodavlat notijorat tashkilotlaridan o'nga yaqin taklif olingan. Markazdan [TAXMIN 150 · kovorking_odam] kishi va [TAXMIN 12 · kovorking_tashkilot] tashkilot foydalangan. [EGASI TO'LDIRADI: tugagan sana; hisobot qabul qilingani va buyurtma yopilganini ko'rsatadigan hujjat]. Bu tajriba buyurtmani yutish va ishga tushirishni ko'rsatadi, kasbga o'qitishni emas.
 
 **Kasbga o'qitish va bandlik.** Assotsiatsiyaning o'z tajribasi: [EGASI TO'LDIRADI: nima qilingan, yili, necha kishi; bo'lmasa — «bu yo'nalishdagi birinchi loyihamiz»]. Shu sababli darsni tanlovdan o'tgan markazlar o'tadi. Assotsiatsiya o'zi javob beradigan ish boshqa: odamlarni ochiq mezon bilan tanlash, qatnashish sharoiti, ish beruvchilar bilan kelishuv, natijani tekshirtirish.
 
-**Hajm.** [EGASI TO'LDIRADI: doimiy xodimlar soni va oxirgi ikki yil byudjeti]. Bu loyiha birinchi buyurtmadan 2,3 baravar katta. Shuning uchun to'liq stavkadagi rahbar, alohida hisob-kitob, har oqimda mustaqil tekshiruv va tashqi audit ko'zda tutilgan.
+**Hajm.** Haq oladigan doimiy xodimlar — [TAXMIN 3 · xodimlar_soni] kishi. Byudjet: 2025-yilda [TAXMIN 90 · byudjet_2025] mln so'm, 2026-yilda [TAXMIN 430 · byudjet_2026] mln so'm. Bu loyiha birinchi buyurtmadan 2,3 baravar katta. Shuning uchun to'liq stavkadagi rahbar, alohida hisob-kitob, har oqimda mustaqil tekshiruv va tashqi audit ko'zda tutilgan.
 
 ## 3. Muammo
 
@@ -42,31 +42,32 @@ O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) �
 
 ### 3.2. Vaucher bor, nega u yetmaydi
 
-Davlat ishsiz odamga kasb kursi uchun vaucher beradi va kurs haqini markazga to'laydi ([527-son qaror][vaucher], 2025). Vaucher yetgan joyda bu loyiha kerak emas. Lekin u to'rt guruhga yetmaydi:
+Davlat ishsiz odamga kasb kursi uchun vaucher beradi va kurs haqini markazga to'laydi ([527-son qaror][vaucher], 2025). Tizim 2025-yil 1-fevraldan Toshkent shahri va Samarqand viloyatida sinalgan, keyin barcha hududlarga yoyish ko'zda tutilgan, sanasi yozilmagan (1-band). Shu tumanda vaucher ishlaydimi — noma'lum, bandlik bo'limidan so'raladi [EGASI TO'LDIRADI: javob — qaysi sanadan beriladi yoki hali berilmaydi]. Vaucher yetgan joyda bu loyiha kerak emas. Lekin u to'rt guruhga yetmaydi:
 
 | Kim | Qarorda nima deyilgan | Loyihada |
 |---|---|---|
-| Bepul kursda o'qib bo'lgan, lekin ishsiz | bepul o'qish bir marta beriladi (14-band) | qabul qilinadi |
+| Bepul kursda o'qib bo'lgan, lekin ishsiz | bepul o'qish bir marta beriladi (14-band) | 4.5-banddagi uch shart bilan, 30 nafargacha |
 | Avtomatik tekshiruvdan o'tmagan yoki oz bo'lsa ham rasmiy daromadi bor, masalan mavsumiy ishdan | huquqni avtomatik tekshiruv belgilaydi, ish qidiruvchida rasmiy daromad bo'lmasligi kerak (10–11-bandlar) | muntazam ishi bo'lmasa, qabul qilinadi |
 | Tumanida reyestrga kirgan markaz yoki kerakli kasb yo'q | pul faqat reyestrdagi markazga to'lanadi (3-, 4-, 8-bandlar); boshqa tumanda ham o'qish mumkin (12-band), lekin har kuni qatnash kerak | kurs tumanning o'zida |
-| Vaucher olishi mumkin, lekin bolasi yoki yo'li sabab qatnay olmaydi | vaucher kurs xarajatini qoplaydi (22-band); bola qarovi va yo'lkira kirishi ko'rinmadi [TEKSHIRILSIN: bandlik bo'limi] | bittasini tanlaydi: vaucher yoki loyiha (4.5-band) |
+| Vaucher olishi mumkin, lekin bolasi yoki yo'li sabab qatnay olmaydi | vaucher kurs xarajatini qoplaydi (22-band) | bittasini tanlaydi: vaucher yoki loyiha (4.5-band) |
 
-Yana bir farq: qarorda bitiruvchini ishga joylash markazning majburiyati sifatida ko'rinmadi, faqat uch tomonlama shartnoma tuzilsa, ish beruvchi kamida olti oy ish bilan ta'minlashni zimmasiga oladi (17-band). Bu loyihada esa asosiy natija — ish.
+Yana bir farq: qarorda ish beruvchi faqat uch tomonlama shartnoma tuzilsa, kamida olti oylik ishni zimmasiga oladi (17-band). Bu loyihada ish — asosiy natija, u har bir bitiruvchi bo'yicha sanaladi.
 
 ### 3.3. Tumandagi ahvol
 
-Yuqoridagi raqamlar butun mamlakat haqida. Loyiha shu tumanga kerakligini to'rt son ko'rsatadi:
+Yuqoridagi raqamlar butun mamlakat haqida. Loyiha shu tumanga kerakligini besh son ko'rsatadi:
 
 1. ro'yxatdagi ishsizlar, shundan ayollar;
 2. 2026-yilda vaucher so'raganlar va olganlar;
 3. rad etilganlar va bepul o'qish huquqidan foydalanib bo'lganlar;
-4. tumandagi reyestrga kirgan markazlar va ular o'qitadigan kasblar.
+4. tumandagi reyestrga kirgan markazlar va ular o'qitadigan kasblar;
+5. vaucher bilan kurs tugatganlarning nechasi olti oydan keyin ishlayotgani.
 
-[EGASI TO'LDIRADI: tuman bandlik bo'limi bergan shu to'rt son, sanasi va xat raqami].
+[EGASI TO'LDIRADI: tuman bandlik bo'limi bergan shu besh son, sanasi va xat raqami].
+
+Demak, tumanda vaucher yetmagan kamida [EGASI TO'LDIRADI: son] ishsiz bor, 150 o'rin ularning [EGASI TO'LDIRADI: foiz] foizini qamraydi.
 
 To'siqlarni ayollarning o'zi qanday ko'radi: [EGASI TO'LDIRADI: tumandagi kamida 10 ishsiz ayol bilan suhbat: bola, yo'l, asbob, oila va boshqa to'siqni necha nafari aytgan].
-
-> *Qolip izohi, topshirishdan oldin o'chiriladi.* Sonlar vaucher hamma so'raganga yetayotganini ko'rsatsa, bu ariza berilmaydi yoki kurssiz, faqat ishga joylashtirish qismi bilan beriladi. Suhbatda boshqa to'siq ko'proq chiqsa, 1.5-ish shunga qarab o'zgaradi.
 
 ### 3.4. Nega kurs bilan ishga yo'l birga
 
@@ -79,6 +80,8 @@ Asbob haqida dalil kam: Ruandada kursga naqd pul qo'shish qo'shimcha foyda berma
 ### 3.5. Dasturga mosligi
 
 2026-yilda shu mavzuda uchta buyurtma chiqqan: qishloq ayollarini kasbga o'qitish (1,5 mlrd so'm), Jarqo'rg'onda ishsizlarni kasbga o'qitish (1,5 mlrd so'm), Karmanada 150 ayol va yoshga qisqa kurs (800 mln so'm) ([ro'yxat][buyurtmalar]). Bu loyiha odam soni va summasi bo'yicha uchinchisiga eng yaqin.
+
+Bandlik — davlat maqsadi: 2026-yilda 1 mln kishini doimiy ish bilan ta'minlash rejalashtirilgan ([Prezident Murojaatnomasi, 2026][murojaat]). Milliy chegara bo'yicha kambag'allik 2021-yildagi 17,0 foizdan 2025-yilda 5,8 foizga tushgan, shundan 9 foiz punkti bandlik va ish haqi o'sishi hisobiga ([Bandlik vazirligi, Jahon banki hisoboti haqida, 2026][bv]). Loyiha shu yo'lni vaucher yetmagan ayollarga ochadi.
 
 ## 4. Maqsadli guruh va tanlash
 
@@ -107,7 +110,7 @@ Homiladorlik, turmush va farzand rejasi so'ralmaydi, eri yoki ota-onasining ruxs
 | Ijtimoiy reyestrdagi oila a'zosi | 3 |
 | Bolasini yolg'iz tarbiyalaydi yoki nogironligi bor odamni parvarishlaydi | 2 |
 | Nogironligi bor | 2 |
-| Bepul o'qish huquqidan foydalanib bo'lgan yoki vaucher rad etilgan | 2 |
+| Vaucher rad etilgan yoki tumanda mos vaucher kursi yo'q | 2 |
 | Kasb-hunar ma'lumoti yo'q | 1 |
 
 Ball teng chiqsa, arizachilar oldida ochiq qur'a tashlanadi. «Ishga oson joylashadi» degan mezon yo'q: bunday odamlar kursni loyihasiz ham topadi.
@@ -120,9 +123,10 @@ Ball teng chiqsa, arizachilar oldida ochiq qur'a tashlanadi. «Ishga oson joylas
 4. Ro'yxatni uch kishilik qabul hay'ati tasdiqlaydi: loyiha rahbari, bandlik bo'limi yoki mahalla vakili, nogironligi bor shaxslar tashkiloti vakili (ikkalasining roziligi olinadi).
 5. Qolganlar zaxira ro'yxatiga yoziladi. Birinchi ikki haftada kursni tashlagan odamning o'rni zaxiradan to'ldiriladi.
 
-### 4.5. Bir odamga ikki marta to'lanmaydi
+### 4.5. Bir vaqtda ikki manbadan to'lanmaydi
 
 - **Avval vaucher.** Vaucherga haqli va tumanda mos kursi bor odamga vaucher arizasini to'ldirishda yordam beriladi. Uni tanlasa, loyihadan joy olmaydi.
+- **Oldin davlat puliga o'qiganlar.** Bunday odam uch shart birga bajarilsa qabul qilinadi: oldingi kursi tugaganiga kamida 12 oy o'tgan; bandlik bo'limi ro'yxatida hozir ham ishsiz; loyihada boshqa kasbni tanlaydi. Bunday qatnashchilar 150 kishidan 30 nafardan oshmaydi, soni har hisobotda alohida satrda beriladi.
 - **Uch tekshiruv.** Ro'yxat, odamning roziligi bilan, bandlik bo'limidagi vaucher ro'yxati bilan solishtiriladi: qabuldan oldin, kursning ikkinchi haftasida va markazga yakuniy to'lovdan oldin.
 - **Markaz majburiyati.** Loyiha guruhi vaucher guruhi bilan qo'shilmaydi, bitta dars ikki hisobotga yozilmaydi. Markaz vaucher guruhlari ro'yxatini tekshiruvchiga ochib beradi.
 - **Ustma-ust odam chiqsa,** uning o'rni uchun markazga pul to'lanmaydi, to'langani qaytariladi, holat o'sha chorak hisobotida yoziladi.
@@ -143,24 +147,24 @@ Ball teng chiqsa, arizachilar oldida ochiq qur'a tashlanadi. «Ishga oson joylas
 | 3 | Kursni tugatganlar | 0; markazlarning oldingi foizi tanlovda olinadi | 120 (80 foiz) | 5- va 8-oy boshi | markazda ishlamaydigan ekspert |
 | 4 | Yozma kelishuvdagi ish o'rinlari | 0 | 60, kamida 8 ish beruvchi | 3-oy | rahbar; tekshiruvchi tasdiqlaydi |
 | 5 | Loyiha yakunida ishlayotgan bitiruvchilar | 0 (qabul sharti) | 48 (40 foiz) | 9-oy | mustaqil tekshiruvchi |
-| 6 | Kursdan olti oy keyin ishlayotganlar | 0 | 36 (30 foiz) | loyihadan 1 va 4 oy keyin | assotsiatsiya, o'z hisobidan |
+| 6 | Kursdan olti oy keyin ishlayotganlar | 0 | 36 (30 foiz) | loyihadan 1 va 4 oy keyin | assotsiatsiya so'raydi, rozilik berganlar ro'yxatini bandlik bo'limi rasmiy ish yozuvi bilan solishtiradi |
 | 7 | Vaucher bilan ustma-ust tushgan qatnashchi | — | 0 | uch marta | bandlik bo'limi ro'yxati, tekshiruvchi |
 | 8 | So'rovga javob bergan bitiruvchilar | — | 96 (80 foiz) | 9-oy | mustaqil tekshiruvchi |
 
 **«Ishlayotgan»** — to'rt shartga birga mos bitiruvchi: ishni kurs boshlangach topgan; kamida bir oydan beri haftasiga kamida 20 soat haq yoki daromad uchun ishlaydi; uni o'quv markazi yoki assotsiatsiya ishga olmagan; ish hujjati ko'rilgan. O'z ishini yuritayotgan odam ham kiradi. 20 soatdan kam yoki hujjatsiz ishlayotganlar alohida satrda ko'rsatiladi.
 
-**Nega shu sonlar.** Tugatish: 15 kishilik guruhdan 12 nafari. Tanlovda qatnashgan har markaz o'zining oldingi foizini beradi; u 75 foizdan past bo'lsa, maqsad shartnomadan oldin qayta ko'riladi. Ish: 120 bitiruvchidan 96 nafari so'rovga javob beradi va ularning yarmi to'rt shartga mos keladi deb olindi — 48. Olti oydan keyin mavsumiy ishlar tugashi va parvarish sabab bir qismi kamayadi — 36. Bular ehtiyotkor taxmin, o'lchangan natija emas. Buyurtmada yuqoriroq foiz so'ralsa, u ish beruvchilarning yozma kelishuvi yetgandagina yoziladi.
+**Nega shu sonlar.** Tugatish: 15 kishilik guruhdan 12 nafari. Tanlovda qatnashgan har markaz o'zining oldingi foizini beradi; u 75 foizdan past bo'lsa, maqsad shartnomadan oldin qayta ko'riladi. Ish: 120 bitiruvchidan 96 nafari so'rovga javob beradi va ularning yarmi to'rt shartga mos keladi deb olindi — 48. Tarkibi (TAXMINIY): yollanma kasblarda (tikuvchilik, ofis va buxgalteriya) 48 bitiruvchidan 24 nafari, o'zi uchun ishlanadigan kasblarda (sartaroshlik, vizaj, mobilografiya) 72 bitiruvchidan 24 nafari. Kelishuvdagi 60 o'rinning kamida 32 tasi yollanma kasblarga, qolgani salon, do'kon va ustaxonalarga olinadi. Kursni boshlagan 150 kishiga nisbatan bu 32 foiz, olti oydan keyin 24 foiz. 20 soatdan kam yoki hujjatsiz ishlayotganlar bunga kirmaydi, ular alohida satrda beriladi. Olti oydan keyin mavsumiy ishlar tugashi va parvarish sabab bir qismi kamayadi — 36. Bular ehtiyotkor taxmin, o'lchangan natija emas. Buyurtmada yuqoriroq foiz so'ralsa, u ish beruvchilarning yozma kelishuvi yetgandagina yoziladi.
 
 ## 6. Ishlar
 
-Oy raqami — komissiya qarori kunidan. Raqamlar [04](04-mantiqiy-ramka.md)-, [05](05-byudjet.md)- va [06](06-ish-rejasi.md)-fayllardagi bilan bir xil.
+Oy raqami — komissiya qarori kunidan.
 
 ### 1-natija: 150 kishi kasb o'rganadi
 
 **1.1. Talab ko'rigi va ish beruvchilar bilan kelishuv.** Rahbar tumandagi kamida 15 ish beruvchi bilan uchrashadi va kamida 8 tasi bilan yozma kelishuv tuzadi: nechta o'rin, qanday ko'nikma, amaliyotga necha kishi. Maqsad — 60 o'rin. Yollanib ishlanadigan kasb (tikuvchilik, ofis va buxgalteriya) kamida ikki ish beruvchi birga 8 o'rin bergandan keyin ochiladi. O'zi uchun ishlanadigan kasblarda (sartaroshlik, vizaj, mobilografiya) tumandagi beshta ustadan narx, mijoz soni va xarajat so'raladi. 1-oqim uchun shu ikki yollanma kasbga 16 o'rin 8-haftagacha kerak. Kelishuv ishga olish va'dasi emas, buni qatnashchi ham biladi.
 *Mas'ul:* rahbar. *Vaqti:* 1–3-oy, 5-oyda yangilanadi.
 
-Dastlabki kasblar, har biri ikki guruh: sartaroshlik; vizaj; tikuvchilik; ofis dasturlari va buxgalteriya asoslari; mobilografiya va onlayn savdo. Talab ko'rigida tasdiqlanmagani almashtiriladi. Hamshiralik, massaj va elektromontyorlik taklif qilinmaydi: 135 soatlik kursdan keyin ishlash uchun diplom yoki ruxsat yetishi noma'lum [TEKSHIRILSIN].
+Dastlabki kasblar, har biri ikki guruh: sartaroshlik; vizaj; tikuvchilik; ofis dasturlari va buxgalteriya asoslari; mobilografiya va onlayn savdo. Talab ko'rigida tasdiqlanmagani almashtiriladi. Sog'liq va elektr xavfsizligiga bog'liq kasblar (hamshiralik, massaj, elektromontyorlik) qisqa kursga kiritilmadi.
 
 **1.2. Markazlarni ochiq tanlash.** Besh lot, kamida ikki markaz, tartibi — 8-bo'limda.
 *Mas'ul:* tanlov hay'ati va boshqaruv organi, raissiz. *Vaqti:* 1–2-oy.
@@ -173,7 +177,7 @@ Dastlabki kasblar, har biri ikki guruh: sartaroshlik; vizaj; tikuvchilik; ofis d
 
 **1.5. Qatnashish sharoiti.**
 
-- *Bolalar xonasi* — ikki manzilda, har birida bir vaqtda 10 bolagacha. Avval tuman bog'chasi bilan kelishiladi, bo'lmasa xona markazda ochiladi. Yonida doim ikki tekshirilgan katta odam: loyiha to'laydigan qarovchi va bog'cha yoki markaz xodimi.
+- *Bolalar xonasi* — ikki manzilda, har birida bir vaqtda 10 bolagacha. Avval tuman bog'chasi bilan kelishiladi, bo'lmasa xona rais bilan bog'liq bo'lmagan markazda ochiladi. Yonida doim ikki tekshirilgan katta odam: loyiha to'laydigan qarovchi va bog'cha yoki markaz xodimi.
 - *Yo'lkira* — transport bilan keladigan 100 nafargacha qatnashchiga, kelgan kuni uchun 15 000 so'm.
 - *Moslashuv* — zinasiz kirish markaz uchun shart, ostona qolgan joyga ko'chma pandus; bitta guruhga to'liq imo-ishora tarjimasi; 10 kishiga yordamchi vosita.
 - *Sug'urta* — hamma qatnashchiga, kurs va amaliyot davriga.
@@ -215,17 +219,19 @@ Dastlabki kasblar, har biri ikki guruh: sartaroshlik; vizaj; tikuvchilik; ofis d
 | Himoya mas'uli | loyihadan haq olmaydi | bolalar xonasi, shikoyat va zo'ravonlik xabarlari |
 | Trenerlar, sinov eksperti, tekshiruvchi, tarjimon | shartnoma bo'yicha | 5-, 6-bo'limlarda |
 
-Tajribasi: [EGASI TO'LDIRADI: rahbar, buxgalter va maslahatchilar — ismsiz: lavozimi, necha yil ishlagan, shu sohada nima qilgan]. Rahbar va maslahatchilar o'quv markazlarida ishlamaydi. Maslahatchilar shu tumandan olinadi. Jamoa loyihaning yarim xonasida va markazlarda ishlaydi, alohida ofis so'ralmaydi. Rais loyihadan haq olmaydi.
+Tajriba: loyiha rahbari loyiha yuritishda [TAXMIN 4 · rahbar_tajriba] yil, buxgalter [TAXMIN 6 · hisobchi_tajriba] yil ishlagan. [EGASI TO'LDIRADI: ularning shu sohada qilgan ishi; maslahatchilar — ismsiz: necha yil va qayerda ishlagan]. Rahbar va maslahatchilar o'quv markazlarida ishlamaydi. Maslahatchilar shu tumandan olinadi. Jamoa loyihaning yarim xonasida va markazlarda ishlaydi, alohida ofis so'ralmaydi. Rais loyihadan haq olmaydi.
 
 | Hamkor | Vazifasi | Puli |
 |---|---|---|
 | Buyurtmachi organ | markazlar tanlovida kuzatuvchi, ish beruvchilarni uchrashuvga chaqirish | yo'q |
 | Tuman bandlik bo'limi | vaucher ro'yxatini solishtirish, bo'sh ish o'rinlari | yo'q |
 | Mahallalar | e'lon, uydan chiqmaydigan ayollarga xabar | yo'q |
-| Nogironligi bor shaxslar tashkiloti | qabul hay'ati, tarjimon va moslashuv maslahati | tarjimon haqi C6 satridan |
-| Tuman bog'chasi | bolalar xonasi, ikkinchi katta odam | qarovchi haqi C3 satridan |
-| Kamida 8 ish beruvchi | amaliyot, «ish kuni», bo'sh o'rinlar | faqat ustoz haqi, B8 satridan |
-| Ishga joylashtirish tajribasi bor tashkilot | maslahatchilarni o'rgatadi, ish beruvchilar bilan aloqasini ochadi | alohida pul yo'q; maslahatchilardan biri shu tashkilotdan olinishi mumkin (A2) |
+| Nogironligi bor shaxslar tashkiloti | qabul hay'ati, tarjimon va moslashuv maslahati | tarjimon haqi smetadagi tarjimon satridan |
+| Tuman bog'chasi | bolalar xonasi, ikkinchi katta odam | qarovchi haqi smetadagi qarovchi satridan |
+| Kamida 8 ish beruvchi | amaliyot, «ish kuni», bo'sh o'rinlar | faqat ustoz haqi, smetadagi ustoz satridan |
+| Ishga joylashtirish tajribasi bor tashkilot | maslahatchilarni o'rgatadi, ish beruvchilar bilan aloqasini ochadi | alohida pul yo'q; maslahatchilardan biri shu tashkilotdan olinishi mumkin (maslahatchi satridan) |
+
+**Kimni olamiz.** Rahbar: kamida 3 yil loyiha yuritgan, davlat yoki donor puliga hisobot topshirgan. Maslahatchilardan kamida bittasi: 2 yil ishga joylashtirish yoki kadrlar bo'limida ishlagan. Buxgalter: kamida 3 yil nodavlat tashkilot yoki byudjet hisobini yuritgan. Himoya mas'uli: [EGASI TO'LDIRADI: assotsiatsiyadagi lavozimi, bolalar yoki ayollar bilan ish tajribasi]. Shu talabga mos kelmagan nomzod tayinlanmaydi.
 
 Yozma roziliklar: [EGASI TO'LDIRADI: qaysi hamkor xat bergan va sanasi; topshirishdan oldin kamida bandlik bo'limi, bog'cha, nogironligi bor shaxslar tashkiloti, ishga joylashtirish tajribasi bor tashkilot va uch ish beruvchi].
 
@@ -250,25 +256,30 @@ Har kasb — alohida lot, ikki guruh. Bitta markaz ko'pi bilan uch lot oladi, sh
 
 **Baho, 100 ball:** o'qituvchi tajribasi va oldingi natija — 35; amaliyot bazasi — 25; narx — 20; masofa, bolalar uchun sharoit va kirish — 20.
 
-**Tartib:** e'lon uztira.uz saytida va buyurtmachi kanalida kamida 10 ish kuni turadi. Uch kishilik hay'at baholaydi: tashqi mutaxassis, boshqaruv organining markazlarga aloqasi yo'q a'zosi, loyiha rahbari. Bandlik bo'limi kuzatuvchi sifatida chaqiriladi. Bitta lotga ikkitadan kam taklif kelsa, e'lon bir marta takrorlanadi. Bayonnoma buyurtmachi va fondga ochiq. Shartnomada ikkinchi oqim guruhi birinchisining natijasiga bog'lanadi: 1-oqimda tugatganlar kam bo'lsa, guruh boshqa markazga o'tishi mumkin (07-fayl, chegara qiymatlar).
+**Tartib:** e'lon uztira.uz saytida va buyurtmachi kanalida kamida 10 ish kuni turadi. Uch kishilik hay'at baholaydi: tashqi mutaxassis, boshqaruv organining markazlarga aloqasi yo'q a'zosi, loyiha rahbari. Bandlik bo'limi kuzatuvchi sifatida chaqiriladi. Bitta lotga ikkitadan kam taklif kelsa, e'lon bir marta takrorlanadi. Bayonnoma buyurtmachi va fondga ochiq. Shartnomada ikkinchi oqim guruhi birinchisining natijasiga bog'lanadi: 1-oqimda tugatganlar kam bo'lsa, guruh boshqa markazga o'tishi mumkin (Monitoring ilovasi, chegara qiymatlar).
 
 ### 8.3. Bog'liqlik
 
 Rais Shohrux Yerjanov o'quv markazlariga rahbarlik qiladi yoki ular bilan bog'liq: [EGASI TO'LDIRADI: qaysi markazlar, raisning vazifasi, qaysi biri shu tumanda ishlay oladi]. Ular ishsizlarni davlat vaucheri hisobidan o'qitadi, demak tanlovda qatnashishi mumkin. Shuning uchun:
 
-1. **Loyiha ularsiz ham to'liq bajariladi.** Bog'liq markaz boshqalar bilan teng shartda taklif beradi va hammasi birga ko'pi bilan bitta lot oladi: 38 700 000 so'm, markazlar pulining 20 foizi, butun summaning 5 foizi. Shundan 16 200 000 so'm o'qituvchi haqi, 7 500 000 so'm material, 15 000 000 so'm jihozli xona uchun: markazning o'zida qoladigani — oxirgisi.
+1. **Loyiha ularsiz ham to'liq bajariladi.** Bog'liq markaz boshqalar bilan teng shartda taklif beradi va hammasi birga ko'pi bilan bitta lot oladi: 38 700 000 so'm, markazlar pulining 20 foizi, butun summaning 5 foizi. Shundan 16 200 000 so'm o'qituvchi haqi, 7 500 000 so'm material, 15 000 000 so'm jihozli xona uchun.
 2. **Buyurtmachi yoki fond qarshi bo'lsa,** bog'liq markazlar umuman qatnashmaydi. Reja va summa o'zgarmaydi.
-3. **Rais qarorda yo'q:** mezon tuzish, baholash, shartnoma, qabul va to'lovda qatnashmaydi. Bularni boshqaruv organining markazlarga aloqasi yo'q a'zolari hal qiladi: [EGASI TO'LDIRADI: shunday a'zolar soni; ikkitadan kam bo'lsa, qaysi tashqi mutaxassis qo'shiladi].
+3. **Rais qarorda yo'q:** mezon tuzish, baholash, shartnoma, qabul va to'lovda qatnashmaydi. Bularni boshqaruv organining markazlarga aloqasi yo'q a'zolari hal qiladi. Ular — [TAXMIN 2 · mustaqil_azolar] kishi. [EGASI TO'LDIRADI: ikkitadan kam bo'lsa, qaysi tashqi mutaxassis qo'shiladi].
 4. **Narx.** Bog'liq markaz taklifi eng arzon mustaqil taklifdan qimmat bo'lsa, lot unga berilmaydi.
 5. **Boshqa pul o'tmaydi:** asbob, jihoz, qarovchi, ekspert, tekshiruvchi va yarim xona ijarasi bog'liq tashkilotdan olinmaydi.
 6. **Bilvosita foyda ham cheklanadi:** vaucherga yo'naltirilgan odamga tumandagi hamma markazlar ro'yxati beriladi, bittasi tavsiya qilinmaydi.
+
+7. **Kasb va tuman.** Dastlabki besh kasbdan to'rttasi (sartaroshlik, vizaj, buxgalteriya, mobilografiya) bog'liq markazlarda ham o'qitiladi. Shuning uchun kasblarning yakuniy ro'yxatini va tumanni rais emas, boshqaruv organining markazlarga aloqasi yo'q a'zolari tanlaydi: ish beruvchilar so'rovi va bandlik bo'limi sonlari bo'yicha, bayonnoma bilan.
+8. **Yolg'iz taklif.** Takroriy e'londan keyin ham lotga faqat bog'liq markaz taklif bersa, lot unga berilmaydi: kasb almashtiriladi yoki qo'shni tuman markazi chaqiriladi.
+9. **Jihoz.** Bolalar xonasi bog'liq markazda ochilmaydi, jihoz va pandus loyihadan keyin ham unda qolmaydi.
+10. **Imzo.** Markazlar bilan shartnoma va to'lov hujjatini rais emas, boshqaruv organi ishonchnoma bergan a'zo imzolaydi. Loyiha rahbarini ham shu a'zolar tayinlaydi, u raisning qarindoshi emas.
 
 Bog'liqlik markazlar tanlovi e'lonida ham, bayonnomada ham yoziladi.
 
 ## 9. Inklyuziya va xavfsizlik
 
 - **Nogironlik.** Tashxis emas, kerakli sharoit so'raladi. Eshitmaydigan qatnashchilar bitta guruhga yig'iladi, shunda 150 soatlik tarjima ularning hamma darsiga yetadi.
-- **Bolalar.** Qarovchi oldindan tekshiriladi va yo'riqnomaga imzo qo'yadi. Bola faqat onasi yoki u yozib bergan odamga topshiriladi, ruxsatsiz suratga olinmaydi. Qisqa muddatli bolalar xonasi uchun ruxsat va sanitariya talabi ochilishidan oldin aniqlanadi [TEKSHIRILSIN].
+- **Bolalar.** Qarovchi oldindan tekshiriladi va yo'riqnomaga imzo qo'yadi. Bola faqat onasi yoki u yozib bergan odamga topshiriladi, ruxsatsiz suratga olinmaydi. Xona sanitariya xizmatining yozma talablari bajarilgandan keyin ochiladi.
 - **Uydagi bosim.** Ayolning davomati va daromadi qarindoshlariga aytilmaydi. Zo'ravonlik haqidagi xabar shu kuni himoya mas'uliga beriladi, yordam ayolning roziligi bilan ko'rsatiladi.
 - **Ma'lumot.** Buyurtmachi va fondga sonlar beriladi. Ism faqat qonun yoki shartnoma talab qilgan hujjatlarda bo'ladi.
 - **Shikoyat.** Har xonada raqam va quti turadi, 10 ish kunida javob beriladi, shikoyat qilgan odam kursdan chetlatilmaydi.
@@ -276,9 +287,9 @@ Bog'liqlik markazlar tanlovi e'lonida ham, bayonnomada ham yoziladi.
 
 ## 10. Asosiy xavflar
 
-To'liq ro'yxat — [08-faylda](08-xavflar.md). Loyihani uch narsa yiqitishi mumkin:
+To'liq ro'yxat — Xavflar ilovasida. Loyihani uch narsa yiqitishi mumkin:
 
-- **vaqt ketadi, pul kechikadi:** muddat qaror kunidan sanaladi, shuning uchun birinchi ikki oyga pul ko'p talab qilmaydigan ishlar qo'yilgan;
+- **vaqt ketadi, pul kechikadi:** muddat qaror kunidan sanaladi, 1–2-oydagi ish haqi, 39 750 000 so'm (TAXMINIY), uchun pul kelguncha hozircha manba yo'q: [EGASI TO'LDIRADI: qaysi manbadan to'lanadi yoki shartnomalar birinchi to'lov kunidan tuziladi];
 - **ish beruvchi topilmaydi:** kelishuvsiz yollanma kasb ochilmaydi, o'rniga talab bori olinadi;
 - **vaucher bilan ustma-ust to'lov:** uch tekshiruv va markaz pulini ushlab qolish (4.5-band).
 
@@ -289,20 +300,20 @@ To'liq ro'yxat — [08-faylda](08-xavflar.md). Loyihani uch narsa yiqitishi mumk
 | Kasb, asbob, ish hujjati | bitiruvchilarda; 72 nafarida asbob | o'z daromadi |
 | Kurs dasturi, tanlov va kelishuv namunalari, haqiqiy narx hisobi | buyurtmachida va uztira.uz saytida, bepul | xarajat talab qilmaydi |
 | Vaucherga haqli odamlar uchun kurs | reyestrdagi markazlarda | vaucher, dastur ishlab tursa |
-| Bolalar xonasi jihozi va pandus, 20 000 000 so'm | xona ochilgan bog'cha yoki markazda, bepul foydalanishga | saqlash — qabul qilgan tashkilotda; shartnomada mulk haqidagi qoida bo'lsa, o'sha ustun |
+| Bolalar xonasi jihozi va pandus, 20 000 000 so'm | xona ochilgan bog'cha yoki bog'liq bo'lmagan markazda, bepul foydalanishga | saqlash — qabul qilgan tashkilotda; shartnomada mulk haqidagi qoida bo'lsa, o'sha ustun |
 | Maslahatchi, yo'lkira, qarovchi | **to'xtaydi** | hozircha manba yo'q |
 
 Oxirgi satr bo'yicha va'da bermaymiz: bu xizmatlar buyurtmasiz davom etmaydi. Ularga eng yaqin pul — keyingi buyurtma, vaqt ham bunga yetadi. Loyiha 2027-yil avgustda boshlansa, 1-oqim bo'yicha uch oylik natija 2028-yil mart oxirida tayyor bo'ladi, organ esa yangi buyurtmani 15-maygacha yuboradi. Qaysi kasb ish bergani va bir kishi qancha turgani o'shanda qo'lida bo'ladi.
 
 ## 12. Monitoring va hisobot
 
-Sanaydigan va tekshiradigan odam boshqa-boshqa: markaz o'z natijasini sanamaydi, ishlayotganlarni mustaqil tekshiruvchi hujjat bo'yicha tasdiqlaydi. Javob bermagan bitiruvchi hisobdan chiqarilmaydi, «ishlayapti» deb ham yozilmaydi. Joy yetmay zaxirada qolganlarga ham yakunda shu savol beriladi: loyihasiz ish topganlar qancha ekanini taxminan ko'rsatadi. Ta'riflar, solishtirish cheklovlari va hisobot sanalari — [07-faylda](07-monitoring.md).
+Sanaydigan va tekshiradigan odam boshqa-boshqa: markaz o'z natijasini sanamaydi, ishlayotganlarni mustaqil tekshiruvchi hujjat bo'yicha tasdiqlaydi. Javob bermagan bitiruvchi hisobdan chiqarilmaydi, «ishlayapti» deb ham yozilmaydi. Joy yetmay zaxirada qolganlarga ham yakunda shu savol beriladi: loyihasiz ish topganlar qancha ekanini taxminan ko'rsatadi. Ta'riflar, solishtirish cheklovlari va hisobot sanalari — Monitoring ilovasida.
 
-Loyiha tugagach, 6 oylik so'rov assotsiatsiyaning o'z vaqti hisobidan o'tkaziladi (120 qo'ng'iroq, taxminan 30 soat) va natija buyurtmachi va fondga xat bilan beriladi.
+Loyiha tugagach, 6 oylik so'rov assotsiatsiyaning o'z vaqti hisobidan o'tkaziladi, rozilik berganlar ro'yxati bandlik bo'limi rasmiy ish yozuvi bilan solishtiriladi (120 qo'ng'iroq, taxminan 30 soat) va natija buyurtmachi va fondga xat bilan beriladi.
 
 ## 13. Byudjet izohi
 
-TAXMINIY. To'liq smeta — [05-faylda](05-byudjet.md).
+TAXMINIY. To'liq smeta — Byudjet ilovasida.
 
 | Guruh | So'm | Ulushi, foiz (yaxlitlangan) | Nima uchun |
 |---|---|---|---|
@@ -314,15 +325,16 @@ TAXMINIY. To'liq smeta — [05-faylda](05-byudjet.md).
 | **Jami** | **770 290 000** | **100** | |
 
 - **Kishi boshiga 5 135 267 so'm**, kursning o'zi — 1 290 000 so'm. 2026-yilgi 150 kishilik buyurtmada kishi boshiga 5 333 333 so'm ajratilgan.
+- **Natija narxi.** Loyiha yakunida ishlayotgan bir kishiga 16,0 mln so'm, olti oydan keyin ham ishlayotgan bir kishiga 21,4 mln so'm to'g'ri keladi. Birinchisi 2026-yil yanvar–iyundagi o'rtacha oylik ish haqidan (7,1 mln so'm, [Markaziy bank, 2026][mb]) 2,3 baravar ko'p.
 - **Chegaralar.** Jamoa haqi 26,0 foiz. Jihoz, aloqa, bank va safar qo'shilsa, 29,3 foiz. Qolgan 70,7 foizi — kurs, qatnashchiga yordam, ishga yo'l va nazorat.
-- **O'z hissasi.** Tasdiqlangan hissa hozircha yo'q, shuning uchun ko'rsatilmadi. Xona va bolalar xonasini hokimlik yoki hamkor bepul bersa, so'raladigan summa shuncha kamayadi (05, 3-izoh).
-- **Boshqa hajm.** 440 mln va 1,5 mlrd so'mlik buyurtma uchun hisob — 05-faylda, «Buyurtma hajmi boshqa bo'lsa».
+- **O'z hissasi.** Tasdiqlangan hissa hozircha yo'q, shuning uchun ko'rsatilmadi. Xona va bolalar xonasini mustaqil hamkor bepul bersa, so'raladigan summa shuncha kamayadi (Byudjet ilovasi, 3-izoh).
 
 ## Manbalar
 
-2026-yil 22-dekabrda ochilgan, bu to'plam uchun qayta ochilmagan.
+Hamma manba 2026-yil 22-dekabrda ochilgan.
 
-- Jamoat fondi: [2026-yilgi buyurtmalar ro'yxati][buyurtmalar], [15/23 tanlovi][t118], [ijtimoiy buyurtma nizomi][nizom] (01-10/3-son qaror, 3-ilova, 2025; parchalari ko'rilgan).
+- Jamoat fondi: [2026-yilgi buyurtmalar ro'yxati][buyurtmalar], [15/23 tanlovi][t118], [ijtimoiy buyurtma nizomi][nizom] (01-10/3-son qaror, 3-ilova, 2025).
+- [Prezident Murojaatnomasi][murojaat], 2026; Bandlik vazirligi, [Jahon banki hisoboti haqida][bv], 2026; Markaziy bank, [Mehnat bozori sharhi][mb], 2026-yil II chorak.
 - Vazirlar Mahkamasining 2025-yil 20-avgustdagi 527-son qarori: [vaucher tizimi][vaucher].
 - Yevropa ta'lim jamg'armasi, [Active Labour Market Measures for Youth][ETF], 2026.
 - Jahon banki, [Uzbekistan Country Gender Assessment][JB], 2024; [Enterprise Surveys: Uzbekistan 2024][ES], 2025.
@@ -336,3 +348,6 @@ TAXMINIY. To'liq smeta — [05-faylda](05-byudjet.md).
 [JB]: https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf
 [ES]: https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uzbekistan-2024.pdf
 [JPAL]: https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes
+[murojaat]: https://digital.gov.uz/en/miit/news/view/118635
+[bv]: https://gov.uz/en/bv/news/view/222944
+[mb]: https://cbu.uz/upload/iblock/eea/byt31227jtfblyu22kxqeqj4ogmzvy15/Mehnat-bozori-2026_2-_-lotin-_2_.pdf

@@ -1,0 +1,64 @@
+# Tayyor ariza to'plamlari
+
+Bu jadvalni skript yaratadi (`python3 tools/arizalar.py`), qo'lda tahrirlamang: manbasi — `royxat.csv`.
+
+Jami **29** to'plam. Hech biri yuborilmagan. Har birida o'zbekcha bir betlik xulosa bor: jadvaldagi nomni bosing.
+
+**Ball** — mustaqil o'quvchi qo'ygan baho, 100 dan. Ichki chegaramiz 75. Hozircha hech biri undan o'tmagan: qolgan ball asosan sizdagi ma'lumotga bog'liq ([aniq sonlar jadvali](../tashkilot/aniq-malumotlar.md), [savollar](../SAVOLLAR.md)). Summalar TAXMINIY.
+
+## Yanvarda harakat kerak
+
+Sanasi eng yaqinlari. Avval «Birinchi ish» ustunini bajaring.
+
+| Qachon | To'plam | Qancha | Ball | Birinchi ish |
+|---|---|---|---|---|
+| qabul 10-yanvar, yakshanba | [Nogironligi bor yoshlar subsidiyasi (341-son qaror), hamkor markaz orqali](vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md) | bir yoshga 22 mln so'mgacha | 70 | 30-dekabr: koordinator tayinlang, qisqa e'lonni joylang |
+| o'zimiz qo'ygan sana: 15-yanvar | [«Kelajak kasblari»: hamkor markaz Yoshlar ishlari agentligiga qo'shiladi](kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md) | bir yoshga oyiga 1,76 mln so'mgacha | 72 | bitta markazni tanlang va uning o'n ikki ma'lumotini yig'ing |
+| xat 15-yanvargacha, taklif martda | [Bandlik vazirligiga nogironligi bor yoshlar loyihasi (203-son qaror)](bandlik-jamgarmasi-nogironlik-buyurtmasi/00-xulosa-uz.md) | 87,4 mln so'm | 68 | vazirlikka bitta savol: buyurtma amalda bormi |
+| 29-yanvar, juma | [«Ayollar daftari» granti: uch ayolga ish o'rni](daftar-jamgarmalari-loyiha-grantlari/00-xulosa-uz.md) | 26,3 mln so'm | 68 | 30-dekabr: tuman xotin-qizlar bo'limiga qo'ng'iroq |
+| 29-yanvar, juma | [Yevropa Ittifoqi tanlovi, sherik sifatida](yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md) | 34,6–80,1 ming yevro | 74 | 5-yanvargacha qaror: yetakchi tashkilot izlaymizmi |
+| sanasi yo'q; hisobot qabul qilingach | [Hokimlikka tashabbusli loyiha: «Hamkorlik maydoni»ni kengaytirish](tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) | 241 mln so'm | 69 | 8-yanvargacha savol: 2027-yilda mablag' bormi |
+| sanasi yo'q; hisobot qabul qilingach | [Bandlik vazirligiga tashabbusli loyiha: kasb va ishga joylashtirish](tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md) | 245,9 mln so'm | 69 | 8-yanvargacha savol: 2027-yilda mablag' bormi |
+
+## Fevral–may
+
+Sanasi ma'lum yoki o'tgan yilga qarab taxmin qilingan.
+
+| Qachon | To'plam | Qancha | Ball | Birinchi ish |
+|---|---|---|---|---|
+| 1–10-fevral | [Awesome Foundation, nogironlik bo'limi: imo-ishora tilida to'rt dars](awesome-foundation/00-xulosa-uz.md) | 1 000 dollar | 72 | 8-yanvargacha eshitmaydiganlar tashkilotiga xat |
+| fevral–mart (taxmin) | [Latviya tanlovi, latviyalik yetakchi bilan](latviya-taraqqiyot-hamkorligi-grantlari/00-xulosa-uz.md) | 20,8 ming yevro | 67 | yetakchi tashkilotga xat |
+| 12-mart | [WSIS mukofoti: vakansiyalar portali](wsis-mukofotlari/00-xulosa-uz.md) | pul yo'q, sertifikat | 64 | kim topshiradi: markazmi, assotsiatsiyami |
+| mavzu xati mart–15-aprel; ariza iyun–iyul (taxmin) | [Davlat ijtimoiy buyurtmasi 2027: kasbga o'qitish](jamoat-fondi-ijtimoiy-buyurtma/00-xulosa-uz.md) | 770,3 mln so'm | 66 | tuman bandlik bo'limidan to'rt sonni oling |
+| 28-aprel | [«Yoshlar daftari» granti: uch yoshga ish o'rni](yoshlar-daftari-loyiha-granti/00-xulosa-uz.md) | 25,4 mln so'm | 71 | 15-fevralgacha uch yosh va xona |
+| 30-aprel | [HundrED: bolalar to'garaklari](hundred-global-collection/00-xulosa-uz.md) | pul yo'q, tanilish | 53 | hozir shart emas: ming bola va bir yillik ish kerak |
+| aprel–may (taxmin) | [Yevropa Ittifoqi va UNDP: korrupsiyaga qarshi kichik grant](yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar/00-xulosa-uz.md) | 5,9 ming dollar | 70 | ustavdagi mos maqsad bandini toping |
+| 7-may (rasmiy muddat 15-may) | [Davlat subsidiyasi, 2028-yil uchun](jamoat-fondi-subsidiya/00-xulosa-uz.md) | 179,5 mln so'm | 68 | ustav bandi va buyurtma yopilgani |
+| may–iyun (taxmin) | [Jamoat fondining davlat granti: sun'iy intellekt savodxonligi](jamoat-fondi-davlat-granti/00-xulosa-uz.md) | 167,1 mln so'm | 68 | buyurtma hisoboti qabul qilinsin |
+
+## Doimiy ochiq, pul emas, xizmat beradi
+
+Istagan kuni topshiriladi.
+
+| Qachon | To'plam | Qancha | Ball | Birinchi ish |
+|---|---|---|---|---|
+| doimiy ochiq | [DataCamp: bepul onlayn kurslar](datacamp-donates/00-xulosa-uz.md) | 40 o'rin, bir yil | 67 | yurist javobi va markaz tasdig'i |
+| doimiy ochiq | [Oltita raqamli dastur: OpenAI, Anthropic, Zoom, Slack, Canva, GitHub](bepul-raqamli-vositalar/00-xulosa-uz.md) | bepul yoki chegirma | 73 | guvohnoma, soliq hujjati, ustav |
+| doimiy ochiq | [Google Ad Grants: bepul qidiruv reklamasi](google-ad-grants/00-xulosa-uz.md) | oyiga 10 000 dollarlik reklama | 71 | sayt o'n talabga mosligini tekshiring |
+| doimiy ochiq | [Microsoft: ofis dasturlari](microsoft-nonprofits/00-xulosa-uz.md) | 10 ta litsenziya | 69 | ustavdagi maqsad va a'zolar soni |
+
+## Qabul e'lon qilinishi kutiladi
+
+Matn oldindan tayyor turadi: e'lon chiqqach, shartlar qayta solishtiriladi.
+
+| Qachon | To'plam | Qancha | Ball | Birinchi ish |
+|---|---|---|---|---|
+| o'tgan safar 30-aprelgacha | [Kanada mahalliy tashabbuslar jamg'armasi: ayollar uchun kasb](kanada-cfli/00-xulosa-uz.md) | 42,8 ming Kanada dollari | 72 | hamkor markazning yozma va'dasi |
+| o'tgan safar oktabrda | [Chexiya elchixonasining kichik loyihalari: ayollar](chexiya-elchixonasi-kichik-loyihalar/00-xulosa-uz.md) | 17,1 ming yevro | 71 | hamkor markazning yozma majburiyati |
+| shartnomalar oktabr–martda | [Yaponiya «Kusanone» granti: nogironligi bor yoshlarga jihoz](yaponiya-elchixonasi-kusanone/00-xulosa-uz.md) | 26,6 ming dollar | 68 | elchixonaga 12 savol |
+| keyingi tanlov noma'lum | [BMT Taraqqiyot dasturi: ayollar daromadi](undp-ozbekiston-kichik-grantlar/00-xulosa-uz.md) | 7,8 ming dollar | 67 | besh yillik tajriba dalili |
+| odatda yoz va kuz | [Xalqaro migratsiya tashkiloti tanlovi](iom-ozbekiston-nnt-tanlovlari/00-xulosa-uz.md) | 17,7 ming dollar | 65 | migratsiya bo'yicha tajribali hamkor |
+| keyingi tanlov noma'lum | [GEF kichik grantlari: quyosh va energiya tejash](gef-kichik-grantlar-dasturi/00-xulosa-uz.md) | 29,5 ming dollar | 65 | texnik hamkor xati |
+| 2027-yilda qayta ochiladi | [Fransiya innovatsiyalar jamg'armasi: onlayn kurs sinovi](fransiya-fid-tayyorlov-granti/00-xulosa-uz.md) | 30,8 ming yevro | 68 | ilmiy hamkorning dastlabki xati |
+| portal ochiq, sanasi yo'q | [Schneider Electric jamg'armasi: quyosh va energiya kasblari](schneider-electric-foundation/00-xulosa-uz.md) | 87,4 ming yevro | 58 | O'zbekiston kiradimi: xat bilan so'raladi |
+| sanasi yo'q | [Dubai Cares: yoshlarga kasb va birinchi mijoz](dubai-cares/00-xulosa-uz.md) | 37,3 ming dollar | 56 | O'zbekiston kiradimi: xat bilan so'raladi |

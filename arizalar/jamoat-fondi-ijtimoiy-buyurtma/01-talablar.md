@@ -58,6 +58,8 @@ Buyurtma shakli ko'rilmagan. Davlat granti shaklida to'rt qism bor, shu qoliplar
 | Ish rejasi | ko'rilmagan | 06 |
 | Ilovalar | ko'rilmagan | 09 |
 
+Tashkilot haqidagi sonlar (kovorking, xodimlar, byudjet, tajriba, aloqasiz a'zolar): taxminiy, aniqlanadi.
+
 ## Baholash mezonlari
 
 Buyurtma uchun mezon va ballar ko'rinmadi [TEKSHIRILSIN]. Nizomning ko'ringan qismidan ikki narsa ma'lum: 20 foizdan kam bo'lmagan o'z yoki hamkor ulushi bor-yo'qligiga va pulning 70 foizi ijtimoiy maqsadga yo'nalganiga qaraladi. Davlat granti nizomidagi besh guruh taxminiy o'lchov bo'lib xizmat qiladi:
@@ -86,9 +88,9 @@ Buyurtma uchun mezon va ballar ko'rinmadi [TEKSHIRILSIN]. Nizomning ko'ringan qi
 | Kun | Ish | Fayl |
 |---|---|---|
 | 1 | Buyurtma matnidan yozib olish: raqam, organ, hudud, kimlar, necha kishi, kasb yoki soat, natija, muddat, summa | quyidagi jadval |
-| 2 | Hajmni tanlash: 440 mln, 800 mln yoki 1,5 mlrd ustuni, guruh soni | 05, «Buyurtma hajmi boshqa bo'lsa» |
+| 2 | Hajmni tanlash: 440 mln, 800 mln yoki 1,5 mlrd ustuni, guruh soni | shu faylda, «Ichki eslatmalar» → «Buyurtma hajmi boshqa bo'lsa» |
 | 3 | Hudud, son va muddatni almashtirish; hamma faylda bir xil bo'lsin | 03, 04, 06, 07 |
-| 4 | Tumanning to'rt soni, hamkor xatlari | 03, 3.3 va 7-bo'lim |
+| 4 | Tumanning besh soni, hamkor xatlari | 03, 3.3 va 7-bo'lim |
 | 5 | Narx takliflari, buxgalter ko'rigi | 05 |
 | 6 | Boshqaruv organi qarori, ilovalar, platformaga kiritish | 09 |
 | 7 | Yozmagan odam boshidan oxirigacha solishtiradi, keyin topshiriladi | hammasi |
@@ -116,6 +118,73 @@ Nizomning to'liq matnidan yoki platformadan bir marta aniqlanadi:
 7. loyiha keyingi moliya yiliga o'ta oladimi: 2026-yilgi buyurtmalardan muddati bizga ma'lum yagonasi (15/23) 4 oylik, ya'ni dekabrgacha bo'lgan;
 8. yakuniy hisobot necha kunda va qaysi shaklda;
 9. ariza nomsiz ko'riladimi: davlat grantida fond tashkilot nomini yashirib yuboradi (grant nizomi, 6.3-band). Shunday bo'lsa, 03-faylning mazmun qismidan tashkilot, rais va kovorking nomlari olinadi.
+
+## Ichki eslatmalar (topshirilmaydi)
+
+### Uch oldingi buyurtma (hali ko'rilmagan)
+
+[Ro'yxat](https://ngo.gov.uz/contests/social-orders) orqali uch tanlov sahifasini ochib to'ldiriladi.
+
+| Buyurtma | Muddat | G'olib | Necha kishi va qanday natija talab qilingan |
+|---|---|---|---|
+| 15/4 | ko'rilmagan | ko'rilmagan | ko'rilmagan |
+| 15/17 | ko'rilmagan | ko'rilmagan | ko'rilmagan |
+| 15/22 | ko'rilmagan | ko'rilmagan | ko'rilmagan |
+
+Qoida: uchalasi ham dekabrgacha tugagan bo'lsa, quyidagi 4 oylik ustun asosiy, 9 oylik — muqobil bo'ladi. Talab qilingan bandlik 48 nafardan yuqori bo'lsa, ish beruvchi kelishuvlari shu songa yetguncha ariza berilmaydi. 9 oy — bizning taxmin: 2026-yilgi kasb kurslari buyurtmalarining muddati ko'rinmadi.
+
+### Ariza qolipi (03) bo'yicha
+
+- Platformadagi ariza shakli ko'rilmagan. E'lon chiqqach, matn bir hafta ichida moslanadi («Moslash»). Buyurtma raqami va nomi e'londan olinadi.
+- Sonlar vaucher hamma so'raganga yetayotganini ko'rsatsa, ariza berilmaydi yoki kurssiz, faqat ishga joylashtirish qismi bilan beriladi. Suhbatda boshqa to'siq ko'proq chiqsa, 1.5-ish shunga qarab o'zgaradi.
+- Chegara, taxmin: rad etilganlar va huquqidan foydalanib bo'lgan ishsizlar birga 300 nafardan kam bo'lsa, har 30 kishiga bittadan guruh qisqartiriladi (chaqirilganlarning yarmi keladi deb olindi). Huquqidan foydalanib bo'lganlardan 30 nafardan ko'pi olinmasligi ham hisobga olinadi.
+- Aniqlanmagan: vaucher bola qarovi va yo'lkirani qoplaydimi (qarorda ko'rinmadi, bandlik bo'limi); vaucher shu viloyatda qaysi sanadan ishlaydi; qisqa muddatli bolalar xonasiga qanday ruxsat kerak (sanitariya xizmati); hamshiralik, massaj va elektromontyorlikda 135 soatlik kurs ishlash uchun yetadimi.
+- Ijtimoiy buyurtma nizomining faqat parchalari ko'rilgan; to'liq o'qilmagan.
+- TAXMINIY belgilari narx takliflari olingach olib tashlanadi.
+- Imzo tartibini (03, 8.3-bandning 10-sharti) yurist ko'radi.
+
+### Byudjet (05) bo'yicha
+
+Ichki narx jadvali kodlari, hammasi ishchi taxmin: A1 — N01, A2 — N09, A3 — N03, B1, B5, B8 — N05, B2, B4 — N10, B3 — N14, B6 — N46, B7 — N23, C1 — N13, C2 — N15, C3 — N17, C4 — N27 va N41, C5 — N35, C6 — N08, C7 — N29, C8 — jadvalda yo'q, D1 — N16, D2 — N21, D3 — N04, D4 — N20, E1 — N42, E2 — N38.
+
+Aniqlanmagan: smetaning birinchi bo'limiga nima kiradi (fond); pul necha bo'lakda beriladi; markazga xizmat haqi to'lash mumkinmi (fond); tekin berilgan asbobdan soliq chiqadimi (buxgalter); vaucherning eng yuqori narxi (bandlik bo'limi).
+
+### Buyurtma hajmi boshqa bo'lsa
+
+Xizmat tarkibi hamma hajmda bir xil, faqat miqdor o'zgaradi. Hisob shu narxlar bilan qilingan, TAXMINIY.
+
+| | 440 mln so'mlik | **800 mln so'mlik, asosiy** | 1,5 mlrd so'mlik | 800 mln, lekin 4 oyda |
+|---|---|---|---|---|
+| So'raladigan summa, so'm | 438 450 000 | **770 290 000** | 1 482 260 000 | 651 770 000 |
+| Qatnashchi, shundan ayol (kamida) | 90, 72 | **150, 120** | 300, 240 | 150, 120 |
+| Guruhlar | 6 guruh: 3 kasb, 1 oqim | **10 guruh: 5 kasb, 2 oqim** | 20 guruh: 5 kasb, 2 oqim, 2 tuman | 10 guruh: 5 kasb, 1 oqim |
+| Muddat, oy | 7 | **9** | 11 | 4 |
+| Jamoa, stavka × oy | rahbar 0,75 × 7; maslahatchi 6; buxgalter 0,25 × 7 | **rahbar 9; maslahatchi 10; buxgalter 0,5 × 9** | rahbar 11; ikkinchi tuman koordinatori 10; maslahatchi 20; buxgalter 0,75 × 11 | rahbar 4; maslahatchi 7; buxgalter 0,5 × 4 |
+| Bolalar xonasi | 1 | **2** | 4 | 3 |
+| Tugatadi → yakunda ishlaydi → olti oydan keyin | 72 → 29 → 22 | **120 → 48 → 36** | 240 → 96 → 72 | 120 → 48 → 36; 48 yakundan ikki oy keyin sanaladi |
+| Bir qatnashchiga, so'm | 4 871 667 | **5 135 267** | 4 940 867 | 4 345 133 |
+| Jamoa, jihoz, aloqa va safar, foiz | 29,2 | **29,3** | 29,5 | 20,8 |
+| Tashqi audit | yo'q | **bor** | bor | bor |
+| Rais bilan bog'liq markaz | qatnashmaydi: bitta lot 20 foizdan oshadi | **5 lotdan ko'pi bilan 1 tasi** | 10 lotdan ko'pi bilan 2 tasi | 5 lotdan ko'pi bilan 1 tasi |
+
+- **Nega to'rt oylik ustun bor:** 2026-yilgi buyurtmalardan muddati ma'lum yagonasi (15/23) 4 oylik bo'lgan. Bunda hamma guruh bir vaqtda o'qiydi ([06-fayl](06-ish-rejasi.md)).
+- **Tez hisob:** bitta guruhni (15 kishi) qo'shish yoki olib tashlash — taxminan 40,4 mln so'm, jamoa va bolalar xonasidan tashqari.
+- **Kichraytirganda** ikkinchi oqim, ikkinchi bolalar xonasi va audit chiqadi. Summa 440 mln so'mga juda yaqin: narx takliflari oshsa, asbobli guruh to'rttadan uchtaga tushadi (−18 mln so'm).
+- **Hech qaysi hajmda chiqarilmaydi:** vaucher bo'yicha tekshiruv, mustaqil tekshiruvchi, zinasiz kirish, kamida bitta bolalar xonasi, kursdan keyingi yordam.
+
+### Xat (10) bo'yicha
+
+Faqat tashkilot rahbari o'zi yuboradi: «Hamkorlik maydoni» buyurtmasi yopilgach, mart oyida, 15-apreldan kechiktirmay. Bo'sh chiziqlarga (____) tuman nomi va sonlar 03-fayldan (bosh jadval va 3.3-band) ko'chiriladi. Sonlar hali olinmagan bo'lsa, ikkinchi xatboshining birinchi gapi o'chiriladi; olingan bo'lsa, 2-so'rov o'chiriladi. Tumanda vaucher berilmayotgan bo'lsa, ikkinchi xatboshi shunga qarab qayta yoziladi. Hisobot qabul qilinmagan bo'lsa, xat yuborilmaydi. Bu xat pul so'ramaydi: mavzu taklif qiladi.
+
+### Xat vazirlikka yuborilsa
+
+| Joyi | O'zgarish |
+|---|---|
+| Kimga | Kambag'allikni qisqartirish va bandlik vazirligiga |
+| Uchinchi xatboshi | boshiga: «Vazirlik 2026-yilda qishloq ayollarini kasbga o'qitishga buyurtma bergan (15/4). Shu ishni vaucher yetmaydigan ayollar bilan davom ettirishni taklif qilamiz» |
+| To'rtinchi xatboshi | «hokimligingiz buyurtmasi bilan» o'rniga «Toshkent viloyati hokimligi buyurtmasi bilan» |
+| Hudud | bitta tuman yoki vazirlik tanlagan hududlar; 150 kishidan ko'p bo'lsa, summa quyidagi hajm jadvalidan |
+| Tashabbusli loyiha (K01) ham berilgan bo'lsa | bir gap qo'shiladi: u loyiha vaucher bilan o'qiydiganlarga yordam, bu mavzu vaucher yetmaydiganlarga kurs |
 
 [buyurtmalar]: https://ngo.gov.uz/contests/social-orders
 [t118]: https://ngo.gov.uz/contests/social-orders/118

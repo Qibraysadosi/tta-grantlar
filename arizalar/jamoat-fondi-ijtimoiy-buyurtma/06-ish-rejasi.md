@@ -16,18 +16,18 @@
 | 1.6 | Yakuniy sinov | | | | | ■ | | | ■ | | mustaqil ekspert |
 | 2.1 | Ish boshlash moduli va «ish kuni» | | | | | ■ | | ■ | | | trenerlar |
 | 2.2 | Ish joyidagi amaliyot, 60 kishi | | | | | ■ | | | ■ | | maslahatchilar |
-| 2.3 | Asbob to'plami: xarid, berish, topshirish | | ■ | ■ | | ■ | | | ■ | | rahbar |
+| 2.3 | Asbob to'plami: tanlov (4–7-hafta), xarid, berish, topshirish | ■ | ■ | ■ | | ■ | | | ■ | | rahbar |
 | 2.4 | Bitiruvchilarni kuzatish va ishga yo'llash | | | | | ■ | ■ | ■ | ■ | ■ | maslahatchilar |
 | 3.1 | Mustaqil tekshiruv, 20 kun | | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | tekshiruvchi |
 | 3.2 | Hisobot, audit, natijani topshirish | | ■ | | | ■ | | | ■ | ■ | rahbar, buxgalter |
 
-Birinchi oylarda pul ko'p talab qilmaydigan ishlar turadi: ish beruvchilar, tanlov, qabul. Asbob xaridi va markazlarga to'lov birinchi pul kelgach boshlanadi.
+Birinchi oylarda pul ko'p talab qilmaydigan ishlar turadi: ish beruvchilar, tanlov, qabul. Asbob tanlovi pulni kutmaydi; shartnomalar va to'lov birinchi pul kelgach boshlanadi.
 
 ## Haftalar bo'yicha: qaror 2026-yildagidek 19-avgustda chiqsa
 
 | Hafta | Sana (taxmin) | Ish |
 |---|---|---|
-| 1–8 | 2027-yil 19-avgust – 13-oktabr | jamoa, shartnoma, markazlar tanlovi (e'lon kamida 10 ish kuni), ish beruvchilar, 1-oqim qabuli |
+| 1–8 | 2027-yil 19-avgust – 13-oktabr | jamoa, shartnoma, markazlar tanlovi (e'lon kamida 10 ish kuni), ish beruvchilar, 1-oqim qabuli, asbob tanlovi (4–7-hafta) |
 | 9–18 | 14-oktabr – 22-dekabr | 1-oqim: 5 guruh, 75 kishi |
 | 19–20 | 23-dekabr – 5-yanvar | sinov, amaliyot; bayram kunlari hisobga olinadi |
 | 21–30 | 2028-yil 6-yanvar – 15-mart | 2-oqim: 5 guruh, 75 kishi; Navro'zgacha tugaydi |
@@ -53,11 +53,15 @@ Dars 09:30–13:40, bog'cha va maktab vaqtida. Ramazon va bayram kunlari jadvali
 
 ## Pul kechiksa
 
-Birinchi to'lov 8-haftagacha kelmasa, 1-oqim boshlanmaydi: markazlar bilan shartnoma va asbob xaridi pul kelgandan keyin imzolanadi. Ikki haftagacha kechikish 19–20-haftadagi tanaffus hisobidan yopiladi. Undan ko'p bo'lsa, platforma orqali muddatni uzaytirish so'raladi. Rad etilsa, 2-oqim baribir 21-haftada boshlanadi va bir necha hafta 1-oqim bilan yonma-yon o'qiydi: shu kunlarga xona berish markaz shartnomasida oldindan yoziladi.
+Tanlov pulni kutmaydi, faqat shartnoma kutadi. 1-oqimning 45 asbob to'plami bo'yicha tanlov 4-haftada e'lon qilinadi, g'olib 7-haftagacha aniqlanadi, shartnoma pul kelgan kuni imzolanadi, yetkazish muddati — 5 ish kuni. Shuning uchun birinchi to'lovning oxirgi muddati — 7-hafta oxiri. Undan kech kelsa, 1-oqim 9-haftada boshlanmaydi: markazlar bilan shartnoma ham pul kelgach imzolanadi.
+
+1–2-oydagi ish haqi, 39 750 000 so'm (TAXMINIY), uchun pul kelguncha manba hozircha yo'q: [EGASI TO'LDIRADI: qaysi manbadan to'lanadi; manba bo'lmasa — mehnat shartnomalari birinchi to'lov kunidan tuziladi va 1–8-hafta ishlari shu kundan sanaladi]. Birinchi buyurtmada pul qarordan [EGASI TO'LDIRADI: necha kun] keyin kelgan.
+
+Kechikish ikki haftagacha bo'lsa, 1-oqim shuncha kech boshlanadi, sinov va amaliyoti 2-oqimning birinchi haftalariga tushadi. Undan ko'p bo'lsa, platforma orqali muddatni uzaytirish so'raladi. Rad etilsa, 2-oqim baribir 21-haftada boshlanadi va bir necha hafta 1-oqim bilan yonma-yon o'qiydi: shu kunlarga xona berish markaz shartnomasida oldindan yoziladi.
 
 ## Muddat 4 oy bo'lsa
 
-2026-yilgi 15/23-buyurtma 4 oylik edi: avgustdan dekabrgacha, bitta moliya yili ichida. Shuning uchun qisqa reja ham tayyor. Hamma guruh bir oqimda o'qiydi, summa 651 770 000 so'm ([05-fayl](05-byudjet.md)), TAXMINIY.
+2026-yilgi 15/23-buyurtma 4 oylik edi: avgustdan dekabrgacha, bitta moliya yili ichida. Shuning uchun qisqa reja ham tayyor. Hamma guruh bir oqimda o'qiydi, summa 651 770 000 so'm ([01-fayl](01-talablar.md), «Ichki eslatmalar»), TAXMINIY.
 
 | Hafta | Ish |
 |---|---|
@@ -75,7 +79,7 @@ Uch hafta tayyorgarlikka juda oz: ish beruvchi xatlari va qabul ro'yxati qarorda
 | Muddat | Ish | Kim |
 |---|---|---|
 | 5-yanvargacha | «Hamkorlik maydoni»: to'rtinchi chorak va yillik hisobot | bo'linma |
-| yanvar–fevral | buyurtma yopilganini ko'rsatadigan hujjat; tuman tanlash; bandlik bo'limidan to'rt son; 10 ayol bilan suhbat | rais |
+| yanvar–fevral | buyurtma yopilganini ko'rsatadigan hujjat; tuman tanlash (markazlarga aloqasi yo'q a'zolar); bandlik bo'limidan besh son; 10 ayol bilan suhbat | rais sonlarni yig'adi; tumanni boshqaruv organining markazlarga aloqasi yo'q a'zolari tanlaydi |
 | mart | boshqaruv organida ko'rish, [xatni](10-kuzatuv-xati.md) to'ldirish va yuborish | rais |
 | 15-aprel | oxirgi kun: organga hujjat tayyorlash uchun bir oy qoladi | rais |
 | 15-maygacha (2027-yilda shanba, amalda 14-may) | buyurtmani platformaga kiritish | organ |

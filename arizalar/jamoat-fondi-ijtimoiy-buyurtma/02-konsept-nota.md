@@ -6,20 +6,20 @@
 |---|---|
 | Kim taklif qiladi | O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) |
 | Dastur | davlat ijtimoiy buyurtmasi, Jamoat fondi ([2026-yilgi ro'yxat][buyurtmalar]) |
-| Hudud va muddat | bitta tuman (nomi [03-fayl](03-toliq-ariza.md) boshida), 9 oy |
+| Hudud va muddat | bitta tuman (nomi arizada ko'rsatiladi), 9 oy |
 | So'raladigan summa | 770 290 000 so'm — TAXMINIY |
 
 ## 1. Muammo
 
 Ayollarning 41,2 foizi ishlaydi yoki ish izlaydi, jami aholida bu 57,5 foiz (2025, Xalqaro mehnat tashkiloti modeli, yosh oralig'i manbada aytilmagan; [Yevropa ta'lim jamg'armasi, 2026][ETF]). Mehnatga layoqatli yoshdagi, lekin ishlamayotgan ayollarning taxminan 75 foizi sabab sifatida uy ishi va parvarishni aytgan (2022-yilgi so'rov; [Jahon banki, 2024][JB]). Kasbni ish joyida o'rganish imkoni ham kam: kamida besh xodimi bor xususiy korxonalarning 19,3 foizi odamlarini rasman o'qitadi (2024; [Jahon banki, 2025][ES]).
 
-Davlat ishsizlarga kurs uchun vaucher beradi. Lekin u bir marta beriladi, faqat reyestrga kirgan markazda ishlaydi va huquqni avtomatik tekshiruv belgilaydi ([527-son qaror][vaucher]). Vaucherni ishlatib bo'lgan, tekshiruvdan o'tmagan yoki yaqinida markaz yo'q ayol chetda qoladi. Tuman bo'yicha aniq sonlar 03-faylning 3.3-bandida turadi; ular ehtiyojni tasdiqlamasa, bu mavzu taklif qilinmaydi.
+Davlat ishsizlarga kurs uchun vaucher beradi. Lekin u bir marta beriladi, faqat reyestrga kirgan markazda ishlaydi va huquqni avtomatik tekshiruv belgilaydi ([527-son qaror][vaucher]). Tizim 2025-yil 1-fevraldan Toshkent shahri va Samarqand viloyatida sinalgan; shu tumanda ishlashi noma'lum, bandlik bo'limidan so'raladi. Vaucherni ishlatib bo'lgan, tekshiruvdan o'tmagan yoki yaqinida markaz yo'q ayol chetda qoladi. Tumanda [EGASI TO'LDIRADI: son] ayol ishsiz sifatida ro'yxatda, [EGASI TO'LDIRADI: son] kishiga vaucher rad etilgan ([EGASI TO'LDIRADI: bandlik bo'limi xati, sanasi]).
 
 ## 2. Kimlar bilan ishlaymiz
 
-150 kishi: 18 yosh va katta, oxirgi uch oyda muntazam ishi bo'lmagan, vaucher bilan o'qimayotgan. Kamida 120 nafari ayol, kamida 10 nafari nogironligi bor. Joydan ko'p odam kelsa, ochiq ball ishlaydi: Ijtimoiy reyestr, yolg'iz ona yoki parvarish, nogironlik, vaucher huquqi tugagani, kasbi yo'qligi. Ball teng bo'lsa — qur'a.
+150 kishi: 18 yosh va katta, oxirgi uch oyda muntazam ishi bo'lmagan, vaucher bilan o'qimayotgan. Kamida 120 nafari ayol, kamida 10 nafari nogironligi bor. Joydan ko'p odam kelsa, ochiq ball ishlaydi: Ijtimoiy reyestr, yolg'iz ona yoki parvarish, nogironlik, vaucher rad etilgani yoki mos vaucher kursi yo'qligi, kasbi yo'qligi. Ball teng bo'lsa — qur'a.
 
-Vaucherga haqli odamga avval vaucher taklif qilinadi. Ro'yxat bandlik bo'limi bilan uch marta solishtiriladi, shunda bir odamning o'qishi uchun davlat ikki marta to'lamaydi.
+Vaucherga haqli odamga avval vaucher taklif qilinadi. Ro'yxat bandlik bo'limi bilan uch marta solishtiriladi, bir odamga bir vaqtda ikki manbadan to'lanmaydi. Oldin davlat puliga o'qigan odam uch shart birga bajarilsa olinadi: oldingi kursi tugaganiga kamida 12 oy o'tgan; bandlik bo'limi ro'yxatida hozir ham ishsiz; loyihada boshqa kasbni tanlaydi. Bunday qatnashchilar 150 kishidan 30 nafardan oshmaydi, soni har hisobotda alohida satrda beriladi.
 
 ## 3. Nima qilamiz
 
@@ -45,7 +45,7 @@ Vaucherga haqli odamga avval vaucher taklif qilinadi. Ro'yxat bandlik bo'limi bi
 
 UZTIRA — 2021-yilda ro'yxatdan o'tgan, 2022-yilda qayta ro'yxatdan o'tgan nodavlat notijorat tashkilot. Toshkent viloyati bo'linmasi 2026-yilda «Hamkorlik maydoni» ijtimoiy buyurtmasini yutgan va kovorking markazini ochgan (340 mln so'm; [tanlov sahifasi][t118]). Bu kasbga o'qitish tajribasi emas, shuning uchun darsni tanlovdan o'tgan markazlar o'tadi. Assotsiatsiya odamlarni tanlash, sharoit, ish beruvchilar va tekshiruv uchun javob beradi.
 
-**Ochiq aytamiz:** rais o'quv markazlariga rahbarlik qiladi yoki ular bilan bog'liq. Loyiha ularsiz ham to'liq bajariladi. Bunday markaz qatnashsa, hammasi birga ko'pi bilan bitta lot oladi: 38 700 000 so'm, butun summaning 5 foizi. Qaror raissiz qabul qilinadi, buyurtmachi qarshi bo'lsa, ular qatnashmaydi.
+**Ochiq aytamiz:** rais o'quv markazlariga rahbarlik qiladi yoki ular bilan bog'liq. Loyiha ularsiz ham to'liq bajariladi. Bunday markaz qatnashsa, hammasi birga ko'pi bilan bitta lot oladi: 38 700 000 so'm, butun summaning 5 foizi. Dastlabki besh kasbdan to'rttasi u markazlarda ham o'qitiladi, shuning uchun kasb va tumanni ham rais tanlamaydi. Qaror raissiz qabul qilinadi, buyurtmachi qarshi bo'lsa, ular qatnashmaydi.
 
 ## 6. Byudjet
 
@@ -60,7 +60,7 @@ TAXMINIY, kishi boshiga 5,14 mln so'm. 2026-yilda 150 kishilik shunga o'xshash b
 | Boshqaruv, e'lon, nazorat, audit | 192 940 000 | 25,0 |
 | **Jami** | **770 290 000** | **100** |
 
-Loyiha 440 mln so'mga (90 kishi) kichrayadi yoki 1,5 mlrd so'mgacha (300 kishi, ikki tuman) kattalashadi: [05-fayl](05-byudjet.md).
+Loyiha 440 mln so'mga (90 kishi) kichrayadi yoki 1,5 mlrd so'mgacha (300 kishi, ikki tuman) kattalashadi: Byudjet ilovasida.
 
 ## 7. Loyihadan keyin
 
