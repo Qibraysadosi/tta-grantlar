@@ -1,45 +1,195 @@
 # Egasi uchun: 15 ta harakat, muhimlik tartibida
 
-**2-nusxa, 2026-12-22.** Hammasini siz yoki tashkilot xodimlari qiladi: bu yerdan hech kimga hech narsa yuborilmagan. Sanalar taxmin bo'lsa, shunday yozilgan.
+**3-nusxa, 2026-yil 29-dekabr, seshanba.** Hammasini siz yoki xodimlaringiz qiladi: bu yerdan hech kimga hech narsa yuborilmagan. Ish bir hafta to'xtab turgani uchun sanalar qayta qo'yildi. Bajarib bo'lganingizni o'tkazib yuboring. Vaqtlar taxminiy. Sana taxmin bo'lsa, shunday yozilgan.
 
-**Faqat uchtasiga vaqtingiz bo'lsa:** 1, 2 va 5-raqam. Birinchisi yo'lni ochiq saqlaydi, ikkinchisi hamma arizani kuchaytiradi, beshinchisi eng yaqin davlat puli.
+**Faqat uchtasiga vaqtingiz bo'lsa — birinchi uchtasi.** 1-band davlat puliga yo'lni ochiq saqlaydi. 2-band tanlovsiz pul bor-yo'qligini bildiradi. 3-band ko'p arizani kuchaytiradi.
 
-## Shu hafta
+**Sana bo'yicha:**
 
-1. **«Hamkorlik maydoni» hisoboti — 5-yanvargacha.** To'rtinchi chorak va yil hisoboti Jamoat fondi platformasiga topshiriladi ([nizom bo'yicha](../huquqiy/davlat-grantlari-tartibi.md)). Shu bugun shartnomadan tugash va yakuniy hisobot sanasini ham qarang: loyiha 19-dekabrda tugagan bo'lishi mumkin. Ishlatilmagan pul qolgan bo'lsa, qaytarish muddatini fonddan so'rang (davlat grantida — 10 kun); ish tugamagan bo'lsa, muddatni uzaytirishni platforma orqali so'rang. Yopilmagan buyurtma davlat grantini to'sadi. — shartnomani ko'rish 30 daqiqa
-2. **[Sakkizta savolga](../SAVOLLAR.md) javob yozing.** Har javob bir nechta arizaga kiradi. Hammasi to'lsa, arizalar bahosi 58–74 dan 82–87 ga chiqadi (baholovchilar hisobi, o'tish chegarasi 75). — 30 daqiqa
-3. **Kovorkingdan foydalanganlarni sanang:** odamlar, tashkilotlar, seminarlar; takror kelgan odam bir marta sanaladi. [Tayyor varaq](../tashkilot/namunalar/04-kovorking-natijalari.md) — daftar bor bo'lsa, 1 kun
-4. **Yevropa Ittifoqi tanlovi:** 23-dekabrda [portaldan](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN) yo'riqnomani `kirish/` papkasiga tashlang, 24-dekabrda yetakchi izlash haqida qaror qiling. [Xulosa va tayyor xat](../arizalar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md) — 1 soat
-5. **«Ayollar daftari» granti, 26,4 mln so'mgacha:** 30-dekabrgacha tuman xotin-qizlar bo'limidan uch narsani so'rang — nodavlat notijorat tashkilot qatnasha oladimi, 2027-yilga pul bormi, shakl qanday. «Ha» bo'lsa, 10-yanvargacha mahalla va uch ayolni tanlaysiz, 29-yanvargacha loyihani mahalla faoliga berasiz. [Shartlar](../imkoniyatlar/2027-01-31-ayollar-daftari-loyiha-granti.md) — bitta qo'ng'iroq
-6. **Nogironligi bor odamlar tashkilotlari bilan tanishing.** Aloqalarini Nurafshondagi «NNT va do'stlik uyi»dan so'rang va [tayyor xatni](../arizalar/awesome-foundation/10-kuzatuv-xati.md) ikki tashkilotga bir kunda yuboring. Bunday hamkor Yaponiya elchixonasi va Bandlik vazirligi arizalariga ham kerak. Birga qilinadigan birinchi kichik ish — [1 000 dollarlik ariza](../arizalar/awesome-foundation/00-xulosa-uz.md), fevralda (120 tadan bittasi yutadi, shuning uchun asosiy foydasi — tanishuv). — bitta uchrashuv
+| Qachongacha | Qaysi band |
+|---|---|
+| 30-dekabr, chorshanba | 7 (bitta qo'ng'iroq) |
+| 31-dekabr, payshanba | 1 (tayyor bo'lsin), 4 |
+| 5-yanvar, seshanba | 1 (oxirgi kun), 13 (qaror) |
+| 6-yanvar, chorshanba | 7 (qaror) |
+| 8-yanvar, juma | 2, 3, 6 (ro'yxat), 12 (xat), 14 |
+| 15-yanvar, juma | 6 (ikkinchi ish), 8, 10 |
+| 22-yanvar, juma | 9 |
+| 25-yanvar, dushanba | 12 (uchrashuv) |
+| 29-yanvar, juma | 5, 7 (topshirish) |
+| 12-fevral, juma | 11 (DataCamp uchun) |
+| 31-mart, chorshanba | 11 (Kanada uchun) |
 
-## 10-yanvargacha
+## 1. «Hamkorlik maydoni» hisobotini topshiring
 
-7. **Nogironligi bor yoshlar subsidiyasi (341-son qaror):** qabul 10-yanvarda ochiladi, yiliga 500 o'rin, kelgan tartibda. Arizani yoshning o'zi topshiradi, unga markaz bilan shartnoma kerak: ro'yxat va shartnomalar shungacha tayyor tursin. [Yozuv](../fondlar/vm-341-nogironligi-bor-yoshlar.md)
-8. **Bitta papkaga yig'ing:** ustav, guvohnoma, oxirgi balans, soliq qarzi yo'qligi haqida ma'lumotnoma. Ustav nusxasini `kirish/` ga tashlang; bank va pasport ma'lumotini repoga qo'ymang. [31 hujjat ro'yxati](../tashkilot/hujjatlar-royxati.md)
-9. **Vakansiyalar portaliga tashrif hisoblagichi qo'ydiring** (sayt mas'uli uchun bir soatlik ish). Sanalgan son bo'lmasa, [WSIS mukofotiga](../arizalar/wsis-mukofotlari/00-xulosa-uz.md) (12-mart) ham, ish topish haqidagi boshqa arizalarga ham dalil yo'q.
+- **Qachongacha:** 31-dekabr, payshanba — tayyor. Oxirgi kun — 5-yanvar, seshanba.
+- **Vaqt:** shartnomani ko'rish — 30 daqiqa, hisobotning o'zi — hisobchi bilan 1–2 kun.
+- **Nima ochadi:** davlat granti, davlat subsidiyasi va tashabbusli loyiha yo'lini. Hisobot qabul qilinmasa, uchalasi ham to'silishi mumkin.
 
-## Yanvar–fevral
+To'rtinchi chorak va yil hisoboti Jamoat fondi platformasiga kiritiladi ([nizom bo'yicha](../huquqiy/davlat-grantlari-tartibi.md)). Bugun shartnomadan uch sanani qarang: loyiha tugashi, yakuniy hisobot, ortgan pulni qaytarish. Yakuniy hisobotga 4-banddagi sonlar ham kerak.
 
-10. **Yurist bilan bitta uchrashuv, oltita savol:**
-    - Toshkent viloyati bo'linmasi alohida yuridik shaxsmi, uning buyurtmasi assotsiatsiyaning arizasini to'sadimi;
-    - bepul litsenziya, reklama krediti va jihoz xorijiy mablag'ni kelishish tartibiga tushadimi;
-    - ustavdagi maqsadlar ayollar, yoshlar, nogironlik, bandlik va ekologiya loyihalariga yetadimi;
-    - assotsiatsiya grant hisobiga odam ishga olsa va xizmat pullik bo'lsa, nima qilish kerak;
-    - tinglovchining ismi va e-mailini chet el xizmatiga berish mumkinmi;
-    - markaz bilan shartnomani rais o'rniga kim imzolaydi.
-11. **Boshqaruv organi yig'ilishi.** To'qqiz [ichki siyosat](../tashkilot/siyosatlar/README.md) tasdiqlanadi; markazlarga aloqasi yo'q kamida ikki a'zo aniqlanadi; loyiha rahbari va hisobchi tayinlanadi. Markaz haqidagi qarorda siz qatnashmaysiz. [Bayonnoma namunasi](../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md)
-12. **Hamkor markazdan yozma majburiyat oling:** o'rinlar, xona, trener vaqti, zinasiz kirish. Chexiya, Kanada, Yaponiya va DataCamp arizalari shusiz berilmaydi. [Xat namunasi](../tashkilot/namunalar/01-markaz-majburiyati.md)
-13. **Hokimlik va Bandlik vazirligidan bitta savol so'rang:** byudjetdan tashqari mablag' bormi. «Ha» bo'lsa, tashabbusli loyiha tanlovsiz ko'rib chiqiladi: [hokimlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md), [vazirlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md).
-14. **Bepul resurslar:** yurist javobidan keyin [DataCamp arizasini](../arizalar/datacamp-donates/00-xulosa-uz.md) topshiring (oldin tinglovchilardan [qisqa so'rov](../tashkilot/namunalar/05-tinglovchilar-sorovi.md)). uztira.uz da manzil va missiya borligini, domen kimning nomidaligini tekshiring, so'ng Google'ga [bitta savol](../arizalar/google-ad-grants/10-kuzatuv-xati.md) bering: reklama krediti O'zbekistonda ochiqmi.
+Loyiha 19-dekabrda tugagan bo'lishi mumkin. Davlat granti qoidasi bilan hisoblasak, yakuniy hisobot 3-yanvarga, ortgan pul 4-yanvarga to'g'ri keladi (taxmin). Ish tugamagan bo'lsa, muddatni uzaytirishni shu hafta platforma orqali so'rang.
 
-## Kalendarga yozib qo'ying
+Buyurtma «yopilgan» degani — yakuniy hisobot qabul qilinib, fond loyihani yakunlangan deb topgan.
 
-15. **Oldingi sanalar:**
-    - 11-yanvar — Latviyadagi Baltic Education and Development Centre uyushmasiga [taklif xati](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/10-kuzatuv-xati.md);
-    - yanvardan har hafta — [Kanada jamg'armasi](../fondlar/kanada-cfli.md) sahifasi (o'tgan safar 30-aprelda yopilgan);
-    - mart–aprel — guvohnoma va ustavning inglizcha tarjimasi, [SAM.gov ro'yxati](../tashkilot/royxatdan-otish/05-sam-gov.md) (4–8 hafta), Yaponiya elchixonasi bilan maslahat;
-    - 30-aprelgacha — [«Yoshlar daftari» granti](../imkoniyatlar/2027-04-30-yoshlar-daftari-loyiha-granti.md);
-    - 15-maygacha — [davlat subsidiyasiga buyurtma](../imkoniyatlar/2027-05-15-jamoat-fondi-subsidiyasi.md).
+## 2. Hokimlik va Bandlik vazirligidan bitta savol so'rang
+
+- **Qachongacha:** 8-yanvar, juma.
+- **Vaqt:** ikkita qo'ng'iroq, 30 daqiqa.
+- **Nima ochadi:** tanlov kutmasdan beriladigan loyihani, 440 mln so'mgacha.
+
+Savol: «2027-yilda nodavlat tashkilot loyihasiga byudjetdan tashqari mablag' bormi?» «Yo'q» bo'lsa, ariza yozmaymiz. «Ha» bo'lsa, loyihani bittasiga berasiz: [hokimlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) yoki [vazirlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md). Yozma so'rash uchun [tayyor xat](../arizalar/tashabbusli-loyiha-davlat-organi-k01/10-kuzatuv-xati.md) bor.
+
+Shart: 1-banddagi hisobot qabul qilingan bo'lsin. Hozir topshirsak, o'tmaymiz: hokimlikka taklifimiz 25 balldan 16 (o'z hisobimiz), 21 kerak.
+
+## 3. Sakkizta savolga javob bering
+
+- **Qachongacha:** beshtasiga — iloji bo'lsa bugun, 8-yanvardan kechikmasin.
+- **Vaqt:** 30 daqiqa. Chatga yozsangiz ham bo'ladi.
+- **Nima ochadi:** ko'p arizani taxminan 4–8 ballga kuchaytiradi. Qolgani har arizaning o'z hujjatlariga bog'liq.
+
+[Savollar](../SAVOLLAR.md). Hozir javob berasiz: ustavdagi maqsad, byudjet va xodimlar, jamoa tajribasi, boshqaruv organi, tumanlar. Qolgan uchtasi 4- va 8-banddan hamda markazlardan keladi.
+
+Markazlardan ikki sonni so'rang: nechta odam o'qitgan, to'garaklarida nechta bola bor. Ism va hisob raqamini yozmang.
+
+## 4. Kovorkingdan foydalanganlarni sanang
+
+- **Qachongacha:** 31-dekabr, payshanba.
+- **Vaqt:** tashrif daftari bor bo'lsa, 1 kun.
+- **Nima ochadi:** yakuniy hisobotga ham, hamma arizaga ham asosiy dalil shu.
+
+Uch son kerak: odamlar, tashkilotlar, seminarlar. Takror kelgan odam bir marta sanaladi. Daftar yuritilmagan bo'lsa, yoddan yozmang. [Tayyor varaq](../tashkilot/namunalar/04-kovorking-natijalari.md)
+
+## 5. Adliya organiga yillik hisobot topshiring
+
+- **Qachongacha:** 29-yanvar, juma. Rasmiy muddat — 1-fevralgacha.
+- **Vaqt:** hisobchi bilan 1 kun.
+- **Nima ochadi:** bu qonun talabi. Hisobotni uztira.uz ga ham qo'ysangiz, Google arizasiga yordam beradi.
+
+Elektron imzo bilan topshirsa bo'ladi. Shu imzo davlat granti platformasiga ham kerak ([yo'riqnoma](../tashkilot/royxatdan-otish/01-ngo-gov-uz.md)). Toshkent viloyati bo'linmasi o'z hisobotini alohida topshiradi. Foyda solig'i hisoboti — 1-martgacha. [Hisobotlar taqvimi](../huquqiy/soliq-va-hisobot.md)
+
+## 6. Hamkor markazlarga ikki ish bering
+
+- **Qachongacha:** ro'yxat va shartnomalar — 8-yanvar, juma. Ikkinchi ish — 15-yanvar, juma.
+- **Vaqt:** markaz xodimlariga 2–3 kun.
+- **Nima ochadi:** o'qish haqini davlat to'laydi. Nogironligi bor bir yoshga 22 mln so'mgacha.
+
+**Nogironligi bor yoshlar (341-son qaror).** Qabul 10-yanvarda, yakshanba kuni ochiladi. Butun mamlakatga yiliga 500 o'rin, kelgan tartibda. Arizani yoshning o'zi topshiradi, unga markaz bilan shartnoma kerak. [Yozuv](../fondlar/vm-341-nogironligi-bor-yoshlar.md)
+
+**«Kelajak kasblari».** Davlat kambag'al oiladagi yoshning kursiga oyiga 1,76 mln so'mgacha to'laydi. Yoshlar ishlari agentligi 2026-yil sentabrda markazlarni hamkorlikka chaqirgan, tugash sanasi yozilmagan. Arizani markaz elektron imzo bilan beradi. [Yozuv](../fondlar/kelajak-kasblari-yoshlar-daftari.md)
+
+## 7. «Ayollar daftari» granti: avval bitta qo'ng'iroq
+
+- **Qachongacha:** qo'ng'iroq — 30-dekabr, chorshanba. Qaror — 6-yanvar, chorshanba. Topshirish — 29-yanvar, juma.
+- **Vaqt:** hozir 15 daqiqa. Davom etsak, yanvar bo'yi har kuni ish bor.
+- **Nima ochadi:** bitta mahalladagi uch ayolga ish, 26,4 mln so'mgacha. Ayol o'z nomidan bersa, pul assotsiatsiyaga tushmaydi.
+
+Tuman xotin-qizlar bo'limidan so'rang: 2027-yilga pul bormi, nodavlat notijorat tashkilot qatnasha oladimi, shakl qanday ([tayyor savollar](../arizalar/daftar-jamgarmalari-loyiha-grantlari/10-kuzatuv-xati.md)). 2027-yil tanlovi hali e'lon qilinmagan, sana nizomdan.
+
+Pul yo'q bo'lsa, to'xtaymiz. Pul bo'lsa, ikki yo'l bor:
+
+- **Ayol o'z nomidan beradi** — tavsiya shu. Assotsiatsiya bepul maslahat beradi. Yutgan ayolga pul emas, jihoz beriladi.
+- **Assotsiatsiya beradi** — faqat tuman bo'limi va yurist «mumkin» desa.
+
+[Xulosa va reja](../arizalar/daftar-jamgarmalari-loyiha-grantlari/00-xulosa-uz.md)
+
+## 8. Yurist bilan bitta uchrashuv, yetti savol
+
+- **Qachongacha:** 15-yanvar, juma.
+- **Vaqt:** 1–2 soat.
+- **Nima ochadi:** DataCamp, Google va Microsoft arizalarini, davlat puliga yo'lni.
+
+Savollar:
+
+1. Toshkent viloyati bo'linmasi alohida yuridik shaxsmi? Uning yopilmagan buyurtmasi assotsiatsiyaning grantini yoki hokimlikka loyihasini to'sadimi?
+2. «Ayollar daftari» qaroridagi «nodavlat tashkilot»ga assotsiatsiya kiradimi?
+3. Bepul litsenziya, reklama krediti va jihoz xorijiy mablag'ni kelishish tartibiga tushadimi?
+4. Ustavdagi maqsadlar ayollar, yoshlar, nogironlik, bandlik va ekologiya loyihalariga yetadimi?
+5. Assotsiatsiya grant hisobiga odam ishga olsa va xizmat pullik bo'lsa, nima qilish kerak?
+6. Tinglovchining ismi va e-mailini chet el xizmatiga berish mumkinmi?
+7. Markaz bilan shartnomani rais o'rniga kim imzolaydi?
+
+## 9. Boshqaruv organi yig'ilishini o'tkazing
+
+- **Qachongacha:** 22-yanvar, juma.
+- **Vaqt:** hujjatlarni o'qish — 3 soatcha, yig'ilish — 1,5 soat.
+- **Nima ochadi:** markazlar qatnashadigan arizalarni: Chexiya, Kanada, Yaponiya, DataCamp.
+
+Uch qaror kerak: to'qqiz [ichki siyosat](../tashkilot/siyosatlar/README.md) tasdiqlanadi; markazlarga aloqasi yo'q kamida ikki a'zo aniqlanadi; loyiha rahbari va hisobchi tayinlanadi. Markaz haqidagi qarorda siz qatnashmaysiz. [Bayonnoma namunasi](../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md)
+
+## 10. To'rt hujjatni bitta papkaga yig'ing
+
+- **Qachongacha:** 15-yanvar, juma.
+- **Vaqt:** 1–3 kun.
+- **Nima ochadi:** davlat arizalari shu hujjatlardan boshlanadi, ko'p xorijiy donor ham guvohnomani so'raydi.
+
+Ustav, guvohnoma, oxirgi balans, soliq qarzi yo'qligi haqida ma'lumotnoma ([to'liq ro'yxat](../tashkilot/hujjatlar-royxati.md)). Ustavdagi maqsadlar matnini chatga yuboring.
+
+**Ehtiyot bo'ling:** loyihaning internetdagi papkasi hozir hammaga ochiq. U yerga shartnoma, pasport, bank ma'lumoti va odamlar ismi bor hujjatni qo'ymang.
+
+## 11. Hamkor markazdan yozma majburiyat oling
+
+- **Qachongacha:** DataCamp uchun — 12-fevral, juma. Kanada uchun — 31-mart, chorshanba, avval 14 kunlik ochiq tanlov.
+- **Vaqt:** markaz bilan birga 1–2 soat.
+- **Nima ochadi:** Chexiya, Kanada, Yaponiya va DataCamp arizalarini. Ular shusiz berilmaydi.
+
+Xatda o'rinlar, xona, trener vaqti va zinasiz kirish yoziladi ([namuna](../tashkilot/namunalar/01-markaz-majburiyati.md)). Markazni siz emas, boshqaruv organi tanlaydi, shuning uchun avval 9-band bajariladi.
+
+[DataCamp](../arizalar/datacamp-donates/00-xulosa-uz.md) litsenziyasi bepul, lekin uni ishlatishga 72,3 mln so'mgacha kerak (taxmin). Kim to'lashini oldin hal qiling.
+
+## 12. Nogironligi bor odamlar tashkilotlari bilan tanishing
+
+- **Qachongacha:** xat — 8-yanvar, juma. Uchrashuv — 25-yanvar, dushanba.
+- **Vaqt:** xatga 1 soat, uchrashuvga 2 soat.
+- **Nima ochadi:** Yaponiya elchixonasi va Bandlik vazirligi arizalariga kerakli hamkorni.
+
+Ikkitasidan boshlang: eshitmaydiganlar tashkiloti va nogironligi bor tadbirkor ayollarning viloyat assotsiatsiyasi. Aniq nomi va aloqasini Nurafshondagi «NNT va do'stlik uyi»dan so'rang. [Tayyor xatni](../arizalar/awesome-foundation/10-kuzatuv-xati.md) ikkalasiga bir kunda yuboring. Oldin xatdagi sanalarni yangilang va uning boshida yozilgan ikki savolga qaror qiling.
+
+Birga qilinadigan birinchi ish — [1 000 dollarlik ariza](../arizalar/awesome-foundation/00-xulosa-uz.md), 1–10-fevral. 120 tadan bittasi yutadi: asosiy foydasi pul emas, tanishuv.
+
+## 13. Yevropa Ittifoqi tanlovi bo'yicha qaror qiling
+
+- **Qachongacha:** 5-yanvar, seshanba. Tanlovning o'z muddati — 29-yanvar, juma.
+- **Vaqt:** 1 soat.
+- **Nima ochadi:** yetakchi topilib, ariza yutsa, bizga 35–80 ming yevro (taxmin).
+
+**Ishchi fikri, qaror sizniki:** vaqt boy berildi. Yetakchi tashkilotni 24-dekabrdan izlash rejalangan edi, u kun o'tdi. Muddatgacha bir oy qoldi, orada yangi yil bayrami. Endi sherik bo'lib qolish ehtimoli past.
+
+- **«Ha» desangiz:** 5-yanvargacha [portaldan](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN) yo'riqnomani yuklab, chatga yuborasiz. Shu kuni [tayyor xat](../arizalar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/10-kuzatuv-xati.md) 2–3 tashkilotga ketadi, uni o'zingiz jo'natasiz. 12-yanvargacha yozma rozilik kelmasa, to'xtaymiz; xatdagi javob sanasini ham shunga to'g'rilang.
+- **«Yo'q» desangiz:** tayyor matn keyingi tanlovga qoladi. Uning sanasi hali noma'lum.
+
+Vaqtingiz faqat bittasiga yetsa, 1-band muhimroq. [Xulosa](../arizalar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md)
+
+## 14. Vakansiyalar portaliga tashrif hisoblagichi qo'ydiring
+
+- **Qachongacha:** 8-yanvar, juma.
+- **Vaqt:** sayt mas'uliga 1 soat.
+- **Nima ochadi:** raqamli loyihalar uchun xalqaro [WSIS mukofotini](../arizalar/wsis-mukofotlari/00-xulosa-uz.md) (12-mart, pul bermaydi) va ish topish haqidagi arizalarga dalil.
+
+Sanalgan son bo'lmasa, mukofotga topshirmaymiz.
+
+## 15. Shu sanalarni kalendarga yozib qo'ying
+
+- **Qachongacha:** bugun.
+- **Vaqt:** 10 daqiqa.
+- **Nima ochadi:** keyingi tanlovlarga ulgurasiz.
+
+**Yanvar:**
+
+- 4–8-yanvar — Latviya arizasi uchun o'n tadbirkorga besh savol.
+- 11-yanvar, dushanba — Latviya tashkilotlariga [taklif xati](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/10-kuzatuv-xati.md). Birinchisi — Baltic Education and Development Centre: u O'zbekistondagi loyihaga pul olgan. 5-fevralgacha (juma) rozilik bo'lmasa, to'xtaymiz.
+- 20-yanvar, chorshanba — [Fransiya jamg'armasining](../fondlar/fransiya-fid-innovatsiya-jamgarmasi.md) inglizcha onlayn savol-javobi. Bitta savol: tayyorlov granti qachon ochiladi. O'zbekiston ro'yxatda bor, bu 29-dekabrda tasdiqlandi ([manba](../konsepsiyalar/dalillar/onlayn-kurslar-korigi.md)).
+- 22-yanvar, juma — Google'ga [savol xati](../arizalar/google-ad-grants/10-kuzatuv-xati.md): bepul reklama O'zbekistonda ochiqmi. Oldin uztira.uz domeni kimning nomida ekanini tekshiring.
+- Har hafta — [Kanada jamg'armasi](../fondlar/kanada-cfli.md) sahifasi (2026-yilda qabul 30-aprelda yopilgan). Har oy — Fransiya jamg'armasi sahifasi.
+
+**Fevraldan maygacha:**
+
+- 15-fevral, dushanba — [«Yoshlar daftari» granti](../imkoniyatlar/2027-04-30-yoshlar-daftari-loyiha-granti.md) bo'yicha mahalla yoshlar yetakchisidan so'rash. Topshirish — 28-aprel, chorshanba (muddat 30-aprel).
+- Mart — hokimlik va vazirlikka 2028-yilgi ijtimoiy buyurtma uchun mavzu taklifi. Ular buyurtmani 15-maygacha yuboradi.
+- Mart — guvohnoma va ustavning inglizcha tarjimasi.
+- Mart–aprel — AQSh hukumati grantlari uchun tashkilotlar reyestri ([SAM.gov](../tashkilot/royxatdan-otish/05-sam-gov.md), 4–8 hafta), Yaponiya elchixonasi bilan maslahat.
+- 10-may, dushanba — [davlat subsidiyasiga buyurtma](../imkoniyatlar/2027-05-15-jamoat-fondi-subsidiyasi.md). Oxirgi kun — 15-may, shanba.
+
+---
 
 Qaysi imkoniyat nima beradi — [TOP-20](TOP-20.md). Butun yil rejasi — [strategiya](STRATEGIYA.md).

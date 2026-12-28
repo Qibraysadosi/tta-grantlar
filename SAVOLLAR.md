@@ -6,7 +6,7 @@ Repo ochiq turgan paytda bank rekvizitlari va shaxsiy hujjatlarni bu yerga yozma
 
 ## Avval shu 8 tasi: hamma arizaga bir yo'la ta'sir qiladi
 
-Mustaqil baholovchilar birinchi besh to'plamni o'qidi (2026-12-22): hozir har biri 61–67 ball. O'tish chegarasi — 75. Matnni tuzatish 72–74 gacha olib boradi, qolgani faqat sizning javobingizda: javoblar bilan 84–86 ball chiqadi (baholovchilar hisobi).
+Mustaqil baho: 13 to'plam hozir 64–74 ball, ichki chegaramiz 75 (donorniki emas). Quyidagi sakkiz javob ko'p arizaga taxminan 4–8 ball qo'shadi, qolgani to'plamdagi «Sizdan kerak» ro'yxatiga bog'liq.
 
 1. «Hamkorlik maydoni»: foydalangan odam va tashkilotlar, o'tgan seminarlar soni; tugagan sana; hisobot qabul qilinganmi — 2- va 6-savollar. Har arizaga 2–4 ball.
 2. Ustavdagi maqsadlar — 3-savol.
@@ -43,7 +43,7 @@ Tayyor shakllar bor: kovorking natijalari, jamoa ma'lumoti, markaz xati, bayonno
 - Javob:
 
 ### 6. Shu paytgacha necha kishi o'qitilgan, nechtasi ishga joylashgan? Ikkita alohida son kerak: assotsiatsiyaning o'zi va hamkor markazlar
-- Nega kerak: donor bu ikkisini ajratadi. Markazlar natijasi assotsiatsiyaniki deb yozilsa, tekshiruvda muammo chiqadi.
+- Nega kerak: donor bu ikkisini ajratadi. Markazlar natijasi assotsiatsiyaniki deb yozilsa, tekshiruvda muammo chiqadi. Markazlardan yana so'rang: to'garaklar qachondan beri ishlaydi, nechta bola qatnashgan.
 - Javob (assotsiatsiya):
 - Javob (hamkor markazlar):
 - «Hamkorlik maydoni»dan foydalangan odam va tashkilotlar soni, o'tgan seminarlar soni, qayerda qayd etiladi (donor birinchi so'raydigan dalil):
@@ -79,7 +79,7 @@ Tayyor shakllar bor: kovorking natijalari, jamoa ma'lumoti, markaz xati, bayonno
 - Javob:
 
 ### 14. Assotsiatsiya Adliya organiga yillik faoliyat hisobotini va soliq hisobotlarini vaqtida topshirib kelyaptimi, qarzdorlik yo'qmi?
-- Nega kerak: davlat granti va ko'p xalqaro dasturlarda bu — majburiy shart.
+- Nega kerak: yillik hisobot — qonun talabi, soliq qarzi esa davlat granti arizasini to'sadi.
 - Hozirgi taxmin: noma'lum; arizalarda «egasidan kerak» deb belgilanadi.
 - Javob:
 
