@@ -1,0 +1,21 @@
+kod,guruh,satr,birlik,miqdor,birlik_narxi,jami,valyuta,asos,belgi,nisbat_guruhi,manba
+U1,U,Ikki usta: ko'ngillilarni o'qitish,soat,32,60000,1920000,UZS,2 usta × 16 soat; N05,TAXMINIY,,grant
+U2,U,Ikki usta: to'rtta ta'mir kuni,soat,40,60000,2400000,UZS,2 usta × 4 kun × 5 soat; N05,TAXMINIY,,grant
+K1,K,"Loyiha koordinatori, 0,1 stavka (soliq bilan)",stavka-oy,0.4,7000000,2800000,UZS,"4 oy × 0,1; N02",TAXMINIY,,grant
+A1,A,"Juftlik uchun asbob to'plami: izolyatsiyalangan otvertkalar, multimetr, kavsharlagich",to'plam,6,350000,2100000,UZS,12 ko'ngilli = 6 juft; taxmin,TAXMINIY,,grant
+A2,A,Usta stoli himoyasi: avtomatik uzgichli (UZO) uzaytirgich va dielektrik gilamcha,to'plam,2,300000,600000,UZS,2 usta stoli; taxmin,TAXMINIY,,grant
+H1,H,Himoya ko'zoynagi va qo'lqop,kishi,14,60000,840000,UZS,12 ko'ngilli + 2 usta; taxmin,TAXMINIY,,grant
+H2,H,Yong'in o'chirgich,dona,2,250000,500000,UZS,2 usta stoli; taxmin,TAXMINIY,,grant
+H3,H,Birinchi yordam qutisi va batareya uchun qumli metall idish,to'plam,1,500000,500000,UZS,1 to'plam; taxmin,TAXMINIY,,grant
+S1,S,Baxtsiz hodisa sug'urtasi (ko'ngillilar),kishi,12,100000,1200000,UZS,12 ko'ngilli; N35,TAXMINIY,,grant
+M1,M,"Ehtiyot qism va sarf (sim, vilka, tugma, kavshar)",ta'mir kuni,4,300000,1200000,UZS,4 kun; taxmin,TAXMINIY,,grant
+T1,T,Tarozi,dona,1,300000,300000,UZS,1 dona; taxmin,TAXMINIY,,grant
+T2,T,"Yig'ish idishlari (batareya, kichik asbob, sim)",dona,3,150000,450000,UZS,3 tur; taxmin,TAXMINIY,,grant
+T3,T,Chiqindini qabul qiluvchi tashkilotga olib borish,safar,1,500000,500000,UZS,loyiha oxirida 1 safar; taxmin,TAXMINIY,,grant
+E1,E,E'lon: varaqalar va 3 plakat,komplekt,1,600000,600000,UZS,1 komplekt; taxmin,TAXMINIY,,grant
+C1,C,"Choy va yengil ovqat, ta'mir kunlari",kishi-kun,56,35000,1960000,UZS,14 kishi × 4 kun; N16,TAXMINIY,,grant
+Y1,Y,Yo'lkira (ehtiyojmand ko'ngillilar),kun,48,15000,720000,UZS,6 kishi × 8 kun; N15,TAXMINIY,,grant
+I1,I,Imo-ishora tili tarjimoni (so'rov bo'lsa),soat,6,150000,900000,UZS,6 soat; N08,TAXMINIY,,grant
+I2,I,Ostona uchun kichik ko'chma pandus (joy zinasiz tanlanadi),komplekt,1,500000,500000,UZS,1 komplekt; taxmin,TAXMINIY,,grant
+I3,I,"Yordamchi vosita (lupa-chiroq, qisqich va boshqalar)",qatnashchi,2,500000,1000000,UZS,nogironligi bor 2 ko'ngilli; N29,TAXMINIY,,grant
+Q1,Q,Aloqa va bank xarajati (kuzatuv qo'ng'iroqlari bilan),oy,4,150000,600000,UZS,"4 oy, qisman hajm; taxmin",TAXMINIY,,grant

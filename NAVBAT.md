@@ -104,7 +104,7 @@ TZ.md 6.9-band bo'yicha. Bular — qo'shimcha ish: asosiy hisobga kirmaydi, `HOL
 - [x] G8-02 — donorlarning O'zbekiston bo'yicha strategiyalari: hisobot/DONORLAR-STRATEGIYASI.md (6.9, 4)
 - [x] G8-03 — potensial sheriklar xaritasi: hisobot/SHERIKLAR-XARITASI.md (6.9, 5)
 - [x] G8-04 — har inglizcha arizaning o'zbekcha matni (6.9, 7)
-- [ ] G8-05 — ko'rsatkichlar banki: har konsepsiya uchun donorlar qabul qiladigan natija ko'rsatkichlari (6.9, 6)
+- [x] G8-05 — ko'rsatkichlar banki: har konsepsiya uchun donorlar qabul qiladigan natija ko'rsatkichlari (6.9, 6)
 - [ ] G8-06 — bazani 500 yozuvga yetkazish (6.9, 1)
 - [ ] G8-07 — butun bazani qayta tekshirish: muddat va havolalar (6.9, 8)
 
@@ -112,3 +112,6 @@ TZ.md 6.9-band bo'yicha. Bular — qo'shimcha ish: asosiy hisobga kirmaydi, `HOL
 TZ.md 6.9, 2-band. Bu ham qo'shimcha ish. Fond tanlangach, band oxiriga nomi yoziladi.
 - [!] G9-01 — ariza to'plami: Toshkent viloyati hududiy granti, ishsizlarga usta yonida kasb (K01, K12; 58 ball; matn tayyor, tuman ma'lumoti, xatlar va mos yo'nalish kerak)
 - [ ] G9-02 — ariza to'plami: Yevropa Ittifoqi va UNOPS mini-granti (K06; chaqiriq hujjati topilsa)
+- [ ] G9-03 — ariza to'plami: «Yashil tashabbuslar» jamg'armasi, elektron chiqindi va ta'mir kunlari (K11; qabul 20-yanvarda ochilishi mumkin)
+- [ ] G9-04 — ariza to'plami: Ta'lim va ilm-fan vazirligiga tashabbusli loyiha, o'qituvchilar uchun sun'iy intellekt javobini tekshirish (K06)
+- [ ] G9-05 — to'plam: bepul xalqaro o'quv dasturlari (HP LIFE, Cisco, IBM, Oracle, Coursera), hamkor markaz uchun

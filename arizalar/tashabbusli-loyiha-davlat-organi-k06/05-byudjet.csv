@@ -1,0 +1,19 @@
+kod,guruh,satr,birlik,miqdor,birlik_narxi,jami,valyuta,asos,belgi
+A1,A,"Koordinator (kurs va dars oylari to'liq, yozda yarim stavka)",stavka-oy,7.5,7000000,52500000,UZS,N02; 6 oy to'liq + 3 oy yarim stavka,TAXMINIY
+A2,A,"Buxgalter, chorak stavka",oy,9,2000000,18000000,UZS,N03: 4 000 000 ÷ 2; 9 oy,TAXMINIY
+B1,B,"Dastur, topshiriq va o'quvchi mashg'ulotini yozish",soat,81,100000,8100000,UZS,N06; (24 + 3 dars soati) × 3 ish soati,TAXMINIY
+B2,B,Trener: o'qituvchilar kursi,akad. soat,288,100000,28800000,UZS,N06; 12 guruh × 24 soat,TAXMINIY
+B3,B,Trener: o'quvchi mashg'ulotini tanlab kuzatish,soat,36,100000,3600000,UZS,N06; 12 texnikum × 3 soat,TAXMINIY
+B4,B,Trener tanlovi komissiyasidagi tashqi mutaxassis,kun,2,700000,1400000,UZS,N23; 2 kishi × 1 kun,TAXMINIY
+C1,C,"Trener safari: yo'l, turar joy, ovqat",safar kuni,84,300000,25200000,UZS,"taxmin, narx jadvalida yo'q; 12 × 6 kurs kuni + 12 kuzatuv kuni",TAXMINIY
+C2,C,O'qituvchi qo'llanmasini sahifalash,dona,1,2000000,2000000,UZS,N45,TAXMINIY
+C3,C,O'qituvchi qo'llanmasini chop etish,nusxa,130,35000,4550000,UZS,N46; 120 o'qituvchi + 10 zaxira,TAXMINIY
+C4,C,O'quvchi uchun bosma topshiriq varaqlari,to'plam,6000,2000,12000000,UZS,"taxmin, narx jadvalida yo'q; 240 guruh × 25 o'rin",TAXMINIY
+C5,C,"Sinf interneti uzilsa, zaxira mobil internet",texnikum-oy,24,100000,2400000,UZS,N28 narxida; 12 texnikum × 2 oy,TAXMINIY
+C6,C,Trenerlar uchun pullik SI obunasi,o'rin-oy,10,250000,2500000,UZS,"N24; 2 trener × 5 oy, vositalarni solishtirish",TAXMINIY
+D1,D,Imo-ishora tili tarjimoni,soat,60,150000,9000000,UZS,N08; kurs va o'quvchi mashg'ulotlari,TAXMINIY
+D2,D,"Yordamchi vosita (quloqchin, klaviatura, dastur)",qatnashchi,8,500000,4000000,UZS,N29; 8 kishi,TAXMINIY
+E1,E,Mustaqil baholovchi,kun,24,900000,21600000,UZS,"N04; 300 o'qituvchi ishi, 600 o'quvchi ishi, sonlarni tekshirish",TAXMINIY
+E2,E,E'lon va targ'ibot,oy,1,3000000,3000000,UZS,N21; trener va o'qituvchi qabuli,TAXMINIY
+E3,E,Yakuniy uchrashuv: choy va yengil ovqat,kishi,30,35000,1050000,UZS,N16; 30 kishi,TAXMINIY
+F1,F,Ma'muriy xarajat: to'g'ridan-to'g'ri xarajatning 7 foizi,foiz,7,1997000,13979000,UZS,"umumiy qoida, taklif",TAXMINIY

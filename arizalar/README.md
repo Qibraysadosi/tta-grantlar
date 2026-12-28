@@ -2,7 +2,7 @@
 
 Bu jadvalni skript yaratadi (`python3 tools/arizalar.py`), qo'lda tahrirlamang: manbasi — `royxat.csv`.
 
-Jami **31** to'plam. Hech biri yuborilmagan. Har birida o'zbekcha bir betlik xulosa bor: jadvaldagi nomni bosing.
+Jami **34** to'plam. Hech biri yuborilmagan. Har birida o'zbekcha bir betlik xulosa bor: jadvaldagi nomni bosing.
 
 **Ball** — mustaqil o'quvchi qo'ygan baho, 100 dan. Ichki chegaramiz 75. Hozircha hech biri undan o'tmagan: qolgan ball asosan sizdagi ma'lumotga bog'liq ([aniq sonlar jadvali](../tashkilot/aniq-malumotlar.md), [savollar](../SAVOLLAR.md)). Summalar TAXMINIY.
 
@@ -21,6 +21,8 @@ Sanasi eng yaqinlari. Avval «Birinchi ish» ustunini bajaring.
 | 29-yanvar, juma | [Yevropa Ittifoqi tanlovi, sherik sifatida](yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md) · [o'zbekcha matni](yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/11-ozbekcha-nusxa.md) | 34,6–80,1 ming yevro | 73 | 5-yanvargacha qaror: yetakchi tashkilot izlaymizmi |
 | sanasi yo'q; hisobot qabul qilingach | [Hokimlikka tashabbusli loyiha: «Hamkorlik maydoni»ni kengaytirish](tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) | 241 mln so'm | 69 | 8-yanvargacha savol: 2027-yilda mablag' bormi |
 | sanasi yo'q; hisobot qabul qilingach | [Bandlik vazirligiga tashabbusli loyiha: kasb va ishga joylashtirish](tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md) | 245,9 mln so'm | 69 | 8-yanvargacha savol: 2027-yilda mablag' bormi |
+| sanasi yo'q; kurs 2027-yil kuzida | [Ta'lim va ilm-fan vazirligiga tashabbusli loyiha: sun'iy intellekt javobini tekshirish](tashabbusli-loyiha-davlat-organi-k06/00-xulosa-uz.md) | 213,7 mln so'm | 60 | vazirlikka uch savolli xat |
+| 20-yanvar – 20-fevral (taxmin) | [«Yashil tashabbuslar» jamg'armasi: mahallada bepul ta'mir kunlari](yashil-tashabbuslar-ekologik-loyiha/00-xulosa-uz.md) | 21,6 mln so'm | 49 | 20-yanvarda yashiltashabbus.uz ni oching: qabul boshlandimi |
 
 ## Fevral–may
 
@@ -66,3 +68,4 @@ Matn oldindan tayyor turadi: e'lon chiqqach, shartlar qayta solishtiriladi.
 | 2027-yilda qayta ochiladi | [Fransiya innovatsiyalar jamg'armasi: onlayn kurs sinovi](fransiya-fid-tayyorlov-granti/00-xulosa-uz.md) · [o'zbekcha matni](fransiya-fid-tayyorlov-granti/11-ozbekcha-nusxa.md) | 30,8 ming yevro | 68 | ilmiy hamkorning dastlabki xati |
 | portal ochiq, sanasi yo'q | [Schneider Electric jamg'armasi: quyosh va energiya kasblari](schneider-electric-foundation/00-xulosa-uz.md) · [o'zbekcha matni](schneider-electric-foundation/11-ozbekcha-nusxa.md) | 91,4 ming yevro | 61 | O'zbekiston kiradimi: xat bilan so'raladi |
 | sanasi yo'q | [Dubai Cares: yoshlarga kasb va birinchi mijoz](dubai-cares/00-xulosa-uz.md) · [o'zbekcha matni](dubai-cares/11-ozbekcha-nusxa.md) | 37,3 ming dollar | 64 | O'zbekiston kiradimi: xat bilan so'raladi |
+| yangi qabul bo'lishi noaniq | [Yevropa Ittifoqi va UNOPS mini-granti: sun'iy intellekt savodxonligi andozasi](yevropa-ittifoqi-unops-mini-grantlar/00-xulosa-uz.md) · [o'zbekcha matni](yevropa-ittifoqi-unops-mini-grantlar/11-ozbekcha-nusxa.md) | 14,9 ming dollar | 50 | boshqa Markaziy Osiyo davlatidan sherik |

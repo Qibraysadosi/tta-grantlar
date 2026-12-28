@@ -40,7 +40,7 @@ Buyurtma «yopilgan» degani — yakuniy hisobot qabul qilinib, fond loyihani ya
 - **Vaqt:** uchta qo'ng'iroq, 40 daqiqa.
 - **Nima ochadi:** tanlov kutmasdan beriladigan loyihani, 440 mln so'mgacha.
 
-Savol: «2027-yilda nodavlat tashkilot loyihasiga byudjetdan tashqari mablag' bormi?» «Yo'q» bo'lsa, ariza yozmaymiz. «Ha» bo'lsa, loyihani bittasiga berasiz: [hokimlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) yoki [vazirlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md). Yozma so'rash uchun [tayyor xat](../arizalar/tashabbusli-loyiha-davlat-organi-k01/10-kuzatuv-xati.md) bor.
+Savol: «2027-yilda nodavlat tashkilot loyihasiga byudjetdan tashqari mablag' bormi?» «Yo'q» bo'lsa, ariza yozmaymiz. «Ha» bo'lsa, loyihani bittasiga berasiz: [hokimlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) yoki [vazirlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md). Ikkalasi ham «yo'q» desa, uchinchi yo'l bor: [Ta'lim va ilm-fan vazirligi](../arizalar/tashabbusli-loyiha-davlat-organi-k06/00-xulosa-uz.md), texnikum o'qituvchilari uchun sun'iy intellekt loyihasi ([so'rov xati](../arizalar/tashabbusli-loyiha-davlat-organi-k06/10-kuzatuv-xati.md) tayyor). Yozma so'rash uchun [tayyor xat](../arizalar/tashabbusli-loyiha-davlat-organi-k01/10-kuzatuv-xati.md) bor.
 
 Shart: 1-banddagi hisobot qabul qilingan bo'lsin. Hozir topshirsak, o'tmaymiz: hokimlikka taklifimiz 25 balldan 16 (o'z hisobimiz), 21 kerak.
 
@@ -75,6 +75,8 @@ Uch son kerak: odamlar, tashkilotlar, seminarlar. Takror kelgan odam bir marta s
 Elektron imzo bilan topshirsa bo'ladi. Shu imzo davlat granti platformasiga ham kerak ([yo'riqnoma](../tashkilot/royxatdan-otish/01-ngo-gov-uz.md)). Toshkent viloyati bo'linmasi o'z hisobotini alohida topshiradi. Foyda solig'i hisoboti — 1-martgacha. [Hisobotlar taqvimi](../huquqiy/soliq-va-hisobot.md)
 
 ## 6. Hamkor markazlarga ikki ish bering
+
+Markaz rahbariga bitta varaq bering: [qaysi tinglovchiga davlat qancha to'laydi](MARKAZLAR-UCHUN.md).
 
 - **Qachongacha:** mas'ul, e'lon va markaz tanlash — 30-dekabr, chorshanba. Shartnomalar — 8-yanvar, juma. Ikkinchi ish — 15-yanvar, juma.
 - **Vaqt:** markaz xodimlariga 2–3 kun.
@@ -193,9 +195,9 @@ Sanalgan son bo'lmasa, mukofotga topshirmaymiz.
 - 11-yanvar, dushanba — Latviya tashkilotlariga [taklif xati](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/10-kuzatuv-xati.md). Birinchisi — Baltic Education and Development Centre: u O'zbekistondagi loyihaga pul olgan. 5-fevralgacha (juma) rozilik bo'lmasa, to'xtaymiz.
 - 11–15-yanvar — «Yoshlar daftari» granti: shahar yoshlar ishlari bo'limiga [besh savol](../arizalar/yoshlar-daftari-loyiha-granti/10-kuzatuv-xati.md), bitta qo'ng'iroq.
 - 20-yanvar, chorshanba — [Fransiya jamg'armasining](../fondlar/fransiya-fid-innovatsiya-jamgarmasi.md) inglizcha onlayn savol-javobi. Bitta savol: tayyorlov granti qachon ochiladi. O'zbekiston ro'yxatda bor, bu 29-dekabrda tasdiqlandi ([manba](../konsepsiyalar/dalillar/onlayn-kurslar-korigi.md)).
-- 20-yanvar, chorshanba — [«Yashil tashabbuslar» jamg'armasi](../fondlar/yashil-tashabbuslar-jamgarmasi.md) sahifasi: ekologik loyihalar tanlovi 2026-yilda 20-yanvarda ochilgan edi (norasmiy manba).
+- 20-yanvar, chorshanba — [«Yashil tashabbuslar» jamg'armasi](../fondlar/yashil-tashabbuslar-jamgarmasi.md) sahifasi: ekologik loyihalar tanlovi 2026-yilda 20-yanvarda ochilib, 20-fevralda yopilgan edi (norasmiy manba). [Ariza tayyor](../arizalar/yashil-tashabbuslar-ekologik-loyiha/00-xulosa-uz.md): mahallada bepul ta'mir kunlari, 21,6 mln so'm. Qabul ochilsa, avval ikki usta va batareyani qabul qiladigan tashkilot topiladi.
 - 22-yanvar, juma — Google'ga [savol xati](../arizalar/google-ad-grants/10-kuzatuv-xati.md): bepul reklama O'zbekistonda ochiqmi. Oldin uztira.uz domeni kimning nomida ekanini tekshiring.
-- Har hafta — [Kanada jamg'armasi](../fondlar/kanada-cfli.md) sahifasi (2026-yilda qabul 30-aprelda yopilgan). Har oy — uch sahifa: Fransiya jamg'armasi; [Coursera](../fondlar/coursera-ijtimoiy-dastur.md) (bepul litsenziya, keyingi qabul yil boshida kutiladi); [Yevropa Ittifoqi va UNOPS mini-grantlari](../fondlar/yevropa-ittifoqi-unops-mini-grantlar.md) (15 000 dollargacha, yangi qabul bo'lishi noaniq).
+- Har hafta — [Kanada jamg'armasi](../fondlar/kanada-cfli.md) sahifasi (2026-yilda qabul 30-aprelda yopilgan). Har oy — uch sahifa: Fransiya jamg'armasi; [Coursera](../fondlar/coursera-ijtimoiy-dastur.md) (bepul litsenziya, keyingi qabul yil boshida kutiladi); [Yevropa Ittifoqi va UNOPS mini-grantlari](../fondlar/yevropa-ittifoqi-unops-mini-grantlar.md) (15 000 dollargacha, yangi qabul bo'lishi noaniq; [ariza matni tayyor](../arizalar/yevropa-ittifoqi-unops-mini-grantlar/00-xulosa-uz.md)).
 
 **Fevraldan maygacha:**
 
