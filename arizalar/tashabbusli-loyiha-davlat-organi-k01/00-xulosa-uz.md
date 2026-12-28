@@ -7,7 +7,7 @@
 | Muddat | ko'rsatilmagan |
 | Yutish ehtimoli | hozir past: 25 balldan 16 (64 foiz), 21 kerak (81 foizdan ko'p) |
 | Tayyorlik | matn tayyor; 4 majburiy hujjatdan 3 tasi sizdan |
-| Donor ko'zi bilan tekshiruv | 64 ball (1-mustaqil baho, chegara 75); kamchiliklar tuzatildi, 2-baho kutilyapti |
+| Donor ko'zi bilan tekshiruv | ikkinchi baho: 69 ball (75 kerak); matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 86 (baholovchi hisobi) |
 
 ## Birinchi savol
 
@@ -21,16 +21,16 @@ Vaucherga vazirlik mas'ul. Toshkentda 80 ishsiz vaucher kursini boshlaydi, 24 na
 
 ## Sizdan kerak
 
-Qavsda — joyi, oxirida — ball; hammasi bilan ≈ 86.
+Qavsda — joyi, oxirida — ball.
 
 1. Vazirlik javobi (03, 1.4): +1.
 2. Bandlik tajribasi bor hamkor (03, 5.2): +2. Usiz taklif o'tmaydi.
 3. Toshkentdagi vaucher sonlari (03, 2.1): +3.
-4. Koordinator, maslahatchi, buxgalter (03, 5.3): +2.
-5. Birinchi buyurtma hisoboti, natijasi (03, 5.2): +2.
-6. Narx takliflari (05, 3-izoh): +2.
-7. Bo'lim va ish beruvchi xatlari, yurist javobi, guvohnoma, ustav, soliq ma'lumotnomasi (09): +3.
-8. Markazlardagi vazifangiz, portal egasi (03, 5.4, 5.5); past bahoda 122 943 000 so'm qayerdan qaytarilishi (03, 4.4).
+4. Jamoa (03, 5.3) va birinchi buyurtma hisoboti (03, 5.2): +2 dan.
+5. Narx takliflari (05, 3-izoh): +2.
+6. Bo'lim va ish beruvchi xatlari, yurist javobi, guvohnoma, ustav, soliq ma'lumotnomasi (09): +3.
+7. Markazlardagi vazifangiz, portal egasi (03, 5.4, 5.5); past bahoda 122 943 000 so'm qayerdan qaytarilishi (03, 4.4).
+8. Bog'liq markazni tanlaganlar uchdan birdan oshsa, ularni vaqtincha ko'rsatmaslikka, ta'sir tasdiqlansa chiqarishga rozimisiz (03, 3.4)?
 
 ## Yuborish qadamlari
 
@@ -38,5 +38,5 @@ So'rov xatini yuboring. Pul tasdiqlansa: belgilarni to'ldiring, yurist va buxgal
 
 ## Zaif joylari
 
-- Mezonlar, hozir → hujjatlar bilan (o'z hisobimiz): organ 4 → 5, muammo 3 → 4, ilmiy asos 4, xarajat 3 → 4, tashkilot 2 → 3. Jami 16 → 20, hamkor bilan 21.
+- 25 ballik o'lchovda hozir 16, hujjatlar bilan 20, hamkor bilan 21 (asosi 01 da). Eng zaifi — tashkilot qobiliyati: jamoa va bandlik tajribasi ko'rsatilmagan.
 - Hokimlik taklifi (K04) ham qo'llansa, jamoa yetmaydi: ikki koordinator kerak, past bahoda jami 243,4 mln so'm qaytariladi.

@@ -2,41 +2,39 @@
 
 | | |
 |---|---|
-| Tanlov | 2027-yilgisi hali e'lon qilinmagan ([2026-yilgi e'lon](https://www.mfa.gov.lv/en/article/foreign-ministry-announces-grant-project-competition-support-development-cooperation-recipient-countries-selected-republic-latvia-2026)) |
-| Summa | bizga 20 771 yevro, loyiha 60 000 atrofida (TAXMINIY) |
-| Muddat | 2026-yilda 12-fevral – 15-mart |
-| Yutish ehtimoli | past: arizani Latviya tashkiloti beradi, u hali yo'q; 54 tadan 9 tasi yutgan |
-| Tayyorlik | matn tayyor, hali baholanmagan; 22 ta bo'sh joy sizda |
+| Tanlov | 2027-yilgisi e'lon qilinmagan; sanasi taxmin: [2026-yildagidek](https://www.mfa.gov.lv/en/article/foreign-ministry-announces-grant-project-competition-support-development-cooperation-recipient-countries-selected-republic-latvia-2026) 12-fevral–15-mart |
+| Summa | bizga 20 801 yevro, loyiha 60 000 atrofida (TAXMINIY) |
+| Ehtimol | past: 54 arizadan 9 tasi to'liq, bittasi qisman yutgan |
+| Baho | birinchi baho: 63 ball; matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 81 ball (baholovchi hisobi) |
 
-**Nega shu fond:** loyiha davlatidan sherik shart, O'zbekiston ro'yxatda edi. Tojikistonda kichik biznesni raqamlashtirish loyihasi yutgan.
+**Loyiha:** 7 oyda Toshkent viloyatidagi 90 kichik tadbirkor (kamida 45 ayol) sun'iy intellektni tekshirib ishlatishni o'rganadi, 60 biznesda vosita ishlaydi.
 
-**Loyiha:** 7 oyda Toshkent viloyatidagi 90 kichik tadbirkor (kamida 45 ayol) sun'iy intellektni tekshirib ishlatishni o'rganadi, nodavlat tashkilotlardan 10 maslahatchi ish joyida yordam beradi. Natija: 60 biznesda vosita ishlaydi.
+**Arizani Latviya tashkiloti beradi, u hali yo'q.** Birinchi nomzod: Baltic Education and Development Centre (O'zbekistondagi loyihasi shu tanlovda qisman pul olgan). Kelishuv yo'q.
 
-## Qadamlar
+## 11-yanvargacha
 
-- **4–8-yanvar:** o'n tadbirkorga besh savol (09), bo'sh joylar.
-- **11-yanvar:** uch tashkilotga [xat](10-kuzatuv-xati.md) va [taklif](02-konsept-nota.md): axborot texnologiyalari klasteri, «Laiks Jauniešiem», «Centrs MARTA». Faqat siz yuborasiz; hali hech narsa yuborilmagan.
-- **20-yanvar:** eslatma. **29-yanvar:** javob muddati.
-- **5-fevral:** yozma rozilik bo'lmasa, 2027-yilni o'tkazib yuboramiz.
-- **E'lon chiqsa:** 3 kunda shartlarni tekshiramiz ([01](01-talablar.md)), 14 kunda qismimiz yetakchida; u muddatdan 5 kun oldin topshiradi.
+- Sizdan: ustavdagi inglizcha nom (03, 3-bo'lim); kim, qaysi tilda gaplashadi (03, 8-bo'lim); 2028-yil apreldagi so'rovga rozilik (07, +0,5 ball).
+- 4–8-yanvar: o'n tadbirkorga besh savol (09), javobi 03, 4.1 ga (+1).
+- **11-yanvar:** to'rt nomzodga [xat](10-kuzatuv-xati.md) va [taklif](02-konsept-nota.md) (PDF), manzil rasmiy saytidan. Faqat siz yuborasiz; hali yuborilmagan.
 
-## Pul yo'li
+## Keyin
 
-E'londa sherikka pul o'tkazish mumkinligi yozilmagan. Mumkin bo'lmasa, Latviya tashkiloti xarajatni o'zi to'laydi. O'tkazilsa, 44 mln so'mdan oshadi: adliya kelishuvi birinchi 45 kunni oladi, darslar sentabrda.
+- **29-yanvar:** suhbat. **5-fevral:** yozma rozilik.
+- **E'lon chiqsa:** 14 kunda qismimiz tayyor ([reja](06-ish-rejasi.md)).
+- **Zaxira** (sherik topilmasa yoki tanlov chiqmasa): yozgi tayyorgarlik safari granti, arizachi yana Latviyadan, loyiha 2028-yilga. 2025-yilda 4-avgustda chiqqan, 2027-yilgisi taxmin.
 
-## Sizdan kerak
+## Sizdan kerak, 5-fevralgacha
 
-1. Kovorking natijalari, bo'linma maqomi: 03, 3-bo'lim.
-2. Ustav bandi, byudjet, xodimlar, oldingi grantlar, siyosatlar sanasi: shu joy.
-3. O'n tadbirkor javobi: 03, 4.1.
-4. Jamoa, maslahatchi beradigan tashkilotlar: 03, 9- va 5-bo'lim.
-5. Markazlar nomi, boshqaruv a'zolari: 03, 11-bo'lim.
-6. Yurist javobi, yevro hisobi: 03, 12-bo'lim.
-7. Nurafshondagi xona: 03, 10-bo'lim.
-8. 2028-yil apreldagi so'rovga rozilik: 07.
+1. 03, 3-bo'lim: kovorking natijalari (+2); byudjet, xodimlar, oldingi grantlar (+1); ustav bandi, bo'linma maqomi, siyosatlar sanasi (+1).
+2. 03, 9-bo'lim: jamoa (+1).
+3. 03, 5-bo'lim: maslahatchi beradigan tashkilotlar (+0,5).
+4. 03, 10-bo'lim: Nurafshondagi xona (+0,5).
+5. 03, 12-bo'lim: yurist javobi (+0,5), rad etilgan xarajat qarori.
+6. Qolgan bo'sh joylar, ball qo'shmaydi: 03, 10–12-bo'lim; 05; 10.
 
 ## Zaif joylari
 
-- Yetakchi yo'q; uch tashkilotning O'zbekistonda ishlash rejasi noma'lum.
-- Nizom va shakl o'qilmagan.
+- Yetakchi yo'q; uning roziligi va eksperti +4 ball.
+- Nizom o'qilmagan: sherikka pul o'tkaziladimi, noma'lum. Adliya kelishuvi 45 kun oladi.
+- «Ijtimoiy va iqtisodiy rivojlanish» mavzusi — taxminimiz, e'londa tasdiqlanmagan.
 - Kichik biznes va xorijiy grant tajribasi hujjatlashtirilmagan.

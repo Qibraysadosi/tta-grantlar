@@ -2,7 +2,7 @@
 
 > **Holati: LOYIHA, topshirilmagan.** 2026-yilgi qabul yopilgan. Matn 2026-yilgi nizomning 1-ilovasidagi shakl bo'yicha keyingi tanlovga oldindan yozildi. Sanalar va summalar TAXMINIY, yangi e'lon chiqqach aniqlanadi.
 >
-> Shaklga 1–11-bo'limlar shu tartibda ko'chiriladi. «Izoh» bilan boshlangan qatorlar va oxiridagi «Manbalar» ko'chirilmaydi. Bu faylda ariza beruvchini tanitadigan ma'lumot yo'q: u alohida topshiriladigan ma'muriy shaklda (09-fayl, B qism). Shakl jadval ostiga matn yozishga yo'l qo'ymasa, 5-bo'limdagi izohlar 7-bo'limga o'tkaziladi.
+> Shaklga 1–11-bo'limlar shu tartibda ko'chiriladi. «Izoh» bilan boshlangan qatorlar ko'chirilmaydi. Matndagi havolalar Word'da ham ochiladigan bo'lib qoladi, «Manbalar»dagi to'rt qator esa 2-bo'lim oxiriga ixcham ko'chiriladi: 150 so'zlik chegara faqat 2.1-bandga tegishli. Bu faylda ariza beruvchini tanitadigan ma'lumot yo'q: u alohida topshiriladigan ma'muriy shaklda (09-fayl, B qism). Shakl jadval ostiga matn yozishga yo'l qo'ymasa, 5-bo'limdagi izohlar 7-bo'limga o'tkaziladi.
 
 ## 1. Loyiha haqida umumiy ma'lumot
 
@@ -42,6 +42,7 @@ Bular — kichik tashkilotdagi xavf nuqtalari, aniqlangan holatlar emas.
 
 ### 2.3. Maqsadli guruh uchun ahamiyati
 
+- **Nega bu joylarda oldini olish.** Kimga yordam berish va kimdan sotib olish shu tashkilotda, mahallaning o'zida hal bo'ladi. Loyiha shu qarorni yozma mezonga bog'laydi va natijasini eshikdagi taxtada, sahifada va mahalla uchrashuvida aholiga ko'rsatadi.
 - **NNT uchun.** Nizom nimani e'lon qilish kerakligini aytadi. Loyiha buni kim, qachon va qaysi hujjat asosida qilishini har tashkilot bilan birga belgilaydi. Ochiqlik sahifasining havolasini NNT yangi grant arizasiga qo'sha oladi.
 - **Aholi uchun.** Odam yordam kimga va qaysi mezon bilan berilganini ko'radi, e'tirozini kimga aytishni biladi.
 - **Nega hozir.** Davlat puliga da'vogar ko'p: 2026-yilgi uchinchi grant tanlovining respublika qismiga tushgan 360 arizadan 32 tasi yutgan ([natijalar][t3]). Prezident Murojaatnomasida esa fuqarolik jamiyati institutlarini moliyalashtirishni ikki baravar oshirish rejasi aytilgan ([hukumat portali, 2026-yil yanvar][mur]). Pul ko'paysa, tartib puldan oldin tayyor turgani ma'qul.
@@ -56,7 +57,7 @@ Loyiha bitta hududda, Toshkent viloyatida o'tadi. Tashkilotlar kamida 5 ta tuman
 
 **Vazifalar:**
 
-1. 30-sentabrgacha 15 ta NNTdan kamida 12 tasi to'rt qisqa qoidani o'z boshqaruv organi qarori bilan tasdiqlaydi.
+1. 30-sentabrgacha 15 ta NNTdan kamida 12 tasi to'rt qisqa qoidani, shu jumladan yordam oluvchini tanlash mezonini, o'z boshqaruv organi qarori bilan tasdiqlaydi.
 2. 5-noyabrgacha shu 12 ta NNT ochiqlik sahifasi va e'lon taxtasini ochadi va o'z mahallasida uchrashuv o'tkazadi; uchrashuvlarga jami kamida 240 kishi keladi.
 3. 15-noyabrgacha kamida 10 ta NNTda qoida amalda ishlayotgani hujjat bilan tasdiqlanadi, 30-noyabrgacha hamma shakl boshqa tashkilotlar uchun bepul ochiladi.
 
@@ -98,17 +99,17 @@ O'rinlarning kamida 5 tasi rahbari ayol bo'lgan, kamida 2 tasi nogironligi bor o
 
 **1. Tanlov va o'lchov.** E'lon mahallalar, ijtimoiy tarmoqlar va ariza beruvchining sayti orqali tarqatiladi. Tanlangan NNT bir betlik kelishuv imzolaydi: loyiha nima beradi, NNT nima qiladi, qachon chiqib ketishi mumkin. Koordinator NNT bilan birga halollik varag'ini to'ldiradi. Unda 10 ta savol bor, har bir «ha» javobiga hujjat ko'rsatiladi.
 
-**2. Qoidalar.** Ariza beruvchida ichki tartib bo'yicha to'qqizta siyosat loyihasi yozilgan, ular hali tasdiqlanmagan. To'rttasi shu loyihaga asos bo'ladi: korrupsiyaga qarshi, manfaatlar to'qnashuvi, xarid, murojaatlar. Har biri 3–4 ming so'z, kichik tashkilotga og'irlik qiladi. Ekspert va yurist ularni ikki betgacha qisqartiradi va ikkita NNTda sinab ko'radi. Ariza beruvchi shu to'rt siyosatni shartnomagacha o'zida tasdiqlaydi; tasdiqlanmasa, grant puli sarflanmaydi. Ochiqlik sahifasini ham birinchi bo'lib o'zi ochadi (12 ta NNT qatoriga qo'shilmaydi).
+**2. Qoidalar.** Ariza beruvchida ichki tartib bo'yicha to'qqizta siyosat loyihasi yozilgan, ular hali tasdiqlanmagan. To'rttasi shu loyihaga asos bo'ladi: korrupsiyaga qarshi, manfaatlar to'qnashuvi, xarid, murojaatlar. Yordam yoki bepul xizmat oluvchini tanlash mezoni korrupsiyaga qarshi qoidaning majburiy bandi bo'ladi: kimga va qaysi tartibda beriladi, qarindosh yoki tanish so'rasa, kim qaror qiladi. Har biri 3–4 ming so'z, kichik tashkilotga og'irlik qiladi. Ekspert va yurist ularni ikki betgacha qisqartiradi va ikkita NNTda sinab ko'radi. Ariza beruvchi shu to'rt siyosatni shartnomagacha o'zida tasdiqlaydi; tasdiqlanmasa, grant puli sarflanmaydi. Ochiqlik sahifasini ham birinchi bo'lib o'zi ochadi (12 ta NNT qatoriga qo'shilmaydi).
 
 Izoh: siyosatlar tasdiqlangach, shu xatboshining birinchi ikki gapi o'rniga «Ariza beruvchida ichki tartib bo'yicha to'qqizta siyosat yozilgan, shu loyihaga asos bo'ladigan to'rttasini boshqaruv organi tasdiqlagan: korrupsiyaga qarshi, manfaatlar to'qnashuvi, xarid, murojaatlar» deb yoziladi; «shartnomagacha o'zida tasdiqlaydi» degan gap va 9-bo'limdagi shu haqdagi qator o'chiriladi. Bayonnoma sanasi va raqami faqat 09 da.
 
 Mashg'ulotni ekspert va yurist o'tadi. Joyi — viloyatda, jamoat transportiga yaqin va zinasiz kiriladigan zal.
 
-- *Birinchi kun, 6 akademik soat:* o'z tashkilotining xavf xaritasi, manfaatlar deklaratsiyasi, sovg'a va norasmiy to'lov qoidasi.
+- *Birinchi kun, 6 akademik soat:* o'z tashkilotining xavf xaritasi, yordam oluvchini tanlash mezoni, manfaatlar deklaratsiyasi, sovg'a va norasmiy to'lov qoidasi.
 - *Ikkinchi kun, 6 akademik soat:* uchta narxni solishtirish, murojaatga javob yozish, ochiqlik sahifasini to'ldirish.
 - *Orada:* har NNTga ekspert 3 soat, yurist 2 soat yordam beradi, asosan onlayn. Joyiga bir marta koordinator boradi: hujjatlarni, taxta va quti o'rnini ko'radi.
 
-NNT mashg'ulotdan o'z qoidasining qoralamasi bilan ketadi. Uni faqat NNTning o'z boshqaruv organi tasdiqlaydi.
+NNT mashg'ulotdan o'z qoidasining qoralamasi bilan ketadi. Uni faqat NNTning o'z boshqaruv organi tasdiqlaydi. Uchta narx olinadigan summani NNT o'zi belgilaydi, lekin u oxirgi uch oydagi xaridlarning kamida bittasini qamrashi kerak: chegara baland bo'lsa, qoida ishlatilmay qoladi.
 
 **3. Ochiqlik.** Hamma NNT uchun sahifa bir xil: qoidalar, mas'ulning lavozimi va tashkilotning aloqa yo'li, oxirgi chorakdagi tushum va sarf, qimmat xaridlar, yordam mezoni va oluvchilar soni, kelgan va javob berilgan murojaatlar soni, yangilangan sana. Shu ma'lumot NNT eshigidagi taxtada ham turadi (idorasi bo'lmasa, mahalla binosida), yonida QR-kod va murojaat qutisi bo'ladi. Sahifa va taxta ochilgach, NNT mahallada bir soatlik uchrashuv o'tkazadi: qancha pul keldi, nimaga ketdi, yordam kimga qaysi mezon bilan berildi. Savolni yozma va ismsiz bersa ham bo'ladi.
 
@@ -116,7 +117,7 @@ NNT mashg'ulotdan o'z qoidasining qoralamasi bilan ketadi. Uni faqat NNTning o'z
 
 Murojaat yo'li ochilgach, mustaqil kuzatuvchi har NNTga bittadan sinov savoli yuboradi va 3 ish kuni javob kutadi.
 
-**4. Tekshiruv va ochiq to'plam.** NNTlar halqa bo'yicha tekshiradi: birinchisi ikkinchisining, ikkinchisi uchinchisining varag'ini hujjat bo'yicha to'ldiradi, hech kim o'zini baholagan tashkilotni baholamaydi. Tartib qur'a bilan belgilanadi, oltitasini mustaqil kuzatuvchi joyida qayta tekshiradi. Shakllar, varaq va ularni to'ldirishni ko'rsatadigan to'rtta 3 daqiqalik video saytda bepul ochiladi. Yakuniy uchrashuvda NNTlar va idoralar nima foyda bergani va nima bermaganini ko'rib chiqadi, boshqa NNTlar uchun alohida onlayn tushuntirish o'tkaziladi.
+**4. Tekshiruv va ochiq to'plam.** NNTlar halqa bo'yicha tekshiradi: birinchisi ikkinchisining, ikkinchisi uchinchisining varag'ini hujjat bo'yicha to'ldiradi, hech kim o'zini baholagan tashkilotni baholamaydi. Tartib qur'a bilan belgilanadi, oltitasini mustaqil kuzatuvchi joyida qayta tekshiradi. Kuzatuvchini koordinator yoki rahbar emas, boshqaruv organining rahbarga bog'liq bo'lmagan a'zosi tanlaydi. Shakllar, varaq va ularni to'ldirishni ko'rsatadigan to'rtta 3 daqiqalik video saytda bepul ochiladi. Yakuniy uchrashuvda NNTlar va idoralar nima foyda bergani va nima bermaganini ko'rib chiqadi, boshqa NNTlar uchun alohida onlayn tushuntirish o'tkaziladi.
 
 ## 6. Kutilayotgan natijalar
 
@@ -124,7 +125,7 @@ Murojaat yo'li ochilgach, mustaqil kuzatuvchi har NNTga bittadan sinov savoli yu
 
 | № | Ko'rsatkich | Boshida | Maqsad | Qachon va kim o'lchaydi |
 |---|---|---|---|---|
-| 1 | Halollik varag'idagi o'rtacha ball, 10 dan; amaldagi besh band alohida sanaladi: to'lovni ikki kishi qilgani, manfaatlar reyestri, e'lon qilingan yordam mezoni, murojaatlar jurnali, ochiq hisob | iyulda o'lchanadi | yakunlagan NNTlarda kamida 8; o'sish kamida 4 ball, shundan amaldagi bandlarda kamida 2 | 1–15-noyabr; boshqa NNT va koordinator, oltitasini kuzatuvchi |
+| 1 | Halollik varag'idagi o'rtacha ball, 10 dan; amaldagi besh band alohida sanaladi: to'lovni ikki kishi qilgani, manfaatlar reyestri, yordam oluvchining e'lon qilingan mezon bo'yicha tanlangani, murojaatlar jurnali, ochiq hisob | iyulda o'lchanadi | yakunlagan NNTlarda kamida 8; o'sish kamida 4 ball, shundan to'lov, manfaatlar reyestri va yordam mezoni bandlarida kamida 1 | 1–15-noyabr; boshqa NNT va koordinator, oltitasini kuzatuvchi |
 | 2 | To'rt qoidani boshqaruv organi tasdiqlagan NNT | 0 | 12 | 30-sentabr; yurist, bayonnoma bo'yicha |
 | 3 | III chorak ma'lumoti qo'yilgan sahifa va taxta | 0 | 12 | 20-oktabr; koordinator |
 | 4 | Mahalla uchrashuvlariga kelgan aholi | 0 | 240 | 5-noyabr; koordinator |
@@ -141,7 +142,7 @@ Murojaat yo'li ochilgach, mustaqil kuzatuvchi har NNTga bittadan sinov savoli yu
 
 ### 6.3. Kutilayotgan ta'sir
 
-Kichik NNTda tanish-bilishchilik va hisobsiz sarfga yo'l torayadi. Aholi mahallasidagi tashkilot pulni nimaga sarflaganini qayerdan ko'rishni va kimdan so'rashni biladi. Loyiha korrupsiya holatlari soni kamayganini o'lchamaydi: 5,5 oy bunga yetmaydi. O'lchanadigani aniq: qoida bormi, ishlayaptimi va uch oydan keyin ham turibdimi. Eng aniq belgi — to'lov: har NNTning oxirgi uch to'lovida so'ragan va tasdiqlagan odam boshqa-boshqami, iyulda va noyabrda ko'riladi, ikkala son hisobotda yonma-yon beriladi.
+Kichik NNTda tanish-bilishchilik va hisobsiz sarfga yo'l torayadi. Aholi mahallasidagi tashkilot pulni nimaga sarflaganini qayerdan ko'rishni va kimdan so'rashni biladi. Loyiha korrupsiya holatlari soni kamayganini o'lchamaydi: 5,5 oy bunga yetmaydi. O'lchanadigani aniq: qoida bormi, ishlayaptimi va uch oydan keyin ham turibdimi. Eng aniq belgi — to'lov: har NNTning oxirgi uch to'lovida so'ragan va tasdiqlagan odam boshqa-boshqami, iyulda va noyabrda ko'riladi, ikkala son hisobotda yonma-yon beriladi. Maqsad: noyabrda kamida 9 ta NNTda oxirgi uch to'lovning hammasini bir odam so'ragan, boshqasi tasdiqlagan bo'ladi.
 
 ## 7. Innovatsionlik va yondashuv
 
@@ -204,8 +205,10 @@ Hozircha birorta idora bilan kelishuv yo'q. [EGASI TO'LDIRADI: viloyat adliya bo
 - **Xodimlar va ekspertlar:** koordinator (yarim stavka, 5 oy) 17 500 000; halollik bo'yicha ekspert 11 kun, yurist 7 kun, mustaqil kuzatuvchi 4 kun, har kuni 900 000; buxgalter 4 oy, oyiga 800 000.
 - **Tadbirlar:** 35–40 o'rinli zal, 3 kun, 110 kishi-kunga choy va yengil ovqat, 12 ta uchrashuv uchun suv va savol kartasi.
 - **Materiallar va nashrlar:** to'plamni sahifalash va chop etish, 15 ta taxta va quti, ochiqlik sahifasini dasturlash (40 soat), 4 ta video.
-- **Safarlar:** uzoq tumandagi qatnashchilar va jamoa yo'lkirasi, 93 safar.
+- **Safarlar:** uzoq tumandagi qatnashchilar, koordinator va kuzatuvchi yo'lkirasi, 93 safar. Jamoaning mashg'ulotga yo'lkirasi o'z haqi ichida.
 - **Boshqa:** imo-ishora tarjimoni va boshqa moslashtirish 2 250 000; aloqa va bank 1 600 000.
+
+Ekspert, yurist va kuzatuvchi ochiq e'lon bilan, sotuvchilar kamida ikkita narxni solishtirib tanlanadi.
 
 Bitta yakunlagan NNTga 5 898 000 so'm to'g'ri keladi: to'rt qoida, ikki kunlik mashg'ulot, 5 soat yakka yordam, sahifa, taxta va uchrashuv bilan. Pulning 57,2 foizi mutaxassis mehnatiga ketadi, chunki asosiy ish — har tashkilot bilan alohida ishlash. Narxlar soliqlar bilan. Ma'muriy foiz so'ralmaydi. Rahbarga va u bilan bog'liq tashkilotlarga to'lov yo'q.
 

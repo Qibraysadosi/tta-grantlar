@@ -49,7 +49,7 @@ Quyidagilar — taxmin:
 
 - **Javobgar:** kirish hisobi — rais, hujjatlar — [EGASI TO'LDIRADI: mas'ul xodim].
 - **Yangilash:** rasmiy muddati [TEKSHIRILSIN]. Har yangi balansdan keyin profilni ko'ring (taklif).
-- **8-yanvargacha yetakchi topilmasa:** shoshilmang, ro'yxatni keyingi tanlovga tayyorlang.
+- **12-yanvargacha yetakchi topilmasa:** shoshilmang, ro'yxatni keyingi tanlovga tayyorlang.
 
 ## 6. Manbalar
 

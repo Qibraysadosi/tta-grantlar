@@ -8,9 +8,9 @@ NNT — nodavlat notijorat tashkilot. Har oy ikkiga bo'lingan: 1 — oyning 1–
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1.1 | Xorijiy mablag' bo'yicha murojaatnoma, adliya organi javobi | ■ | ■ | ■ | | | | | | | | | rahbar |
 | 1.2 | Ochiq e'lon: 21-iyun – 4-iyul | ■ | ■ | | | | | | | | | | koordinator |
-| 1.3 | Saralash va kelishuvlar: 5–9-iyul | | ■ | | | | | | | | | | uch kishilik hay'at |
-| 1.4 | Boshlang'ich halollik varag'i: 12–30-iyul; 5 tasini qayta tekshirish: avgust | | ■ | ■ | ■ | | | | | | | | koordinator, kuzatuvchi |
-| 1.5 | Ekspert, yurist, kuzatuvchi va sotuvchilarni tanlash | | ■ | ■ | | | | | | | | | koordinator, rahbar |
+| 1.3 | Saralash: 5–7-iyul; e'tirozlar: 12-iyulgacha; kelishuvlar: 13–14-iyul | | ■ | | | | | | | | | | uch kishilik hay'at |
+| 1.4 | Boshlang'ich halollik varag'i: 15–30-iyul; 5 tasini qayta tekshirish: avgust | | ■ | ■ | ■ | | | | | | | | koordinator, kuzatuvchi |
+| 1.5 | Ekspert, yurist, kuzatuvchi va sotuvchilarni tanlash | | ■ | ■ | | | | | | | | | koordinator, rahbar; kuzatuvchini — boshqaruv organining rahbarga bog'liq bo'lmagan a'zosi |
 | 2.1 | To'rt qisqa shakl, ikkita NNTda sinov: 2–13-avgust | | | | ■ | | | | | | | | ekspert, yurist |
 | 2.2 | Birinchi mashg'ulot kuni: 18-avgust | | | | | ■ | | | | | | | ekspert, yurist |
 | 2.3 | Yakka yordam: ekspert, 15 NNT × 3 soat, asosan onlayn; koordinator har NNTga bir marta boradi | | | | | ■ | ■ | ■ | | | | | ekspert, koordinator |
@@ -43,7 +43,7 @@ Koordinatorga har oy teng haq to'lanadi, soati esa teng emas: eng og'ir oy — o
 | Bosqich | Sana | Isboti |
 |---|---|---|
 | Ariza beruvchining o'z to'rt siyosati tasdiqlanadi | shartnomagacha, 15-iyun | boshqaruv organi bayonnomasi |
-| 15 ta NNT tanlanadi | 9-iyul | hay'at bayonnomasi, 15 ta kelishuv |
+| 15 ta NNT tanlanadi | 14-iyul | hay'at bayonnomasi, 15 ta kelishuv |
 | Boshlang'ich o'lchov tugaydi | 30-iyul | 15 ta to'ldirilgan varaq |
 | Birinchi to'lov keladi | 30-iyul | adliya organi javobi, bank xabari |
 | To'rt qisqa shakl tayyor bo'ladi | 13-avgust | yurist xulosasi, ikki NNTdagi sinov yozuvi |
@@ -56,7 +56,7 @@ Koordinatorga har oy teng haq to'lanadi, soati esa teng emas: eng og'ir oy — o
 
 ## Birinchi 45 kun: pulsiz ishlar
 
-Shartnoma 15-iyunda imzolansa, birinchi to'lov 30-iyulgacha kutiladi. Bu davrda faqat 1.1–1.5-ishlar bor: ular uchun hech narsa sotib olinmaydi. Koordinatorning iyul oyidagi haqi shartnomaga ko'ra grant tushgach to'lanadi. Ariza beruvchining o'z to'rt siyosati tasdiqlanmaguncha grant puli sarflanmaydi va 2-ish boshlanmaydi.
+Shartnoma 15-iyunda imzolansa, birinchi to'lov 30-iyulgacha kutiladi. Bu davrda faqat 1.1–1.5-ishlar bor: ular uchun hech narsa sotib olinmaydi. Koordinator tashkilot tashqarisidan olinsa, tanlov (ochiq e'lon, kamida uch nomzod) shartnomadan oldin, 1–14-iyunda o'tadi. Koordinatorning iyul oyidagi haqi shartnomaga ko'ra grant tushgach to'lanadi. Ariza beruvchining o'z to'rt siyosati tasdiqlanmaguncha grant puli sarflanmaydi va 2-ish boshlanmaydi.
 
 ## Adliya organi bilan bog'liq sanalar
 

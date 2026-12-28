@@ -20,7 +20,7 @@ konsepsiyalar: [K04, K02]
 
 - **Muddat: 2027-yil 29-yanvar** (rasmiy). Soat e'londa yo'q. Norasmiy, tasdiqlanmagan: Bryussel vaqti bilan 14:00, Toshkentda 18:00. Xavfsiz reja — 28-yanvar.
 - **Kim asosiy arizachi (yetakchi) bo'la oladi:** rasmiy javob hali yo'q — e'londa yozilmagan, yo'riqnoma o'qilmagan. Norasmiy, tasdiqlanmagan: yetakchi O'zbekistondan ham bo'lishi mumkin; sherik sharti to'liq ko'rinmaydi.
-- **Bizning tavsiya: yetakchi emas, sherik bo'lish (2-lot).** Norasmiy eng kam grant (≈ 4 mlrd so'm) yagona ma'lum loyihamizdan (340 mln so'm) qariyb 12 baravar katta. 8-yanvargacha yetakchi tashkilot topilmasa, bu turni o'tkazib yuborib, keyingisiga tayyorlanamiz; u qachon bo'lishi noma'lum.
+- **Bizning tavsiya: yetakchi emas, sherik bo'lish (2-lot).** Norasmiy eng kam grant (≈ 4 mlrd so'm) yagona ma'lum loyihamizdan (340 mln so'm) qariyb 12 baravar katta. 12-yanvargacha yetakchi tashkilot topilmasa, bu turni o'tkazib yuborib, keyingisiga tayyorlanamiz; u qachon bo'lishi noma'lum.
 
 Tanlovni Yevropa Ittifoqining O'zbekistondagi vakolatxonasi 2026-yil 11-noyabrda e'lon qilgan ([rasmiy e'lon](https://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launched-support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_en), 2026-yil 18-noyabrdagi holati bo'yicha o'qildi). Yo'riqnoma va ariza hujjatlari portalda: [187607-raqamli tanlov sahifasi](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN).
 
@@ -52,9 +52,9 @@ Topshirish usuli, tili, belgi chegaralari va oldindan ro'yxatdan o'tish talabi q
 
 Taklif etiladigan reja (sanalar — bizning taklif, tanlov sharti emas):
 
-1. **23-dekabr:** egasi [portal sahifasini](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN) o'z brauzerida ochib, yo'riqnoma (Guidelines) va, bo'lsa, tuzatish (corrigendum) fayllarini `kirish/` papkasiga tashlaydi. Norasmiy portal yozuvi 11-dekabrda yangilangan: muddat yoki shart o'zgargan bo'lishi mumkin.
-2. **24-dekabr** (bayram ta'tilidan oldin): egasi qaror qiladi — yetakchi tashkilot izlaymizmi yoki bu turni o'tkazib yuboramizmi. Izlansa, 2–3 tashkilotga o'zi yozadi ([kimdan boshlash](../holat/topilmalar/yi-187607.md#6-xulosa-va-reja)); xat, konsept va byudjet loyihasi [tayyor](../arizalar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md). Javob bo'lmasa, 5-yanvarda bir marta eslatadi.
-3. **8-yanvargacha:** yetakchidan yozma rozilik. Bo'lmasa, bu tur o'tkazib yuboriladi.
+1. **5-yanvargacha:** egasi qaror qiladi — yetakchi tashkilot izlaymizmi yoki bu turni o'tkazib yuboramizmi.
+2. **«Ha» bo'lsa, 5-yanvargacha:** egasi [portal sahifasini](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN) o'z brauzerida ochib, yo'riqnoma (Guidelines) va, bo'lsa, tuzatish (corrigendum) fayllarini `kirish/` papkasiga tashlaydi va shu kuni 2–3 tashkilotga o'zi yozadi ([kimdan boshlash](../holat/topilmalar/yi-187607.md#6-xulosa-va-reja)); xat, konsept va byudjet loyihasi [tayyor](../arizalar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md). Javob bo'lmasa, 8-yanvarda bir marta eslatadi. Norasmiy portal yozuvi 11-dekabrda yangilangan: muddat yoki shart o'zgargan bo'lishi mumkin.
+3. **12-yanvargacha:** yetakchidan yozma rozilik. Bo'lmasa, bu tur o'tkazib yuboriladi.
 4. **20-yanvargacha:** yetakchiga ustav, guvohnoma, oxirgi balans, tajriba bayoni, vazifamiz va byudjet ulushimiz beriladi; tizimda ro'yxat talab qilinsa, u ham tayyor bo'ladi.
 5. **28-yanvar:** arizani yetakchi topshiradi.
 

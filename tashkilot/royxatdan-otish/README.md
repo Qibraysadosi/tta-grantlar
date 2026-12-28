@@ -20,7 +20,7 @@ Kim uchun: nodavlat notijorat tashkilot (NNT) raisi. Ro'yxatdan o'zingiz o'tasiz
 - **BMT portali** bepul, bitta majburiy hujjat bilan boshlanadi.
 - **SAM.gov** uzoq cho'ziladi. Elchixonaning ma'lum tanlovlari avgustda yopilgan, shuning uchun mart–aprelda boshlang.
 - **TechSoup** saytida avval O'zbekiston bor-yo'qligini ko'ring.
-- **Yevropa Ittifoqi:** 8-yanvargacha yetakchi tashkilot topilsa, buni hammasidan oldin qiling. Tanlov muddati — 29-yanvar.
+- **Yevropa Ittifoqi:** 12-yanvargacha yetakchi tashkilot topilsa, buni hammasidan oldin qiling. Tanlov muddati — 29-yanvar.
 
 ## Bitta papka tayyorlang
 

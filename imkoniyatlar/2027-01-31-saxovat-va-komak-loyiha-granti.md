@@ -55,4 +55,4 @@ Loyiha mahalladagi ijtimoiy xodimga beriladi. «Mahalla yettiligi» fevral oxiri
 | 2027-yil 20-yanvar | Uch odam bilan kelishuv va smeta tayyor |
 | 2027-yil 29-yanvar | Topshiradi |
 
-Ball fond yozuvidagidan uch ball kam (75): muddatga 40 kun qolgan (6 emas, 5), jamg'arma holati noaniq, shuning uchun «Yutish ehtimoli» 7 emas, 5.
+Ball fond yozuvidagidan uch ball kam (75): muddatga 31 kun qolgan (6 emas, 5), jamg'arma holati noaniq, shuning uchun «Yutish ehtimoli» 7 emas, 5.

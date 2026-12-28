@@ -18,7 +18,7 @@ To'ldirilgan hujjat, manzil, telefon va bank ma'lumotini bu repoga yuklamang: u 
 | 10 | «Hamkorlik maydoni» natijalari | ichki, B3 uchun | son va isboti | noma'lum | [shakl](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
 | 11 | 10 ta NNT so'rovi jadvali | ichki, 03 ning 2.1-bandi uchun | ismsiz | hali o'tkazilmagan | 07-fayl, 5-bo'lim |
 | 12 | Narx takliflari: ekspert, yurist, 35–40 o'rinli zal, sahifa, video, taxta | ichki | ekspert va yuristga uchtadan, qolganiga ikkitadan | yo'q | sotuvchilar |
-| 13 | Yurist javobi: ustavga moslik; UNDP puli kelishuvdan ozodmi | ichki | yozma | noma'lum | yurist |
+| 13 | Yurist javobi: ustavga moslik; UNDP puli kelishuvdan ozodmi; murojaatlar qonuni NNTga tegishlimi | ichki | yozma | noma'lum | yurist |
 
 ## B qism. Ma'muriy shakl
 
@@ -49,7 +49,7 @@ Vazifalar: koordinator tashkilotlar bilan ishlaydi, sanaydi va hisobot yozadi; e
 | Maydon | Javob |
 |---|---|
 | Asosiy faoliyat | [EGASI TO'LDIRADI: ustavdagi maqsadlar; loyiha mavzusiga mos band raqami va matni] |
-| Loyiha tajribasi | Assotsiatsiyaning Toshkent viloyati bo'linmasi 2026-yilda «Hamkorlik maydoni» davlat ijtimoiy buyurtmasini yutgan: Nurafshon shahridagi «NNT va do'stlik uyi» negizida NNTlar va yoshlar uchun kovorking markazi. Buyurtmachi — Toshkent viloyati hokimligi, summasi 340 000 000 so'm, muddati 4 oy, 8 arizadan bittasi qo'llab-quvvatlangan ([rasmiy yozuv][t118]). Qaror 2026-yil 19-avgustda chiqqan (01-10/90-son), markaz 29-sentabrda ochilgan. Hokimlik va «NNT va do'stlik uyi» bilan kelishuvlar imzolangan, NNTlardan o'nga yaqin taklif olingan |
+| Loyiha tajribasi | Assotsiatsiyaning Toshkent viloyati bo'linmasi 2026-yilda «Hamkorlik maydoni» davlat ijtimoiy buyurtmasini yutgan: Nurafshon shahridagi «NNT va do'stlik uyi» negizida NNTlar va yoshlar uchun kovorking markazi. Buyurtmachi — Toshkent viloyati hokimligi, summasi 340 000 000 so'm, muddati 4 oy, 8 arizadan bittasi qo'llab-quvvatlangan ([rasmiy yozuv][t118]). Qaror 2026-yil 19-avgustda chiqqan (01-10/90-son), markaz 29-sentabrda ochilgan. Hokimlik va «NNT va do'stlik uyi» bilan kelishuvlar imzolangan, NNTlardan o'nga yaqin taklif olingan. Bo'linma: [EGASI TO'LDIRADI: assotsiatsiya tarkibida yoki alohida yuridik shaxs; buyurtma hisobini kim yuritgan] |
 | Shu loyihaning natijasi | [EGASI TO'LDIRADI: tugagan sana, yakuniy hisobot qabul qilinganmi, foydalangan NNT va odamlar soni, seminarlar soni] |
 | Korrupsiyaga qarshi tajriba | Shu mavzudagi loyiha: [EGASI TO'LDIRADI: nomi va yili yoki «bu — birinchi loyihamiz»]. Tayyorgarlik: ichki tartib bo'yicha to'qqizta siyosat loyihasi yozilgan. Boshqaruv organi tasdiqlagani: [EGASI TO'LDIRADI: bayonnoma sanasi yoki «hali tasdiqlanmagan»] |
 
@@ -77,7 +77,7 @@ Loyihadan pul oladigan hamkor yo'q. Viloyat adliya boshqarmasidan fikr so'raladi
 
 ## C qism. Egasi uchun eslatma
 
-- **Kim nomidan.** Ariza assotsiatsiyaning o'zidan beriladi (tavsiya). Buyurtmani esa bo'linma yutgan, shuning uchun B3 da shunday yozilgan. Bo'linma maqomi — [2-savol](../../SAVOLLAR.md).
+- **Kim nomidan.** Ariza assotsiatsiyaning o'zidan beriladi (tavsiya). Buyurtmani esa bo'linma yutgan, shuning uchun B3 da shunday yozilgan. Bo'linma maqomi — [2-savol](../../SAVOLLAR.md). Bo'linma alohida yuridik shaxs bo'lsa, B3 va B4 da bu tajriba bo'linmaniki ekani va assotsiatsiyaning o'zida grant tajribasi bor-yo'qligi ochiq yoziladi.
 - **To'rt siyosat.** Shartnomani kutmang, arizadan oldin tasdiqlang: NNTlarga o'rgatiladigan qoida avval o'zingizda ishlashi kerak. Tasdiqlangach, 03-faylning 5-bo'limidagi «Izoh» bo'yicha matn o'zgaradi.
 - **Sizga bog'liq bo'lmagan a'zo.** Boshqaruv organida bunday odam bo'lmasa, uch kishilik hay'at (03, 4-bo'lim) va raissiz qaror (08) ishlamaydi: sizga aloqasi yo'q tashqi mutaxassis kerak bo'ladi.
 - **Takror bo'lmasin.** [Hokimlikka taklif](../tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) ham 10 ta NNTning ichki tartibini tasdiqlashni ko'zda tutadi. Ikkalasi ham qabul qilinsa, NNTlar ro'yxati va yurist soatlari yozma ajratiladi. «Hamkorlik maydoni» seminarlari bu byudjetga yozilmagan.

@@ -161,7 +161,7 @@ Yo'lkira va bola qarovi qoplanishi matnda aniqlanmagan: shu sababli 05 dagi B1 v
 - Ish joyi Toshkent shahri: hamkor markazlar portali shu hududniki, vaucher shu yerda sinalgan. Egasi boshqa hududni aytsa, 2.1- va 2.2-bandlar o'zgaradi.
 - Qamrov 80 kishi. [K01 konsepsiyasining](../../konsepsiyalar/K01-bepul-kasb-va-ishga-joylashtirish.md) kichik variantida 40 kishi edi; bolalar xonasi, asbob to'plami va ustoz haqi olib tashlangani uchun shu pulga ko'proq odamga xizmat qilinadi.
 - Kurs 3 oy, 60 dars kuni; boshlaganlarning 75 foizi tugatadi, bitiruvchilarning 40 foizi ishga joylashadi (konsepsiyadagi foizlar).
-- Vazirlik rais bilan bog'liq markazlarga e'tiroz qilsa, zaxira yo'l — ularni qatnashchiga ko'rsatiladigan ro'yxatdan chiqarish. Bunga rozi bo'lish-bo'lmaslikni egasi oldindan hal qilsin; 03 da bu yozilmagan.
+- Vazirlik rais bilan bog'liq markazlarga e'tiroz qilsa, zaxira yo'l — ularni qatnashchiga ko'rsatiladigan ro'yxatdan chiqarish. Bunga rozi bo'lish-bo'lmaslikni egasi oldindan hal qilsin. 03 ning 3.4-bandida bog'liq markazlar ulushi uchdan birdan oshgandagi to'xtatib turish va chiqarish tartibi taklif sifatida yozilgan, u egasi tasdiqlagach kuchga kiradi.
 - Qaror chegarasi (3.2-band: 10 va 20 foiz punkt) — taklif: 10 foiz punktda bitta qo'shimcha odamga 41 mln, 20 da 20,5 mln so'm tushadi.
 - Vazirlikka bitta taklif beriladi: shu yoki nogironligi bor yoshlar haqidagi kichigi (88 mln so'mgacha, 203-son qaror, 3-band), uning to'plami alohida yozilyapti. Vazirlik «faqat 3-band doirasida» desa, shunisi topshiriladi.
 - [K04 taklifi](../tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) ham topshirilsa, bir xodimning vaqti ikki byudjetda jami bir stavkadan oshmaydi, vazirlik va hokimlikka ikkala taklif haqida aytiladi.

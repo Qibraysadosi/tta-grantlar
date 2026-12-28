@@ -20,7 +20,7 @@ Doimiy xodimi 5 kishidan oshmaydigan 15 ta NNT, har biridan ikki kishi: rahbar v
 ## Nima qilinadi
 
 1. **Iyun–iyul.** Tanlov va boshlang'ich o'lchov: 10 bandli halollik varag'i.
-2. **Avgust–sentabr.** To'rt qisqa qoida: korrupsiyaga qarshi, manfaatlar to'qnashuvi, xarid, murojaatlar. Ikki kunlik mashg'ulot va har NNTga 5 soat yakka yordam. Qoidani NNTning o'z boshqaruv organi tasdiqlaydi.
+2. **Avgust–sentabr.** To'rt qisqa qoida: korrupsiyaga qarshi, manfaatlar to'qnashuvi, xarid, murojaatlar (yordam oluvchini tanlash mezoni birinchisining majburiy bandi). Ikki kunlik mashg'ulot va har NNTga 5 soat yakka yordam. Qoidani NNTning o'z boshqaruv organi tasdiqlaydi.
 3. **Oktabr – noyabr boshi.** Har NNTga bir xil ochiqlik sahifasi, eshigida taxta va murojaat qutisi, mahallada bitta uchrashuv. Qutini rahbar ochmaydi, ismsiz murojaat ham qabul qilinadi.
 4. **Noyabr.** Boshqa NNTning va mustaqil kuzatuvchining tekshiruvi; shakllar va to'rtta video hammaga bepul ochiladi.
 

@@ -278,7 +278,7 @@ The full tables, the calculation behind each line and prices for resizing our sh
 
 ## 18. What we need from the lead
 
-1. **By 8 January 2027, written agreement** to include UZTIRA as co-applicant. This is our own cut-off, not a date set by the call. Without it we will stop and prepare for a later round.
+1. **By 12 January 2027, written agreement** to include UZTIRA as co-applicant. This is our own cut-off, not a date set by the call. Without it we will stop and prepare for a later round.
 2. **The package:** core, full or a sum in between, and the length of the action.
 3. **The parts of the guidelines that concern co-applicants:** eligibility, the statement we must sign and any registration, such as PADOR (typical EU practice, to be verified).
 4. **A position on co-financing.** UZTIRA has pledged no money. If the call requires a contribution (typical EU practice, to be verified), who covers it for our share?

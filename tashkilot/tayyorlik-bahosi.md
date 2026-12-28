@@ -53,6 +53,7 @@ Litsenziya olishdan oldin yuristdan so'rang: u xorijiy mablag' [tartibiga](../hu
 - [Microsoft](../fondlar/microsoft-nonprofits.md) — ustav UZTIRA kasbiy yoki savdo uyushmasi emasligini ko'rsatsa, darhol; tekshiruv 3–7 ish kuni, O'zbekistonga qaysi takliflar ochiqligi shunda ko'rinadi.
 - [Google Ad Grants](../fondlar/google-ad-grants.md) va [Canva](../fondlar/canva-nonprofits.md) — sayt va ustav tayyor bo'lgach; ikkalasi O'zbekistonda yoqilishi hali tasdiqlanmagan.
 - [Davlat granti](../fondlar/jamoat-fondi-davlat-granti.md) — buyurtma yopilib, hujjatlar yig'ilgach; qabul may–iyunda kutiladi (taxmin).
+- [Davlat subsidiyasi](../fondlar/jamoat-fondi-subsidiya.md) — buyurtma har yili 15-maygacha platforma orqali beriladi, pul keyingi yilga; avval «Hamkorlik maydoni» yopilgani va bir yillik ish dasturi kerak.
 - [Tashabbusli loyiha](../huquqiy/davlat-grantlari-tartibi.md) — tanlov kutilmaydi: ustav, guvohnoma va soliq ma'lumotnomasi bilan bevosita davlat organiga beriladi. Pul organning byudjetdan tashqari mablag'idan, shuning uchun avval shunday mablag' borligini so'rang; faol buyurtma to'sadimi — yuristga savol.
 - [Chexiya elchixonasi](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md) — tajriba yili va audit talabi yozilmagan; hozir ochiq qabul ko'rinmaydi, o'tgani sentabr oxirida ochilgan.
 - [Dubai Cares](../fondlar/dubai-cares.md) — guvohnoma, qisqa loyiha bayoni va byudjet so'raydi; O'zbekiston loyihasi ko'rilishi noma'lum.
@@ -67,7 +68,7 @@ Litsenziya olishdan oldin yuristdan so'rang: u xorijiy mablag' [tartibiga](../hu
 - [MIT Solve](../fondlar/mit-solve-global-challenges.md) va [World Summit Awards](../fondlar/world-summit-awards.md) — raqamli mahsulot kerak, hozirgilari hamkor markazlarniki.
 - [OPEC jamg'armasi](../fondlar/opec-jamgarmasi-grantlar.md) — uch yillik audit va donor tavsiyasi kerak.
 
-**Tayyorgarlik bilan ochilmaydi:** [davlat subsidiyasi](../fondlar/jamoat-fondi-subsidiya.md) (platformada birorta tanlov ko'rinmadi) va [indeksdagi](../fondlar/_INDEKS.md) «mos-emas» yoki «yopiq» belgili 15 yozuv.
+**Tayyorgarlik bilan ochilmaydi:** [indeksdagi](../fondlar/_INDEKS.md) «mos-emas» yoki «yopiq» belgili 15 yozuv.
 
 **Har qanday xorijiy pulda:** bitta manbadan yiliga 44 mln so'mdan ko'pi oldindan adliya organi bilan [kelishiladi](../huquqiy/xorijiy-mablag-tartibi.md); shartnomadan to'lovgacha 45 kun qoldiring (taklif).
 
@@ -76,7 +77,7 @@ Litsenziya olishdan oldin yuristdan so'rang: u xorijiy mablag' [tartibiga](../hu
 | Muddat | Qadam | Tekshiriladigan natija |
 |---|---|---|
 | **30 kun**, 21-yanvargacha | 1. Buyurtma shartnomasidagi sanalarni ko'rish, hisobotni topshirish | topshirilgani tasdig'i |
-| | 2. Yevropa Ittifoqi yo'riqnomasini o'qish ([tanlov rejasi](../imkoniyatlar/2027-01-29-yevropa-ittifoqi-fuqarolik-jamiyati.md)) | 30-dekabrgacha qaror: o'zimiz, sherik bilan yoki yo'q |
+| | 2. Yevropa Ittifoqi yo'riqnomasini o'qish ([tanlov rejasi](../imkoniyatlar/2027-01-29-yevropa-ittifoqi-fuqarolik-jamiyati.md)) | 5-yanvargacha qaror: o'zimiz, sherik bilan yoki yo'q |
 | | 3. [SAVOLLAR.md](../SAVOLLAR.md) boshidagi sakkizta asosiy savolga javob yozish, keyin qolganlariga | «Javob» qatorlari to'lgan |
 | | 4. Ustav, guvohnoma, balans va soliq ma'lumotnomasini yig'ish | [hujjatlar ro'yxatida](hujjatlar-royxati.md) to'rtta ☑ |
 | | 5. DataCamp'ga ariza (o'zingiz topshirasiz) | javob xati |

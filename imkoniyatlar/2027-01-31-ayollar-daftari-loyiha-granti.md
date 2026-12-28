@@ -61,9 +61,9 @@ Taklif etiladigan jadval (sanalar bizniki):
 
 | Qachongacha | Egasi nima qiladi |
 |---|---|
-| 2026-yil 30-dekabr | Tuman xotin-qizlar bo'limidan so'raydi: NNT qatnasha oladimi, 2027-yilga pul bormi, shakl qanday. **Javob «yo'q» bo'lsa — to'xtash** |
+| 2026-yil 30-dekabr | Tuman xotin-qizlar bo'limidan so'raydi: NNT qatnasha oladimi, 2027-yilga pul bormi, shakl qanday. **Pul yo'q bo'lsa — to'xtash. Faqat tashkilotga mumkin bo'lmasa — ayol o'z nomidan beradi** |
 | 2027-yil 10-yanvar | Mahalla va rozi bo'lgan uch ayolni tanlaydi [EGASI TO'LDIRADI: qaysi mahalla] |
 | 2027-yil 20-yanvar | Smeta: ish joyi, jihoz, xomashyo; har narxga asos |
 | 2027-yil 29-yanvar | Topshiradi, qabul qilingani haqida belgi oladi |
 
-Ball fond yozuvidagidan bir ball kam (77): muddatga 40 kun qolgan, «Muddat qulayligi» 6 emas, 5.
+Ball fond yozuvidagidan bir ball kam (77): muddatga 31 kun qolgan, «Muddat qulayligi» 6 emas, 5.

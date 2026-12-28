@@ -1,4 +1,4 @@
-# Talablar: Awesome Foundation, nogironlik bo'limi, 2027-yil fevral qabuli (tezkor yo'l: yanvar)
+# Talablar: Awesome Foundation, nogironlik bo'limi, 2027-yil fevral qabuli
 
 Rasmiy manba: [bo'lim sahifasi][B] va [savol-javoblar][S], [fond yozuvimiz](../../fondlar/awesome-foundation.md) orqali · tekshirilgan: 2026-12-22
 Ariza shakli: [onlayn shakl][F], ingliz tilida. **Shakl maydonlari ko'rilmagan, topshirishdan oldin solishtiring.**
@@ -12,7 +12,7 @@ Ariza shakli: [onlayn shakl][F], ingliz tilida. **Shakl maydonlari ko'rilmagan, 
 | 3 | Nogironligi bor odamlar boshqaradigan loyiha ustun | [B] | hamkordan kerak | hamkor ham, eshitmaydigan rahbar ham hali yo'q |
 | 4 | Arizani nogironligi yo'q odam bersa, o'z o'rnini va nogironligi bor odamlar qarorda qanday qatnashishini tushuntiradi | [B] | bajarilgan | matn tayyor: 03, 4-javob va «If UZTIRA has to apply itself» |
 | 5 | Faqat onlayn shakl; e-mail orqali kelgan ariza ko'rilmaydi | [B] | hamkordan kerak | tartibi 06 da |
-| 6 | Qabul har oyning 1–10-kuni; boshqa kuni kelgan ariza ko'rilmaydi | [B] | hamkordan kerak | 1–8-fevralda yuboriladi (tezkor yo'lda 5–8-yanvarda), 1-sanadan oldin ham yubormang: qaysi soat mintaqasi hisoblanishi noma'lum |
+| 6 | Qabul har oyning 1–10-kuni; boshqa kuni kelgan ariza ko'rilmaydi | [B] | hamkordan kerak | 1–8-fevralda yuboriladi, 1-sanadan oldin ham yubormang: qaysi soat mintaqasi hisoblanishi noma'lum |
 | 7 | Berilmaydi: bir odamning davolanishi, ijarasi, uy va mashina xarajati; odatda faqat muallifning o'ziga foydali loyiha va 1 000 dollar deyarli hech narsani o'zgartirmaydigan mavjud ish ham | [B], [S] | bajarilgan | 05 da bunday satr yo'q; loyiha yangi, uni shu pul boshlaydi |
 
 ## Arizani kim beradi

@@ -10,12 +10,13 @@
 
 ## Qaror sanalari
 
+**Vaqt boy berildi, sherik topish ehtimoli past:** yetakchini 24-dekabrdan izlash rejalangan edi, muddatgacha bir oy qoldi.
+
 Reja bizniki; xatni faqat siz yuborasiz.
 
-- **23-dekabr, chorshanba:** [portaldan](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN) yo'riqnomani `kirish/` ga tashlaysiz.
-- **24-dekabr, payshanba:** qaror; «ha» bo'lsa, 2–3 tashkilotning mahalliy idorasiga [xat](10-kuzatuv-xati.md), [konsept](02-konsept-nota.md) va [byudjetni](05-byudjet.md) yuborasiz ([kimga](../../holat/topilmalar/yi-187607.md)).
-- **5-yanvar:** javob bermaganlarga bir marta eslatasiz.
-- **8-yanvar:** yozma rozilik bo'lmasa, to'xtaymiz.
+- **5-yanvar, seshanbagacha:** qaror; «ha» bo'lsa, [portaldan](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN) yo'riqnomani `kirish/` ga tashlaysiz va shu kuni 2–3 tashkilotning mahalliy idorasiga [xat](10-kuzatuv-xati.md), [konsept](02-konsept-nota.md) va [byudjetni](05-byudjet.md) yuborasiz ([kimga](../../holat/topilmalar/yi-187607.md)).
+- **8-yanvar:** javob bermaganlarga bir marta eslatasiz.
+- **12-yanvar, seshanba:** yozma rozilik bo'lmasa, to'xtaymiz.
 - **20-yanvar:** hujjatlar yetakchida; **28-yanvar:** u arizani topshiradi.
 
 ## Loyiha

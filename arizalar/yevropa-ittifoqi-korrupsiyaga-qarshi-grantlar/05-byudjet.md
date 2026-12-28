@@ -79,9 +79,9 @@ Ulushlar yaxlitlangan.
 
 - **Bitta tashkilotga.** 70 780 000 ÷ 12 yakunlagan NNT (nodavlat notijorat tashkilot) = 5 898 333 so'm (≈ 489 dollar). Boshlagan 15 tasiga bo'linsa — 4 718 667 so'm (≈ 391 dollar).
 - **Loyihadan keyin yana bitta NNT.** Shakl, video va sahifa tayyor bo'lgach, 1 025 000 so'm (≈ 85 dollar): ekspert va yurist 5 soat × 112 500 = 562 500; koordinator 6 soat × 43 750 = 262 500 (N02: 7 mln ÷ 160 soat); taxta va quti 200 000. Bu pul byudjetda yo'q.
-- **Soliqlar narx ichida.** Kunlik 900 000 so'mdan mutaxassis qo'liga 707 143 so'm oladi: 12 foiz ijtimoiy soliq va 12 foiz daromad solig'i chiqariladi (900 000 ÷ 1,12 × 0,88; [Soliq kodeksi][sk], 381- va 403–405-moddalar). Sotuvchi qo'shilgan qiymat solig'i to'lovchisi bo'lsa, u ham narx ichida.
-- **Zal.** Jadvaldagi N44 — 15–20 kishilik zal narxi, kuniga 600 000 so'm. Bizga 35–40 o'rin kerak, shuning uchun ikki baravar olindi. Bepul va zinasiz kiriladigan xona topilsa, 3 600 000 so'm teng ikkiga bo'linadi: qolgan 30 ta qatnashchi safari (D1) va kuzatuvchining yana 2 kuni (A5). Shunda u 12 ta NNTning hammasini joyida ko'radi.
-- **Kurs zaxirasi.** Summa 6 000 dollarlik chegaradan 1 646 000 so'm, ya'ni 2,3 foiz past. Dollar 11 797 so'mdan arzonlashsa, chegaradan oshadi. Unda avval videolar 2 taga tushadi (−900 000), keyin to'plam sahifalanmay, oddiy Word shaklida ochiladi (−2 000 000): shu ikkisi kurs 11 313 so'mgacha tushishiga yetadi.
+- **Soliqlar narx ichida.** Kunlik 900 000 so'mdan mutaxassis qo'liga 707 143 so'm oladi: 12 foiz ijtimoiy soliq va 12 foiz daromad solig'i chiqariladi (900 000 ÷ 1,12 × 0,88; [Soliq kodeksi][sk], 381- va 403–405-moddalar). Sotuvchi qo'shilgan qiymat solig'i to'lovchisi bo'lsa, u ham narx ichida. Mashg'ulot va yakuniy uchrashuvga borish xarajati ekspert, yurist va koordinator haqining ichida, alohida to'lanmaydi.
+- **Zal.** Jadvaldagi N44 — 15–20 kishilik zal narxi, kuniga 600 000 so'm. Bizga 35–40 o'rin kerak, shuning uchun ikki baravar olindi. Bepul va zinasiz kiriladigan xona topilsa, 3 600 000 so'm shunday bo'linadi: 24 ta qatnashchi safari (D1) — 1 440 000, kuzatuvchining yana 2 kuni (A5) — 1 800 000 va 6 ta safari (D2) — 360 000. Shunda u 12 ta NNTning hammasini joyida ko'radi.
+- **Kurs zaxirasi.** Summa 6 000 dollarlik chegaradan 1 646 000 so'm, ya'ni 2,3 foiz past. Dollar 11 797 so'mdan arzonlashsa, chegaradan oshadi. Unda avval videolar 2 taga tushadi (−900 000), keyin to'plam sahifalanmay, oddiy Word shaklida ochiladi (−2 000 000): shu ikkisi kurs 11 314 so'mgacha tushishiga yetadi.
 - **Pul kelguncha.** Koordinatorning iyul oyi uchun haqi (3 500 000 so'm) shartnomaga ko'ra grant tushgach to'lanadi. Adliya organi mablag'ga rozilik bermasa, uni ariza beruvchi o'z hisobidan to'laydi. Qolgan hamma shartnoma pul kelgandan va ariza beruvchining o'z to'rt siyosati tasdiqlangandan keyin imzolanadi.
 - **Nima so'ralmaydi.** Rahbar haqi, saytning odatdagi xarajati, noutbuk va boshqa jihoz, ma'muriy foiz, 2028-yil fevraldagi qayta tekshiruv.
 - **Bog'liq tomonlar.** Rahbarga, uning yaqin qarindoshiga va ular bilan bog'liq tashkilotga hech qaysi satrdan, shu jumladan dasturlash va videodan ham, to'lov yo'q. Har bir mutaxassis va sotuvchi shartnomadan oldin bog'liqlik yo'qligini yozma bildiradi. Mansabdor shaxsga ham haq, sovg'a va yo'lkira to'lanmaydi.
@@ -92,8 +92,9 @@ Ulushlar yaxlitlangan.
 
 | Satr | Qanday tanlanadi |
 |---|---|
+| A1, A4 | ariza beruvchining xodimi bo'lsa — buyruq va soat varag'i bilan; tashqaridan olinsa — ochiq e'lon, kamida uchta nomzod. Rahbarning yaqin qarindoshi olinmaydi |
 | A2, A3 (5 mln so'mdan qimmat) | iyulda ochiq e'lon, kamida uchta taklif; bahoda tajriba 70, narx 30 ball (taklif) |
-| A5 | ochiq e'lon; ariza beruvchida va qatnashchi NNTlarda ishlamaydi |
+| A5 | ochiq e'lon; ariza beruvchida va qatnashchi NNTlarda ishlamaydi; uni koordinator yoki rahbar emas, boshqaruv organining rahbarga bog'liq bo'lmagan a'zosi tanlaydi |
 | C1–C5, B1 | kamida ikkita narx solishtiriladi |
 | Qolganlari | chek yoki hisobvaraq-faktura bilan |
 

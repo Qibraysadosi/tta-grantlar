@@ -35,7 +35,7 @@ O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) n
 - Ariza ustida ishlash rahbarning 4 soatcha vaqtini oladi, grant bu vaqtga haq to'lamaydi. [EGASI TO'LDIRADI: shu vaqt uchun UZTIRA haq to'laydimi (4 soat, 400 ming so'm, TAXMINIY)? Qaroringizni shu yerga yozing]
 - Fond pulni O'zbekistonga qanday o'tkazishi noma'lum. Pul qaysi tashkilotning hisobiga tushsa, o'sha tashkilot kamida 3 ish kuni oldin adliya organiga xabarnoma beradi.
 
-**Sizdan iltimos.** Qiziq bo'lsa, qisqa xabar yuboring: uchrashamiz, imo-ishora tarjimonini biz topamiz, haqini ham biz to'laymiz. Shoshilish shart emas: 25-yanvargacha kelishsak, 1–10-fevral qabuliga topshiramiz. 28-dekabrgacha kelishsak, yanvar qabuliga ham ulgurishimiz mumkin. Shu taklifni yana bir tashkilotga yubordik: [EGASI TO'LDIRADI: nomi]. Ikkalangiz ham rozi bo'lsangiz, birga uchrashamiz: arizani kim topshirishini eshitmaydigan qatnashchilar hal qiladi. Orangizda eshitmaydigan odam bo'lmasa, loyihani boshqara oladigan eshitmaydigan odamni tavsiya qilsangiz, minnatdor bo'lamiz. Javobni yozma yoki imo-ishora tilidagi video ko'rinishida yuborish mumkin.
+**Sizdan iltimos.** Qiziq bo'lsa, qisqa xabar yuboring: uchrashamiz, imo-ishora tarjimonini biz topamiz, haqini ham biz to'laymiz. Shoshilish shart emas: 25-yanvargacha kelishsak, 1–10-fevral qabuliga topshiramiz. Shu taklifni yana bir tashkilotga yubordik: [EGASI TO'LDIRADI: nomi]. Ikkalangiz ham rozi bo'lsangiz, birga uchrashamiz: arizani kim topshirishini eshitmaydigan qatnashchilar hal qiladi. Orangizda eshitmaydigan odam bo'lmasa, loyihani boshqara oladigan eshitmaydigan odamni tavsiya qilsangiz, minnatdor bo'lamiz. Javobni yozma yoki imo-ishora tilidagi video ko'rinishida yuborish mumkin.
 
 Hurmat bilan,
 Shohrux Yerjanov, UZTIRA raisi
@@ -64,7 +64,7 @@ I am writing on behalf of UZTIRA, the Uzbekistan Education and Innovation Develo
 - Work on the application takes about 4 hours of the lead's time, and the grant does not pay for it. [The owner decides before sending whether UZTIRA pays.]
 - We do not know how the fund can send money to Uzbekistan. The organisation whose account receives it must notify the justice authority at least 3 working days before.
 
-**Our request.** If this interests you, a short message is enough: we will meet, and we will find and pay the sign-language interpreter. There is no need to hurry: if we agree by 25 January, we will apply between 1 and 10 February. If we agree by 28 December, we may make the January window as well. We have sent the same offer to one more organisation: [its name]. If you both agree, we will all meet, and the deaf people at the meeting will decide who applies. If nobody in your organisation is deaf, we would be grateful if you could suggest a deaf person who could lead the project. You can answer in writing or with a signed video.
+**Our request.** If this interests you, a short message is enough: we will meet, and we will find and pay the sign-language interpreter. There is no need to hurry: if we agree by 25 January, we will apply between 1 and 10 February. We have sent the same offer to one more organisation: [its name]. If you both agree, we will all meet, and the deaf people at the meeting will decide who applies. If nobody in your organisation is deaf, we would be grateful if you could suggest a deaf person who could lead the project. You can answer in writing or with a signed video.
 
 Yours faithfully,
 Shohrux Yerjanov, Chair, UZTIRA

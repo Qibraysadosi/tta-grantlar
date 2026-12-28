@@ -4,39 +4,35 @@
 
 |||
 |---|---|
-|Tanlov|Yevropa Ittifoqi puli, UNDP va Korrupsiyaga qarshi kurashish agentligi ([2026-yilgi e'lon][e])|
+|Tanlov|Yevropa Ittifoqi puli, UNDP va Korrupsiyaga qarshi agentlik ([2026-yilgi e'lon][e])|
 |Summa|70 780 000 so'm ≈ 5 864 dollar (TAXMINIY); chegara 6 000|
 |Muddat|2027-yil aprel–may (taxmin)|
-|Yutish ehtimoli|o'rta: mavzu mos, tajriba dalili kam; 1–5-bandlarsiz past|
-|Tayyorlik|loyiha matni tayyor, ma'muriy shaklga ma'lumotingiz kerak|
-|Donor ko'zi bilan tekshiruv|66 ball (1-mustaqil baho, chegara 75); kamchiliklar tuzatildi, 2-baho kutilyapti|
+|Yutish ehtimoli|hozir past, ma'lumot to'ldirilsa o'rta|
+|Donor ko'zi bilan tekshiruv|ikkinchi baho: 70 ball (75 kerak); matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 84 (baholovchi hisobi)|
 
-## Nega aynan shu fond
-Ariza o'zbekcha, shakl qisqa, audit so'ralmagan.
-
-## Loyiha bir xatboshida
-«Halol tashkilot»: Toshkent viloyatidagi 15 ta kichik nodavlat tashkilot (NNT) 5,5 oyda to'rtta qisqa qoida yozadi (korrupsiya, manfaatlar to'qnashuvi, xarid, murojaat), hisobini ochadi, mahallada uchrashadi. Reja: 12 tasi tasdiqlaydi, 10 tasi ishlatadi, 240 aholi keladi.
+## Loyiha
+«Halol tashkilot»: Toshkent viloyatidagi 15 ta kichik nodavlat tashkilot (NNT) 5,5 oyda to'rtta qisqa qoida yozadi, hisobini ochadi, mahallada uchrashadi.
 
 ## Sizdan kerak
-Hammasi to'lsa ≈ 83 ball (baholovchi hisobi).
-1. Ustavdagi mos band (09, B3): +2; busiz ariza o'tmasligi mumkin.
-2. «Hamkorlik maydoni» natijasi (09, B3): +2.
-3. Koordinator, buxgalter, xodimlar, sizga bog'liq bo'lmagan a'zolar, byudjet (09, B2, B4): +2.
-4. 10 ta NNT so'rovi, viloyatdagi NNTlar soni (03, 2.1; 07, 5): +2.
-5. To'rt siyosatni arizadan oldin tasdiqlash (09, B3): +1.
-6. Ekspert va yurist nomzodi (09, B2): +1.
-7. Adliya boshqarmasi javobi (03, 8): +1; narx takliflari (05): +1.
-8. Bog'liq tashkilotlar ro'yxati, ularga va sizga 0 so'm (09, B5). Rozilik: sahifa 12 oy turadi (03, 10); pul rad etilsa, iyul haqi 3,5 mln so'm sizdan (05, 4).
+1. Ustavdagi mos maqsad bandi; busiz ariza o'tmasligi mumkin. Yozing: ilovalar fayli (09), «Tajriba» jadvali.
+2. «Hamkorlik maydoni» natijasi va bo'linma maqomi: o'sha jadval.
+3. Xodimlar, koordinator, buxgalter, sizga bog'liq bo'lmagan a'zolar, byudjet: 09, «Rahbariyat» va «Moliyaviy» jadvallari.
+4. 10 ta NNT so'rovi va viloyatdagi NNTlar soni: ariza matni (03), «Qisqa tavsif».
+5. To'rt siyosatni hozir tasdiqlang, sanasi: 09, «Tajriba».
+6. Ekspert va yurist nomzodi: 09, «Rahbariyat».
+7. Adliya boshqarmasi javobi: 03, 8-bo'lim; narx takliflari: byudjet fayli (05).
+8. Bog'liq tashkilotlar ro'yxati, ularga va sizga 0 so'm: 09, «Hamkorlar». Rozilik: sahifa 12 oy turadi.
 
-## Yuborish qadamlari
-1. Martgacha 1–8-bandlarni yoping (01, taqvim).
-2. Mart oxiridan e'lonni haftada bir ko'ring, axborot yig'ilishiga kiring.
-3. Shartlarni solishtiring, 03 va 09 (B) ni alohida yuboring. Hech narsa yuborilmagan.
+## Qadamlar
+1. Reponi hozir yoping.
+2. Martgacha bandlarni to'ldiring.
+3. Mart oxiridan e'lonni kuzating, axborot yig'ilishiga kiring. Hech narsa yuborilmagan.
 
 ## Zaif joylari
-- Shu mavzuda tajriba ko'rsatilmagan, siyosatlaringiz hali loyiha.
-- Viloyat bo'yicha raqam yo'q.
-- Repo ochiq, tanlov esa nomsizlik talab qiladi: yuborishdan oldin yoping.
+- Shu mavzuda tajriba ko'rsatilmagan, siyosatlar hali loyiha.
+- Viloyat raqami yo'q.
+- Adliya pulga rozilik bermasa, koordinatorning iyul haqi, 3,5 mln so'm, tashkilot hisobidan ketadi.
+- Repo ochiq, tanlov esa nomsizlik talab qiladi.
 - 2027-yilgi tanlov va'da qilinmagan.
 
 [e]: https://www.eeas.europa.eu/delegations/uzbekistan/small-grants-competition-anti-corruption-initiatives-among-civil-society-institutions_en

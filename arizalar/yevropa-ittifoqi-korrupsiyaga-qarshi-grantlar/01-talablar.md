@@ -18,7 +18,7 @@ Ariza shakli: ochiq. Nizomning 1-ilovasi (loyiha arizasi) va 2-ilovasi (ma'muriy
 | 6 | Muddat 6 oygacha | 1-ilova | bajarilgan | 5,5 oy |
 | 7 | 6 000 dollargacha | e'lon | bajarilgan | 70 780 000 so'm ≈ 5 864 dollar (TAXMINIY) |
 | 8 | Ikki shakl, o'zbek yoki rus tilida, e-pochta orqali | 7.3-, 7.4-bandlar | egasidan kerak | loyiha arizasi matni tayyor (03, 1–11-bo'limlar), ma'muriy shaklda sizning ma'lumotingiz yetishmaydi (09, B qism) |
-| 9 | Loyiha matnidan tashkilotni tanib bo'lmaydi | 3.4-, 7.3-bandlar | bajarilgan | nima yozilmasligi nizomda sanab berilmagan, hudud nomini esa shaklning o'zi so'raydi; tekshiruv ro'yxati pastda |
+| 9 | Loyiha matnidan tashkilotni tanib bo'lmaydi | 3.4-, 7.3-bandlar | egasidan kerak | xavf bor: matnning o'zida nom yo'q (tekshiruv ro'yxati pastda), lekin repo ochiq; repo yopilgach «bajarilgan» bo'ladi |
 | 10 | Onlayn axborot yig'ilishida qatnashish | e'londa majburiy; nizom, 6.5-bandda faqat ball teng kelganda hisobga olinadi | egasidan kerak | qattiqrog'i olinadi: yig'ilishga kiring |
 | 11 | Shartnoma oldidan: ustav, guvohnoma, bank ma'lumotnomasi, rahbar hujjati nusxasi | 7.2-band | egasidan kerak | oldindan bitta yopiq papkada tursin |
 | 12 | Xorijiy mablag' adliya organi bilan kelishiladi | [527-son nizom][n527], 3-, 10–11-bandlar | noaniq | summa 44 mln so'mdan ko'p. UNDP xalqaro tashkilot sifatida istisnoga kirsa, xabarnoma yetadi: ro'yxatni Adliya vazirligi e'lon qiladi [TEKSHIRILSIN]. Reja qattiq holatga, 45 kunga tuzilgan |
@@ -62,20 +62,20 @@ Ma'muriy shakl 6 bo'limdan iborat: 09-fayl, B qism. 02, 04, 06, 07 va 08-fayllar
 
 Ikki bosqich ballari qo'shiladi. O'tish bali yozilmagan, batafsil ballar arizachiga aytilmaydi, qaror qat'iy (nizom, 6-bo'lim).
 
-| Mezon | Ball | Nimaga qaraladi | Javob qayerda | 1-mustaqil baho (tuzatishgacha) |
+| Mezon | Ball | Nimaga qaraladi | Javob qayerda | 2-mustaqil baho (2026-12-29) |
 |---|---|---|---|---|
-| *Texnik ko'rik (kotib)* | *30* | | | *16* |
+| *Texnik ko'rik (kotib)* | *30* | | | *17* |
 | Moslik va to'liqlik | 10 | shakl, to'liqlik, nomsizlik | 03 va 09 butunicha; quyidagi ro'yxat | 6: ma'muriy shakl to'lmagan |
-| Tashkiliy va boshqaruv salohiyati | 10 | tajriba, xodimlar, moliya, hisobdorlik | 09, B qism, 2–5-bandlar | **3:** tajriba, jamoa va moliya dalili yo'q |
-| Byudjet va muddat realligi | 10 | asos, tadbirga moslik, vaqt, tejamkorlik | 03, 5- va 11-bo'lim; 05; 06 | 7: narx takliflari yo'q |
-| *Komissiya bahosi* | *70* | | | *50* |
+| Tashkiliy va boshqaruv salohiyati | 10 | tajriba, xodimlar, moliya, hisobdorlik | 09, B qism, 2–5-bandlar | **3**: tajriba, jamoa va moliya dalili yo'q |
+| Byudjet va muddat realligi | 10 | asos, tadbirga moslik, vaqt, tejamkorlik | 03, 5- va 11-bo'lim; 05; 06 | 8: narx takliflari yo'q |
+| *Komissiya bahosi* | *70* | | | *53* |
 | Muammoning dolzarbligi | 15 | tanlov maqsadi, hudud, korrupsiya xavfi, guruh uchun ahamiyati | 03, 2- va 4-bo'lim | 10: viloyat raqami va so'rov yo'q |
 | Innovatsiya va yondashuv | 15 | yangilik, raqamli vosita, amaliy usul, yangi ochiqlik mexanizmi | 03, 7-bo'lim (5-bo'lim, 3-tadbir) | 12 |
-| Sifat va bajariluvchanlik | 15 | mantiq, aniq maqsad, real reja, xavflar | 03, 3-, 5- va 9-bo'lim; 04, 06, 08 | 11: vaqt taqsimoti va tekshiruv tartibi, tuzatildi |
-| Ta'sir va qamrov | 15 | oldini olishga hissa, guruhlar, chuqurlik, aniq mahsulot | 03, 4- va 6-bo'lim; 07 | 10: amaldagi o'zgarish isboti, tuzatildi |
+| Sifat va bajariluvchanlik | 15 | mantiq, aniq maqsad, real reja, xavflar | 03, 3-, 5- va 9-bo'lim; 04, 06, 08 | 13 |
+| Ta'sir va qamrov | 15 | oldini olishga hissa, guruhlar, chuqurlik, aniq mahsulot | 03, 4- va 6-bo'lim; 07 | 11 |
 | Barqarorlik va institutsional ta'sir | 10 | moliyadan keyin, mavjud jarayonga kirish, davlat organi salohiyati, kengayish | 03, 8- va 10-bo'lim | 7: adliya boshqarmasining javobi yo'q |
 
-Jami 66 ball. Baholovchi hisobicha, matn tuzatilsa 71, egasining ma'lumoti ham to'ldirilsa 83 bo'ladi; bizning chegara — 75.
+Jami 70 ball (1-bahoda 66). Baholovchi hisobicha, matn tuzatilsa 73, egasining ma'lumoti ham to'ldirilsa 84 bo'ladi; bizning chegara — 75.
 
 Komissiyada UNDP, Agentlik va jamoatchilik kengashi vakillari, kamida 7 kishi (4.2-band). Ball teng kelsa, axborot yig'ilishida qatnashgani hisobga olinadi (6.5-band).
 
@@ -95,7 +95,7 @@ Komissiyada UNDP, Agentlik va jamoatchilik kengashi vakillari, kamida 7 kishi (4
 2. Word faylining xususiyatlarida muallif va tashkilot nomi o'chirilgan, izoh va tahrir tarixi yo'q.
 3. Fayl nomi betaraf: `loyiha-arizasi.docx`. Tashkilot nomi faqat `mamuriy-shakl.docx` ichida.
 4. «Izoh» qatorlari va kvadrat qavsdagi to'ldirilmagan joylar qolmagan.
-5. **Repo hozir ochiq** ([6-qaror](../../QARORLAR.md)): shu matn internetda nomingiz bilan turibdi. Komissiya a'zosi topsa, nomsizlik buziladi. Yuborishdan oldin reponi yopiq qiling.
+5. **Repo hozir ochiq** ([6-qaror](../../QARORLAR.md)): shu matn internetda nomingiz bilan turibdi. Komissiya a'zosi topsa, nomsizlik buziladi. Reponi yuborishdan oldin emas, hozir yopiq qiling: ochiq nusxa qidiruv tizimida qolishi mumkin. Yopilgach, loyiha nomini va 2.1-banddagi bitta gapni qidiruvga yozib ko'ring; topilsa, loyiha nomi va shu gaplar o'zgartiriladi.
 
 ## Taqvim
 
@@ -127,6 +127,7 @@ E'londan ariza muddatigacha uch hafta bo'lgan. Shuning uchun quyidagilar oldin q
 5. Viloyatda NNTlar soni: bitta qidiruvda topilmadi, adliya boshqarmasidan so'raladi.
 6. Pul nechta bo'lib to'lanadi: yozilmagan. Bo'lib to'lansa, 06-fayldagi reja qayta ko'riladi.
 7. Taxtaga yoziladigan agentlik murojaat manzili va telefoni [TEKSHIRILSIN]: agentlik saytidan olinadi.
+8. «Jismoniy va yuridik shaxslarning murojaatlari to'g'risida»gi Qonun NNTga tegishlimi, ismsiz murojaat va javob muddatiga talab qo'yadimi [TEKSHIRILSIN]: yuristdan arizadan oldin so'raladi (09, 13-ilova). Talab bo'lsa, 03 ning 2.2- va 5-bo'limidagi murojaat tartibi shunga moslanadi.
 
 [n]: https://www.undp.org/sites/g/files/zskgke326/files/2026-04/ru_regulations_lv_grants_ac-26_approved.pdf
 [e]: https://www.eeas.europa.eu/delegations/uzbekistan/small-grants-competition-anti-corruption-initiatives-among-civil-society-institutions_en

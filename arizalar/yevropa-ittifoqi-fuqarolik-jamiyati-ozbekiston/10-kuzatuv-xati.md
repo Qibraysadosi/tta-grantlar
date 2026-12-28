@@ -16,7 +16,7 @@ UZTIRA is a non-profit association registered in 2021. In August 2026 our Tashke
 
 We offer one component for Tashkent region: accounting and legal advice for small NGOs and youth groups, application clinics, and meetings with public bodies and residents. Over 24 months it would serve 50 organisations for about €34,600 or 100 for about €80,100 (estimates). No cash contribution is pledged. Our chair is linked to several training centres; none has a role or budget share here.
 
-A concept note, budget and short text for copying are enclosed. A yes or no by 8 January 2027 is enough. By 20 January we would send the order's status and results, our charter and latest balance sheet.
+A concept note, budget and short text for copying are enclosed. A yes or no by 12 January 2027 is enough. By 20 January we would send the order's status and results, our charter and latest balance sheet.
 
 Yours faithfully,
 

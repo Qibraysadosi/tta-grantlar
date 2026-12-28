@@ -4,7 +4,7 @@
 |---|---|
 | Tanlov | [oylik kichik grant](https://www.awesomefoundation.org/en/chapters/disability) |
 | Summa | 1 000 dollar ≈ 12,07 mln so'm (TAXMINIY) |
-| Muddat | 2027-yil 1–10-fevral; tezkor yo'l: 1–10-yanvar |
+| Muddat | 2027-yil 1–10-fevral |
 | Yutish ehtimoli | past: 13 500 dan ortiq arizadan 113 tasi olgan, 120 tadan biri |
 | Tayyorlik | matn tayyor; hamkor va eshitmaydigan rahbar yo'q |
 | Donor ko'zi bilan tekshiruv | 64 → 72 ball (ikki mustaqil baho, chegara 75); qolgan kamchiliklar tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 90 (baholovchi hisobi) |
@@ -12,10 +12,10 @@
 ## Bugun bitta ish
 1. **Avval ikki qaror:** UZTIRA 30 soatcha haqsiz yordam beradimi; eshitmaydigan rahbarning arizaga ketadigan 4 soatiga 400 ming so'm to'laysizmi.
 2. **Aloqa:** Nurafshondagi «NNT va do'stlik uyi»dan eshitmaydiganlar tashkiloti va nogironligi bor tadbirkor ayollarning viloyat assotsiatsiyasini so'rang.
-3. **Xat:** [tayyor matnni](10-kuzatuv-xati.md) ikkalasiga bir kunda yuboring.
+3. **Xat, 8-yanvargacha:** [tayyor matnni](10-kuzatuv-xati.md) ikkalasiga bir kunda yuboring.
 
 ## Keyin
-- **25-yanvargacha:** uchrashuvlar, eshitmaydigan rahbarning yozma «ha»si. 28-dekabrgacha bo'lsa, 5–8-yanvar ham mumkin.
+- **25-yanvargacha:** uchrashuvlar, eshitmaydigan rahbarning yozma «ha»si.
 - **5-fevralgacha:** matn, ikki sinov, narx, xona.
 - **1–8-fevral:** hamkor yoki rahbar topshiradi, bir marta. 1–10-sanadan tashqari kelgani ko'rilmaydi.
 

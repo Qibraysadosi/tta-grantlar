@@ -59,7 +59,7 @@ Rasmiy portal orqali: [form.ned.org](https://form.ned.org/f/proposal). Belgi che
 
 Taklif etiladigan reja (sanalar — bizning taklif, tanlov sharti emas):
 
-1. **30-dekabrgacha:** boshqaruv organi va yurist bilan qaror — NED bilan umuman ishlaymizmi.
+1. **8-yanvargacha:** boshqaruv organi va yurist bilan qaror — NED bilan umuman ishlaymizmi.
 2. **Qaror «ha» bo'lsa, 15-yanvargacha:** davlat buyurtmasidan alohida, fuqarolik ta'limi yoki yoshlar tashabbuslari haqidagi loyiha bayoni va byudjet.
 3. **26-yanvargacha:** egasi portal orqali topshiradi.
 4. **Ulgurilmasa:** keyingi rasmiy muddat — 2027-yil 28-may, u holda ariza 10-sentabrdagi yig'ilishda ko'riladi (sanalardan bizning xulosa).

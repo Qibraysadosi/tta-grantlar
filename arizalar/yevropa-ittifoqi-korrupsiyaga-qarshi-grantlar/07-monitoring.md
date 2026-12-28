@@ -6,12 +6,12 @@ Koordinator sanaydi, mustaqil kuzatuvchi tekshiradi. Kuzatuvchi ariza beruvchida
 
 | № | Ko'rsatkich | Aniq ta'rifi | Boshida → maqsad | Qachon | Kim, nima bilan |
 |---|---|---|---|---|---|
-| 1 | Halollik varag'idagi o'rtacha ball | 10 banddan hujjat bilan isbotlangani, yakunlagan NNTlar o'rtachasi; o'sish shu NNTlarning o'z boshlang'ich balidan hisoblanadi; amaldagi besh band (3, 5, 6, 8, 10) alohida sanaladi | iyulda o'lchanadi → kamida 8; o'sish kamida 4, shundan amaldagi bandlarda kamida 2 | 12–30-iyul; 1–15-noyabr | koordinator va halqadagi boshqa NNT; iyuldagidan 5 tasini, noyabrdagidan 6 tasini kuzatuvchi qayta to'ldiradi |
-| 2 | To'rt qoidani tasdiqlagan NNT | to'rttasi ham boshqaruv organi qarori bilan qabul qilingan; uchtasi bo'lsa sanalmaydi | 0 → 12 | 30-sentabr | yurist, bayonnoma nusxasi |
+| 1 | Halollik varag'idagi o'rtacha ball | 10 banddan hujjat bilan isbotlangani, yakunlagan NNTlar o'rtachasi; o'sish shu NNTlarning o'z boshlang'ich balidan hisoblanadi; amaldagi besh band (3, 5, 6, 8, 10) alohida sanaladi | iyulda o'lchanadi → kamida 8; o'sish kamida 4, shundan 3-, 5- va 6-bandlarda kamida 1 | 15–30-iyul; 1–15-noyabr | koordinator va halqadagi boshqa NNT; iyuldagidan 5 tasini, noyabrdagidan 6 tasini kuzatuvchi qayta to'ldiradi |
+| 2 | To'rt qoidani tasdiqlagan NNT | to'rttasi ham boshqaruv organi qarori bilan qabul qilingan; uchtasi bo'lsa sanalmaydi; korrupsiyaga qarshi qoidada yordam oluvchini tanlash mezoni bo'lmasa ham sanalmaydi | 0 → 12 | 30-sentabr | yurist, bayonnoma nusxasi |
 | 3 | Ochiq sahifa va taxta | III chorakdagi tushum va sarf ikkalasida ham bor | 0 → 12 | 20-oktabr | koordinator, havola va surat |
 | 4 | Uchrashuvga kelgan aholi | shu NNTda ishlamaydigan, bir marta sanalgan odam; idora vakillari sanalmaydi | 0 → 240 | har uchrashuvda | koordinator, sanoq varag'i |
 | 5 | Biladigan qatnashchilar | ikki savolga ham to'g'ri javob: «Bu tashkilot pulni nimaga sarflaganini qayerdan ko'rasiz?», «Noto'g'ri ishni ko'rsangiz, kimga aytasiz?» | kirishda o'lchanadi → chiqishda kamida 80 foiz | har uchrashuvda | savol kartasi; yozolmaydigan odamdan og'zaki so'raladi |
-| 6 | Qoidani amalda qo'llagan NNT | 1-oktabrdan keyin kamida bitta haqiqiy yozuv: uch narxli jadval, manfaatlar bo'yicha qaror yoki aholi murojaatiga javob; kuzatuvchining sinov savoli sanalmaydi | 0 → 10 | 15-noyabr | kuzatuvchi; 6 ta NNTda hujjatning o'zi, qolganida surati |
+| 6 | Qoidani amalda qo'llagan NNT | 1-oktabrdan keyin kamida bitta haqiqiy yozuv: uch narxli jadval, manfaatlar bo'yicha qaror yoki aholi murojaatiga javob; kuzatuvchining sinov savoli sanalmaydi; shu davrda bunday ish bo'lmagan NNT sanalmaydi, soni hisobotda alohida yoziladi | 0 → 10 | 15-noyabr | kuzatuvchi; 6 ta NNTda hujjatning o'zi, qolganida surati |
 | 7 | Sinov savoliga javob | telefon yoki yozma xabar orqali berilgan savolga olingan kundan 3 ish kuni ichida tasdiq yoki mazmunli javob | 0 → 10 | 11–29-oktabr | kuzatuvchi, yuborilgan va kelgan vaqt yozuvi |
 | 8 | Uch oydan keyin yangilangan sahifa | IV chorak ma'lumoti qo'yilgan, to'rt qoida o'z joyida | — → 9 | 2028-yil fevral oxiri | ariza beruvchi xodimi, 2 ish kuni, grantdan haq olmay |
 
@@ -23,18 +23,18 @@ Har «ha» uchun 1 ball. Hujjat ko'rsatilmasa, javob «yo'q» deb olinadi.
 
 | № | Savol | Turi | Isboti |
 |---|---|---|---|
-| 1 | Korrupsiyaga qarshi qoidani boshqaruv organi tasdiqlaganmi? | qoida | bayonnoma |
+| 1 | Korrupsiyaga qarshi qoidani, shu jumladan yordam oluvchini tanlash mezonini, boshqaruv organi tasdiqlaganmi? | qoida | bayonnoma |
 | 2 | Manfaatlar to'qnashuvi qoidasi tasdiqlanganmi, rahbar, boshqaruv organi a'zolari va pulga mas'ul odam deklaratsiya to'ldirganmi? | qoida | bayonnoma, deklaratsiyalar soni |
 | 3 | Manfaatlar reyestri yuritiladimi, aloqador odam qarordan chiqqani yoki bunday holat bo'lmagani yozilganmi? | **amal** | reyestr |
 | 4 | Xarid qoidasi tasdiqlanganmi: qaysi summadan boshlab uchta narx olinadi? | qoida | bayonnoma |
 | 5 | Oxirgi uch to'lovda so'ragan va tasdiqlagan odam boshqa-boshqami? | **amal** | to'lov hujjatlari |
-| 6 | Yordam yoki bepul xizmat oluvchini tanlash mezoni yozilgan va e'lon qilinganmi? | **amal** | e'lon nusxasi |
+| 6 | Oxirgi yordam yoki bepul xizmat oluvchilar yozilgan va e'lon qilingan mezon bo'yicha tanlangani qayd etilganmi? | **amal** | e'lon nusxasi, tanlov qaydi (ismsiz) |
 | 7 | Murojaat tartibi tasdiqlanganmi: kamida ikki yo'l, bittasi internetsiz, javob muddati bilan; qutini rahbar ochmasligi va o'ch olish taqiqi yozilganmi? | qoida | bayonnoma, quti yoki telefon |
 | 8 | Murojaatlar jurnali yuritiladimi? | **amal** | jurnal |
 | 9 | Halollik uchun mas'ul odam tayinlanganmi va u rahbar emasmi? | qoida | qaror |
 | 10 | Oxirgi chorakdagi tushum va sarf sahifada va taxtada ko'rinadimi? | **amal** | havola, surat |
 
-Yakunlagan NNT 1-, 2-, 4- va 7-bandlarni albatta bajargan bo'ladi: bular to'rt qoidaning o'zi. Shuning uchun o'zgarishni «amal» deb belgilangan besh band ko'rsatadi, ularni hujjat tasdiqlash bilan yopib bo'lmaydi. 5-band, ya'ni oxirgi uch to'lov, iyulda va noyabrda bir xil usulda ko'riladi, ikkala son hisobotda yonma-yon turadi.
+Yakunlagan NNT 1-, 2-, 4- va 7-bandlarni albatta bajargan bo'ladi: bular to'rt qoidaning o'zi. 8- va 10-bandlarni loyihaning o'zi yopadi: jurnal shakli, sinov savoli, sahifa va taxta. Shuning uchun haqiqiy o'zgarishni 3-, 5- va 6-bandlar ko'rsatadi: ularni na qoida tasdiqlash, na loyiha bergan narsa yopadi. 5-band, ya'ni oxirgi uch to'lov, iyulda va noyabrda bir xil usulda ko'riladi, ikkala son hisobotda yonma-yon turadi.
 
 ## 3. Ma'lumot sifati
 

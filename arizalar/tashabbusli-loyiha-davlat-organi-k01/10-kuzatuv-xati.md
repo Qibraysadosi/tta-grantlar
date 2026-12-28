@@ -16,6 +16,7 @@ Taklifni topshirishdan oldin quyidagilarga yozma javob berishingizni so'raymiz:
 3. Vaucher egasi o'quv markazini o'zi tanlaydimi? Vaucher narxiga uning yo'lkirasi va bola qarovi kiradimi?
 4. Toshkent shahrida 2026-yilda vaucher olgan, kursni tugatgan va ishga kirganlar soni qancha? Ismsiz, jamlangan son yetarli. Qaysi kasblar eng ko'p tanlangan?
 5. Bandlik bo'limlari vaucher egasiga kursdan keyin qanday yordam beradi, bitta xodimga o'rtacha nechta ishsiz to'g'ri keladi?
+6. Ishsizlarga ishga joylashishda bepul yordam berish uchun nodavlat notijorat tashkilotiga alohida ruxsatnoma kerakmi? Ish beruvchida 5 ish kunigacha sinov qaysi hujjat bilan rasmiylashtiriladi?
 
 Assotsiatsiya raisi vaucher bilan o'qitadigan bir nechta o'quv markazi bilan bog'liq. Taklifda bu ochiq yozilgan.
 

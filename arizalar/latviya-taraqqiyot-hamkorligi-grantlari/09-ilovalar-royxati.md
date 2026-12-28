@@ -6,8 +6,8 @@
 
 | № | Hujjat | Talab | Til va shakl | Holat | Qayerdan olinadi |
 |---|---|---|---|---|---|
-| 1 | Sherikning yozma tasdig'i | majburiy (2026) | vazirlik shakli (ayrimlarining inglizcha va ruscha nusxasi bor); bo'lmasa — 03, 18-bo'lim, G band | yo'q, loyihasi tayyor | rais imzolaydi, avval boshqaruv organi qarori |
-| 2 | Boshqaruv organi bayonnomasi: ishtirok, siyosatlar, tanlov hay'atiga markazlarga aloqasiz a'zo | taklif | o'zbekcha, qisqa inglizcha tarjima | yo'q | [namuna 03](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md) |
+| 1 | Sherikning yozma tasdig'i | majburiy (2026) | vazirlikning 1.5-ilovasi, inglizcha, ruscha va ukraincha nusxasi ham bor; 03, 18-bo'lim, G band — faqat zaxira | yo'q, zaxira matni tayyor | rais imzolaydi, avval boshqaruv organi qarori |
+| 2 | Boshqaruv organi bayonnomasi: ishtirok, siyosatlar, vazirlik rad etgan xarajatni UZTIRA qaytaradimi, tanlov hay'atiga markazlarga aloqasiz a'zo | taklif | o'zbekcha, qisqa inglizcha tarjima | yo'q | [namuna 03](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md) |
 | 3 | Davlat ro'yxatidan o'tganlik guvohnomasi (2021, qayta 2022) | taklif | nusxa va tarjima | noma'lum | egasida |
 | 4 | Ustav: loyiha maqsadiga mos band belgilangan | taklif; adliya organi baribir solishtiradi | nusxa, kerakli bandning tarjimasi | noma'lum | egasida |
 | 5 | «Hamkorlik maydoni» dalillari: bo'linma shartnomasi, natijalar varag'i, hisobot qabul qilingani | taklif: 2026-yilda ikkala tomonning tajribasi baholangan | inglizcha, 1 bet | noma'lum | [namuna 04](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
@@ -16,17 +16,17 @@
 | 8 | Yevro hisobvarag'i haqida bank xati | A va C to'lov yo'lida kerak | bank blankida | noma'lum | bank |
 | 9 | Nurafshondagi xona haqida xat: bepulmi, zinasiz kirish bormi, 2027-yil sentabr–noyabr | taklif | o'zbekcha | noma'lum | [namuna 02](../../tashkilot/namunalar/02-qollab-quvvatlash-xati.md) |
 | 10 | 2–3 mahalliy nodavlat notijorat tashkilotining (NNT) maslahatchi ajratishga rozilik xati | taklif: tajriba va hamkorlikni ko'rsatadi | o'zbekcha, yarim bet | noma'lum | «Hamkorlik maydoni»ga taklif bergan NNTlar |
-| 11 | Yurist javobi: 01-fayldagi to'rt savol | taklif, 5-fevralgacha | yozma, 1 bet | yo'q | yurist |
+| 11 | Yurist javobi: 01-fayldagi besh savol | taklif, 5-fevralgacha | yozma, 1 bet | yo'q | yurist |
 | 12 | O'n tadbirkorning javoblari | taklif, 8-yanvargacha | 1 betlik jadval, ismsiz | yo'q | pastdagi savollar |
 | 13 | To'qqiz siyosat | taklif | tasdiqlangan nusxa | loyiha, tasdiqlanmagan | [siyosatlar](../../tashkilot/siyosatlar/README.md) |
 
 ## Yetakchidan (Latviya tashkiloti)
 
-Ariza shakli, umumiy byudjet va arizachining bayonoti. O'zbekiston adliya organi uchun: shartnoma nusxasi va yetakchining ta'sis hujjati.
+Ariza shakli, umumiy byudjet va arizachining bayonoti. Shakllar fayl nomiga ko'ra latishcha, tarjima yetakchida. O'zbekiston adliya organi uchun: shartnoma nusxasi va yetakchining ta'sis hujjati.
 
 ## Grant yutilgandan keyin (A to'lov yo'li)
 
-Adliya organiga: murojaatnoma, xarajatlar smetasi, shartnoma nusxasi, yetakchining ta'sis hujjati nusxasi, loyiha rejasi ([tartib](../../huquqiy/xorijiy-mablag-tartibi.md), 2-qadam). Reja bo'yicha 10-iyungacha topshiriladi (06).
+Adliya organiga: murojaatnoma, xarajatlar smetasi, shartnoma nusxasi, yetakchining ta'sis hujjati nusxasi, loyiha rejasi ([tartib](../../huquqiy/xorijiy-mablag-tartibi.md), 2-qadam). Reja bo'yicha 10–21-iyun orasida topshiriladi (06).
 
 ## O'n tadbirkorga besh savol (4–8-yanvar)
 

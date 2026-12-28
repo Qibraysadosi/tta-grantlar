@@ -62,13 +62,13 @@ Qoldiq hech bir chorakda manfiy emas. Xodim haqi va ma'muriy qismi oyiga 14,7 ml
 | Hujjat va vaucher arizasi | 10 guruh × 3 soat + 95 kishi × 1 soat | 125 |
 | Kasb va markaz tanlash suhbati | 90 kishi × 1,5 soat | 135 |
 | Kurs davrida bog'lanish | 80 kishi × 12 hafta × 15 daqiqa | 240 |
-| Rezyume va suhbat mashqi | 60 kishi × 5 soat | 300 |
+| Rezyume va suhbat mashqi | 10 guruh kuni × 4 soat + 60 kishi × 2 soat | 160 |
 | Ish beruvchiga birga borish, rasmiylashtirish | 60 kishi × 4 soat | 240 |
 | Ishdagi dastlabki uch oy | 24 kishi × 3 marta × 1 soat | 72 |
 | Yo'l varaqlari va yozuvlar | 12 oy × 20 soat | 240 |
-| **Jami** | | **1 462** |
+| **Jami** | | **1 322** |
 
-Bir yilda ta'til va bayramlarsiz taxminan 1 750 ish soati bor (taxmin), demak band vaqt — 84 foiz. Eng band davr — birinchi to'rt oy: suhbat 110, hujjat 125, tanlash 135, kursdagilar bilan aloqa 120, yozuvlar 80 — jami 570 soat, o'rtacha bor vaqtning (583 soat) 98 foizi. Shuning uchun hujjat yordami avval 10 kishilik guruhda, keyin yakka beriladi. Maslahatchi ta'tilni 5-oydan keyin oladi: unda shu to'rt oyda 640 soatga yaqin vaqt bo'ladi, yuk 89 foiz. Bir qatnashchiga o'rtacha 18 soat to'g'ri keladi.
+Bir yilda ta'til va bayramlarsiz taxminan 1 750 ish soati bor (taxmin), demak band vaqt — 76 foiz. Guruhlar 2-, 3- va 4-oy boshida boshlaydi deb olindi, yo'lkira jadvalidagi kabi. Eng band davr — birinchi olti oy: suhbat 110, hujjat 125, tanlash 135, kursdagilar bilan aloqa 240, rezyume mashqi 64, suhbatga birga borish 60, ishdagilar bilan aloqa 4, yozuvlar 120 — jami 858 soat, o'rtacha bor vaqtning (875 soat) 98 foizi. Shuning uchun hujjat yordami ham, rezyume mashqi ham avval guruhda o'tadi. Maslahatchi ta'tilni 7-oydan oladi: unda shu olti oyda 960 soatga yaqin vaqt bo'ladi, yuk 89 foiz. Bir qatnashchiga o'rtacha 16,5 soat to'g'ri keladi.
 
 **Koordinator**, soat (taxmin):
 
@@ -86,7 +86,7 @@ Bir yilda ta'til va bayramlarsiz taxminan 1 750 ish soati bor (taxmin), demak ba
 
 ## Izohlar
 
-1. **Shartli satrlar: yo'lkira va bola qarovi.** Vaucher narxiga ular kirishi topshirishdan oldin vazirlikdan so'raladi [TEKSHIRILSIN]. Kirsa, B1 va B2 (31 200 000 so'm) ma'muriy ulushi bilan, jami 33 384 000 so'm chiqariladi va taklif 212 502 000 so'm bo'ladi. Bitta odam nafaqa yoki boshqa dasturdan ayni narsani olsa, unga ham to'lanmaydi.
+1. **Shartli satrlar: yo'lkira va bola qarovi.** Vaucher narxiga ular kirishi topshirishdan oldin vazirlikdan so'raladi [TEKSHIRILSIN]. Kirsa, B1 va B2 (31 200 000 so'm) ma'muriy ulushi bilan, jami 33 384 000 so'm chiqariladi va taklif 212 502 000 so'm bo'ladi. Bitta odam nafaqa yoki boshqa dasturdan ayni narsani olsa, unga ham to'lanmaydi. Tarjimon (B3) va yordamchi vosita (B4) uchun ham shu qoida: davlat yoki markaz bergan odamga loyihadan xarajat qilinmaydi.
 2. **Nima so'ralmaydi:** kurs haqi, dars materiali, imtihon, sinf va ofis ijarasi, noutbuk, video, audit, raisga haq, ish beruvchi ustoziga haq, asbob to'plami. Audit kerakligini vazirlik aytadi; kerak bo'lsa, narxi alohida kelishiladi.
 3. **Narx takliflari.** Topshirishdan oldin tarjimon, sug'urta, yordamchi vosita, e'lon va mustaqil mutaxassis bo'yicha kamida uchtadan taklif olinadi, xodim haqi shu lavozimlarning bozordagi haqi bilan solishtiriladi: [EGASI TO'LDIRADI: narx takliflari va ish haqi solishtirmasi, manbasi va sanasi; farq qilsa, jadval qayta hisoblanadi].
 4. **Ma'muriy xarajat tarkibi (TAXMINIY):** aloqa va bank — 4 800 000 so'm (N42, 12 oy × 400 000); ikki xodimning shahar ichidagi yo'li — 6 600 000 so'm (2 kishi × 220 ish kuni × 15 000, N15 narxida); qatnashchi hujjatlari nusxasi va surati — 2 200 000 so'm (110 kishi × 20 000, taxmin); kantselyariya va chop etish — 2 486 000 so'm. Jami 16 086 000 so'm. Assotsiatsiyaning boshqa shartnomasi ham bo'lsa, bank xizmati ikkiga bo'linadi.

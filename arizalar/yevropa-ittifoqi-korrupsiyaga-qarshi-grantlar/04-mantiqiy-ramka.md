@@ -4,7 +4,7 @@ Tanlov bu jadvalni so'ramaydi. U 03-faylning 3- va 6-bo'limlaridagi sonlarni bit
 
 | Daraja | Bayon | Ko'rsatkich | Boshida | Maqsad | Isboti | Nimaga bog'liq |
 |---|---|---|---|---|---|---|
-| **Maqsad** | 2027-yil 30-noyabrgacha viloyatdagi kamida 12 ta kichik NNT xarid, yordam taqsimoti va shikoyat bo'yicha yozma qoida qabul qiladi va hisobini aholiga ochadi, kamida 10 tasi shu qoida bilan ishlaydi | 1. Halollik varag'idagi o'rtacha ball, 10 dan; amaldagi besh band alohida | 12–30-iyulda o'lchanadi | kamida 8; o'sish kamida 4 ball, shundan amaldagi bandlarda kamida 2; 15-noyabr | to'ldirilgan varaqlar, kuzatuvchi xulosasi | NNT rahbari loyiha paytida almashmaydi |
+| **Maqsad** | 2027-yil 30-noyabrgacha viloyatdagi kamida 12 ta kichik NNT xarid, yordam taqsimoti va shikoyat bo'yicha yozma qoida qabul qiladi va hisobini aholiga ochadi, kamida 10 tasi shu qoida bilan ishlaydi | 1. Halollik varag'idagi o'rtacha ball, 10 dan; amaldagi besh band alohida | 15–30-iyulda o'lchanadi | kamida 8; o'sish kamida 4 ball, shundan 3-, 5- va 6-savollarda kamida 1; 15-noyabr | to'ldirilgan varaqlar, kuzatuvchi xulosasi | NNT rahbari loyiha paytida almashmaydi |
 | | | 8. Uch oydan keyin sahifasi yangi chorak ma'lumoti bilan turgan NNT | — | 9; 2028-yil fevral oxiri | sahifalar jadvali | ariza beruvchining sayti ishlab turadi |
 | **1-natija** | NNTlar to'rt qisqa qoidani qabul qiladi | 2. Qoidalarni boshqaruv organi tasdiqlagan NNT | 0 | 12; 30-sentabr | bayonnoma nusxalari | boshqaruv organi sentabrda yig'iladi |
 | 1.1-mahsulot | Tanlangan tashkilotlar | NNT soni; tuman yoki shahar soni | 0; 0 | 15; kamida 5 | hay'at bayonnomasi | yetarli ariza keladi |
@@ -30,7 +30,7 @@ Tanlov bu jadvalni so'ramaydi. U 03-faylning 3- va 6-bo'limlaridagi sonlarni bit
 
 ## Izohlar
 
-- Amaldagi besh band — varaqning 3-, 5-, 6-, 8- va 10-savollari (07-fayl, 2-bo'lim): to'rt qoidani qog'ozda tasdiqlashning o'zi bu bandlarga ball bermaydi.
+- Amaldagi besh band — varaqning 3-, 5-, 6-, 8- va 10-savollari (07-fayl, 2-bo'lim). 8- va 10-savolni loyiha bergan shakl, sahifa va taxta yopadi, shuning uchun o'sish talabi 3-, 5- va 6-savolga qo'yilgan.
 - Boshlang'ich qiymati «0» bo'lgan joyda sanash loyiha bilan boshlanadi. 1- va 5-ko'rsatkichning boshlang'ich qiymati hozir noma'lum: birinchisi iyulda, ikkinchisi har uchrashuvga kirishda o'lchanadi.
 - 30 qatnashchi jins, yosh (18–30, 31 va katta) va o'zi aytgan nogironlik bo'yicha ajratiladi. Aholi uchun savol kartasida jins va yosh guruhi ixtiyoriy so'raladi. 5 kishidan kichik guruh «5 dan kam» deb yoziladi.
 - Loyiha korrupsiya holatlari sonini o'lchamaydi va shunday natijani va'da qilmaydi.

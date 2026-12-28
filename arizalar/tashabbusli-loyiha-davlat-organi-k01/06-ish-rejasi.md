@@ -67,4 +67,4 @@ Tadbirlar bo'lim xonasida yoki ish beruvchida o'tadi, faqat ish beruvchilar uchr
 | Chorshanba, payshanba | ikkinchi bo'limda qabul | markazlardan davomat, bo'limlar bilan ish |
 | Juma | qo'ng'iroqlar, suhbatga birga borish, yozuvlar | sonlarni tekshirish, to'lov hujjatlari |
 
-Tartib taklif, bo'limlar jadvaliga moslanadi. Koordinator 0,75 stavkada, kuniga 6 soat ishlaydi. Maslahatchi birinchi to'rt oyda ta'til olmaydi, hujjat yordamini 10 kishilik guruhda boshlaydi: bu — eng band davr (1-ilova).
+Tartib taklif, bo'limlar jadvaliga moslanadi. Koordinator 0,75 stavkada, kuniga 6 soat ishlaydi. Maslahatchi birinchi olti oyda ta'til olmaydi, hujjat yordami va rezyume mashqini guruhda boshlaydi: bu — eng band davr (1-ilova).

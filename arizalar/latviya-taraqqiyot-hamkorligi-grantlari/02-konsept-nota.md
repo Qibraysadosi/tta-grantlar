@@ -1,13 +1,17 @@
 # Partnership Offer: Practical AI and Digital Skills for Small Businesses in Tashkent Region
 
-> DRAFT, not sent. Written on 22 December 2026 for a Latvian organisation that may apply to the Ministry of Foreign Affairs of Latvia in 2027. That call has not been announced, so every condition quoted here is from 2026 [1].
+> DRAFT, not sent. Written on 22 December 2026 and revised on 29 December 2026 for a Latvian organisation that may apply to the Ministry of Foreign Affairs of Latvia in 2027. That call has not been announced, so every condition quoted here is from 2026 [1].
 
 | | |
 |---|---|
 | Applicant | you: in 2026 only organisations registered in Latvia could apply [1] |
-| Partner in Uzbekistan | Uzbekistan Education and Innovation Development Association (UZTIRA), a non-profit association |
+| Partner in Uzbekistan | Uzbekistan Education and Innovation Development Association (UZTIRA), a non-profit association registered in 2021 and re-registered in 2022; uztira.uz |
+| Contact | [EGASI TO'LDIRADI: post and name; English or Russian] |
+| Call | 2027 dates not announced; we assume about 12 February – 15 March, as in 2026 [1] |
 | Place and time | Nurafshon and one district centre of Tashkent region; seven months, planned for June–December 2027 |
-| Our part of the budget | €20,771 in a project of about €60,000: ESTIMATE (TAXMINIY) |
+| Our part of the budget | €20,801 in a project of about €60,000: ESTIMATE (TAXMINIY) |
+
+**In short.** *We ask* you to be the applicant, hold the contract with the Ministry and give about 10 expert days. *You would have* about €39,200 of a €60,000 project for your own work; the total is yours to set. *Know three things first:* the 2026 announcement does not say whether a partner may be paid; classes cannot start before September; we have no documented small-business project. *Reply:* a 30-minute call by 29 January, a written yes or no by 5 February.
 
 ## 1. The problem
 
@@ -19,10 +23,10 @@ The survey left out firms with fewer than five employees, which we also want to 
 
 ## 2. Why Uzbekistan
 
-- The country was on the list for the 2026 call [1]. None of the nine projects funded that year was there; one was in Central Asia, in Tajikistan [2].
+- The 2026 call named Uzbekistan among the countries of Central Asia [1]. Nine projects were funded in full that year and a tenth in part. The tenth is in Uzbekistan, on digitalising agricultural education [9]; one of the nine is in Tajikistan, for small and medium-sized businesses [2].
 - Raising people's AI skills is part of the national AI strategy to 2030 [5], and the state offers a free online programme [6]. An owner without a computer or the habit of studying alone needs something else: a trainer in the room and a person who checks the result at the workplace.
 
-In the terms of the call, the project belongs under **social and economic development**. Digitalisation is the means. Gender equality and civil society shape who takes part and who teaches.
+We see the project as **social and economic development**. The 2026 announcement asks every project to take account of democracy, gender equality, civil society, nature and climate and, where relevant, digitalisation [1]. Here digitalisation is the means; gender equality and civil society shape who takes part and who teaches.
 
 ## 3. What we would do
 
@@ -40,6 +44,7 @@ At least 45 owners would be women and at least 30 aged 18–30. Twelve places wo
 | Owners who start the course; who complete it | 90; 72 |
 | Owners whose test score rises by at least 20 points out of 100 | 70% of those who take both tests |
 | Businesses with a new checked digital tool in use; with a signed rule on AI and customer data | 60; 60 |
+| Graduates of rounds 1 and 2 still using the tool every week in mid-December 2027 | 24 of about 48 |
 | Graduates still using the tool every week in April 2028; of these, able to name time saved or a new order | 36 of 72; 24 of them |
 | Advisers who finish the training and all their meetings | 8 of 10 |
 
@@ -51,24 +56,27 @@ We ask you to:
 
 - apply as the lead, sign with the Ministry, keep the overall budget and report;
 - bring one expert in digital tools for small firms or in adult learning: course review, the advisers' training, two online question sessions;
-- ask the Ministry whether a partner may receive part of the grant, because the 2026 announcement does not say. If not, you could pay the trainers, rooms and staff here directly. We have budgeted both ways.
+- ask the Ministry whether a partner may receive part of the grant, because the 2026 announcement does not say. If not, you could pay the trainers, rooms and staff here directly. We have budgeted both ways; if you pay directly, tax and bank charges may change the total.
+
+**Your time, by our own count:** about 10 expert days (outline and course review 2, preparing the training 2, eight hours online 1, the visit to Nurafshon with travel 4, two question sessions and the review after round 1 together 1) and about 2 days a month for management, reports, expense checks and the seat on the selection panel. Please correct this with your own rates.
 
 You would get:
 
 - a plan, budget and risk list that exist before the call opens, and a partner that deals with the local rules;
-- a project that can lean towards your own field within the same budget: more places for young owners, women-only groups, or your own way of assessing how digital a business is;
+- a project that can lean towards your own field within the same budget: practice tasks for rural and food businesses, more places for young owners, women-only groups, or your own way of assessing how digital a business is;
 - an open course you may use in other countries, and results that include what did not work.
 
 ## 6. Our part of the budget
 
-ESTIMATE (TAXMINIY): personnel €6,171; training and support €9,078; inclusion €1,796; information, open materials, monitoring and legal work €2,367; administration (7%) €1,359. **Total €20,771, or €231 for each business.** About €39,200 would remain for your team, expert, visit, audit and publicity. One group more or fewer changes our part by about €1,300. UZTIRA has not pledged money of its own.
+ESTIMATE (TAXMINIY): personnel €6,171; training and support €9,106; inclusion €1,796; information, open materials, monitoring and legal work €2,367; administration (7%) €1,361. **Total €20,801, or €231 for each business.** The €60,000 is only the middle of the 2026 range. Counted over the whole project, one business would then cost about €667. At the €40,000 minimum, with the same six groups, it would be about €444, and about €19,200 would be left for your team, expert, visit, audit and publicity. We suggest starting from your real costs, not from the range. One group more or fewer changes our part by about €1,300. UZTIRA has not pledged money of its own.
 
 ## 7. What you should know about us
 
-- **What we can show.** In August 2026 our Tashkent region branch won a four-month state social order of UZS 340 million (about €26,300); on 29 September it opened a coworking centre for NGOs and young people in Nurafshon [7].
+- **What we can show.** In August 2026 our Tashkent region branch won a four-month state social order of UZS 340 million (about €26,300); on 29 September it opened a coworking centre for NGOs and young people in Nurafshon [7]. Use of the centre by 31 December 2026: [EGASI TO'LDIRADI: people, NGOs, seminars].
 - **What we cannot document today:** a project for small businesses, an AI course of our own, a foreign grant. That is why your expert's part matters.
 - **A link we disclose.** UZTIRA's chair, Shohrux Yerjanov, runs or is linked to vocational training centres. They have no role in this project and receive no money from it. The chair is not paid.
 - **A rule that costs time.** Foreign funding above UZS 44 million (about €3,400) a year from one source must be agreed with the justice authority beforehand [8]. We allow 45 days, so classes start in September.
+- **Costs the Ministry rejects.** You may see any invoice, and the second payment would come only after you accept our interim report. Would UZTIRA repay a rejected cost: [EGASI TO'LDIRADI: decision of the governing body].
 
 ## 8. After December 2027
 
@@ -76,9 +84,8 @@ The course package would stay online and free. The advisers belong to local NGOs
 
 ## 9. Next steps
 
-- **By 29 January 2027:** a 30-minute call, if the idea interests you.
-- **By 5 February:** a written yes. Without one we will not take part in 2027.
 - **When the call opens:** we check its rules together, and within two weeks you have our part in the Ministry's form.
+- **If no main call opens, or the time is too short for you:** in August 2025 the Ministry opened a separate call for Latvian organisations to visit a partner country and prepare the next year's application, with Uzbekistan among the priority countries [10]. If it is repeated in 2027, which is our assumption, we would host your visit and plan for 2028 together.
 
 ## Sources
 
@@ -92,3 +99,5 @@ Opened on 22 December 2026. Exchange rate: EUR 1 = UZS 12,923.36 (Central Bank o
 6. Ministry of Digital Technologies, news of 28 July 2026 on the "Five million AI leaders" programme. https://gov.uz/oz/digital/news/view/198667
 7. Public Fund for Support of Civil Society Institutions, social order record, 2026. https://ngo.gov.uz/contests/social-orders/118
 8. Cabinet of Ministers, Resolution No. 527, 2023. https://lex.uz/acts/-6627539
+9. Ministry of Foreign Affairs of Latvia, results of the 2026 call, in English. https://www.mfa.gov.lv/en/article/ministry-foreign-affairs-awards-funding-development-cooperation-projects-2026-through-grant-competition
+10. Ministry of Foreign Affairs of Latvia, grant call for the pre-assessment of development cooperation projects, August 2025. https://www.mfa.gov.lv/en/article/foreign-ministry-launches-grant-competition-pre-assessment-development-cooperation-projects-0

@@ -13,7 +13,7 @@
 | 1 | Vaucher kursini boshlaganlar | kamida bitta darsda imzo qo'ygan; tashlab ketsa ham sanaladi | markaz ro'yxati, vaucher belgisi | har oy | koordinator | jins, yosh, nogironlik, Ijtimoiy reyestr |
 | 2 | Markazni o'zi tanlaganlar | varaqda kamida uch markaz (ikkitasi rais bilan bog'liq emas) va qatnashchi imzosi bor | tanlash varag'i, 20 nazorat qo'ng'irog'i | har oy; qo'ng'iroq — 1- va 2-chorak | koordinator, mustaqil mutaxassis | bog'liq markazni tanlaganlar alohida |
 | 3 | Kursni tugatganlar | yakuniy imtihonda kamida 71 ball | imtihon natijasi | 5–7-oy | koordinator | kasb, jins |
-| 4 | Yozma ochilgan ish o'rinlari | kasb, haq va joyi yozilgan, ish beruvchi imzolagan | kelishuvlar | 1–4-oy, keyin har chorak | koordinator | kasb |
+| 4 | Yozma ochilgan ish o'rinlari | kasb, haq, joyi va ochiladigan oyi yozilgan, ish beruvchi imzolagan va shu chorakda tasdiqlagan | kelishuvlar | 1–4-oy, keyin har chorak | koordinator | kasb |
 | 5 | Ishga joylashganlar | to'rttala shart (3.1-band) | ish hujjati ko'rilgani; o'zini o'zi band qilganda daromad hujjati ham; vazirlik tasdig'i | har oy, 6-oydan | koordinator; mustaqil mutaxassis hammasini | jins, yosh, nogironlik; yollanma va o'zini o'zi band qilgan |
 | 6 | Uch oydan keyin ham ishlayotganlar | birinchi ish kunidan uch oy o'tgach haftasiga kamida 20 soat ishlaydi | aloqa jurnali, ish beruvchi tasdig'i | 8–12-oy | koordinator, mustaqil mutaxassis | ketganlarning sababi |
 | 7 | Ochiq hisob | o'n son va «Nima chiqmadi» saytda chiqqan | sahifa havolasi | har chorak | koordinator | — |
@@ -63,6 +63,7 @@ Xulosa: xavf bitta mezondan emas, kam odam va kechikish birga kelganda tug'iladi
 2. 12-oyda loyiha davri uchun o'sha son qayta olinadi, loyiha qatnashchilari undan chiqariladi.
 3. Farq foiz punktda e'lon qilinadi. Loyihaga muhtojroq odamlar oldin olinadi, guruhlar tasodifiy emas: farq — ishora, isbot emas.
 4. Farq har qanday bo'lsa ham yoziladi. 10 foiz punktdan (6 kishidan) kam bo'lsa yoki teskari chiqsa, usulni kengaytirish taklif qilinmaydi; 10 dan 20 foiz punktgacha bo'lsa, faqat arzonroq ko'rinishi, 20 va undan ko'p bo'lsa, shu ko'rinishi taklif qilinadi (taklif, 3.2-band).
+5. Vazirlik sonni bermasa, «taqqoslab bo'lmadi» deb yoziladi va kengaytirish taklif qilinmaydi. 24 kishi ishga joylashib, 16 nafari uch oy ishlasa ham, faqat taqqoslash soni oldindan kelishilgan ikkinchi sinov taklif qilinadi (taklif, 3.2-band).
 
 ## Ma'lumot sifati
 
@@ -81,7 +82,7 @@ Har bitiruvchi bilan kamida oyiga bir marta bog'laniladi. Ishga kirganidan ish, 
 |---|---|---|
 | 3-oyda 25 kishidan kam boshlagan | to'xtash nuqtasi | vazirlik va assotsiatsiya |
 | Bitta markazda 4 dan 1 kishi kursni tashlagan | markaz bilan sabab ko'riladi, ma'lumot keyingi qatnashchilarga ko'rsatiladi | koordinator |
-| Bog'liq markazni tanlaganlar uchdan biridan ko'p | mustaqil mutaxassis sababini tekshiradi | boshqaruv organi, raissiz |
+| Bog'liq markazni tanlaganlar uchdan biridan ko'p (2-, 3-, 4-oy oxirida sanaladi) | bog'liq markazlar yangi qatnashchiga ko'rsatilmay turadi, mustaqil mutaxassis sababini 5 ish kunida tekshiradi; ta'sir tasdiqlansa, ular ro'yxatdan chiqariladi (taklif, egasi tasdiqlagach kuchga kiradi) | boshqaruv organi, raissiz |
 | Ish beruvchi ikki marta suhbat bermagan | almashtiriladi | koordinator |
 | 12-oyda farq 10 foiz punktdan kam | kengaytirish taklif qilinmaydi, 9-oydagi dastlabki qaror bekor bo'ladi | vazirlik va assotsiatsiya |
 | 9-oyda ishga joylashganlar 9 kishidan kam | keyingi yil uchun davom ettirish taklif qilinmaydi | boshqaruv organi |

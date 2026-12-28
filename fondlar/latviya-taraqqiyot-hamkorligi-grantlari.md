@@ -71,7 +71,7 @@ Baholashda maqsadga va sherik ehtiyojiga moslik, ikkala tomonning tajribasi, rej
 
 ## UZTIRA uchun
 
-Eng yaqini — K06 (sun'iy intellekt savodxonligi), raqamlashtirish orqali. Shu asosda sherik sifatidagi ariza to'plami yozilgan: 7 oy, 90 kichik tadbirkor, bizning ulush 20 771 yevro (TAXMINIY) ([to'plam](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/00-xulosa-uz.md)). 2026-yilda sun'iy intellekt asosidagi loyiha ham yutgan: «Latvijas standarts» korxonasi, Moldova uchun standartlarni tarjima qilish vositasi ([natijalar](https://lvportals.lv/dienaskartiba/390084-arlietu-ministrija-granta-projektu-konkursa-pieskir-finansejumu-attistibas-sadarbibas-projektiem-2026-gada-2026)). K04 («Hamkorlik maydoni»ni kengaytirish) fuqarolik jamiyati tamoyiliga to'g'ri keladi.
+Eng yaqini — K06 (sun'iy intellekt savodxonligi), raqamlashtirish orqali. Shu asosda sherik sifatidagi ariza to'plami yozilgan: 7 oy, 90 kichik tadbirkor, bizning ulush 20 801 yevro (TAXMINIY) ([to'plam](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/00-xulosa-uz.md)). 2026-yilda sun'iy intellekt asosidagi loyiha ham yutgan: «Latvijas standarts» korxonasi, Moldova uchun standartlarni tarjima qilish vositasi ([natijalar](https://lvportals.lv/dienaskartiba/390084-arlietu-ministrija-granta-projektu-konkursa-pieskir-finansejumu-attistibas-sadarbibas-projektiem-2026-gada-2026)). K04 («Hamkorlik maydoni»ni kengaytirish) fuqarolik jamiyati tamoyiliga to'g'ri keladi.
 
 **Sherik izlash:** birinchi navbatda Baltic Education and Development Centre — u O'zbekistonda kasb ta'limi bilan allaqachon ishlayapti. Keyin 2026-yilning boshqa g'oliblari: axborot texnologiyalari klasteri (Tojikiston), «Laiks Jauniešiem» (yoshlar, raqamli o'qitish, Gruziya), «Centrs MARTA» (ayollar va bolalar, Ukraina).
 
@@ -84,7 +84,7 @@ Eng yaqini — K06 (sun'iy intellekt savodxonligi), raqamlashtirish orqali. Shu 
 | Geografiya (15) | 15 | O'zbekiston e'londa nomma-nom, Markaziy Osiyo davlatlari qatorida |
 | Grant hajmi (10) | 9 | Eng kami 40 000 yevro, 43 000 dollarcha; bizning ulush kichikroq |
 | Muddat qulayligi (10) | 7 | Tanlov takrorlanadi, 2027-yilgisi hali e'lon qilinmagan |
-| Yutish ehtimoli (10) | 3 | 54 arizadan 9 tasi, O'zbekistondan yo'q; avval sherik topiladi |
+| Yutish ehtimoli (10) | 3 | 54 arizadan 9 tasi yutgan, bittasi O'zbekistondagi loyiha; avval sherik topiladi |
 | Ariza mehnati (5) | 1 | Sherik topish, birgalikda loyiha va byudjet tuzish |
 | **Jami** | **67** | |
 
