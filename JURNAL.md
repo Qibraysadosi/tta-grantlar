@@ -134,3 +134,11 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - «Ijodga investitsiya» jamg'armasi mos emas deb belgilandi: rasmiy platformada u sarmoya, grant emas (TZ 3.4).
 - Ikkinchi tekshiruv (G3-01) uchun alohida topshiriq yozildi.
 - Veb-so'rovlar: 99.
+
+## 2026-12-28 21:58–22:10 UTC · asosiy (16-sikl)
+- Birinchi tekshiruv deyarli tugadi: 60 yozuv ko'rildi, bazada 308 dan 305 tasi mustaqil tekshirilgan. F01, F02 va F11 toifalari yopildi (30 tadan ko'p, hammasi tekshirilgan).
+- PQ-418 yozuvini alohida tekshiruvchi rasmiy matn bilan solishtirdi: foiz, chegara va muddatlar to'g'ri. Baholash vositasi subsidiyasi malakani baholash markazi ochishga tegishli.
+- «Mos emas» deb belgilangan 43 yozuvning hech birida xato topilmadi: birortasi O'zbekistondagi nodavlat tashkilotga ochiq chiqmadi.
+- Davlat idoralarining 2027-yilgi yangi buyurtma e'lonlari hali ko'rinmadi (Energetika, Favqulodda vaziyatlar, Oliy ta'lim, Adliya tekshirildi).
+- Ikkinchi tekshiruv (G3-01) ro'yxati tayyor: 57 va undan yuqori ballli 101 yozuv, ikki siklga bo'lingan.
+- Veb-so'rovlar: 98.
