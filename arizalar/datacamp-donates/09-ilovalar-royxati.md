@@ -6,7 +6,7 @@ Dastur sahifasida hujjatlar ro'yxati ko'rsatilmagan. 1–4-qatorlar so'ralib qol
 |---|---|---|---|---|---|
 | 1 | Davlat ro'yxatidan o'tganlik guvohnomasi | ixtiyoriy, so'ralsa | PDF va inglizcha tarjimasi | noma'lum | egasida, arxiv |
 | 2 | Ustav: notijorat maqsadni ko'rsatadi | ixtiyoriy, so'ralsa | PDF va inglizcha tarjimasi | noma'lum | egasida, arxiv |
-| 3 | Oxirgi yil balansi yoki byudjeti: qurbi yetmasligini isbotlaydi | hujjat ixtiyoriy, raqamning o'zi 03-fayl, 6-savolga kerak | raqam va yil; so'ralsa PDF | noma'lum | hisobchi |
+| 3 | Oxirgi yil balansi yoki byudjeti: qurbi yetmasligini isbotlaydi | hujjat ixtiyoriy, raqamning o'zi 03-fayl, 6-savolga kerak | raqam va yil; so'ralsa PDF | taxminiy, aniqlanadi | hisobchi |
 | 4 | Kuzatuv xati | ixtiyoriy | inglizcha | loyiha bor, yuborilmagan | [10-fayl](10-kuzatuv-xati.md) |
 | 5 | Yuristning yozma javobi: xorijiy mablag' tartibi va ma'lumotni chet elga berish | ichki, arizadan oldin: DataCamp bir haftada javob beradi | o'zbekcha | noma'lum | yurist; savollar — [08-fayl](08-xavflar.md), 1- va 6-qator |
 | 6 | Boshqaruv organining raissiz qarori: qaysi markaz qatnashadi | ichki, arizadan oldin | o'zbekcha bayonnoma | noma'lum | boshqaruv organi; tartibi — [02-siyosat loyihasi](../../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md), 4.4-band |

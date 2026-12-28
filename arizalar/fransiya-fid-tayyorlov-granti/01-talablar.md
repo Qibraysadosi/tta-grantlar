@@ -21,7 +21,7 @@ Ariza shakli: Word shakl va Excel byudjet jadvali saytda ochiq turadi, lekin **i
 | 7 | O'sha bosqich talabiga yetish imkoni ko'rsatiladi | [Q][Q], 6-bet | egasidan kerak | yo'l jadvalda bor (03, 3-bo'lim); jamoa va tajriba ma'lumoti yetishmaydi |
 | 8 | Pul nega kerakligi tushuntiriladi | [Q][Q], 6-bet | bajarilgan | 03, 3-bo'lim |
 | 9 | Pul to'rt ishga: hamkor topish; namuna uchun xodim va joriy xarajat; salohiyat va o'qitish; talabni o'rganish | [Q][Q], 6-bet | noaniq | 1–5-faoliyat shu ro'yxatga mos. O'lchash rejasi va ariza yozish (6- va 7-faoliyat, byudjetning 30,1 foizi) alohida aytilmagan: so'raladi |
-| 10 | Tashkilotning oldingi ishi, imkoniyati va jamoasi baholanadi; yosh, aylanma va audit talabi ko'rinmadi | [Q][Q], 11–12-betlar | egasidan kerak | 03, 8- va 9-bo'limlar |
+| 10 | Tashkilotning oldingi ishi, imkoniyati va jamoasi baholanadi; yosh, aylanma va audit talabi ko'rinmadi | [Q][Q], 11–12-betlar | egasidan kerak | 03, 8- va 9-bo'limlar; byudjet, xodimlar, tajriba va kovorking sonlari: taxminiy, aniqlanadi |
 | 11 | Pul yuvish va terrorizmni moliyalashtirishga qarshi tekshiruv | [Q][Q], 10-bet | egasidan kerak | hujjatlar — 09-fayl |
 
 **O'zbekiston tartibi** (FID talabi emas; [527-son Nizom][N], tafsiloti — [yo'riqnomada](../../huquqiy/xorijiy-mablag-tartibi.md)):

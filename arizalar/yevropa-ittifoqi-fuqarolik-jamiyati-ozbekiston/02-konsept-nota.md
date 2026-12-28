@@ -48,7 +48,7 @@ The success rate of these applications will be compared with the 9% above, not p
 
 - **A base outside the capital.** The coworking centre opened on 29 September 2026. Agreements with the hokimlik (local administration) and the NGO and Friendship House, where it is based, are signed; whether they cover this project is to be confirmed. NGOs have sent about ten proposals.
 - **A public contract.** Our Tashkent region branch was awarded the state social order for the centre: UZS 340 million (about €26,300), one of eight applications [7].
-- **Limits.** The branch held the order, and its four months may have ended on 19 December 2026: [EGASI TO'LDIRADI: contract end date and report status]. Users so far: [EGASI TO'LDIRADI: number of NGOs and people]. We cannot document experience with EU grants, and our nine internal policies are still drafts.
+- **Limits.** The branch held the order, and its four months may have ended on 19 December 2026: [EGASI TO'LDIRADI: contract end date and report status]. Users so far: [TAXMIN 12 · kovorking_tashkilot] organisations and [TAXMIN 150 · kovorking_odam] people. We cannot document experience with EU grants, and our nine internal policies are still drafts.
 - **Related parties.** UZTIRA's chair runs or is linked to several vocational training centres. None of them has a role or a budget share here.
 
 ## 6. Why Tashkent region

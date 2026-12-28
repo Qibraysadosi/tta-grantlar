@@ -1,5 +1,7 @@
 # UZTIRA — tashkilot profili (o'zbek tilida)
 
+> **Diqqat:** bu profilda taxminiy sonlar bor; tarqatishdan oldin [aniq-malumotlar.md](aniq-malumotlar.md) bo'yicha almashtiriladi.
+
 > **LOYIHA, 2026-12-22.** Faktlar `tashkilot/faktlar.yaml` dan olingan. Donorga yuborishdan oldin «EGASI TO'LDIRADI» belgili joylarni to'ldiring va fayl oxiridagi «Tasdiqlash kerak» ro'yxatini ko'rib chiqing. Keyin shu izoh va ro'yxatni olib tashlang. Repo ochiq: telefon, manzil va rekvizitlarni bu faylga emas, faqat yuboriladigan nusxaga yozing.
 
 ## 1 betlik variant
@@ -8,7 +10,7 @@
 
 **Tashkilot.** UZTIRA — assotsiatsiya shaklidagi nodavlat notijorat tashkilot (NNT). U 2021-yilda ro'yxatdan o'tgan, 2022-yilda qayta ro'yxatdan o'tgan. Raisi — Shohrux Yerjanov. Ustavdagi maqsadi: [EGASI TO'LDIRADI: asosiy maqsad, ustavdan bir gap].
 
-**Asosiy loyiha — «Hamkorlik maydoni».** Bu — NNTlar, yoshlar va fuqarolik jamiyati institutlari uchun kovorking markazi (umumiy ish joyi). U Toshkent viloyatining Nurafshon shahridagi «NNT va do'stlik uyi» negizida tashkil etilgan. Ochilish marosimi 2026-yil 29-sentabrda o'tgan. Loyiha — davlat ijtimoiy buyurtmasi, ya'ni davlat organi belgilagan ishni NNT davlat mablag'i hisobidan, shartnoma asosida bajaradi. Buyurtmachi — Toshkent viloyati hokimligi, ajratilgan summa — 340 000 000 so'm, muddati — 4 oy. Loyiha holati: [EGASI TO'LDIRADI: davom etyapti yoki yopilgan, sanasi; foydalangan odam va tashkilotlar soni]. Buyurtmani assotsiatsiyaning Toshkent viloyati bo'linmasi yutgan: 8 arizadan faqat uniki qo'llab-quvvatlangan (manba: https://ngo.gov.uz/contests/social-orders/118, 2026-12-22 da ochilgan). 2026-yil 19-avgustdagi 01-10/90-son qarorni O'zbekiston Respublikasi Oliy Majlisi huzuridagi Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondi mablag'larini boshqarish bo'yicha Parlament komissiyasi chiqargan.
+**Asosiy loyiha — «Hamkorlik maydoni».** Bu — NNTlar, yoshlar va fuqarolik jamiyati institutlari uchun kovorking markazi (umumiy ish joyi). U Toshkent viloyatining Nurafshon shahridagi «NNT va do'stlik uyi» negizida tashkil etilgan. Ochilish marosimi 2026-yil 29-sentabrda o'tgan. Loyiha — davlat ijtimoiy buyurtmasi, ya'ni davlat organi belgilagan ishni NNT davlat mablag'i hisobidan, shartnoma asosida bajaradi. Buyurtmachi — Toshkent viloyati hokimligi, ajratilgan summa — 340 000 000 so'm, muddati — 4 oy. Loyiha holati: [EGASI TO'LDIRADI: davom etyapti yoki yopilgan, sanasi]. Markazdan [TAXMIN 150 · kovorking_odam] kishi va [TAXMIN 12 · kovorking_tashkilot] tashkilot foydalangan. Buyurtmani assotsiatsiyaning Toshkent viloyati bo'linmasi yutgan: 8 arizadan faqat uniki qo'llab-quvvatlangan (manba: https://ngo.gov.uz/contests/social-orders/118, 2026-12-22 da ochilgan). 2026-yil 19-avgustdagi 01-10/90-son qarorni O'zbekiston Respublikasi Oliy Majlisi huzuridagi Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondi mablag'larini boshqarish bo'yicha Parlament komissiyasi chiqargan.
 
 **Hamkor o'quv markazlari.** Rais boshqaradigan yoki u bilan bog'liq hamkor o'quv markazlari ishsiz va Ijtimoiy reyestrdagi fuqarolarni davlat vaucheri hisobidan bepul kasbga o'qitadi. Ularda nogironligi bor 18–30 yoshdagi yoshlar uchun axborot texnologiyalari (sun'iy intellekt) va ingliz tili kurslari, maktab o'quvchilari uchun axborot texnologiyalari va xorijiy til to'garaklari ham bor. Bu — markazlarning ishi, assotsiatsiyaniki emas. Markaz qo'shma loyihada ijrochi bo'lsa, uning rais bilan bog'liqligi arizada ochiq yoziladi.
 
@@ -16,7 +18,7 @@
 
 **Reja.** «Hamkorlik markazi» (kovorking markazidan alohida tashabbus) — vazirlikka davlat va NNT hamkorligidagi kasbga o'qitish markazini ochish taklifi. Taklif qabul qilinsa, assotsiatsiya yiliga 500 kishini bepul o'qitish majburiyatini oladi. Hozir taklif bosqichida.
 
-**Raqamlar.** Yillik byudjet: [EGASI TO'LDIRADI: yil va summa]. Xodimlar: [EGASI TO'LDIRADI: xodimlar soni]. A'zolar: [EGASI TO'LDIRADI: a'zolar soni]. Hamkor o'quv markazlarida o'qitilganlar (markazlar natijasi, assotsiatsiyaniki emas): [EGASI TO'LDIRADI: soni va qaysi davrda].
+**Raqamlar.** Yillik byudjet: 2025-yilda [TAXMIN 90 · byudjet_2025] mln so'm. Haq oladigan xodimlar: [TAXMIN 3 · xodimlar_soni]. A'zolar: [TAXMIN 15 · azolar_soni]. Hamkor o'quv markazlarida o'qitilganlar (markazlar natijasi, assotsiatsiyaniki emas): [TAXMIN 600 · markaz_oqitgan] kishi, [TAXMIN 2023 · markaz_boshlangan_yil]-yildan beri.
 
 **Aloqa.** Shahar: [EGASI TO'LDIRADI: tashkilot joylashgan shahar]. Sayt: uztira.uz (ko'p tilli). Elektron pochta va telefon: [EGASI TO'LDIRADI: rasmiy elektron pochta va telefon].
 
@@ -56,7 +58,7 @@ Loyiha — davlat ijtimoiy buyurtmasi: davlat organi belgilagan ishni NNT davlat
 
 Qarordan ochilish marosimigacha 41 kun o'tgan. Hokimlik va «NNT va do'stlik uyi» bilan kelishuvlar imzolangan. NNTlardan o'nga yaqin taklif olingan.
 
-Buyurtma talablari orasida bir vaqtda 20 kishi ishlay oladigan jihozlangan joylar va 40 dan ortiq fuqarolik jamiyati institutini jalb qiladigan o'quv seminarlari bor. Bu — buyurtma talabi, erishilgan natija emas. Amalda nima qilingan: [EGASI TO'LDIRADI: tayyor ish joylari va jihozlar, o'tgan seminarlar, qatnashgan institutlar soni].
+Buyurtma talablari orasida bir vaqtda 20 kishi ishlay oladigan jihozlangan joylar va 40 dan ortiq fuqarolik jamiyati institutini jalb qiladigan o'quv seminarlari bor. Bu — buyurtma talabi, erishilgan natija emas. Amalda nima qilingan: [TAXMIN 20 · kovorking_orin] ta ish o'rni tayyor, [TAXMIN 6 · kovorking_seminar] ta seminar o'tgan. [EGASI TO'LDIRADI: jihozlar, qatnashgan institutlar soni].
 
 Loyiha holati: [EGASI TO'LDIRADI: davom etyapti yoki yopilgan; hisobotlar topshirilganmi va qabul qilinganmi; markazni loyihadan keyin kim yuritadi].
 
@@ -69,7 +71,7 @@ Rais boshqaradigan yoki u bilan bog'liq hamkor o'quv markazlari — assotsiatsiy
 - **Maktab o'quvchilari.** Ular uchun axborot texnologiyalari va xorijiy til to'garaklari bor.
 - **Ish topish.** Bitiruvchilar uchun Toshkent bo'yicha vakansiyalar portali yuritiladi. Unda Bandlik vazirligi bazasi asosida 15 mingdan ortiq vakansiya bor.
 
-Hozir davom etayotgan kurslar: [EGASI TO'LDIRADI: yo'nalishlar, guruhlar soni, bir vaqtda necha kishi o'qiydi].
+Hozir davom etayotgan kurslar: [EGASI TO'LDIRADI: yo'nalishlar, guruhlar soni]. Bir vaqtda [TAXMIN 90 · markaz_hozir] kishi o'qiydi.
 
 Markazlar rais bilan bog'liq, demak, manfaatlar to'qnashuvi xavfi bor. Markazlar va raisning ulardagi vazifasi: [EGASI TO'LDIRADI: har markazning rasmiy nomi; rahbar, ta'sischi yoki boshqa]. Hamkorlik hujjati: [EGASI TO'LDIRADI: shartnoma yoki memorandum, sanasi; bo'lmasa «yo'q»]. Manfaatlar to'qnashuvi bo'yicha tayyorlanayotgan siyosat loyihasida himoya choralari yozilgan, jumladan: bog'liqlik donorga arizaning o'zida aytiladi; markazni jalb qilish haqida boshqaruv organi raissiz qaror qiladi; davlat vaucheri qoplagan xarajat grantga qo'shilmaydi.
 
@@ -77,7 +79,7 @@ Markazlar rais bilan bog'liq, demak, manfaatlar to'qnashuvi xavfi bor. Markazlar
 
 Assotsiatsiyaga rais Shohrux Yerjanov rahbarlik qiladi. Toshkent viloyatida bo'linmasi bor.
 
-- Boshqaruv organi: [EGASI TO'LDIRADI: ustavdagi nomi, a'zolari soni, qancha vaqtda yig'ilishi].
+- Boshqaruv organi: [EGASI TO'LDIRADI: ustavdagi nomi, qancha vaqtda yig'ilishi]; a'zolari — [TAXMIN 5 · boshqaruv_soni] kishi.
 - Toshkent viloyati bo'linmasining maqomi: [EGASI TO'LDIRADI: alohida yuridik shaxsmi, boshqa bo'linmalar bormi].
 - Moliyaviy hisobot va audit: [EGASI TO'LDIRADI: oxirgi hisobot yili, mustaqil audit o'tkazilganmi].
 - Adliya va soliq organlariga hisobotlar: [EGASI TO'LDIRADI: vaqtida topshirilganmi, qarzdorlik bormi].
@@ -99,12 +101,12 @@ Bundan tashqari, to'qqizta ichki hujjatning loyihasi tayyorlanmoqda: korrupsiya 
 |---|---|
 | «Hamkorlik maydoni»: summa va muddat | 340 000 000 so'm, 4 oy (ngo.gov.uz) |
 | «Hamkorlik maydoni»: boshlanishi va yopilishi | [EGASI TO'LDIRADI: shartnoma sanasi, loyiha yopiladigan sana] |
-| «Hamkorlik maydoni»: foydalanuvchilar | [EGASI TO'LDIRADI: ochilganidan beri foydalangan odam va tashkilotlar soni] |
-| Yillik byudjet | [EGASI TO'LDIRADI: oxirgi uch yilning har biri uchun summa] |
-| Xodimlar | [EGASI TO'LDIRADI: shtatdagi va shartnoma asosida ishlaydiganlar soni] |
-| A'zolar | [EGASI TO'LDIRADI: a'zolar soni] |
-| O'qitilganlar (hamkor o'quv markazlarida) | [EGASI TO'LDIRADI: yillar bo'yicha soni, ayollar va nogironligi borlar ulushi] |
-| Hamkor o'quv markazlari bitiruvchilaridan ishga joylashganlar | [EGASI TO'LDIRADI: soni yoki ulushi, qanday hisoblangani] |
+| «Hamkorlik maydoni»: foydalanuvchilar | [TAXMIN 150 · kovorking_odam] kishi va [TAXMIN 12 · kovorking_tashkilot] tashkilot |
+| Yillik byudjet | 2024-yil — [TAXMIN 60 · byudjet_2024] mln so'm; 2025-yil — [TAXMIN 90 · byudjet_2025] mln so'm; 2026-yil — [TAXMIN 430 · byudjet_2026] mln so'm (buyurtma bilan) |
+| Xodimlar | haq oladigan xodimlar — [TAXMIN 3 · xodimlar_soni] |
+| A'zolar | [TAXMIN 15 · azolar_soni] |
+| O'qitilganlar (hamkor o'quv markazlarida) | jami [TAXMIN 600 · markaz_oqitgan] kishi, shulardan ayollar [TAXMIN 360 · markaz_oqitgan_ayol]; nogironligi bor yoshlar (341-son qaror bo'yicha) [TAXMIN 20 · markaz_nogironligi_bor]. [EGASI TO'LDIRADI: yillar bo'yicha soni] |
+| Hamkor o'quv markazlari bitiruvchilaridan ishga joylashganlar | [TAXMIN 240 · markaz_ishga_kirgan] kishi ishga kirgan yoki o'zini band qilgan. [EGASI TO'LDIRADI: qanday hisoblangani] |
 | Oldingi grantlar | [EGASI TO'LDIRADI: donor, yil, summa; bo'lmasa «yo'q»] |
 | Donor portallarida ro'yxat | [EGASI TO'LDIRADI: qaysi portalda ro'yxatdan o'tilgan] |
 

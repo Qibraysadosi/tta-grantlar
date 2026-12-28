@@ -2,7 +2,7 @@
 
 > Status: DRAFT, not submitted. The live form has not been opened: **compare with the live form before submitting.** The questions below are inferred from the conditions on the programme's [public FAQ page](https://support.datacamp.com/hc/en-us/articles/360051596574-DataCamp-Donates-Frequently-Asked-Questions); the real form may ask fewer, more or different ones.
 
-- Each answer has two versions: short (up to 500 characters) and long (up to 1,000); answer 9 has only a short one. Counts include spaces and the notes in square brackets, so count again after filling the notes in.
+- Each answer has two versions: short (up to 500 characters) and long (up to 1,000); answer 9 has only a short one. Counts include spaces and the notes in square brackets, so count again after filling the notes in. A TAXMIN mark is counted as its number alone.
 - `EGASI TO'LDIRADI` is Uzbek for "owner to complete", `TEKSHIRILSIN` for "to be checked". An answer that still contains such a note is not ready to paste.
 - Seats, learners, results and money are planning estimates (TAXMINIY) until the applicant confirms them.
 - Type the phone number and e-mail address only into the live form: this repository is public.
@@ -92,23 +92,23 @@
 
 *Money figures: usual value, ESTIMATE (TAXMINIY). No money is requested. The answer is weak until the annual budget is filled in. If the partner centre can pay for the seats itself, leave out the note about it.*
 
-**Short** (447 characters)
+**Short** (435 characters)
 
-> At the usual value of USD 399 a seat, 40 seats cost USD 15,960 a year, or about UZS 193 million. Our annual budget is [EGASI TO'LDIRADI: amount and year]. The groups will be free, so they will bring in no fees that could pay for licences. For scale, the whole state social order won by our Tashkent region branch in 2026 is UZS 340 million, and it was granted for a coworking centre. Without a donated licence the groups would use free tools only.
+> At the usual value of USD 399 a seat, 40 seats cost USD 15,960 a year, or about UZS 193 million. Our annual budget for 2025 is UZS [TAXMIN 90 · byudjet_2025] million. The groups will be free, so they will bring in no fees that could pay for licences. For scale, the whole state social order won by our Tashkent region branch in 2026 is UZS 340 million, and it was granted for a coworking centre. Without a donated licence the groups would use free tools only.
 
-**Long** (992 characters)
+**Long** (974 characters)
 
-> At the usual value of USD 399 a seat, 40 seats would cost USD 15,960 a year, or about UZS 193 million at the Central Bank rate of 22 December 2026. Our total annual budget is [EGASI TO'LDIRADI: amount and year from the annual accounts; add what percent of it USD 15,960 makes]. The groups will be free, so they will bring in no fees that could pay for licences. The partner centre would give the trainer and the room; [EGASI TO'LDIRADI: why it cannot pay for the seats too, one reason with a figure]. For scale, the whole state social order won by our Tashkent region branch in 2026 is UZS 340 million for four months, and it was granted for a coworking centre, not for training licences. Without a donated licence the groups would use free tools only: the partner centres' own online course platform in Uzbek is still being developed. We are not asking for money, and nobody will be charged for the donated seats: neither the learners nor the state, which funds some of the centres' courses.
+> At the usual value of USD 399 a seat, 40 seats would cost USD 15,960 a year, or about UZS 193 million at the Central Bank rate of 22 December 2026. Our total annual budget for 2025 is UZS [TAXMIN 90 · byudjet_2025] million [EGASI TO'LDIRADI: add what percent of it USD 15,960 makes]. The groups will be free, so they will bring in no fees that could pay for licences. The partner centre would give the trainer and the room; [EGASI TO'LDIRADI: why it cannot pay for the seats too, one reason with a figure]. For scale, the whole state social order won by our Tashkent region branch in 2026 is UZS 340 million for four months, and it was granted for a coworking centre, not for training licences. Without a donated licence the groups would use free tools only: the partner centres' own online course platform in Uzbek is still being developed. We are not asking for money, and nobody will be charged for the donated seats: neither the learners nor the state, which funds some of the centres' courses.
 
 ## 7. What experience do you have?
 
-**Short** (487 characters)
+**Short** (494 characters)
 
-> In August 2026 our Tashkent region branch won a state social order of UZS 340 million (one of eight applications was supported) and on 29 September opened Hamkorlik maydoni, a coworking centre for NGOs and young people in Nurafshon. So far it has hosted [EGASI TO'LDIRADI: people, events, date]. Partner training centres run by or linked to our chair teach AI and English to people aged 18-30 with disabilities: their work, not ours. They have trained [EGASI TO'LDIRADI: number, period].
+> In August 2026 our Tashkent region branch won a state social order of UZS 340 million (one of eight applications) and on 29 September opened Hamkorlik maydoni, a coworking centre for NGOs and young people in Nurafshon. So far it has hosted [TAXMIN 150 · kovorking_odam] people and [TAXMIN 6 · kovorking_seminar] events [EGASI TO'LDIRADI: date]. Partner training centres run by or linked to our chair teach AI and English to people aged 18-30 with disabilities: their work, not ours. They have trained [TAXMIN 20 · markaz_nogironligi_bor] such young people [EGASI TO'LDIRADI: period].
 
-**Long** (978 characters)
+**Long** (996 characters)
 
-> UZTIRA's own work: in August 2026 our Tashkent region branch won a state social order of UZS 340 million for four months; one of eight applications was supported (public record: ngo.gov.uz/contests/social-orders/118). With it the branch opened Hamkorlik maydoni, a coworking centre for NGOs and young people in Nurafshon, on 29 September 2026. So far it has hosted [EGASI TO'LDIRADI: people, events, date]. Our partners' work: training centres run by or linked to our chair teach AI and English to people aged 18-30 with disabilities, and give free, state-funded vocational courses, including computer literacy, to unemployed people. So far the centres have trained [EGASI TO'LDIRADI: number of people and period, the centres' own figures]. The trainer planned for the DataCamp groups has [EGASI TO'LDIRADI: years and field of AI or data teaching]. Managing an online licence would be new for UZTIRA [EGASI TO'LDIRADI: confirm], which is why we ask for a modest number of seats.
+> UZTIRA's own work: in August 2026 our Tashkent region branch won a state social order of UZS 340 million for four months; one of eight applications was supported (public record: ngo.gov.uz/contests/social-orders/118). With it the branch opened Hamkorlik maydoni, a coworking centre for NGOs and young people in Nurafshon, on 29 September 2026. So far it has hosted [TAXMIN 150 · kovorking_odam] people and [TAXMIN 6 · kovorking_seminar] seminars and meetings [EGASI TO'LDIRADI: date]. Our partners' work: training centres run by or linked to our chair teach AI and English to people aged 18-30 with disabilities, and give free, state-funded vocational courses, including computer literacy, to unemployed people. Since [TAXMIN 2023 · markaz_boshlangan_yil], [TAXMIN 600 · markaz_oqitgan] people have finished courses there; [TAXMIN 20 · markaz_nogironligi_bor] with disabilities studied under Resolution No. 341. The planned trainer has [TAXMIN 4 · trener_tajriba] years of teaching experience [EGASI TO'LDIRADI: AI or data: how many years]. Managing an online licence would be new for UZTIRA [EGASI TO'LDIRADI: confirm], which is why we ask for a modest number of seats.
 
 ## 8. Contact person and group administrator
 

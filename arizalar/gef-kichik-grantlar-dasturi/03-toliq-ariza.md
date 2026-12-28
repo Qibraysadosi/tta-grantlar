@@ -57,12 +57,12 @@ We have not found a public list of the energy projects that SGP has already supp
 
 **Applicant.** UZTIRA is a non-governmental, non-profit association, registered in 2021 and re-registered in 2022. Its chair is Shohrux Yerjanov. Its multilingual website is uztira.uz. Charter clause that covers environmental or energy education: [EGASI TO'LDIRADI: exact wording and clause number].
 
-**What we can show.** In August 2026 the association's Tashkent region branch won a state social order, a public service contract worth UZS 340 million (about USD 28,200) for four months. One of eight applications was supported [5]. The task was to set up *Hamkorlik maydoni* ("Cooperation Space"), a coworking centre at the NGO and Friendship House in Nurafshon. Agreements were signed with the hokimlik (local administration) and with the House. The opening ceremony took place on 29 September 2026, 41 days after the decision. The sum is close to the grant requested here. Position today: [EGASI TO'LDIRADI: contract end date; whether the final report has been accepted; number of people and organisations that have used the centre; whether the branch is a separate legal entity].
+**What we can show.** In August 2026 the association's Tashkent region branch won a state social order, a public service contract worth UZS 340 million (about USD 28,200) for four months. One of eight applications was supported [5]. The task was to set up *Hamkorlik maydoni* ("Cooperation Space"), a coworking centre at the NGO and Friendship House in Nurafshon. Agreements were signed with the hokimlik (local administration) and with the House. The opening ceremony took place on 29 September 2026, 41 days after the decision. The sum is close to the grant requested here. Position today: so far [TAXMIN 150 · kovorking_odam] people and [TAXMIN 12 · kovorking_tashkilot] organisations have used the centre. [EGASI TO'LDIRADI: contract end date; whether the final report has been accepted; whether the branch is a separate legal entity].
 
 **What we cannot show.**
 
 - We have no earlier environmental or energy project to show. Staff or members with a background in energy or ecology: [EGASI TO'LDIRADI: names and qualifications, or "none"].
-- Other grants: [EGASI TO'LDIRADI: donor, year, amount, or "none"]. Annual budget and number of staff: [EGASI TO'LDIRADI: figures for the last three years].
+- Other grants: [EGASI TO'LDIRADI: donor, year, amount, or "none"]. Annual budget: UZS [TAXMIN 60 · byudjet_2024] million in 2024, UZS [TAXMIN 90 · byudjet_2025] million in 2025 and UZS [TAXMIN 430 · byudjet_2026] million in 2026. Paid staff: [TAXMIN 3 · xodimlar_soni].
 - Nine internal policies have been drafted, among them finance, procurement, conflict of interest and safeguarding. None had been approved by 22 December 2026. Planned approval: [EGASI TO'LDIRADI: month and year].
 
 **How we will close the gap.** Organisations with the right experience will do the technical work.
@@ -77,7 +77,7 @@ We have not found a public list of the energy projects that SGP has already supp
 
 The technical partner will be chosen before we apply, because its letter is a condition. We will compare at least three organisations by completed energy audits and solar systems, named specialists and hourly price, and keep the comparison for SGP. The partner will supervise the installer, so they cannot be the same organisation. None of the three may be linked to UZTIRA's chair, and the governing body will appoint the verifier without the chair.
 
-**Team.** A project manager (half time), a community coordinator (two days a week) and an accountant (quarter time) will be paid from month 3. People already identified: [EGASI TO'LDIRADI: names and relevant experience, or "none: open notice"].
+**Team.** A project manager (half time), a community coordinator (two days a week) and an accountant (quarter time) will be paid from month 3. Experience: project manager [TAXMIN 4 · rahbar_tajriba] years of running projects, community coordinator [TAXMIN 3 · koordinator_tajriba] years, accountant [TAXMIN 6 · hisobchi_tajriba] years. People already identified: [EGASI TO'LDIRADI: names, or "none: open notice"].
 
 **Link between the chair and training centres.** UZTIRA's chair runs or is linked to several vocational training centres: [EGASI TO'LDIRADI: official name of each centre and the chair's position in it]. Electrical installation is one of the subjects they teach. That is their work, not the association's.
 
@@ -85,7 +85,7 @@ The technical partner will be chosen before we apply, because its letter is a co
 - The centres may tell their graduates about our open call, as any other centre may. Those graduates will have no priority. The governing body will appoint the selection panel without the chair, and nobody linked to the centres will sit on it.
 - The centres could still benefit indirectly, because the project may raise interest in their courses. Applicants who do not pass the entry test will therefore receive a list of all the training providers we know of.
 - If a purchase from such a centre ever became necessary, the governing body would decide without the chair after comparing at least two independent quotes. SGP would be told before signing, another authorised member would sign, and an independent person would accept the work.
-- These safeguards need members of the governing body with no link to the centres: [EGASI TO'LDIRADI: number of members, and how many have no such link].
+- These safeguards need members of the governing body with no link to the centres: the governing body has [TAXMIN 5 · boshqaruv_soni] members, including the chair, and [TAXMIN 2 · mustaqil_azolar] of them have no such link.
 
 ## 4. Community participation
 

@@ -337,7 +337,7 @@ Hozirgi holat: [EGASI TO'LDIRADI: bo'linma alohida yuridik shaxsmi; hokimlik va 
 | Hokimlik va «NNT va do'stlik uyi» bilan kelishuvlar imzolangan | [EGASI TO'LDIRADI: qaysi hokimlik — viloyat yoki shahar, sanasi, joy qaysi muddatga berilgan] |
 | NNTlardan o'nga yaqin taklif olingan; 22-sentabrda «Nurafshon TV»da ko'rsatuv chiqqan | 6-ilova, 16- va 17-qatorlar |
 
-Markazdan foydalanish natijasi: [EGASI TO'LDIRADI: ochilgandan beri kelgan NNT va odamlar soni, o'tgan seminarlar va qatnashgan institutlar soni, qaysi hujjatda qayd etilgani].
+Markazdan foydalanish natijasi: kelgan odamlar — [TAXMIN 150 · kovorking_odam] nafar, foydalangan tashkilotlar — [TAXMIN 12 · kovorking_tashkilot] ta, o'tgan seminar va uchrashuvlar — [TAXMIN 6 · kovorking_seminar] ta. [EGASI TO'LDIRADI: shundan NNTlar soni, qatnashgan institutlar soni, qaysi hujjatda qayd etilgani].
 
 ### 5.3. Jamoa
 
@@ -350,7 +350,7 @@ Markazdan foydalanish natijasi: [EGASI TO'LDIRADI: ochilgandan beri kelgan NNT v
 | Imo-ishora tili tarjimoni | 72 soat | klinika va uchrashuvlar |
 | Mustaqil monitoring mutaxassisi | 9 kun | sonlarni tekshiradi; uni boshqaruv organi raissiz tayinlaydi |
 
-Hozirgi holat: [EGASI TO'LDIRADI: koordinator va buxgalter bormi, tajribasi necha yil; ism yozilmaydi]. Loyihaga umumiy javobgar: [EGASI TO'LDIRADI: lavozimi; loyihadan haq olmaydi].
+Hozirgi holat: [EGASI TO'LDIRADI: koordinator va buxgalter bormi; ism yozilmaydi]. Tajribasi: koordinator — [TAXMIN 3 · koordinator_tajriba] yil, buxgalter — [TAXMIN 6 · hisobchi_tajriba] yil. Loyihaga umumiy javobgar: [EGASI TO'LDIRADI: lavozimi; loyihadan haq olmaydi].
 
 Eng kam talab (taklif):
 

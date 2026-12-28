@@ -43,6 +43,8 @@ Kuzgi qabul keyingi yilning loyihasini moliyalaydi. 2027-yilgi loyihalar uchun q
 | 13 | Mablag' sarfi haqida har chorakda axborot e'lon qilinadi, loyiha tugagach bir oyda natija portalga yoziladi | [527-son Nizom](https://lex.uz/acts/-6627539), 30- va 31-1-bandlar | egasidan kerak | rejaga kiritildi: birinchisi iyulda, portalga — 30-noyabrgacha (06-fayl) |
 | 14 | Vaucher bir marta beriladi: avval mos bo'sh ish taklif qilinadi, keyin ecosys dasturida avtomatik tekshiruv o'tadi; imtihonda o'tish bali 71; narxida o'qituvchi haqi va saqlash xarajati hisobga olinadi | [527-son qaror, 2025-yil 20-avgust](https://lex.uz/docs/-7694451), 10-, 11-, 14-, 19-, 25-, 28-, 32-bandlar | noaniq | [vaucher yozuvidan](../../fondlar/kasbga-oqitish-vaucheri.md) olindi, yurist tasdiqlaydi. Vaucher qoplagan narsa grantga yozilmaydi (03-fayl, 8-bo'lim, 5-qoida) |
 
+**Tashkilot sonlari** (xodimlar, byudjet, boshqaruv organi, «Hamkorlik maydoni» foydalanuvchilari): taxminiy, aniqlanadi ([jadval](../../tashkilot/aniq-malumotlar.md)).
+
 ## Ariza bo'limlari va chegaralar
 
 Shakl ko'rilmagani uchun bo'limlar — taxmin, belgi chegarasi noma'lum.

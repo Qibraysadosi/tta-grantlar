@@ -44,6 +44,6 @@
 - **Annual report, indicator 1a.** Filing is a legal duty, so the baseline may already be high. If it is 90% or more at the month 12 review, the lead and UZTIRA will replace 1a with a measure of quality, for example the share of NGOs whose report was accepted without a request for correction.
 - **Applications, indicator 2a.** 40% of the places for organisations: 40 × 0.4 = 16 and 80 × 0.4 = 32. The 40% is our assumption; the first two clinics will test it.
 - **People, indicator 3.3.** Attendance is planned at 455 places in the core package (clinics 80, meetings 175, district sessions 200) and 835 in the full (160, 175, 500). Divided by 1.8 events per person and rounded, this gives 250 and 460.
-- **Starting point.** Use of the centre under the state social order will be reported separately and never counted as a result of this component: [EGASI TO'LDIRADI: number of NGOs and people from 29 September 2026 to the end of the order].
+- **Starting point.** Use of the centre under the state social order will be reported separately and never counted as a result of this component: from 29 September 2026 to the end of the order, [TAXMIN 12 · kovorking_tashkilot] organisations and [TAXMIN 150 · kovorking_odam] people.
 - **Disaggregation.** All figures for people will be broken down by sex, age group and disability, and by place.
 - The success rate of submitted applications will be recorded and compared with the national figure for one 2026 competition (32 of 360, about 9%; https://ngo.gov.uz/contests/grants/144). It is not a target.

@@ -11,6 +11,8 @@
 | Tayyorlik | matn tayyor; shakl ko'rilmagan |
 | Donor ko'zi bilan tekshiruv | 67 → 72 ball (ikki mustaqil baho, chegara 75); qolgan kamchiliklar tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 86 (baholovchi hisobi) |
 
+**Taxminiy sonlar:** matnda 10 ta `TAXMIN` belgili son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
+
 ## Nega aynan shu fond
 Mavzusi ayollar daromadi va ishini qamraydi.
 
@@ -19,12 +21,12 @@ Mavzusi ayollar daromadi va ishini qamraydi.
 
 ## Sizdan kerak (1, 5–7-bandlarsiz ariza berilmaydi)
 1. Markaz: nomi, rolingiz, yozma va'dasi, vaucher narxi, tushumi (03, 7–8-bo'lim): +3 ball.
-2. Jamoa tajribasi, xodimlar, byudjet, tuman, ustav bandi (03, 1-, 2-, 7-bo'lim): +4.
-3. Ayollar bilan tajriba, «Hamkorlik maydoni» natijasi, bo'linma maqomi (03, 2-bo'lim): +2.
+2. Jadvalning 1, 6–11-qatorlari; himoya mas'uli tajribasi, tuman, ustav bandi (03, 1-, 2-, 7-bo'lim): +4.
+3. Ayollar bilan tajriba, jadvalning 13–14-qatorlari, bo'linma maqomi (03, 2-bo'lim): +2.
 4. 10 ayol va 10 usta bilan suhbat (03, 3-bo'lim): +2.
 5. Zo'ravonlikka uchragan ayollarga yordam beradigan hamkor (03, 7-bo'lim): +1.
 6. Avans: 20,6 mln so'm yoki yurist javobi (05).
-7. Yurist javobi (09, 12-qator); mustaqil a'zolar, siyosatlar sanasi (03, 8–9-bo'lim).
+7. Yurist javobi (09, 12-qator); jadvalning 4-qatori, siyosatlar sanasi (03, 8–9-bo'lim).
 
 ## Yuborish qadamlari
 1. Mart oxirigacha 1–7-bandlarni yoping, yanvardan sahifani kuzating.

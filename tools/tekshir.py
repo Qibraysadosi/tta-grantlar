@@ -107,7 +107,7 @@ URL = re.compile(r"^https?://\S+$")
 KONSEPSIYA = re.compile(r"^K\d{2}$")
 BOSH = {"", "null", "~", "None"}
 # Taxminiy son belgisi: [TAXMIN 600 · markaz_oqitgan]; kalitlar tashkilot/aniq-malumotlar.md jadvalida
-TAXMIN_BOSHI = re.compile(r"\[TAXMIN\b(?!IY)")
+TAXMIN_BOSHI = re.compile(r"\[TAXMIN\b(?!IY)(?!\s*…?\])")  # «[TAXMIN]» va «[TAXMIN …]» — belgi haqidagi gap, xato emas
 TAXMIN = re.compile(r"\[TAXMIN ([^\]·]+?) · ([a-z0-9_]+)\]")
 TAXMIN_SATR = re.compile(r"^\|\s*\d+\s*\|[^|]+\|\s*`([a-z0-9_]+)`\s*\|\s*([^|]*?)\s*\|", re.M)
 

@@ -7,13 +7,15 @@
 | Ehtimol | past: 54 arizadan 9 tasi to'liq, bittasi qisman yutgan |
 | Baho | ikkinchi baho: 67 ball (75 kerak); matn tuzatildi; egasi ma'lumoti va yetakchi roziligi bilan ≈ 81–85 (baholovchi hisobi) |
 
+**Taxminiy sonlar:** matnda 19 ta TAXMIN belgili son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
+
 **Loyiha:** 7 oyda Toshkent viloyatidagi 90 kichik tadbirkor (kamida 45 ayol) sun'iy intellektni tekshirib ishlatishni o'rganadi, 60 biznesda vosita ishlaydi.
 
 **Arizachi — Latviya tashkiloti, u hali yo'q.** Birinchi nomzod: Baltic Education and Development Centre (O'zbekistonda loyihasi bor). Kelishuv yo'q.
 
 ## 11-yanvargacha
 
-- Sizdan: kovorkingdan foydalangan odam va NNTlar soni (03, 3; 02, 7; +2 ball), ustavdagi inglizcha nom (03, 3-bo'lim); kim, qaysi tilda gaplashadi (03, 8-bo'lim); 2028-yil apreldagi so'rovga rozilik (07, +0,5).
+- Sizdan: kovorking sonlari, jadvalning 13–15-qatorlari (+2 ball), ustavdagi inglizcha nom (03, 3-bo'lim); kim, qaysi tilda gaplashadi (03, 8-bo'lim); 2028-yil apreldagi so'rovga rozilik (07, +0,5).
 - 4–8-yanvar: siz yoki xodimingiz o'n tadbirkorga besh savol beradi (09), javobi 03, 4.1 ga (+1).
 - **11-yanvar:** to'rt nomzodga [xat](10-kuzatuv-xati.md) va [taklif](02-konsept-nota.md) (PDF), manzil rasmiy saytidan. Yuborilmagan.
 
@@ -25,8 +27,8 @@
 
 ## Sizdan kerak, 5-fevralgacha
 
-1. 03, 3-bo'lim: byudjet, xodimlar, oldingi grantlar (+1); ustav bandi, bo'linma maqomi, siyosatlar sanasi (+1).
-2. 03, 9-bo'lim: jamoa (+1).
+1. Byudjet, xodimlar (jadvalning 1, 6–8-qatorlari), oldingi grantlar (03, 3; +1); ustav bandi, bo'linma maqomi, siyosatlar sanasi (+1).
+2. Jamoa (03, 9; +1): tajriba — jadvalning 9–12-qatorlari; boshqaruv — 3–4.
 3. 03, 5-bo'lim: maslahatchi beradigan tashkilotlar (+0,5).
 4. 03, 10-bo'lim: Nurafshondagi xona (+0,5).
 5. 03, 12-bo'lim: yurist javobi (+0,5), rad etilgan xarajat qarori.

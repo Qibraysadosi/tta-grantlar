@@ -1,0 +1,16 @@
+code,group,line,unit,qty,unit_cost,total,currency,basis,mark
+D1,D,"Davlat to'lovi: IT kursi, chegara narxida",kishi-oy,36,2200000,79200000,UZS,"12 kishi × 3 oy; 341-son qaror, 1-ilova, 3-band: 5 × 440 000",TAXMINIY
+X1,X,IT o'qituvchisi,akademik soat,120,100000,12000000,UZS,N06; 40 dars × 3 soat,TAXMINIY
+X2,X,"O'quv xonasi, kompyuter va internet bilan",oy,1.5,6000000,9000000,UZS,N10; 3 oy × yarim kun,TAXMINIY
+X3,X,"Kurs ma'muri: darsda yordamchi, davomat, oylik hujjatlar",oy,1.5,7000000,10500000,UZS,N02; 3 oy × yarim stavka,TAXMINIY
+X4,X,Buxgalter,oy,0.75,4000000,3000000,UZS,N03; 3 oy × chorak vaqt,TAXMINIY
+X5,X,O'quv materiali,kishi,12,250000,3000000,UZS,N14,TAXMINIY
+X6,X,Aloqa va bank,oy,3,400000,1200000,UZS,N42,TAXMINIY
+M1,M,"Imo-ishora tili tarjimoni, darsda",soat,120,150000,18000000,UZS,N08; eshitmaydigan tinglovchi bo'lsa,TAXMINIY
+M2,M,"Yordamchi vosita: quloqchin, klaviatura, dastur",kishi,12,500000,6000000,UZS,N29,TAXMINIY
+M3,M,Material sinovchisi,2 soat,4,100000,400000,UZS,N43; 2 kishi × 2 marta,TAXMINIY
+T1,T,"Koordinator, 30-dekabr – 2-fevral",oy,0.5,7000000,3500000,UZS,N02; ≈ 10 ish kuni,TAXMINIY
+T2,T,Yurist: shartnoma va savollar,kun,1,900000,900000,UZS,N25,TAXMINIY
+T3,T,Imo-ishora tili tarjimoni,soat,6,150000,900000,UZS,"N08; suhbat va imzo 3 soat, 10-yanvar 3 soat",TAXMINIY
+T4,T,Yo'lkira: imzo kuni va ariza kuni,kishi-kun,30,15000,450000,UZS,N15; 15 nomzod × 2 kun,TAXMINIY
+T5,T,"Suv va tarqatma, 10-yanvar",kishi,30,5000,150000,UZS,N48; 15 nomzod va hamrohlari,TAXMINIY

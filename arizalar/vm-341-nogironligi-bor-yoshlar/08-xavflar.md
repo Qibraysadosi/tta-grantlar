@@ -1,0 +1,23 @@
+# Xavflar: 341-son qaror bo'yicha birinchi qabul
+
+> Davlat xavflar jadvalini so'ramaydi, bu — o'zimiz uchun. Summalar TAXMINIY, hisobi 05 da.
+
+| № | Xavf | Ehtimoli | Ta'siri | Birinchi belgi | Nima qilamiz | Kim |
+|---|---|---|---|---|---|---|
+| 1 | **500 o'rin to'ladi**, ariza kech qoladi | o'rta | yuqori | portalda yoki bo'limda «o'rin qolmadi» javobi | 15 ariza birinchi kuni beriladi. Ulgurmagan yoshga [vaucher](../../fondlar/kasbga-oqitish-vaucheri.md), [«Kelajak kasblari»](../../fondlar/kelajak-kasblari-yoshlar-daftari.md) yoki 2028-yil 10-yanvar taklif qilinadi. «Yoshlar daftari» pulini olgan yosh keyin shu subsidiyani ololmasligi oldindan aytiladi (01, 5-qator) | koordinator |
+| 2 | **Markazning huquqi yetmaydi:** yo'nalish hujjatda yo'q yoki xabarnoma qabul qilinmaydi | o'rta | yuqori | 6-yanvargacha yozma tasdiq yo'q | shu markaz bilan shartnoma imzolanmaydi, yoshga huquqi aniq boshqa markaz ko'rsatiladi | markaz, yurist |
+| 3 | **Oylik narx chegaradan oshadi**, ariza rad etiladi | past | yuqori | IT va kasbda 2,2 mln, tilda 1,32 mln so'mdan katta son; BHM o'zgargani | son imzo kuni va yuborishdan oldin solishtiriladi (03, A4 va D5) | markaz, koordinator |
+| 4 | **Bir odamga ikki xil davlat puli:** vaucher, «Yoshlar daftari», til bo'yicha [«2+6»](../../fondlar/ikki-plus-olti-til-subsidiyasi.md) | o'rta | yuqori | yosh boshqa dasturda ham o'qiyapti | suhbatda so'raladi (03, C, 3–4-savol), shartnomaning 6.2-bandida bor, har to'lovda ro'yxat solishtiriladi. Yosh bittasini tanlaydi | koordinator, buxgalter |
+| 5 | **Bitta xarajatga ham davlat, ham grant to'laydi** | past | yuqori | tarjimon haqi grant smetasida ham, narx hisobida ham turibdi | grantdan to'lanadigan satr kurs narxidan chiqariladi (05, 3-xulosa) | buxgalter |
+| 6 | **Yosh dasturdan oldin foydalangan:** o'qish yoki asbob-uskuna puli olgan | o'rta | o'rta | aniq eslay olmaydi | markazda shu qaror bo'yicha o'qigan va o'qiyotganlar ro'yxatga olinmaydi. Ikkilansa, yoshning o'zi bo'limdan so'raydi. Rad etilsa, hech kim qarzdor bo'lmaydi (shartnoma, 4.2) | yosh, koordinator |
+| 7 | **Tavsiya yoki to'lov kechikadi** | yuqori | o'rta | oy tugagach 5 ish kunida tavsiya yo'q | yetakchilar bilan birinchi haftada tanishiladi. Markaz ikki oylik zaxira tutadi: tarjimon bilan 51,1 mln so'm. Dars to'xtamaydi, yoshdan pul so'ralmaydi | kurs ma'muri, markaz |
+| 8 | **Shaxsiy ma'lumot tarqaladi:** ro'yxatning o'zi nogironlikni bildiradi | o'rta | yuqori | ismli ro'yxat guruhda, ochiq jadvalda yoki birovning telefonida | kodli ro'yxat, hujjat nusxasi olinmaydi (03, C). Tarqalsa, shu kuni to'xtatiladi va 24 soat ichida odamning o'ziga aytiladi ([06-siyosat loyihasi](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), 5.3-band) | koordinator |
+| 9 | **Ruhiy yoki narkologik hisob sharti** odamni xijolat qiladi yoki siri ochiladi | o'rta | yuqori | kimdir rad sababini so'raydi | so'ralmaydi, yozilmaydi. Shart hammaga bitta varaqada tushuntiriladi, boshqa yo'l sababsiz ko'rsatiladi | hamma yordamchi |
+| 10 | **Yordam markazga mijoz yig'ishdek ko'rinadi:** rais markaz bilan bog'liq | yuqori | o'rta | hamma yosh bitta markazni tanlagan | bog'liqlik varaqada va shartnomada yozilgan, ikki boshqa markaz ko'rsatiladi, qaror raissiz, markazda qoladigan pul hisobi ochiq (05) | boshqaruv organi |
+| 11 | **Yosh shoshib noto'g'ri kurs tanlaydi**, imkon esa bir marta | o'rta | yuqori | imzo kuni ikkilanadi | suhbat bilan imzo orasida kamida bir kun. Uzunroq kurs ham ko'rsatiladi (03, A4). Ariza yuborilguncha fikridan qaytishi mumkin | koordinator |
+| 12 | **Sharoit tayyor emas:** zina bor, tarjimon topilmadi | o'rta | yuqori | 6-yanvardagi bino varag'ida «yo'q» | boshqa joy olinadi yoki yosh uydan, telefon yordamida topshiradi. Kurs uchun tarjimon 5-fevralgacha topiladi | koordinator, markaz |
+| 13 | **Guruh kichrayadi**, markaz zarar ko'radi | o'rta | o'rta | 2-fevralda 11 tadan kam tasdiq; uch kishi ketgani (−3,0 mln so'm) | aralash guruh; ketgan odamdan sababi so'raladi, sharoit tuzatiladi | markaz |
+| 14 | **Portal ishlamaydi**, yakshanba kuni yordam yo'q | o'rta | o'rta | 9-yanvardagi sinovda kira olmaslik | zaxira internet, 11-yanvarda davlat xizmatlari markazi (03, D6) | koordinator |
+| 15 | **14–17 yoshli nomzod** kattalar guruhiga tushib qoladi | past | yuqori | yoshi suhbatda aniqlanmagan | bolalar bilan ishlash tartibi tasdiqlanmaguncha markazning bu guruhiga olinmaydi, boshqa markaz ko'rsatiladi (03, «Yosh chegarasi») | koordinator |
+
+**Birinchi navbatda** 1-, 2-, 4- va 8-xavf: ular yoshning bir martalik imkonini yoki sirini yo'qotadi, keyin tuzatib bo'lmaydi.

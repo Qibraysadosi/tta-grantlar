@@ -1,0 +1,65 @@
+# Byudjet: bitta 12 kishilik guruh misoli
+
+> **Hammasi TAXMINIY. Pul so'ralmaydi.** Bu ariza smetasi emas: davlat bitta guruhga qancha to'lashini, kurs markazga qancha turishini va nima qoplanmasligini ko'rsatadi. Pul hamkor o'quv markaziga tushadi, assotsiatsiya undan olmaydi.
+
+Misol: sun'iy intellekt kursi (axborot texnologiyalari, IT), 12 kishi, 3 oy, 120 akademik soat. Valyuta — so'm. N-kodlar — [birlik narxlar](../../shablonlar/narxlar.md), ular bozor so'rovi emas. Oylik chegara — bazaviy hisoblash miqdorining (BHM, 440 000 so'm) besh barobari.
+
+| Kod | Satr | Birlik | Miqdor | Birlik narxi | Jami | Asos | Belgi |
+|---|---|---|---|---|---|---|---|
+| D1 | Davlat to'lovi: IT kursi, chegara narxida | kishi-oy | 36 | 2 200 000 | 79 200 000 | 12 kishi × 3 oy; 341-son qaror, 1-ilova, 3-band: 5 × 440 000 | TAXMINIY |
+| X1 | IT o'qituvchisi | akademik soat | 120 | 100 000 | 12 000 000 | N06; 40 dars × 3 soat | TAXMINIY |
+| X2 | O'quv xonasi, kompyuter va internet bilan | oy | 1,5 | 6 000 000 | 9 000 000 | N10; 3 oy × yarim kun | TAXMINIY |
+| X3 | Kurs ma'muri: darsda yordamchi, davomat, oylik hujjatlar | oy | 1,5 | 7 000 000 | 10 500 000 | N02; 3 oy × yarim stavka | TAXMINIY |
+| X4 | Buxgalter | oy | 0,75 | 4 000 000 | 3 000 000 | N03; 3 oy × chorak vaqt | TAXMINIY |
+| X5 | O'quv materiali | kishi | 12 | 250 000 | 3 000 000 | N14 | TAXMINIY |
+| X6 | Aloqa va bank | oy | 3 | 400 000 | 1 200 000 | N42 | TAXMINIY |
+| M1 | Imo-ishora tili tarjimoni, darsda | soat | 120 | 150 000 | 18 000 000 | N08; eshitmaydigan tinglovchi bo'lsa | TAXMINIY |
+| M2 | Yordamchi vosita: quloqchin, klaviatura, dastur | kishi | 12 | 500 000 | 6 000 000 | N29 | TAXMINIY |
+| M3 | Material sinovchisi | 2 soat | 4 | 100 000 | 400 000 | N43; 2 kishi × 2 marta | TAXMINIY |
+| T1 | Koordinator, 30-dekabr – 2-fevral | oy | 0,5 | 7 000 000 | 3 500 000 | N02; ≈ 10 ish kuni | TAXMINIY |
+| T2 | Yurist: shartnoma va savollar | kun | 1 | 900 000 | 900 000 | N25 | TAXMINIY |
+| T3 | Imo-ishora tili tarjimoni | soat | 6 | 150 000 | 900 000 | N08; suhbat va imzo 3 soat, 10-yanvar 3 soat | TAXMINIY |
+| T4 | Yo'lkira: imzo kuni va ariza kuni | kishi-kun | 30 | 15 000 | 450 000 | N15; 15 nomzod × 2 kun | TAXMINIY |
+| T5 | Suv va tarqatma, 10-yanvar | kishi | 30 | 5 000 | 150 000 | N48; 15 nomzod va hamrohlari | TAXMINIY |
+
+D — davlat to'lovi, X — kurs xarajati, M — moslashtirish, T — tayyorgarlik.
+
+## Natija
+
+| Guruh | Jami, so'm | Ulush |
+|---|---|---|
+| X. Kurs | 38 700 000 | 56 % |
+| M. Moslashtirish | 24 400 000 | 35 % |
+| T. Tayyorgarlik | 5 900 000 | 9 % |
+| **Xarajat jami** | **69 000 000** | 100 % |
+| D. Davlat to'lovi, ko'pi bilan | 79 200 000 | |
+| **Markazda qoladi, soliqlargacha** | **10 200 000** | davlat to'lovining 12,9 foizi |
+
+## Sharoit o'zgarsa
+
+| Holat | Davlat to'laydi, mln so'm | Xarajat | Markazda qoladi |
+|---|---|---|---|
+| IT, tarjimon bilan, oyiga 2,2 mln (yuqoridagi misol) | 79,2 | 69,0 | 10,2 |
+| IT, tarjimonsiz (M1, T3 yo'q), oyiga 2,2 mln | 79,2 | 50,1 | 29,1 |
+| IT, tarjimonsiz, oyiga 1,6 mln | 57,6 | 50,1 | 7,5 |
+| IT, tarjimon bilan, birinchi oydan keyin 3 kishi ketdi | 66,0 | 69,0 | −3,0 |
+| Ingliz tili (o'qituvchi N07), tarjimonsiz, oyiga 1,32 mln | 47,52 | 46,5 | 1,02 |
+| Ingliz tili, tarjimon bilan, oyiga 1,32 mln | 47,52 | 65,4 | −17,88 |
+
+## Bundan nima chiqadi
+
+1. **Eng kichik guruh.** Chegara narxida IT kursi tarjimonsiz 8, tarjimon bilan 11 kishidan boshlab o'zini qoplaydi, ingliz tili — tarjimonsiz 12 kishidan. Kam bo'lsa, guruh boshqa tinglovchilar bilan aralash ochiladi.
+2. **Narx avtomatik 2,2 mln emas.** Bir kishining bir oyi tarjimon bilan 1,92 mln, tarjimonsiz 1,39 mln so'mga tushadi. Tarjimon kerak bo'lmasa, 1,6 mln so'm atrofidagi narx taklif qilinadi. Pul davlatniki, markaz esa rais bilan bog'liq: narx hisobini boshqaruv organi raissiz ko'radi.
+3. **Subsidiya qoplamaydigan moslashtirish — 24,4 mln so'm**, bir kishiga ≈ 2,03 mln. O'qish subsidiyasida tarjimon va yordamchi vosita uchun alohida to'lov ko'rinmadi; qarordagi asbob-uskuna subsidiyasini esa o'qish puli bilan birga olib bo'lmaydi (1-ilova, 16-band). Shuning uchun bu xarajat kurs narxi ichida (chegaradan oshmasa) yoki boshqa grantdan qoplanadi, ikkalasidan birga emas.
+4. **Xarajat rad etishga sabab bo'lmaydi.** Tarjimon kerak bo'lgan yosh ham navbati bilan olinadi. Ingliz tilida tarjimon haqi chegara narxiga sig'maydi: markaz yechimini (aralash guruh yoki boshqa grant) imzodan oldin yozma aytadi.
+5. **Pul keyin keladi.** Birinchi oy oxirigacha markaz 33,2 mln so'm sarflaydi, davlat to'lovi yana bir oy kechiksa — 51,1 mln. [EGASI TO'LDIRADI: markazda shuncha zaxira bormi]
+6. **Tayyorgarlik puli qaytmaydi.** T guruhi, 5,9 mln so'm, arizalar rad etilsa ham sarflanadi. [EGASI TO'LDIRADI: uni kim to'laydi — markaz yoki assotsiatsiya]
+7. **Muddatni yosh tanlaydi.** Davlat 12 oygacha, lekin bir marta to'laydi. 3 oylik IT kursi 22 mln so'mlik chegaradan ko'pi bilan 6,6 mln ni ishlatadi, qolgani keyin berilmaydi. Shuning uchun uzunroq variant ham ko'rsatiladi (03, A4).
+
+## Hisobga kirmagan
+
+- Soliqlar: buxgalter hisoblaydi.
+- 10-yanvardagi to'rt yordamchi: ko'ngillilar, haq to'lanmaydi (taxmin).
+- Ko'chma pandus: narxi birlik narxlar jadvalida yo'q, bino ko'rilgach so'raladi.
+- Uydan o'qish uchun noutbuk (N11, 6,5 mln so'm) va internet (N28, oyiga 100 000 so'm): onlayn dars mumkinligi aniqlanmagan (10, 7-savol).
+- Yo'l va ijara puli: yosh uni davlatdan alohida ariza bilan so'raydi.

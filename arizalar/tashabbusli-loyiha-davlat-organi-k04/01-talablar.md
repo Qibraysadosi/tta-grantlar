@@ -80,6 +80,8 @@ Taklif matnida 05, 04, 06, 07, 08 va 09-fayllar 1–6-ilova deb atalgan.
 
 **3-mezon bo'yicha qolgan ish.** NNTlarga maslahat haqidagi eng yaqin tadqiqot — AQSh Compassion Capital Fund dasturining 2010-yilgi bahosi. Natijasi [qisqa hisobotning](https://acf.gov/opre/report/research-brief-building-non-profit-capacity-findings-compassion-capital-fund-evaluation) qidiruvda ko'rilgan bayonidan olindi (2026-12-22), sahifaning o'zi ochilib solishtirilsin. To'liq hisoboti o'qilmagan: [PDF](https://www.acf.hhs.gov/sites/default/files/documents/opre/ccf_impact_rprt_final.pdf) [TEKSHIRILSIN]. O'qilgach, 03-faylning 3.2-bandiga NNTlar soni va besh yo'nalish nomi qo'shiladi.
 
+**Tashkilot sonlari.** 02, 03 va 04-fayllardagi markazdan foydalanish va jamoa tajribasi sonlari — taxminiy, aniqlanadi.
+
 ## Byudjet qoidalari
 
 - **Eng ko'p summa:** 440 mln so'm. So'ralgani — 240 964 000 so'm (TAXMINIY).

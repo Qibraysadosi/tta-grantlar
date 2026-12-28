@@ -8,8 +8,10 @@
 | Summa | 29 525 dollar (356,4 mln so'm); o'z hissa 5 558 dollar natura, tasdiqlanmagan (TAXMINIY) |
 | Muddat | noma'lum |
 | Yutish ehtimoli | hozir past; hamkor, ustav, bino bo'lsa, o'rta |
-| Tayyorlik | 21 ilovadan 18 tasi noma'lum; matnda 42 bo'sh joy |
+| Tayyorlik | 21 ilovadan 18 tasi noma'lum; matnda 40 bo'sh joy |
 | Donor ko'zi bilan tekshiruv | 58 → 65 ball (ikki mustaqil baho, chegara 75); qolgan kamchiliklar tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 84–86 (baholovchi hisobi) |
+
+**Taxminiy sonlar:** matnda 11 ta `TAXMIN` belgili son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
 
 ## Nega aynan shu fond
 
@@ -28,9 +30,9 @@ Qavsda ball; 02/5: 02-fayl, 5-bo'lim.
 3. Quyosh unumi, emissiya koeffitsienti, tarif manbasi (+2): 03/5, 03/7, 04, 07.
 4. Bitta mahalladan ikki bino roziligi (+2): 02 jadvali, 03/3, 03/6.3, 08.
 5. Mahalla yig'ilishi bayonnomasi (+2): 02/5, 03/4.
-6. «Hamkorlik maydoni» yakuni, loyiha rahbari, byudjet (+2): 03/3.
+6. «Hamkorlik maydoni» yakuni, jadvalning 1, 6–11, 13–14-qatorlari (+2): 03/3.
 7. 24 oylik elektr, gaz hisobi (+1): 03/2, 04.
-8. Siyosatlar sanasi, markazlar nomi, ularga aloqasiz a'zolar soni (+1): 03/3.
+8. Siyosatlar sanasi, markazlar nomi, jadvalning 3–4-qatorlari (+1): 03/3.
 
 ## Yuborish qadamlari
 

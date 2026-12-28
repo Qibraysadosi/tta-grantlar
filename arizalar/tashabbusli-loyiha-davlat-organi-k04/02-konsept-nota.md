@@ -36,6 +36,6 @@
 
 **Hokimlikdan kerak:** byudjetdan tashqari mablag'; 12 oyga bepul joy haqida yozma kelishuv; mas'ul xodim; davlat organlari vakillarini uchrashuvga chaqirish.
 
-**Ochiq aytiladi.** Birinchi buyurtmani assotsiatsiyaning Toshkent viloyati bo'linmasi olgan. Yangi shartnomani assotsiatsiya imzolaydi va hokimlik oldida o'zi javob beradi, Nurafshondagi ishni bo'linma yuritadi (taklif). Assotsiatsiya raisi bilan bog'liq o'quv markazlari loyihadan pul olmaydi. Birinchi buyurtma natijasi: [EGASI TO'LDIRADI: kelgan NNT va odamlar soni; yakuniy hisobot qabul qilingan sana].
+**Ochiq aytiladi.** Birinchi buyurtmani assotsiatsiyaning Toshkent viloyati bo'linmasi olgan. Yangi shartnomani assotsiatsiya imzolaydi va hokimlik oldida o'zi javob beradi, Nurafshondagi ishni bo'linma yuritadi (taklif). Assotsiatsiya raisi bilan bog'liq o'quv markazlari loyihadan pul olmaydi. Birinchi buyurtma natijasi: kelgan odamlar — [TAXMIN 150 · kovorking_odam] nafar, foydalangan tashkilotlar — [TAXMIN 12 · kovorking_tashkilot] ta. Yakuniy hisobot qabul qilingan sana: [EGASI TO'LDIRADI: sana].
 
 **Keyingi yil.** 9-oyda hokimlik bilan qaror qilinadi: yangi buyurtma, eng kam rejim yoki tartibli yopish.

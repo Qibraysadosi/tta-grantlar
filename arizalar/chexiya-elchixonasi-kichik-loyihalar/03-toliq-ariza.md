@@ -22,9 +22,9 @@ In August 2026 the association's Tashkent region branch won a state social order
 
 To be added before submission:
 
-- the order so far: [EGASI TO'LDIRADI: completed or still running, with the date; whether the final report has been accepted; how many people and NGOs have used the centre];
+- the order so far: used by [TAXMIN 150 · kovorking_odam] people and [TAXMIN 12 · kovorking_tashkilot] organisations so far; [EGASI TO'LDIRADI: completed or still running, with the date; whether the final report has been accepted];
 - work with women or childcare: [EGASI TO'LDIRADI: what, when, how many women; if none, write "This is our first project of this kind"];
-- size of the organisation: [EGASI TO'LDIRADI: staff, annual budget for the last two years, previous grants].
+- size of the organisation: paid staff: [TAXMIN 3 · xodimlar_soni]; annual budget: UZS [TAXMIN 60 · byudjet_2024] million in 2024, UZS [TAXMIN 90 · byudjet_2025] million in 2025 and UZS [TAXMIN 430 · byudjet_2026] million in 2026; [EGASI TO'LDIRADI: previous grants].
 
 **How the proposal fits the published terms** ([2026 round][MLP])
 
@@ -151,7 +151,7 @@ Bids that meet all five conditions will be scored on one sheet. Draft weights, 1
 
 UZTIRA's chair, Shohrux Yerjanov, runs or is linked to training centres. They already offer free courses in both trades, and state vouchers pay for the training of unemployed people and people on the Social Registry there. One of these centres may therefore bid to host the project. The chosen host and the chair's role in it: [EGASI TO'LDIRADI: name and role; if the host is independent, say so].
 
-**Who decides.** Members of the governing body besides the chair: [EGASI TO'LDIRADI: how many, and how many of them have no link to the chair or to any training centre; if fewer than two, the outside specialist's name and how they were chosen]. Only members without such a link will decide on the host. If there are fewer than two of them, an outside specialist with no link to the chair or to any training centre will join the decision. The application will name this person and say how they were chosen, so that the Embassy can object before it signs the grant contract. If the chair also heads the chosen centre, another authorised person will sign for the centre.
+**Who decides.** The governing body has [TAXMIN 5 · boshqaruv_soni] members, including the chair; [TAXMIN 2 · mustaqil_azolar] of them have no link to the chair or to any training centre. [EGASI TO'LDIRADI: if fewer than two, the outside specialist's name and how they were chosen]. Only members without such a link will decide on the host. If there are fewer than two of them, an outside specialist with no link to the chair or to any training centre will join the decision. The application will name this person and say how they were chosen, so that the Embassy can object before it signs the grant contract. If the chair also heads the chosen centre, another authorised person will sign for the centre.
 
 A linked host would put the chair on both sides of the arrangement. These rules will apply:
 

@@ -24,9 +24,9 @@ Still to be added:
 
 - the branch: [EGASI TO'LDIRADI: part of the Association, or a separate legal entity that won the order itself];
 - charter clause that covers this project: [EGASI TO'LDIRADI: clause and wording];
-- results of the state order: [EGASI TO'LDIRADI: finished or running, date, report accepted or not, people and NGOs served];
+- results of the state order: served so far: [TAXMIN 150 · kovorking_odam] people and [TAXMIN 12 · kovorking_tashkilot] organisations; [EGASI TO'LDIRADI: finished or running, date, report accepted or not];
 - work with women so far: [EGASI TO'LDIRADI: what, when, how many; if none, "This is our first project for women"];
-- size: [EGASI TO'LDIRADI: staff, budget for two years, earlier grants].
+- size: paid staff: [TAXMIN 3 · xodimlar_soni]; budget: UZS [TAXMIN 60 · byudjet_2024] million in 2024, UZS [TAXMIN 90 · byudjet_2025] million in 2025 and UZS [TAXMIN 430 · byudjet_2026] million in 2026; [EGASI TO'LDIRADI: earlier grants].
 
 **Fit with the 2026 terms.** The theme is one of the four listed; the [Fund's main page][CFLI] links it to women's economic rights, decent jobs and entrepreneurship. We will judge ourselves by income and work, not certificates. About 43% of the grant (CAD 18,491) will pay for what comes after the course: tools, internet, mentors, the lawyer, advertising, later travel and childcare. About 16% (CAD 6,795) will help women attend it, and nothing will go to teachers of the trade.
 
@@ -112,7 +112,7 @@ The 2026 terms exclude gifts and micro-credit funds, and CAD 12,541 (29% of the 
 | Independent evaluator; accountant | 15 days; about one day a week |
 | Host training centre, not paid from the grant | teachers, two classrooms, children's room until January |
 
-- Core team: [EGASI TO'LDIRADI: experience of the project manager, coordinator, safeguarding lead and accountant].
+- Core team: years of experience: project manager [TAXMIN 4 · rahbar_tajriba] (running projects), coordinator [TAXMIN 3 · koordinator_tajriba], accountant [TAXMIN 6 · hisobchi_tajriba]; [EGASI TO'LDIRADI: experience of the safeguarding lead].
 - Host: [EGASI TO'LDIRADI: signed letter on 28 places, rooms, trial sessions and women without a voucher].
 - Unpaid partners: [EGASI TO'LDIRADI: organization that helps women facing violence, mahalla, employment office; letters].
 
@@ -125,7 +125,7 @@ Shohrux Yerjanov, our chair, also runs or is linked to training centres where vo
 **Safeguards**
 
 1. The host will be chosen before we apply, by an open call of at least 14 days with published criteria.
-2. Only governing body members without a link to any training centre will decide: [EGASI TO'LDIRADI: how many; if fewer than two, the outside specialist who will join them]. The chair will not set criteria, vote, sign, accept work or approve payments concerning the host.
+2. Only governing body members without a link to any training centre will decide: [TAXMIN 2 · mustaqil_azolar] members; [EGASI TO'LDIRADI: if fewer than two, the outside specialist who will join them]. The chair will not set criteria, vote, sign, accept work or approve payments concerning the host.
 3. UZTIRA will hire the team, carers, trainers and mentors; none may work for the host.
 4. Before we apply, the host will show what its voucher price covers, and anything that would be paid twice will leave our budget.
 5. The evaluator will have no tie to UZTIRA, the host or the chair, will make unannounced visits and will answer to the governing body, not to the chair.

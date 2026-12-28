@@ -22,13 +22,13 @@ Muddat — 8 oy. So'raladigan summa — 167 060 000 so'm, o'z hissa — 26 300 0
 
 Arizachi — 2021-yilda ro'yxatdan o'tgan NNT.
 
-- Davlat buyurtmasi bilan ishlagan: hududiy bo'linmasi ijtimoiy buyurtma tanlovida g'olib bo'lgan va loyihani qarordan keyin olti hafta ichida ochgan. Hokimlik va loyiha joylashgan muassasa bilan kelishuvlar imzolangan, NNTlardan o'nga yaqin taklif olingan. Natijasi: [EGASI TO'LDIRADI: foydalangan odam va tashkilotlar soni, o'tgan seminarlar, hisobot qabul qilingan sana].
+- Davlat buyurtmasi bilan ishlagan: hududiy bo'linmasi ijtimoiy buyurtma tanlovida g'olib bo'lgan va loyihani qarordan keyin olti hafta ichida ochgan. Hokimlik va loyiha joylashgan muassasa bilan kelishuvlar imzolangan, NNTlardan o'nga yaqin taklif olingan. Natijasi: kelgan odamlar — [TAXMIN 150 · kovorking_odam] nafar, foydalangan tashkilotlar — [TAXMIN 12 · kovorking_tashkilot] ta, o'tgan seminar va uchrashuvlar — [TAXMIN 6 · kovorking_seminar] ta. Hisobot qabul qilingan sana: [EGASI TO'LDIRADI: sana].
 - Boshqa loyiha va grantlar: [EGASI TO'LDIRADI: yili, mavzusi, summasi; bo'lmasa «yo'q»].
 - SI savodxonligi bo'yicha loyihani arizachining o'zi hali o'tkazmagan. Shu sababli hajm kichik olindi, trenerlar ochiq e'lon bilan tanlanadi, dastur avval olti kishida sinaladi, natijani tashqi tashkilot tekshiradi.
 
 ### 1.2. Imkoniyat
 
-Xodimlar: [EGASI TO'LDIRADI: shtatdagi va shartnoma asosidagi xodimlar soni]. Loyihadagi vazifalar 5.5-bandda. O'quv ishi uchun trener va metodist, tekshiruv uchun tashqi tashkilot jalb qilinadi.
+Xodimlar: shtatda va shartnoma asosida jami [TAXMIN 3 · xodimlar_soni] nafar. Loyihadagi vazifalar 5.5-bandda. O'quv ishi uchun trener va metodist, tekshiruv uchun tashqi tashkilot jalb qilinadi.
 
 ### 1.3. Mavzu va ustavga moslik
 
@@ -204,7 +204,7 @@ Har tumanda 20 yosh o'qiydi, xona bir oy davomida mashq uchun ham ochiq, 200 nus
 
 | Vazifa | Vaqt | Qanday tanlanadi |
 |---|---|---|
-| Loyiha rahbari | 0,3 stavka, 8 oy, o'z hissadan | [EGASI TO'LDIRADI: tajribasi va ma'lumoti, ismsiz] |
+| Loyiha rahbari | 0,3 stavka, 8 oy, o'z hissadan | Loyiha yuritish tajribasi — [TAXMIN 4 · rahbar_tajriba] yil. [EGASI TO'LDIRADI: ma'lumoti, ismsiz] |
 | Tuman mas'uli, 4 kishi | kurs oyida haftasiga 2 soat, loyihadan haq olmaydi | reja: yo'naltiruvchi idora tayinlaydi, qo'llab-quvvatlash xatida yoziladi |
 | Hisobchi | 0,1 stavka, 8 oy, o'z hissadan | [EGASI TO'LDIRADI: shtatdagi yoki shartnoma asosidagi hisobchi] |
 | Ikki trener | 178 soat: dars va maslahat 150, hamkasblar darsi 12, video 16 | ochiq e'lon; SI vositalarini o'rgatgan tajriba va sinov darsi |

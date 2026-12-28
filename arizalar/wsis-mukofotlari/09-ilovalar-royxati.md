@@ -12,7 +12,7 @@ Tanlov hujjat talab qilmaydi, surat va hisobotni tavsiya etadi. Markazning o'zi 
 | 6 | Hisoblagich hisoboti, 11-yanvar – 21-fevral | tavsiya etiladi | fayl yoki ekran surati | yo'q | markazning sayt mas'ulidan |
 | 7 | Portalning uch ekran surati: ro'yxat, bitta vakansiya, telefondagi ko'rinishi | tavsiya etiladi | inglizcha izoh bilan | noma'lum | markazdan |
 | 8 | Bitiruvchining surati; ish beruvchining bir gapi | ixtiyoriy | faqat yozma rozilik bilan | yo'q | markazdan |
-| 9 | «Hamkorlik maydoni» natijalari | faqat muqobil ariza uchun | bir bet | noma'lum | [sanash varag'i](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
+| 9 | «Hamkorlik maydoni» natijalari | faqat muqobil ariza uchun | bir bet | sonlar taxminiy, aniqlanadi | [sanash varag'i](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
 | 10 | Guvohnoma va ustav | so'ralmagan | — | noma'lum | topshiradigan tashkilotda; so'ralsa tayyor tursin |
 
 ## 1-shakl. Portal egasining roziligi (faqat UZTIRA topshirsa)

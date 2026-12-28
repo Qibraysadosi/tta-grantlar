@@ -20,9 +20,9 @@ In August 2026 its Tashkent region branch won a state social order (a state cont
 
 To be added:
 
-- the order so far: [EGASI TO'LDIRADI: workplaces and equipment installed, number of users, whether the final report has been accepted];
+- the order so far: equipped workplaces: [TAXMIN 20 · kovorking_orin]; users so far: [TAXMIN 150 · kovorking_odam] people and [TAXMIN 12 · kovorking_tashkilot] organisations; [EGASI TO'LDIRADI: equipment installed, whether the final report has been accepted];
 - our own work with people with disabilities: [EGASI TO'LDIRADI: what, when, how many people; if none, write "none"];
-- the organisation: [EGASI TO'LDIRADI: staff, budget and accounts for the last two years, any audit, previous grants].
+- the organisation: paid staff: [TAXMIN 3 · xodimlar_soni]; annual budget: UZS [TAXMIN 60 · byudjet_2024] million in 2024, UZS [TAXMIN 90 · byudjet_2025] million in 2025 and UZS [TAXMIN 430 · byudjet_2026] million in 2026; [EGASI TO'LDIRADI: accounts for the last two years, any audit, previous grants].
 
 **The main gap.** The Japanese Embassy in Zimbabwe asks applicants for more than two years of work in the project's field and two years of audited accounts ([guidelines, about 2021][ZIM]). We do not know whether this applies in Uzbekistan and will ask first. If it does, we will need a partner with that record, or more time.
 
@@ -99,7 +99,7 @@ As a rule, foreign funding above 100 base calculation units a year from one sour
 None of these roles will be paid from the grant.
 
 - **Partner, an organisation of people with disabilities:** [EGASI TO'LDIRADI: name, years of work, similar projects, letter]. It is to bring the experience in this field that UZTIRA has not shown. It will name the testers, may refuse a device or the opening, will tell people about the room, run one session a week and send a yearly inspector. Its work will be paid, about UZS 7.0 million a year (section 11).
-- **Project manager** (quarter-time, neither the chair nor on the host's staff) and **accountant:** [EGASI TO'LDIRADI: who, years of experience, source of pay].
+- **Project manager** (quarter-time, neither the chair nor on the host's staff) and **accountant:** project management experience of the manager: [TAXMIN 4 · rahbar_tajriba] years; experience of the accountant: [TAXMIN 6 · hisobchi_tajriba] years; [EGASI TO'LDIRADI: who, source of pay].
 - **Host of the room:** [EGASI TO'LDIRADI: name, address, letter accepting the conditions in sections 6 and 11].
 - **Training provider,** entitled to teach these courses: trainers and the second adult.
 - **Independent engineer,** 5 days; **three testers with disabilities,** 9 person-days.
@@ -114,7 +114,7 @@ Proposed, to be confirmed by [EGASI TO'LDIRADI: the chair and the centre, in wri
 
 **Safeguards**
 
-1. **Decision without the chair.** Governing-body members with no link to any training centre will choose the place, approve the agreement and sign it: [EGASI TO'LDIRADI: number of members besides the chair, and how many have no such link]. If fewer than two have no link, an outside specialist accepted by the Embassy will join them. If the chair heads the centre, someone else will sign for it.
+1. **Decision without the chair.** Governing-body members with no link to any training centre will choose the place, approve the agreement and sign it: the governing body has [TAXMIN 5 · boshqaruv_soni] members, including the chair, and [TAXMIN 2 · mustaqil_azolar] of them have no such link. If fewer than two have no link, an outside specialist accepted by the Embassy will join them. If the chair heads the centre, someone else will sign for it.
 2. **The Embassy's consent.** Our draft policies require the donor's written consent before its equipment is placed in a linked centre, even temporarily.
 3. **Not for one centre only.** Courses will take at most six of the ten weekly sessions; any provider entitled to teach them may ask for these on the same terms.
 4. **No other benefit.** Nothing will be bought from a linked organisation, and the chair will receive nothing from the grant.

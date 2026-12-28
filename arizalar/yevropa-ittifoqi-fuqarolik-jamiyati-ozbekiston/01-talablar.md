@@ -15,7 +15,7 @@
 | 3 | Hudud | O'zbekiston | viloyatlar ro'yxati topilmadi | bajarilgan | Toshkent viloyati |
 | 4 | Kim yetakchi bo'la oladi | e'londa yo'q | O'zbekiston tashkiloti ham bo'lishi mumkin | hamkordan kerak | biz yetakchi bo'lmaymiz |
 | 5 | Kim sherik bo'la oladi | e'londa yo'q | yetakchi chet ellik bo'lsa, kamida bitta O'zbekiston sherigi kerak (manba matni uzilgan) | noaniq | bizga eshik ochadigan shart shu |
-| 6 | Tajriba va moliyaviy salohiyat | e'londa yo'q | topilmadi | egasidan kerak | ma'lum tajriba — bo'linma olgan 340 mln so'mlik buyurtma |
+| 6 | Tajriba va moliyaviy salohiyat | e'londa yo'q | topilmadi | egasidan kerak | ma'lum tajriba — bo'linma olgan 340 mln so'mlik buyurtma; byudjet, xodimlar va kovorking sonlari: taxminiy, aniqlanadi |
 | 7 | Bitta grant summasi | e'londa yo'q | 311 500–500 000 yevro, ikki lotga jami 2 123 000 yevro | noaniq | bizning ulush: 34 638 yoki 80 143 yevro (≈ 448 mln yoki 1,04 mlrd so'm; TAXMINIY) |
 | 8 | O'z hissa | e'londa yo'q | topilmadi; 2025-yilgi turda Yevropa Ittifoqi ulushi 50–95 foiz bo'lgan | egasidan kerak | pul va'da qilinmadi |
 | 9 | Davomiylik | e'londa yo'q | topilmadi | noaniq | 24 oy — taxmin |

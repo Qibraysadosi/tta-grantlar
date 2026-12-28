@@ -9,9 +9,9 @@ Bosqich hozir yopiq va 2027-yilda qayta ochiladi, ariza esa ochilgach 2–3 haft
 | 3 | Davlat ro'yxatidan o'tganlik guvohnomasi | noma'lum | PDF, inglizcha tarjimasi bilan | noma'lum | egasida |
 | 4 | Ustav | noma'lum | PDF, inglizcha tarjimasi bilan | noma'lum | egasida |
 | 5 | Rahbar va boshqaruv organi a'zolari ro'yxati (pul yuvishga qarshi tekshiruv uchun) | noma'lum | inglizcha, 1 bet | noma'lum | egasida |
-| 6 | Oxirgi yillar moliyaviy hisoboti; audit talabi ko'rinmadi | noma'lum | PDF, asosiy raqamlar tarjimasi | noma'lum | hisobchi |
-| 7 | Loyiha rahbari, koordinator va hisobchining qisqa tarjimai holi | noma'lum; jamoa — olti mezondan biri | inglizcha, har biri 1 bet | noma'lum | xodimlardan |
-| 8 | «Hamkorlik maydoni»: qaror va qabul qilingan hisobot | noma'lum; tajriba dalili | PDF, qisqa inglizcha izoh | noma'lum; [rasmiy yozuvi](https://ngo.gov.uz/contests/social-orders/118) ochiq | egasida, viloyat bo'linmasida |
+| 6 | Oxirgi yillar moliyaviy hisoboti; audit talabi ko'rinmadi | noma'lum | PDF, asosiy raqamlar tarjimasi | noma'lum; arizadagi byudjet sonlari: taxminiy, aniqlanadi | hisobchi |
+| 7 | Loyiha rahbari, koordinator va hisobchining qisqa tarjimai holi | noma'lum; jamoa — olti mezondan biri | inglizcha, har biri 1 bet | noma'lum; arizadagi tajriba yillari: taxminiy, aniqlanadi | xodimlardan |
+| 8 | «Hamkorlik maydoni»: qaror va qabul qilingan hisobot | noma'lum; tajriba dalili | PDF, qisqa inglizcha izoh | noma'lum; [rasmiy yozuvi](https://ngo.gov.uz/contests/social-orders/118) ochiq; arizadagi sonlar: taxminiy, aniqlanadi | egasida, viloyat bo'linmasida |
 | 9 | Ilmiy muassasaning dastlabki xati | noma'lum; ta'sir dalili va jamoa bahosini eng ko'p oshiradigan hujjat | inglizcha yoki tarjimasi bilan | noma'lum | universitet yoki tadqiqot markazi |
 | 10 | Tumandagi maktab, mahalla, ustaxona yoki hokimlik xati | noma'lum; mahalliy hamkor va'dasi | o'zbekcha, tarjimasi bilan | noma'lum | uch tumandan |
 | 11 | OECD ro'yxati, O'zbekiston satri belgilangan | ichki, arizadan oldin | PDF | topildi: O'zbekiston [2027-yil oqimlari ro'yxatida](https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/oda-eligibility-and-conditions/DAC-List-of-ODA-Recipients-for-reporting-2027-flows.pdf) bor (2026-12-29); belgilangan nusxasi ariza kuni saqlanadi | [OECD sahifasi](https://www.oecd.org/en/topics/sub-issues/oda-eligibility-and-conditions/dac-list-of-oda-recipients.html) |

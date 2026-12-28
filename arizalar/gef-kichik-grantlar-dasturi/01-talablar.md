@@ -35,6 +35,8 @@ Tekshirilmagan bitta iz bor: UNDP saytidagi [«Call for Project Proposals from N
 
 Noaniq: e'lon ingliz va o'zbek tillarida chiqqan, ariza qaysi tilda berilishi bazada yo'q. 02–08 va 10 inglizcha yozildi. O'zbekcha so'ralsa, 02, 03 va 05 birinchi tarjima qilinadi.
 
+**Tashkilot sonlari** (xodimlar, byudjet, boshqaruv organi, jamoa tajribasi, «Hamkorlik maydoni» foydalanuvchilari): taxminiy, aniqlanadi ([jadval](../../tashkilot/aniq-malumotlar.md)).
+
 ## Ariza bo'limlari va chegaralar
 
 Shakl ko'rilmagani uchun hamma chegara noma'lum.

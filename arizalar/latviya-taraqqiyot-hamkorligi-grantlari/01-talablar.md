@@ -12,7 +12,7 @@ Ariza shakli: **ko'rilmagan.** 2026-yilda shakl bor edi, lekin biz uni ochmaganm
 | 1 | Arizachi — Latviyada ro'yxatdan o'tgan yuridik shaxs | hamkordan kerak | biz arizachi bo'la olmaymiz; yetakchi hali topilmagan. Birinchi nomzod — Baltic Education and Development Centre: 2026-yilda shu tanlovda O'zbekistondagi loyihasiga [qisman pul olgan][g]. U bilan hech qanday kelishuv yo'q; nomzodlar tartibi 10-faylda |
 | 2 | Loyiha davlatidan kamida bitta sherik | bajarilgan | O'zbekiston ro'yxatda edi; sherik — UZTIRA |
 | 3 | Sherikning yozma tasdig'i | egasidan kerak | rasmiy shakli bor: 2026-yilgi e'lonning 1.5-ilovasi, inglizcha nusxasi ham; 03-fayl, 18-bo'lim, G bandi faqat zaxira |
-| 4 | Sherikning tajribasi baholanadi; turi, yoshi va hisobotiga talab e'londa yo'q | egasidan kerak | bitta tajriba bor — «Hamkorlik maydoni» (uni bo'linma yutgan); kichik biznes va xorijiy grant tajribasi hujjatlashtirilmagan |
+| 4 | Sherikning tajribasi baholanadi; turi, yoshi va hisobotiga talab e'londa yo'q | egasidan kerak | bitta tajriba bor — «Hamkorlik maydoni» (uni bo'linma yutgan); kichik biznes va xorijiy grant tajribasi hujjatlashtirilmagan; byudjet, xodimlar, jamoa va kovorking sonlari: taxminiy, aniqlanadi |
 | 5 | Loyihaga 40 000–80 000 yevro | noaniq (2027) | umumiy summani yetakchi belgilaydi; bizning ulush 20 801 yevro (TAXMINIY) |
 | 6 | Ish shu yilning o'zida tugaydi | bajarilgan (rejada) | 2026-yilda natija 22-mayda chiqib, 7 oycha qolgan; reja 7 oyga tuzildi (06) |
 | 7 | Hujjatlar elektron pochta orqali, kechikkani ko'rilmaydi | hamkordan kerak | yetakchi yuboradi; bizning qism muddatdan ancha oldin tayyor bo'ladi |

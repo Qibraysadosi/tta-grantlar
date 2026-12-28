@@ -17,10 +17,10 @@ Taklifga 6-ilova. 1–6-qatorlar nizomning 30³-bandidan, qolgani bahoni oshirad
 | 11 | Boshqaruv organi bayonnomasi: taklif, qaytarish manbasi, markaz va portal bo'yicha raissiz qaror | ixtiyoriy | imzolangan | hali olinmagan | [bayonnoma namunasi](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md) |
 | 12 | Raisning o'quv markazlari bilan bog'liqligi haqida bayonot | ixtiyoriy | imzolangan | hali olinmagan | [siyosat loyihasi](../../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md), 5-ilova |
 | 13 | Vakansiyalar portalidan foydalanish kelishuvi | portal ishlatilsa | imzolangan | hali olinmagan | shartlari — 03, 5.5-band |
-| 14 | Koordinator, maslahatchi, buxgalter ma'lumoti | ixtiyoriy | ismsiz, lavozim va tajriba | noma'lum | [jamoa shakli](../../tashkilot/namunalar/06-jamoa-malumoti.md) |
+| 14 | Koordinator, maslahatchi, buxgalter ma'lumoti | ixtiyoriy | ismsiz, lavozim va tajriba | noma'lum; matndagi tajriba yillari taxminiy, aniqlanadi | [jamoa shakli](../../tashkilot/namunalar/06-jamoa-malumoti.md) |
 | 15 | Narx takliflari va ish haqi solishtirmasi | ixtiyoriy | yozma, sanasi bilan | hali olinmagan | yetkazib beruvchilardan |
 | 16 | Birinchi buyurtma: qaror, shartnoma, qabul qilingan hisobot | ixtiyoriy | nusxa | qaror raqami ma'lum, nusxalar noma'lum | egasida |
-| 17 | Kovorking markazi natijalari | ixtiyoriy | 1–2 bet | noma'lum | [natijalar shakli](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
+| 17 | Kovorking markazi natijalari | ixtiyoriy | 1–2 bet | noma'lum; matndagi sonlar taxminiy, aniqlanadi | [natijalar shakli](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
 | 18 | Ochilish marosimi (2026-yil 29-sentabr) dalili: surat yoki matbuot havolasi | ixtiyoriy | suratdagilar roziligi bilan | noma'lum | egasida |
 | 19 | Ichki tartib hujjatlari | ixtiyoriy | tasdiqlangan nusxa | loyihasi bor, tasdiqlanmagan | [siyosatlar](../../tashkilot/siyosatlar/README.md) |
 | 20 | Bandlik tajribasi bor hamkor yoki maslahatchining yozma roziligi: tajribasi (yili, natijasi), vazifasi, haq olish-olmasligi | ixtiyoriy; usiz 5-mezon yetmaydi (01) | imzolangan | hali olinmagan | egasi topadi |

@@ -9,7 +9,7 @@ Ariza shakli: [onlayn shakl](https://www.datacamp.com/donates/apply), ichi ko'ri
 | № | Rasmiy talab | Manba | Holat | Izoh |
 |---|---|---|---|---|
 | 1 | Nodavlat notijorat tashkilot (NNT) ariza beradi, jismoniy shaxs bera olmaydi | [sahifa][S] | bajarilgan | assotsiatsiya, 2021-yilda ro'yxatdan, 2022-yilda qayta ro'yxatdan o'tgan |
-| 2 | Korporativ tarifga qurbi yetmaydi | [sahifa][S] | egasidan kerak | 40 o'rin yiliga 15 960 dollar turadi (TAXMINIY); solishtirish uchun yillik byudjet raqami kerak |
+| 2 | Korporativ tarifga qurbi yetmaydi | [sahifa][S] | egasidan kerak | 40 o'rin yiliga 15 960 dollar turadi (TAXMINIY); solishtirish uchun yillik byudjet: taxminiy, aniqlanadi |
 | 3 | Istisno qilingan davlat va hududlardan emas | [sahifa][S] | bajarilgan | O'zbekiston ro'yxatda yo'q |
 | 4 | Tinglovchidan pul olinmaydi | [sahifa][S] | hamkordan kerak | arizada va'da qilingan, markaz yozma tasdiqlashi kerak |
 | 5 | O'rinlarni tashkilotning o'zi taqsimlaydi | [sahifa][S] | egasidan kerak | tartib yozilgan (06-fayl), koordinator kimligi noma'lum |

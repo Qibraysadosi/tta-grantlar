@@ -19,11 +19,11 @@ Faqat son yoziladi, birligi (kishi, yil, mln so'm) matnda turadi. Ism, STIR, his
 | 1 | Assotsiatsiyada haq oladigan xodimlar | `xodimlar_soni` | 3 | |
 | 2 | Assotsiatsiya a'zolari | `azolar_soni` | 15 | |
 | 3 | Boshqaruv organi a'zolari, rais bilan | `boshqaruv_soni` | 5 | |
-| 4 | Shulardan o'quv markazlariga aloqasi yo'qlari | `mustaqil_azolar` | 2 | |
+| 4 | Shulardan sizga qarindosh bo'lmagan va o'quv markazlariga aloqasi yo'qlari (ko'p arizada kamida 2 kishi kerak) | `mustaqil_azolar` | 2 | |
 | 5 | Doimiy ko'ngillilar | `kongillilar_soni` | 8 | |
 | 6 | 2024-yilda assotsiatsiya hisobiga tushgan pul, mln so'm | `byudjet_2024` | 60 | |
 | 7 | 2025-yilda, mln so'm | `byudjet_2025` | 90 | |
-| 8 | 2026-yilda, mln so'm (340 mln so'mlik buyurtma bilan) | `byudjet_2026` | 430 | |
+| 8 | 2026-yilda, mln so'm. 340 mln so'mlik buyurtma ham shu yerda; uni olgan bo'linma alohida yuridik shaxs bo'lsa, buyurtmasiz yozing | `byudjet_2026` | 430 | |
 
 ## Jamoa
 

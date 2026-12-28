@@ -105,7 +105,7 @@ Taklif matnida 05, 04, 06, 07, 08 va 09-fayllar 1–6-ilova deb atalgan. 02 — 
 | Muammo | 3 | bo'shliq qaror matnidan ko'rinadi, Toshkent shahri bo'yicha son yo'q | 4 | vaucher sonlari |
 | Ilmiy asos, samara | 4 | xalqaro sharh bor, O'zbekiston bo'yicha dalil yo'q | 4 | o'zgarmaydi |
 | Xarajat asosi | 3 | hisob to'liq, narxlar taxmin | 4 | narx takliflari, ish haqi solishtirmasi |
-| Tashkilot qobiliyati | 2 | davlat buyurtmasi bor, bandlik tajribasi va jamoa ko'rsatilmagan; 2 ball «ijobiy» sanalmasligi mumkin | 3; hamkor bilan 4 | jamoa, qabul qilingan hisobot, tajribali hamkor |
+| Tashkilot qobiliyati | 2 | davlat buyurtmasi bor, bandlik tajribasi va jamoa ko'rsatilmagan (kovorking va tajriba sonlari taxminiy, aniqlanadi); 2 ball «ijobiy» sanalmasligi mumkin | 3; hamkor bilan 4 | jamoa, qabul qilingan hisobot, tajribali hamkor |
 | **Jami** | **16 (64 foiz)** | | **20 (80 foiz); hamkor bilan 21 (84 foiz)** | |
 
 Xulosa: hujjatlarning o'zi yetmaydi, 20 ball o'tish chegarasidan past. Bandlik tajribasi bor hamkor yoki maslahatchi bilan 21 chiqadi, zaxira baribir yo'q.

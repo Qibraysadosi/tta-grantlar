@@ -60,6 +60,8 @@ Shu beshtasi bajarilmaguncha ariza berilmaydi. Ro'yxat 03 (10-bo'lim), 06 va 08 
 4. uch siyosatning tasdiqlangani (himoya, manfaatlar to'qnashuvi, shikoyat) — fevral oxirigacha;
 5. pul kelguncha ishlatiladigan 20,6 mln so'm yoki yuristning «haqni birinchi to'lovdan keyin berish mumkin» degan yozma javobi (05) — mart oxirigacha. 38,4 mln so'm shart emas: u bo'lmasa, kechikkan to'lovda kurs keyinroq boshlanadi (06).
 
+**Tashkilot sonlari** (xodimlar, byudjet, mustaqil a'zolar, jamoa tajribasi, «Hamkorlik maydoni» foydalanuvchilari): taxminiy, aniqlanadi ([jadval](../../tashkilot/aniq-malumotlar.md)).
+
 ## Ariza bo'limlari va chegaralar
 
 Shakl hali ochib ko'rilmagan: quyidagi bo'limlar taxminiy, belgi chegaralari noma'lum.

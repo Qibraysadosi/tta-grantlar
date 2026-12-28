@@ -66,7 +66,7 @@ Ikki bosqich ballari qo'shiladi. O'tish bali yozilmagan, batafsil ballar arizach
 |---|---|---|---|---|
 | *Texnik ko'rik (kotib)* | *30* | | | *17* |
 | Moslik va to'liqlik | 10 | shakl, to'liqlik, nomsizlik | 03 va 09 butunicha; quyidagi ro'yxat | 6: ma'muriy shakl to'lmagan |
-| Tashkiliy va boshqaruv salohiyati | 10 | tajriba, xodimlar, moliya, hisobdorlik | 09, B qism, 2–5-bandlar | **3**: tajriba, jamoa va moliya dalili yo'q |
+| Tashkiliy va boshqaruv salohiyati | 10 | tajriba, xodimlar, moliya, hisobdorlik | 09, B qism, 2–5-bandlar | **3**: tajriba, jamoa va moliya dalili yo'q (matndagi sonlar taxminiy, aniqlanadi) |
 | Byudjet va muddat realligi | 10 | asos, tadbirga moslik, vaqt, tejamkorlik | 03, 5- va 11-bo'lim; 05; 06 | 8: narx takliflari yo'q |
 | *Komissiya bahosi* | *70* | | | *53* |
 | Muammoning dolzarbligi | 15 | tanlov maqsadi, hudud, korrupsiya xavfi, guruh uchun ahamiyati | 03, 2- va 4-bo'lim | 10: viloyat raqami va so'rov yo'q |

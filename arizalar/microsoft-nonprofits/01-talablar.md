@@ -14,7 +14,7 @@ Ariza shakli: onlayn, [notijorat portali](https://nonprofit.microsoft.com/gettin
 | 4 | Davlat organi, siyosiy tashkilot, kasaba uyushmasi emas | [talablar][E] | bajarilgan | huquqiy shakli — NNT, assotsiatsiya |
 | 5 | Maktab, universitet yoki boshqa rasmiy ta'lim muassasasi emas | [talablar][E] | bajarilgan | kurslarni hamkor markazlar o'tkazadi. Ariza faqat assotsiatsiya nomidan beriladi, markaz nomi va hujjati qo'shilmaydi |
 | 6 | Asosiy ishi davlat siyosatiga ta'sir ko'rsatish emas | [talablar][E] | egasidan kerak | ustavdagi faoliyat turlari ko'rilmagan: 03, jadval |
-| 7 | Bepul litsenziya faqat maoshli xodimlar va maoshsiz rahbarlarga (rais, kengash a'zolari) | [fond yozuvi][Y] | egasidan kerak | ko'ngilli, a'zo, hamkor markaz xodimi va tinglovchisi foydalana olmaydi. Nechta odam olishi noma'lum: 03, 4-savol |
+| 7 | Bepul litsenziya faqat maoshli xodimlar va maoshsiz rahbarlarga (rais, kengash a'zolari) | [fond yozuvi][Y] | egasidan kerak | ko'ngilli, a'zo, hamkor markaz xodimi va tinglovchisi foydalana olmaydi. Xodim va rahbarlar soni: taxminiy, aniqlanadi; nechtasi hisob olishi noma'lum: 03, 4-savol |
 | 8 | Berilgan litsenziyalarning kamida 85 foizi faol ishlatiladi | [fond yozuvi][Y] | rejada bor | 10 tadan kamida 9 tasi (TAXMINIY son; 3, 5, 7 va 15 kishi uchun — 05, jadval); har oy tekshiriladi (07). Qanday o'lchanishi topilmadi: savol 10-faylda |
 | 9 | Ro'yxatdan xodim yoki mas'ul ko'ngilli o'tkazadi, tashqi texnik pudratchi emas | [fond yozuvi][Y] | egasidan kerak | kim o'tkazishi noma'lum: 03, jadval |
 | 10 | Maqomni Microsoft tanlagan tashqi tekshiruvchi tasdiqlaydi | [qo'llanma][L], [savol-javoblar][F] | egasidan kerak | bir sahifada 3, boshqasida 7 ish kunigacha deyilgan. Tekshiruvchining nomi va hujjatlar ro'yxati topilmadi |

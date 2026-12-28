@@ -2,7 +2,7 @@
 
 > Status: DRAFT, not submitted. Neither online form has been opened: **compare with the live forms before submitting.** The questions below are inferred from our [fund record](../../fondlar/google-ad-grants.md) and [Goodstack guide](../../tashkilot/royxatdan-otish/03-goodstack.md); the real forms may ask fewer, more or different ones.
 
-- The real limits are unknown, so each answer has two versions: short (up to 300 characters) and long (up to 700). Counts include spaces and the notes in square brackets; count again after filling the notes in.
+- The real limits are unknown, so each answer has two versions: short (up to 300 characters) and long (up to 700). Counts include spaces and the notes in square brackets; count again after filling the notes in. A TAXMIN mark is counted as its number alone.
 - `EGASI TO'LDIRADI` is Uzbek for "owner to complete". An answer that still contains such a note is not ready to paste.
 - "From general practice, verify" marks a Google rule that is not in our fund record.
 - Clicks, requests and money are planning estimates (TAXMINIY).
@@ -46,9 +46,9 @@ Google for Nonprofits opens the account; its partner Goodstack confirms the non-
 
 > In September 2026 our Tashkent region branch opened Hamkorlik maydoni (Cooperation Space), a coworking centre in Nurafshon for NGOs, young people and civil society institutions. It was set up under a state social order: public work that the state commissions from an NGO.
 
-**Long** (655 characters)
+**Long** (651 characters)
 
-> Hamkorlik maydoni (Cooperation Space) is a coworking centre in Nurafshon, Tashkent region, for NGOs, young people and civil society institutions. Our Tashkent region branch set it up under a state social order: public work that the state commissions from an NGO. One of eight applications was supported (public record: ngo.gov.uz/contests/social-orders/118). The centre opened on 29 September 2026 [EGASI TO'LDIRADI: is it open today]. It has been used by [EGASI TO'LDIRADI: number of organisations and people, up to which date]. Vocational courses are taught by partner training centres run by or linked to our chair. That is the centres' work, not ours.
+> Hamkorlik maydoni (Cooperation Space) is a coworking centre in Nurafshon, Tashkent region, for NGOs, young people and civil society institutions. Our Tashkent region branch set it up under a state social order: public work that the state commissions from an NGO. One of eight applications was supported (public record: ngo.gov.uz/contests/social-orders/118). The centre opened on 29 September 2026 [EGASI TO'LDIRADI: is it open today]. It has been used by [TAXMIN 12 · kovorking_tashkilot] organisations and [TAXMIN 150 · kovorking_odam] people [EGASI TO'LDIRADI: up to which date]. Vocational courses are taught by partner training centres run by or linked to our chair. That is the centres' work, not ours.
 
 ## Part B. Ad Grants activation
 
@@ -78,9 +78,9 @@ Google for Nonprofits opens the account; its partner Goodstack confirms the non-
 
 > NGOs, young people and civil society institutions, mainly in Tashkent region. Our courses page is for unemployed people and people aged 18-30 with disabilities; partner centres run by or linked to our chair teach the courses [EGASI TO'LDIRADI: delete this sentence until the page is approved].
 
-**Long** (684 characters)
+**Long** (691 characters)
 
-> First, NGOs, young people and civil society institutions: our branch opened a coworking centre for them in Nurafshon, Tashkent region. Second, people looking for training: unemployed people, people on the state Social Registry and young people aged 18-30 with disabilities. Partner training centres run by or linked to our chair teach them; our website presents the courses [EGASI TO'LDIRADI: delete this part until the page is approved]. Third, people who want to give some of their time to local NGOs [EGASI TO'LDIRADI: delete if there is no volunteer programme]. Reached so far: [EGASI TO'LDIRADI: users of the coworking centre; the partner centres' figures separately, as theirs].
+> First, NGOs, young people and civil society institutions: our branch opened a coworking centre for them in Nurafshon, Tashkent region. Second, people looking for training: unemployed people, people on the state Social Registry and young people aged 18-30 with disabilities. Partner training centres run by or linked to our chair teach them; our website presents the courses [EGASI TO'LDIRADI: delete this part until the page is approved]. Third, people who want to give some of their time to local NGOs [EGASI TO'LDIRADI: delete if there is no volunteer programme]. Reached so far: [TAXMIN 150 · kovorking_odam] people and [TAXMIN 12 · kovorking_tashkilot] organisations at the coworking centre; separately, [TAXMIN 600 · markaz_oqitgan] course graduates of partner centres.
 
 ### B3. What is the purpose of your ads?
 

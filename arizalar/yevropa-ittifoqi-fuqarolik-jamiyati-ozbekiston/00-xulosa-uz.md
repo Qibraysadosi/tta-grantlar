@@ -8,6 +8,8 @@
 | Yutish ehtimoli | past: **yetakchi hali yo'q**, topilsa ham, arizasi yutishi kerak |
 | Baho | 66 → 74 ball (ikki mustaqil baho, chegara 75); qolgan kamchiliklar tuzatildi; «Hamkorlik maydoni» natijalari yozilsa ≈ 76, hamma ma'lumot to'ldirilsa ≈ 86 (baholovchi hisobi) |
 
+**Taxminiy sonlar:** matnda 13 ta TAXMIN belgili son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
+
 ## Qaror sanalari
 
 **Vaqt boy berildi, sherik topish ehtimoli past:** yetakchini 24-dekabrdan izlash rejalangan edi, muddatgacha bir oy qoldi.
@@ -25,11 +27,11 @@ Reja bizniki; xatni faqat siz yuborasiz.
 
 ## Sizdan kerak
 
-38 ta bo'sh joydan eng muhimlari (qavsda ball):
+34 ta bo'sh joydan eng muhimlari (qavsda ball):
 
 1. «Hamkorlik maydoni» shartnomasi, tugash sanasi, hisobot qabuli (2): 03, 2-bo'lim jadvali.
-2. Foydalanganlar va seminarlar soni, yakuniy hisobotdan (2): shu jadval; 02; 04.
-3. Bo'linma maqomi, uch yillik byudjet, xodimlar soni (2): 03, 2-bo'lim.
+2. Foydalanganlar va seminarlar soni (2): jadvalning 13–15-qatorlari.
+3. Bo'linma maqomi (03, 2-bo'lim); byudjet, xodimlar, boshqaruv: jadvalning 1, 3–4, 6–8-qatorlari (2).
 4. To'qqiz siyosatni 20-yanvargacha tasdiqlash (1): 03, 2-bo'lim.
 5. Viloyatdagi NNTlar soni, kelgan takliflar mavzusi (2): 03, 4-bo'lim; 02.
 6. Rozi idoralar, joyning 24 oyga xati, haq olish mumkinligi (3): 03, 7- va 15-bo'limlar; 09.

@@ -19,14 +19,14 @@ NNT o'z xohishi bilan boshqa hujjat ham qo'shishi mumkin.
 | № | Hujjat | Talab | Qaysi mezonga | Holat | Qayerdan olinadi |
 |---|---|---|---|---|---|
 | 6 | Birinchi buyurtmaning yakuniy hisoboti va qabul qilingani haqida hujjat | ixtiyoriy, eng muhimi | 5 | noma'lum | bo'linma, hokimlik |
-| 7 | Markazdan foydalanganlar hisobi, ismsiz, kunlik varaqlar asosida | ixtiyoriy | 2, 5 | noma'lum | koordinator |
+| 7 | Markazdan foydalanganlar hisobi, ismsiz, kunlik varaqlar asosida | ixtiyoriy | 2, 5 | noma'lum; matndagi sonlar taxminiy, aniqlanadi | koordinator |
 | 8 | Birinchi buyurtma bo'yicha qaror (01-10/90-son, 2026-yil 19-avgust), shartnoma va smeta | ixtiyoriy | 1, 4, 5 | noma'lum | bo'linma |
 | 9 | Jihoz ro'yxati, kimning balansida ekani bilan | ixtiyoriy | 4 | noma'lum | buxgalter |
 | 10 | Hokimlik va «NNT va do'stlik uyi» bilan kelishuvlar | ixtiyoriy | 1, 5 | imzolangan, nusxasi noma'lum | egasida |
 | 11 | 12 oyga bepul joy haqida yozma kelishuv | shartnomagacha kerak | 4 | noma'lum | hokimlik, «NNT va do'stlik uyi» |
 | 12 | Bo'linma nizomi, bo'lsa guvohnomasi | ixtiyoriy | 5 | noma'lum | egasida |
 | 13 | Boshqaruv organi qarori: taklif ma'qullangan, pul qaytarish manbasi tasdiqlangan | ixtiyoriy | 5 | noma'lum | boshqaruv organi |
-| 14 | Koordinator, buxgalter, yurist va trener malakasi haqida ma'lumot | ixtiyoriy | 5 | noma'lum | mutaxassislarning o'zi |
+| 14 | Koordinator, buxgalter, yurist va trener malakasi haqida ma'lumot | ixtiyoriy | 5 | noma'lum; matndagi tajriba yillari taxminiy, aniqlanadi | mutaxassislarning o'zi |
 | 15 | Narx takliflari (1-ilova, 5-izoh) | ixtiyoriy | 4 | noma'lum | yetkazib beruvchi va nomzodlar |
 | 16 | NNTlardan olingan o'nga yaqin taklif nusxasi | ixtiyoriy | 2 | olingan, nusxasi noma'lum | egasida |
 | 17 | «Nurafshon TV» ko'rsatuvi havolasi, 2026-yil 22-sentabr | ixtiyoriy | 5 | chiqqan, havolasi noma'lum | egasida |

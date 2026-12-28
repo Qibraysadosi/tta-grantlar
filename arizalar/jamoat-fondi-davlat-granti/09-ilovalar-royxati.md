@@ -33,11 +33,11 @@ Elektron shaklning tashkilot qismi uchun. **Loyiha matniga (02–08) ko'chirilma
 | Ariza kim nomidan | assotsiatsiyaning o'zi (tavsiya). Bo'linma maqomi: [EGASI TO'LDIRADI: alohida yuridik shaxsmi] |
 | Oldingi davlat loyihasi | «Hamkorlik maydoni», Nurafshon shahridagi «NNT va do'stlik uyi» negizida kovorking markazi. Oluvchi — assotsiatsiyaning Toshkent viloyati bo'linmasi, buyurtmachi — Toshkent viloyati hokimligi, 340 000 000 so'm, 4 oy ([ngo.gov.uz](https://ngo.gov.uz/contests/social-orders/118)). Qaror: 2026-yil 19-avgust, 01-10/90-son. Ochilgan: 2026-yil 29-sentabr |
 | Uning holati | [EGASI TO'LDIRADI: davom etyapti yoki yakunlangan; hisobot topshirilgan va qabul qilingan sana] |
-| Yillik byudjet | [EGASI TO'LDIRADI: oxirgi yil, summa] |
+| Yillik byudjet | 2026-yil: [TAXMIN 430 · byudjet_2026] mln so'm |
 | Hisobchi | 03-faylning 5.5-bandida so'ralgan |
 | Soliq raqami, manzil, bank rekvizitlari, telefon | bu yerga yozilmaydi, faqat platformaga kiritiladi |
 
-Ustavdagi maqsad, xodimlar soni va oldingi grantlar 03-faylning 1-bo'limida bir marta so'ralgan.
+Ustavdagi maqsad va oldingi grantlar 03-faylning 1-bo'limida bir marta so'ralgan. Xodimlar soni (03, 1-bo'lim) va yillik byudjet — taxminiy, aniqlanadi.
 
 ## Bog'liq tashkilotlar haqida ma'lumot (fondga beriladi)
 

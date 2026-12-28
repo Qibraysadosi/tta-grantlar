@@ -11,6 +11,8 @@
 | Tayyorlik | matn tayyor; shakl, til noma'lum |
 | Donor ko'zi bilan tekshiruv | 60 → 68 ball (ikki mustaqil baho, chegara 75); qolgan kamchiliklar tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 84–87 (baholovchi hisobi) |
 
+**Taxminiy sonlar:** matnda 11 ta `TAXMIN` belgili son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
+
 ## Nega aynan shu fond
 Dastur asosan jihoz va sanitariyaga pul beradi. 2023-yilda ko'rishida nuqsoni borlar uyushmasi uskuna olgan.
 
@@ -21,10 +23,10 @@ Nogironligi bor 18–30 yoshlilar uchun birinchi qavatda 10 o'rinli qulay raqaml
 1. Elchixona javoblari (01, 12 savol): +1.
 2. Nogironligi borlar tashkilotining xati yoki o'z tajribangiz (03, 2-, 7-bo'lim): +3.
 3. Xonalar tekshiruvi, 10 suhbat, tumandagi yoshlar soni (03, 3-bo'lim): +3.
-4. Ikki yillik hisobot, audit, mas'ullar, «Hamkorlik maydoni» natijasi (03, 2-, 7-bo'lim): +3.
+4. Hisobot, audit, mas'ullar, [jadvalning](../../tashkilot/aniq-malumotlar.md) 1, 6–9, 11, 13, 14, 16-qatorlari (03, 2-, 7-bo'lim): +3.
 5. Joy: manzil, bino egasi roziligi, besh yillik xat (03, 7-bo'lim): +2.
 6. Har satrga ikkita narx taklifi (05): +2.
-7. Boshqaruv organi tarkibi (03, 8-bo'lim), qolgan xarajatni kim to'laydi (03, 13-bo'lim): +2.
+7. Jadvalning 3–4-qatorlari (03, 8-bo'lim), qolgan xarajatni kim to'laydi (03, 13-bo'lim): +2.
 8. **Ikki qaror:** markazda qoladigan pul faqat xonagami (03, 8-bo'lim); mashq 30 yoshdan kattalarga hammi (03, 4-bo'lim).
 
 ## Yuborish qadamlari

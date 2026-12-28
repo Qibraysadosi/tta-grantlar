@@ -9,10 +9,10 @@
 | 2 | Ustav, ekologiya yoki energiyaga oid bandi belgilangan | majburiy | nusxa, tarjimasi so'ralishi mumkin | noma'lum | sizda |
 | 3 | Rahbar saylangani haqidagi qaror | kutiladi | nusxa | noma'lum | sizda |
 | 4 | Boshqaruv organi qarori: ariza berish, hamkor, o'z hissa, kim imzolaydi | kutiladi | o'zbekcha | noma'lum | yig'ilish, e'londan oldin |
-| 5 | Oxirgi moliyaviy hisobot va soliq qarzi yo'qligi haqida ma'lumotnoma | kutiladi | nusxa | noma'lum | buxgalter |
+| 5 | Oxirgi moliyaviy hisobot va soliq qarzi yo'qligi haqida ma'lumotnoma | kutiladi | nusxa | noma'lum; matndagi sonlari taxminiy, aniqlanadi | buxgalter |
 | 6 | Bank rekvizitlari | kutiladi | faqat yuboriladigan nusxada, repoga yozilmaydi | noma'lum | bank |
-| 7 | Loyiha rahbari va koordinatorning rezyumesi | kutiladi | ariza tilida | noma'lum | sizda |
-| 8 | «Hamkorlik maydoni»: yakuniy hisobot yoki qabul dalolatnomasi | ixtiyoriy, lekin tajribaning yagona dalili | nusxa | noma'lum | sizda yoki bo'linmada |
+| 7 | Loyiha rahbari va koordinatorning rezyumesi | kutiladi | ariza tilida | noma'lum; matndagi sonlari taxminiy, aniqlanadi | sizda |
+| 8 | «Hamkorlik maydoni»: yakuniy hisobot yoki qabul dalolatnomasi | ixtiyoriy, lekin tajribaning yagona dalili | nusxa | noma'lum; matndagi sonlari taxminiy, aniqlanadi | sizda yoki bo'linmada |
 | 9 | Tasdiqlangan ichki siyosatlar: moliya, xarid, manfaatlar to'qnashuvi, himoya | ixtiyoriy | o'zbekcha | loyiha bor, tasdiqlanmagan | `tashkilot/siyosatlar/` |
 | | **Bino va jamoa** | | | | |
 | 10 | Asosiy va zaxira bino (bitta mahalladan) egasining yozma roziligi: audit, ishlar, o'quvchilar kirishi, natijani e'lon qilish, kamida 5 yil texnik xizmat | kutiladi | imzo va muhr bilan | noma'lum: bino tanlanmagan | bino egasi |

@@ -31,7 +31,7 @@ The core package would serve 50 organisations (40 NGOs and 10 youth groups) for 
 | Decision | No. 01-10/90 of 19 August 2026, by the Parliamentary Commission that manages the Public Fund for Support of Civil Society Institutions under the Oliy Majlis (parliament) |
 | Dates | from [EGASI TO'LDIRADI: contract date] to [EGASI TO'LDIRADI: end date]; final report accepted on [EGASI TO'LDIRADI: date, or "not yet"] |
 | Opening ceremony | 29 September 2026 |
-| Results | [EGASI TO'LDIRADI: NGOs and people who used the centre, seminars held, institutions present, as in the final report of the order, and where the records are kept] |
+| Results | [TAXMIN 150 · kovorking_odam] people and [TAXMIN 12 · kovorking_tashkilot] organisations have used the centre; seminars held: [TAXMIN 6 · kovorking_seminar]. [EGASI TO'LDIRADI: institutions present at the seminars, and where the records are kept] |
 | Agreed so far | Agreements signed with the hokimlik (local administration) and the NGO and Friendship House; about ten proposals received from NGOs |
 | Required by the order, not results | Equipped workplaces for 20 people at a time; training seminars involving more than 40 civil society institutions [2] |
 
@@ -42,7 +42,7 @@ The core package would serve 50 organisations (40 NGOs and 10 youth groups) for 
 - *Results are not documented here yet.* See the "Results" row in the table above.
 - *The order went to the branch.* Is the branch a separate legal entity: [EGASI TO'LDIRADI: yes or no]. If it is, the association may not be able to present the order as its own experience, and the branch may need its own place in the application.
 - *This order is the only project we can document today.* Other grants: [EGASI TO'LDIRADI: donor, year, amount; or "none"]. We cannot document experience with EU grants.
-- *Size of the organisation:* [EGASI TO'LDIRADI: annual budget for the last three years, number of staff].
+- *Size of the organisation:* UZS [TAXMIN 60 · byudjet_2024] million in 2024, UZS [TAXMIN 90 · byudjet_2025] million in 2025 and UZS [TAXMIN 430 · byudjet_2026] million in 2026 (including the state order); paid staff: [TAXMIN 3 · xodimlar_soni].
 - *Internal policies are drafts.* Nine have been written: corruption and fraud, conflict of interest, procurement, finance, safeguarding, personal data, gender and inclusion, complaints, and monitoring. None had been approved by 22 December 2026. Planned approval: [EGASI TO'LDIRADI: month and year]. We will not offer model policies to other NGOs before our own are adopted.
 
 **Is the share in proportion?** The state order came to about €6,580 a month. Our share would average about €1,440 a month in the core package and €3,340 in the full one, so both are below the monthly amount allocated to the branch in 2026. In total, the core share is 1.3 times the order and the full share three times. Until our annual budget is documented here, the core package is the safer choice. These figures show scale only. They do not prove that we can report to EU standards; section 18 says what support we need.
@@ -197,7 +197,7 @@ If a purchase from such a centre were ever needed, for example to rent a room, w
 4. tell the lead, and through it the EU Delegation;
 5. have someone other than the chair sign for UZTIRA, an independent person accept the work and another member approve payment.
 
-A cost already covered by a state voucher or another funder would not be charged. The procedure needs board members with no link to the centres: [EGASI TO'LDIRADI: number of members, and how many have no such link].
+A cost already covered by a state voucher or another funder would not be charged. The procedure needs board members with no link to the centres. Board members: [TAXMIN 5 · boshqaruv_soni]; with no such link: [TAXMIN 2 · mustaqil_azolar].
 
 **UZTIRA as a competitor.** We may apply for grants ourselves, sometimes in the same competitions as our clients. The clinic trainer will therefore not work on UZTIRA's applications, clients' ideas will be confidential, and participants will be told at the start if UZTIRA is entering the same competition.
 

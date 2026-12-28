@@ -74,7 +74,7 @@
 | R1 | Vacancies listed on the day of submission | more than 15,000 in December 2026 | Total on the list page with all filters off. Count again on the day and save a dated screenshot; if it is below 15,000, correct sections 1 and 2 too. |
 | R2 | Vacancies still in the ministry's database that day, out of 50 chosen at random | [EGASI TO'LDIRADI: number] | Look up all 50 on 22 February. |
 | R2a | Employers who said the job was still open, out of ten phoned | [EGASI TO'LDIRADI: number] | UZTIRA's calls, 26 February. |
-| R3 | Users of the site, 11 January – 21 February 2027 | [EGASI TO'LDIRADI: number] | Site counter: "Total users" in Google Analytics 4, "Users" in Yandex Metrica, unique visitors in any other. Visits from Uzbekistan only, without staff. |
+| R3 | Users of the site, 11 January – 21 February 2027 | Visits a month: [TAXMIN 1500 · portal_tashrif_oy]. [EGASI TO'LDIRADI: counted number for these dates] | Site counter: "Total users" in Google Analytics 4, "Users" in Yandex Metrica, unique visitors in any other. Visits from Uzbekistan only, without staff. |
 | R4 | Times an employer's contacts were opened, same dates | [EGASI TO'LDIRADI: number] | An event (Google) or goal (Yandex) on the button that shows the phone number or link. If there is none, set it up by 10 January. |
 | R5 | Graduates who answered the centre's call | [EGASI TO'LDIRADI: X of Y, answered out of called] | Call sheet, form 2 in `09`. |
 | R5a | Of them, had used the portal after the course | [EGASI TO'LDIRADI: number] | Call sheet, question 1. |
@@ -163,7 +163,7 @@ Short description. *191 words at most.*
 >
 > Its digital part is [EGASI TO'LDIRADI: what really works and since when, e.g. online booking, digital-skills seminars, online advice; up to 25 words]. A small organisation without an office can use it to work, learn and keep its papers in order.
 >
-> So far [EGASI TO'LDIRADI: how many people and organisations have used the centre, how many digital seminars were held, how many people came, up to which date; up to 25 words].
+> So far [TAXMIN 150 · kovorking_odam] people and [TAXMIN 12 · kovorking_tashkilot] organisations have used the centre [EGASI TO'LDIRADI: how many digital seminars were held, how many people came, up to which date; up to 15 words].
 >
 > The Tashkent region branch of UZTIRA, a non-profit association, set the centre up under a state social order: public work that the state commissions from an NGO. The regional administration commissioned it, and one of eight applications was supported. The order asked for equipped places for 20 people at a time and seminars for more than 40 civil society institutions; the figures above show what has been done.
 >

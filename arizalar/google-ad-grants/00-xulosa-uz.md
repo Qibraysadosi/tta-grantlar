@@ -1,6 +1,6 @@
 # Google Ad Grants: egasi uchun xulosa
 
-> **Avval shuni biling.** Ad Grants O'zbekistonda yoqilishi hali tasdiqlanmagan: a'zolik ochiq, lekin bepul reklama bor-yo'qligi faqat a'zolik hisobida yoki Google javobida ko'rinadi.
+> **Avval shuni biling.** Ad Grants O'zbekistonda yoqilishi hali tasdiqlanmagan: buni faqat a'zolik hisobi yoki Google javobi ko'rsatadi.
 
 | | |
 |---|---|
@@ -9,16 +9,18 @@
 | Muddat | oxirgi sana ko'rsatilmagan |
 | Yutish ehtimoli | noma'lum; Ad Grants ochiq bo'lsa — o'rta: sayt ko'rilmagan |
 | Tayyorlik | matn tayyor; sizdan 8 narsa kerak |
-| Donor ko'zi bilan tekshiruv | 61 → 71 ball (ikki mustaqil baho); qolgan kamchiliklar tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 85 (baholovchi hisobi). 75 ga yetmadi: kovorking natijasi va ochiqligi noma'lum |
+| Donor ko'zi bilan tekshiruv | 61 → 71 ball (ikki mustaqil baho); qolgan kamchiliklar tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 85 (baholovchi hisobi). |
+
+**Taxminiy sonlar:** matnda 5 ta `TAXMIN` belgili son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
 
 ## Nega aynan shu fond
-Yordam qidirganlarga sahifamiz Google'da bepul e'lon bo'lib chiqadi. Vaqt kerak: 13 hafta haftasiga 10 soat, keyin 3 soat (TAXMINIY).
+Google'da bepul e'lon. Vaqt: 13 hafta haftasiga 10 soat, keyin 3 soat (TAXMINIY).
 
 ## Loyiha bir xatboshida
-To'rtgacha kampaniya: kovorking; nodavlat notijorat tashkilotlarga (NNT) yo'l-yo'riq va ko'ngillilar (ikkalasi hali reja); hamkor markazlardagi bepul kurslar. Har biri xizmat ochilsagina boshlanadi. Uchinchi to'liq oyda 400 bosish, 20 murojaat, 8 natija (TAXMINIY).
+To'rtgacha kampaniya: kovorking; nodavlat notijorat tashkilotlarga (NNT) yo'l-yo'riq va ko'ngillilar (ikkalasi hali reja); hamkor markazlardagi bepul kurslar. Xizmat ochilsagina boshlanadi. Uchinchi to'liq oyda 400 bosish, 20 murojaat, 8 natija (TAXMINIY).
 
 ## Sizdan kerak
-1. Kovorkingdan foydalanganlar soni, sanasi (03, A2, B2).
+1. Kovorkingdan foydalanganlar soni ([jadvalning 13–14-qatorlari](../../tashkilot/aniq-malumotlar.md)) va sanasi; hamkor markazlar bitiruvchilari ([18-qator](../../tashkilot/aniq-malumotlar.md)) (03, A2, B2).
 2. Kovorking hozir ochiqmi, kim yuritadi (03, 1-kampaniya): buyurtma 19-dekabrda tugagan (taxmin).
 3. Domen kimniki; sayt o'n talabga mosmi (01, 8–17-qatorlar).
 4. Qaysi sahifalar ochiq, ruschasi bormi (03, B1, B5).
@@ -37,6 +39,6 @@ Hech narsa hali yuborilmagan.
 
 ## Zaif joylari
 - Kovorking yopiq bo'lsa, so'rov to'xtatiladi (08, 13-qator).
-- Qidiruv talabi va o'zbekcha e'lon qabul qilinishi noma'lum.
+- Talab va o'zbekcha e'lon noma'lum.
 - Kurslar siz bilan bog'liq markazlarniki: besh shart bor.
 - Bosish ulushi ikki oy 5 foizga yetmasa, hisob o'chadi.

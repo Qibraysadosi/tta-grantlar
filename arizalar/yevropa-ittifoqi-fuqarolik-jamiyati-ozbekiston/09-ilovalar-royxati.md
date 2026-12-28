@@ -9,11 +9,11 @@ Rasmiy ro'yxat ko'rilmagan: u yo'riqnomada. Quyidagi ro'yxat — taxmin. «Kutil
 | 3 | Rahbar saylangani haqida qaror | kutiladi | nusxa va inglizcha tarjima | noma'lum | sizda |
 | 4 | Boshqaruv organi qarori: sherik bo'lish, byudjet ulushi, kim imzolaydi | kutiladi | o'zbekcha, inglizcha tarjima | noma'lum | boshqaruv organi yig'ilishi, 20-yanvargacha |
 | 5 | Toshkent viloyati bo'linmasining nizomi va maqomi | kutiladi: buyurtmani bo'linma olgan | nusxa | noma'lum | sizda ([2-savol](../../SAVOLLAR.md)) |
-| 6 | Oxirgi balans; so'ralsa, oxirgi uch yilning moliyaviy hisoboti | kutiladi | nusxa, inglizcha tarjima | noma'lum | buxgalter |
+| 6 | Oxirgi balans; so'ralsa, oxirgi uch yilning moliyaviy hisoboti | kutiladi | nusxa, inglizcha tarjima | noma'lum; arizadagi byudjet sonlari: taxminiy, aniqlanadi | buxgalter |
 | 7 | Sherikning bayonoti yoki mandati | kutiladi | tanlov shaklida, inglizcha, imzo bilan | noma'lum | shaklini yetakchi beradi |
 | 8 | PADOR yoki boshqa ro'yxat raqami | noaniq | onlayn | noma'lum | [portal yo'riqnomasi](../../tashkilot/royxatdan-otish/06-yevropa-ittifoqi-portali.md) |
 | 9 | Jinsiy ekspluatatsiyaning oldini olish so'rovnomasi | noaniq (2025-yilgi turda bo'lgan, norasmiy) | tanlov shaklida | noma'lum | [03, 10-bo'lim](03-toliq-ariza.md) asosida to'ldiriladi |
-| 10 | «Hamkorlik maydoni»: qaror, shartnoma, yakuniy hisobot, dalolatnoma | kutiladi: yagona ma'lum tajriba | nusxa va bir betlik inglizcha xulosa | noma'lum | sizda |
+| 10 | «Hamkorlik maydoni»: qaror, shartnoma, yakuniy hisobot, dalolatnoma | kutiladi: yagona ma'lum tajriba | nusxa va bir betlik inglizcha xulosa | noma'lum; arizadagi foydalanuvchi va seminar sonlari: taxminiy, aniqlanadi | sizda |
 | 11 | Hokimlik va «NNT va do'stlik uyi» bilan kelishuvlar | kutiladi | nusxa | imzolangan; nusxasi va muddati noma'lum | sizda |
 | 12 | Joy loyihaning 24 oyiga berilishi haqida xat | kutiladi | o'zbekcha, inglizcha tarjima | noma'lum | «NNT va do'stlik uyi» yoki hokimlik |
 | 13 | To'qqiz ichki siyosat va tasdiqlash bayonnomasi | kutiladi | o'zbekcha, so'ralsa tarjima | loyihasi bor, tasdiqlanmagan | [siyosatlar](../../tashkilot/siyosatlar/README.md) |

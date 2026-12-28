@@ -74,7 +74,7 @@ ESTIMATE (TAXMINIY): personnel €6,171; training and support €9,106; inclusio
 
 ## 7. What you should know about us
 
-- **What we can show.** In August 2026 our Tashkent region branch won a four-month state social order of UZS 340 million (about €26,300); on 29 September it opened a coworking centre for NGOs and young people in Nurafshon [7]. Use of the centre by 31 December 2026: [EGASI TO'LDIRADI: people, NGOs, seminars].
+- **What we can show.** In August 2026 our Tashkent region branch won a four-month state social order of UZS 340 million (about €26,300); on 29 September it opened a coworking centre for NGOs and young people in Nurafshon [7]. Use of the centre since it opened: [TAXMIN 150 · kovorking_odam] people, [TAXMIN 12 · kovorking_tashkilot] organisations, [TAXMIN 6 · kovorking_seminar] seminars.
 - **What we cannot document today:** a project for small businesses, an AI course of our own, a foreign grant. That is why your expert's part matters.
 - **A link we disclose.** UZTIRA's chair, Shohrux Yerjanov, runs or is linked to vocational training centres. They have no role in this project and receive no money from it. The chair is not paid.
 - **A rule that costs time.** Foreign funding above UZS 44 million (about €3,400) a year from one source must be agreed with the justice authority beforehand [8]. We allow 45 days, so classes start in September.

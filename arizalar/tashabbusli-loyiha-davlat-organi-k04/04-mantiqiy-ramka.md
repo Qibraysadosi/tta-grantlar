@@ -5,7 +5,7 @@
 | Daraja | Tavsif | Ko'rsatkich | Boshlang'ich qiymat | Maqsad, 12 oy oxirida | Tekshirish manbasi | Shart va taxminlar |
 |---|---|---|---|---|---|---|
 | Asosiy maqsad | Toshkent viloyatidagi nodavlat notijorat tashkilotlari (NNT) hujjatini tartibda yuritadi va o'z loyihasiga mablag' so'rab ariza topshira oladi | klinika yordamida topshirilgan arizalardan yutganlari ulushi | respublikada 9 foiz: 360 arizadan 32 tasi (2026-yil 3-grant tanlovi) | va'da qilinmaydi, 9 foiz bilan solishtiriladi | tanlov natijalari sahifasi | grant tanlovlari 2027-yilda ham o'tadi |
-| 1-natija | Markaz ishlaydi, undan doimiy foydalaniladi | chorakda kamida 3 kun ishlaganlar | [EGASI TO'LDIRADI: birinchi buyurtma davridagi NNT va yakka odamlar soni; hisob bo'lmasa «1-chorakda o'lchanadi»] | 4-chorakda 20 NNT va 30 yakka odam | kunlik imzo varag'i | joy 12 oyga bepul qoladi |
+| 1-natija | Markaz ishlaydi, undan doimiy foydalaniladi | chorakda kamida 3 kun ishlaganlar | [TAXMIN 12 · kovorking_tashkilot] tashkilot, [TAXMIN 150 · kovorking_odam] odam [EGASI TO'LDIRADI: hisob bo'lmasa «1-chorakda o'lchanadi»] | 4-chorakda 20 NNT va 30 yakka odam | kunlik imzo varag'i | joy 12 oyga bepul qoladi |
 | 1-natija | | ish o'rinlari bandligi | o'sha hisobdan; bo'lmasa, 1-chorakda o'lchanadi | 4-chorakda 35 foiz | kunlik imzo varag'i | birinchi buyurtma jihozi markazda qoladi |
 | Mahsulot 1.1 | 20 ish o'rni bepul ochiq turadi | ochiq bo'lgan kunlar | — | hamma ish kuni | kunlik varaq | to'lov kechikmaydi |
 | Ishlar 1, 2 | Tayyorgarlik va ehtiyoj so'rovi; kovorking | — | — | — | so'rov jadvali, jihoz ro'yxati | birinchi buyurtma yopilgan |

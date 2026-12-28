@@ -10,9 +10,9 @@
 | 2 | Boshqaruv organi bayonnomasi: ishtirok, siyosatlar, vazirlik rad etgan xarajatni UZTIRA qaytaradimi, tanlov hay'atiga markazlarga aloqasiz a'zo, kurs to'plami saytda qaysi yilgacha turishi, 2028-yilgi yangilashni (€186) UZTIRA to'laydimi | taklif | o'zbekcha, qisqa inglizcha tarjima | yo'q | [namuna 03](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md) |
 | 3 | Davlat ro'yxatidan o'tganlik guvohnomasi (2021, qayta 2022) | taklif | nusxa va tarjima | noma'lum | egasida |
 | 4 | Ustav: loyiha maqsadiga mos band belgilangan | taklif; adliya organi baribir solishtiradi | nusxa, kerakli bandning tarjimasi | noma'lum | egasida |
-| 5 | «Hamkorlik maydoni» dalillari: bo'linma shartnomasi, natijalar varag'i, hisobot qabul qilingani | taklif: 2026-yilda ikkala tomonning tajribasi baholangan | inglizcha, 1 bet | noma'lum | [namuna 04](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
-| 6 | Jamoa ma'lumoti: loyiha rahbari, hisobchi, ikki trener | taklif | inglizcha, har odamga 1 bet | noma'lum | [namuna 06](../../tashkilot/namunalar/06-jamoa-malumoti.md) |
-| 7 | Oxirgi balans | taklif | nusxa | noma'lum | buxgalter |
+| 5 | «Hamkorlik maydoni» dalillari: bo'linma shartnomasi, natijalar varag'i, hisobot qabul qilingani | taklif: 2026-yilda ikkala tomonning tajribasi baholangan | inglizcha, 1 bet | noma'lum; arizadagi sonlar: taxminiy, aniqlanadi | [namuna 04](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
+| 6 | Jamoa ma'lumoti: loyiha rahbari, hisobchi, ikki trener | taklif | inglizcha, har odamga 1 bet | noma'lum; arizadagi tajriba yillari: taxminiy, aniqlanadi | [namuna 06](../../tashkilot/namunalar/06-jamoa-malumoti.md) |
+| 7 | Oxirgi balans | taklif | nusxa | noma'lum; arizadagi byudjet sonlari: taxminiy, aniqlanadi | buxgalter |
 | 8 | Yevro hisobvarag'i haqida bank xati | A va C to'lov yo'lida kerak | bank blankida | noma'lum | bank |
 | 9 | Nurafshondagi xona haqida xat: bepulmi, zinasiz kirish bormi, 2027-yil sentabr–noyabr | taklif | o'zbekcha | noma'lum | [namuna 02](../../tashkilot/namunalar/02-qollab-quvvatlash-xati.md) |
 | 10 | 2–3 mahalliy nodavlat notijorat tashkilotining (NNT) maslahatchi ajratishga rozilik xati | taklif: tajriba va hamkorlikni ko'rsatadi | o'zbekcha, yarim bet | noma'lum | «Hamkorlik maydoni»ga taklif bergan NNTlar |

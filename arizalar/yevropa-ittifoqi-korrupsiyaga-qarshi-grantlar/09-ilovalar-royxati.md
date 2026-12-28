@@ -14,8 +14,8 @@ To'ldirilgan hujjat, manzil, telefon va bank ma'lumotini bu repoga yuklamang: u 
 | 6 | Rahbar shaxsini tasdiqlovchi hujjat nusxasi | shu | faqat tashkilotchiga beriladi | noma'lum | rahbar |
 | 7 | To'rt siyosat va tasdiqlash bayonnomasi | so'ralmagan; 03 va 08 shunga tayanadi | o'zbekcha | loyiha, tasdiqlanmagan | [siyosatlar](../../tashkilot/siyosatlar/README.md), [bayonnoma namunasi](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md) |
 | 8 | Adliya boshqarmasining javobi: shakllarga fikr berishi, viloyatdagi NNTlar soni | ixtiyoriy | xat; sanasi, raqami va imzolagan odam 03 ga yozilmaydi | noma'lum | egasi so'raydi |
-| 9 | Jamoa ma'lumoti: koordinator, ekspert, yurist, buxgalter | ichki, B2 va B4 uchun | bir odam — bir bet | noma'lum | [shakl](../../tashkilot/namunalar/06-jamoa-malumoti.md) |
-| 10 | «Hamkorlik maydoni» natijalari | ichki, B3 uchun | son va isboti | noma'lum | [shakl](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
+| 9 | Jamoa ma'lumoti: koordinator, ekspert, yurist, buxgalter | ichki, B2 va B4 uchun | bir odam — bir bet | noma'lum; matndagi sonlar taxminiy, aniqlanadi | [shakl](../../tashkilot/namunalar/06-jamoa-malumoti.md) |
+| 10 | «Hamkorlik maydoni» natijalari | ichki, B3 uchun | son va isboti | noma'lum; matndagi sonlar taxminiy, aniqlanadi | [shakl](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
 | 11 | 10 ta NNT so'rovi jadvali | ichki, 03 ning 2.1-bandi uchun | ismsiz | hali o'tkazilmagan | 07-fayl, 5-bo'lim |
 | 12 | Narx takliflari: ekspert, yurist, 35–40 o'rinli zal, sahifa, video, taxta | ichki | ekspert va yuristga uchtadan, qolganiga ikkitadan | yo'q | sotuvchilar |
 | 13 | Yurist javobi: ustavga moslik; UNDP puli kelishuvdan ozodmi; murojaatlar qonuni NNTga tegishlimi | ichki | yozma | noma'lum | yurist |
@@ -38,8 +38,8 @@ To'ldirilgan hujjat, manzil, telefon va bank ma'lumotini bu repoga yuklamang: u 
 | Maydon | Javob |
 |---|---|
 | Rahbar | Shohrux Yerjanov, rais |
-| Loyiha bo'yicha aloqa shaxsi | koordinator: [EGASI TO'LDIRADI: lavozimi, necha yil tajribasi, yuritgan loyihasi] |
-| Tuzilma | [EGASI TO'LDIRADI: xodimlar soni va lavozimlari; boshqaruv organida necha kishi, nechtasi raisga bog'liq emas] |
+| Loyiha bo'yicha aloqa shaxsi | koordinator: tajribasi [TAXMIN 3 · koordinator_tajriba] yil. [EGASI TO'LDIRADI: lavozimi, yuritgan loyihasi] |
+| Tuzilma | xodimlar — [TAXMIN 3 · xodimlar_soni] nafar; boshqaruv organida [TAXMIN 5 · boshqaruv_soni] kishi, shulardan raisga bog'liq bo'lmagani [TAXMIN 2 · mustaqil_azolar] kishi. [EGASI TO'LDIRADI: xodimlar lavozimlari] |
 | Ekspert va yurist | tashqaridan, ochiq e'lon bilan olinadi. Nomzodlar: [EGASI TO'LDIRADI: korrupsiyaga qarshi yoki ichki nazorat ishidagi tajribasi, dastlabki roziligi bormi] |
 
 Vazifalar: koordinator tashkilotlar bilan ishlaydi, sanaydi va hisobot yozadi; ekspert qoidalarni qisqartiradi va mashg'ulot o'tadi; yurist har NNTning matnini tekshiradi; buxgalter grant hisobini alohida yuritadi; mustaqil kuzatuvchi natijani tekshiradi. Rais umumiy javobgar, grantdan haq olmaydi.
@@ -50,15 +50,15 @@ Vazifalar: koordinator tashkilotlar bilan ishlaydi, sanaydi va hisobot yozadi; e
 |---|---|
 | Asosiy faoliyat | [EGASI TO'LDIRADI: ustavdagi maqsadlar; loyiha mavzusiga mos band raqami va matni] |
 | Loyiha tajribasi | Assotsiatsiyaning Toshkent viloyati bo'linmasi 2026-yilda «Hamkorlik maydoni» davlat ijtimoiy buyurtmasini yutgan: Nurafshon shahridagi «NNT va do'stlik uyi» negizida NNTlar va yoshlar uchun kovorking markazi. Buyurtmachi — Toshkent viloyati hokimligi, summasi 340 000 000 so'm, muddati 4 oy, 8 arizadan bittasi qo'llab-quvvatlangan ([rasmiy yozuv][t118]). Qaror 2026-yil 19-avgustda chiqqan (01-10/90-son), markaz 29-sentabrda ochilgan. Hokimlik va «NNT va do'stlik uyi» bilan kelishuvlar imzolangan, NNTlardan o'nga yaqin taklif olingan. Bo'linma: [EGASI TO'LDIRADI: assotsiatsiya tarkibida yoki alohida yuridik shaxs; buyurtma hisobini kim yuritgan] |
-| Shu loyihaning natijasi | [EGASI TO'LDIRADI: tugagan sana, yakuniy hisobot qabul qilinganmi, foydalangan NNT va odamlar soni, seminarlar soni] |
+| Shu loyihaning natijasi | foydalangan tashkilotlar — [TAXMIN 12 · kovorking_tashkilot] ta, odamlar — [TAXMIN 150 · kovorking_odam] nafar, seminar va uchrashuvlar — [TAXMIN 6 · kovorking_seminar] ta. [EGASI TO'LDIRADI: tugagan sana, yakuniy hisobot qabul qilinganmi, shundan NNTlar soni] |
 | Korrupsiyaga qarshi tajriba | Shu mavzudagi loyiha: [EGASI TO'LDIRADI: nomi va yili yoki «bu — birinchi loyihamiz»]. Tayyorgarlik: ichki tartib bo'yicha to'qqizta siyosat loyihasi yozilgan. Boshqaruv organi tasdiqlagani: [EGASI TO'LDIRADI: bayonnoma sanasi yoki «hali tasdiqlanmagan»] |
 
 ### 4. Moliyaviy ma'lumot
 
 | Maydon | Javob |
 |---|---|
-| Buxgalter | [EGASI TO'LDIRADI: shtatdami yoki shartnoma bilanmi, necha yil tajribasi, NNT yoki grant hisobini yuritganmi] |
-| Grant boshqarish tajribasi | bo'linmaning yuqoridagi 340 000 000 so'mlik davlat buyurtmasi. Boshqa mablag'lar: [EGASI TO'LDIRADI: grant nomi, summasi, yili yoki «bo'lmagan»; oxirgi ikki yilgi yillik byudjet] |
+| Buxgalter | tajribasi [TAXMIN 6 · hisobchi_tajriba] yil. [EGASI TO'LDIRADI: shtatdami yoki shartnoma bilanmi, NNT yoki grant hisobini yuritganmi] |
+| Grant boshqarish tajribasi | bo'linmaning yuqoridagi 340 000 000 so'mlik davlat buyurtmasi. Boshqa mablag'lar: [EGASI TO'LDIRADI: grant nomi, summasi, yili yoki «bo'lmagan»]. Yillik byudjet: 2025-yil — [TAXMIN 90 · byudjet_2025] mln so'm, 2026-yil — [TAXMIN 430 · byudjet_2026] mln so'm |
 | Pul nazorati | loyihada to'lovni koordinator so'raydi, rais tasdiqlaydi, buxgalter o'tkazadi; grant uchun alohida hisob yuritiladi. Raisga tegishli to'lovni boshqaruv organining unga bog'liq bo'lmagan a'zosi tasdiqlaydi |
 
 ### 5. Hamkorlar

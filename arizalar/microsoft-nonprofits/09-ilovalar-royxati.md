@@ -27,9 +27,9 @@ To'ldirilgan hujjatlarni bu repoga yuklamang: u ochiq.
 
 | № | Nima kerak | Qayerga yoziladi | Ball |
 |---|---|---|---|
-| 1 | «Hamkorlik maydoni» hozir ochiqmi, nechta tashkilot va odam foydalangan, nechta seminar o'tgan, qaysi sanagacha | 03, 2-savol | +3 |
-| 2 | Ustavdagi maqsad va faoliyat turlari; a'zolar kim, nechta, orasida kompaniya yoki o'quv markazi bormi, a'zolik nima beradi | 03, jadval, 1- va 3-savol | +2 |
-| 3 | Litsenziyadan foydalanadigan maoshli xodimlar, rais va boshqaruv organi a'zolari soni | 02, jadval; 03, jadval, 4- va 6-savol; 10 | +2 |
+| 1 | «Hamkorlik maydoni» hozir ochiqmi, nechta tashkilot va odam foydalangan, nechta seminar o'tgan, qaysi sanagacha (sonlar taxminiy, aniqlanadi) | 03, 2-savol | +3 |
+| 2 | Ustavdagi maqsad va faoliyat turlari; a'zolar kim, nechta, orasida kompaniya yoki o'quv markazi bormi, a'zolik nima beradi (a'zolar soni taxminiy, aniqlanadi) | 03, jadval, 1- va 3-savol | +2 |
+| 3 | Litsenziyadan foydalanadigan maoshli xodimlar, rais va boshqaruv organi a'zolari soni (taxminiy, aniqlanadi) | 02, jadval; 03, jadval, 4- va 6-savol; 10 | +2 |
 | 4 | Oxirgi 20 ta rasmiy xatdan nechtasi uztira.uz dan ketgan; pochta va hujjatlar hozir qayerda; xodim ketganda nimaga kirish yo'qoladi | 02, «Need»; 03, 5-savol; 04, «Goal» qatori | +2 |
 | 5 | Hisob mas'uli va o'rinbosari: lavozimi, shunday ish tajribasi | 03, 5-savol | +1 |
 | 6 | Toshkent viloyati bo'linmasi alohida yuridik shaxsmi | 03, 4-savol; 10, 7-savol | +1 |

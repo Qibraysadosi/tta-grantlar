@@ -58,6 +58,8 @@ Elchixona telefonining kodi ikki sahifada ikki xil yozilgan (71 va 78): qo'ng'ir
 | 13 | Kursni ta'lim faoliyatiga huquqi bor nodavlat tashkilot o'tadi. Davlat yiliga 500 kishiga to'laydi: ariza 10-yanvardan, navbat kelgan tartibda. Asbob-uskuna uchun alohida subsidiya ham bor, bir odam ikkalasini ololmaydi. Ruhiy yoki narkologik hisobda turganlarga berilmaydi | [341-son qaror][Q], 3-band; 1-ilova, 2-, 5- va 16-bandlar | hamkordan kerak | [mustaqil tekshirilgan yozuvdan](../../fondlar/vm-341-nogironligi-bor-yoshlar.md) olindi; shartnomadan oldin yurist asl matn bilan solishtiradi. Yoshlar daftaridagilarning til kursiga bu tartib qo'llanmasligi mumkin [TEKSHIRILSIN] |
 | 14 | Rampa, eshik va hojatxona uchun qurilish me'yori, ishlarga ruxsat | [TEKSHIRILSIN] | noaniq | muhandis va yurist |
 
+**Tashkilot sonlari** (xodimlar, byudjet, boshqaruv organi, rahbar va hisobchi tajribasi, «Hamkorlik maydoni» foydalanuvchilari va o'rinlari): taxminiy, aniqlanadi ([jadval](../../tashkilot/aniq-malumotlar.md)).
+
 ## Ariza bo'limlari va chegaralar
 
 Shakl ko'rilmagani uchun bo'limlar — taxmin, chegaralar noma'lum. 03-fayl kichik grant arizalarining odatiy tartibida tuzildi.

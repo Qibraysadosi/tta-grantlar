@@ -390,7 +390,7 @@ UZTIRA — assotsiatsiya shaklidagi NNT. U 2021-yilda ro'yxatdan, 2022-yilda qay
 | Davlat buyurtmasini olganmi | ha: 2026-yilda assotsiatsiyaning Toshkent viloyati bo'linmasi, 340 000 000 so'm, 4 oy, 8 arizadan bittasi qo'llab-quvvatlangan; buyurtmachi — Toshkent viloyati hokimligi | [tanlov sahifasi][t118] |
 | Uni tez boshlaganmi | ha: 2026-yil 19-avgustdagi qarordan 41 kun o'tib, 29-sentabrda markazning ochilish marosimi bo'lgan | 01-10/90-son qaror; 6-ilova |
 | Buyurtma yopilganmi | [EGASI TO'LDIRADI: tugagan va hisoboti qabul qilingan sana] | qabul hujjati |
-| Natijasi qanday | [EGASI TO'LDIRADI: markazga kelgan odam va tashkilotlar, o'tgan seminarlar soni, qaysi hujjatda qayd etilgani] | tashrif daftari |
+| Natijasi qanday | Kelgan odamlar — [TAXMIN 150 · kovorking_odam] nafar, foydalangan tashkilotlar — [TAXMIN 12 · kovorking_tashkilot] ta, o'tgan seminar va uchrashuvlar — [TAXMIN 6 · kovorking_seminar] ta. [EGASI TO'LDIRADI: qaysi hujjatda qayd etilgani] | tashrif daftari |
 | Bandlik loyihasi o'tkazganmi | tasdiqlangan ma'lumot yo'q, bu — yangi yo'nalish | — |
 
 Bandlik tajribasidagi bo'shliq to'rt yo'l bilan yopiladi: maslahatchi shu sohadan olinadi (5.3-band); loyiha hajmi kichik; uchinchi oyda to'xtash nuqtasi bor; tajribali maslahatchi tashkilot jalb qilinadi: [EGASI TO'LDIRADI: bandlik xizmati tajribasi bor hamkor yoki maslahatchi, yozma roziligi bilan; bo'lmasa, shu belgi va undan keyingi hamkor haqidagi gaplar o'chiriladi]. Uning ishi (taklif): maslahatchi tanlovida komissiya a'zosi bo'ladi, birinchi chorakda har ikki haftada, keyin oyiga bir marta ishni ko'rib chiqadi, ish beruvchilar bilan bog'laydi. Byudjetda unga satr yo'q: haqsiz qatnashadi va bu yozma rozilikda aytiladi. Haq so'rasa, byudjet topshirishdan oldin qayta hisoblanadi.
@@ -409,7 +409,7 @@ Assotsiatsiya Toshkent viloyati hokimligiga ham alohida tashabbusli loyiha tayyo
 | Imo-ishora tili tarjimoni | 40 soat | suhbat, markaz tanlash, ish beruvchi bilan uchrashuv | malakasini tasdiqlovchi hujjat |
 | Mustaqil mutaxassis | 11 kun | sonlarni tekshiradi, vazirlikka ham xulosa beradi | assotsiatsiyada va hech bir o'quv markazida ishlamaydi; uni boshqaruv organi raissiz tayinlaydi |
 
-Hozirgi holat: [EGASI TO'LDIRADI: koordinator, maslahatchi va buxgalterga nomzod bormi, shu sohada necha yil tajribasi bor; ism yozilmaydi]. Umumiy javobgar: [EGASI TO'LDIRADI: lavozimi; loyihadan haq olmaydi].
+Hozirgi holat: koordinatorning ish tajribasi — [TAXMIN 3 · koordinator_tajriba] yil, buxgalterniki — [TAXMIN 6 · hisobchi_tajriba] yil. [EGASI TO'LDIRADI: koordinator, maslahatchi va buxgalterga nomzod bormi; bu tajriba shu sohadami, maslahatchiniki necha yil; ism yozilmaydi]. Umumiy javobgar: [EGASI TO'LDIRADI: lavozimi; loyihadan haq olmaydi].
 
 Koordinator va maslahatchi shartnomagacha ochiq e'lon va kamida uch kishilik komissiya orqali tanlanadi. Birortasi o'quv markazida ishlamaydi, rais bilan qarindoshligi oldindan so'raladi. Biri ketsa, ikkinchisi vaqtincha o'rnini bosadi, zaxira nomzod tanlovda belgilanadi. Xodim assotsiatsiyaning boshqa loyihasida ham ishlasa, jami vaqti bir stavkadan oshmaydi va alohida yoziladi.
 
@@ -425,7 +425,7 @@ Assotsiatsiya raisi bir nechta o'quv markaziga rahbarlik qiladi yoki ular bilan 
 | Rais qarorga ta'sir qiladi | markazlar ro'yxati, portal kelishuvi, mustaqil mutaxassis bo'yicha qarorni boshqaruv organi raissiz qabul qiladi; rais loyihadan haq olmaydi |
 | Bog'liq tashkilot bitiruvchini o'zi ishga olib, natijani ko'paytiradi | bunday ish sanalmaydi (3.1-band) |
 
-Boshqaruv organida markazlarga aloqasi yo'q a'zolar: [EGASI TO'LDIRADI: soni; kamida ikki kishi kerak]. Vazirlik huzuridagi jamoatchilik kengashida assotsiatsiyaga aloqador a'zo: [EGASI TO'LDIRADI: bor yoki yo'q; bo'lsa, u bu taklifni baholamaydi].
+Boshqaruv organida markazlarga aloqasi yo'q a'zolar: [TAXMIN 2 · mustaqil_azolar] kishi. Vazirlik huzuridagi jamoatchilik kengashida assotsiatsiyaga aloqador a'zo: [EGASI TO'LDIRADI: bor yoki yo'q; bo'lsa, u bu taklifni baholamaydi].
 
 ### 5.5. Vakansiyalar portali
 

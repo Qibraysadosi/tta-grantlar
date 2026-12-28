@@ -2,7 +2,7 @@
 
 > Status: DRAFT, not submitted. The live form has not been opened: **compare with the live form before submitting.** The questions below are inferred from our [fund record](../../fondlar/microsoft-nonprofits.md), which summarises Microsoft's public pages; the real form may ask fewer, more or different ones.
 
-- The real limits are unknown, so each answer has two versions: short (up to 300 characters) and long (up to 1,000). Counts include spaces and the notes in square brackets. Where a note gives a length, the filled-in answer still fits; count again anyway.
+- The real limits are unknown, so each answer has two versions: short (up to 300 characters) and long (up to 1,000). Counts include spaces and the notes in square brackets. Where a note gives a length, the filled-in answer still fits; count again anyway. A TAXMIN mark is counted as its number alone.
 - `EGASI TO'LDIRADI` is Uzbek for "owner to complete". An answer that still contains such a note is not ready to paste.
 - Ten licences is a planning figure (TAXMINIY), used only in our calculations; the answers leave the number open. When the real number is known, correct `00`, `01`, `02`, `04`, `05`, `07` and `08`: the small table in `05` gives the figures for 3, 5, 7, 10 and 15 users.
 - Type the address, registration number, phone and e-mail only into the live form: this repository is public.
@@ -43,29 +43,29 @@
 
 > In September 2026 our Tashkent region branch opened Hamkorlik maydoni (Cooperation Space), a coworking centre in Nurafshon for NGOs, young people and civil society institutions. It was set up under a state social order: public work that the state commissions from an NGO.
 
-**Long** (959 characters)
+**Long** (993 characters)
 
-> The project we can document is Hamkorlik maydoni (Cooperation Space), a coworking centre in Nurafshon, Tashkent region, for NGOs, young people and civil society institutions. Our Tashkent region branch set it up under a state social order of UZS 340 million for four months: public work that the state commissions from an NGO. One of eight applications was supported (public record: ngo.gov.uz/contests/social-orders/118). The order calls for equipped places for 20 people at a time and training seminars for more than 40 civil society institutions. The centre opened on 29 September 2026. Today it is [EGASI TO'LDIRADI: open or closed; organisations and people served, seminars held, up to which date]. Vocational courses for unemployed people and IT and English courses for young people with disabilities are taught by partner training centres run by or linked to our chair. That is the centres' work, not ours, and the centres are not part of this request.
+> The project we can document is Hamkorlik maydoni (Cooperation Space), a coworking centre in Nurafshon, Tashkent region, for NGOs, young people and civil society institutions. Our Tashkent region branch set it up under a state social order of UZS 340 million for four months: public work that the state commissions from an NGO. One of eight applications was supported (public record: ngo.gov.uz/contests/social-orders/118). The order calls for equipped places for 20 people at a time and training seminars for more than 40 civil society institutions. The centre opened on 29 September 2026. Today it is [EGASI TO'LDIRADI: open or closed]. So far: [TAXMIN 12 · kovorking_tashkilot] organisations, [TAXMIN 150 · kovorking_odam] people, [TAXMIN 6 · kovorking_seminar] seminars and meetings [EGASI TO'LDIRADI: up to which date]. Vocational courses for unemployed people and IT and English courses for young people with disabilities are taught by partner training centres run by or linked to our chair. That is the centres' work, not ours, and the centres are not part of this request.
 
 ## 3. Is UZTIRA a professional or trade association?
 
 *Neither the charter nor the list of members has been seen. The only facts used below are the legal form, the documented project and the chair's link to the centres. Keep "We believe not" only if the charter and the members confirm it. If the charter puts the interests of a profession, an industry or the members' business first, do not send this answer: Microsoft does not accept such associations. If any member is a company or a training centre linked to the chair, say so in the answer: a verifier may see an association of education providers.*
 
-**Short** (291 characters)
+**Short** (284 characters)
 
-> We believe not. The work we can document is public: in 2026 the Tashkent region administration commissioned our regional branch to open a coworking centre for NGOs and young people. "Association" is our legal form. Our members: [EGASI TO'LDIRADI: who they are, how many; up to 70 characters]
+> We believe not. The work we can document is public: in 2026 the Tashkent region administration commissioned our regional branch to open a coworking centre for NGOs and young people. "Association" is our legal form. Our members: [TAXMIN 15 · azolar_soni] [EGASI TO'LDIRADI: who they are; up to 65 characters]
 
-**Long** (809 characters)
+**Long** (801 characters)
 
-> We believe not. Our charter states: [EGASI TO'LDIRADI: purpose clause in English, up to 180 characters]. Our members are [EGASI TO'LDIRADI: people or organisations, how many, how many of them are companies or training centres; up to 100 characters]; membership gives them [EGASI TO'LDIRADI: what exactly, by the charter; up to 80 characters]. The work we can document is public: in 2026 the Tashkent region administration commissioned our regional branch to open a coworking centre for NGOs, young people and civil society institutions (ngo.gov.uz/contests/social-orders/118). "Association" is our legal form as an NGO. One link we state openly: our chair runs or is linked to vocational training centres. They [EGASI TO'LDIRADI: are or are not] members of the association, and they will not use the licences.
+> We believe not. Our charter states: [EGASI TO'LDIRADI: purpose clause in English, up to 180 characters]. Our members are [TAXMIN 15 · azolar_soni] [EGASI TO'LDIRADI: people or organisations; how many of them are companies or training centres; up to 95 characters]; membership gives them [EGASI TO'LDIRADI: what exactly, by the charter; up to 80 characters]. The work we can document is public: in 2026 the Tashkent region administration commissioned our regional branch to open a coworking centre for NGOs, young people and civil society institutions (ngo.gov.uz/contests/social-orders/118). "Association" is our legal form as an NGO. One link we state openly: our chair runs or is linked to vocational training centres. They [EGASI TO'LDIRADI: are or are not] members of the association, and they will not use the licences.
 
 ## 4. Who will use the licences?
 
 *The number is open: 10 in our calculations does not come from a staff list. If no governing body member is free of links to the training centres, replace the last sentence of the long answer with: "Every quarter a staff member who does not work for any of the centres will compare the list of users with contracts and minutes."*
 
-**Short** (270 characters)
+**Short** (263 characters)
 
-> Only UZTIRA's own paid staff and unpaid leaders (chair, governing body): [EGASI TO'LDIRADI: number] people. Volunteers, members, coworking visitors, and the partner training centres run by or linked to our chair, with their staff and learners, will not use the licences.
+> Only UZTIRA's own paid staff and unpaid leaders (chair, governing body): [TAXMIN 3 · xodimlar_soni] paid staff and [TAXMIN 5 · boshqaruv_soni] leaders. Volunteers, members, coworking visitors, and the partner training centres run by or linked to our chair, with their staff and learners, will not use the licences.
 
 **Long** (969 characters)
 

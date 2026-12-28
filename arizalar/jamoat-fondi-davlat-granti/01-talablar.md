@@ -47,11 +47,11 @@ Har mezonga 5 ballik tizimda baho qo'yiladi. Guruhlar og'irligi va o'tish bali n
 
 | Guruh | Nimaga qaraladi | Javob | Hozirgi holat |
 |---|---|---|---|
-| Tashkilot | tajriba, imkoniyat, mavzu va ustavga moslik | 03, 1-bo'lim | kuchsiz: bitta davlat buyurtmasi bor, natijasi va ustav matni sizdan kerak |
+| Tashkilot | tajriba, imkoniyat, mavzu va ustavga moslik | 03, 1-bo'lim | kuchsiz: bitta davlat buyurtmasi bor; natija va xodim sonlari taxminiy, aniqlanadi; hisobot qabuli va ustav matni sizdan kerak |
 | Natija | son va sifat ko'rsatkichi, ijtimoiy ta'sir, maqsadli guruh | 03, 2-bo'lim; 04; 07 | tayyor |
 | Sheriklik | davlat organlari va boshqalar bilan birgalikdagi ish | 03, 3-bo'lim | kuchsiz: xatlar hali yo'q |
 | Byudjet | moddiy baza, kamida 20 foizlik o'z yoki hamkor ulushi, 30/70 nisbat | 03, 4-bo'lim; 05 | nisbat eng qattiq hisobda ham bajarilgan; o'z hissa 15,74 foiz, 20 dan past |
-| Ahamiyat | hududga ta'sir, aniq mexanizm, jamoa, dolzarblik | 03, 5-bo'lim; 06 | tayyor, jamoa va tumanlar sizdan kerak |
+| Ahamiyat | hududga ta'sir, aniq mexanizm, jamoa, dolzarblik | 03, 5-bo'lim; 06 | tayyor; rahbar tajribasi taxminiy, aniqlanadi; jamoa va tumanlar sizdan kerak |
 
 ## Byudjet qoidalari
 

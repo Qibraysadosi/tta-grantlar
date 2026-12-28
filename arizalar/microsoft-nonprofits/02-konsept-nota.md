@@ -6,7 +6,7 @@
 |---|---|
 | Applicant | Uzbekistan Education and Innovation Development Association (UZTIRA), Uzbekistan |
 | Programme | [Microsoft for Nonprofits](https://www.microsoft.com/en-us/nonprofits/offers-for-nonprofits); no closing date is published. The pages we read do not name Uzbekistan |
-| Request | 10 licences of Microsoft 365 Business Basic, no money. Value: about USD 660 a year — ESTIMATE (TAXMINIY), counted at the nonprofit price of a larger plan, because the price of Business Basic has not been checked (`05`). Real number: [EGASI TO'LDIRADI: staff and leaders who will use an account] |
+| Request | 10 licences of Microsoft 365 Business Basic, no money. Value: about USD 660 a year — ESTIMATE (TAXMINIY), counted at the nonprofit price of a larger plan, because the price of Business Basic has not been checked (`05`). Paid staff: [TAXMIN 3 · xodimlar_soni]; unpaid leaders, the chair included: [TAXMIN 5 · boshqaruv_soni]. Real number of licences: [EGASI TO'LDIRADI: how many of them will use an account] |
 
 **Need.** Letters, contracts and reports should belong to the organisation, not to one person's private mailbox or phone. Whether this is a problem at UZTIRA today has not been checked: [EGASI TO'LDIRADI: where official mail and documents are kept now]. If they are already in order, the reason to apply is weak.
 
