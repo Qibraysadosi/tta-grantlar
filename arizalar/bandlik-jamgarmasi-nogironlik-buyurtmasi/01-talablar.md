@@ -1,6 +1,6 @@
 # Talablar: Bandlik vazirligining nogironlik buyurtmasi (203-son qaror, 3-band)
 
-Rasmiy manba: [203-son qaror][n203], 2022-04-20 (buyurtma asosi) va [135-son nizom][n135], 2018-02-22 (tartib va shakl) · tekshirilgan: 2026-12-22. Ikkalasi [fond yozuvi](../../fondlar/bandlik-jamgarmasi-nogironlik-buyurtmasi.md), [davlat tanlovlari yo'riqnomasi](../../huquqiy/davlat-grantlari-tartibi.md) va [hokimlik to'plamidan](../tashabbusli-loyiha-davlat-organi-k04/01-talablar.md) olindi, bu to'plam uchun qayta ochilmadi. Fond yozuvi hali mustaqil tekshirilmagan: topshirishdan oldin joriy matnlarni oching.
+Rasmiy manba: [203-son qaror][n203], 2022-04-20 (buyurtma asosi) va [135-son nizom][n135], 2018-02-22 (tartib va shakl) · tekshirilgan: 2026-12-22. Ikkalasi [fond yozuvi](../../fondlar/bandlik-jamgarmasi-nogironlik-buyurtmasi.md), [davlat tanlovlari yo'riqnomasi](../../huquqiy/davlat-grantlari-tartibi.md) va [hokimlik to'plamidan](../tashabbusli-loyiha-davlat-organi-k04/01-talablar.md) olindi, bu to'plam uchun qayta ochilmadi. Fond yozuvi 2026-12-29 da bir marta mustaqil tekshirilgan, ishonch past: topshirishdan oldin joriy matnlarni oching.
 
 Ariza shakli: bu buyurtmaning alohida shakli ko'rilmagan. Matn nizomning **2²-ilovasi** (tashabbusli loyiha taklifi) bo'yicha yozilgan: 03-faylning A qismi shu shakl tartibida, B qismi — besh mezon tartibida. Bandlar o'z so'zimiz bilan berilgan, topshirishda asl shakl nizom sahifasidan ko'chiriladi.
 
@@ -36,7 +36,7 @@ Ariza shakli: bu buyurtmaning alohida shakli ko'rilmagan. Matn nizomning **2²-i
 | 3 | Ish uch turdan biriga tushadi | 203-son, 3-band | bajarilgan | 03, 1.1-band |
 | 4 | Miqdor: 200 BHM | 203-son, 3-band | bajarilgan | 87 419 000 so'm, 99,3 foizi |
 | 5 | Siyosiy partiya, kasaba uyushmasi va diniy tashkilot emas | nizom, 30² | bajarilgan | — |
-| 6 | Taklif belgilangan shaklda, bevosita organga | 30²–30³, 2²-ilova | egasidan kerak | matni tayyor; 8–11-maydonlar egasidan |
+| 6 | Taklif belgilangan shaklda, bevosita organga | 30²–30³, 2²-ilova | egasidan kerak | matni tayyor; 8–10-maydonlar egasidan, 11-maydon taxminiy, aniqlanadi |
 | 7 | Ilova: buyurtma asosi va ishlar tavsifi | 30³ | bajarilgan | 03, B qism |
 | 8 | Ilova: guvohnoma, ustav, soliq qarzi yo'qligi haqida ma'lumotnoma | 30³ | egasidan kerak | nusxalari ko'rilmagan |
 | 9 | Ilova: litsenziya yoki ruxsatnoma, kerak bo'lsa | 30³ | noaniq | yurist aytadi [TEKSHIRILSIN] |
@@ -54,7 +54,7 @@ Ariza shakli: bu buyurtmaning alohida shakli ko'rilmagan. Matn nizomning **2²-i
 | 1–7: nomi, mazmuni, organ, yo'nalish, taklif nomi, taqdim etuvchi, hudud | — | 03, A qism |
 | 8–11: manzil va aloqa, rahbar, buxgalter, shtat soni | — | egasidan, faqat topshiriladigan nusxada |
 | 12–14: muddat, so'ralgan va jalb qilinadigan mablag' | 440 mln so'mgacha | 03, A qism; 05 |
-| 15: muammo bayoni | 1 bet | 03, A qism: 1 212 belgi, 167 so'z |
+| 15: muammo bayoni | 1 bet | 03, A qism: 1 247 belgi, 171 so'z |
 | 16: maqsadlar; 17: vazifalar | 3 tagacha | 3 tadan |
 | 18–22: mexanizm, natija, tajriba, hamkorlar, hissa | — | 03, A qism; batafsil 1-, 3- va 5-bo'limlar |
 
@@ -86,6 +86,8 @@ Eng ko'p summa — 88 mln so'm (203-son qaror); o'z hissa va ma'muriy ulush cheg
 | [Awesome Foundation](../awesome-foundation/00-xulosa-uz.md) | imo-ishora tilida to'rtta sun'iy intellekt darsi, 1 000 dollar | bu yerdagi uch video nafaqa va mehnat huquqi haqida |
 | [Hokimlikka K04](../tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) | Nurafshondagi kovorking | mavzu va hudud boshqa; bir xodim ikkalasida ishlasa, jami bir stavkadan oshmaydi |
 | 341-son qaror va vaucher | markazga kurs puli | kurs, sinf, o'qituvchi bu byudjetda yo'q |
+
+Shtat soni, koordinator va buxgalter nomzodlari tajribasi, kovorking natijalari va mustaqil a'zolar soni (03, 11-maydon, 5.1, 5.3, 5.4): taxminiy, aniqlanadi.
 
 ## Vazirlikdan so'raladi
 

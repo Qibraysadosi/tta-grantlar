@@ -2,20 +2,19 @@
 
 > **LOYIHA — YUBORILMAGAN, AYTILMAGAN.** Xatni ham, savolni ham faqat egasi yoki u belgilagan mas'ul beradi. Chiziqli joylar 03 dan ko'chiriladi.
 
-## 1. Birinchi qadam: shahar yoshlar ishlari bo'limiga to'rt savol, og'zaki
+## 1. Birinchi qadam: shahar yoshlar ishlari bo'limiga besh savol, og'zaki
 
 Qachon: 2027-yil 11–15-yanvar. Qayerda: Nurafshon shahar yoshlar ishlari bo'limi. Javob bo'lmasa — Yoshlar ishlari agentligining 1093 raqami, undan keyin 2-bo'limdagi yozma so'rov.
 
-«Assalomu alaykum. Men UZTIRA assotsiatsiyasidanman, bu — nodavlat notijorat tashkilot. «Yoshlar daftari» jamg'armasining ijtimoiy loyihalarga granti bo'yicha to'rt savolim bor. Bu — kamida uch yoshga ish beradigan loyihaga 60 bazaviy hisoblash miqdorigacha beriladigan grant, Vazirlar Mahkamasining 462-son qarorida yozilgan.
+«Assalomu alaykum. Men UZTIRA assotsiatsiyasidanman, bu — nodavlat notijorat tashkilot. «Yoshlar daftari» jamg'armasining ijtimoiy loyihalarga granti bo'yicha besh savolim bor. Bu — kamida uch yoshga ish beradigan loyihaga 60 bazaviy hisoblash miqdorigacha beriladigan grant, Vazirlar Mahkamasining 462-son qarorida yozilgan.
 
 1. 2027-yilda Nurafshonda bu grantga pul ajratilganmi va loyiha qaysi kungacha olinadi?
 2. Loyihani bizdek nodavlat notijorat tashkilot bera oladimi yoki faqat yoshning o'zimi?
 3. Loyihani yoshning o'zi bersa, u ish bilan ta'minlanadigan uch kishining biri hisoblanadimi yoki yana uch yosh kerakmi?
 4. Tayyor shakl bormi va yoshlarning ishi nima bilan tasdiqlanadi: o'zini o'zi band qilish yozuvimi yoki mehnat shartnomasimi?
+5. Bitta tashkilot shu yili ayollar va yoshlar jamg'armasidan alohida grant ola oladimi?
 
 Rahmat. Lavozimingizni yozib qo'ysam bo'ladimi?»
-
-Vaqt bo'lsa, yana bittasi: «Bitta tashkilot shu yili ayollar va yoshlar jamg'armasidan alohida grant ola oladimi?»
 
 | Javob | Nima qilamiz |
 |---|---|
@@ -23,11 +22,12 @@ Vaqt bo'lsa, yana bittasi: «Bitta tashkilot shu yili ayollar va yoshlar jamg'ar
 | 2. «Tashkilot bera oladi» | A; yozma javob ham so'raladi |
 | 2. «Faqat yoshning o'zi» | B |
 | 2. «Bilmayman» | yozma so'rov (2-bo'lim) va yurist fikri |
-| 3. «Yana uch yosh kerak» | B da jamoa to'rt kishi bo'ladi, jihoz o'zgarmaydi; bir yoshga 6-oydan taxminan 1,58 mln so'm qoladi, 1-shaklga to'rtinchi imzo qo'shiladi |
+| 3. «Yana uch yosh kerak» | B da jamoa to'rt kishi bo'ladi, jihoz o'zgarmaydi; bir yoshga 6-oydan taxminan 1,51 mln so'm qoladi, 1-shaklga to'rtinchi imzo qo'shiladi |
 | 4. «Shakli bor» | shaklni so'rab olamiz, matn unga ko'chiriladi |
-| 4. «Faqat mehnat shartnomasi» | A bo'yicha yurist va buxgalter javobi kutiladi (01); B da yosh ikki kishini ishga ola oladimi, bo'limdan so'raladi |
+| 4. «Faqat mehnat shartnomasi» | A topshirilmaydi; B da uch yoshning o'zini o'zi band qilishi tan olinmasa — to'xtaymiz (06) |
+| 5. «Ikkalasiga mumkin emas» | yoshlar loyihasini yoshning o'zi beradi (B) |
 
-Javoblar va aytgan odamning lavozimi (ismi emas) 01 ga yoziladi.
+Javoblar va aytgan odamning lavozimi (ismi emas) SAVOLLAR.md dagi 22-savolga, keyin 01 ga yoziladi.
 
 ## 2. Yozma so'rov: og'zaki javob aniq bo'lmasa
 

@@ -5,41 +5,36 @@
 | Tanlov | [Ijtimoiy loyihalarga grant](../../imkoniyatlar/2027-04-30-yoshlar-daftari-loyiha-granti.md) |
 | Summa | 25 380 000 so'm — TAXMINIY (chegara 26 400 000) |
 | Muddat | 2027-yil 28-aprel (nizomda 30-aprel) |
-| Yutish ehtimoli | o'rta: raqobat bitta mahalla ichida, pul bor-yo'qligi noma'lum |
-| Tayyorlik | matn, smeta, shakllar tayyor; mahalla, xona, uch yosh yo'q |
-| Donor ko'zi bilan tekshiruv | hali baholanmagan |
+| Yutish ehtimoli | o'rta: pul borligi noma'lum |
+| Baho | birinchi baho: 63 ball; matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 87 ball (baholovchi hisobi) |
+
+**Taxminiy sonlar:** matnda 1 ta `[TAXMIN]` son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
 
 ## Birinchi qadam: 11–15-yanvar
 
-Nurafshon shahar yoshlar ishlari bo'limidan so'rang ([tayyor savollar](10-kuzatuv-xati.md)): **2027-yilga pul bormi** va **nodavlat notijorat tashkilot (NNT) qatnasha oladimi**. Javob bo'lmasa — Yoshlar ishlari agentligining 1093 raqami, keyin viloyat boshqarmasiga yozma so'rov. Javobni chatga yoki 01 ga yozing.
+Shahar yoshlar ishlari bo'limidan (telefoni — hokimlikdan) [besh savolni](10-kuzatuv-xati.md) so'rang: avvalo **2027-yilga pul bormi** va **tashkilot qatnasha oladimi**. Javob bo'lmasa — 1093. Javobni [SAVOLLAR.md](../../SAVOLLAR.md) 22-savolga yozing: sana va lavozim, ismsiz.
 
-**15-fevral, qaror:** pul yo'q — to'xtaymiz; NNT mumkin — UZTIRA beradi (A); mumkin emas — yoshning o'zi beradi (B).
-
-## Nega shu fond
-
-Ikki hujjat yetadi, o'z hissa so'ralmagan. Natija yoshlar bandligi bo'yicha birinchi dalilingiz bo'ladi.
+**15-fevral:** pul yo'q — to'xtaymiz; tashkilot mumkin — UZTIRA beradi (A), natija assotsiatsiya nomiga yoziladi; mumkin emas yoki yurist to'siq topsa — yoshning o'zi (B).
 
 ## Loyiha
 
-Kambag'al oiladagi uch yosh do'kon, kafe va xo'jaliklarga telefonda video oladi, sahifasini yuritadi. 40 soat amaliyot, 3-oydan mijozlar, 6-oydan har biriga oyiga o'rtacha 2,1 mln so'm (soliqdan oldin). Markazlaringizga pul o'tmaydi.
+Kambag'al oiladagi uch yosh do'kon va xo'jaliklarga video oladi, sahifasini yuritadi. 6-oydan har biriga oyiga 2,1 mln so'm, mijoz ko'paymasa 1,23 mln (soliqdan oldin).
 
-## Sizdan kerak
+## Sizdan kerak (ball bo'yicha)
 
-1. 11–15-yanvar: bo'lim javobi (01, «Birinchi qadam»).
-2. 1–5-fevral: yurist, buxgalter, ustav (01).
-3. 12-fevral: xona, kovorking 2027-yilda ishlaydimi (03, 2-bo'lim).
-4. 26-fevral: «Ayollar daftari»nikidan boshqa mahalla (03 boshi).
-5. 26-fevral: loyiha mas'uli (03, 4-bo'lim).
-6. 31-mart: uch yosh (03, 1-bo'lim).
-7. 9-aprel: 40 tadbirkor so'rovi (09, 3-shakl).
-8. 14-aprel: mentor (03, 4-bo'lim), uch do'kon narxi (05).
-
-## Yuborish qadamlari
-
-Bo'sh joylarni to'ldiring, 26–27-aprelda yoshlar yetakchisiga bering, qabul belgisini oling, 28-aprelda platformani tekshiring. Hech narsa hali yuborilmagan.
+1. Bo'lim javobi (01, «Birinchi qadam»).
+2. 40 tadbirkor so'rovi (03, 3-bo'lim; 09, 3- va 4-shakl).
+3. Kovorking hisoboti, yoshlar soni (03, 4-bo'lim).
+4. Bepul xona, ish kunlari, kompyuteri (03, 2-bo'lim).
+5. Mahalla, tadbirkorlar, ishsiz yoshlar soni (03 boshi, 1- va 3-bo'lim).
+6. Uch do'kon narxi (05, 1-izoh).
+7. Mentor va mas'ul (03, 4-bo'lim); mas'ul tajribasi — jadvalning 9-qatori.
 
 ## Zaif joylari
 
-- Mijoz soni va narx — taxmin. 8 ta yozma niyat bo'lmasa, topshirmang.
-- Yoshlar bandligida tajribangiz ko'rsatilmagan, 12 oylik kuzatuv haqsiz.
+- Oylik xizmatga 8 ta yozma niyat bo'lmasa, topshirmang: baho hisobi ham kuchga kirmaydi.
+- Bir martalik buyurtmasiz bir yoshga 0,86 mln so'm qoladi.
+- Yoshlar bandligida tajribangiz ko'rsatilmagan.
 - Telefonlar «shaxsiy buyum» ko'rinishi mumkin (08).
+
+Hech narsa yuborilmagan.

@@ -65,7 +65,7 @@ Bu davr xarajati loyihaga yozilmaydi. Vazirlik javobi martga qolsa, boshlanish i
 | Yakuniy uchrashuv | — | — | — | 1 | 1 |
 | **Jami** | **7** | **7** | **6** | **2** | **22** |
 
-Axborot uchrashuvlari bandlik bo'limi yoki hamkor tashkilotning zinasiz kiriladigan xonasida, huquq kunlari va yakuniy uchrashuv ijaraga olingan zinasiz zalda o'tadi (B7). Tarjimon axborot uchrashuvi va huquq kunlarining hammasida bo'ladi. Har tadbir haqida sayt yoki ijtimoiy tarmoqda xabar beriladi, ism va surat faqat rozilik bilan chiqadi. Talab qilinadigan tadbirlar haqida adliya organiga kamida 10 kun oldin xabar beriladi ([tadbirlar haqidagi nizom](https://lex.uz/mact/-3775212)).
+Axborot uchrashuvlari bandlik bo'limi yoki hamkor tashkilotning zinasiz kiriladigan xonasida, huquq kunlari va yakuniy uchrashuv ijaraga olingan zinasiz zalda o'tadi (B7). Tarjimon axborot uchrashuvlari, huquq kunlari va yakuniy uchrashuvda ham bo'ladi. Zal zinasiz va aravachada kirsa bo'ladigan hojatxonali bo'ladi, tengdosh maslahatchi oldindan ko'radi. uztira.uz dagi sahifa va varaqlar e'londan oldin ekran o'qiydigan dasturda sinaladi. Har tadbir haqida sayt yoki ijtimoiy tarmoqda xabar beriladi, ism va surat faqat rozilik bilan chiqadi. Talab qilinadigan tadbirlar haqida adliya organiga kamida 10 kun oldin xabar beriladi ([tadbirlar haqidagi nizom](https://lex.uz/mact/-3775212)).
 
 ## Haftalik tartib
 

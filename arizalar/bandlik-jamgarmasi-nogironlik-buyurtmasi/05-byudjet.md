@@ -15,13 +15,13 @@ Qo'llangan qoidalar: 203-son qarorning 3-bandida buyurtma miqdori — 200 bazavi
 | A3 | Buxgalter | kun | 15 | 380 000 | 5 700 000 | N03: yarim stavka oyiga 4 000 000 ÷ 10,5 kun ≈ 381 000; oyiga 1,5 kun; 4- va 8-ishlar | TAXMINIY |
 | B1 | Yo'lkira, kelgan kuni uchun | kishi/kun | 300 | 15 000 | 4 500 000 | N15; kurs kunlari 6 kishi × 40 = 240, maslahat va uchrashuv kunlari 60; 4-ish; shartli satr (1-izoh) | TAXMINIY |
 | B2 | Hamroh yoki taksi, kursga borib-kelish | kishi/kun | 120 | 45 000 | 5 400 000 | 3 kishi × 40 kun; kuniga 3 soat × 15 000: 405-son qaror me'yori 2 200 000 ÷ 168 soat ≈ 13 100, ustiga 12 foiz ijtimoiy soliq; 4-ish; shartli satr (1-izoh) | TAXMINIY |
-| B3 | Imo-ishora tili tarjimoni | soat | 50 | 150 000 | 7 500 000 | N08; 3 kishi × 11 soat = 33 (suhbat, reja, markaz ko'rish, yurist, ish suhbati), 7 tadbir × 2 soat = 14, videolar 3; 2-, 3-, 6- va 7-ishlar | TAXMINIY |
+| B3 | Imo-ishora tili tarjimoni | soat | 50 | 150 000 | 7 500 000 | N08; 3 kishi × 8 soat = 24 (suhbat 2, reja 2, markaz ko'rish 1, yurist 1, ish suhbati 2), 8 tadbir × 2 soat = 16 (4 axborot uchrashuvi, 3 huquq kuni, yakuniy uchrashuv), Loyiha kengashi 4 × 2 soat = 8 (a'zo so'rasa, bo'lmasa yakka qabullarga), videolar 2; 1–3-, 6- va 7-ishlar | TAXMINIY |
 | B4 | Yurist | soat | 36 | 150 000 | 5 400 000 | N30; 24 yozma javob × 1 soat, umumiy yozma tushuntirish 4, 3 huquq kuni × 2, nizolar 2; 6-ish | TAXMINIY |
 | B5 | Mentor: o'z ishini boshlash | soat | 48 | 100 000 | 4 800 000 | N06 narxida; 8 kishi × 6 soat; 5-ish | TAXMINIY |
 | B6 | Loyiha kengashi a'zolariga haq | kishi/yig'ilish | 16 | 100 000 | 1 600 000 | N43: 2 soat, yo'lkira bilan; 4 kishi × 4 yig'ilish; 1-ish | TAXMINIY |
 | B7 | Zinasiz kiriladigan zal | kun | 4 | 600 000 | 2 400 000 | N44; 3 huquq kuni (ikkitasi ish beruvchilar uchrashuvi bilan bir kunda) va yakuniy uchrashuv; 6- va 7-ishlar | TAXMINIY |
 | B8 | Uch qisqa video, taglavha bilan | 10 daqiqa | 1 | 1 500 000 | 1 500 000 | N18; uchala video birga 10 daqiqa; 6-ish | TAXMINIY |
-| D1 | E'lon: katta harfli varaqa, ijtimoiy tarmoq | oy | 0,5 | 3 000 000 | 1 500 000 | N21 ning yarmi; 1–3-oy; 2-ish | TAXMINIY |
+| D1 | Topish va e'lon: hamkor tashkilot xizmati, katta harfli varaqa va ijtimoiy tarmoq bilan | oy | 0,5 | 3 000 000 | 1 500 000 | N21 ning yarmi; haq hamkor tashkilotga shartnoma bo'yicha to'lanadi; 1–3-oy; 2-ish | TAXMINIY |
 | D2 | Mustaqil mutaxassis | kun | 4 | 900 000 | 3 600 000 | N04; 3- va 6-oyda 1 kundan, 10-oyda 2 kun; 8-ish | TAXMINIY |
 | E1 | Ma'muriy xarajat: to'g'ridan-to'g'ri xarajatning 7 foizi | foiz | 7 | 817 000 | 5 719 000 | 81 700 000 so'mning 1 foizi × 7; umumiy qoida, taklif; tarkibi 4-izohda | TAXMINIY |
 | | **Jami** | | | | **87 419 000** | | TAXMINIY |
@@ -38,7 +38,7 @@ N02 kabi kodlar — assotsiatsiyaning ichki narx jadvalidagi raqam: hammasi ishc
 | E. Ma'muriy xarajat | 5 719 000 | 6,5 |
 | **Jami** | **87 419 000** | **100** |
 
-Moslashtirish (B2, B3, B7) — 15 300 000 so'm, jamining 17,5 foizi. Mustaqil tekshiruv (D2) — to'g'ridan-to'g'ri xarajatning 4,4 foizi.
+Moslashtirish (B2, B3: hamroh yoki taksi, tarjimon) — 12 900 000 so'm, jamining 14,8 foizi; zinasiz zal (B7) yana 2 400 000 so'm. Mustaqil tekshiruv (D2) — to'g'ridan-to'g'ri xarajatning 4,4 foizi.
 
 ## Davrlar bo'yicha xarajat va to'lov
 
@@ -96,7 +96,7 @@ Bir odamga — 3 735 192 so'm: asosiy variantdagidan (3 642 458 so'm) 2,5 foiz q
 
 ## Izohlar
 
-1. **Shartli satrlar: yo'lkira va hamroh.** Topshirishdan oldin vazirlikdan so'raladi: vaucher narxiga yo'lkira kiradimi, bu xarajatlar 3-banddagi buyurtmaga to'g'ri keladimi [TEKSHIRILSIN]. Yo'lkira vaucherga kirsa, kurs kunlari yo'lkirasi (240 × 15 000) ma'muriy ulushi bilan, jami 3 852 000 so'm chiqariladi, taklif 83 567 000 so'm bo'ladi. B1 va B2 to'liq chiqarilsa — 76 826 000 so'm. 341-son yo'lidagi yoshga yo'lkira yozilmaydi: uni davlat alohida to'laydi.
+1. **Shartli satrlar: yo'lkira va hamroh.** Topshirishdan oldin vazirlikdan so'raladi: vaucher narxiga yo'lkira kiradimi, bu xarajatlar 3-banddagi buyurtmaga to'g'ri keladimi [TEKSHIRILSIN]. Yo'lkira vaucherga kirsa, kurs kunlari yo'lkirasi (240 × 15 000) ma'muriy ulushi bilan, jami 3 852 000 so'm chiqariladi, taklif 83 567 000 so'm bo'ladi. B1 va B2 to'liq chiqarilsa — 76 826 000 so'm. Taksi narxi alohida olinadi: [EGASI TO'LDIRADI: borib-kelish narxi, manba, sana]; 45 000 so'mdan qimmat bo'lsa, kunlar kamayadi, jami 5 400 000 so'm o'zgarmaydi. 341-son yo'lidagi yoshga yo'lkira yozilmaydi: uni davlat alohida to'laydi.
 2. **Nima so'ralmaydi:** kurs haqi, dars materiali, imtihon, sinf va ofis ijarasi, noutbuk va boshqa jihoz, ta'mir, mikrogrant, raisga haq, ish beruvchiga haq, ovqat. Tarjimon satri (B3) kursning o'ziga yetmaydi: 120 soatlik bitta kurs 18 000 000 so'm turadi.
 3. **Narx takliflari.** Topshirishdan oldin tarjimon, yurist, zal, video va mustaqil mutaxassis bo'yicha kamida uchtadan taklif olinadi, xodim haqi bozordagi haq bilan solishtiriladi: [EGASI TO'LDIRADI: narx takliflari va ish haqi solishtirmasi, manbasi va sanasi; farq qilsa, jadval qayta hisoblanadi]. Birorta taklif rais bilan bog'liq tashkilotdan olinmaydi.
 4. **Ma'muriy xarajat tarkibi (TAXMINIY):** aloqa va bank — 4 000 000 so'm (N42, 10 oy × 400 000); koordinator va maslahatchining shahar ichidagi yo'li — 900 000 so'm (60 kun × 15 000, N15 narxida); katta harfli va ovozli nusxalar, chop etish, kantselyariya — 819 000 so'm. Jami 5 719 000 so'm.

@@ -4,7 +4,7 @@ Taklifga 6-ilova. 1–6-qatorlar nizomning 30³-bandidan, qolgani taklifni kucha
 
 | № | Hujjat | Talab | Til va shakl | Holat | Qayerdan olinadi |
 |---|---|---|---|---|---|
-| 1 | Taklif shakli (nizom, 2²-ilova) | majburiy | o'zbek, asl shaklda | matni tayyor (03, A qism), 8–11-maydonlar egasidan | asl shakl nizom sahifasidan ko'chiriladi |
+| 1 | Taklif shakli (nizom, 2²-ilova) | majburiy | o'zbek, asl shaklda | matni tayyor (03, A qism), 8–10-maydonlar egasidan, 11-maydon taxminiy, aniqlanadi | asl shakl nizom sahifasidan ko'chiriladi |
 | 2 | Buyurtma asosi va ishlar tavsifi | majburiy | o'zbek | matni tayyor (03, B qism; 04–08) | shu papka |
 | 3 | Davlat ro'yxatidan o'tganlik guvohnomasi | majburiy | nusxa | noma'lum | egasida |
 | 4 | Ustav, hamma o'zgartirishlari bilan | majburiy | nusxa | noma'lum | egasida; nogironlik yoki ijtimoiy himoya maqsadi va hudud tekshiriladi |
@@ -15,10 +15,10 @@ Taklifga 6-ilova. 1–6-qatorlar nizomning 30³-bandidan, qolgani taklifni kucha
 | 9 | Raisning bayonoti: qaysi markazlar bilan bog'liqligi, ularga yo'llanma berilmasligiga roziligi | ixtiyoriy | imzolangan | hali olinmagan | [siyosat loyihasi](../../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md), 5-ilova |
 | 10 | Boshqaruv organi bayonnomasi: taklif, qaytarish manbasi, mustaqil mutaxassis bo'yicha raissiz qaror | ixtiyoriy | imzolangan | hali olinmagan | [bayonnoma namunasi](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md) |
 | 11 | Yurist javobi: ruxsatnoma, birinchi buyurtma, vasiylikdagi yosh roziligi | ixtiyoriy | yozma | hali olinmagan | savollar — 01-fayl |
-| 12 | Koordinator, tengdosh maslahatchi, yurist, buxgalter ma'lumoti | ixtiyoriy | ismsiz, lavozim va tajriba | noma'lum | [jamoa shakli](../../tashkilot/namunalar/06-jamoa-malumoti.md) |
+| 12 | Koordinator, tengdosh maslahatchi, yurist, buxgalter ma'lumoti | ixtiyoriy | ismsiz, lavozim va tajriba | noma'lum; 03 dagi tajriba yillari taxminiy, aniqlanadi | [jamoa shakli](../../tashkilot/namunalar/06-jamoa-malumoti.md) |
 | 13 | Narx takliflari va ish haqi solishtirmasi | ixtiyoriy | yozma, sanasi bilan | hali olinmagan | yetkazib beruvchilardan |
 | 14 | Birinchi buyurtma: qaror, shartnoma, qabul qilingan hisobot | ixtiyoriy | nusxa | qaror raqami ma'lum, nusxalar noma'lum | egasida |
-| 15 | Kovorking markazi natijalari | ixtiyoriy | 1–2 bet | noma'lum | [natijalar shakli](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
+| 15 | Kovorking markazi natijalari | ixtiyoriy | 1–2 bet | noma'lum; 03 dagi sonlar taxminiy, aniqlanadi | [natijalar shakli](../../tashkilot/namunalar/04-kovorking-natijalari.md) |
 | 16 | Ikki-uch ish beruvchining dastlabki xati: qaysi ish, qanday sharoit | ixtiyoriy | blankda | hali olinmagan | korxonalardan; ishga olish va'dasi so'ralmaydi |
 | 17 | Ichki tartib hujjatlari | ixtiyoriy | tasdiqlangan nusxa | loyihasi bor, tasdiqlanmagan | [siyosatlar](../../tashkilot/siyosatlar/README.md) |
 

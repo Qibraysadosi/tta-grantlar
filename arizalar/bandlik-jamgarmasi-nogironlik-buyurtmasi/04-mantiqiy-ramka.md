@@ -12,7 +12,7 @@ Uch natija — 203-son qarorning 3-bandidagi uch ish. 1.3-natijaga davlat to'lay
 | 1.2 | Yosh markazlarni solishtirib, kursni boshlaydi | kamida ikki markazni solishtirib, kursni boshlaganlar | 0 | 15 kishi | solishtirish varag'i, markaz ro'yxati | vaucher nafaqa oladigan yoshga ham beriladi |
 | 1.3 | Yosh kursni tashlab ketmaydi | kursni tugatganlar | 0 | 10 kishi | markaz hujjati | kurs 3 oy atrofida davom etadi |
 | 1.4 | Kerakli sharoit vaqtida ta'minlanadi | 10 ish kunida bajarilgan sharoit so'rovlari | 1-oyda o'lchanadi | 90 foiz | so'rovlar jadvali | tarjimon va hamroh topiladi |
-| **2-natija** | **Yosh tadbirkorlik yoki o'zini o'zi band qilishga, ishga jalb etiladi** (3-band, 2-ish) | | | | | |
+| **2-natija** | **Yosh tadbirkorlik yoki o'zini o'zi band qilishga, ishga jalb etiladi** (3-band, 2-ish; yollanma ish — PQ-57, 12-band, vazirlik tasdig'i bilan) | | | | | |
 | 2.1 | Yosh daromad boshlaydi | uchala shartga mos hujjatli daromad boshlaganlar | 0 | 8 kishi: taxminan yarmi o'z ishi, yarmi yollanma ish | ish hujjati ko'rilgani, vazirlik tasdig'i | odam rasmiy ishlashga rozi |
 | 2.2 | Dastlabki uch oyda daromadini saqlaydi | uch oydan keyin ham ishlayotganlar | 0 | uch oyi to'lgan 4 kishidan 3 nafari | aloqa jurnali, hujjat | ish beruvchi va'da qilingan haqni to'laydi |
 | **3-natija** | **Yosh ijtimoiy ta'minot va mehnat huquqini biladi** (3-band, 3-ish) | | | | | |

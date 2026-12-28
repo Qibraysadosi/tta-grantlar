@@ -9,11 +9,11 @@
 | | |
 |---|------------|
 | Kim beradi | O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA), nodavlat notijorat tashkilot |
-| Qayerda | Toshkent viloyati, Nurafshon shahri, [EGASI TO'LDIRADI: mahalla nomi; «Ayollar daftari» loyihasi beriladigan mahalladan boshqasi] |
+| Qayerda | Toshkent viloyati, Nurafshon shahri, [EGASI TO'LDIRADI: mahalla nomi; assotsiatsiyaning salon loyihasi (A) berilgan mahalladan boshqasi; ayollarning o'zi bergan arizalar (B) to'siq emas] |
 | Nima ochiladi | uch ish joyli video xizmati: do'kon, kafe, usta va xo'jaliklarga telefonda video oladi, internetdagi sahifasini yuritadi |
 | So'raladigan pul | 25 380 000 so'm — TAXMINIY |
 | Muddat | 6 oy, keyin 12-oyda yana bir tekshiruv. Oylar pul tushgan oydan sanaladi |
-| Kutilgan natija | uch yosh haftasiga kamida 20 soat ishlaydi, 6-oydan har biriga oyiga o'rtacha 2,1 mln so'm qoladi (soliqdan oldin) |
+| Kutilgan natija | uch yosh haftasiga kamida 20 soat ishlaydi, 6-oydan bir yoshga oyiga o'rtacha 2,1 mln so'm, mijoz ko'paymasa — 1,23 mln so'm qoladi (soliqdan oldin) |
 
 ### 1. Kambag'al oiladagi yoshlarga doimiy ish
 
@@ -24,7 +24,7 @@ Mahallada: [EGASI TO'LDIRADI: ishsiz yoshlar va «Yoshlar daftari»ga kiritilgan
 
 **Kimlar ishlaydi.** Loyiha 18–30 yoshli uch kishiga mo'ljallangan: *mobilograf* (video va montaj), *sahifa yurituvchi* (matn, joylash, xaridorga javob), *yordamchi* (chiroq, ovoz, buyurtma va pul daftari). [EGASI TO'LDIRADI: tanlangandan keyin har biri haqida bitta qator — oilasining ahvoli, kasbni qayerda o'rgangani, qancha ishlagani; ism faqat qog'oz nusxada].
 
-**Qanday tanlanadi.** Mahallada 10 kunlik e'lon, keyin haqiqiy do'kon uchun qisqa video bilan bir kunlik sinov. Shart to'rtta: shu mahallada yashaydi, oilasi kambag'al (yoshlar yetakchisi tasdiqlaydi), doimiy ishi yo'q, 12 oy ishlay oladi. Baho — 10 ball: ish 4, muomala 3, vaqtida kelish 3. Teng bo'lsa, nogironligi bor yosh oldin olinadi. Yoshlar yetakchisi, mahalla ijtimoiy xodimi va loyiha mas'uli baholaydi. Ikki yosh zaxirada turadi: kim ketsa, o'rni 30 kunda to'ldiriladi.
+**Qanday tanlanadi.** Mahallada 10 kunlik e'lon, keyin haqiqiy do'kon uchun qisqa video bilan bir kunlik sinov. Shart to'rtta: shu mahallada yashaydi, oilasi kambag'al (yoshlar yetakchisi tasdiqlaydi), doimiy ishi yo'q, 12 oy ishlay oladi. Baho — 10 ball: ish 4, muomala 3, vaqtida kelish 3. Teng bo'lsa, nogironligi bor yosh oldin olinadi. Sinov ishini loyiha mas'uli, mentorlikka nomzod va do'kon egasi baholaydi. Yoshlar yetakchisi va ijtimoiy xodim faqat shartga moslikni tasdiqlaydi, baho qo'ymaydi: ular loyihani keyin «mahalla yettiligi»da ham ko'rishi mumkin [TEKSHIRILSIN: «yettilik» tarkibi]. Oila kambag'al ekani ro'yxatdagi yozuv bilan tasdiqlanadi [TEKSHIRILSIN: qaysi hujjat, ijtimoiy xodimdan]. [EGASI TO'LDIRADI: 31-martdan keyin — nechta yosh murojaat qilgani, nechtasi sinovga kelgani, sinov sanasi; gap o'tgan zamonga o'tkaziladi]. Ikki yosh zaxirada turadi: kim ketsa, o'rni 30 kunda to'ldiriladi.
 
 **Ish rasmiy bo'ladi:** o'zini o'zi band qilgan shaxs sifatidagi yozuv yoki mehnat shartnomasi bilan. [EGASI TO'LDIRADI: bo'lim tan oladigan bittasi qoldiriladi]. Ish joylari kamida 12 oy saqlanadi, bu muddatni o'zimiz belgiladik.
 
@@ -51,28 +51,34 @@ Mahallada: [EGASI TO'LDIRADI: ishsiz yoshlar va «Yoshlar daftari»ga kiritilgan
 | **Qoladi, soliqdan oldin** | **4 140 000** | **6 300 000** | **3 690 000** |
 | **Bir yoshga** | **1 380 000** | **2 100 000** | **1 230 000** |
 
+**Hisob qayerda sinadi (TAXMINIY).** Bir martalik buyurtma bo'lmasa, uchta oylik mijoz bilan bir yoshga 0,86 mln so'm qoladi; narx 15 foiz past bo'lsa, oxirgi ustunda 0,99 mln chiqadi. Shuning uchun narx ham, oylik mijoz soni ham topshirishdan oldin so'rov bilan tekshiriladi.
+
 Soliq va oila nafaqasiga ta'siri yosh rozilik berishidan oldin tushuntiriladi [TEKSHIRILSIN: buxgalter va ijtimoiy xodimdan].
 
-**Mijoz yetadimi.** Boshlashga uchta oylik mijoz kerak. 40 tadbirkor so'rovida kamida 8 ta yozma niyat bo'lishi shart: yarmi keladi deb hisoblaymiz, to'rttadan bittasi — zaxira. Natija: [EGASI TO'LDIRADI: nechta yozma niyat; shulardan nechtasi oxirgi bir yilda video yoki reklamaga pul to'lagan; aytilgan o'rtacha narx]. Ko'payish uchun jamoa 3–5-oylarda haftasiga beshta, jami taxminan 60 ta yangi tadbirkorga boradi.
+1–2-oylarda daromad bo'lmaydi: xarid, amaliyot va uchta bepul namuna. 3–5-oylarda haq to'lanadigan ish haftasiga 14 soatcha, qolgan vaqt mijoz izlashga ketadi. Buni yosh rozilik berishidan oldin biladi.
+
+**Mijoz yetadimi.** Boshlashga uchta oylik mijoz kerak. 40 tadbirkor so'rovida kamida 8 tasi oylik xizmatga, oyiga 1 200 000 so'mdan kam bo'lmagan narxga yozma niyat bildirishi shart: yarmi keladi deb hisoblaymiz, to'rttadan bittasi — zaxira. Natija: [EGASI TO'LDIRADI: oylik va bir martalik niyatlar soni alohida; nechtasi oxirgi bir yilda video yoki reklamaga pul to'lagan; aytilgan o'rtacha narx]. 6-oy oxirigacha 5 ta oylik mijoz va 13 ta bir martalik buyurtma kerak. O'n suhbatdan bittasi mijoz bo'ladi deb olamiz (TAXMINIY), shuning uchun jamoa 3–5-oylarda haftasiga o'nta, jami taxminan 120 ta tadbirkorga boradi, qo'shni mahallalarga ham. So'rov 4 ta, tashriflar 12 ta mijoz beradi, qolgan 2 tasi — qayta buyurtma. Oylik mijozdan biri ketsa, yana o'nta tashrif qilinadi.
 
 ### 4. Tashabbuskor tajribasi
 
 - **Davlat puli bilan ishlash.** Assotsiatsiya 2021-yilda ro'yxatdan, 2022-yilda qayta ro'yxatdan o'tgan. 2026-yilda uning Toshkent viloyati bo'linmasi 340 000 000 so'mlik davlat ijtimoiy buyurtmasini 8 ariza ichidan yutgan ([rasmiy sahifa][t118]): bu — nodavlat tashkilotlar va yoshlar uchun «Hamkorlik maydoni» markazi (kovorking), ochilish marosimi 29-sentabrda bo'lgan. [EGASI TO'LDIRADI: hisobot qabul qilinganmi, sanasi; markazdan foydalangan yoshlar soni].
 - **Yoshlarga ish ochish — biz uchun yangi ish,** shuning uchun bitta jamoadan boshlaymiz.
-- **Mentor:** kamida uch yil haq olib ishlagan mustaqil mobilograf. [EGASI TO'LDIRADI: tajribasi, uchta ishi, yozma roziligi]. **Mas'ul:** [EGASI TO'LDIRADI: lavozimi va tajribasi; rais bo'lmaydi], loyihadan haq olmaydi.
+- **Ikki jamg'armaga ariza.** Shu yili assotsiatsiya ayollar va yoshlar jamg'armalariga alohida ariza beradi: «Ayollar daftari» tanloviga uch ayollik salon loyihasi tayyorlangan [EGASI TO'LDIRADI: topshirildimi va natijasi, 8-martdan keyin; topshirilmagan bo'lsa, shu band o'chiriladi]. Mahallasi, odamlari, xonasi va jihozi boshqa. Mas'ul: [EGASI TO'LDIRADI: boshqa odam yoki o'sha odam; ikkala loyihaga haftasiga necha soat].
+- **Mentor:** kamida uch yil haq olib ishlagan mustaqil mobilograf. [EGASI TO'LDIRADI: tajribasi, uchta ishi, yozma roziligi]. **Mas'ul:** loyiha yuritish tajribasi [TAXMIN 4 · rahbar_tajriba] yil, lavozimi — [EGASI TO'LDIRADI: lavozimi]; rais bo'lmaydi, loyihadan haq olmaydi.
 - **Bog'liqlik.** Assotsiatsiya raisi ayrim o'quv markazlariga rahbarlik qiladi yoki ular bilan bog'liq. Bu markazlar davlat vaucheri hisobidan mobilografiya va marketingga ham o'qitadi. Loyihadan ularga pul o'tmaydi, mentor va hisobchi ularda ishlamaydi. Yoshlar, mentor va do'konni tanlashda rais qatnashmaydi, yoshning qayerda o'qigani hisobga olinmaydi.
 
 ### 5. Mehnat sharoiti va haq
 
 - **Vaqt:** haftasiga 5 kun, kuniga 5 soat, kunduzi. Mijozga ikki kishi boradi.
-- **Haq:** xarajatdan qolgan pul uchga teng bo'linadi, bu qoidani uch yosh oldindan imzolaydi. Assotsiatsiya va mentor ulush olmaydi. 6-oydan bir soat ishga taxminan 19 400 so'm to'g'ri keladi.
+- **Xona** haftada besh kundan kam ochiq bo'lsa, qolgan kunlari montaj uyda qilinadi.
+- **Haq:** xarajatdan qolgan pul uchga teng bo'linadi, bu qoidani uch yosh oldindan imzolaydi. Assotsiatsiya va mentor ulush olmaydi. 6-oydan bir soat ishga taxminan 19 400 so'm to'g'ri keladi. Eng kam ish haqi to'liq hafta uchun oyiga [TEKSHIRILSIN: PF-115] so'm. Bizda rejadagi 25 soatlik hafta uchun bir yoshga 3–5-oylarda 1,38 mln, 6-oydan 2,1 mln so'm (TAXMINIY, soliqdan oldin).
 - **Kelishuv yozma:** nima, qachon, har yoshga qancha. Bir martalik ishda haqning yarmi oldindan olinadi.
 - **Nogironligi bor yosh:** montaj va sahifa yuritish o'tirib qilinadi, haftada ikki kun uydan ishlash mumkin. Rampa, tutqich va yordamchi vosita smetada bor (1 500 000 so'm).
 - **Rozilik va shikoyat:** odam faqat roziligi bilan, bola ota-onasining yozma roziligi bilan suratga olinadi. Shikoyat yoshlar yetakchisiga aytiladi.
 
 ### 6. O'rgatish imkoni
 
-Kasbi yo'q yosh ham ishga olinadi. 2-oyda, ish boshlanishidan oldin, 28 akademik soat amaliyot bo'ladi: 12 soat uchalasi mentor bilan (kadr, yorug'lik, ovoz, sahifa), 8 soat yordamchi mentor bilan (montaj), 8 soat uchalasi mustaqil hisobchi bilan (narx, kelishuv, chek, daftar). Oxirida har yosh sinov ishini mentor va do'kon egasiga topshiradi. 3–5-oylarda mentor haftada bir soat haqiqiy buyurtmalarni ko'radi (12 soat). 6-oyda yordamchi 8 videoni o'zi montaj qiladi.
+Kasbi yo'q yosh ham ishga olinadi. Uch yosh 2-oyning birinchi haftasida rasmiylashadi, shundan keyin 28 akademik soat amaliyot o'tadi: jamg'arma puli ishga olinganlarni o'qitishga beriladi: 12 soat uchalasi mentor bilan (kadr, yorug'lik, ovoz, sahifa), 8 soat yordamchi mentor bilan (montaj), 8 soat uchalasi mustaqil hisobchi bilan (narx, kelishuv, chek, daftar). Oxirida har yosh sinov ishini mentor va do'kon egasiga topshiradi. 3–5-oylarda mentor haftada bir soat haqiqiy buyurtmalarni ko'radi (12 soat). 6-oyda yordamchi 8 videoni o'zi montaj qiladi.
 
 Bu kasb kursi emas: to'liq kursni yosh davlat hisobidan alohida o'qiydi, markazni o'zi tanlaydi.
 
@@ -80,14 +86,14 @@ Bu kasb kursi emas: to'liq kursni yosh davlat hisobidan alohida o'qiydi, markazn
 
 | Natija | Qachon | Qanday tekshiriladi |
 |--------------|----|--------|
-| 3 yosh amaliyotni tugatadi va rasmiy ish boshlaydi | 2-oy oxiri | sinov varag'i, ish hujjati |
+| 3 yosh rasmiylashadi va amaliyotni tugatadi | 2-oy | sinov varag'i, ish hujjati |
 | Oyiga 3 oylik va 3 bir martalik mijoz, bir yoshga o'rtacha 1,38 mln so'm | 3–5-oylar | kelishuvlar, kirim-chiqim daftari |
 | Oyiga 5 oylik va 4 bir martalik mijoz, bir yoshga o'rtacha 2,1 mln so'm | 6-oy | kelishuvlar, kirim-chiqim daftari |
 | Loyihadan 6 oy keyin 3 ish joyi band, boshlagan yoshlarning kamida 2 nafari ishlayapti | 12-oy | yoshlar yetakchisi va mas'ul joyida ko'radi |
 
-**Mijoz kam bo'lsa.** 3-oy oxirida oylik mijoz ikkitadan kam bo'lsa, narx va xizmat turi qayta ko'riladi. Ikki oy ketma-ket bir yoshga 1 mln so'mdan kam qolsa, mas'ul unga ish izlaydi, o'rni zaxiradagi yoshga o'tadi.
+**Mijoz kam bo'lsa.** 3-oy oxirida oylik mijoz uchtadan kam bo'lsa, narx va xizmat turi qayta ko'riladi. Ikki oy ketma-ket bir yoshga 1 mln so'mdan kam qolsa, mas'ul unga ish izlaydi, o'rni zaxiradagi yoshga o'tadi.
 
-**Jihoz kimniki.** 12 oy assotsiatsiya balansida turadi, yoshlar undan imzo bilan bepul foydalanadi; sotilmaydi, ijaraga berilmaydi. Keyin o'sha paytda ishlayotgan yoshlarga o'tkaziladi [TEKSHIRILSIN: tartibi va solig'i, yurist va buxgalterdan].
+**Jihoz kimniki.** 12 oy assotsiatsiya balansida turadi, yoshlar undan imzo bilan bepul foydalanadi; sotilmaydi, ijaraga berilmaydi. 12-oyda hamma jihoz bitta hujjat bilan o'sha paytda ishlayotgan uch yoshga birgalikda o'tkaziladi: kim keyin ketsa, jihoz jamoada qoladi [TEKSHIRILSIN: tartibi va solig'i, yurist va buxgalterdan]. Jamoa 12 oydan oldin tarqalsa, jihoz assotsiatsiyada qolmaydi: 30 kun ichida zaxiradagi yoshlarga, ular bo'lmasa, komissiya ko'rsatgan yoshga beriladi. Yangilash puli alohida daftarda yuritiladi, ketgan yoshga sarflanmagan ulushi qaytariladi.
 
 **Pul tugagach.** Internet, yo'lkira va yangi asbob tushumdan to'lanadi: har yosh oyiga 150 000 so'm ajratadi, 12-oy oxirigacha 3 150 000 so'm yig'iladi. Xona bepul bo'lmay qolsa, jamoa uydan ishlaydi. Assotsiatsiya 6-oygacha har oy keladi, 12-oyda yoshlar yetakchisi bilan tekshirib, komissiyaga bir betlik xat beradi.
 
@@ -107,12 +113,14 @@ Bo'sh shakllar 09-faylda. Quyida — ularni qanday to'ldirish namunasi.
 2. **Nimam bor.** Montajga yaraydigan noutbukim bor. Mahalla binosidan 12 kvadrat metrli xona 12 oyga bepul berilgan: birinchi qavatda, eshigi zinasiz, interneti bor.
 3. **Ixtisos, mijoz va daromad.** Mahallamiz issiqxonaga ixtisoslashgan: 60 xo'jalik pomidor va limon yetishtiradi, ko'pi uni bozorda ulgurji sotadi. 40 xo'jalik va do'konga bordik, 9 tasi oylik xizmatga yozma niyat bildirdi, ulardan 4 tasi o'tgan yili reklamaga pul to'lagan. Yarmi kelsa, to'rtta mijoz bo'ladi, boshlashga uchtasi yetadi. Oltinchi oyda oylik mijoz beshta, bir martaligi to'rtta bo'lsa, har birimizga taxminan 2,1 mln so'm qoladi (soliqdan oldin).
 4. **Tajribam.** Mobilografiya kursini 2026-yilda davlat vaucheri bilan bitirganman, guvohnomam bor. To'rt do'konga video qilib berganman.
-5. **Sharoit va haq.** Yo'lkira va internetni umumiy tushumdan to'laymiz, qolganini uchga teng bo'lamiz. Mijozga ikki kishi bo'lib boramiz. Jihoz mening nomimda bo'ladi, lekin uchalamiz undan 12 oy bepul foydalanamiz: buni yozib, imzo qo'yganmiz.
+5. **Sharoit va haq.** Yo'lkira va internetni umumiy tushumdan to'laymiz, qolganini uchga teng bo'lamiz. Mijozga ikki kishi bo'lib boramiz. Jihoz mening nomimda bo'ladi, lekin uchalamiz undan birga ishlagan davrimizda, kamida 12 oy bepul foydalanamiz: buni yozib, imzo qo'yganmiz.
 6. **Kimni o'rgataman.** Kasbi yo'q yigit avval mentor va hisobchi bilan mashq qiladi, keyin yonimda montajni o'rganadi.
+
+**Kim yordam berdi.** UZTIRA assotsiatsiyasi bepul maslahat berdi, loyihadan haq, ulush yoki jihoz olmaydi. Uning raisi men o'qigan markaz bilan bog'liq: ha.
 
 **Nima kerak.** Pul emas, jihoz va xizmat, jami 17 380 000 so'mlik (TAXMINIY). Noutbuk ro'yxatda yo'q: u o'zimda bor. Rampa va yordamchi vosita ham yo'q: xonamizda zina yo'q, jamoada bunday vosita kerak odam ham yo'q.
 
-**Kutilgan natija.** Ikkinchi oy oxirida uchalamiz rasmiy ish boshlaymiz. Oltinchi oyda beshta oylik mijozimiz bo'ladi. Bir yildan keyin ham uch ish joyi band bo'ladi.
+**Kutilgan natija.** Ikkinchi oy boshida uchalamiz rasmiylashamiz, oxirida mijoz bilan ish boshlaymiz. Oltinchi oyda beshta oylik mijozimiz bo'ladi. Bir yildan keyin ham uch ish joyi band bo'ladi.
 
 ## Manbalar
 

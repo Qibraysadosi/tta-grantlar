@@ -1,0 +1,11 @@
+code,group,line,unit,qty,unit_cost,total,currency,basis,mark
+A1,A,"OpenAI, ChatGPT Team with yearly billing: we pay",seat-month,24,20,480,USD,"OpenAI record, price after the 20% discount; 2 seats × 12 months",TAXMINIY
+A2,A,"Anthropic, Claude Team at the nonprofit price: we pay",seat-month,24,3,72,USD,"Anthropic record, low- and middle-income price before tax; 2 seats (the minimum) × 12 months",TAXMINIY
+A3,A,"Zoom, one yearly licence: we pay half and save the same amount",licence-year,1,unknown,unknown,USD,price is not in the record [TEKSHIRILSIN],TAXMINIY
+B1,B,OpenAI: saving,seat-month,24,5,120,USD,20 ÷ 0.8 = 25 without the discount; 25 − 20 = 5,TAXMINIY
+B2,B,"Anthropic: saving, lowest estimate",seat-month,24,5,120,USD,"8 − 3 = 5, against its price for NGOs in other countries; the ordinary price is not in the record [TEKSHIRILSIN]",TAXMINIY
+B3,B,GitHub Team: saving is the full price,seat-month,24,unknown,unknown,USD,free; 2 users × 12 months; price is not in the record [TEKSHIRILSIN],TAXMINIY
+B4,B,Slack Pro: saving is the full price,seat-month,120,unknown,unknown,USD,free up to 250 members; 10 members × 12 months; price is not in the record [TEKSHIRILSIN],TAXMINIY
+B5,B,Canva: saving is the full price,seat-month,36,unknown,unknown,USD,free up to 50 seats; 3 seats × 12 months; price is not in the record [TEKSHIRILSIN],TAXMINIY
+C1,C,"Lawyer, one meeting",day,0.5,900000,450000,UZS,price list N25; one meeting also serves the Google and Microsoft packages: count it once,TAXMINIY
+C2,C,"Responsible person, preparation and forms",hour,8,40000,320000,UZS,"480 minutes in 06; N02 ÷ 173 hours, rounded",TAXMINIY

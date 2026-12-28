@@ -2,40 +2,41 @@
 
 | | |
 |---|---|
-| Tanlov | e'lon yo'q: taklif bevosita vazirlikka, asosi [203-son qaror](https://lex.uz/docs/-5972535), 3-band |
+| Tanlov | bevosita vazirlikka, [203-son qaror](https://lex.uz/docs/-5972535), 3-band |
 | Summa | 87 419 000 so'm, 10 oy — TAXMINIY |
-| Muddat | ko'rsatilmagan; reja: xat 15-yanvargacha, taklif martda |
-| Yutish ehtimoli | hozir past: 25 balldan 15 (o'z hisobimiz), 21 kerak; buyurtma amalda ishlayotgani noma'lum |
-| Tayyorlik | matn tayyor; vazirlik javobi, hamkor va uch hujjat sizdan |
-| Donor ko'zi bilan tekshiruv | hali baholanmagan |
+| Muddat | reja: xat 15-yanvargacha, taklif martda |
+| Yutish ehtimoli | past: buyurtma amalda ishlayotgani noma'lum |
+| Donor ko'zi bilan tekshiruv | birinchi baho: 66 ball; matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 87 ball (baholovchi hisobi); vazirlik shkalasida 15, 21 kerak |
+
+**Taxminiy sonlar:** matnda 7 ta `TAXMIN` belgili son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
 
 ## Nega aynan shu fond
 
-Qarorda nodavlat tashkilotlar va uch ish nomma-nom yozilgan. Loyiha aynan shu uchtasini bajaradi.
+Qarorda nodavlat tashkilotlar va uch ish nomma-nom yozilgan.
 
-**Farqi:** vazirlikka shu taklif yoki K01 (80 ishsiz) beriladi, ikkalasi emas; Yaponiya arizasi xona va jihoz so'raydi, bu yerda ular yo'q.
+**Farqi:** vazirlikka shu taklif yoki K01, ikkalasi emas.
 
 ## Loyiha
 
-Toshkentda nogironligi bor 24 yosh kasb va markazni o'zi tanlaydi. Kerak bo'lsa, hamroh va tarjimon beriladi, nafaqasi haqida yurist yozma javob beradi. Reja: 15 nafari davlat puliga kursni boshlaydi, 8 nafari hujjatli daromad topadi.
+Toshkentda nogironligi bor 24 yosh kasb va markazni o'zi tanlaydi. Hamroh, tarjimon va yurist javobi beriladi. 15 nafari kursni boshlaydi, 8 nafari (4 bitiruvchi, 4 kurssiz) hujjatli daromad topadi.
 
 ## Sizdan kerak
 
-1. Vazirlik javobi: pul bormi, 88 mln bitta buyurtmagami (03, 1.3).
-2. Ustavda nogironlik yoki ijtimoiy himoya maqsadi (03, 5.1). Bo'lmasa, taklifni hamkor beradi.
-3. Nogironligi bor odamlar tashkilotining roziligi (03, 5.2).
-4. **Qaror:** «markazlaringizga yo'llanma berilmaydi» deb yozdim. Rozimisiz (03, 5.4)?
-5. Koordinator, maslahatchi, yurist, buxgalter (03, 5.3).
-6. «Hamkorlik maydoni» natijasi (03, 5.1).
-7. Narx takliflari (05, 3-izoh); past bahoda 43,7 mln so'm qayerdan qaytarilishi (03, 4.3).
-8. Guvohnoma, ustav, soliq ma'lumotnomasi (09).
+1. Hamkor tashkilot: nomi, ishi, roziligi (03, 5.2).
+2. Vazirlik javobi: mablag', miqdor, vaucher huquqi (03, 1.3).
+3. Jamoa nomzodlari (03, 5.3); shtat soni (11-maydon; jadvalning 1, 10, 11-qatorlari).
+4. «Hamkorlik maydoni»: hisobot sanasi va sonlar (03, 5.1; 13–15-qatorlar).
+5. Ustavda nogironlik maqsadi (03, 5.1); Toshkent sonlari va 5–10 yosh bilan suhbat (03, 2.1; suhbat bo'lmasa, satrni o'chiring).
+6. **Qaror:** «markazlaringizga yo'llanma berilmaydi». Rozimisiz? Mustaqil a'zolar (03, 5.4; 4-qator).
+7. Narx takliflari (05, 3-izoh); 43,7 mln so'm qaytarish manbasi (03, 4.3); guvohnoma, ustav, ma'lumotnoma (09).
 
 ## Yuborish qadamlari
 
-[So'rov xatini](10-kuzatuv-xati.md) yuboring: u K01 savolini ham so'raydi, ikkinchi xat kerak emas. Pul tasdiqlansa, belgilarni to'ldiring, yurist va buxgalterga ko'rsating, o'zingiz topshiring. Hech narsa hali yuborilmagan.
+[So'rov xatini](10-kuzatuv-xati.md) yuboring. Pul tasdiqlansa, belgilarni to'ldiring, yurist va buxgalterga ko'rsating, o'zingiz topshiring.
 
 ## Zaif joylari
 
 - Nogironligi bor odamlar bilan tajriba ko'rsatilmagan.
-- Kurs puli davlatga bog'liq: 500 o'rin to'lishi, vaucher nafaqa oluvchiga berilmasligi mumkin.
-- Hamma hujjat bilan ham 21 ball: zaxira yo'q.
+- Kurs puli davlatga bog'liq: vaucher berilmasligi mumkin (03, 3.4, B-reja).
+- Kursga imo-ishora tarjimoni yo'q.
+- Ilmiy asos boshqa guruh haqida; ball zaxirasi yo'q.

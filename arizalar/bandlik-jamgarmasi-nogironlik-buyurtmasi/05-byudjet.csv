@@ -4,12 +4,12 @@ A2,A,Tengdosh maslahatchi,soat,200,42000,8400000,UZS,"koordinator haqi bilan ten
 A3,A,Buxgalter,kun,15,380000,5700000,UZS,"N03: yarim stavka oyiga 4 000 000 ÷ 10,5 kun ≈ 381 000; oyiga 1,5 kun; 4- va 8-ishlar",TAXMINIY
 B1,B,"Yo'lkira, kelgan kuni uchun",kishi/kun,300,15000,4500000,UZS,"N15; kurs kunlari 6 kishi × 40 = 240, maslahat va uchrashuv kunlari 60; 4-ish; shartli satr (1-izoh)",TAXMINIY
 B2,B,"Hamroh yoki taksi, kursga borib-kelish",kishi/kun,120,45000,5400000,UZS,"3 kishi × 40 kun; kuniga 3 soat × 15 000: 405-son qaror me'yori 2 200 000 ÷ 168 soat ≈ 13 100, ustiga 12 foiz ijtimoiy soliq; 4-ish; shartli satr (1-izoh)",TAXMINIY
-B3,B,Imo-ishora tili tarjimoni,soat,50,150000,7500000,UZS,"N08; 3 kishi × 11 soat = 33 (suhbat, reja, markaz ko'rish, yurist, ish suhbati), 7 tadbir × 2 soat = 14, videolar 3; 2-, 3-, 6- va 7-ishlar",TAXMINIY
+B3,B,Imo-ishora tili tarjimoni,soat,50,150000,7500000,UZS,"N08; 3 kishi × 8 soat = 24 (suhbat 2, reja 2, markaz ko'rish 1, yurist 1, ish suhbati 2), 8 tadbir × 2 soat = 16 (4 axborot uchrashuvi, 3 huquq kuni, yakuniy uchrashuv), Loyiha kengashi 4 × 2 soat = 8 (a'zo so'rasa, bo'lmasa yakka qabullarga), videolar 2; 1–3-, 6- va 7-ishlar",TAXMINIY
 B4,B,Yurist,soat,36,150000,5400000,UZS,"N30; 24 yozma javob × 1 soat, umumiy yozma tushuntirish 4, 3 huquq kuni × 2, nizolar 2; 6-ish",TAXMINIY
 B5,B,Mentor: o'z ishini boshlash,soat,48,100000,4800000,UZS,N06 narxida; 8 kishi × 6 soat; 5-ish,TAXMINIY
 B6,B,Loyiha kengashi a'zolariga haq,kishi/yig'ilish,16,100000,1600000,UZS,"N43: 2 soat, yo'lkira bilan; 4 kishi × 4 yig'ilish; 1-ish",TAXMINIY
 B7,B,Zinasiz kiriladigan zal,kun,4,600000,2400000,UZS,N44; 3 huquq kuni (ikkitasi ish beruvchilar uchrashuvi bilan bir kunda) va yakuniy uchrashuv; 6- va 7-ishlar,TAXMINIY
 B8,B,"Uch qisqa video, taglavha bilan",10 daqiqa,1,1500000,1500000,UZS,N18; uchala video birga 10 daqiqa; 6-ish,TAXMINIY
-D1,D,"E'lon: katta harfli varaqa, ijtimoiy tarmoq",oy,0.5,3000000,1500000,UZS,N21 ning yarmi; 1–3-oy; 2-ish,TAXMINIY
+D1,D,"Topish va e'lon: hamkor tashkilot xizmati, katta harfli varaqa va ijtimoiy tarmoq bilan",oy,0.5,3000000,1500000,UZS,"N21 ning yarmi; haq hamkor tashkilotga shartnoma bo'yicha to'lanadi; 1–3-oy; 2-ish",TAXMINIY
 D2,D,Mustaqil mutaxassis,kun,4,900000,3600000,UZS,"N04; 3- va 6-oyda 1 kundan, 10-oyda 2 kun; 8-ish",TAXMINIY
 E1,E,Ma'muriy xarajat: to'g'ridan-to'g'ri xarajatning 7 foizi,foiz,7,817000,5719000,UZS,"81 700 000 so'mning 1 foizi × 7; umumiy qoida, taklif; tarkibi 4-izohda",TAXMINIY

@@ -12,7 +12,7 @@
 
 ## 1. Muammo
 
-Davlat nogironligi bor yoshning kasb kursini ikki yo'l bilan to'laydi, har biri bir marta: [341-son qaror](https://lex.uz/docs/6076304) (yiliga 500 o'rin, ariza kelgan tartibda) va vaucher. Hamroh va imo-ishora tarjimoniga davlat ishga kirgandan keyin pul to'laydi ([405-son qaror](https://lex.uz/uz/docs/-7609612)), kurs davrida emas. Yosh rasmiy ishlasa, nafaqasi nima bo'lishini oldindan bilmasligi ham mumkin (taxmin). Mamlakatda nogironligi bor 1 063,1 ming kishi hisobda, kattalarning 91 foizi — I yoki II guruh (2025, hisob; [Statistika qo'mitasi, 2026](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf)). Toshkent shahridagi yoshlar soni vazirlikdan so'raladi.
+Davlat nogironligi bor yoshning kasb kursini ikki yo'l bilan to'laydi, har biri bir marta: [341-son qaror](https://lex.uz/docs/6076304) (yiliga 500 o'rin, ariza kelgan tartibda) va vaucher. Hamroh va imo-ishora tarjimoniga davlat ishga kirgandan keyin va me'yor doirasida pul to'laydi ([405-son qaror](https://lex.uz/uz/docs/-7609612)), kurs davrida emas. Yosh rasmiy ishlasa, nafaqasi nima bo'lishini oldindan bilmasligi ham mumkin (taxmin). Mamlakatda nogironligi bor 1 063,1 ming kishi hisobda, kattalarning 91 foizi — I yoki II guruh (2025, hisob; [Statistika qo'mitasi, 2026](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf)). Toshkent shahridagi yoshlar soni vazirlikdan so'raladi.
 
 ## 2. Kim bilan ishlanadi
 
@@ -29,7 +29,7 @@ Davlat nogironligi bor yoshning kasb kursini ikki yo'l bilan to'laydi, har biri 
 
 ## 4. Nima o'zgaradi
 
-15 yosh kursni boshlaydi, 10 nafari tugatadi, 8 kishi hujjatli daromad topadi, yakundan 3 oy keyin ulardan 5 nafari ishlayotgan bo'ladi. Rejasi bor har yoshga 3,6 mln so'm, daromad boshlagan har yoshga 10,9 mln so'm to'g'ri keladi (kurs puli kirmagan).
+15 yosh kursni boshlaydi, 10 nafari tugatadi. 8 kishi hujjatli daromad boshlaydi: 4 nafari kursni tugatganlardan, 4 nafari kurssiz yo'ldan; yakundan 3 oy keyin ulardan 5 nafari ishlayotgan bo'ladi. Rejasi bor har yoshga 3,6 mln so'm, daromad boshlagan har yoshga 10,9 mln so'm to'g'ri keladi (kurs puli kirmagan).
 
 ## 5. Takror to'lov yo'q
 
@@ -37,7 +37,7 @@ Kurs, sinf, imtihon — davlat puliga, loyihadan 0 so'm. Vazirlik yo'lkira va ha
 
 ## 6. Kim bajaradi
 
-Koordinator, o'zi ham nogironligi bor tengdosh maslahatchi, yurist va mentor. Qabul mezoni va moslashtirish puli qoidasini besh kishilik Loyiha kengashi tasdiqlaydi, uning uch a'zosi — nogironligi bor odamlar. Bu — assotsiatsiya uchun yangi yo'nalish, shuning uchun nogironligi bor odamlar tashkiloti hamkor bo'ladi (nomi — to'liq taklifda). **Assotsiatsiya raisi bir nechta o'quv markazi bilan bog'liq:** ularga loyihadan pul ham, yo'llanma ham berilmaydi.
+Koordinator, o'zi ham nogironligi bor tengdosh maslahatchi, yurist va mentor. Qabul mezoni va moslashtirish puli qoidasini besh kishilik Loyiha kengashi tasdiqlaydi, uning uch a'zosi — nogironligi bor odamlar. Bu — assotsiatsiya uchun yangi yo'nalish, shuning uchun nogironligi bor odamlar tashkiloti hamkor bo'ladi. Hamkor tashkilot hali tanlanmagan: uning yozma roziligisiz taklif topshirilmaydi. **Assotsiatsiya raisi bir nechta o'quv markazi bilan bog'liq:** ularga loyihadan pul ham, yo'llanma ham berilmaydi.
 
 ## 7. Pul nimaga ketadi
 

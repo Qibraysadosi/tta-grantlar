@@ -17,6 +17,8 @@ Qaror faqat ikki hujjatni so'raydi: loyiha tavsifi va smeta (1- va 2-qator). Qol
 | 11 | Bank hisobvarag'i | pul shu yerga o'tadi | A | [EGASI TO'LDIRADI: bor yoki yo'q; raqami yozilmaydi] | bank |
 | 12 | Boshqaruv organi qarori, raissiz | o'z tartibimiz | A | yo'q | 21-aprel, 06 |
 
+Loyiha mas'ulining tajribasi (1-ilova, 03): taxminiy, aniqlanadi.
+
 # Yosh uchun shakllar
 
 Chop etib, qo'lda to'ldiriladi. To'ldirilgan nusxa repoga qo'yilmaydi: unda ism va manzil bor. 1- va 2-shakl — B yo'l uchun, 3- va 4-shakl ikkala yo'lda ham kerak. Qanday yozish namunasi — 03, B qism.
@@ -25,7 +27,7 @@ Chop etib, qo'lda to'ldiriladi. To'ldirilgan nusxa repoga qo'yilmaydi: unda ism 
 
 - Loyiha sizniki. Assotsiatsiya bepul maslahat beradi, haq va ulush olmaydi, yutishni va'da qilmaydi.
 - Assotsiatsiya raisi ayrim o'quv markazlari bilan bog'liq. Siz u yerda o'qigan bo'lsangiz ham, loyihadan markazga pul o'tmaydi, sizdan evaziga hech narsa so'ralmaydi.
-- Yutsangiz, pul emas, jihoz, xomashyo yoki xizmat olib beriladi. Jihoz loyiha bergan odamniki bo'ladi. Shuning uchun uchalangiz oldindan yozib, imzo qo'ying: hamma jihozdan 12 oy bepul foydalanadi, kim ketsa, o'rniga shu mahalladan boshqa yosh olinadi.
+- Yutsangiz, pul emas, jihoz, xomashyo yoki xizmat olib beriladi. Jihoz loyiha bergan odamniki bo'ladi. Shuning uchun uchalangiz oldindan yozib, imzo qo'ying: hamma jihozdan jamoada ishlagan davrida, kamida 12 oy bepul foydalanadi; undan keyin nima kimda qolishi ham shu varaqqa yoziladi, kim ketsa, o'rniga shu mahalladan boshqa yosh olinadi.
 - Rasmiy ro'yxatdan o'tishdan oldin ikki narsani so'rang: qancha soliq to'laysiz (soliq idorasi) va bu oila nafaqasiga ta'sir qiladimi (mahalla ijtimoiy xodimi).
 - Kasbingiz boshqa bo'lsa, savollar o'sha, 2-shaklni o'z kasbingizga qayta yozing. Elektr ishi bo'lsa, avval to'rt narsa aniq bo'lsin: ruxsat kerakmi, elektr xavfsizligi bo'yicha hujjatingiz bormi, har chiqishda yoningizda tajribali usta bo'ladimi, himoya vositasi va sug'urta smetaga kirganmi (batafsil — 05).
 
@@ -89,7 +91,7 @@ Bir varaq — 10 tadbirkor, to'rt varaq chop eting. Do'kon, kafe, usta va xo'jal
 
 | Hisob | Misol (TAXMINIY) | Sizda |
 |--------------|----------|-----|
-| A. Kutilgan oylik mijoz = yozma niyatlar ÷ 2 | 8 ÷ 2 = 4 | ____ |
+| A. Kutilgan oylik mijoz = oylik xizmatga yozma niyatlar ÷ 2 | 8 ÷ 2 = 4 | ____ |
 | B. Boshlashga kerakli oylik mijoz | 3 | ____ |
 | C. 6-oydagi tushum = 5 oylik × narx + 4 bir martalik × narx | 6 000 000 + 1 600 000 = 7 600 000 | ____ |
 | D. Yo'lkira = 14 marta borish × 2 kishi × 15 000 | 420 000 | ____ |
@@ -98,10 +100,11 @@ Bir varaq — 10 tadbirkor, to'rt varaq chop eting. Do'kon, kafe, usta va xo'jal
 | G. Jamoaga qoladi, soliqdan oldin = C − D − E − F | 6 300 000 | ____ |
 | **H. Bir yoshga = G ÷ 3** | **2 100 000** | ____ |
 
-**Qoida.** Ikki shart birga bajarilsin, bo'lmasa shu holicha topshirmang: narxni, xizmat turini yoki mahallani o'zgartiring.
+**Qoida.** Uch shart birga bajarilsin, bo'lmasa shu holicha topshirmang: narxni, xizmat turini yoki mahallani o'zgartiring.
 
-1. A soni B dan kamida bittaga ko'p, ya'ni kamida 8 ta yozma niyat bor. Yarmini olamiz, chunki imzo qo'yganning hammasi ham mijoz bo'lavermaydi.
+1. A soni B dan kamida bittaga ko'p, ya'ni oylik xizmatga, oyiga 1 200 000 so'mdan kam bo'lmagan narxga kamida 8 ta yozma niyat bor. Yarmini olamiz, chunki imzo qo'yganning hammasi ham mijoz bo'lavermaydi.
 2. Niyat bildirganlarning kamida 3 tasi oxirgi bir yilda video yoki reklamaga pul to'lagan: qilingan ish aytilgan gapdan ishonchliroq.
+3. So'rovda aytilgan oylik narx bilan bir martalik narx qo'shilsa, kamida 1 370 000 so'm chiqadi: shunda mijoz ko'paymasa ham bir yoshga 1 mln so'm qoladi.
 
 ## 4-shakl. Niyat varag'i
 

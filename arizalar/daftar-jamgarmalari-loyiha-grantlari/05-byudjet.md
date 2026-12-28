@@ -18,7 +18,7 @@
 | B2 | O't o'chirgich va birinchi yordam qutisi | to'plam | 1 | 400 000 | 400 000 | taxmin | TAXMINIY |
 | B3 | Ko'chma rampa va tutqich | to'plam | 1 | 1 000 000 | 1 000 000 | taxmin | TAXMINIY |
 | C1 | Xomashyo: 3 ayol × 2 mijoz × 22 kun × 3 oy | mijoz | 396 | 8 000 | 3 168 000 | taxmin | TAXMINIY |
-| D1 | Mustaqil usta bilan amaliyot | akademik soat | 40 | 60 000 | 2 400 000 | N05 | TAXMINIY |
+| D1 | Ikki mustaqil usta bilan amaliyot | akademik soat | 40 | 60 000 | 2 400 000 | N05 | TAXMINIY |
 | D2 | Mashq uchun sarf | ayol | 3 | 250 000 | 750 000 | N14 | TAXMINIY |
 | E1 | Lavha bilan narxlar taxtasi va murojaat qutisi | to'plam | 1 | 200 000 | 200 000 | N47 | TAXMINIY |
 | E2 | Varaqa | dona | 300 | 500 | 150 000 | taxmin | TAXMINIY |
@@ -33,7 +33,7 @@
 | E. Mijoz topish | 350 000 | 1,3 |
 | **Jami** | **26 268 000** | **100** |
 
-Bitta ish joyiga 8 756 000 so'm to'g'ri keladi (÷ 3). Bu — bir ayolning rejadagi taxminan besh oylik sof daromadi (8 756 000 ÷ 1 762 000).
+Bitta ish joyiga 8 756 000 so'm to'g'ri keladi (÷ 3). Bu — bir ayolning rejadagi taxminan besh oylik soliqdan oldingi daromadi (8 756 000 ÷ 1 762 000).
 
 ## Nega aynan shu kasb
 
@@ -49,12 +49,14 @@ Hamkor markazlar yo'nalishlari ichidan uch savol bilan tanlandi: pulga sig'adimi
 ## Izohlar
 
 1. **Narx asosi.** N kodlar — [narxlar.md](../../shablonlar/narxlar.md) dagi taxminlar, «taxmin» — shu smeta uchun qo'yilgan son. Tasdig'i: [EGASI TO'LDIRADI: A1–B3 satrlariga uchta do'kon narxi; assotsiatsiya raisi va xodimlariga bog'liq do'kon olinmaydi].
-2. **A1 tarkibi, bitta to'plam:** kreslo 1 600 000, oyna va stol 1 100 000, fen 500 000, soch dazmoli 350 000, mashinka 450 000, qaychi, taroq, yopinchiq, sochiq va chiroq 1 000 000. Jami 5 000 000 so'm.
+2. **A1 tarkibi, bitta to'plam:** kreslo 1 600 000, oyna va yopiq javonli stol 1 100 000, fen 500 000, soch dazmoli 350 000, mashinka 450 000, qaychi, taroq, yopinchiq, sochiq va chiroq 1 000 000. Jami 5 000 000 so'm.
 3. **Xomashyo:** bo'yoq, shampun, bir martalik buyumlar, zararsizlantirish vositasi. Bir mijozga 8 000 so'm — o'rtacha narxning beshdan biri. 6-oydan uni ayollar tushumdan oladi.
-4. **Usta** rais bilan bog'liq o'quv markazlarida ishlamaydi, kamida ikki nomzoddan tanlanadi. Boshqa fayllardagi «40 soat» — akademik soat (45 daqiqadan).
-5. **Narx oshib, chegaradan chiqsa,** shu tartibda qisqaradi: E2, D2, A3 (yoritgichli oyna o'rniga oddiysi). B guruhi qisqarmaydi.
+4. **Ustalar ikkita:** sartarosh 16 soat, qosh-vizaj ustasi 24 soat, jami 40 akademik soat, narxi bir xil. Ular rais bilan bog'liq o'quv markazlarida ishlamaydi, har biri kamida ikki nomzoddan tanlanadi. Boshqa fayllardagi «40 soat» ham akademik soat (45 daqiqadan).
+5. **Zaxira kam.** Jami chegaradan 132 000 so'm past, narxlar esa taxmin. 14-yanvarda do'kon narxlari bilan qayta yig'iladi; 26 400 000 so'mdan oshsa, shu tartibda qisqaradi: E2 (varaqa o'rniga mahalla guruhida e'lon), D2 (mashqqa C1 xomashyosidan olinadi), A3 (yoritgichli oyna o'rniga oddiysi). E2 va D2 birga 900 000 so'm beradi. B guruhi qisqarmaydi. Do'kondan narx 31-martgacha amal qilishini yozib berish so'raladi: g'olib 8-martda aytiladi.
 6. **So'ralmaydi:** ijara, ish haqi, mas'ul va buxgalter haqi, bank xarajati. Nizomdagi maqsadlar ichida assotsiatsiyaning o'z xarajati ko'rinmadi. Ya'ni A yo'l assotsiatsiyaga bepul tushmaydi: olti oylik aloqa va bank xarajatining o'zi 2 400 000 so'm (N42 × 6 oy).
 7. **Rais bilan bog'liq o'quv markazlariga** — 0 so'm. Vaucher bilan o'qish bu smetaga kirmaydi.
-8. **Daromad hisobi** (03, 3-bo'lim) uch taxminga tayanadi. O'rtacha narx 40 000 so'm: uchta yaqin salondan so'raladi. Kuniga 3 mijoz: 5 soatlik ish vaqtining taxminan 60 foizi, bir xizmat bir soat deb olindi. Elektr, suv va tozalik — salonga oyiga 600 000 so'm.
-9. **Haq munosibmi.** Oyiga 110 soat ishga 1 762 000 so'm, ya'ni soatiga taxminan 16 000 so'm. Amaldagi eng kam ish haqi bilan solishtiriladi [TEKSHIRILSIN: miqdori, buxgalterdan].
+8. **Daromad hisobi** (03, 3-bo'lim) uch taxminga tayanadi. O'rtacha narx 40 000 so'm: uchta yaqin salondan so'raladi. Kuniga o'rtacha 3 mijoz (sartaroshlarda 3,5, kasbi yo'q ayolda 2): 5 soatlik ish vaqtining taxminan 60 foizi, bir xizmat bir soat deb olindi. Elektr, suv va tozalik — salonga oyiga 600 000 so'm.
+9. **Haq munosibmi.** Oyiga 110 soat ishga o'rtacha 1 762 000 so'm, ya'ni soatiga taxminan 16 000 so'm, soliqdan oldin. Amaldagi eng kam ish haqi bilan solishtiriladi [TEKSHIRILSIN: miqdori, buxgalterdan]. Avval [PF-115](https://lex.uz/docs/-8283656) ga qaraladi: BHM olingan shu farmon ish haqini oshirish haqida ham ([huquqiy yo'riqnoma](../../huquqiy/xorijiy-mablag-tartibi.md), 7-bo'lim).
 10. **B yo'lda** (ayolning o'zi beradi) ro'yxat va jami shu, faqat narsalar bittalab yozilgan: 09-fayl, 2-shakl.
+11. **Ustalar haqi (D1)** — to'liq xarajat: ijtimoiy soliq va ustadan ushlanadigan soliq 60 000 so'm ichida [TEKSHIRILSIN: buxgalterdan].
+12. **Sanitariya talabi** narx yig'ishdan oldin, 13-yanvarda so'raladi. Talab qilingan jihoz smetaga qo'shiladi, o'rniga 5-izoh tartibida boshqasi qisqaradi. Yopiq javon A1 dagi stol narxiga kiradi; do'konda alohida sotilsa, satr qo'shiladi.

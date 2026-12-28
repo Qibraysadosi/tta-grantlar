@@ -1,0 +1,124 @@
+{
+  "ball": 63,
+  "hukm": "otmadi",
+  "mezonlar": {
+    "moslik": 15,
+    "muammo": 5,
+    "yondashuv": 13,
+    "salohiyat": 6,
+    "tasir": 9,
+    "byudjet": 7,
+    "monitoring": 4,
+    "shakl": 4
+  },
+  "majburiy": {
+    "faktlar": true,
+    "statistika": true,
+    "byudjet_belgisi": true,
+    "shakl": true
+  },
+  "kuchli_tomonlar": [
+    "Summa 25 380 000 so'm, chegaradan (26 400 000) 1 020 000 so'm past. Skript bilan tekshirildi: 05 md va csv, 09 dagi 2-shakl, 00, 02, 03 va 10 matni bir xil, smetada arifmetik xato yo'q. Narx oshsa, nima qisqarishi ham yozilgan.",
+    "03 jamg'arma mezonlari tartibida yozilgan: har mezonga alohida bo'lim. Ikki majburiy hujjat bor, tayyor shakl ko'rilmagani ochiq aytilgan.",
+    "To'xtash shartlari aniq: 15-fevral (pul va tashkilot qatnashishi), 26-fevral (bepul xona), 12-aprel (yozma niyatlar). Shart bajarilmasa, ariza topshirilmaydi.",
+    "Raqamlar manbali va qarorga bog'langan: 42 va 8,8 foiz — bir o'rin qizga, 14,2 foiz — bir o'rin kasbi yo'q yoshga. Yetti raqam raqamlar banki bilan solishtirildi (11,4; 4,6; 42; 8,8; 14,2; 90 foiz; 7,1 mln so'm), hammasi mos; «Arizaga yozilmaydi» jadvalidagi raqam yo'q.",
+    "Rais bilan bog'liqlik ochiq: markazlarga 0 so'm, yosh, mentor va do'konni tanlashda rais qatnashmaydi, yoshning qayerda o'qigani hisobga olinmaydi.",
+    "Uch kishi bitta buyurtmada birga ishlaydi, shuning uchun ikki telefon va bitta noutbuk yetadi. Rollar va soatlar hisoblangan: 6-oydagi 284 soat uch kishiga deyarli teng bo'linadi.",
+    "Kuzatuv kichik grant uchun yetarli: 8 ko'rsatkich, kim va nima bilan o'lchashi, 12-oyda joyida tekshiruv bor. Qarindosh yoki bog'liq markaz buyurtmasi mijoz deb sanalmaydi, yoshning daromadi oshkor qilinmaydi.",
+    "Zaif joylar yashirilmagan: ish assotsiatsiya uchun yangi ekani, narx bozordan olinmagani va mijoz ko'paymagan holat yozilgan. Yoshning o'zi berishi uchun (B) shakllar ham tayyor."
+  ],
+  "zaif_tomonlar": [
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "3-bo'lim, «Mijoz yetadimi» (56-qator). Shu shart 09 (92- va 103-qator), 06 (23-qator), 00 (43-qator), 04 (10-qator) va 08 (6-qator) da ham bor",
+      "muammo": "Uch doimiy ishning tayanchi — mijoz soni, lekin hisob o'zini oqlamaydi. (a) «8 ta yozma niyat» qaysi xizmatga ekani aytilmagan: niyat varag'ida bir martalik video ham, istalgan narx ham bor. Oltitasi bir martalik, ikkitasi oylik bo'lsa, shart bajariladi, amalda esa bitta oylik mijoz chiqadi, kerak bo'lgani uchta. (b) 40 dan 8 tasi imzolab, yarmi kelsa, o'n suhbatdan bitta mijoz chiqadi. Demak, 40 so'rov va 60 tashrif 10 ta mijoz beradi, 6-oy maqsadiga esa 5 ta oylik mijoz va 13 ta bir martalik buyurtma (3 + 3 + 3 + 4), jami 18 ta kerak. (c) Oylik mijoz ketib qolishi hisobda yo'q.",
+      "tavsiya": "03, 56-qator o'rniga: «**Mijoz yetadimi.** Boshlashga uchta oylik mijoz kerak. 40 tadbirkor so'rovida kamida 8 tasi oylik xizmatga, oyiga 1 200 000 so'mdan kam bo'lmagan narxga yozma niyat bildirishi shart: yarmi keladi deb hisoblaymiz, to'rttadan bittasi — zaxira. Natija: [EGASI TO'LDIRADI: oylik va bir martalik niyatlar soni alohida; nechtasi oxirgi bir yilda video yoki reklamaga pul to'lagan; aytilgan o'rtacha narx]. 6-oy oxirigacha 5 ta oylik mijoz va 13 ta bir martalik buyurtma kerak. O'n suhbatdan bittasi mijoz bo'ladi deb olamiz (TAXMINIY), shuning uchun jamoa 3–5-oylarda haftasiga o'nta, jami taxminan 120 ta tadbirkorga boradi, qo'shni mahallalarga ham. So'rov 4 ta, tashriflar 12 ta mijoz beradi, qolgan 2 tasi — qayta buyurtma. Oylik mijozdan biri ketsa, yana o'nta tashrif qilinadi.» Qolgan fayllarda: «8 ta yozma niyat» → «oylik xizmatga 8 ta yozma niyat»; «haftasiga 5 yangi tadbirkor» (06, 63-qator; 08, 6-qator) → «haftasiga 10 yangi tadbirkor»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "Sarlavha jadvali (16-qator), daromad jadvali (45–52-qatorlar), «Mijoz kam bo'lsa» (88-qator); 02, 5-qator; 07, 18-qator; 09, 104-qator",
+      "muammo": "Arifmetika to'g'ri, lekin natija faqat yaxshi holat bilan aytilgan (2,1 mln so'm). «Mijoz ko'paymasa» ustuni ham eng yomon holat emas: unda har oy yana uchta bir martalik buyurtma bor. Ular bo'lmasa, uchta oylik mijoz bilan bir yoshga 0,86 mln so'm qoladi. Narx 15 foiz past bo'lsa, shu ustunda 0,99 mln chiqadi. Ikkalasi ham o'zingiz qo'ygan 1 mln so'mlik chegaradan past. 3-oydagi tekshiruv kech ishlaydi: oylik mijoz ikkita bo'lganda ham bir yoshga bor-yo'g'i 1,0 mln qoladi, qoida esa «ikkitadan kam» bo'lgandagina boshlanadi.",
+      "tavsiya": "16-qator: «uch yosh haftasiga kamida 20 soat ishlaydi; 6-oydan bir yoshga oyiga o'rtacha 2,1 mln so'm, mijoz ko'paymasa — 1,23 mln so'm qoladi (soliqdan oldin)». 52-qatordan keyin: «**Hisob qayerda sinadi (TAXMINIY).** Bir martalik buyurtma bo'lmasa, uchta oylik mijoz bilan bir yoshga 0,86 mln so'm qoladi; narx 15 foiz past bo'lsa, oxirgi ustunda 0,99 mln chiqadi. Shuning uchun narx ham, oylik mijoz soni ham topshirishdan oldin so'rov bilan tekshiriladi.» 88-qator va 07, 18-qator: «oylik mijoz ikkitadan kam bo'lsa» → «oylik mijoz uchtadan kam bo'lsa». 09, 104-qatordan keyin uchinchi shart: «3. So'rovda aytilgan oylik va bir martalik narx qo'shilsa, kamida 1 370 000 so'm chiqadi: shunda mijoz ko'paymasa ham bir yoshga 1 mln so'm qoladi». 02, 5-qator: «6-oydan oyiga o'rtacha 2,1 mln so'm oladi (soliqdan oldin)» → «6-oydan oyiga o'rtacha 2,1 mln so'm oladi, mijoz ko'paymasa — 1,23 mln (soliqdan oldin)»; matn 495 belgi bo'ladi, 500 dan oshmaydi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "7-bo'lim, «Jihoz kimniki» (90-qator) va «Pul tugagach» (92-qator); B namunasi (110-qator); 09, 28-qator",
+      "muammo": "Jihoz kimniki ekani yozilgan: A da 12 oy assotsiatsiya balansida, B da loyiha bergan yoshniki. Uch holat ochiq. (a) Jamoa 12 oydan oldin tarqalsa, 21,7 mln so'mlik jihoz kimda qoladi. (b) 12-oyda ikki telefon va bitta noutbuk uch kishiga qanday bo'linadi. (c) B da qolgan ikki yosh jihozdan faqat 12 oy foydalanadi: 13-oydan ularning ishi bitta odamning xohishiga bog'lanadi. Yangilashga yig'iladigan 3 150 000 so'm kimniki ekani ham aytilmagan. Komissiya «telefon oxirida kimda qoladi» deb albatta so'raydi.",
+      "tavsiya": "90-qator o'rniga: «**Jihoz kimniki.** 12 oy assotsiatsiya balansida turadi, yoshlar undan imzo bilan bepul foydalanadi; sotilmaydi, ijaraga berilmaydi. 12-oyda hamma jihoz bitta hujjat bilan o'sha paytda ishlayotgan uch yoshga birgalikda o'tkaziladi: kim keyin ketsa, jihoz jamoada qoladi [TEKSHIRILSIN: tartibi va solig'i, yurist va buxgalterdan]. Jamoa 12 oydan oldin tarqalsa, jihoz assotsiatsiyada qolmaydi: 30 kun ichida zaxiradagi yoshlarga, ular bo'lmasa, komissiya ko'rsatgan yoshga beriladi. Yangilash puli alohida daftarda yuritiladi, ketgan yoshga sarflanmagan ulushi qaytariladi.» 09, 28-qator: «hamma jihozdan 12 oy bepul foydalanadi» → «hamma jihozdan jamoada ishlagan davrida, kamida 12 oy bepul foydalanadi; undan keyin nima kimda qolishi ham shu varaqqa yoziladi». 110-qator: «uchalamiz undan 12 oy bepul foydalanamiz» → «uchalamiz undan birga ishlagan davrimizda, kamida 12 oy bepul foydalanamiz»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "6-bo'lim (75-qator), 7-bo'lim jadvali (83-qator), 3-bo'lim (54-qator), B namunasi (115-qator); 06, 62-qator; 07, 7-qator",
+      "muammo": "Qaror pulni ishga olinganlarni o'qitishga beradi (05, 7-qator; fond yozuvi, 47-qator). Rejada esa amaliyot oldin, rasmiylashtirish keyin: «ish boshlanishidan oldin», «2-oy oxiri». Qattiq tekshiruvchi C guruhini (3 680 000 so'm) rad etishi mumkin. Yana ikki narsa komissiya o'qiydigan 03 da yo'q: 1–2-oylarda yosh hech narsa olmaydi, 3–5-oylarda esa haq to'lanadigan ish haftasiga 14 soatcha (faqat 05, 78-qatorda aytilgan). «Haftasiga 20 soat»ni o'qigan odam buni haq to'lanadigan soat deb tushunadi.",
+      "tavsiya": "75-qator: «2-oyda, ish boshlanishidan oldin, 28 akademik soat amaliyot bo'ladi» → «Uch yosh 2-oyning birinchi haftasida rasmiylashadi, shundan keyin 28 akademik soat amaliyot o'tadi: jamg'arma puli ishga olinganlarni o'qitishga beriladi». 83-qator: «3 yosh rasmiylashadi va amaliyotni tugatadi», muddati «2-oy». 115-qator: «Ikkinchi oy oxirida uchalamiz rasmiy ish boshlaymiz» → «Ikkinchi oy boshida uchalamiz rasmiylashamiz, oxirida mijoz bilan ish boshlaymiz». 06, 62-qator: «ish hujjatlari» ro'yxat boshiga o'tsin. 07, 7-qator: «2-oy oxiri» → «2-oy boshi». 54-qatordan oldin: «1–2-oylarda daromad bo'lmaydi: xarid, amaliyot va uchta bepul namuna. 3–5-oylarda haq to'lanadigan ish haftasiga 14 soatcha, qolgan vaqt mijoz izlashga ketadi. Buni yosh rozilik berishidan oldin biladi.»"
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "4-izoh (58-qator); 03, 33- va 67-qator; 08, 9-qator (5-xavf); 06, 15-qator",
+      "muammo": "Birinchi nomzod xona — davlat buyurtmasi bilan ochilgan kovorking. Buyurtma u yerda 20 kishilik jihozlangan ish joyini talab qilgan (faktlar.yaml). Komissiya so'raydi: davlat bir marta to'lagan bo'lsa, nega yana 6 500 000 so'mlik noutbuk? 4-izoh faqat rampa va yordamchi vositani chiqaradi, 5-xavf kovorking jihozini tilga olmaydi. Vaqt ham mos kelmasligi mumkin: K04 (121-qator) da kovorking 2027-yil avgustgacha haftada 3 kun ishlashi rejalangan, ariza esa haftasiga 5 kun deydi.",
+      "tavsiya": "05, 4-izoh oxiriga: «Xona kovorking bo'lsa, undagi kompyuter montajga yarashi oldin tekshiriladi: yarasa, A2 chiqadi va so'raladigan pul 18 880 000 so'm bo'ladi; yaramasa, sababi arizada bir gapda yoziladi.» 08, 9-qator, «Nima qilamiz» ustuniga: «kovorkingda davlat puliga olingan jihozning o'xshashi so'ralmaydi». 06, 15-qatorga ikki savol: «haftada necha kun ochiq, montajga yaraydigan kompyuter bormi». 03, 67-qatorga: «Xona haftada besh kundan kam ochiq bo'lsa, qolgan kunlari montaj uyda qilinadi.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "4-bo'lim (61-qator), sarlavha jadvali (12-qator); 10, 18-qator; 06, 41-qator",
+      "muammo": "Qo'shni «Ayollar daftari» to'plami bilan xizmat, odam va smeta takrorlanmagan; bir xil satr — rampa (1 000 000 so'm), u 05, 4-izohda tushuntirilgan. Lekin bitta assotsiatsiya bir yilda, bitta shaharda ikki jamg'armaga ariza berishi komissiya o'qiydigan matnda aytilmagan. Ikkala arizada ham «biz uchun yangi ish, shuning uchun bittadan boshlaymiz» degan gap va 12 oylik haqsiz kuzatuv bor: ikkalasini ko'rgan a'zoda shubha tug'iladi. Yana bir to'siq: qo'shni rejada endi 11 tagacha mahalla bor (A — bitta, B — o'nta). «Boshqa mahalla» sharti hammasiga tegishli bo'lsa, joy topilmasligi mumkin.",
+      "tavsiya": "61-qatorga qo'shilsin: «Shu yili assotsiatsiya «Ayollar daftari» tanloviga ham uch ayollik salon loyihasini bergan: [EGASI TO'LDIRADI: natijasi, 8-martdan keyin; topshirilmagan bo'lsa, gap o'chiriladi]. Mahallasi, odamlari, xonasi va jihozi boshqa. Mas'ul: [EGASI TO'LDIRADI: boshqa odam yoki o'sha odam, ikkala loyihaga haftasiga necha soat].» 10, 18-qator: «Vaqt bo'lsa, yana bittasi» o'chirilsin, savol 5-raqam bilan asosiy ro'yxatga kirsin. 12-qator va 06, 41-qator: «assotsiatsiyaning salon loyihasi (A) berilgan mahalladan boshqasi; ayollarning o'zi bergan arizalar (B) to'siq emas»."
+    },
+    {
+      "fayl": "06-ish-rejasi.md",
+      "joy": "1-bo'lim, 17-, 18- va 21-qator; «15-fevral qoidasi» (33–39-qatorlar)",
+      "muammo": "(a) 31-martda kasbi bor ikki nomzod topilmasa, «zaxira mahallaga o'tiladi». Bunga vaqt yetmaydi: e'lon, sinov, 40 tadbirkor so'rovi va narx yig'ishga 4 hafta qoladi, asosiy mahallada shu ishlarga 8 hafta berilgan. (b) Eng zaif taxmin — narx — faqat 1–9-aprelda, uch yosh tanlangandan keyin tekshiriladi. (c) Bo'lim «faqat mehnat shartnomasi tan olinadi» desa, nima bo'lishi qoidada yo'q: 1–2-oylarda tushum nol, smetada ish haqi ham yo'q.",
+      "tavsiya": "17-qatorga: «har suhbatda 09 dagi 3-shakl savollari beriladi; 15 tadbirkordan oylik xizmatga 1 200 000 so'm to'lashga tayyori 3 tadan kam bo'lsa, narx yoki xizmat turi e'londan oldin o'zgartiriladi». 18-qator: «mahallada 10 kunlik e'lon» → «asosiy va zaxira mahallada birga 10 kunlik e'lon». 21-qator: «zaxira mahallaga o'tiladi» → «zaxira mahalladagi nomzodlar bilan davom etiladi, u yerda ham topilmasa — to'xtaymiz». «15-fevral qoidasi»ga yangi band: «Bo'lim «faqat mehnat shartnomasi» desa — A topshirilmaydi: birinchi ikki oyda ish haqiga pul yo'q. B da ham uch yoshning o'zini o'zi band qilishi tan olinmasa — to'xtaymiz.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "1-bo'lim, «Qanday tanlanadi» (27-qator); 06, 19–21-qatorlar",
+      "muammo": "Yoshlarga baho qo'yadigan uch kishidan ikkitasi — yoshlar yetakchisi va ijtimoiy xodim. Bilishimizcha, ikkalasi ham loyihalarni saralaydigan «mahalla yettiligi»ga kiradi [TEKSHIRILSIN], yetakchi keyin ish soati va jihozni ham tekshiradi. Boshqa arizachi «o'zi tanlagan loyihaga o'zi ovoz berdi» deb shikoyat qilishi mumkin. Oilaning kambag'alligi qaysi hujjat bilan tasdiqlanishi ham, nechta yosh qatnashgani uchun joy ham yo'q, holbuki bu — jamg'armaning birinchi mezoni.",
+      "tavsiya": "27-qatordagi «Yoshlar yetakchisi, mahalla ijtimoiy xodimi va loyiha mas'uli baholaydi» o'rniga: «Sinov ishini loyiha mas'uli, mentorlikka nomzod va do'kon egasi baholaydi. Yoshlar yetakchisi va ijtimoiy xodim faqat shartga moslikni tasdiqlaydi, baho qo'ymaydi: ular loyihani keyin «yettilik»da ham ko'rishi mumkin. Oila kambag'al ekani ro'yxatdagi yozuv bilan tasdiqlanadi [TEKSHIRILSIN: qaysi hujjat, ijtimoiy xodimdan]. [EGASI TO'LDIRADI: 31-martdan keyin — nechta yosh murojaat qilgani, nechtasi sinovga kelgani, sinov sanasi; gap o'tgan zamonga o'tkaziladi].» 06, 19–21-qatorlarda hay'at tarkibi shunga moslansin."
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "«Daromad hisobi», 80- va 81-qator; 03, 68-qator; 06, 37-qator; 10, 26-qator",
+      "muammo": "Komissiya daromadni eng kam ish haqi bilan solishtiradi. 05 da u [TEKSHIRILSIN] bo'lib turibdi, 03 da umuman tilga olinmagan. To'rt kishilik hisob ham oshirib yozilgan: 6 300 000 ÷ 4 = 1 575 000 so'm, lekin to'rtinchi yoshning interneti (100 000) va yangilash puli (150 000) ayrilmagan. To'g'risi — 6 050 000 ÷ 4 = 1 512 500 so'm.",
+      "tavsiya": "05, 81-qator: «6-oydan bir yoshga taxminan 1 512 500 so'm qoladi: 7 600 000 − 420 000 − 400 000 − 130 000 − 600 000 = 6 050 000, bu to'rtga bo'linadi». 06, 37-qator va 10, 26-qator: «1,58 mln» → «1,51 mln». Eng kam ish haqi PF-115 farmonidan olinib, 03, 68-qatorga qo'shilsin: «Eng kam ish haqi to'liq hafta uchun oyiga [TEKSHIRILSIN: PF-115] so'm. Bizda 25 soatlik hafta uchun 3–5-oylarda 1,38 mln, 6-oydan 2,1 mln so'm (TAXMINIY, soliqdan oldin)»."
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "1-, 2- va 5-izoh (55-, 56- va 59-qator)",
+      "muammo": "Ikki telefon — 10 000 000 so'm, so'raladigan pulning 39,4 foizi, lekin nega aynan 5 mln so'mlik telefon kerakligi aytilmagan (narxlar.md dagi yagona telefon, N36, 1 500 000 so'm turadi). Kodsiz «taxmin» satrlar jami 14 700 000 so'm, ya'ni 58 foiz. C1 uchun olingan N06 — sun'iy intellekt va IT trenerining soati, mobilografniki emas, bu ham aytilmagan.",
+      "tavsiya": "2-izohga: «A1 talabi modelga emas, ishga qaraydi: 4K video, titramaydigan tasvir, 256 GB xotira (6-oyda oyiga 56 video va 140 surat), 12 oy kafolat. Shu talabga javob beradigan eng arzon model olinadi; narx arzon chiqsa, smeta ham kamayadi. Oddiy telefon (N36) bu ishga yaramaydi.» 5-izohga: «C1 narxi IT treneri soatiga tenglab olindi (N06), mobilograf narxi ikki nomzoddan so'raladi.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "B qism namunasi, 113–115-qatorlar",
+      "muammo": "Namunadagi yosh kursni davlat vaucheri bilan bitirgan, lekin kim yordam bergani va raisning o'quv markazi bilan bog'liqligi yozilmagan. 09, 1-shaklda (46-qator) bu savol bor: namunaga qarab yozgan yosh uni tushirib qoldiradi. Qo'shni to'plam namunasida bu qator bor.",
+      "tavsiya": "115-qatordan keyin: «**Kim yordam berdi.** UZTIRA assotsiatsiyasi bepul maslahat berdi, loyihadan haq, ulush yoki jihoz olmaydi. Uning raisi men o'qigan markaz bilan bog'liq: ha.»"
+    },
+    {
+      "fayl": "00-xulosa-uz.md",
+      "joy": "«Birinchi qadam» (14- va 16-qator)",
+      "muammo": "Birinchi qadam tushunarli: kimdan, qachon, nima so'raladi, javob bo'lmasa kimga boriladi. Hajm 259 so'z, 300 dan oshmaydi. Lekin javob «chatga yoki 01 ga» yoziladi: chatdagi javob repoga tushmay qolishi mumkin, SAVOLLAR.md da esa bu loyiha bo'yicha savol yo'q (qo'shni to'plam javobni 22-savolga yo'naltiradi). Bo'lim telefonini qayerdan olish va nega avval A yo'li tanlangani ham aytilmagan, qo'shni to'plam B ni tavsiya qiladi.",
+      "tavsiya": "14-qator: «Javobni chatga yoki 01 ga yozing» → «Bo'lim telefoni — shahar hokimligidan. Javobni [SAVOLLAR.md](../../SAVOLLAR.md) dagi «Yoshlar daftari» savoliga yozing: sana va lavozim, ismsiz». 16-qator: «pul yo'q — to'xtaymiz; NNT mumkin — UZTIRA beradi (A), natija assotsiatsiya nomiga yoziladi; mumkin emas yoki yurist to'siq topsa — yoshning o'zi beradi (B)». Boshqaruvchi SAVOLLAR.md ga savol qo'shsin: «Nurafshonda 2027-yilga «Yoshlar daftari» grantiga pul bormi va tashkilot qatnasha oladimi?»"
+    }
+  ],
+  "egasidan_kerak": [
+    "Shahar yoshlar ishlari bo'limi javobi, sanasi, aytgan odamning lavozimi (01, 18-qator) va tan olinadigan ish hujjati (03, 29-qator): 2027-yilga pul bormi, tashkilot qatnasha oladimi, loyiha bergan yosh uch kishiga kiradimi, shakl bormi. +2 (moslik). «Pul yo'q» bo'lsa — to'xtash, «tashkilot mumkin emas» bo'lsa — B.",
+    "40 tadbirkor so'rovi natijasi: oylik va bir martalik niyatlar alohida, aytilgan narx (03, 56-qator; 09, 3- va 4-shakl). +2 (yondashuv +1, tasir +1). Butun loyihaning eng muhim dalili.",
+    "Kovorking buyurtmasi hisoboti qabul qilinganmi, sanasi; undan foydalangan yoshlar soni (03, 60-qator). +2 (salohiyat).",
+    "Xona manzili, 12 oy bepul berish va unda haq olib ishlashga yozma rozilik; kovorking bo'lsa — haftada necha kun ochiq, montajga yaraydigan kompyuteri bormi (03, 33-qator). +2 (yondashuv +1, salohiyat +1).",
+    "Mahalla nomi, ixtisosi va faol tadbirkorlar soni (03, 12- va 41-qator). +2 (moslik +1, muammo +1).",
+    "A1–B3 satrlariga uchta do'kon narxi (05, 55-qator). +2 (byudjet).",
+    "Mentor: tajribasi, uchta ishi, yozma roziligi (03, 62-qator). +1 (salohiyat).",
+    "Loyiha mas'uli: lavozimi, tajribasi (03, 62-qator). +1 (salohiyat).",
+    "Mahalladagi ishsiz yoshlar va «Yoshlar daftari»ga kiritilganlar soni, sanasi bilan (03, 20-qator). +1 (muammo).",
+    "Shunday xizmat ko'rsatadiganlar soni va uchtasining narxi (03, 42-qator). +1 (muammo).",
+    "Uch yosh haqida bittadan qator, ismsiz: oila ahvoli, kasbi, ish tajribasi (03, 25-qator). +1 (tasir).",
+    "Yoshlarda bor telefon, noutbuk yoki mikrofon (03, 34-qator). Ball qo'shmaydi, smetani kamaytiradi.",
+    "Ustavdagi mos maqsad va band raqami (01, 32-qator). Ball qo'shmaydi, lekin busiz A topshirilmasin.",
+    "Yurist va buxgalter javobi, sanasi (01, 86-qator): tashkilot shakli, jihozni berish tartibi va solig'i, uch kishiga bo'lingan haqqa chek. Ball qo'shmaydi; 15-martgacha bo'lmasa — B.",
+    "Bank hisobvarag'i bor yoki yo'q (09, 17-qator); xat uchun sana, telefon va manzil faqat qog'ozda (10, 47-qator). Ball qo'shmaydi, shartnoma uchun kerak.",
+    "Umumiy hisob: hozir 63 → faqat matn tuzatilsa 72 → faqat egasi ma'lumoti to'ldirilsa 81 → ikkalasi 87. Matn: yondashuv +3, tasir +2, moslik, muammo, byudjet va monitoring +1 dan. Egasi: yuqoridagi +17 va hamma bo'sh joy yopilsa, shakl +1. Ikkalasida 3 ball ustma-ust tushadi. So'rovda oylik xizmatga 8 ta yozma niyat chiqmasa, bu hisob kuchga kirmaydi: loyiha topshirilmaydi."
+  ],
+  "tekshirilgan": "2026-12-29",
+  "urinish": 1
+}

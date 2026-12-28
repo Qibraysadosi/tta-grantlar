@@ -1,0 +1,120 @@
+{
+  "ball": 66,
+  "hukm": "otmadi",
+  "mezonlar": {
+    "moslik": 16,
+    "muammo": 6,
+    "yondashuv": 14,
+    "salohiyat": 5,
+    "tasir": 10,
+    "byudjet": 7,
+    "monitoring": 4,
+    "shakl": 4
+  },
+  "majburiy": {
+    "faktlar": true,
+    "statistika": true,
+    "byudjet_belgisi": true,
+    "shakl": true
+  },
+  "kuchli_tomonlar": [
+    "Byudjet toza: 14 satr md va csv da ustunma-ustun bir xil, jami 87 419 000 so'm hamma faylda bir xil va 88 000 000 so'mdan 581 000 so'm past; to'lovlar, davr qoldiqlari, shartli va kichik variantlar skript bilan to'g'ri chiqdi.",
+    "341-son qaror va vaucher bilan ikki marta to'lash yo'li yopilgan: kurs, sinf, imtihon va markazga to'lov 0 so'm, 341-son yo'lidagi yoshga yo'lkira yozilmaydi, bahsli satrlar chiqsa, summa qancha bo'lishi (83 567 000 yoki 76 826 000 so'm) oldindan aytilgan.",
+    "Rais bilan bog'liq o'quv markazlari ochiq yozilgan: ularga pul ham, yo'llanma ham berilmaydi, qaror raissiz, yosh o'zi tanlasa, soni e'lon qilinadi.",
+    "Natija ta'rifi qattiq: hujjatli daromad uch shart bilan sanaladi, topilmagan odam hisobdan chiqmaydi, 8 kishining hammasini mustaqil mutaxassis tekshiradi; nizomning 30 ballik o'lchovi bo'yicha pulni qaytarish xavfi oldindan hisoblangan.",
+    "Til hurmatli: tashxis so'ralmaydi, «nogironligi bor odamga mos kasblar» ro'yxati yo'q; nogironligi bor odamlar Loyiha kengashida ko'pchilik va haq oladi (kamida 9 600 000 so'm, 11 foiz).",
+    "Noma'lum joylar yashirilmagan: mablag', vaucher huquqi va 405-son to'lovining Toshkentda ishlashi «hali bilmaymiz» deb yozilgan; to'xtash nuqtasi va uchta qat'iy chegara bor."
+  ],
+  "zaif_tomonlar": [
+    {
+      "fayl": "03-toliq-ariza.md; 08-xavflar.md; 10-kuzatuv-xati.md",
+      "joy": "03, 3.4-band, «Kurs yo'llari» xatboshisidan keyin; 08, 4-qator; 10, 1-xat, 3-savol",
+      "muammo": "15 kishilik kurs maqsadi vaucherga tayanadi. Bazadagi vaucher yozuviga ko'ra, huquqni avtomatik tekshiruv (skoring) hal qiladi, ball chegarasi qarorda yo'q (10–11-bandlar): bu taklifda, xavflarda va xatda umuman aytilmagan. Nafaqa oluvchi vaucher ololmasa, «maqsad qayta hisoblanadi» deyilgan, lekin yangi son va bo'shagan pul ko'rsatilmagan. Taklifning o'z sonida kattalarning 91 foizi I–II guruhda: bu chekka holat emas, asosiy holat bo'lishi mumkin.",
+      "tavsiya": "03, 3.4 ga: «**B-reja (TAXMINIY).** Vaucher huquqini loyiha emas, avtomatik tekshiruv (skoring) hal qiladi, ball chegarasi qarorda yozilmagan ([vaucher qarori][vaucher], 10–11-bandlar). Nafaqa yoki pensiya oladigan yosh vaucher ololmasa: 24 shaxsiy reja va 24 yozma javob o'zgarmaydi; kursni 4 kishi boshlaydi, 20 kishi kurssiz yo'lga o'tadi; hujjatli daromad maqsadi 8 emas, 6 kishi (20 kishidan 5 nafari, 4 kishidan 1 nafari). Kurs kunlaridagi yo'lkira va hamrohdan bo'shagan 6 000 000 so'm vazirlikning yozma roziligi bilan yana 10 kishining mentoriga (60 soat) o'tadi, jami summa o'zgarmaydi.» 08, 4-qatorga: «B-reja — taklif, 3.4-band: kursga 4, kurssiz 20, daromad 6 kishi». 10, 3-savolga: «Vaucher huquqini aniqlaydigan avtomatik tekshiruvda o'tish bali qancha, nafaqa yoki pensiya bu hisobga qanday ta'sir qiladi?»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md; 04-mantiqiy-ramka.md; 10-kuzatuv-xati.md",
+      "joy": "03, «Taklifning to'rt qoidasi», 1-band va 1-bo'lim «Qisqa javob»; 04, 2-natija sarlavhasi; 10, 1-xat, 4-savol",
+      "muammo": "«Faqat qarordagi uch ish qilinadi» va «boshqa ish qo'shmaydi» degan gap to'liq to'g'ri emas. 3-bandning ikkinchi ishi — tadbirkorlik va o'zini o'zi band qilish, yollanma ish unda ko'rinmaydi. Loyihada esa 8 daromadning yarmi yollanma ish, koordinatorning 623 soatidan 142 tasi (23 foiz) ish beruvchi, ish suhbati va korxona kunlariga ketadi. Tayanch — PQ-57 ning 2024-yil 1-yanvardagi matni, u keyin uch marta o'zgargan. 04 da yollanma ish ham «3-band, 2-ish» deb yozilgan, xatda esa vazirlikdan so'ralmagan. Kengash a'zosi buni birinchi mezonda ushlaydi.",
+      "tavsiya": "03, 1-qoida: «**Qarordagi uch ish qilinadi:** kasbga yo'naltirish; tadbirkorlik va o'zini o'zi band qilishga jalb etish; ijtimoiy ta'minot bo'yicha maslahat va huquqiy bilim. Bitta qo'shimcha bor: yollanib ishlamoqchi bo'lgan yoshni ish beruvchi bilan uchrashtirish. U 3-bandda nomma-nom yo'q, PQ-57-son qarorning 12-bandiga tayanadi va faqat vazirlik rozi bo'lsa qoladi.» 1-bo'lim: «**Qisqa javob.** Bu buyurtma vazirlikka qaror bilan yuklangan. Taklif uning uch ishini birma-bir bajaradi va davlat to'lagan kursga pul so'ramaydi. Yollanma ishga yordamni vazirlik tasdiqlamasa, hujjatli daromad maqsadi 8 dan o'z ishini boshlagan 5 kishiga tushadi, koordinatorning 142 soati qayta hisoblanadi (TAXMINIY).» 04, 2-natija oxiriga: «(3-band, 2-ish; yollanma ish — PQ-57, 12-band, vazirlik tasdig'i bilan)». 10, 4-savolga: «Yollanib ishlamoqchi bo'lgan yoshni ish beruvchi bilan uchrashtirish ham kiradimi?»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md; 07-monitoring.md; 10-kuzatuv-xati.md",
+      "joy": "03, 2.2-band jadvali, «Eshitmaydigan yosh»; 07, 4-ko'rsatkich ta'rifi; 10, 1-xat, 4-savol",
+      "muammo": "Uch o'rin tarjimon so'raganlarga ajratilgan, lekin kursning o'ziga tarjimon yo'q (120 soat, 18 mln so'm), taglavhali markaz bor-yo'qligi ham noma'lum. Amalda eshitmaydigan yosh kurssiz yo'lga suriladi, «kasb va markazni yosh o'zi tanlaydi» degan qoida unga ishlamaydi. Kursga tarjimon so'rab, rad javobi olgan odam 4-ko'rsatkichda (90 foiz) sanaladimi, yozilmagan: ko'rsatkich bo'shliqni yashirib qo'yishi mumkin. Nogironligi bor odamlar tashkiloti vakili eng ko'p shu joyga e'tiroz bildiradi.",
+      "tavsiya": "03, 2.2: «suhbat, reja va yurist qabulida tarjimon. **Kursning o'ziga tarjimon puli yo'q** (120 soat — taxminan 18 mln so'm), shuning uchun kurs yo'li eshitmaydigan yoshga hozircha boshqalardagidek ochiq emas. Taglavhasi va yozma topshirig'i bor markaz 1-oyda, qabuldan oldin qidiriladi. Topilmasa, yoshga bu suhbatning o'zida aytiladi: kurssiz yo'lni yoki keyingi buyurtmani kutishni o'zi tanlaydi, holat vazirlikka yoziladi.» 07, 4-ko'rsatkichga: «Kursga tarjimon so'rovi alohida qatorda ko'rsatiladi: nechta so'ralgan, nechtasi ta'minlangan; 90 foizlik maqsad qolgan so'rovlarga tegishli». 10, 4-savolga: «Butun kurs davomidagi imo-ishora tarjimoni (120 soat, taxminan 18 mln so'm) qaysi mablag'dan to'lanishi mumkin?»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md; 02-konsept-nota.md; 00-xulosa-uz.md; 10-kuzatuv-xati.md",
+      "joy": "03, 19-maydon va 3.1-band, «Nega shu sonlar»; 02, 4-bo'lim; 00, «Loyiha»; 10, 2-xat",
+      "muammo": "24 → 15 → 10 → 8 bitta zanjir emas: 8 kishining 4 nafari bitiruvchi, 4 nafari kurssiz yo'ldan. Buni faqat 3.1-band aytadi, qisqa matnlarda «10 nafari tugatadi, 8 kishi daromad topadi», ya'ni 80 foizdek o'qiladi va ishonchsiz ko'rinadi. Taklifning o'z sonida kursni boshlagan 15 kishidan 4 nafari (27 foiz), kurssiz 9 kishidan 4 nafari (44 foiz) daromad boshlaydi: «unda kurs nega kerak?» degan savolga javob yo'q. Kim qaysi yo'lga borishi ham yozilmagan.",
+      "tavsiya": "03, 3.1, «Nega shu sonlar» oxiriga: «Bu bitta zanjir emas, ikki yo'l. Kurs yo'li: 15 kishi boshlaydi, 10 nafari tugatadi, 4 nafari daromad topadi. Kurssiz yo'l: 9 kishidan 4 nafari. Ikkinchisida ulush yuqori (44 va 27 foiz), chunki uni qo'lida kasbi, tayyor ishi yoki mijozi bor yosh tanlaydi; kasbi yo'q yosh kursga boradi va daromadi kechroq boshlanadi (taxmin). Natija ikki yo'l bo'yicha alohida e'lon qilinadi.» 19-maydon, 02 va 2-xatga: «8 kishi hujjatli daromad boshlaydi: 4 nafari kursni tugatganlardan, 4 nafari kurssiz yo'ldan». 00 ga: «8 nafari (4 bitiruvchi, 4 kurssiz) hujjatli daromad topadi»."
+    },
+    {
+      "fayl": "05-byudjet.md; 05-byudjet.csv; 03-toliq-ariza.md; 02-konsept-nota.md",
+      "joy": "05, D1 satri (md va csv); 03, 5.2-band; 02, 6-bo'lim",
+      "muammo": "Tajriba bo'shlig'ini hamkor tashkilot yopadi deyilgan, byudjetda esa unga satr yo'q: faqat vakiliga 4 yig'ilish uchun 400 000 so'm (0,5 foiz). E'lon, nomzod va bilim tekin so'raladi. Nogironligi bor odamlar tashkiloti buni nomigagina hamkorlik deb o'qiydi (08 dagi 7-xavfning o'zi); K02 konsepsiyasida unga byudjetning 11–14 foizi mo'ljallangan. 02 da «nomi — to'liq taklifda» deyilgan, u yerda esa nom hali yo'q: hamkor topilgandek ko'rinadi.",
+      "tavsiya": "Jami summa o'zgarmaydi. 05, D1 (md va csv): «Topish va e'lon: hamkor tashkilot xizmati, katta harfli varaqa va ijtimoiy tarmoq bilan | oy | 0,5 | 3 000 000 | 1 500 000 | N21 ning yarmi; haq hamkor tashkilotga shartnoma bo'yicha to'lanadi; 1–3-oy; 2-ish | TAXMINIY». 03, 5.2 ga: «Hamkor tashkilot ishi uchun haq oladi: topish va e'lon — 1 500 000 so'm (D1), vakilining Loyiha kengashidagi haqi — 400 000 so'm. Tengdosh maslahatchi (8 400 000 so'm) tanlovida uning nomzodi ham qatnashadi.» 02, 6-bo'lim: «Hamkor tashkilot hali tanlanmagan: uning yozma roziligisiz taklif topshirilmaydi.»"
+    },
+    {
+      "fayl": "10-kuzatuv-xati.md; 03-toliq-ariza.md; 08-xavflar.md",
+      "joy": "10, 1-xat, 1- va 2-savollar; 03, 1.3-band, «Pul manbasi»; 08, yangi 19-qator",
+      "muammo": "Nizomda tashabbusli loyiha puli organning byudjetdan tashqari mablag'idan (30⁵-band), 203-son qarorda esa Bandlikka ko'maklashish davlat jamg'armasidan. Jamg'arma shu mablag'ga kirmasa, tanlangan yo'l yopiq bo'lishi mumkin: bu faqat ichki 01-faylda bor, xatda so'ralmagan. Nogironligi bor odamlar bandligi subsidiyasi Ijtimoiy himoya milliy agentligiga o'tgan (405-son), bu buyurtma vazirlikda qolgani ham so'ralmagan. Birinchi to'lov 45 foiz deb olingan, oldindan to'lov chegarasi tekshirilmagan, zaxira reja yo'q.",
+      "tavsiya": "10, 1-savolga: «Buyurtmachi hozir ham vazirlikmi yoki bu vazifa Ijtimoiy himoya milliy agentligiga o'tganmi?» 2-savolga: «Jamg'arma puli nizomning 30⁵-bandidagi byudjetdan tashqari mablag'ga kiradimi? Oldindan to'lov shartnoma summasining necha foizigacha bo'lishi mumkin?» 03, 1.3 ga: «Nizomning 30⁵-bandi tashabbusli loyihaga organning byudjetdan tashqari mablag'ini ko'rsatadi; jamg'arma shunga kirishi vazirlik javobida aniqlanadi.» 08 ga: «| 19 | **Oldindan to'lov 45 foizdan kam bo'ladi** | o'rta | yuqori | vazirlik javobi | masalan, 30 foiz bo'lsa, birinchi to'lov 26 225 700 so'm, 1–3-oy xarajati esa 33 137 900 so'm: 6 912 200 so'm yetmaydi. Ikkinchi to'lov 2-oy oxiriga so'raladi, bo'lmasa, qabul 12 kishidan boshlanadi (TAXMINIY) | buxgalter, assotsiatsiya rahbari |»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "1.2-jadval osti; 2.1-jadval, «Qatnash»; 3-bo'lim «Qisqa javob»",
+      "muammo": "«Hamroh va tarjimonga ish joyida davlatning o'zi pul to'laydi» degan gap shartsiz yozilgan, yechimning o'ziga xosligi ham shunga tayanadi. Bazadagi 405-son yozuvida me'yor bor: bitta tarjimon eshitish yoki nutq bo'yicha nogironligi bor kamida 5 xodimga, hamroh ko'rmaydigan yoki aravachada yuradigan xodimga, ikki oygacha. Bitta eshitmaydigan yoshni olgan korxona tarjimon pulini ololmasligi mumkin. Vazirlik xodimi buni biladi, ish beruvchiga esa noto'g'ri va'da berilib qoladi.",
+      "tavsiya": "2.1, «Qatnash»: «[405-son qaror][n405]: surdotarjimon, psixolog va hamroh, lekin ishga kirgandan keyin va me'yor bilan: bitta tarjimon — eshitish yoki nutq bo'yicha nogironligi bor kamida 5 xodimga, hamroh — ko'rmaydigan yoki aravachada yuradigan xodimga, ikki oygacha». 1.2-jadval ostiga: «Me'yorga ko'ra bitta eshitmaydigan yoshni olgan korxona tarjimon pulini ololmasligi mumkin (yurist tasdiqlaydi): bunda yozma topshiriq va aloqa usuli ish boshlanishidan oldin kelishiladi, qoplanmagan ehtiyoj vazirlikka yoziladi.» 3-bo'lim: «Hamroh va tarjimonga ish joyida davlat me'yor doirasida pul to'laydi (405-son qaror)»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "2.1-band, «Hali bilmaymiz» dan oldin",
+      "muammo": "Uch uzilish qaror matni va taxmindan chiqarilgan: birorta nogironligi bor yosh yoki ularning tashkiloti bilan gaplashilgani ko'rsatilmagan, Toshkent bo'yicha son ham yo'q. Kengash uchun muammo «bor deb faraz qilingan», nogironligi bor odamlar tashkiloti uchun esa loyiha ularsiz yozilgan.",
+      "tavsiya": "«**Kimdan so'radik:** [EGASI TO'LDIRADI: nogironligi bor 5–10 yosh bilan qisqa suhbat sanasi; nechtasi yo'l, tarjimon, markaz tanlash yoki nafaqani to'siq deb aytgani; ism va tashxis yozilmaydi]. Kamida yarmi hamkor tashkilot orqali topilgan, hammasi rais bilan bog'liq markaz tinglovchisi emas.» Suhbat topshirishgacha o'tmasa, satr olib tashlanadi, uch uzilish yonida «taxmin» so'zi qoladi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md; 10-kuzatuv-xati.md",
+      "joy": "03, 1.2-band, jadvaldan keyingi xatboshi; 10, 1-xat, 5-savol",
+      "muammo": "Vazirlik a'zosining birinchi savoli: «buni bandlik bo'limimiz qiladi-ku?» Taklifda bunga bitta gap bor («loyiha uning o'rnini bosmaydi»). «Markazlarni solishtirishda yordam yo'q» degan xulosa faqat qaror matnidan olingan, bo'lim amalda nima qilishi so'ralmagan. O'ziga xoslik bali shu joyda yo'qoladi.",
+      "tavsiya": "03, 1.2 ga jadval: «| Bosqich | Bandlik bo'limi | Loyiha qo'shadi |\n|---|---|---|\n| Tanlash | mos bo'sh ish taklif qiladi, vaucher beradi | kamida ikki markazni solishtirish, qulayligini joyida ko'rish |\n| Qatnash | o'qilgan qarorlarda ko'rinmadi | yo'lkira, hamroh, har hafta aloqa |\n| Nafaqa savoli | vazirlikdan so'raladi | yurist yozma javobi |\n| Ishdagi uch oy | vazirlikdan so'raladi | oyiga bir marta aloqa |» 10, 5-savolga: «Bandlik bo'limlari nogironligi bor odamga kasb tanlash va nafaqa bo'yicha maslahatni hozir qanday beradi?»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "3.2-band, «Cheklovi»; 15- va 4-maydonlar; [TEKSHIRILSIN] turgan 6 joy",
+      "muammo": "Kengashning uchinchi mezoni — ilmiy asos. Yagona sharh nogironligi bor odamlar haqida emas, kerakli sharh esa «hali o'qilmagan» deb topshiriladigan matnning o'zida turibdi. Yana 5 ta [TEKSHIRILSIN] chala matn taassurotini beradi. 15-maydonda 1 063,1 ming yonida manba nomi yo'q (u 2.1-band va «Manbalar»da bor).",
+      "tavsiya": "Yozuvchi nogironligi bor odamni ishda kuzatib borish («supported employment») bo'yicha bitta rasmiy sharhni ochib o'qiydi va 3.2 ga qo'yadi: «Nogironligi bor odamni ishda kuzatib borish bo'yicha [muallif, yil, havola] sharhida [nechta] tadqiqot ko'rilgan, natijasi: [bir gap]. Bizdagi farq: kuzatuv uch oy, guruh kichik.» Topilmasa: «Bunday sharh topilmadi, shu sababli 8-ko'rsatkich sinov sifatida o'lchanadi.» 15-maydon: «… 1 063,1 ming kishi hisobda bo'lgan (Milliy statistika qo'mitasi, 2026) …». Qolgan [TEKSHIRILSIN] lar yurist va vazirlik javobi bilan yechiladi, topshiriladigan nusxada bittasi ham qolmaydi. 4-maydondagi «ijtimoiy zaif qatlamlar» shakl ro'yxatidagi atama bo'lmasa, «nogironligi bor odamlar» deb yoziladi."
+    },
+    {
+      "fayl": "05-byudjet.md; 05-byudjet.csv; 06-ish-rejasi.md; 03-toliq-ariza.md",
+      "joy": "05, B3 asosi (md va csv) va 1-izoh; 06, tadbirlar jadvali ostidagi xatboshi; 03, 4.2-band",
+      "muammo": "Moslashtirish byudjetda haqiqatan bor, lekin to'rt joyi ochiq. 50 soat tarjimonda yakuniy uchrashuv va Loyiha kengashi yo'q (nogironligi bor uch a'zodan biri eshitmasligi mumkin). B2 narxi hamrohning 3 soatlik haqidan chiqqan, satr esa «hamroh yoki taksi»: taksi narxiga asos yo'q. Zalda zinasiz kirish aytilgan, hojatxona aytilmagan. Zal ijarasi to'liq moslashtirish deb sanalgan: usiz ulush 17,5 emas, 14,8 foiz.",
+      "tavsiya": "05, B3 asosi (50 soat, 7 500 000 so'm o'zgarmaydi; csv da qo'shtirnoq ichida): «N08; 3 kishi × 8 soat = 24 (suhbat 2, reja 2, markaz ko'rish 1, yurist 1, ish suhbati 2), 8 tadbir × 2 soat = 16 (4 axborot uchrashuvi, 3 huquq kuni, yakuniy uchrashuv), Loyiha kengashi 4 × 2 soat = 8 (a'zo so'rasa, bo'lmasa yakka qabullarga), videolar 2; 1–3-, 6- va 7-ishlar». 1-izohga: «Taksi narxi alohida olinadi: [EGASI TO'LDIRADI: borib-kelish narxi, manba, sana]; 45 000 so'mdan qimmat bo'lsa, kunlar kamayadi, jami 5 400 000 so'm o'zgarmaydi.» 06 ga: «Zal zinasiz va aravachada kirsa bo'ladigan hojatxonali bo'ladi, tengdosh maslahatchi oldindan ko'radi. Tarjimon yakuniy uchrashuvda ham bo'ladi. uztira.uz dagi sahifa va varaqlar e'londan oldin ekran o'qiydigan dasturda sinaladi.» 03, 4.2: «**Moslashtirish — 12 900 000 so'm, 14,8 foiz:** hamroh yoki taksi, tarjimon; zinasiz zal yana 2 400 000 so'm» (05 dagi jumla ham shunday)."
+    },
+    {
+      "fayl": "00-xulosa-uz.md; 01-talablar.md",
+      "joy": "00, jadval, «Nega aynan shu fond», «Farqi»; 01, 3-qator",
+      "muammo": "00 xom hisobda (wc -w) 301 so'z, jadval belgilari chiqarilsa 278: chegaraning o'zida, baho yozilsa oshadi. «Loyiha aynan shu uchtasini bajaradi» gapi yollanma ish sababli aniq emas. 01 dagi «Fond yozuvi hali mustaqil tekshirilmagan» eskirgan: yozuvda 2026-12-29 da birinchi tekshiruv bor, ishonchi past.",
+      "tavsiya": "00 (hammasi qo'yilsa, 300 so'zdan oshmaydi): «| Yutish ehtimoli | past: buyurtma amalda ishlayotgani noma'lum |»; «| Donor ko'zi bilan tekshiruv | 66 ball 100 dan; vazirlik shkalasida 15, 21 kerak |»; «Qarorda nodavlat tashkilotlar va uch ish nomma-nom yozilgan; loyiha shularga qurilgan.»; «… ikkalasi emas; xona va jihoz Yaponiya arizasida.»; «Kerak bo'lsa, hamroh va tarjimon, nafaqa haqida yurist yozma javobi beriladi.» 01: «Fond yozuvi 2026-12-29 da bir marta mustaqil tekshirilgan, ishonchi past: topshirishdan oldin joriy matnlarni oching.»"
+    }
+  ],
+  "egasidan_kerak": [
+    "Nogironligi bor odamlar tashkiloti: nomi, shu sohadagi ishi, yozma roziligi (03, 5.2). +4 ball (salohiyat +3, yondashuv +1): eng katta o'sish shu yerda.",
+    "Vazirlikning yozma javobi (03, 1.3; 10, 1-xat): 2027-yilda pul bormi, 88 mln so'm bitta buyurtmagami, tashabbusli yo'l bilan topshirsa bo'ladimi, nafaqa oluvchi vaucher oladimi. +2 ball (moslik +1, yondashuv +1). Bu javobsiz taklif topshirilmaydi.",
+    "Jamoa: koordinator, tengdosh maslahatchi, yurist va buxgalter nomzodlari, tajribasi, umumiy javobgar lavozimi, shtat soni (03, 5.3 va 11-maydon). +2 ball (salohiyat).",
+    "«Hamkorlik maydoni» natijasi: hisobot qabul qilingan sana, kelgan odam va tashkilotlar, seminarlar soni (03, 5.1). +2 ball (salohiyat).",
+    "Ustavdagi nogironlik yoki ijtimoiy himoya maqsadi, bandi va hududi (03, 5.1). +1 ball (moslik). Bo'lmasa, taklifni hamkor tashkilot beradi va moslik qayta baholanadi.",
+    "Toshkent shahri bo'yicha ismsiz sonlar: nogironligi bor 18–30 yoshlilar, ishlayotganlar, vaucher olganlar (03, 2.1; vazirlikdan). +1 ball (muammo).",
+    "Nogironligi bor 5–10 yosh bilan qisqa, ismsiz suhbat (03, 2.1 ga yangi satr). +1 ball (muammo).",
+    "Raisning yo'llanma berilmasligiga yozma roziligi, markazlar nomi va undagi vazifasi, markazlarga aloqasi yo'q kamida ikki boshqaruv a'zosi (03, 5.4, ikki belgi). +1 ball (salohiyat).",
+    "Narx takliflari (tarjimon, yurist, zal, video, mustaqil mutaxassis, taksi) va ish haqi solishtirmasi (05, 3-izoh). +1 ball (byudjet).",
+    "43 709 500 so'mni qaytarish manbasi (03, 4.3). Ball qo'shmaydi, lekin usiz shartnoma imzolanmaydi.",
+    "Boshqa takliflarning qaysi biri topshirilgani va sanasi (03, 5.1). Ball qo'shmaydi, shaffoflik uchun.",
+    "8–10-maydonlar (manzil, rahbar, buxgalter), guvohnoma, ustav, soliq qarzi yo'qligi haqida ma'lumotnoma (09), xatlarning sanasi va raqami (10). Ball qo'shmaydi, bularsiz taklif chala bo'ladi.",
+    "Nizom shkalasi (baholovchi hisobi, 25 ball, o'tish 21): organ ustuvorligi 4, muammo 3, ilmiy asos va samara 3, xarajat asosi 3, tashkilot qobiliyati 2, jami 15. Faqat matn tuzatilsa 16, faqat egasi ma'lumoti bilan 20, ikkalasi bilan 21: zaxira yo'q.",
+    "Umumiy hisob (100 ball): hozir 66 → faqat matn tuzatilsa 72 → faqat egasi ma'lumoti to'ldirilsa 81 → ikkalasi 87."
+  ],
+  "tekshirilgan": "2026-12-29",
+  "urinish": 1
+}

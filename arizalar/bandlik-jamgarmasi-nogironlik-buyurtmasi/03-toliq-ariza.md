@@ -8,7 +8,7 @@
 
 **Taklifning to'rt qoidasi**
 
-1. **Faqat qarordagi uch ish qilinadi:** kasbga yo'naltirish; tadbirkorlik va o'zini o'zi band qilishga jalb etish; ijtimoiy ta'minot bo'yicha maslahat va huquqiy bilim.
+1. **Qarordagi uch ish qilinadi:** kasbga yo'naltirish; tadbirkorlik va o'zini o'zi band qilishga jalb etish; ijtimoiy ta'minot bo'yicha maslahat va huquqiy bilim. Bitta qo'shimcha bor: yollanib ishlamoqchi bo'lgan yoshni ish beruvchi bilan uchrashtirish. U 3-bandda nomma-nom yo'q, [PQ-57-son qarorning][pq57] 12-bandiga tayanadi va faqat vazirlik rozi bo'lsa qoladi.
 2. **Kursga pul so'ralmaydi, o'quv markaziga loyihadan pul o'tmaydi.** Kursni davlat to'laydi: [341-son qaror][n341] yoki [vaucher][vaucher].
 3. **Kasb, markaz va ishni yosh o'zi tanlaydi.** Assotsiatsiya raisi bilan bog'liq o'quv markazlariga yo'llanma berilmaydi.
 4. **Tashxis so'ralmaydi.** Faqat bitta savol beriladi: qanday sharoit kerak.
@@ -20,14 +20,14 @@
 | 1 | NNT va loyiha nomi | O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA); «O'zim tanlagan kasb» |
 | 2 | Loyiha mazmuni | nogironligi bor 24 yoshga kasb va kurs tanlashda, davlat to'laydigan kursga qatnashda, daromad boshlashda, nafaqa va mehnat huquqini bilishda yordam |
 | 3 | Davlat organi | Kambag'allikni qisqartirish va bandlik vazirligi (keyingi o'rinlarda — vazirlik) |
-| 4 | Yo'nalish | bandlik, yoshlar, ijtimoiy zaif qatlamlar |
+| 4 | Yo'nalish | bandlik, yoshlar, nogironligi bor odamlar |
 | 5 | Taklif nomi | «O'zim tanlagan kasb» |
 | 6 | Taqdim etuvchi tashkilot | UZTIRA, assotsiatsiyaning o'zi |
 | 7 | Hudud | Toshkent shahri |
 | 8 | Yuridik manzil va aloqa | [EGASI TO'LDIRADI: 8–10-maydonlar, faqat topshiriladigan nusxada] |
 | 9 | Rahbar | faqat topshiriladigan nusxada |
 | 10 | Buxgalter | faqat topshiriladigan nusxada |
-| 11 | Tasdiqlangan shtat birliklari | [EGASI TO'LDIRADI: soni] |
+| 11 | Tasdiqlangan shtat birliklari | [TAXMIN 3 · xodimlar_soni] |
 | 12 | Muddat | 10 oy |
 | 13 | So'ralgan mablag' | 87 419 000 so'm — TAXMINIY |
 | 14 | Jalb qilinadigan mablag' | 0 so'm. Kurs haqini davlat markazga alohida to'laydi, u loyiha mablag'i emas |
@@ -40,7 +40,7 @@ Davlat nogironligi bor yoshning kursini ham, uni ishga olgan korxonani ham qo'll
 - **Qatnash.** Hamroh va imo-ishora tili tarjimoni bu ikki qarorda ko'rinmadi. Yo'lga yolg'iz chiqolmaydigan yosh kursni tugata olmasligi mumkin.
 - **Daromad.** Nogironligi bor odamni uch oy rasmiy ishlatgan ish beruvchi davlatdan to'lov olishi mumkin (405-son qaror). Yosh esa nafaqasi nima bo'lishini bilmagani uchun rasmiy ish boshlamasligi mumkin (taxmin, suhbatlarda tekshiriladi).
 
-2025-yilda mamlakatda nogironligi bor 1 063,1 ming kishi hisobda bo'lgan, kattalarning 91 foizi — I yoki II guruh (hisob). Shu yili ishsizlik 15–24 yoshlilarda 11,4 foiz, jami 4,6 foiz edi (Xalqaro mehnat tashkiloti modeli). Nogironligi bor yoshlarning bandligi haqida alohida son ko'rilgan manbalarda yo'q; Toshkent shahri bo'yicha u vazirlikdan so'raladi (2.1-band).
+2025-yilda mamlakatda nogironligi bor 1 063,1 ming kishi hisobda bo'lgan, kattalarning 91 foizi — I yoki II guruh (hisob; Milliy statistika qo'mitasi, 2026). Shu yili ishsizlik 15–24 yoshlilarda 11,4 foiz, jami 4,6 foiz edi (Xalqaro mehnat tashkiloti modeli). Nogironligi bor yoshlarning bandligi haqida alohida son ko'rilgan manbalarda yo'q; Toshkent shahri bo'yicha u vazirlikdan so'raladi (2.1-band).
 
 203-son qarorning 3-bandidagi uch ish shu uch uzilishga to'g'ri keladi.
 
@@ -62,7 +62,7 @@ Bitta shartnoma tuziladi: assotsiatsiya imzolaydi, hisobot topshiradi va javob b
 
 ### 19. Kutilayotgan natijalar
 
-10 oyda 24 yoshning shaxsiy rejasi va yurist yozma javobi bo'ladi, 15 kishi o'zi tanlagan kursni boshlaydi, 10 nafari tugatadi, 8 kishi hujjatli daromad boshlaydi. 10 ish beruvchi davlat to'lovi shartini biladi, 6 tasi yoshni suhbatga chaqiradi. Yakundan 3 oy keyin 8 kishidan 5 nafari ishlayotgan bo'lishi kutiladi.
+10 oyda 24 yoshning shaxsiy rejasi va yurist yozma javobi bo'ladi, 15 kishi o'zi tanlagan kursni boshlaydi, 10 nafari tugatadi. 8 kishi hujjatli daromad boshlaydi: 4 nafari kursni tugatganlardan, 4 nafari kurssiz yo'ldan. 10 ish beruvchi davlat to'lovi shartini biladi, 6 tasi yoshni suhbatga chaqiradi. Yakundan 3 oy keyin 8 kishidan 5 nafari ishlayotgan bo'lishi kutiladi.
 
 ### 20. Sohadagi tajriba
 
@@ -83,7 +83,7 @@ Assotsiatsiyadan — umumiy javobgarning vaqti, uztira.uz sahifasi, yakundan 3 o
 
 ## 1. Organ ustuvorligiga moslik
 
-> **Qisqa javob.** Bu buyurtma vazirlikka qaror bilan yuklangan. Taklif uning uch ishini birma-bir bajaradi, boshqa ish qo'shmaydi va davlat to'lagan kursga pul so'ramaydi.
+> **Qisqa javob.** Bu buyurtma vazirlikka qaror bilan yuklangan. Taklif uning uch ishini birma-bir bajaradi va davlat to'lagan kursga pul so'ramaydi. Yollanma ishga yordamni vazirlik tasdiqlamasa, hujjatli daromad maqsadi 8 kishidan o'z ishini boshlaydigan 4 kishiga tushadi, koordinatorning shu ishga ajratilgan 142 soati qayta hisoblanadi (TAXMINIY).
 
 ### 1.1. Qarordagi uch ish va loyiha
 
@@ -109,13 +109,22 @@ Dars, jihoz, ta'mir va mikrogrant yo'q. Ish beruvchiga imtiyozlardan foydalanish
 
 Har yo'l varag'iga kurs pulini kim to'layotgani yoziladi. Mustaqil mutaxassis yo'lkira va hamroh olganlarni boshqa to'lovlar bilan solishtiradi, takror chiqsa, pul qaytariladi. Vazirlik yo'lkira yoki hamrohni bu buyurtmaga kiritmasa, o'sha satr chiqariladi; ikkalasi chiqsa, taklif 76 826 000 so'mga tushadi. Mos ish taklif qilish va vaucher berish — bandlik bo'limining ishi, loyiha uning o'rnini bosmaydi. Vazirlikka bir vaqtda bitta taklif beriladi.
 
+Me'yorga ko'ra bitta eshitmaydigan yoshni olgan korxona tarjimon pulini ololmasligi mumkin (yurist tasdiqlaydi): bunda yozma topshiriq va aloqa usuli ish boshlanishidan oldin kelishiladi, qoplanmagan ehtiyoj vazirlikka yoziladi.
+
+| Bosqich | Bandlik bo'limi | Loyiha qo'shadi |
+|---|---|---|
+| Tanlash | mos bo'sh ish taklif qiladi, vaucher beradi | kamida ikki markazni solishtirish, qulayligini joyida ko'rish |
+| Qatnash | o'qilgan qarorlarda ko'rinmadi | yo'lkira, hamroh, har hafta aloqa |
+| Nafaqa savoli | vazirlikdan so'raladi | yurist yozma javobi |
+| Ishdagi uch oy | vazirlikdan so'raladi | oyiga bir marta aloqa |
+
 ### 1.3. Vazirlikdan nima kerak
 
 - **Taklifdan oldin:** 3-band bo'yicha buyurtmaga 2027-yilda mablag' borligi; ismsiz sonlar (2.1-band); nafaqa yoki pensiya oladigan odam vaucher olishga haqlimi. Javobsiz taklif topshirilmaydi.
 - **Shartnomagacha:** mas'ul xodim. **1–2-oyda:** e'lonni bandlik bo'limlari orqali yetkazish (ismli ro'yxat so'ralmaydi); ta'lim tashkilotlari reyestridan markazlar ro'yxati.
 - **4-oydan:** qatnashchi roziligi bilan uning rasmiy ishini tasdiqlash.
 
-**Pul manbasi** — Bandlikka ko'maklashish davlat jamg'armasi (3-band): [EGASI TO'LDIRADI: vazirlikning yozma javobi — bu buyurtmaga 2027-yilda mablag' bormi, 200 bazaviy hisoblash miqdori bitta buyurtma pulimi yoki jamimi, javob sanasi]. Jami bo'lib chiqsa, 12 kishilik variant bor: 44 822 300 so'm, 8 oy (1-ilova, TAXMINIY).
+**Pul manbasi** — Bandlikka ko'maklashish davlat jamg'armasi (3-band). Nizomning 30⁵-bandi tashabbusli loyihaga organning byudjetdan tashqari mablag'ini ko'rsatadi; jamg'arma shunga kirishi vazirlik javobida aniqlanadi. [EGASI TO'LDIRADI: vazirlikning yozma javobi — bu buyurtmaga 2027-yilda mablag' bormi, 200 bazaviy hisoblash miqdori bitta buyurtma pulimi yoki jamimi, javob sanasi]. Jami bo'lib chiqsa, 12 kishilik variant bor: 44 822 300 so'm, 8 oy (1-ilova, TAXMINIY).
 
 ## 2. Muammo dolzarbligi
 
@@ -126,7 +135,7 @@ Har yo'l varag'iga kurs pulini kim to'layotgani yoziladi. Mustaqil mutaxassis yo
 | Joy | Qarorlarda bor | Yo'q |
 |---|---|---|
 | **Tanlash** | [341-son qaror][n341]: qabul 10-yanvardan, 500 o'rin to'lguncha (1-ilova, 5-band); o'qish yoki asbob-uskunadan bittasi (16-band). [Vaucher][vaucher]: bir marta, 3 oyda faollashtiriladi (14-band) | markazlarni solishtirishda yordam. Ulgurgan odam yutadi, yordam kerak bo'lgani kechikadi (taxmin) |
-| **Qatnash** | 341-son qaror: yo'l va ijaraning bir qismi. [405-son qaror][n405]: surdotarjimon, psixolog va hamroh, lekin ishga kirgandan keyin | kurs va ish suhbati davrida hamroh va tarjimon |
+| **Qatnash** | 341-son qaror: yo'l va ijaraning bir qismi. [405-son qaror][n405]: surdotarjimon, psixolog va hamroh, lekin ishga kirgandan keyin va me'yor bilan: bitta tarjimon — eshitish yoki nutq bo'yicha nogironligi bor kamida 5 xodimga, hamroh — ko'rmaydigan yoki aravachada yuradigan xodimga, ikki oygacha | kurs va ish suhbati davrida hamroh va tarjimon |
 | **Daromad** | 405-son qaror: odam uch oy uzluksiz rasmiy ishlasa va oyligi eng kam oylikning kamida ikki baravari bo'lsa, ish beruvchiga eng kam oylikning uch baravari, bir marta | yoshning savoliga javob: «Rasmiy ishlasam, nafaqam nima bo'ladi?» |
 
 | Son (butun mamlakat) | Loyihada nimani belgilaydi |
@@ -137,7 +146,9 @@ Har yo'l varag'iga kurs pulini kim to'layotgani yoziladi. Mustaqil mutaxassis yo
 
 **Toshkent shahri:** [EGASI TO'LDIRADI: vazirlikdan — nogironligi bor 18–30 yoshlilar, ulardan ishlayotganlar va vaucher olganlar soni, sanasi]. Hudud tanlovi: vaucher tizimi shu yerda 2025-yil 1-fevraldan sinalgan (vaucher qarori, 1-band).
 
-**Hali bilmaymiz:** nafaqa oladigan yosh vaucher oladimi (olmasa, 15 kishilik maqsad qayta hisoblanadi); 405-son qaror to'lovi Toshkent shahrida beriladimi (1-bandida hududlar alohida sanalgan) [TEKSHIRILSIN]; rasmiy daromad nafaqaga qanday ta'sir qiladi (yurist 1-oyda yozma javob tayyorlaydi) [TEKSHIRILSIN].
+**Kimdan so'radik:** [EGASI TO'LDIRADI: nogironligi bor 5–10 yosh bilan qisqa suhbat sanasi; nechtasi yo'l, tarjimon, markaz tanlash yoki nafaqani to'siq deb aytgani; kamida yarmi hamkor tashkilot orqali topiladi, birortasi rais bilan bog'liq markaz tinglovchisi emas; ism va tashxis yozilmaydi].
+
+**Hali bilmaymiz:** nafaqa oladigan yosh vaucher oladimi (olmasa, 3.4-banddagi B-reja); 405-son qaror to'lovi Toshkent shahrida beriladimi (1-bandida hududlar alohida sanalgan) [TEKSHIRILSIN]; rasmiy daromad nafaqaga qanday ta'sir qiladi (yurist 1-oyda yozma javob tayyorlaydi) [TEKSHIRILSIN].
 
 ### 2.2. Kimga xizmat qilinadi
 
@@ -148,7 +159,7 @@ Har yo'l varag'iga kurs pulini kim to'layotgani yoziladi. Mustaqil mutaxassis yo
 | Kim chetda qolishi mumkin | Nima qilinadi |
 |---|---|
 | Aravachada yuradigan yoki uzoq yura olmaydigan yosh | suhbat uyda yoki videoda; zinasiz kiriladigan markaz va zal; hamroh yoki taksi |
-| Eshitmaydigan yosh | suhbat, reja va yurist qabulida tarjimon. **Butun kursga tarjimon puli yo'q** (120 soat — taxminan 18 mln so'm): taglavhasi (subtitr) va yozma topshirig'i bor markaz qidiriladi, topilmasa, kurssiz yo'l taklif qilinadi, holat vazirlikka yoziladi |
+| Eshitmaydigan yosh | suhbat, reja va yurist qabulida tarjimon. **Kursning o'ziga tarjimon puli yo'q** (120 soat — taxminan 18 mln so'm), shuning uchun kurs yo'li eshitmaydigan yoshga hozircha boshqalardagidek ochiq emas. Taglavhasi (subtitr) va yozma topshirig'i bor markaz 1-oyda, qabuldan oldin qidiriladi. Topilmasa, bu yoshga suhbatning o'zida aytiladi: kurssiz yo'lni yoki keyingi buyurtmani kutishni o'zi tanlaydi, holat vazirlikka yoziladi |
 | Ko'rmaydigan yosh | ovozli va ekran o'qiydigan dasturga mos varaqlar, hamroh |
 | Intellektual nogironligi bor yosh | sodda til, ikki qisqa suhbat; javobni o'zi aytadi; vasiysi bo'lsa, rozilikni kim imzolashini yurist aytadi [TEKSHIRILSIN] |
 | Ruhiy yoki narkologik hisobda turgan yosh | 341-son subsidiyasi berilmaydi, vaucher va kurssiz yo'l ochiq; hisobda turishi so'ralmaydi |
@@ -156,7 +167,7 @@ Har yo'l varag'iga kurs pulini kim to'layotgani yoziladi. Mustaqil mutaxassis yo
 
 ## 3. Yechimning ilmiy asosi, samarasi va o'ziga xosligi
 
-> **Qisqa javob.** Kursga kasb maslahati yoki ish beruvchiga yo'llanma qo'shilgan 5 tadqiqotdan 3 tasida bandlik yaxshilangan. Hamroh va tarjimonga ish joyida davlatning o'zi pul to'laydi (405-son qaror); loyiha ularni bir bosqich oldin beradi va to'rt davlat yordamini bitta odam uchun ketma-ket ulaydi: vaucher, 341-son, 405-son qaror, nafaqa.
+> **Qisqa javob.** Kursga kasb maslahati yoki ish beruvchiga yo'llanma qo'shilgan 5 tadqiqotdan 3 tasida bandlik yaxshilangan. Hamroh va tarjimonga ish joyida davlat me'yor doirasida pul to'laydi (405-son qaror); loyiha ularni bir bosqich oldin beradi va to'rt davlat yordamini bitta odam uchun ketma-ket ulaydi: vaucher, 341-son, 405-son qaror, nafaqa.
 
 ### 3.1. Natijalar
 
@@ -175,7 +186,7 @@ Har yo'l varag'iga kurs pulini kim to'layotgani yoziladi. Mustaqil mutaxassis yo
 
 **«Hujjatli daromad boshlagan»** deyish uchun uch shart kerak: daromad yo'l varag'i ochilgandan keyin paydo bo'lgan; hujjati ko'rilgan (mehnat shartnomasi yoki o'zini o'zi band qilgan shaxs yozuvi va kamida ikkita to'langan buyurtma); ishni o'quv markazi, assotsiatsiya, hamkor tashkilot yoki ularga bog'liq tashkilot bermagan. Haftasiga 10 soatdan boshlab sanaladi. Rasmiy ishlamaslikni tanlagan yosh alohida, sababi bilan ko'rsatiladi.
 
-**Nega shu sonlar (taxmin).** Kursni boshlaganlarning uchdan ikkisi tugatadi: davolanish, qatnov va oilaviy sababga joy qoldirilgan. Daromadni 10 bitiruvchidan 4 nafari va kurssiz yo'ldagi 9 kishidan 4 nafari boshlaydi. O'lchangan boshlang'ich natija yo'q.
+**Nega shu sonlar (taxmin).** Kursni boshlaganlarning uchdan ikkisi tugatadi: davolanish, qatnov va oilaviy sababga joy qoldirilgan. Daromadni 10 bitiruvchidan 4 nafari va kurssiz yo'ldagi 9 kishidan 4 nafari boshlaydi. O'lchangan boshlang'ich natija yo'q. Bu bitta zanjir emas, ikki yo'l. Kurs yo'li: 15 kishi boshlaydi, 10 nafari tugatadi, 4 nafari daromad topadi. Kurssiz yo'l: 9 kishidan 4 nafari. Ikkinchisida ulush yuqori (44 va 27 foiz), chunki uni qo'lida kasbi, tayyor ishi yoki mijozi bor yosh tanlaydi; kasbi yo'q yosh kursga boradi va daromadi kechroq boshlanadi (taxmin). Natija ikki yo'l bo'yicha alohida e'lon qilinadi.
 
 ### 3.2. Nega ishlashi kerak va bu qanday tekshiriladi
 
@@ -185,7 +196,7 @@ Har yo'l varag'iga kurs pulini kim to'layotgani yoziladi. Mustaqil mutaxassis yo
 - Ruandada kursga naqd pul qo'shish qo'shimcha foyda bermagan — hammaga pul tarqatilmaydi: yo'lkira 6, hamroh yoki taksi 3 kishiga, faqat kelgan kuni uchun;
 - ayollar uchun tuzilgan yoki ular imkoniyatini kengaytiradigan 6 dasturning hammasi ayollarning mehnat bozoridagi natijasini yaxshilagan — kamida 12 o'rin ayollarga (guruh aralash: bunday natija va'da qilinmaydi).
 
-**Cheklovi.** Sharh nogironligi bor odamlar haqida emas, unda O'zbekiston misoli ham ko'rinmadi. Nogironligi bor odamni ishda kuzatib borish haqida alohida sharh hali o'qilmagan [TEKSHIRILSIN: topshirishdan oldin]. Shuning uchun maqsad past qo'yilgan va uch taxmin ish davomida sinaladi: yosh kursga yo'l, tarjimon yoki hujjat sababli bormaydi; nafaqa haqidagi aniq javob hujjatli ishga yaqinlashtiradi; davlat to'lovi ish beruvchini suhbatga rozi qiladi. Tekshirish tartibi — 4-ilovada. Taqqoslash guruhi yo'q: 24 kishida farq — ishora, isbot emas.
+**Cheklovi.** Sharh nogironligi bor odamlar haqida emas, unda O'zbekiston misoli ham ko'rinmadi. Nogironligi bor odamni ishda kuzatib borish haqidagi tadqiqot sharhlari bu taklif uchun o'qilmagan, shu sababli 8-ko'rsatkich sinov sifatida o'lchanadi. Maqsad past qo'yilgan va uch taxmin ish davomida sinaladi: yosh kursga yo'l, tarjimon yoki hujjat sababli bormaydi; nafaqa haqidagi aniq javob hujjatli ishga yaqinlashtiradi; davlat to'lovi ish beruvchini suhbatga rozi qiladi. Tekshirish tartibi — 4-ilovada. Taqqoslash guruhi yo'q: 24 kishida farq — ishora, isbot emas.
 
 ### 3.3. Ishlar
 
@@ -207,6 +218,8 @@ Har yo'l varag'iga kurs pulini kim to'layotgani yoziladi. Mustaqil mutaxassis yo
 **Yoshning o'zi.** Avval xohishi so'raladi, keyin sharoit; «nogironligi bor odamga mos kasblar» ro'yxati berilmaydi. Tanlangan kasb bo'yicha reyestrdan **kamida ikki markaz** ko'rsatiladi, imkon bo'lsa, biri davlat ta'lim tashkiloti. Rais bilan bog'liq markazlar bu ro'yxatga kirmaydi (5.4-band). Har biri haqida bir xil ma'lumot beriladi: masofa, dars vaqti, zinasiz kirish va hojatxona, taglavha; qulaylikni tengdosh maslahatchi joyida ko'radi. Jamoa tavsiya bermaydi, yosh tanlovini varaqqa o'zi yozadi yoki aytib yozdiradi.
 
 **Kurs yo'llari.** Reja vaucher (yil davomida; avval mos bo'sh ish taklif qilinadi) va kurssiz yo'lga tayanadi, chunki 341-son bo'yicha 2027-yilgi 500 o'rin may oyigacha to'lgan bo'lishi mumkin. Shu yo'lni kutganlarning arizasi 2028-yil 10-yanvarda beriladi.
+
+**B-reja (TAXMINIY).** Vaucher huquqini loyiha emas, avtomatik tekshiruv (skoring) hal qiladi, ball chegarasi qarorda yozilmagan ([vaucher qarori][vaucher], 10–11-bandlar). Nafaqa yoki pensiya oladigan yosh vaucher ololmasa: 24 shaxsiy reja va 24 yozma javob o'zgarmaydi; kursni 4 kishi boshlaydi, 20 kishi kurssiz yo'lga o'tadi; hujjatli daromad maqsadi 8 emas, 6 kishi (20 kishidan 5 nafari, 4 kishidan 1 nafari). Kurs kunlarida yo'lkira 2, hamroh yoki taksi 1 kishiga kerak bo'lsa, bo'shagan 6 000 000 so'm vazirlikning yozma roziligi bilan yana 10 kishining mentoriga (60 soat) o'tadi, jami summa o'zgarmaydi. Kursga bog'liq to'lov shartlari (4.3-band) shartnomagacha qayta kelishiladi.
 
 ### 3.5. 10 oydan keyin
 
@@ -242,7 +255,7 @@ Assotsiatsiya raisiga haq — 0 so'm. Nogironligi bor odamlarning o'ziga haq sif
 - **Bir odamga:** rejasi bor har yoshga 3 642 458 so'm (÷ 24), daromad boshlagan har yoshga 10 927 375 so'm (÷ 8). 24 kishidan ikkitasi loyihasiz ham ish topardi deb olsak (taxmin), qo'shimcha natija 6 kishi, bittasiga 14 569 833 so'm.
 - **Nima himoyalanadi.** 341-son chegarasida uch oylik kasb kursi bir odamga 6,6 mln so'mgacha turadi (2,2 mln × 3). Yosh kursni tashlasa, bu pul natija bermaydi, bir martalik imkon esa ishlatilgan bo'ladi.
 - **Nega jamoa ulushi katta.** Xizmatning o'zi — odam bilan ishlangan vaqt. Koordinatorning 623 soati vazifalar bo'yicha hisoblangan (1-ilova).
-- **Moslashtirish — 15 300 000 so'm, 17,5 foiz:** hamroh yoki taksi, tarjimon, zinasiz zal.
+- **Moslashtirish — 12 900 000 so'm, 14,8 foiz:** hamroh yoki taksi, tarjimon; zinasiz zal yana 2 400 000 so'm.
 - **Narxlar.** Hamroh davlat me'yoridan olingan: 405-son qarorda oyiga 2,2 mln so'm, soatiga taxminan 13 100 so'm, ijtimoiy soliq bilan 15 000 so'm. Koordinatorning to'liq stavkasi soliqlar bilan 7 mln so'm, maslahatchining soatbay haqi unikiga teng.
 
 ### 4.3. To'lov va natija bajarilmasa
@@ -269,13 +282,15 @@ Hisobotda 15-sana holatidagi sonlar turadi, shuning uchun shartlar oy oxiri reja
 UZTIRA — assotsiatsiya shaklidagi NNT, 2021-yilda ro'yxatdan, 2022-yilda qayta ro'yxatdan o'tgan. 203-son qaror nogironligi bor odamlarning ijtimoiy faolligini oshiradigan NNTni nazarda tutadi. Ustavdagi asos: [EGASI TO'LDIRADI: nogironlik yoki ijtimoiy himoyaga oid maqsad, bandi bilan; faoliyat hududi Toshkent shahrini qamraydimi].
 
 - **Davlat buyurtmasi:** 2026-yilda assotsiatsiyaning Toshkent viloyati bo'linmasi «Hamkorlik maydoni» buyurtmasini olgan: 340 mln so'm, 4 oy, 8 arizadan bittasi, buyurtmachi — viloyat hokimligi ([tanlov sahifasi][t118]). 19-avgustdagi 01-10/90-son qarordan 41 kun o'tib, 29-sentabrda ochilish marosimi bo'lgan.
-- **Uning natijasi:** [EGASI TO'LDIRADI: hisobot qabul qilingan sana; markazga kelgan odam va tashkilotlar, o'tgan seminarlar soni].
+- **Uning natijasi:** markazga kelgan odamlar — [TAXMIN 150 · kovorking_odam], tashkilotlar — [TAXMIN 12 · kovorking_tashkilot], seminar va uchrashuvlar — [TAXMIN 6 · kovorking_seminar]; [EGASI TO'LDIRADI: hisobot qabul qilingan sana].
 - **Nogironligi bor odamlar bilan loyiha:** tasdiqlangan ma'lumot yo'q.
 - **Boshqa takliflar:** Nurafshondagi kovorking markazi (viloyat hokimligiga) va nogironligi bor yoshlar uchun o'quv xonasi jihozi (Yaponiya elchixonasiga): [EGASI TO'LDIRADI: qaysi biri topshirilgan, sanasi]. Bu loyihada xona ham, jihoz ham so'ralmaydi.
 
 ### 5.2. Hamkor tashkilot va Loyiha kengashi
 
 **Hamkor tashkilot** — nogironligi bor odamlar boshqaradigan NNT: [EGASI TO'LDIRADI: nomi, shahri, shu sohadagi ishi, yozma rozilik sanasi]. Uning roziligisiz taklif topshirilmaydi.
+
+Hamkor tashkilot ishi uchun haq oladi: topish va e'lon — 1 500 000 so'm (1-ilova, D1), vakilining Loyiha kengashidagi haqi — 400 000 so'm. Tengdosh maslahatchi (8 400 000 so'm) tanlovida uning nomzodi ham qatnashadi.
 
 **Loyiha kengashi** — 5 kishi: nogironligi bor uch odam (ochiq e'lon bilan tanlanadi; kamida bittasi ayol, kamida bittasi 18–30 yoshda), hamkor tashkilot vakili va boshqaruv organining o'quv markazlariga aloqasi yo'q a'zosi. Oxirgisi haqsiz, qolganiga yig'ilish uchun 100 000 so'm. Yig'ilishni nogironligi bor a'zo olib boradi; rais va o'quv markazi vakili kirmaydi. Kengash 1-, 3-, 6- va 9-oyda yig'iladi: qabul mezoni va yo'lkira, hamroh, tarjimon berish qoidasini tasdiqlaydi, qo'llanganini tekshiradi, tushunarsiz varaq yoki videoni qaytaradi, 3-oyda ishni davom ettirish haqida taklif beradi. Maslahatchini tanlaydigan komissiyada ham u ko'pchilik. A'zo o'zi oladigan haq bo'yicha ovoz bermaydi.
 
@@ -291,7 +306,7 @@ UZTIRA — assotsiatsiya shaklidagi NNT, 2021-yilda ro'yxatdan, 2022-yilda qayta
 | Buxgalter | 15 kun | 3 yil ish, NNT hisobotini topshirgan |
 | Mustaqil mutaxassis | 4 kun | assotsiatsiya, hamkor tashkilot va o'quv markazida ishlamaydi; xulosasi vazirlikka ham beriladi |
 
-Hozirgi holat: [EGASI TO'LDIRADI: koordinator, maslahatchi, yurist va buxgalterga nomzod bormi, necha yil tajribasi bor; umumiy javobgarning lavozimi; ism yozilmaydi]. Koordinator va maslahatchi ochiq e'lon va uch kishilik komissiya orqali tanlanadi, birortasi o'quv markazida ishlamaydi.
+Hozirgi holat: koordinator nomzodining tajribasi — [TAXMIN 3 · koordinator_tajriba] yil, buxgalter nomzodiniki — [TAXMIN 6 · hisobchi_tajriba] yil; [EGASI TO'LDIRADI: to'rt lavozimga nomzod bormi; maslahatchi va yurist nomzodlarining tajribasi; umumiy javobgarning lavozimi; ism yozilmaydi]. Koordinator va maslahatchi ochiq e'lon va uch kishilik komissiya orqali tanlanadi, birortasi o'quv markazida ishlamaydi.
 
 ### 5.4. Manfaatlar to'qnashuvi: o'quv markazlari
 
@@ -302,7 +317,7 @@ Assotsiatsiya raisi bir nechta o'quv markaziga rahbarlik qiladi yoki ular bilan 
 - **Loyiha puli o'tmaydi.** Markazga satr yo'q; zal, xodim va xizmat ham bog'liq tashkilotdan olinmaydi. Rais loyihadan haq olmaydi.
 - **Qaror raissiz.** Markazlar ro'yxati va mustaqil mutaxassisni boshqaruv organi raissiz tasdiqlaydi. Jamoatchilik kengashida assotsiatsiyaga aloqador a'zo bo'lsa, u bu taklifni baholamaydi.
 
-Tasdig'i: [EGASI TO'LDIRADI: raisning shu tartibga yozma roziligi, sanasi; boshqaruv organida markazlarga aloqasi yo'q a'zolar soni, kamida ikki kishi kerak].
+Tasdig'i: [EGASI TO'LDIRADI: raisning shu tartibga yozma roziligi, sanasi]. Boshqaruv organida markazlarga aloqasi yo'q a'zolar (kamida ikki kishi kerak): [TAXMIN 2 · mustaqil_azolar] kishi.
 
 ### 5.5. Sog'liq haqidagi ma'lumot, himoya va shikoyat
 

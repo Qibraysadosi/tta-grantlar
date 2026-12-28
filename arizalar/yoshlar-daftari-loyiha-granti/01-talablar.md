@@ -14,8 +14,9 @@ Konsepsiya: [K12](../../konsepsiyalar/K12-yoshlar-bandligi-va-tadbirkorligi.md) 
 | 2. Nodavlat notijorat tashkilot (NNT) qatnasha oladimi? | shu bo'lim | shu yo'l bilan; yurist qaror matnini o'qiydi | bo'limning yozma javobi yoki yuristning yozma fikri |
 | 3. Loyihani yoshning o'zi bersa, u ish bilan ta'minlanadigan uch kishining biri hisoblanadimi? | shu bo'lim | shu yo'l bilan | ha yoki yo'q; «yo'q» bo'lsa, B da jamoa to'rt kishi bo'ladi |
 | 4. Tayyor shakl bormi, yoshlarning ishi qaysi hujjat bilan tasdiqlanadi? | shu bo'lim | mahalla yoshlar yetakchisi | shaklning o'zi, hujjat nomi |
+| 5. Bitta tashkilot shu yili ikki jamg'armadan (ayollar va yoshlar) grant ola oladimi? | shu bo'lim | yurist nizomlarni o'qiydi | ha yoki yo'q |
 
-Savollar matni 10 da. Javob: [EGASI TO'LDIRADI: to'rt savolga javob, aytgan odamning lavozimi (ismi emas), sanasi].
+Savollar matni 10 da. Javob: [EGASI TO'LDIRADI: besh savolga javob, aytgan odamning lavozimi (ismi emas), sanasi].
 
 **NNT haqida hozir ma'lum bo'lgani.** Qarorda «jismoniy shaxslar va nodavlat tashkilotlar» deyilgan, NNT alohida aytilmagan, taqiq ham ko'rinmadi. Qaror haqidagi bitta yangilikda NNTlar ham tilga olingan ([Oyina.uz, 2025-yil iyul](https://oyina.uz/uz/posts/29030)), lekin bu rasmiy matn emas.
 
@@ -37,7 +38,7 @@ Hudud (taxmin): Nurafshon shahri, chunki assotsiatsiyaning viloyat bo'linmasi o'
 
 | Bo'lim | Chegara | Qaysi faylda |
 |---|---|---|
-| Loyiha va kutilgan natija tavsifi | yozilmagan; uni yoshlar yetakchisi va «yettilik» o'qiydi | 03: A qism uch yarim bet, B namunasi bir bet |
+| Loyiha va kutilgan natija tavsifi | yozilmagan; uni yoshlar yetakchisi va «yettilik» o'qiydi | 03: A qism taxminan to'rt yarim bet, B namunasi bir betdan sal ko'p |
 | Smeta | 60 BHM | 05, birinchi jadval (A); 09, 2-shakl (B) |
 | Platformaga kiritiladigan matn | noma'lum | 02, 500 belgigacha |
 
@@ -53,6 +54,8 @@ Ball yo'q.
 | Tashkilot tajribasi | 4 | kovorking hisoboti, mentor ishlaridan namuna |
 | Mehnat sharoiti va ish haqi | 5 | xona rasmi, pulni bo'lish qoidasi |
 | Kasbga o'rgatish imkoni | 6 | mentorning yozma roziligi |
+
+Loyiha mas'ulining tajribasi (yil): taxminiy, aniqlanadi.
 
 ## Byudjet qoidalari
 

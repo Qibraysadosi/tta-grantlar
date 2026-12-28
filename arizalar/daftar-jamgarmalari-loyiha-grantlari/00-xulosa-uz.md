@@ -2,46 +2,56 @@
 
 | | |
 |---|---|
-| Tanlov | [«Eng yaxshi ijtimoiy loyihalar»](../../imkoniyatlar/2027-01-31-ayollar-daftari-loyiha-granti.md) |
+| Tanlov | [«Eng yaxshi ijtimoiy loyihalar»](../../imkoniyatlar/2027-01-31-ayollar-daftari-loyiha-granti.md): eng yaqin davlat puli, ikki hujjat yetadi |
 | Summa | 26 268 000 so'm — TAXMINIY (chegara 26 400 000) |
 | Muddat | 2027-yil 29-yanvar, juma |
-| Yutish ehtimoli | o'rta: raqobat bitta mahalla ichida, lekin 2026-yilda [25 mingdan ortiq](https://uza.uz/oz/posts/opa-singillarimiz-doimo-izzat-va-ehtiromda_824002) loyiha tushgan |
-| Tayyorlik | matn, smeta, shakllar tayyor; mahalla, xona, uch ayol yo'q |
-| Donor ko'zi bilan tekshiruv | hali baholanmagan |
+| Yutish ehtimoli | o'rta: raqobat bitta mahalla ichida |
+| Tayyorlik | matn, smeta tayyor, yuborilmagan; mahalla, xona, ayollar yo'q |
+| Baho | birinchi baho: 64 ball; matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 88 ball (baholovchi hisobi) |
 
-## Tavsiya: B yo'l
+## Ertaga, 30-dekabr, chorshanba
 
-- **B — ayolning o'zi beradi.** Nizomda jismoniy shaxs aniq aytilgan, pul va jihoz assotsiatsiyadan o'tmaydi. UZTIRA bepul maslahat beradi va shu ishda tajriba yig'adi.
-- **A — UZTIRA beradi**, bitta mahallada. Faqat tuman bo'limi, yurist va buxgalter «mumkin» desa va siz xarid, hisobot, 12 oylik kuzatuvni haqsiz qilishga rozi bo'lsangiz.
+1. **Qo'ng'iroq:** Nurafshon shahar xotin-qizlar bo'limi ([matni](10-kuzatuv-xati.md)), to'rt savol:
+   - tashkilot ham bera oladimi («ha» ehtimoli yuqoriroq, tasdiq kerak);
+   - ayol o'zi bersa, uch kishiga kiradimi;
+   - 2027-yilga pul bormi, qaysi kungacha;
+   - shakl va ish hujjati qanday.
 
-**Bitta ariza emas, o'nta mahalla:** har mahallada alohida g'olib bor, shuning uchun bitta shablon bilan o'nta ayol o'nta alohida imkon oladi.
+   Javob — [SAVOLLAR.md](../../SAVOLLAR.md), 22-savolga, ismsiz.
+2. **Odam:** B maslahatchisi (50 soatcha) va A mas'uli.
 
-## Nega shu fond
+31-dekabr – 3-yanvar bayram, dam olish; kechiksa — 4-yanvar.
 
-Bazadagi eng yaqin va eng yengil davlat puli: ikki hujjat yetadi, o'z hissa so'ralmagan.
+## Keyin ([kunma-kun](06-ish-rejasi.md))
+
+| | |
+|---|---|
+| 4-yanvar | yurist, buxgalterga savol; 20 ayolga taklif |
+| 5-yanvar | B: o'nta ayol, o'nta mahalla |
+| 6-yanvar | yozma qaror: A ham bo'ladimi |
+| 11–14-yanvar | uch ayol, so'rov, xona, narx |
+| 22-yanvar | yurist, buxgalter javob bermasa, A to'xtaydi |
+| 26–28-yanvar | faolga topshirish → qabul belgisi → platformada tekshirish |
 
 ## Loyiha
 
-Kambag'al oiladagi uch ayolga bitta salonda ish joyi: ikkitasi sartaroshlik, bittasi qosh va vizaj. 40 soat amaliyot, 2-oyda ochilish, 6-oydan har biriga oyiga o'rtacha 1,76 mln so'm, 12-oyda uch joy ham band. Markazlaringizga pul o'tmaydi, o'qish vaucher bilan alohida.
+Uch ayolga bitta salonda ish joyi. 6-oydan bir ayolga oyiga o'rtacha 1,76 mln so'm, kasbi yo'q ayolga 1,06 mln (soliqdan oldin). Markazlaringizga pul o'tmaydi.
 
-## Sizdan kerak
+- **B, tavsiya:** ayolning o'zi beradi, nizomda bu aniq aytilgan. O'nta mahalla — o'nta imkon.
+- **A:** UZTIRA beradi, bo'lim, yurist, buxgalter «mumkin» desa.
 
-1. 24-dekabr: bo'limga uch savol (10).
-2. 30-dekabr: davom yoki to'xtash qarori (06).
-3. B: maslahatchi, o'nta mahalla (06).
-4. A: mahalla, xona, uch ayol (03, 1–2).
-5. Qo'shnilar so'rovi, mahalla ixtisosi (03, 3).
-6. Usta va mas'ul (03, 4).
-7. Uch do'kon narxi (05).
-8. Yurist, buxgalter, ustav (01).
+## Sizdan kerak (A uchun)
 
-## Yuborish qadamlari
-
-Shaklni to'ldiring → 26–27-yanvarda faolga bering → qabul belgisini oling → platformaga kiritilganini tekshiring. Hech narsa hali yuborilmagan.
+1. Kovorking hisoboti qabul qilinganmi; ikki usta, mas'ul tajribasi — 03, 4-bo'lim: +4 ball.
+2. Mahalla nomi, ixtisosi, yaqin salonlar, 30 xonadon so'rovi — 03, jadval, 3-bo'lim: +4.
+3. Ishsiz ayollar soni; uch ayol, ismisiz — 03, 1-bo'lim: +2.
+4. Xona, ayollarning jihozi — 03, 2-bo'lim: +2.
+5. Bo'lim javobi, ustav bandi — 01, 1- va 7-qator: +2.
+6. Uch do'kon narxi — 05, 1-izoh: +1.
 
 ## Zaif joylari
 
-- 2027-yilgi pul va NNT qatnashishi tasdiqlanmagan.
-- Mijoz soni va narxlar — taxmin; so'rovsiz topshirmang.
+- 2027-yilgi pul, NNT qatnashishi tasdiqlanmagan.
+- Mijoz soni, narxlar taxmin; smeta zaxirasi 132 000 so'm.
 - Salon mahalla ixtisosiga to'g'ri kelmasligi mumkin.
 - B da grant UZTIRA nomiga yozilmaydi.

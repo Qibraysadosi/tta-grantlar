@@ -11,7 +11,7 @@
 | 1 | Shaxsiy rejasi borlar | yo'l varag'ida xohish, sharoit, tanlangan yo'l va keyingi uch qadam bor; yosh o'zi tasdiqlagan | yo'l varag'i | har oy | koordinator |
 | 2 | Kursni boshlaganlar | kamida ikki markaz solishtirilgan va kamida bitta darsga borgan; tashlab ketsa ham sanaladi | solishtirish varag'i, markaz ro'yxati | har oy | koordinator |
 | 3 | Kursni tugatganlar | markaz bergan yakuniy hujjat ko'rilgan | markaz hujjati | 5–7-oy | koordinator |
-| 4 | Bajarilgan sharoit so'rovlari | so'ralgan tarjimon, hamroh, varaq yoki boshqa sharoit 10 ish kunida ta'minlangan ÷ jami so'rov | so'rovlar jadvali | har oy | koordinator; Loyiha kengashi yig'ilishda tekshiradi |
+| 4 | Bajarilgan sharoit so'rovlari | so'ralgan tarjimon, hamroh, varaq yoki boshqa sharoit 10 ish kunida ta'minlangan ÷ jami so'rov. Kursga tarjimon so'rovi alohida qatorda: nechta so'ralgan, nechtasi ta'minlangan; 90 foizlik maqsad qolgan so'rovlarga tegishli | so'rovlar jadvali | har oy | koordinator; Loyiha kengashi yig'ilishda tekshiradi |
 | 5 | Yozma javob olganlar | yurist imzolagan, yosh tushungani og'zaki tekshirilgan javob | yurist yozuvi | 2–7-oy | koordinator |
 | 6 | Ish beruvchilar | 405-son qaror varag'i berilgan va suhbat bo'lgan; alohida — yoshni ish suhbatiga chaqirganlar | uchrashuv varag'i, suhbat jadvali | 3–10-oy | koordinator |
 | 7 | Hujjatli daromad boshlaganlar | uchala shart bajarilgan (3.1-band) | ish hujjati ko'rilgani; rozi bo'lsa, vazirlik tasdig'i | har oy, 4-oydan | koordinator; mustaqil mutaxassis hammasini |
