@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Tanlov | CFLI, Markaziy Osiyo, [2026-yilgi shartlar](https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/kazakhstan-kyrgyzstan-tajikistan-turkmenistan-uzbekistan.aspx?lang=eng) |
-| Summa | 42 761 Kanada dollari ≈ 358 mln so'm — TAXMINIY |
+| Summa | 42 761 Kanada dollari ≈ 358 mln so'm — TAXMINIY. Oldingi g'oliblarda o'rtadagi qiymat 34 000: zaxira variant [01 da](01-talablar.md) |
 | Muddat | noma'lum; o'tgan safar 30-aprel |
 | Yutish ehtimoli | o'rta; 1–5-bandlarsiz past |
 | Tayyorlik | matn tayyor; shakl ko'rilmagan |

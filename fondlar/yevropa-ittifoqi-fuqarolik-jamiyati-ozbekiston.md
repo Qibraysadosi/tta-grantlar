@@ -57,6 +57,8 @@ Topshirish usuli, tili, hujjatlar ro'yxati va baholash mezonlari qisqa e'londa y
 
 Vakolatxona 2025-yil 28-aprelda beshta loyihani e'lon qilgan, jami qariyb 2,9 mln yevro (hamkorlar ulushi bilan). Yetakchilar: ACTED, International Commission of Jurists, Deutscher Volkshochschul-Verband (DVV), Modern Journalism Development Centre, Konrad-Adenauer-Stiftung. White Sail, NIHOL va «Yuksalish» kabi mahalliy tashkilotlar sherik bo'lgan ([rasmiy xabar](https://www.eeas.europa.eu/delegations/uzbekistan/european-union-launches-civil-society-initiatives-support-uzbekistan%E2%80%99s-reform-agenda_en)). Har loyihaning summasi yozilmagan.
 
+2024-yil 3-aprelda 8 loyiha e'lon qilingan, jami 3,5 mln yevrodan ko'p (2024–2026). Yetakchilar: AFEW International, Deutsche Welle, DVV International, CEA-PME, Saferworld, MARTA Centre, IKF Malmö, International Partnership for Human Rights ([rasmiy xabar](https://www.eeas.europa.eu/delegations/uzbekistan/european-union-launches-grant-projects-empower-civil-society-uzbekistan_en)).
+
 ## UZTIRA uchun
 
 Eng mosi — K04 («Hamkorlik maydoni»ni kengaytirish). Lot fuqarolik jamiyati tashkilotlariga bag'ishlangan, bizda esa shunga yaqin tajriba bor: 2026-yil sentabrda davlat ijtimoiy buyurtmasi bilan NNTlar va yoshlar uchun kovorking markazi ochilgan. Kasbga o'qitish e'londa tilga olinmagan.

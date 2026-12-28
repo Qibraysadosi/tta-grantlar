@@ -66,7 +66,7 @@ Hujjatlar ro'yxati va ariza tili sahifalarda yo'q. **Taxtadagi sanaga ishonmang:
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Topilmadi: e'lonlarda g'oliblar ko'rsatilmagan.
+G'oliblar nomi topilmadi. IOM odam savdosiga qarshi ishda 14 ta sherik NNT borligini aytadi, nomlarsiz ([IOM O'zbekiston](https://www.iom.int/countries/uzbekistan)).
 
 ## UZTIRA uchun
 

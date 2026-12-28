@@ -1,0 +1,22 @@
+kod,guruh,satr,birlik,miqdor,birlik_narxi,jami,valyuta,asos,belgi,nisbat_guruhi,manba
+A2,A,Trenerlar: darslar,akademik soat,78,100000,7800000,UZS,2 × 24 + 30; N06,TAXMINIY,30,grant
+A3,A,Dastur mualliflari,soat,66,100000,6600000,UZS,110 soatdan; N06,TAXMINIY,30,grant
+A4,A,Video darsni o'qish,soat,8,100000,800000,UZS,8 video × 1; N06,TAXMINIY,30,grant
+A5,A,Hamkasblar darsi: o'qituvchi,akademik soat,36,60000,2160000,UZS,6 × 6; N05,TAXMINIY,30,grant
+A6,A,Hamkasblar darsi: trener,akademik soat,12,100000,1200000,UZS,6 × 2; N06,TAXMINIY,30,grant
+B1,B,Tuman xonasi ijarasi,xona-oy,2,6000000,12000000,UZS,2 tuman × 1 oy; N10,TAXMINIY,70,grant
+B2,B,Markaz xonasi ijarasi,xona-oy,1.25,6000000,7500000,UZS,5 hafta; N10,TAXMINIY,70,grant
+B3,B,Qatnashchi to'plami,kishi,55,250000,13750000,UZS,40 + 15; N14,TAXMINIY,70,grant
+B4,B,Hamkasblar to'plami,kishi,60,100000,6000000,UZS,6 × 10; taxmin,TAXMINIY,70,grant
+B5,B,"Video dars: syomka, montaj",video,8,1500000,12000000,UZS,10 daqiqagacha; N18,TAXMINIY,70,grant
+B6,B,Firibgarlikdan himoya yo'riqnomasi,nusxa,1500,8000,12000000,UZS,taxmin,TAXMINIY,70,grant
+B7,B,E'lon va targ'ibot,oy,2,3000000,6000000,UZS,2- va 5-oy; N21,TAXMINIY,70,grant
+B8,B,Imo-ishora tarjimasi,soat,24,150000,3600000,UZS,so'rov bo'lsa; N08,TAXMINIY,30,grant
+B9,B,"Moslashtirish: shrift, taglavha",to'plam,1,2000000,2000000,UZS,taxmin,TAXMINIY,70,grant
+B10,B,Mustaqil tekshiruv,kun,6,900000,5400000,UZS,N04,TAXMINIY,30,grant
+A1,A,"Loyiha rahbari, 0,3 stavka",stavka-oy,1.8,7000000,12600000,UZS,6 oy; N02,TAXMINIY,30,o'z hissa
+A7,A,Dastur mualliflari: o'z hissa,soat,44,100000,4400000,UZS,qolgani; N06,TAXMINIY,30,o'z hissa
+O1,O,"Hisobchi, 0,1 stavka",stavka-oy,0.6,8000000,4800000,UZS,6 oy; N03,TAXMINIY,30,o'z hissa
+O2,O,Bank xizmati,oy,6,75000,450000,UZS,taxmin,TAXMINIY,30,o'z hissa
+O3,O,Aloqa,oy,6,50000,300000,UZS,taxmin,TAXMINIY,30,o'z hissa
+O4,O,Yakuniy uchrashuv,kishi,30,35000,1050000,UZS,N16,TAXMINIY,70,o'z hissa

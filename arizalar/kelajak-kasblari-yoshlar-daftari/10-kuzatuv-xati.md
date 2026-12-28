@@ -31,12 +31,12 @@ Hurmat bilan,
 
 | № | Savol | Kimdan | Javob, sana, javob bergan odamning lavozimi |
 |---|---|---|---|
-| 1 | Markazlarni hamkorlikka qabul qilish hozir davom etyaptimi, oxirgi kuni bormi? | 1093 | ____ |
+| 1 | Markazlarni hamkorlikka qabul qilish hozir davom etyaptimi, qaysi kuni yopiladi? | 1093 | ____ |
 | 2 | Dasturning yangi tartibi chiqdimi? Raqami va sanasi qanday? | 1093 | ____ |
 | 3 | Markazga qanday talab va hujjat kerak? Kengash oldida taqdimot bormi, qachon? | 1093 | ____ |
 | 4 | Qaysi kasb kurslariga pul to'lanadi, ro'yxati va eng kam soati bormi? Ofis yordamchisi, mobilografiya va ijtimoiy tarmoqlarda marketing unga kiradimi? | 1093 | ____ |
 | 5 | Narx qanday belgilanadi? To'lov har oymi yoki kurs oxiridami, davomatga qarabmi? | 1093 | ____ |
-| 6 | Elektron kabinet va davomat tizimiga qanday ulanadi, pullikmi? | 1093 | ____ |
+| 6 | Elektron kabinet va yuzni tanish orqali davomatga qanday ulanadi? Qurilmani kim oladi, narxi qancha? | 1093 | ____ |
 | 7 | Vaucher bilan boshqa kursni o'qigan yosh qatnasha oladimi? Takror to'lovni tizim o'zi topadimi? Shu kurs puli «Ayollar daftari»dan ham to'langan bo'lishi mumkinmi, buni kim tekshiradi? | 1093 | ____ |
 | 8 | Tumanda 2027-yilga kasb kursi puli bormi, nechta yoshga yetadi? Vasiylik kengashi qarori necha kunda chiqadi? | tuman bo'limi | ____ |
 | 9 | Ro'yxatda nechta ishsiz yosh bor? Yosh markazni o'zi tanlaydimi, boshqa tumandan ham kela oladimi, yo'l puli to'lanadimi? | tuman bo'limi | ____ |

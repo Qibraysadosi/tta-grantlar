@@ -50,7 +50,7 @@ Bugun markaz rahbaridan so'rang: o'qitish huquqi hujjatini ko'rsatsin; oldin mur
 Avval bitta hamkor markazni tanlang. Mezoni: litsenziya yoki xabarnomasi amalda; vaucher reyestrida bor; 15 o'rinli, kompyuterli, zinasiz kiriladigan xonasi bor; oldindan 30–41 mln so'm topa oladi (TAXMINIY).
 
 > Assalomu alaykum, nodavlat o'quv markazidanman. «Kelajak kasblari» dasturida hamkor bo'lmoqchimiz, savollarim bor.
-> 1. Markazlarni qabul qilish hozir davom etyaptimi, oxirgi kuni bormi?
+> 1. Markazlarni qabul qilish hozir davom etyaptimi, qaysi kuni yopiladi?
 > 2. Dasturning yangi tartibi chiqdimi, raqami va sanasi qanday?
 > 3. Markazga qanday talab va hujjat kerak, kengash oldida taqdimot bormi?
 > 4. Qaysi kurslarga pul to'lanadi? To'lov har oymi yoki kurs oxiridami?

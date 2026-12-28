@@ -81,6 +81,10 @@ Qabul davrlari:
 
 2026-yilda jamg'arma tanlovlarida jami 300 ga yaqin davlat granti va 30 ga yaqin ijtimoiy buyurtma qo'llab-quvvatlangan, umumiy summa 65 mlrd so'mga yaqin ([Kun.uz, 2026-yil 5-dekabr](https://kun.uz/news/2026/12/05/fuqarolik-jamiyati-haftaligi-bolib-otdi-63671)). 2027-yilgi budjet loyihasida jamg'armaga yana 11 mlrd so'm qo'shish ko'zda tutilgan ([Spot, 15-dekabr](https://www.spot.uz/oz/2026/12/15/budget-draft)); tasdiqlangan budjet ko'rilmadi.
 
+- 15/4 (Bandlik vazirligi, qishloq ayollari): 18 arizadan Samarqanddagi «SABR» markazi yutgan, 1,5 mlrd so'm, 8 oy; g'olib loyiha nomida Yevropa Ittifoqi–O'zbekiston ayollar forumi turadi ([sahifa](https://ngo.gov.uz/contests/social-orders/99?app_status=win)).
+- 15/9 (Jizzax hokimligi, nogironligi bor o'quvchilar): 4 arizadan «Taraqqitoy» NNT yutgan, 440 mln so'm, 6 oy ([sahifa](https://ngo.gov.uz/contests/social-orders/104?app_status=win)).
+- Ikkalasida ham bitta g'olib butun buyurtma summasini olgan.
+
 ## UZTIRA uchun
 
 K01 (kasbga o'qitish) va K03 (ayollar) eng mos; K02, K04 va K07 mavzularida ham buyurtma chiqqan. 15/23 tanlovini assotsiatsiyaning Toshkent viloyati bo'linmasi yutgan: «Hamkorlik maydoni», 340 mln so'm, 4 oy ([tanlov sahifasi](https://ngo.gov.uz/contests/social-orders/118)). Demak tajriba aynan shu dasturda bor.

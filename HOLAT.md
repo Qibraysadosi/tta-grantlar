@@ -4,6 +4,7 @@ Yangilandi: 2026-12-29 03:45 (Toshkent) · Ishchi: asosiy
 ## Bir qarashda
 - Bajarildi: 47 / 78 band (60%); yana 30 tasining matni tayyor, sizdagi ma'lumot kutilyapti (jami 99%)
 - Oxirgi 12 soatda: 16 band va 17 ta ariza to'plami (matni tayyor)
+- Qo'shimcha ish (navbatdan keyin): —
 - Hozir: asosiy navbat deyarli tugadi: ikkinchi tekshiruvda 5 yozuv qoldi; keyin chuqurlashtirish (TZ 6.9): donorlar strategiyasi va o'tgan g'oliblar tahlili
 
 ## Ko'rishga tayyor

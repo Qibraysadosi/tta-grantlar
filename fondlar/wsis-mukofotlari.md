@@ -74,7 +74,7 @@ Baholashda natija, jamiyatga foyda, takrorlash imkoni, davomiylik, hamkorlik va 
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Topilmadi: ochilgan sahifalarda g'oliblar mamlakat bo'yicha ko'rsatilmagan.
+- 2025-yil g'oliblari orasida Qozog'iston Prezidenti Ishlar boshqarmasining muhandislik-texnik markazi bor (vaziyat-tahlil majmuasi, C1 toifasi) ([g'oliblar sahifasi](https://www.itu.int/net4/wsis/stocktaking/Prizes/2025/Winners)). Shu sahifada O'zbekiston g'olibi topilmadi; championlar va 2026-yil natijalari tekshirilmadi.
 
 ## UZTIRA uchun
 

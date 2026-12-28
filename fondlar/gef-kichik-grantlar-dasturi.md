@@ -62,7 +62,7 @@ Baholashda dastur ustuvorliklariga moslik, tashkilotning bajarish salohiyati, ja
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Topilmadi.
+G'olib tashkilotlar nomi topilmadi. 2008-yildan 122 ta kichik loyiha qo'llangan: biologik xilma-xillik, ekotizimlarni tiklash, suv, toza energiya ([UNDP, 2026-11-24](https://www.undp.org/node/616341)).
 
 ## UZTIRA uchun
 

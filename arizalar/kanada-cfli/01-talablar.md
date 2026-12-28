@@ -118,6 +118,29 @@ ma'muriy 2006 4.7
 rahbar bilan 6210 14.5
 ```
 
+## Kichikroq variant: 34 ming dollar atrofida (ichki zaxira)
+
+Kanadaning ochiq bazasida 2022–2024-yillarda O'zbekistonga berilgan yetti grant topildi, oltitasining summasi ko'rinadi: 20 879 dan 49 071 dollargacha, o'rtadagi qiymat 34 000 ([ro'yxat va havolalar](../../hisobot/GOLIBLAR-TAHLILI.md)). Bizning 42 761 dollar e'londagi oraliqda, lekin shu oltitadan beshtasidan katta. Yangi e'londa summa pasaysa yoki elchixona kichraytirishni so'rasa, quyidagi variantga o'tiladi. Hammasi TAXMINIY.
+
+| | To'liq | Kichikroq |
+|---|---|---|
+| So'raladi | 42 761 | 33 787 |
+| Boshlaydigan ayollar | 28 (2 guruh × 14) | 22 (2 guruh × 11) |
+| Tugatadiganlar | 21 | 16 |
+| Uch oydan keyin daromad qilayotganlar | 12 | 9 |
+| Jamoa (A) | 10 057 | 7 955: rahbar haftasiga bir kun, koordinator o'zgarmaydi |
+| Kursdan mijozgacha (B) | 4 163 | 3 226: 5 ustoz, yurist 13 soat, reklama 3 oy |
+| Asbob va internet (C) | 13 293 | 10 128: 16 to'plam |
+| Bola qarovi, yo'l, moslashuv (D) | 9 897 | 7 629: 3 o'rniga 2 qarovchi |
+| Xavfsizlik (E) | 1 732 | 1 553 |
+| Mustaqil baholash (F) | 1 613 | 1 290: 12 kun |
+| Ma'muriy (G) | 2 006 | 2 006 |
+| Rahbar haqi ham qo'shilgan ma'muriy ulush (chegara 15 foiz) | 14,5 foiz | 12,2 foiz |
+
+Tarjimon, moslama va favqulodda yordam qisqarmaydi. Shu variant tanlansa, 02–08-fayllardagi sonlar qayta yoziladi.
+
+2024-yilda berilgan to'rt grantdan uchtasi ayollar huquqi yoki zo'ravonlikdan himoya haqida edi (to'rtinchisining tavsifi ko'rinmadi). Shuning uchun ixtisoslashgan hamkorsiz ariza berilmaydi (yuqoridagi ro'yxat, 2-band).
+
 ## Shakl ko'rinmagan joylar
 
 Ariza shakli ham, byudjet fayli ham ko'rilmagan. Matn e'londagi shartlarga va kichik grantlarda odatda so'raladigan savollarga qarab yozildi. Portal ochilgach solishtiring:

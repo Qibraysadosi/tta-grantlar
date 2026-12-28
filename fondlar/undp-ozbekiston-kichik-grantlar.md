@@ -66,7 +66,7 @@ Til masalasida hujjatlar farq qiladi: e'londa o'zbek yoki ingliz, nizomda o'zbek
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Topilmadi.
+CHANGE tanlovi g'oliblari topilmadi. UNDPning boshqa (bepul huquqiy yordam, Finlyandiya puli) tanlovida 2026-yilda 57 arizadan 5 ta NNT tanlangan, jami qariyb 100 000 dollar; ular orasida Qoraqalpog'iston nogironligi bor shaxslar uyushmasi ([press-reliz](https://www.undp.org/uzbekistan/press-releases/five-civil-society-organizations-selected-under-the2026-low-value-grants-programme-expand-access-justice-across-uzbekistan)).
 
 ## UZTIRA uchun
 

@@ -67,7 +67,7 @@ Mavzular to'rt yilda bir aylanadi. 2027-yilda mustaqil yashash, siyosiy hayotda 
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Topilmadi: sahifada mamlakatlar nomi keltirilmagan.
+- 2027-yil qisqa ro'yxatiga O'zbekiston Ijtimoiy himoya milliy agentligining ikki vaucher loyihasi kirgan; jami 94 davlatdan 615 loyiha topshirilgan ([UzDaily](https://www.uzdaily.uz/en/two-uzbekistan-projects-shortlisted-for-zero-project-awards/)). Yakunda yutgan-yutmagani tekshirilmadi.
 
 ## UZTIRA uchun
 

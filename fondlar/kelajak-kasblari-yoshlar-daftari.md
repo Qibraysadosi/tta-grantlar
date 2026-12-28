@@ -20,6 +20,7 @@ royxatdan_otish: "o'quv markazi yoshlar.gov.uz da elektron imzo bilan; markazga 
 manbalar:
   - "https://yoshlar.gov.uz/posts/aee0eb96-7971-4198-897b-bd0d644c2a32"
   - "https://gov.uz/oz/yoshlar/sections/view/36296"
+  - "https://t.me/s/kelajakkasblari_uz?before=190"
   - "https://lex.uz/docs/-7645251"
   - "https://lex.uz/docs/-8154679"
   - "https://api-portal.gov.uz/uploads/64/2026/02/11/40554bb7-c449-a44b-a851-59174699b99b_media_.pdf"
@@ -41,7 +42,7 @@ Dastur ishlaydi: 755 xususiy o'quv markazi hamkor bo'lgan, ikki yilda 25 ming yo
 
 ## Kim ariza bera oladi
 
-- **O'quv markazi:** nodavlat markazlar. Sentabrdagi e'londa tanlash shartlari yozilmagan. Dasturning oldingi mavsumida so'ralgani (loyihaning Telegram kanalidan qidiruvda ko'ringan parcha): yetarli sharoit va malakali o'qituvchi, agentlik bilan shartnoma, jamoatchilik kengashiga taqdimot, elektron kabinet va davomat tizimi.
+- **O'quv markazi:** nodavlat markazlar. Sentabrdagi e'londa tanlash shartlari yozilmagan. Oldingi (2-) mavsumda so'ralgan yetti narsa ([dastur kanali](https://t.me/s/kelajakkasblari_uz?before=190), postlarda yil ko'rinmaydi): yetarli sharoit; tajribali o'qituvchi; kurs daromadga yoki xalqaro sertifikatga olib borishi; agentlik bilan shartnoma; markaz binosida elektron davomat; jamoatchilik kengashiga taqdimot; «Yoshlar daftari» tizimidagi kabinetni muddatida yangilash.
 - **Yosh:** 14–30 yosh, kambag'al oiladan (462-son qaror, 8-ilova). Uni mahalladagi yoshlar yetakchisi hisobga oladi, qarorni tuman Vasiylik kengashi chiqaradi.
 - **Nodavlat notijorat tashkilot (NNT):** aytilmagan.
 
@@ -57,7 +58,7 @@ Shu qarorning 11-ilovasida olis qishloqdagi nodavlat ta'lim tashkilotiga ijara y
 
 1. Markaz [yoshlar.gov.uz](https://yoshlar.gov.uz/posts/aee0eb96-7971-4198-897b-bd0d644c2a32) saytiga elektron imzo bilan kirib, hamkorlikka ariza beradi (kirish havolasi e'londa). Shartlarni agentlikning 1093 raqamidan yoki tuman yoshlar ishlari bo'limidan so'raydi.
 2. Yosh mahalladagi yoshlar yetakchisi orqali «Yoshlar daftari»ga kiradi va kurs tanlaydi.
-3. Kengash qaroridan keyin pul markaz hisobiga o'tadi, davomat elektron kuzatiladi.
+3. Kengash qaroridan keyin pul markaz hisobiga o'tadi, davomat elektron kuzatiladi. Oldingi mavsumda bir oyda sababsiz 6 marta dars qoldirgan yoshga to'lov to'xtatilgan.
 
 1-qadam e'londan, 2- va 3-qadam qaror va loyiha sahifasidagi bayondan.
 
@@ -86,6 +87,7 @@ Vaucher ishsizlarga, bu dastur esa kambag'al oiladagi yoshlarga mo'ljallangan: h
 
 - **Tuman puli.** Jamg'arma tugasa, to'lov kechikishi mumkin (taxmin).
 - **O'zgarish kutilmoqda.** Yangi dastur tartibi eskisidan farq qilishi mumkin.
+- **Eshik yopilishi mumkin.** Oldingi mavsumda markazlardan ariza olish bir kuni «yakunlandi» deb e'lon qilingan (kanal).
 - Loyiha sahifasi va hisobotning faqat qidiruvda chiqqan parchalari ko'rildi; sentabrdagi e'lon to'liq ochilgan.
 
 Aniqlash kerak: markazga bugungi talablar; yangi dastur qachon boshlangani; tumanda 2027-yil puli; onlayn kurs mumkinmi.

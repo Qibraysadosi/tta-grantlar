@@ -68,7 +68,7 @@ Oxirgi vaqt Toshkent vaqti bilan 23:59 edi, kechikkani ko'rilmaydi. Javobni faqa
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Topilmadi: e'londa oldingi loyihalar yo'q.
+O'zbekistonda 2022–2024-yillarda yetti grant topildi, oltitasining summasi ko'rinadi: 20 879–49 071 CAD, o'rtadagi qiymat 34 000. Masalan, 2024-yilda «Istiqbolli avlod» (zo'ravonlikdan jabrlangan ayollar, [20 879 CAD](https://search.open.canada.ca/grants/record/dfatd-maecd%2C064-2024-2025-Q1-CFLI-0041%2Ccurrent)) va O'zbekiston nogironlar assotsiatsiyasi (nogironligi bor ayollarni saylovga tayyorlash, [35 514 CAD](https://search.open.canada.ca/grants/record/dfatd-maecd%2C064-2024-2025-Q1-CFLI-0039%2Ccurrent)). To'liq ro'yxat: [g'oliblar tahlili](../hisobot/GOLIBLAR-TAHLILI.md).
 
 ## UZTIRA uchun
 

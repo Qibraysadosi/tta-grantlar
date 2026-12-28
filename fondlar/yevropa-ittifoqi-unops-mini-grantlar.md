@@ -59,7 +59,9 @@ Tajriba yili, audit va boshqa davlatdan sherik shartmi — e'lon sahifasida yo'q
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-G'oliblar ro'yxati topilmadi. 2026-yil birinchi qabuliga 15 ta loyiha uchun 225 000 dollar ajratilgani [forum haqidagi xabarda](https://aarhusashgabat.org/en/blog/the-6th-eu-central-asia-civil-society-forum-held-in-bishkek/) aytilgan (norasmiy).
+2026-yil birinchi qabuliga 15 ta loyiha uchun 225 000 dollar ajratilgani [forum haqidagi xabarda](https://aarhusashgabat.org/en/blog/the-6th-eu-central-asia-civil-society-forum-held-in-bishkek/) aytilgan (norasmiy).
+
+15 ta g'olibdan ikkitasi O'zbekistondan (sahifadagi tavsifga ko'ra): IT Education Association — qizlar uchun sun'iy intellekt savodxonligi va kiberxavfsizlik; Interbilim — Xorazmda gender zo'ravonligidan himoya. Qabul yili va summalar yozilmagan ([g'oliblar](https://eucsfacilityca.project.unops.org/pages/the-winners-of-the-eu-civil-society-facility-in-central-asia-mini-grants-programme)).
 
 ## UZTIRA uchun
 

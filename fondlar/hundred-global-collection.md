@@ -70,7 +70,7 @@ Baholash mezoni ikkita: ta'sir (o'z sharoitida foydali yaxshilanish) va kengayis
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Topilmadi: sahifada Markaziy Osiyo tilga olinmagan.
+- 2026-yilgi Global Collection: Aqto'be viloyatidagi (Qozog'iston) qishloq maktablarini raqamlashtirish loyihasi; sinov bosqichi 134 maktab, amalga oshiruvchi — viloyat ta'lim boshqarmasi ([HundrED sahifasi](https://hundred.org/en/innovations/enhancing-rural-education-with-digital-solutions-in-the-aktobe-region)).
 
 ## UZTIRA uchun
 

@@ -34,6 +34,25 @@ def fayllar():
                 yield f
 
 
+def xulosalar() -> int:
+    """00-xulosadagi «Taxminiy sonlar» ogohlantirishini qolgan belgilar soniga moslaydi; belgi qolmasa, olib tashlaydi."""
+    n = 0
+    for x in sorted((ILDIZ / "arizalar").glob("*/00-xulosa-uz.md")):
+        t = x.read_text(encoding="utf-8")
+        m = re.search(r"^\*\*Taxminiy sonlar:\*\*.*$", t, re.M)
+        if not m:
+            continue
+        qoldi = sum(len(BELGI.findall(f.read_text(encoding="utf-8"))) for f in x.parent.glob("[0-9][0-9]-*.md") if f.name[:2] not in ("00", "11"))
+        if qoldi:
+            yangi = re.sub(r"\b\d+ ta (?=`?\[?TAXMIN)", f"{qoldi} ta ", m.group(0), count=1)
+        else:
+            yangi = "**Sonlar:** taxminiy sonlarning hammasi aniq songa almashtirildi. Yuborishdan oldin yana bir marta qarab chiqing."
+        if yangi != m.group(0):
+            x.write_text(t.replace(m.group(0), yangi), encoding="utf-8")
+            n += 1
+    return n
+
+
 def main() -> int:
     j = jadval()
     almashtir = "--almashtir" in sys.argv[1:]
@@ -62,6 +81,8 @@ def main() -> int:
         print(f"{v['raqam']:>3}. {k:<24} {holat:<14} {jami[k]:>3} joy, {len(joylar[k])} to'plam — {v['nima']}")
     for q in notanish:
         print("XATO  jadvalda yo'q kalit:", q)
+    if almashtir:
+        print(f"{xulosalar()} ta 00-xulosadagi ogohlantirish yangilandi.")
     print(f"\nJami {sum(jami.values())} belgi, {sum(1 for v in j.values() if not v['aniq'])} ta son hali taxmin. "
           + (f"{yangilandi} joy yangilandi." if almashtir else f"--almashtir bilan {yangilandi} joy o'zgaradi."))
     return 1 if notanish else 0

@@ -62,6 +62,8 @@ Odatda ochiq tanlov o'tkaziladi. Kerakli tajriba faqat bitta tashkilotda bo'lsa 
 
 UNICEF O'zbekiston hamkorlari ro'yxatida O'zbekiston NNTlari milliy assotsiatsiyasi, Bolalar va oilalarni qo'llab-quvvatlash assotsiatsiyasi, «SOS — Bolalar mahallalari» assotsiatsiyasi va Special Olympics Uzbekistan bor ([hamkorlar](https://www.unicef.org/uzbekistan/en/partners)). Qaysi yilda va qancha mablag' olgani yozilmagan.
 
+2022–2023-yillarda UNICEF O'zbekiston nogironlar assotsiatsiyasi bilan nogironlar tashkilotlari va ota-onalar guruhlarini o'qitgan (200 ga yaqin vakil); summa yozilmagan ([press-reliz, 2023-10-19](https://uzbekistan.un.org/en/251064-unicef-and-association-disabled-people-uzbekistan-empower-organizations-promote-rights)).
+
 ## UZTIRA uchun
 
 Eng yaqini — K09 (bolalar uchun IT va til to'garaklari), chunki UNICEF bolalar bilan ishlaydi. Hozir tanlov bo'lmasa ham, portaldagi profil keyingi tanlovlar uchun tayyorgarlik bo'ladi.

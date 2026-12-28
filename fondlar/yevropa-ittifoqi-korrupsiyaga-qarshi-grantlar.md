@@ -72,7 +72,7 @@ Baholash 100 ballik. Texnik ko'rik — 30: hujjat to'liqligi, tashkilot salohiya
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Topilmadi: 2026-yilgi e'lon va nizomda oldingi g'oliblar yo'q.
+2026-yilda 70 dan ko'p arizadan 5 ta tashkilot tanlangan, jami 355 mln so'm: O'zbekiston Yuristlari assotsiatsiyasi, NNTlar milliy assotsiatsiyasi, «Azim Tafakkur», «UMID», Inson huquqlari madaniyati markazining Farg'ona viloyat bo'limi ([natijalar, 2026-07-06](https://www.undp.org/ru/node/593031)).
 
 ## UZTIRA uchun
 

@@ -15,6 +15,7 @@ Markazimizni dasturning hamkor o'quv markazlari qatoriga qo'shishingizni so'raym
 | kambag'al oiladagi 14–30 yoshli yosh | «Yoshlar daftari»ga kiritilgan 18–30 yoshli ishsiz yoshlar, 14–17 yosh keyin alohida guruhda |
 | zamonaviy kasb | uchta raqamli kasb: sun'iy intellekt va kompyuter, mobilografiya, marketing |
 | oyiga 1 760 000 so'mgacha, ko'pi bilan 6 oy | oyiga 1 100 000 so'm, 3 oy |
+| kurs daromadga yoki xalqaro sertifikatga olib borsin (oldingi mavsum talabi) | yakuniy ish haqiqiy buyurtmachi uchun; bir oyda birinchi haqini olganlar sanaladi |
 | pul markaz hisobiga tushadi; elektron davomat oldingi mavsumda so'ralgan | har oy uch yozuv solishtirilgach hisob yuboriladi (D qism) |
 
 ## 2. Biz kimmiz
@@ -254,6 +255,7 @@ Bitta odam ikki vazifani olmaydi.
 |---|---|
 | 2 kun ketma-ket kelmadi | koordinator yoshlar yetakchisiga aytadi |
 | jami 4 kun | yosh bilan suhbat, shanba kuni qo'shimcha dars |
+| bir oyda sababsiz 5 kun | yosh va yetakchi yozma ogohlantiriladi: oldingi mavsumda bir oyda sababsiz 6 marta qoldirgan yoshga dastur to'lovi to'xtatilgan |
 | jami 8 kun | tugatish sharti bajarilmaydi: guruhdan chiqariladi, yoshlar bo'limiga yozma xabar beriladi |
 | kasallik yoki oila holati | hujjat bilan alohida ko'riladi, joyi saqlanadi |
 

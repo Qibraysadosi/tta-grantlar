@@ -28,7 +28,7 @@ Tartib yuqoridan pastga; bir bosqich ichidagi bandlar parallel bajariladi. Band 
 - [x] G2-F11 — Konsorsium imkoniyatlari
 
 ## G3 — chuqurlik
-- [ ] G3-01 — eng yuqori ballli 100 ta yozuvni ikkinchi, mustaqil tekshiruv
+- [x] G3-01 — eng yuqori ballli 100 ta yozuvni ikkinchi, mustaqil tekshiruv
 - [x] G3-02 — ochiq tanlovlar: har mos fond bo'yicha joriy tanlovlarni imkoniyatlar/ ga yozish
 - [x] G3-03 — TAQVIM.md, _INDEKS.md, fondlar.csv (python3 tools/tekshir.py --indeks)
 
@@ -99,4 +99,15 @@ Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
 - [x] G7-03 — hisobot/EGASI-UCHUN.md
 
 ## G8 — navbat tugasa
-TZ.md 6.9-band bo'yicha to'ldiriladi.
+TZ.md 6.9-band bo'yicha. Bular — qo'shimcha ish: asosiy hisobga kirmaydi, `HOLAT.md` da alohida ko'rsatiladi.
+- [x] G8-01 — o'tgan g'oliblar tahlili: hisobot/GOLIBLAR-TAHLILI.md va fond yozuvlari (6.9, 3)
+- [x] G8-02 — donorlarning O'zbekiston bo'yicha strategiyalari: hisobot/DONORLAR-STRATEGIYASI.md (6.9, 4)
+- [x] G8-03 — potensial sheriklar xaritasi: hisobot/SHERIKLAR-XARITASI.md (6.9, 5)
+- [x] G8-04 — har inglizcha arizaning o'zbekcha matni (6.9, 7)
+- [ ] G8-05 — ko'rsatkichlar banki: har konsepsiya uchun donorlar qabul qiladigan natija ko'rsatkichlari (6.9, 6)
+- [ ] G8-06 — bazani 500 yozuvga yetkazish (6.9, 1)
+- [ ] G8-07 — butun bazani qayta tekshirish: muddat va havolalar (6.9, 8)
+
+## G9 — ikkinchi o'ttizlik ariza to'plamlari
+TZ.md 6.9, 2-band. Bu ham qo'shimcha ish. Fond tanlangach, band oxiriga nomi yoziladi.
+- [ ] G9-01 — ariza to'plami: Toshkent viloyati hududiy granti, aholi bandligi (K01, K12)

@@ -43,11 +43,32 @@ def sanash(papka: Path) -> tuple[int, int, int]:
     return len(egasi), tekshir, taxmin
 
 
+# Ichki manba haqidagi gaplar -> donor o'qiydigan gap. Yangi va'da qo'shilmaydi: faqat «narxlar o'z taxminimiz» deyiladi.
+GAPLAR = [(re.compile(q), y) for q, y in [
+    (r"N-codes are lines in our price list; the dollar prices are its rounded figures\.", "Unit prices are our own market estimates, rounded."),
+    (r"Prices come from our internal price list \(codes beginning with N\) or are marked \"estimate\"\.", "Unit prices are our own market estimates."),
+    (r"N codes refer to UZTIRA's planning price list of December 2026\.(?: \"Own estimate\" means that the item is not on that list\.)?", "Unit prices are our own market estimates of December 2026."),
+    (r"N codes: (?:our )?price list", "Unit prices: our own market estimates"),
+    (r"Codes beginning with N refer to our internal price list, which is itself a set of estimates\.", "Unit prices are our own market estimates."),
+    (r"[^.\n|]*\bare codes in our price list\.", " Unit prices are our own market estimates."),
+    (r"Day and unit prices: narxlar\.md where a code is shown; otherwise an estimate\.", "Day and unit prices: our own market estimates."),
+    (r"[;,] (?:not in|no translator's rate in) our price list", ""),
+    (r": faktlar\.yaml\.", ": the applicant's own records."),
+    (r"N kodlar — narxlar\.md dagi taxminlar(?:, «taxmin» — shu smeta uchun qo'yilgan son)?\.", "Narxlar — bozor narxlarining o'z taxminimiz."),
+    (r"N kodlari — ichki narx jadvali[^.\n]*\.", "Narxlar — bozor narxlarining o'z taxminimiz."),
+    (r", narxlar\.md\)", ")"),
+    (r"narxlar\.md qoidasi", "o'z hisobimiz"),
+    (r"[,:;(]?\s*(?:javobi? |Javobi? )?\[?SAVOLLAR(?:\.md)?\]?(?:\([^)]*\))?[^|.\n]*", ""),
+]]
+
+
 def tozala(t: str, ingliz: bool) -> str:
     """Donor nusxasi: ichki havola, kod va izohlarsiz."""
     bozor = "local market estimate" if ingliz else "bozor narxi (taxmin)"
     # repodagi fayllarga havola — faqat matni qoladi; veb-havolalar o'z joyida
     t = re.sub(r"\[([^\]]+)\]\((?!https?://|mailto:|#)[^)]*\)", r"\1", t)
+    for q, y in GAPLAR:
+        t = q.sub(y, t)
     # ichki narx kodlarini tushuntiradigan gaplar (kodlar almashtirilishidan oldin)
     t = re.sub(rf"(?:(?<=[.!?] )|(?<=^)|(?<=\n)|(?<=> ))[^.\n|]*(?:\bCodes?\b|\bkodlar)[^.\n|]*{KOD}[^\n|]*?\.(?=\s|$)", "", t)
     t = re.sub(rf"(?:(?<=[.!?] )|(?<=\n)|(?<=> ))[^.\n|]*{KOD}[^.\n|]*\bkodlar[^\n|]*?\.(?=\s|$)", "", t)
@@ -82,7 +103,10 @@ def word(papka: Path, chiqish: Path) -> Path:
             f"**QORALAMA — YUBORILMAYDI.** Egasi to'ldiradigan joy: {egasi}; tekshiriladigan: {tekshir}; taxminiy son: {taxmin}.\n"
         )
     for f in fayllar(papka):
-        qismlar.append(tozala(f.read_text(encoding="utf-8"), ingliz).strip())
+        matn = f.read_text(encoding="utf-8")
+        if f.name.startswith("10-"):  # qo'ng'iroq varag'i — ichki, donorga faqat xat ketadi
+            matn = re.sub(r"^## [^\n]*(?:og'zaki|[Qq]o'ng'iroq)[^\n]*\n.*?(?=^## |\Z)", "", matn, flags=re.M | re.S)
+        qismlar.append(tozala(matn, ingliz).strip())
     for q in izlar("\n".join(qismlar)):
         print("ICHKI IZ:", q, file=sys.stderr)
     chiqish.mkdir(parents=True, exist_ok=True)
