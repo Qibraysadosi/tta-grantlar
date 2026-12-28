@@ -138,6 +138,7 @@ Atamalar:
 | S47a | Bandlar soni, o'tgan yilning shu davriga nisbatan | 5,2 % ko'paygan; 2026-yil I chorak | [Markaziy bank, «Mehnat bozori sharhi», 2026-yil II chorak](https://cbu.uz/upload/iblock/eea/byt31227jtfblyu22kxqeqj4ogmzvy15/Mehnat-bozori-2026_2-_-lotin-_2_.pdf) · 2026-12-22 | K01, K10, K12 |
 | S47b | Korxonalar e'lon qilgan bo'sh ish o'rinlari, o'tgan yilning shu davriga nisbatan; Markaziy bank hisobi, ochiq ma'lumotlar asosida | 9,8 % kamaygan; 2026-yil II chorak | [Markaziy bank, «Mehnat bozori sharhi», 2026-yil II chorak](https://cbu.uz/upload/iblock/eea/byt31227jtfblyu22kxqeqj4ogmzvy15/Mehnat-bozori-2026_2-_-lotin-_2_.pdf) · 2026-12-22 | K01, K10, K12 |
 | S48 | Ishsizlarni kasbga o'qitishni vaucher bilan moliyalashtirish tizimi joriy etilgan vaqt | 2025-yil (kunini lex.uz da tekshirmay yozmang) | [ETF, «Active Labour Market Measures for Youth», 2026, 8-bet](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf) · 2026-12-22 | K01, K10 |
+| S66 | Osiyo taraqqiyot bankining O'zbekistonda kasb ta'limini yangilash loyihasi natijasi (yangi satr, mustaqil tekshirilmagan) | bankning mustaqil baholash bo'limi loyihani muvaffaqiyatsiz deb topgan, hisobot 2026-yil 3-dekabr; 93 mln dollarlik qarzdan taxminan 210 ming dollari (0,22 %) ishlatilgan | [bank sahifasi](https://www.adb.org/subjects/technical-and-vocational-education-and-training), summalar — [UzDaily, 2026-yil dekabr](https://www.uzdaily.uz/en/adb-uzbekistan-vocational-training-project-deemed-failed/) · 2026-12-29 (qidiruv parchasi) | K01, K05, K10 |
 
 **Diqqat.**
 
@@ -149,6 +150,7 @@ Atamalar:
 - **S47a va S47b** davrlari har xil: I va II chorak. Bo'sh ish o'rinlari kamaygani (S47b) konsepsiyaning «Xavflar» bo'limida aytiladi. Undan oldin sharhning 3-betidagi 1- va 2-izohni o'qing: internet e'lonlari bo'yicha sekin o'sish ko'rsatilgan bo'lishi mumkin.
 - **S48:** ETF hujjatida 2025-yil 1-fevral deyilgan, lekin asos qilib Vazirlar Mahkamasining 2025-yil 20-avgustdagi 527-son qarori ko'rsatilgan: kuni aniq emas. (Xorijiy mablag' haqidagi 2023-yilgi 527-son nizom — boshqa hujjat.)
 - Vaucher bilan o'qiganlar soni topilmadi.
+- **S66** ni arizada ehtiyot ishlating: u davlat loyihasi haqida, davlat buyurtmachisiga yozilgan arizada tanqiddek o'qilishi mumkin. Xulosa sifatida emas, «katta loyiha kechikdi, kichik va tez model kerak» degan fikrga dalil sifatida, xorijiy donorga yoziladi. Hisobotning o'zi ochilmagan.
 
 ## 9. Internet va raqamli iqtisodiyot
 

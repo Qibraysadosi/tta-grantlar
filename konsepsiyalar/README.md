@@ -36,5 +36,6 @@ Summa — uch variant: kichik / o'rta / katta, mln so'm (TAXMINIY). 100 mln so'm
 
 1. [Birlik narxlari](../shablonlar/narxlar.md) — hammasi taxmin: ariza oldidan uchta narx taklifi bilan almashtiring.
 2. Raqamlar [statistika to'plamidan](dalillar/statistika.md) olingan. «Arizaga yozilmaydi» jadvalidagilar ishlatilmaydi.
-3. `[EGASI TO'LDIRADI]` joylari: [SAVOLLAR.md](../SAVOLLAR.md) dagi javoblar ko'pini yopadi.
-4. Mustaqil tekshiruv izohlari: [A](../holat/topilmalar/konsepsiya-tekshiruvi-A.md), [B](../holat/topilmalar/konsepsiya-tekshiruvi-B.md), [C](../holat/topilmalar/konsepsiya-tekshiruvi-C.md).
+3. Natija ko'rsatkichlari [ko'rsatkichlar bankidan](dalillar/korsatkichlar-banki.md) olinadi: 81 ta tayyor ta'rif, o'lchash usuli va ko'p uchraydigan sakkiz xato.
+4. `[EGASI TO'LDIRADI]` joylari: [SAVOLLAR.md](../SAVOLLAR.md) dagi javoblar ko'pini yopadi.
+5. Mustaqil tekshiruv izohlari: [A](../holat/topilmalar/konsepsiya-tekshiruvi-A.md), [B](../holat/topilmalar/konsepsiya-tekshiruvi-B.md), [C](../holat/topilmalar/konsepsiya-tekshiruvi-C.md).

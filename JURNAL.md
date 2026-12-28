@@ -93,3 +93,12 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Dars: bosh sahifa havolasi kam natija beradi (98 so'rovdan 32 yozuv), chunki shartlar ichki sahifada. Keyingi sikllarda aniq «ariza» yoki «mamlakatlar» sahifasi beriladi.
 - G6-25: Karmana buyurtmasi (15/17, 2026) sahifasi ochildi: g'olib loyiha ham 150 kishilik va 9 oylik, 800 mln so'm. Bizning reja muddati shu bilan asoslandi.
 - Veb-so'rovlar: 102 (chegaradan ikkitaga oshdi: ikki yordamchi bittadan ortiq ishlatgan).
+
+## 2026-12-28 20:40–20:56 UTC · asosiy (11-sikl)
+- G2: 23 yangi yozuv (F03 — 3, F07 — 3, F08 — 5, F10 — 7, F11 — 5). Baza 207 ta.
+- Eng foydali topilma: Yevropa Ittifoqi va UNOPSning Markaziy Osiyo fuqarolik jamiyatiga mini-grantlari, 15 000 dollargacha, O'zbekiston nomma-nom (73 ball). 2026-yildagi ikki qabul yopilgan, uchinchisi noaniq.
+- Yangi ochiq tanlov: Erasmus+ oliy ta'lim loyihalari, 9-fevral (faqat universitetlar konsorsiumiga sherik, 44 ball).
+- Ko'rsatkichlar banki: 12 konsepsiya uchun 81 ta ko'rsatkich (`konsepsiyalar/dalillar/korsatkichlar-banki.md`).
+- Statistika: Osiyo taraqqiyot banki kasb ta'limi loyihasini muvaffaqiyatsiz deb topgani (S66).
+- Dars: yordamchilarda qidiruv faqat sarlavha va havola qaytaradi. 44 nomzod uchun aniq ichki sahifa havolalari yig'ildi (`nomzodlar.csv`, «sayt» ustuni): keyingi siklda bittadan so'rov bilan ochiladi.
+- Veb-so'rovlar: 100.

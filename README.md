@@ -14,8 +14,8 @@ Bu yerdagi hamma ariza — **loyiha**: hech biri hech qayerga yuborilmagan. Byud
 
 <!-- RAQAMLAR:BOSHI -->
 
-- Fond yozuvlari: **184** (mos-emas: 43, tekshirildi: 103, yangi: 29, yopiq: 9)
-- Ochiq tanlovlar (oldinda): **8**
+- Fond yozuvlari: **207** (mos-emas: 46, tekshirildi: 103, yangi: 48, yopiq: 10)
+- Ochiq tanlovlar (oldinda): **9**
 - Konsepsiyalar: **12** / 12
 - Ariza loyihalari: **29** (75 balldan o'tgan: 0)
 - Tekshiruv: 0 xato, 0 ogohlantirish
@@ -24,14 +24,14 @@ Bu yerdagi hamma ariza — **loyiha**: hech biri hech qayerga yuborilmagan. Byud
 |---|---|---|
 | F01 | O'zbekiston ichki manbalari | 25 |
 | F02 | Elchixonalar va hukumat agentliklari | 21 |
-| F03 | BMT va xalqaro moliya institutlari | 11 |
+| F03 | BMT va xalqaro moliya institutlari | 14 |
 | F04 | Yevropa | 15 |
 | F05 | Osiyo | 20 |
 | F06 | Islom va arab dunyosi | 15 |
-| F07 | Xususiy fondlar | 17 |
-| F08 | Korporativ va texnologik | 22 |
+| F07 | Xususiy fondlar | 20 |
+| F08 | Korporativ va texnologik | 27 |
 | F09 | Ixtisoslashgan fondlar | 19 |
-| F10 | Mukofot va tanlovlar | 16 |
-| F11 | Konsorsiumlar | 3 |
+| F10 | Mukofot va tanlovlar | 23 |
+| F11 | Konsorsiumlar | 8 |
 
 <!-- RAQAMLAR:OXIRI -->
