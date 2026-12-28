@@ -1,50 +1,43 @@
 # Olti raqamli dastur: egasi uchun xulosa
 
-> **Avval shuni biling.** Hujjat va matn bir marta tayyorlanadi, tekshiruv esa har dasturda alohida bo'lishi mumkin.
-
 | | |
 |---|---|
-| Tanlov | olti doimiy dastur ([havolalar](01-talablar.md)) |
-| Summa | pul emas: uchta bepul, uchta arzon xizmat |
-| Muddat | oxirgi sana yo'q; boshlash — 11-yanvar (taklif) |
-| Yutish ehtimoli | 1–3: o'rta (tanlov yo'q, maqom tekshiriladi); 4–6: noaniq |
-| Tayyorlik | matn tayyor, hujjatlar sizdan |
-| Donor ko'zi bilan tekshiruv | hali baholanmagan |
+| Tanlov | olti dastur ([havolalar](01-talablar.md)) |
+| Summa | pul emas, xizmat |
+| Muddat | oxirgi sana yo'q; 11-yanvardan (taklif) |
+| Ehtimol | OpenAI, Anthropic, Zoom: o'rta; qolgani noaniq |
+| Donor ko'zi bilan tekshiruv | birinchi baho: 68 ball; matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 86 ball (baholovchi hisobi) |
 
-## Qaysi biridan boshlash
-Tartib — foyda ÷ mehnat bo'yicha (hisobi 06 da).
+**Taxminiy sonlar:** matnda 5 ta `[TAXMIN]` son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
 
-| Dastur | Nima beradi | Ikki kishiga yillik tejash, TAXMINIY | O'zbekiston |
-|---|---|---|---|
-| 1. OpenAI | kurslar bepul, arizasiz; ChatGPT 20% arzon | 120 dollar | «istalgan mamlakat» |
-| 2. Anthropic | Claude, kishiga oyiga 3 dollar | kamida 120 dollar | kompaniya ro'yxatida bor |
-| 3. Zoom | yillik tarif yarim narxda | narxning yarmi | «butun dunyo» |
-| 4. GitHub | sayt kodini saqlash, bepul | narx noma'lum | tasdiqlanmagan |
-| 5. Slack | ish chati, bepul | narx noma'lum | tasdiqlanmagan |
-| 6. Canva | dizayn, bepul | narx noma'lum | tasdiqlanmagan |
+**Bosh qoida:** avval bepul nusxa sinaladi; yetsa, hech narsa sotib olinmaydi. Faqat 00, 03, 06 ni o'qing.
 
-1 va 2 dan bittasi yetadi (yiliga 480 yoki 72 dollar): sinab tanlang. Bu matn Anthropic modelida yozilgan, narxni o'zingiz solishtiring. Google so'rovi birinchi ariza bilan bir haftada, Microsoft Zoom'dan oldin.
+## Qaysi uchtasidan boshlash
+| Dastur | Nima beradi | O'zbekiston |
+|---|---|---|
+| 0. OpenAI Academy (ariza shart emas) | bepul kurslar | tasdiqlanmagan |
+| 1. Anthropic yoki OpenAI (sinov tanlaydi), kerak bo'lsa | ikki kishiga yiliga 72 yoki 480 dollar | Anthropic: ro'yxatda bor; OpenAI: tasdiqlanmagan (yozuvda: istalgan mamlakat) |
+| 2. Zoom, Microsoft javobidan keyin, kerak bo'lsa | yarim narx | tasdiqlanmagan |
+
+**Hozircha tashlab keting:** GitHub va Slack (sanoq ehtiyoj ko'rsatmasa); Canva (yurist ruxsat bermasa). 12 soat o'rniga 9 soat 35 daqiqa (TAXMINIY).
 
 ## Loyiha bir xatboshida
-O'n ish kuni, 12 soat: sizdan 4, mas'uldan 8 (TAXMINIY). O'rinlar faqat assotsiatsiya odamlariga, markazlarga emas. Ishlatilmagan vosita 6-oyda yopiladi.
+Tekshiruv har dasturda alohida bo'lishi mumkin. Sizdan 4 soat, mas'uldan 8 (TAXMINIY). O'rinlar faqat assotsiatsiyaga.
 
 ## Sizdan kerak
-1. Guvohnoma, soliq hujjati, ustav (09, 1–3).
-2. Ustavdagi maqsad, a'zolar (03, C, F1).
-3. Domen kimniki, rasmiy pochta (03, A, D).
-4. Yuristga to'rt savol (08).
-5. Mas'ul kim (06).
-6. Oxirgi 30 kun sanog'i (03, E).
-7. Buyurtma shartnomasining nomi (03, F3).
-8. Dollarda to'laydigan karta (08).
+1. Guvohnoma (bergan organ nomi ham), soliq hujjati, ustav (09, 1–3; 03, F6).
+2. Ustavdagi maqsad, a'zolik; a'zolar kim va soni (03, C, F1; jadval 2-qator).
+3. Oxirgi 30 kun sanog'i va hozirgi vositalar (03, A, E).
+4. Rasmiy pochta, domen egasi, sayt sahifalari (03, A, D).
+5. Mas'ul xodim (06); dollarda to'laydigan karta, kerak bo'lsa (08).
+6. Yurist javobi: 527-son, buyurtma shartnomasi (08; 03, F3).
+7. Byudjet, kovorking, mustaqil a'zolar (jadval 4, 7, 13, 14-qatorlar).
 
 ## Yuborish qadamlari
-1. Yurist javobini oling, belgilarni to'ldiring.
-2. Kuniga bitta ariza (06).
-3. Yurist kerak desa, yoqishdan oldin adliyaga xabarnoma bering.
-
-Hech narsa hali yuborilmagan.
+Yurist → belgilar → kuniga bitta ariza (06). Hali yuborilmagan.
 
 ## Zaif joylari
-- Shakllar ko'rilmagan, narx eskirgan bo'lishi mumkin; O'zbekiston oltalasida ham nomma-nom tasdiqlanmagan.
+- Shakllar ko'rilmagan, narx eskirgan bo'lishi mumkin.
+- Dastur sahifalarining birortasi O'zbekistonni nomma-nom aytmaydi; Anthropic'ning umumiy mamlakatlar ro'yxatida bor.
 - «Assotsiatsiya» shakli Zoom va Canva'da, davlat buyurtmasi Canva'da rad sababi bo'lishi mumkin.
+- Matn Anthropic modelida yozilgan: sinovga qarab tanlang.

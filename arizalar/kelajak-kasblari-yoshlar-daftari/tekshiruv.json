@@ -1,0 +1,93 @@
+{
+  "ball": 65,
+  "hukm": "otmadi",
+  "mezonlar": {"moslik": 16, "muammo": 6, "yondashuv": 15, "salohiyat": 4, "tasir": 10, "byudjet": 7, "monitoring": 4, "shakl": 3},
+  "majburiy": {"faktlar": false, "statistika": true, "byudjet_belgisi": true, "shakl": true},
+  "kuchli_tomonlar": [
+    "Narx qoidaga sig'adi, hisob toza: oyiga 1 100 000 so'm (chegara 1 760 000), 3 oy (chegara 6). Hamma satr, jamlar, besh to'lov varianti, oldindan kerak pul va uch kurs hisobi skript bilan to'g'ri chiqdi, md va csv bir xil.",
+    "Talablar manbasi bo'yicha ajratilgan: e'lon, qaror, oldingi mavsum, taxmin. Ariza shakli ko'rilmagani 00, 01, 03 va 09 da ochiq aytilgan.",
+    "Rais bilan bog'liqlik, markazda qoladigan pul va assotsiatsiya pul olmasligi ariza, nutq va xatda ochiq turibdi; bog'liq odam ovoz bermasligi so'ralgan.",
+    "Davomat uch yozuv bilan tekshiriladi, farq chiqsa kichik son olinadi, bitta odam ikki vazifani olmaydi: davlat pulini himoya qiladigan aniq tartib.",
+    "Takror to'lov to'g'ri ochilgan: vaucher, 341- va 365-son qaror shartlari fond yozuvlariga mos, nogironligi bor yosh qaysi yordamdan voz kechishini yozilishdan oldin biladi.",
+    "Shartnoma, 12 yosh bo'yicha qaror va to'lov tartibi bo'lmaguncha pul sarflanmaydi: reja ehtiyotkor va bajarsa bo'ladi.",
+    "Uch pasportda soatlar 108 ga to'g'ri yig'iladi, yakuniy ish haqiqiy buyurtmachi uchun qilinadi, bahoni tashqi mutaxassis ham qo'yadi."
+  ],
+  "zaif_tomonlar": [
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "A, «Maydon kichik bo'lsa», «Sharoit va o'qituvchilar» (126-qator); B, 4-slayd (153, 155); A, 10-bo'lim (112); 02 dagi M10",
+      "muammo": "MAJBURIY «faktlar» shu sabab bajarilmadi. Zinasiz kirish bor-yo'qligi noma'lum: M8 ning o'zi buni so'raydi, A, 6-bo'limda esa «bunday xona bo'lmasa, rampa» deyilgan. Lekin saytga ko'chiriladigan qisqa javobda va slaydda «zinasiz kirish» bor narsadek yozilgan. Ikkinchisi: «shu dasturda o'z natijamiz hali yo'q». Markaz oldin qatnashgan 755 tadan biri bo'lishi mumkin, buni hech qaysi savol aniqlamaydi.",
+      "tavsiya": "126-qator boshi: «Xona: «M8». Dars zinasiz kiriladigan xonada yoki ko'chma rampa bilan o'tadi (reja).» 153-qatordan «· zinasiz kirish» olinsin. 155-qatorda «xonaga zinasiz kiriladi, kerakli yordamchi vosita uchun hisobda pul bor» o'rniga: «dars zinasiz kiriladigan xonada yoki ko'chma rampa bilan o'tadi, yordamchi vositaga hisobda pul ajratilgan». 112-qatordagi birinchi gap o'rniga: «Bu sonlar — reja, ular markazning 2025–2026-yillardagi natijasi («M5», «M6») bilan solishtiriladi.» 02, M10: «[EGASI TO'LDIRADI: vaucher reyestrida bormi; 341-son qaror bilan nechta yosh o'qigan; «Kelajak kasblari»da oldin qatnashganmi, nechta yosh bilan]»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "A, 5-bo'lim, «Narx qanday chiqdi» (75) va B, savol-javob (186); 05-byudjet.md, 39-qator",
+      "muammo": "Narx chegaradan 37,5 foiz past va xarajat bilan asoslangan, lekin dasturdagi o'rtacha bilan noto'g'ri solishtirilgan. 05 da o'rtachaga (2,3 mln) narx emas, xarajat (2 295 150) qo'yilgan. Ariza matnida solishtirish yo'q. Savol-javobda 1 mln so'mlik farq ustaxona va tashqi baholovchi bilan tushuntirilgan, 05 bo'yicha esa ular bir yoshga 110 667 so'm: farq aslida bo'sh o'rin, soliq va kechikish zaxirasi. Agentlik mutaxassisi buni 05 ni ochishi bilan ko'radi.",
+      "tavsiya": "75-qator oxiriga: «Dasturda bir yoshga o'rtacha 2,3 mln so'm sarflangan (56,7 mlrd so'm ÷ 25 ming yosh, 2025-yil marti holati; kurslar necha oylik bo'lgani bizga ma'lum emas). Bizda bir yoshga xarajat ham 2,3 mln so'm, narx esa 3,3 mln: oradagi 1 mln — qoldirilgan darslar, soliq va kechikkan to'lov zaxirasi. Haq faqat kelgan kunga yozilgani uchun rejadagi 80 foiz davomatda bir yoshga amalda 2,64 mln so'm chiqadi (TAXMINIY).» 186-qator javobi: «3,3 mln — yosh hamma darsga kelsa. Haq kelgan kunga yoziladi: 80 foiz davomatda 2,64 mln so'm chiqadi. Xarajatimiz 2,3 mln, qolgani soliq va kechikish zaxirasi. 20 kishilik guruhda eng ko'pi 2,55 mln so'm.» 05, 39-qator oxiriga: «So'raladigan narx (3 300 000 so'm) shu o'rtachadan 1 mln so'mcha yuqori; 80 foiz davomatda amalda 2 640 000 so'm to'lanadi.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "A, 8-bo'lim (95) va D, 4-bo'lim, 5-band (283); 05-byudjet.md, 45-, 47- va 51-qatorlar; 00-xulosa-uz.md, 7- va 41-qatorlar",
+      "muammo": "Davlat puli qaysi birlikda hisoblanishi aytilmagan: oyda 12 darsdan 9 tasiga kelgan yoshga to'liq oy yoziladimi — javob yo'q. Byudjetning asosiy satri (T1, 49,5 mln so'm) hamma har kuni keladi deb olingan, 07 da esa davomat rejasi 80 foiz. O'z rejasi bo'yicha tushum 39,6 mln, farqi 5,2 mln so'm. Hozir 00 va 7-slaydda 15,1 mln birinchi turibdi: o'quvchi davlat pulining 30 foizi foyda deb tushunadi.",
+      "tavsiya": "95-qatordagi birinchi gapdan keyin: «Bir yoshning oylik haqi = 1 100 000 so'm × kelgan kunlari ÷ shu oyda o'tilgan dars kunlari (TAXMINIY). Qoldirilgan kun, sababli bo'lsa ham, hisobga yozilmaydi. Shartnomada boshqa qoida bo'lsa, o'sha ustun.» 283-qator boshiga: «Har yosh uchun faqat kelgan kunlari hisoblanadi (A, 8-bo'lim).» 05: 45-qator nomi «15, hamma har kuni kelsa (yuqori chegara)», 47-qator nomi «Reja: 12 yosh yoki 80 foiz davomat», 51-qator oxiriga: «O'rtacha davomat 70 foizdan tushsa, guruh zarar qiladi.» 00, 7-qator: «reja bo'yicha (davomat 80 foiz) tushum 39,6 mln, xarajat 34,4 mln, farqi 5,2 mln so'm, soliqdan oldin. Hamma har kuni kelsa, farqi 15,1 mln (TAXMINIY)»; 41-qator: «Davomat 70 foizdan tushsa, guruh zarar qiladi.» Qoidani markaz rahbari tasdiqlaydi; rozi bo'lmasa, boshqa aniq qoida yozilsin va 2,64 mln hech qayerda ishlatilmasin."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "A, 4-bo'lim, 2- va 3-band (58–59); 06-ish-rejasi.md, 19-mart (62); 08-xavflar.md, 6-xavf (14)",
+      "muammo": "Guruh to'lish hisobi chiqmaydi. Uch kursdan «15 yosh yig'ilgani» ochiladi, lekin sinov kuniga necha yosh kerakligi yozilmagan, 08 da xavf belgisi — «20 tadan kam». 20 yosh uch kursga bo'linsa, har biriga 7 tacha tushadi: 15 yosh va 3 zaxira yig'ilmaydi. K12 konsepsiyasida 45 o'ringa 60 yosh sinovga chaqirilgan. Boshqa kursni tanlagan yosh nima bo'lishi ham aytilmagan, kengash a'zosi esa aynan shuni so'raydi.",
+      "tavsiya": "58–59-qatorlar o'rniga: «2. Sinov kuniga kamida 40 yosh chaqiriladi, har mahalladan 8 tadan (TAXMINIY). Yosh uch kursning har birida bir soatdan ishlab ko'radi, birinchi va ikkinchi tanlovini yozadi.» «3. Eng ko'p tanlangan kurs ochiladi. Joy qolsa, ikkinchi tanlovi shu kurs bo'lganlar olinadi, istovchi ko'p bo'lsa, yoshlar va yetakchi oldida qur'a tashlanadi. Boshqa kursni tanlaganlar navbat ro'yxatida qoladi, ularga vaucher yo'li ham aytiladi.» 06, 19-mart: «sinov kuniga kamida 40 yosh kelgan, 15 yosh va 3 zaxira hujjat bergan». 08, 6-xavf belgisi: «sinov kuniga 40 tadan kam yosh keldi; ikki kun ketma-ket kelmadi»."
+    },
+    {
+      "fayl": "10-kuzatuv-xati.md",
+      "joy": "2-bo'lim, savollar jadvali (3-savoldan keyin); 00, 1093 savollari; 03, A, 5-bo'lim (69) va C, 1-pasport; 02, «Taklif»",
+      "muammo": "Dastur «zamonaviy kasb yoki xorijiy til» kursiga to'laydi (01, 15-qator). «Kompyuter savodxonligi» — kasb emas, umumiy ko'nikma: mutaxassis ro'yxatda birinchi turgan kursni qaytarishi mumkin. Shunga qaramay, 1093 ga beriladigan sakkiz savolda ham, 00 dagi beshtasida ham «qaysi kurslarga pul to'lanadi» degan savol yo'q.",
+      "tavsiya": "10 ga yangi savol: «Qaysi kasb kurslariga pul to'lanadi, ro'yxati va eng kam soati bormi? Ofis yordamchisi, mobilografiya va ijtimoiy tarmoqlarda marketing unga kiradimi?» (kimdan: 1093). 00 ga qisqasi: «Qaysi kasb kurslariga pul to'lanadi?» Birinchi kurs nomi 02, 03 va 10 da: «Ofis yordamchisi: hujjat, jadval va sun'iy intellekt». 1-pasportda «Kimga mos» oxiriga: «kurs kompyuter savodxonligidan boshlanadi, oldindan bilim so'ralmaydi»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "B, 7-slayd: nutq (173) va slayddagi matn (171)",
+      "muammo": "Kengash a'zosi bu slayddan ikki gapni eslab qoladi: «markazda 15 million qoladi» va «10 yoshda zarar». Dasturdagi o'rtacha aytilmaydi, uni birinchi bo'lib agentlik mutaxassisi eslatadi. Narxning eng kuchli asosi — haq faqat kelgan kunga yozilishi — slaydda yo'q.",
+      "tavsiya": "Nutq (3-kamchilikdagi qoida bilan birga): «Endi narx. Qaror bir yoshga oyiga 1 million 760 ming so'mgacha ruxsat beradi. Biz 1 million 100 ming so'rayapmiz, uch oyga 3 million 300 ming. Lekin haq faqat yosh kelgan kunga yoziladi: rejadagi 80 foiz davomatda bir yoshga 2 million 640 ming so'm chiqadi. Dasturda 2025-yil martigacha o'rtacha 2 million 300 ming ketgan. Bizda sal ko'p: guruh 15 kishilik, yakuniy ishni tashqi mutaxassis baholaydi, kursdan keyin sakkiz hafta ustaxona bor. Guruh markazga 34 million 400 ming so'm atrofida tushadi, reja bo'yicha soliqdan oldin 5 million qoladi. Hamma har kuni kelsa, 15 million qoladi, davomat 70 foizdan tushsa, zarar qilamiz. Shu kursni pullik o'qiydigan odamdan olinadigan narxdan ko'p so'ramaymiz. Arzonroq kerak bo'lsa, guruhni 20 kishilik qilamiz: narx oyiga 850 mingga tushadi, lekin har yoshga mashq vaqti kamayadi.» Slaydda: «chegara 1 760 000 · biz so'raymiz 1 100 000 · haq faqat kelgan kunga · guruh xarajati 34,4 mln so'm (TAXMINIY)»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "B, 5-slayd (161), 2-slayd (143) va nutq haqidagi izoh (131)",
+      "muammo": "Vaqt chegarada: yozuvda 888 so'z, sonlar so'z bilan aytilganda 938, yetti kod o'rniga javob qo'yilgach 1 000 ga yaqin. O'zi olgan tezlikda (daqiqasiga 100 so'z) bu 9 emas, 10 daqiqa, zaxira yo'q. 2-slaydda quloqqa beshta foiz tushadi. Eng kerakli dalil — oldingi bitiruvchilardan nechtasi ishlayapti («M6») — nutqda yo'q, faqat savol-javobda. «Uchdan biridan kami ishlasa, yangi guruh so'ramaymiz» degan eng ishonchli va'da ham o'sha yerda qolib ketgan.",
+      "tavsiya": "5-slaydda «Hammasi ish topadi, deb…» dan oxirigacha o'rniga: «Oldingi bitiruvchilarimizdan ishga joylashganlar: «M6». Hammasi ish topadi, deb va'da bermaymiz, rejamizni xulosada aytaman. Uch va olti oydan keyin har biriga qo'ng'iroq qilib tekshiramiz. Olti oydan keyin uchdan biridan kami ishlayotgan bo'lsa, dasturini o'zgartirmaguncha shu kursga yangi guruh so'ramaymiz.» 2-slaydda «Ish beruvchi ham yoshni…» dan «…qo'liga berish» gacha o'rniga: «Yosh ish beruvchi oldiga tayyor ish namunasi bilan borsin: kursning maqsadi shu.» 2-slaydning oxirgi gapi (qur'a) va 3-slayddagi «Bularni boshlash uchun qimmat dastgoh…» gapi olinsin. 131-qator: «Nutq — 8 slayd. Sonlar so'z bilan aytilganda va kodlar o'rniga javob qo'yilganda 960 so'z atrofida: daqiqasiga 100 so'zda 9 yarim daqiqa.» Olti oylik qoida 07 dagi qarorlar jadvaliga ham qo'shilsin."
+    },
+    {
+      "fayl": "04-mantiqiy-ramka.md",
+      "joy": "«Nega shu sonlar» (16-qator)",
+      "muammo": "Tugatish ulushi (80 foiz) K06 dan olingan, u yerda yoshlar kursi 4 haftalik. Shu yoshdagi ishsiz yoshlar uchun yozilgan K12 da kurs 10 haftalik, tugatish rejasi esa 71 foiz (45 dan 32): bu 15 yoshdan 11 tasi degani. Matn K12 ning ish ulushi bilan solishtiradi, tugatish ulushi u yerda pastroq ekanini aytmaydi. Kurs 12 haftalik bo'lgani uchun 12 nafar «ehtiyotkor» maqsad emas.",
+      "tavsiya": "Ikkinchi gap o'rniga: «Tugatish ulushi 80 foiz (15 dan 12) — taxmin: uch zaxira bor va birinchi haftada ketgan yosh almashtiriladi. Shu yoshdagi guruh uchun yoshlar bandligi konsepsiyasida 71 foiz olingan, unda 15 dan 11 nafari tugatadi.» M5 to'ldirilganda markazning haqiqiy ulushi 80 foizdan past chiqsa, maqsad 02, 03, 04, 07 va 10 da bir yo'la 11 ga tushirilsin."
+    },
+    {
+      "fayl": "10-kuzatuv-xati.md",
+      "joy": "1-bo'lim, «Quyidagilarni yozma aytishingizni…» (21); 03, A, 1-bo'lim jadvali (32)",
+      "muammo": "01 va 09 da oldingi mavsum talabi «O» belgisi bilan to'g'ri ajratilgan, lekin ikki joyda bugungi talabdek chiqib qolgan: xatda «kengash oldidagi taqdimot qachon bo'ladi» (bo'lishi aniqdek), arizada «Dastur nimani so'raydi» ustunida «davomat elektron».",
+      "tavsiya": "Xatda: «…markazga qanday talab va hujjatlar kerak, jamoatchilik kengashi oldida taqdimot so'raladimi. So'ralsa, tayyormiz.» 03, 32-qator: «| pul markaz hisobiga tushadi; elektron davomat oldingi mavsumda so'ralgan | har oy uch yozuv solishtirilgach hisob yuboriladi (D qism) |»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "D, 4-bo'limdan keyin; 09-ilovalar-royxati.md, yangi 17-qator; 10, 6-savol",
+      "muammo": "Takror to'lov qoidasi mazmunan yopilgan: vaucher, 341- va 365-son qaror alohida ko'rilgan. Lekin markaz davlat bazalarini to'liq ko'rmaydi (08), demak, asosiy himoya — yoshning yozma tasdig'i. Uning matni ham, 09 da qatori ham yo'q.",
+      "tavsiya": "D ga «Yoshning tasdig'i»: «Men [kurs nomi] kursi uchun vaucher, 341-son qaror subsidiyasi, 365-son qaror to'garagi yoki boshqa davlat puli olmaganman, kurs tugaguncha olmayman ham. Maktab o'quvchisi emasman. Menga tushuntirildi: «Yoshlar daftari»dan kurs puli olsam, 341-son qaror subsidiyasini ololmayman. Boshqa to'lov chiqib qolsa, markazga shu kuni aytaman. Sana, imzo.» 09 ga: «| 17 | Yoshning takror to'lov yo'qligi haqidagi tasdig'i va shaxsiy ma'lumotga roziligi | T | matni tayyor, 03, D | yosh yozilish kuni imzolaydi |». 10, 6-savol oxiriga: «Shu kurs puli «Ayollar daftari»dan ham to'langan bo'lishi mumkinmi, buni kim tekshiradi?» (bazada bu haqda ma'lumot yo'q, shuning uchun savol sifatida)."
+    }
+  ],
+  "egasidan_kerak": [
+    "M5 va M6 (02): shu markazda 2025–2026-yillarda kursni boshlagan, tugatgan va ishga joylashganlar, qachon va qanday sanalgani. +3 salohiyat, +1 tasir. Eng muhim dalil. Diqqat: tashkilot/aniq-malumotlar.md dagi 18–27-raqamlar hamma hamkor markazlarga jami, bu yerga faqat tanlangan markazning o'z soni yoziladi.",
+    "M7 (02): uch kurs o'qituvchilari soni, ish va dars tajribasi, ismsiz. +2 salohiyat.",
+    "M8 va M9 (02): sinflar va o'rinlar soni, zinasiz kirish bor-yo'qligi, ishlaydigan kompyuterlar, suratga olish asboblari. +2 salohiyat.",
+    "M1–M4 va M10 (02): qaysi markaz, joyi, litsenziya yoki xabarnomasi, ish boshlagan yili, vaucher reyestrida bormi, 341-son qaror bilan nechta yosh o'qigan, «Kelajak kasblari»da oldin qatnashganmi. +1 salohiyat. Markaz tanlanmasa, ariza berilmaydi.",
+    "1093 va tuman yoshlar ishlari bo'limi javobi (10, 2-bo'lim): qabul ochiqmi, yangi tartib, talablar, qaysi kurslar to'lanadi, tumanda 2027-yil puli. +1 moslik, +1 shakl. «Qabul yopiq» yoki «pul yo'q» bo'lsa, guruh ochilmaydi.",
+    "M12 (02): tumanda «Yoshlar daftari»dagi ishsiz yoshlar soni va sanasi. +1 muammo.",
+    "Vakansiyalar portalidan uch kasb bo'yicha vakansiyalar soni va sanasi. 03, A, 3-bo'lim jadvaliga qator: «| Vakansiyalar portalida [sana] kuni: ofis yordamchisi va operator — …, marketing — …, surat va video — … ta vakansiya | yakuniy ish shu vakansiyalar so'raydigan ishga o'xshatib olinadi |». +1 muammo.",
+    "Shu kurslarning oddiy pullik narxi (05, 2-izoh) va markazning o'z xarajati: o'qituvchi soati, xona va koordinator oyligi (05, 7-izoh). +1 byudjet. Oddiy narx 1 100 000 so'mdan past chiqsa, so'raladigan narx ham tushadi.",
+    "M11 (02): rais markazda kim — rahbar, ta'sischi yoki boshqa. Ball qo'shmaydi, lekin yuboriladigan nusxada ochiq yozilishi shart.",
+    "Markaz oldindan 30–41 mln so'm ajrata oladimi, asbobdan nimasi bor (05). Ball qo'shmaydi, lekin pul topilmasa, guruh ochilmaydi.",
+    "Mas'ul xodim va uning haftalik soati, beshta mahalla (06); xatdagi sana va rahbar ma'lumoti faqat yuboriladigan nusxaga (10). Ball qo'shmaydi, reja shusiz boshlanmaydi.",
+    "Umumiy hisob: hozir 65 → faqat matn tuzatilsa 73 → faqat egasi ma'lumoti to'ldirilsa 79 → ikkalasi 86. Matn: yondashuv +3, byudjet +2, moslik, tasir va shakl +1 dan. Egasi: salohiyat +8, muammo +2, moslik, tasir, byudjet va shakl +1 dan. Ikkalasida byudjetdan 1 ball ustma-ust tushadi. Matnning o'zi 75 ga yetmaydi: markaz haqida birorta raqam yo'q (salohiyat 15 dan 4). 1-kamchilik tuzatilmasa, ball 75 dan oshsa ham hukm «otmadi» bo'lib qoladi. Egasi bo'yicha hisob sonlar yaxshi chiqsa o'rinli."
+  ],
+  "tekshirilgan": "2026-12-29",
+  "urinish": 1
+}

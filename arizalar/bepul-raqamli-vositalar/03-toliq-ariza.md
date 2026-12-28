@@ -6,6 +6,7 @@
 - The forms' limits are unknown, so each text shows its own length: characters include spaces but not the notes in square brackets.
 - `EGASI TO'LDIRADI` is Uzbek for "owner to complete". A text that still has such a note is not ready to paste.
 - Type the registration number, address, phone and e-mail only into the live form: this repository is public.
+- `TAXMIN` marks an invented sample number from [the table](../../tashkilot/aniq-malumotlar.md): replace it before you paste.
 - Lines in italics are advice for the chair, not part of the answer.
 
 ## A. Short fields
@@ -21,7 +22,7 @@
 | Website | uztira.uz | Slack |
 | E-mail of the account | [EGASI TO'LDIRADI: is there an official mailbox, best on uztira.uz; write the address only in the live form] | OpenAI, Zoom |
 | Person who applies | Shohrux Yerjanov, chair. For Slack this must be the owner of the workspace | Zoom, Slack |
-| Yearly budget | [EGASI TO'LDIRADI: last year's budget in US dollars]; Zoom's limit is 10 million | Zoom |
+| Yearly budget | UZS [TAXMIN 90 · byudjet_2025] million for last year; [EGASI TO'LDIRADI: the same in US dollars]; Zoom's limit is 10 million dollars | Zoom |
 | Which of the six services we use now | [EGASI TO'LDIRADI: free or paid, renewal date] | Zoom: only new customers or at renewal |
 | Number of users (TAXMINIY) | AI assistant 2, Zoom 1 host, GitHub 2, Slack 10, Canva 3; [EGASI TO'LDIRADI: confirm or correct these numbers] | not named |
 
@@ -39,11 +40,11 @@
 
 > UZTIRA, the Uzbekistan Education and Innovation Development Association, is a non-governmental, non-profit organisation registered in 2021 and re-registered in 2022. It is not a school, university or training centre. Our main project is Hamkorlik maydoni (Cooperation Space), a coworking centre in Nurafshon, Tashkent region, for NGOs, young people and civil society institutions. Our regional branch won the state social order for it in August 2026, chosen from eight applications. The centre opened on 29 September 2026 at the NGO and Friendship House. The House and the local administration have signed agreements with us, and NGOs have sent about ten proposals.
 
-**250 words** (B3; 232 words, 1443 characters; keep your sentence under 17 words)
+**250 words** (B3; 243 words, 1506 characters; keep your sentence short)
 
 > UZTIRA, the Uzbekistan Education and Innovation Development Association, is a non-governmental, non-profit organisation registered in 2021 and re-registered in 2022. "Association" is our legal form as an NGO. Our chair is Shohrux Yerjanov, and we have a branch in Tashkent region.
 >
-> Our main project is Hamkorlik maydoni (Cooperation Space), a coworking centre in Nurafshon, Tashkent region, for NGOs, young people and civil society institutions. It was set up under a state social order: public work that the state commissions from an NGO. The Tashkent region administration ordered it, for UZS 340 million and four months. Our regional branch won the order in August 2026; one of eight applications was supported. The order asks for equipped places for 20 people at a time and seminars for more than 40 civil society institutions. These are its requirements, not our results. The centre opened on 29 September 2026 at the NGO and Friendship House. [EGASI TO'LDIRADI: is it open today; how many organisations and people it has served]
+> Our main project is Hamkorlik maydoni (Cooperation Space), a coworking centre in Nurafshon, Tashkent region, for NGOs, young people and civil society institutions. It was set up under a state social order: public work that the state commissions from an NGO. The Tashkent region administration ordered it, for UZS 340 million and four months. Our regional branch won the order in August 2026; one of eight applications was supported. The order asks for equipped places for 20 people at a time and seminars for more than 40 civil society institutions. These are its requirements, not our results. The centre opened on 29 September 2026 at the NGO and Friendship House. Since it opened, [TAXMIN 12 · kovorking_tashkilot] organisations and [TAXMIN 150 · kovorking_odam] people have used it. [EGASI TO'LDIRADI: is it open today]
 >
 > UZTIRA is not a school, university or training centre. Vocational courses for unemployed people, and IT and English courses for young people with disabilities, are taught by partner training centres that our chair manages or is linked to. That is their work, not ours, and they will not use the licences we ask for.
 >
@@ -51,9 +52,9 @@
 
 ## C. Mission
 
-(37 words, 227 characters)
+(25 words, 153 characters)
 
-> UZTIRA works in education and innovation in Uzbekistan, as its name says. [EGASI TO'LDIRADI: main purpose from the charter, one sentence in English] Our main project in 2026 serves civil society: a shared workplace in Nurafshon where NGOs, young people and civil society institutions can work and meet.
+> [EGASI TO'LDIRADI: main purpose from the charter, one sentence in English] In 2026 our main project serves civil society: a shared workplace in Nurafshon where NGOs, young people and civil society institutions can work and meet.
 
 ## D. Website
 
@@ -67,15 +68,15 @@
 
 *The numbers come from the 40-minute count on day 1 (`06`). If a count is zero, skip that programme.*
 
+*E1 and E2 are for a paid plan. First try the free version: if it is enough, send neither and buy nothing. Send one of them only if a paid plan is needed.*
+
 **E1. OpenAI, ChatGPT discount** (351 characters)
 
 > In the last 30 days we wrote [EGASI TO'LDIRADI: number] applications, reports and letters in English. We plan to use ChatGPT for first drafts and translations of such texts; a person will check each one before it is sent. We ask for two seats, each with a named user. We also plan to tell other NGOs about the free OpenAI Academy courses, which people take on OpenAI's own site.
 
-**E2. Anthropic, Claude Team at the nonprofit price** (407 characters)
+**E2. Anthropic, Claude Team at the nonprofit price** (482 characters)
 
-*Put the first sentence of E1 before this text.*
-
-> We plan to use Claude for first drafts and translations of such texts; a person will check each one before it is sent. We ask for two seats, each with a named user, at the price for low- and middle-income countries: the World Bank lists Uzbekistan as a lower-middle-income country. We also plan to take the free AI Fluency for Nonprofits course and, if its terms allow, to use it in seminars for other NGOs.
+> In the last 30 days we wrote [EGASI TO'LDIRADI: number] applications, reports and letters in English. We plan to use Claude for first drafts and translations of such texts; a person will check each one before it is sent. We ask for two seats, each with a named user, at the price for low- and middle-income countries: the World Bank lists Uzbekistan as a lower-middle-income country. We also plan to take the free AI Fluency for Nonprofits course and, if its terms allow, to use it in seminars for other NGOs.
 
 **E3. Zoom, 50% discount** (278 characters)
 
@@ -95,9 +96,9 @@
 
 ## F. Likely questions
 
-**F1. Are you a trade, professional or membership association?** (353 characters)
+**F1. Are you a trade, professional or membership association?** (356 characters)
 
-> "Association" is our legal form as an NGO. Our members are [EGASI TO'LDIRADI: who they are, how many, what membership gives them]. We believe we are not a trade or professional body: the work we can document serves the public. In 2026 the Tashkent region administration commissioned our regional branch to open a coworking centre for NGOs, young people and civil society institutions (ngo.gov.uz/contests/social-orders/118).
+> "Association" is our legal form as an NGO. We have [TAXMIN 15 · azolar_soni] members. [EGASI TO'LDIRADI: who our members are and what membership gives them] We believe we are not a trade or professional body: the work we can document serves the public. In 2026 the Tashkent region administration commissioned our regional branch to open a coworking centre for NGOs, young people and civil society institutions (ngo.gov.uz/contests/social-orders/118).
 
 *Send this only if the charter supports it. If the charter puts the members' business or professional interests first, do not apply to Zoom or Canva.*
 
@@ -125,15 +126,13 @@
 
 > Our state registration certificate, issued by the justice authority of Uzbekistan. We can add the charter and English translations. We do not have US 501(c)(3) status and do not claim it; we ask you to assess the certificate as its equivalent in our country.
 
+*Only if a form asks about data protection.*
+
 **F7. How will you protect data?** (409 characters)
 
 > We plan four rules. Every account will have two-step sign-in. Lists of participants, health data and data about children will not be entered into these services until a lawyer confirms that Uzbek law allows it. A person will check every AI draft before it is sent. When someone leaves, the account will be closed the same day. Our data protection policy is a draft; the governing body has not approved it yet.
 
 *If a form asks you to tick that a policy is in force, do not tick it before approval.*
-
-**F8. When will you start?** (361 characters)
-
-> After our lawyer answers one question: do Uzbek rules on foreign support to NGOs (Cabinet of Ministers Resolution No. 527 of 2023) cover free or discounted software? If they do, we must first notify the justice authority, at least three working days before we accept an offer (earlier if its value is high). Please tell us how long an approved offer stays open.
 
 ## G. Which text goes where
 
@@ -141,7 +140,7 @@
 |---|---|---|
 | 1. OpenAI | A, B1, E1, F2, F6 | say clearly that we are not an educational institution |
 | 2. Anthropic | A, B1, E2, F5, F6 | ask for the 3-dollar price, not the 8-dollar one |
-| 3. Zoom | A, B1, E3, F1, F2 | sign up with the official mailbox; pay only after the reply about Microsoft (`06`) |
+| 3. Zoom | A, B1, E3, F1, F2 | sign up with the official mailbox; pay only if needed, after the reply about Microsoft (`06`) |
 | 4. GitHub | A, B1, E4, F2, F6 | use an organisation account, not a personal one |
 | 5. Slack | A, B0 or B1, D, E5, F2, F4 | the owner of the workspace fills in the form |
 | 6. Canva | A, B2 or B3, C, E6, F1, F2, F3, F5 | disclose the state order; the final decision is Canva's own |

@@ -30,6 +30,8 @@
 | **28-aprel, chorshanba** | loyiha platformaga kiritilganini so'rash | mas'ul | loyiha raqami yoki sanasi |
 | 29–30-aprel | zaxira: faqat kamchilikni tuzatish | hamma | — |
 
+**31-martdan keyin:** 03 ning «Qanday tanlanadi» bandidagi bo'sh joy to'ldirilganda gap o'tgan zamonga o'tkaziladi.
+
 **15-fevral qoidasi**
 
 - 2027-yilga pul yoki tanlov yo'q — to'xtaymiz. Matn saqlanadi, 2028-yilgi tanlovga yangilanadi.
@@ -63,4 +65,4 @@ Oylar pul (B da — jihoz) kelgan oydan sanaladi: qarorda uning sanasi ko'rinmad
 | 2 | ish hujjatlari (birinchi hafta), 28 soat amaliyot, uch tadbirkorga bepul namuna, sinov ishi, pulni bo'lish qoidasi | uch yosh rasmiy, amaliyotni tugatgan |
 | 3–5 | mijozlarga xizmat; haftasiga 10 yangi tadbirkor; mentor haftada bir soat (jami 12). 3-oy oxirida mijozlar soni tekshiriladi | oyiga 3 oylik va 3 bir martalik mijoz, bir yoshga o'rtacha 1,38 mln so'm |
 | 6 | asbobni yangilash puli yig'ila boshlaydi; smeta sarfi va natija hisoboti | 5 oylik va 4 bir martalik mijoz, bir yoshga o'rtacha 2,1 mln so'm |
-| 12 | qayta tekshiruv, haqsiz | uch joy band, boshlagan yoshlarning kamida 2 nafari ishlayapti |
+| 12 | qayta tekshiruv, haqsiz | uch joy band, boshlagan yoshlarning kamida 2 nafari ishlayapti, bir yoshga o'rtacha kamida 1,23 mln so'm |

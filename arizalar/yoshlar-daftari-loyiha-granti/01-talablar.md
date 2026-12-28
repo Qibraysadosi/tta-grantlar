@@ -88,6 +88,16 @@ Birinchi uchtasi «Ayollar daftari» arizasidagi savollarga yaqin: javob olingan
 
 Javoblar: [EGASI TO'LDIRADI: yurist javobi, sanasi]; [EGASI TO'LDIRADI: buxgalter javobi, sanasi]. 15-martgacha javob bo'lmasa, A topshirilmaydi, B ga o'tiladi.
 
+## Ariza matnidan olingan tekshiruv belgilari
+
+03 komissiyaga beriladi, shuning uchun tekshirilmagan joylar shu yerda turadi. Javobga qarab 03 ga tuzatish kiritiladi.
+
+- «Mahalla yettiligi» tarkibi: unda yoshlar yetakchisi va ijtimoiy xodim bormi [TEKSHIRILSIN].
+- Oila kambag'al ekani qaysi hujjat bilan tasdiqlanadi [TEKSHIRILSIN: ijtimoiy xodimdan].
+- Daromadning soliq va oila nafaqasiga ta'siri [TEKSHIRILSIN: buxgalter va ijtimoiy xodimdan].
+- 12-oyda jihozni yoshlarga o'tkazish tartibi va solig'i [TEKSHIRILSIN: yurist va buxgalterdan].
+- Eng kam ish haqi miqdori [TEKSHIRILSIN: PF-115]. Tasdiqlansa, 03 ning 5-bo'lim «Haq» bandiga raqami bilan bitta gap qaytariladi.
+
 ## Shakl ko'rinmagan joylar
 
 - Elektron platforma maydonlari va belgi chegarasi. 2026-yilda ayollar tanlovida platformaga loyihani mahalla faoli o'zi kiritgan, yoshlarda qandayligi noma'lum.

@@ -9,7 +9,7 @@ Maqsadlar TAXMINIY. Oylar pul tushgan oydan sanaladi. «Mas'ul» — assotsiatsi
 | 3 | Amaliyot va sinov ishidan o'tganlar; yordamchi o'zi montaj qilgan video | 0; 0 | 3; 8 | 2-oy; 6-oy | mentor, sinov varag'i va ishlar ro'yxati |
 | 4 | Haq to'lagan mijozlar, oyiga: oylik va bir martalik | 0 va 0 | 3 va 3; 5 va 4 | 3–5-oylar; 6-oy | yordamchi, kelishuvlar ro'yxati; mas'ul har oy uch mijozdan so'rab tekshiradi |
 | 5 | Mahalla ixtisosidagi mijozlar | 0 | kamida 2 | 6-oy | mas'ul, kelishuvlar |
-| 6 | Bir yoshning oylik daromadi, o'rtacha, xarajatdan keyin va soliqdan oldin, mln so'm | tanlashda so'raladi | 1,38; 2,1 | 3–5-oylar; 6-oy | yoshlar, kirim-chiqim daftari |
+| 6 | Bir yoshning oylik daromadi, o'rtacha, xarajatdan keyin va soliqdan oldin, mln so'm | tanlashda so'raladi | 1,38; 2,1; kamida 1,23 | 3–5-oylar; 6-oy; 12-oy | yoshlar, kirim-chiqim daftari |
 | 7 | Joyida va ishlayotgan jihoz | 0 | 100 foiz | 1-, 6- va 12-oy | mas'ul va yoshlar yetakchisi, dalolatnoma |
 | 8 | Loyiha tugagach 6 oy o'tib: band ish joyi; boshlaganlardan qolganlar | — | 3 ta; kamida 2 nafar | 12-oy | mas'ul va yoshlar yetakchisi, joyida |
 

@@ -6,7 +6,7 @@
 | Summa | 25 380 000 so'm — TAXMINIY (chegara 26 400 000) |
 | Muddat | 2027-yil 28-aprel (nizomda 30-aprel) |
 | Yutish ehtimoli | o'rta: pul borligi noma'lum |
-| Baho | birinchi baho: 63 ball; matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 87 ball (baholovchi hisobi) |
+| Baho | ikkinchi baho: 71 ball (75 kerak); matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 88 (baholovchi hisobi) |
 
 **Taxminiy sonlar:** matnda 1 ta `[TAXMIN]` son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
 
@@ -29,9 +29,11 @@ Kambag'al oiladagi uch yosh do'kon va xo'jaliklarga video oladi, sahifasini yuri
 5. Mahalla, tadbirkorlar, ishsiz yoshlar soni (03 boshi, 1- va 3-bo'lim).
 6. Uch do'kon narxi (05, 1-izoh).
 7. Mentor va mas'ul (03, 4-bo'lim); mas'ul tajribasi — jadvalning 9-qatori.
+8. 2,4 mln so'm aloqa va bank xarajatini assotsiatsiya ko'taradimi (03, 2-bo'lim).
 
 ## Zaif joylari
 
+- Matnning o'zi 75 ga yetmaydi (baholovchi hisobi 74).
 - Oylik xizmatga 8 ta yozma niyat bo'lmasa, topshirmang: baho hisobi ham kuchga kirmaydi.
 - Bir martalik buyurtmasiz bir yoshga 0,86 mln so'm qoladi.
 - Yoshlar bandligida tajribangiz ko'rsatilmagan.

@@ -88,7 +88,7 @@ II chorakda moslashtirish xaridi, III chorakda ikkala klinika bor. Birinchi chor
 | Hokimlik shartnomasi aprelga yoki undan keyinga cho'zildi | har ustma-ust oy uchun A1–A4 va C1 ning bir oyi chiqadi: 14 898 400 so'm |
 | Hokimlik bilan shartnoma yo'q, markaz 2028-yil yanvar–martda baribir ishlab turibdi | xohlasangiz, A1–A5 va C1 ga 3 oy qo'shiladi: + 45 895 200, jami 225 405 800 so'm. Qaror buyurtmadan oldin, aprelda |
 | Davlat granti keyingi turda yutilib, 2028-yil aprelidan o'tdi | hisobchining 0,1 va subsidiyadagi 0,5 stavkasi alohida tabel bilan yuritiladi; subsidiya puli grantdagi o'z hissa deb ko'rsatilmaydi |
-| [Yevropa Ittifoqi loyihasi](../yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md) (sherik sifatida) yutdi | koordinator, buxgalter, yurist, klinika va markaz xarajatini u to'laydi: A1–A4 va C1–C5 chiqadi: 148 410 600 so'm (9 oy to'liq ustma-ust tushsa); fondga 5 ish kunida yoziladi |
+| [Yevropa Ittifoqi loyihasi](../yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md) (sherik sifatida) yutdi | koordinator, buxgalter, yurist, klinika, e'lon, tekshiruv va markaz xarajatini u to'laydi: A1–A4, B3 va C1–C7 chiqadi, 160 810 600 so'm (9 oy to'liq ustma-ust tushsa); 18 700 000 so'm qoladi; fondga 5 ish kunida yoziladi |
 | Markaz uchun yangi ijtimoiy buyurtma chiqdi | u to'laydigan satrlar buyurtma boshlangan kundan to'xtaydi |
 
 **Komissiya kam ajratsa:**
@@ -98,7 +98,7 @@ II chorakda moslashtirish xaridi, III chorakda ikkala klinika bor. Birinchi chor
 | To'liq | 179 510 600 | hammasi | 30 NNT yordam olgan, 8 ariza, bandlik 35 foiz |
 | Qisqa | 151 085 600 | A guruhi, B1–B4, yurist, tekshiruvchi 3 kun; klinika, uchrashuv, tarjimon, e'lon va ta'mir chiqadi | 25 NNT, yakka maslahat bilan 3 ariza, bandlik 30 foiz |
 | O'rta | 119 585 600 | haftada 3 kun: yarim stavkali koordinator, buxgalter, yurist, aloqa-kommunal, bank; B1–B4; tekshiruvchi 3 kun | 25 NNT yordam olgan |
-| Eng kam | 69 200 000 | haftada 3 kun: yarim stavkali koordinator va aloqa-kommunal (oyiga 6,5 mln so'm), B1–B4; qabul yo'q | faqat ish joyi: doimiy 10 NNT va 15 yakka odam |
+| Eng kam | 61 085 600 | buxgalter, yurist, bank; B1–B4; tekshiruvchi 3 kun; koordinator va har kungi ish joyi yo'q | 25 NNT yordam olgan |
 
 ## 6. Izohlar
 

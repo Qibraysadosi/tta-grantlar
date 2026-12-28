@@ -31,6 +31,8 @@ Attached (keep only what was asked for):
 3. Document showing our tax status
 4. Decision appointing the chair
 
+(Optional: keep only if our lawyer says that the offer must be notified first.) Before we accept an offer, we may have to notify our justice authority. Please tell us how long an approved offer stays open.
+
 If another document would help, please tell us which one and in which language.
 
 Yours faithfully,

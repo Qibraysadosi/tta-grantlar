@@ -15,7 +15,7 @@
 | C1 | Lawyer, one meeting | day | 0.5 | 900,000 | 450,000 | UZS | price list N25; one meeting also serves the Google and Microsoft packages: count it once | TAXMINIY |
 | C2 | Responsible person, preparation and forms | hour | 8 | 40,000 | 320,000 | UZS | 480 minutes in 06; N02 ÷ 173 hours, rounded | TAXMINIY |
 
-- **Buy one assistant, not two.** ChatGPT and Claude do the same job here, so the known saving is 120 dollars a year, not 240. The bill for two people is 480 or 72 dollars; with the 12% value added tax that the buyer may have to pay on a foreign service ([our tax guide](../../huquqiy/soliq-va-hisobot.md), section 5) it is 537.60 or 80.64.
+- **Try the free version first; if it is enough, buy nothing.** Only if a paid plan is needed, take one assistant, not two: ChatGPT and Claude do the same job here, so the possible saving is 120 dollars a year, not 240. The bill for two people would be 480 or 72 dollars; with the 12% value added tax that the buyer may have to pay on a foreign service ([our tax guide](../../huquqiy/soliq-va-hisobot.md), section 5) it is 537.60 or 80.64.
 - **A discount saves money only on something we would buy anyway.** If the count on day 1 (`06`) shows no need, the best saving is to skip the tool.
 - **Our own cost (C) is 770,000 soums, about 64 dollars.** Not priced: the chair's 4 hours, a certified translation if someone asks for it, moving the domain, teaching people to use the tools.
 - **Ask for the seats we need, not for the maximum.** Above 44 million soums (about 3,645 dollars) a year from one foreign source, prior agreement with the justice authority may be needed. For 50 Canva seats that is about 73 dollars per seat; for 3 seats, 1,215.

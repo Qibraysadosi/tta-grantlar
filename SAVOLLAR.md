@@ -129,7 +129,11 @@ Tayyor shakllar bor: kovorking natijalari, jamoa ma'lumoti, markaz xati, bayonno
 - Hozirgi taxmin: hamkor markazlarning sartaroshlik yoki vizaj kursini bitirgan ayollar, mahalla nomi `[EGASI TO'LDIRADI]`.
 - Bo'limdan so'raladigan to'rt narsa: tashkilot ham bera oladimi; ayol o'zi bersa, u uch kishiga kiradimi; 2027-yilga pul bormi va qaysi kungacha; shakl va ish hujjati qanday.
 - Shu tartibda yoshlar uchun ham grant bor (muddat 30-aprel, [to'plam](arizalar/yoshlar-daftari-loyiha-granti/00-xulosa-uz.md)): kambag'al oiladagi uch yosh va 12 oyga bepul xona topiladimi? Shoshilinch emas, qaror 15-fevralda.
-- Javob:
+- Javob (pul bormi, qaysi kungacha):
+- Javob (tashkilot ham bera oladimi):
+- Javob (ayol o'zi bersa, uch kishiga kiradimi):
+- Javob (shakl va ish hujjati):
+- Javob (qaysi mahalla):
 
 ### 23. Vakansiyalar portalini xalqaro mukofotga kim topshiradi: markazmi yoki assotsiatsiya?
 - Nega kerak: WSIS mukofoti (12-mart) sertifikatni loyiha egasiga beradi, portal esa markazniki ([xulosa](arizalar/wsis-mukofotlari/00-xulosa-uz.md)).

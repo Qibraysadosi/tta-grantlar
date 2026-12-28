@@ -15,7 +15,7 @@ NNT — nodavlat notijorat tashkiloti. Ilovalar: 1 — 2028-yil ish dasturi, 2 �
 | Summa | 179 510 600 so'm — TAXMINIY |
 | Davr | 2028-yil 1-aprel – 31-dekabr, 9 oy |
 | Joy | Toshkent viloyati, Nurafshon shahri, «NNT va do'stlik uyi» |
-| Kimga xizmat qiladi | viloyatda ro'yxatdan o'tgan NNTlar va 18–30 yoshli tashabbus guruhlari |
+| Kimga xizmat qiladi | viloyatda ro'yxatdan o'tgan NNTlar, 18–30 yoshli tashabbus guruhlari, yakka yoshlar va ko'ngillilar |
 
 Subsidiya alohida loyihaga emas, assotsiatsiyaning doimiy vazifasiga so'raladi: [EGASI TO'LDIRADI: ustav bandi raqami va matni]. Nurafshondagi markaz — shu vazifa har ish kuni bajariladigan joy bo'ladi.
 
@@ -29,9 +29,9 @@ Subsidiya alohida loyihaga emas, assotsiatsiyaning doimiy vazifasiga so'raladi: 
 
 - **Ro'yxat.** Assotsiatsiya 2021-yilda ro'yxatdan, 2022-yilda qayta ro'yxatdan o'tgan. Raisi — Shohrux Yerjanov, sayti — uztira.uz.
 - **Ustavdagi asos.** [EGASI TO'LDIRADI: NNTlar, yoshlar yoki ta'limga oid maqsad va vazifa, bandi bilan].
-- **Hajmi.** [EGASI TO'LDIRADI: a'zolar soni; oxirgi ikki yillik byudjet; oldin olingan davlat granti va subsidiya, bo'lmasa «yo'q»].
+- **Hajmi.** a'zolar soni — [TAXMIN 15 · azolar_soni]; byudjet: 2025-yil — [TAXMIN 90 · byudjet_2025] mln so'm, 2026-yil — [TAXMIN 430 · byudjet_2026] mln so'm; [EGASI TO'LDIRADI: oldin olingan davlat granti va subsidiya, bo'lmasa «yo'q»].
 - **Davlat mablag'i bilan tajriba.** «Hamkorlik maydoni» buyurtmasini assotsiatsiyaning Toshkent viloyati bo'linmasi olgan: 340 mln so'm, 4 oy, 8 arizadan faqat bittasi qo'llab-quvvatlangan ([15/23-tanlov][t118]; Parlament komissiyasining 2026-yil 19-avgustdagi 01-10/90-son qarori). Buyurtmachi — Toshkent viloyati hokimligi. Hokimlik va «NNT va do'stlik uyi» bilan kelishuvlar imzolangan, qarordan 41 kun o'tib, 29-sentabrda markazning ochilish marosimi bo'lgan.
-- **Natijasi.** [EGASI TO'LDIRADI: markazga kelgan NNTlar va odamlar, o'tgan seminarlar soni, qaysi sanagacha sanalgani].
+- **Natijasi.** markazdan [TAXMIN 12 · kovorking_tashkilot] ta tashkilot va [TAXMIN 150 · kovorking_odam] kishi foydalangan, [TAXMIN 6 · kovorking_seminar] ta seminar va uchrashuv o'tgan; [EGASI TO'LDIRADI: qaysi sanagacha sanalgani].
 - **Majburiyat holati.** [EGASI TO'LDIRADI: shartnoma tugagan sana; yakuniy hisobot qabul qilingan sana va hujjati; fonddan qarz bor yoki yo'q].
 
 ## 3. Nima uchun subsidiya kerak
@@ -53,7 +53,7 @@ Subsidiya alohida loyihaga emas, assotsiatsiyaning doimiy vazifasiga so'raladi: 
 | Ijtimoiy foydali maqsadlar | NNTlarga bepul: yurist qabuli, ikki ariza klinikasi (ariza yozish mashg'uloti), davlat organlari bilan uch uchrashuv, imo-ishora tarjimoni, e'lon, mustaqil tekshiruv | 33 825 000 | 18,8 |
 | **Jami** | | **179 510 600** | **100** |
 
-**Hajm asosi (TAXMINIY).** Oyiga o'rtacha 19,9 mln so'm. Shundan 10 mln so'm markazni ochiq ushlaydi: koordinator haqi soliq bilan 7 mln, aloqa, kommunal va tozalash 3 mln. Shu xarajat 9 oyda rejalangan 1 170 kelishga bo'linsa, bittasi 76,9 ming so'm. Hamma xarajat 30 NNTga bo'linsa, bittasiga 6 mln so'm to'g'ri keladi; 8 yoshlar guruhi va yakka odamlar bu hisobga kirmagan. Buxgalterning qabuldan tashqari oyiga 7 kuni (9 oyda taxminan 22,9 mln so'm) assotsiatsiyaning birlamchi hujjati, ish haqi, soliq va fond hisobotiga mo'ljallangan.
+**Hajm asosi (TAXMINIY).** Oyiga o'rtacha 19,9 mln so'm. Shundan 10 mln so'm markazni ochiq ushlaydi: koordinator haqi soliq bilan 7 mln, aloqa, kommunal va tozalash 3 mln. Shu xarajat 9 oyda rejalangan 1 170 kelishga bo'linsa, bittasi 76,9 ming so'm (aprelgacha yopiq tursa, 1 040 kelish, bittasi 86,5 ming so'm). Hamma xarajat 30 NNTga bo'linsa, bittasiga 6 mln so'm to'g'ri keladi; 8 yoshlar guruhi va yakka odamlar bu hisobga kirmagan. Yordamning o'zi (buxgalterning oyiga 4 qabul kuni, yurist, klinika va uning e'loni, uchrashuv, tarjimon) 41,5 mln so'm: 30 NNT va 8 yoshlar guruhiga bo'linsa, bittasiga 1,1 mln so'm. Bitta NNT o'rtacha 3–4 maslahat oladi, 20 tagacha NNT klinikada ham qatnashadi. Buxgalterning qabuldan tashqari oyiga 7 kuni (9 oyda taxminan 22,9 mln so'm) assotsiatsiyaning birlamchi hujjati, ish haqi, soliq va fond hisobotiga mo'ljallangan.
 
 **So'ralmaydi:** ijara, yangi kompyuter va mebel, xodimlarga qo'shimcha haq, assotsiatsiya raisiga haq, u bilan bog'liq o'quv markazlariga to'lov. Moddiy baza satrlarini fond pul o'rniga jihozning o'zi bilan bersa ham bo'ladi. To'liq smeta — 2-ilovada.
 
@@ -73,7 +73,7 @@ Subsidiya alohida loyihaga emas, assotsiatsiyaning doimiy vazifasiga so'raladi: 
 
 Buxgalter va yurist bir kunda 6 tagacha maslahat beradi: 45 kunda 270 tagacha, rejada — yarmi, 135 ta: 30 NNT va 8 yoshlar guruhiga o'rtacha 3–4 tadan. Grant tanlovlari boshqa oyda ochilsa, klinika kuni suriladi.
 
-**Kim keladi.** Viloyatda ro'yxatdan o'tgan har qanday NNT va 18–30 yoshli kamida uch kishilik guruh. Joy va maslahat onlayn navbat bilan beriladi. Klinikaga uch shart bor: viloyatda ro'yxatdan o'tgan, qaysi tanlovga topshirishi aniq, ikki kishi ikki kun qatnashadi. Talab ko'p bo'lsa, oldin qatnashmagan NNT birinchi olinadi.
+**Kim keladi.** Viloyatda ro'yxatdan o'tgan har qanday NNT va 18–30 yoshli kamida uch kishilik guruh. Ish joyiga yakka odam ham yoziladi: NNT nomidan emas, o'zi keladigan 18–30 yoshli yosh yoki ko'ngilli. Joy va maslahat onlayn navbat bilan beriladi. Klinikaga uch shart bor: viloyatda ro'yxatdan o'tgan, qaysi tanlovga topshirishi aniq, ikki kishi ikki kun qatnashadi. Talab ko'p bo'lsa, oldin qatnashmagan NNT birinchi olinadi.
 
 **Joy.** [EGASI TO'LDIRADI: «NNT va do'stlik uyi» joyni 2028-yil 31-dekabrgacha bepul berishi haqidagi xat sanasi; kommunalni kim to'laydi]. Uy internet, kommunal yoki tozalashni o'z hisobidan to'lasa, smetaning shu qismi so'ralmaydi.
 
@@ -90,6 +90,8 @@ Buxgalter va yurist bir kunda 6 tagacha maslahat beradi: 45 kunda 270 tagacha, r
 7. iyundan boshlab markazga aravachada yordamsiz kirib, ish joyida o'tirsa bo'ladi; hojatxonaning holati hisobotda alohida yoziladi;
 8. 2029-yil mart tekshiruvida: yordam olgan 30 NNTdan 27 tasi yillik hisobotini 1-fevralgacha topshirgan.
 
+**Qanday tekshiriladi.** Kelganlar shaxsan imzolanadigan kunlik varaqdan sanaladi, yordam — qabul jurnalidan, ariza — topshirish xatidan, ichki hujjat — tasdiqlash bayonnomasidan, javob — organning xatidan. Yordam olgan NNT deb maslahat olgan yoki klinikada ikki kun qatnashgan tashkilot bir marta sanaladi. Mustaqil tekshiruvchi har chorakda ogohlantirmay keladi va yozuvlarning 10 foizini (kamida 5 ta) ko'radi, xulosasi chorak hisobotiga qo'shiladi.
+
 Boshlang'ich qiymat: 1- va 2-ko'rsatkichga — birinchi buyurtma davridagi son (2-bo'lim), u bo'lmasa, II chorak natijasi; 3–6-ga — 0; 7-ga — 9-bo'limdagi hozirgi holat; 8-si birinchi qabulda so'raladi. Yutgan arizalar soni va'da qilinmaydi: qarorni tanlov komissiyasi qabul qiladi.
 
 ## 7. Bitta xarajat — bitta manba
@@ -98,8 +100,8 @@ Subsidiya faqat 2028-yil 1-apreldan keyingi oylar uchun so'raladi.
 
 - **2026-yilgi buyurtma.** U to'lagan jihoz va seminarlar qayta so'ralmaydi. Ikki smeta topshirishdan oldin satrma-satr solishtiriladi: [EGASI TO'LDIRADI: solishtirilgan sana, jihoz kimning balansida].
 - **Viloyat hokimligiga taklif.** Assotsiatsiya markazni 2027-yil martdan 12 oy yuritish uchun hokimlikka tashabbusli loyiha tayyorlagan: [EGASI TO'LDIRADI: shartnoma bor yoki yo'q, qaysi oyda tugaydi]. Shartnoma 2028-yil martdan keyin ham davom etsa, u to'laydigan satrlarga subsidiya puli faqat shartnoma tugagan oydan keyin sarflanadi.
-- **Boshqa mablag'.** Assotsiatsiya 2027-yilda boshqa mavzudagi grant tanloviga ham ariza berishi mumkin. Shu markaz uchun Yevropa Ittifoqi tanloviga (muddati 2027-yil 29-yanvar) sherik sifatida ariza rejalashtirilgan. Holati: [EGASI TO'LDIRADI: yetakchi tashkilot bormi, ariza topshirilgan sana va natijasi; topshirilmasa, shu, oldingi va keyingi gap o'chiriladi]. U qo'llab-quvvatlansa, koordinator, buxgalter, yurist, klinika, uchrashuv, tarjimon va markaz xarajati takror bo'lishi mumkin: 148 410 600 so'm (TAXMINIY). Har qanday yangi mablag' haqida fondga 5 ish kunida yoziladi, takror satr o'sha loyiha boshlangan oydan smetadan chiqariladi. Subsidiya puli grantdagi o'z hissa deb ko'rsatilmaydi.
-- **Hisob.** Subsidiya alohida hisobda yuritiladi, har hujjatga satr kodi yoziladi, xodim vaqti tabel bilan ajratiladi.
+- **Boshqa mablag'.** Assotsiatsiya 2027-yilda boshqa mavzudagi grant tanloviga ham ariza berishi mumkin. Shu markaz uchun Yevropa Ittifoqi tanloviga (muddati 2027-yil 29-yanvar) sherik sifatida ariza rejalashtirilgan. Holati: [EGASI TO'LDIRADI: yetakchi tashkilot bormi, ariza topshirilgan sana va natijasi; topshirilmasa, shu, oldingi va keyingi gap o'chiriladi]. U qo'llab-quvvatlansa, koordinator, buxgalter, yurist, klinika va uning e'loni, uchrashuv, tarjimon, markaz xarajati, yordamchi vositalar va mustaqil tekshiruv takror bo'lishi mumkin: 160 810 600 so'mgacha (TAXMINIY). Shunda subsidiyada 18 700 000 so'mlik satr qoladi: pandus, stol, kirish sinovi, jihoz ta'miri, bank va telefon. Har qanday yangi mablag' haqida fondga 5 ish kunida yoziladi, takror satr o'sha loyiha boshlangan oydan smetadan chiqariladi. Subsidiya puli grantdagi o'z hissa deb ko'rsatilmaydi.
+- **Hisob.** Subsidiya alohida hisobda yuritiladi, har hujjatga satr kodi yoziladi, xodim vaqti tabel bilan ajratiladi. Natija ham ikki marta sanalmaydi: hisobotga faqat 2028-yil 1-apreldan keyin subsidiya puliga qilingan ish kiradi. Oldin hokimlik yoki boshqa manba hisobidan yordam olgan NNT alohida ko'rsatiladi.
 
 ## 8. Xodimlar va boshqaruv
 
@@ -112,9 +114,9 @@ Subsidiya faqat 2028-yil 1-apreldan keyingi oylar uchun so'raladi.
 | Imo-ishora tili tarjimoni | 38 soat | tadbirda tarjima qilgan |
 | Mustaqil tekshiruvchi | 6 kun | assotsiatsiya, bo'linma va rais bilan bog'liq markazlarda ishlamaydi |
 
-- **Shtat jadvali.** [EGASI TO'LDIRADI: o'rinlar soni, nechtasi band; koordinator va buxgalter bormi, ish tajribasi necha yil]. Buyurtma paytida bo'sh o'rin bo'lsa, shu yerda ochiq yoziladi. Unga xodim hajm belgilangandan keyin ochiq e'lon bilan olinadi, haq faqat ishlagan oyi uchun to'lanadi, sarflanmagan ish haqi fondga qaytariladi.
+- **Shtat jadvali.** [EGASI TO'LDIRADI: shtat o'rinlari soni; koordinator va buxgalter bormi]; haq oladigan xodimlar — [TAXMIN 3 · xodimlar_soni] kishi; ish tajribasi: koordinator — [TAXMIN 3 · koordinator_tajriba] yil, buxgalter — [TAXMIN 6 · hisobchi_tajriba] yil. Buyurtma paytida bo'sh o'rin bo'lsa, shu yerda ochiq yoziladi. Unga xodim hajm belgilangandan keyin ochiq e'lon bilan olinadi, haq faqat ishlagan oyi uchun to'lanadi, sarflanmagan ish haqi fondga qaytariladi.
 - **Kim javob beradi.** Buyurtmani assotsiatsiya beradi va fond oldida o'zi javob beradi, Nurafshondagi ishni viloyat bo'linmasi yuritadi (taklif). [EGASI TO'LDIRADI: bo'linma alohida yuridik shaxsmi].
-- **Manfaatlar to'qnashuvi.** Assotsiatsiya raisi bir nechta o'quv markazini boshqaradi yoki ular bilan bog'liq. Subsidiyadan raisga ham, bu markazlarga ham pul to'lanmaydi, ulardan xarid qilinmaydi. Bunday o'quv markazi ish joyi so'rasa, umumiy navbatda turadi. Tekshiruvchini va bog'liq tashkilotga oid har masalani boshqaruv organi raissiz hal qiladi: [EGASI TO'LDIRADI: a'zolar soni, nechtasi bu markazlarga bog'liq emas].
+- **Manfaatlar to'qnashuvi.** Assotsiatsiya raisi bir nechta o'quv markazini boshqaradi yoki ular bilan bog'liq. Subsidiyadan raisga ham, bu markazlarga ham pul to'lanmaydi, ulardan xarid qilinmaydi. Bunday o'quv markazi ish joyi so'rasa, umumiy navbatda turadi. Tekshiruvchini va bog'liq tashkilotga oid har masalani boshqaruv organi raissiz hal qiladi: a'zolari — [TAXMIN 5 · boshqaruv_soni] kishi, shulardan [TAXMIN 2 · mustaqil_azolar] kishi bu markazlarga bog'liq emas.
 
 ## 9. Hammaga ochiq joy va ma'lumot himoyasi
 
@@ -128,13 +130,13 @@ Hajmni Parlament komissiyasi belgilaydi. Summa kamaysa, ish shu tartibda qisqara
 
 - **151 085 600 so'm:** joy, buxgalter, yurist va moslashtirish qoladi; klinika, uchrashuv va ta'mir chiqadi. 25 NNT yordam oladi.
 - **119 585 600 so'm:** markaz haftasiga 3 kun ochiq (yarim stavkali koordinator), buxgalter va yurist qabuli to'liq qoladi, kirish moslashtiriladi, 3 kunlik tekshiruv bor. 25 NNT yordam oladi.
-- **69 200 000 so'm:** markaz haftasiga 3 kun ochiq, kirish moslashtiriladi; buxgalter va yurist qabuli bo'lmaydi. IV chorakda 10 NNT va 15 yakka odam doimiy ishlaydi. Subsidiya hisobini va chorak hisobotini assotsiatsiya o'z hisobidan yuritadi: [EGASI TO'LDIRADI: kim].
+- **61 085 600 so'm:** buxgalter va yurist qabuli to'liq qoladi (oyiga 5 kun, «NNT va do'stlik uyi»da va onlayn), kirish moslashtiriladi, 3 kunlik tekshiruv bor. Har kungi ish joyi bo'lmaydi. Navbat, qabul jurnali va chorak hisobotini buxgalter yuritadi. 25 NNT yordam oladi.
 
 ## 11. Hisobot va keyingi yil
 
 - **Hisobot.** Fond boshqa muddat bermasa, har chorakdan keyingi oyning 5-kunigacha: satrlar bo'yicha xarajat, ko'rsatkichlar, «Nima chiqmadi» qismi. Ishlatilmagan pul 10 kunda qaytariladi.
-- **2029-yil.** Subsidiya bir yilga beriladi, shuning uchun yangi buyurtma 2028-yil 15-maygacha topshiriladi. Sentabrda boshqaruv organi uch yo'ldan birini tanlaydi: subsidiya yoki hokimlik buyurtmasi bilan davom etish; haftasiga 3 kunlik eng kam rejim, oyiga 6,5 mln so'm; tartibli yopish.
-- **2029-yil yanvar–mart.** Yangi pul kelguncha eng kam rejim 19,5 mln so'm turadi (TAXMINIY). Manbasi: [EGASI TO'LDIRADI: o'z mablag'i, homiy yoki hokimlik]. Manba bo'lmasa, markaz shu oylarda yopiq turadi.
+- **2029-yil.** Subsidiya bir yilga beriladi, shuning uchun yangi buyurtma 2028-yil 15-maygacha topshiriladi. Sentabrda boshqaruv organi uch yo'ldan birini tanlaydi: subsidiya yoki hokimlik buyurtmasi bilan davom etish; haftasiga 3 kunlik faqat ish joyi rejimi, oyiga 6,5 mln so'm; tartibli yopish.
+- **2029-yil yanvar–mart.** Yangi pul kelguncha shu rejim 19,5 mln so'm turadi (TAXMINIY). Manbasi: [EGASI TO'LDIRADI: o'z mablag'i, homiy yoki hokimlik]. Manba bo'lmasa, markaz shu oylarda yopiq turadi.
 - **Har holatda qoladi:** pandus, stol, yordamchi vositalar va ochiq hujjat namunalari.
 
 ## Manbalar

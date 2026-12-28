@@ -53,10 +53,12 @@ Nizomning 3-ilovasida besh mezon bor, har biri eng ko'pi 6 ball. 25 va undan yuq
 |---|---|---|---|---|
 | 1 | Maqsad va vazifalar bajarilishi | 81–100 foiz — 6; 61–80 — 5; 41–60 — 4; 21–40 — 3; 20 va kam — 0 | 1–8-ko'rsatkichning vaznli o'rtachasi (taklif): hujjatli daromad 30 foiz; kursni boshlaganlar va yozma javob 15 foizdan; reja, tugatganlar va uch oy ishlaganlar 10 foizdan; sharoit va ish beruvchilar 5 foizdan | 6 |
 | 2 | Pulning maqsadli sarfi | smetadan chetga chiqish: 0 foiz — 6; 10 foizgacha — 5; 30 foizgacha — 3; undan ko'p — 0 | har davrda satrma-satr solishtiriladi, o'zgarish faqat yozma rozilik bilan | 6 |
-| 3 | Tadbirlarni ommaga yoritish | chorakda 20 dan ko'p — 6; 15–19 — 5; 10–14 — 4; 6–9 — 3; 1–5 — 2 | havolalar ro'yxati; uch chorakda 7, 7 va 6 ta (3-ilova) | 3 |
+| 3 | Tadbirlarni ommaga yoritish | chorakda 20 dan ko'p — 6; 15–19 — 5; 10–14 — 4; 6–9 — 3; 1–5 — 2 | havolalar ro'yxati; choraklarda 7, 7, 6 ta, 10-oyda (to'liq bo'lmagan chorak) 2 ta (3-ilova) | 3 |
 | 4 | Muddatga rioya | o'z vaqtida — 6; 1 oygacha kechiksa — 4; 1–2 oy — 2; 2–3 oy — 1; undan ko'p — 0 | ish rejasidagi oylar | 6 |
 | 5 | Loyihaning davom etishi | davom etsa — 6; etmasa — 0 | 6-oydagi qaror, 10-oydagi amaldagi holat | 0; davom etsa 6 |
 | | **Jami** | **30** | | **21; davom etsa 27** |
+
+10-oy alohida chorak sanalsa, 3-mezon 2 ballgacha tushadi, jami 20; hisoblash tartibini vazirlik shartnomagacha tasdiqlaydi.
 
 Vazn ataylab qo'yilgan: hech kim daromad boshlamasa, qolgan ko'rsatkichlar to'liq bajarilsa ham, 1-mezon 60 foiz, ya'ni 4 balldan oshmaydi. Video va ochiq hisob «tadbir» deb sanalishini vazirlik shartnomagacha tasdiqlaydi [TEKSHIRILSIN]; sanalmasa, 3-mezon 2 ballga, jami 20 ga tushadi.
 

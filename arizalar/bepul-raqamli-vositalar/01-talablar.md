@@ -24,10 +24,10 @@ Ariza shakli: oltalasi onlayn, birortasi ko'rilmagan
 |---|---|---|---|---|---|---|---|
 | NNT maqomi: 2021-yildan ro'yxatda, qayta 2022 | hujjat egasidan kerak | hujjat egasidan kerak | hujjat egasidan kerak | hujjat egasidan kerak | noaniq: «xayriya maqomi» deyilgan | hujjat egasidan kerak | guvohnoma (09, 1-hujjat) |
 | O'zbekiston | noaniq | qisman tasdiqlangan | noaniq | noaniq | noaniq | noaniq | shakldagi mamlakatlar ro'yxati |
-| «Assotsiatsiya» shakli | taqiq yo'q | taqiq yo'q | **xavf** | aytilmagan | aytilmagan | **xavf** | ustav, a'zolar (03, F1) |
+| «Assotsiatsiya» shakli | taqiq yo'q | taqiq yo'q | **xavf** | aytilmagan | aytilmagan | **xavf** | ustav, a'zolar (03, F1; soni taxminiy, aniqlanadi) |
 | Nomdagi «ta'lim» so'zi | tushuntiriladi | to'siq emas | tushuntiriladi | tushuntiriladi | tushuntiriladi | tushuntiriladi | 03, F2 |
 | Davlat buyurtmasi | taqiq yo'q | taqiq yo'q | taqiq yo'q | taqiq yo'q | taqiq yo'q | **xavf** | shartnoma nomi, yurist (03, F3) |
-| Dasturning o'z sharti | ChatGPT hisobi | kamida 2 o'rin | yangi mijoz, byudjet chegarasi: egasidan kerak | GitHub'da tashkilot hisobi | Slack'da ish maydoni | soliq hujjati: egasidan kerak | 03, A; 09 |
+| Dasturning o'z sharti | ChatGPT hisobi | kamida 2 o'rin | yangi mijoz: egasidan kerak; byudjet: taxminiy, aniqlanadi | GitHub'da tashkilot hisobi | Slack'da ish maydoni | soliq hujjati: egasidan kerak | 03, A; 09 |
 | Qonun bo'yicha tashqi yordam hisoblanadimi | yuristdan kerak | yuristdan kerak | yuristdan kerak | yuristdan kerak | yuristdan kerak | yuristdan kerak | 08, 1-savol |
 | Xulosa | ariza bersa bo'ladi | ariza bersa bo'ladi | bersa bo'ladi, ustav tekshirilsin | bersa bo'ladi, mamlakat noaniq | noaniq | noaniq, uch to'siq | |
 

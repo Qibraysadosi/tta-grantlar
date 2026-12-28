@@ -14,19 +14,19 @@ Ishni ikki kishi qiladi: rais va mas'ul — [EGASI TO'LDIRADI: mas'ulning lavozi
 | 3 | Guvohnoma va ustavning shu bandlarini inglizchaga o'girish | — | 90 | norasmiy tarjima |
 | 4 | Sayt va pochta: nom guvohnomadagidekmi, aloqa sahifasi ochiqmi, domen kimda | — | 60 | 03, D |
 | 4 | Tarjima va 03 ni o'qib chiqish | 30 | — | tasdiqlangan matn |
-| 5 (15-yanvar) | ChatGPT va Claude'ni nomsiz sinash (tartibi quyida); rais bittasini tanlaydi | 15 | 60 | bitta tanlov |
+| 5 (15-yanvar) | ChatGPT va Claude'ni nomsiz sinash (tartibi quyida); bepuli yetmasa, rais bittasini tanlaydi | 15 | 60 | bitta tanlov |
 | 5 | Yurist javobi bo'yicha qaror: davom etamizmi | 15 | — | ha yoki yo'q |
-| 6 (18-yanvar) | **OpenAI yoki Anthropic** arizasi (5-kuni tanlangani) | 15 | 15 | yuborilgani haqida xat |
-| 7 | **Zoom** arizasi | 15 | 25 | javob 2–3 ish kunida |
+| 6 (18-yanvar) | **OpenAI yoki Anthropic** arizasi (5-kuni tanlangani), faqat bepuli yetmasa | 15 | 15 | yuborilgani haqida xat |
+| 7 | **Zoom** arizasi, faqat bepuli yetmasa (Microsoft javobidan keyin) | 15 | 25 | javob 2–3 ish kunida |
 | 8 | **GitHub** arizasi | 15 | 30 | yuborilgani haqida xat |
 | 9 | **Slack** arizasi; oldin TechSoup sahifasida O'zbekiston bormi ([yo'riqnoma](../../tashkilot/royxatdan-otish/04-techsoup.md)) | 15 | 25 | yuborilgani haqida xat |
 | 10 (22-yanvar) | **Canva** arizasi | 20 | 40 | yuborilgani haqida xat |
 | 10 | Javoblar jadvali va eslatmalar (07) | 10 | 20 | jadval |
 | **Jami** | **12 soat** | **240** | **480** | |
 
-Hamma hisob rasmiy pochtaga ochiladi, shaxsiy pochtaga emas. Faqat 1–3-dasturlar bilan: 9 soat 35 daqiqa. Ikkala yordamchiga ham ariza bersangiz, yana 30 daqiqa.
+Hamma hisob rasmiy pochtaga ochiladi, shaxsiy pochtaga emas. Faqat 1–3-dasturlar bilan: 9 soat 35 daqiqa.
 
-**5-kundagi sinov.** Ikkala yordamchining bepul versiyasiga (O'zbekistondan ochilsa) bir xil uch vazifa beriladi: 100 so'zlik loyiha tavsifi, bir betlik rasmiy xatning inglizcha tarjimasi, uzun nizomning o'n qatorli xulosasi. Shaxsiy ma'lumot kiritilmaydi. Mas'ul javoblarni «A» va «B» deb belgilaydi, rais xatolarni sanaydi. Xatosi kami olinadi, teng chiqsa — o'sha kungi narxi arzoni.
+**5-kundagi sinov.** Ikkala yordamchining bepul versiyasiga (O'zbekistondan ochilsa) bir xil uch vazifa beriladi: 100 so'zlik loyiha tavsifi, bir betlik rasmiy xatning inglizcha tarjimasi, uzun nizomning o'n qatorli xulosasi. Shaxsiy ma'lumot kiritilmaydi. Mas'ul javoblarni «A» va «B» deb belgilaydi, rais xatolarni sanaydi. Bepul versiya uch vazifani qabul qilinadigan darajada bajarsa, 1–2-dasturga (OpenAI, Anthropic) ariza berilmaydi va hech narsa sotib olinmaydi. Yetmasa va pullik yordamchi kerak bo'lsa, xatosi kami tanlanadi, teng chiqsa — o'sha kungi narxi arzoni.
 
 ## Qachon to'xtaymiz
 
@@ -40,7 +40,7 @@ Hamma hisob rasmiy pochtaga ochiladi, shaxsiy pochtaga emas. Faqat 1–3-dasturl
 1. Yurist «tartibga tushadi» desa: bitta manbadan yiliga 44 mln so'mgacha bo'lsa, kamida 3 ish kuni oldin adliya organiga xabarnoma; ko'p bo'lsa, kamida 20 kun oldin murojaatnoma ([tartib](../../huquqiy/xorijiy-mablag-tartibi.md)).
 2. To'rt savolga javob: server qaysi davlatda, ma'lumotni kim ko'radi, uni o'chirib bo'ladimi, ikki bosqichli kirish bormi. Biriga javob topilmasa, xizmat yoqilmaydi.
 3. Ko'rish yoki eshitishda qiyinchiligi bor xodim yoki seminar qatnashchisi bo'lsa, vosita unga qulayligi oldin sinaladi.
-4. Zoom'ga pul Microsoft javobidan keyin to'lanadi: [Microsoft to'plami](../microsoft-nonprofits/00-xulosa-uz.md) onlayn yig'ilishni bepul beradi. Uning savol xati shu rejaning 1-kunida yuborilsin.
+4. Zoom'ga pul faqat kerak bo'lsa va Microsoft javobidan keyin to'lanadi: [Microsoft to'plami](../microsoft-nonprofits/00-xulosa-uz.md) onlayn yig'ilishni bepul beradi. Uning savol xati shu rejaning 1-kunida yuborilsin.
 
 Yoqish va o'rgatish vaqti yuqoridagi 12 soatga kirmaydi. Javoblar 23-martgacha, ya'ni oxirgi arizadan keyin 60 kun kutiladi (taklif): javob muddati faqat Zoom'da yozilgan.
 

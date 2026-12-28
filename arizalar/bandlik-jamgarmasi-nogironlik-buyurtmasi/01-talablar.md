@@ -103,6 +103,26 @@ Olti savol 10-fayldagi 1-xatda. Shartnoma oldidan yana: imzo va muhr tartibi; ol
 6. Hamroh va yo'lkira pulidan soliq ushlanadimi; shartnoma puli maqsadli mablag'mi yoki xizmat haqimi (buxgalter bilan)?
 7. Shartnoma 3-oyda to'xtatilsa, 50 foizlik qaytarish qanday qo'llanadi (08, 16-qator)?
 
+## Ichki eslatmalar (03 va 05 dan ko'chirildi, topshirilmaydi)
+
+**Taklif topshirilmaydi:** vazirlikning yozma javobisiz (03, 1.3) va hamkor tashkilot roziligisiz (03, 5.2). **Shartnoma imzolanmaydi:** qaytarish manbasi boshqaruv organi qarori bilan tasdiqlanmaguncha (taklif; 03, 4.3).
+
+**Nima yetishmaydi.** Topshirishdan oldin yopiladi: vazirlik javobi, hamkor roziligi, narx takliflari, huquqiy savollar. Shartnomagacha: jamoa, qaytarish manbasi, ichki tartib hujjatlari (shaxsiy ma'lumot, manfaatlar to'qnashuvi, himoya, shikoyat; hozir tasdiqlanmagan loyiha).
+
+**Boshqa takliflar:** Nurafshondagi kovorking markazi (viloyat hokimligiga) va nogironligi bor yoshlar uchun o'quv xonasi jihozi (Yaponiya elchixonasiga): [EGASI TO'LDIRADI: qaysi biri topshirilgan, sanasi]. Bu taklifda xona ham, jihoz ham so'ralmaydi.
+
+**Tekshirish va tasdiqlash:**
+
+- Byudjetdagi har raqamni topshirishdan oldin ariza beruvchi tasdiqlaydi; hujjatlarning amaldagi matni qayta solishtiriladi.
+- Ishga joylashtirishga yordam uchun ruxsatnoma kerakmi — yurist (2-savol). PQ-57 12-bandining 2024-yil 1-yanvar holati o'qilgan, amaldagisi solishtiriladi [TEKSHIRILSIN].
+- Koordinator haqiga munosib nomzod topilmasa, haq topshirishdan oldin qayta ko'riladi. Shartnoma puli maqsadli mablag'mi yoki xizmat haqimi — buxgalter va yurist (6-savol).
+- Ishda kuzatib borish (supported employment) haqidagi tadqiqot sharhlari o'qilmagan. Bittasi o'qilsa, 03, 3.2 «Cheklovi»ga muallif, yil, havola, tadqiqotlar soni va natijasi yoziladi.
+- 03, 3.5 «Pul talab qilmaydigan davom»: hamkorning yozma roziligi bo'lmasa, xatboshining birinchi gapi (hamkor haqida, yurist javoblarigacha) o'chiriladi.
+
+**Narx kodlari** (ichki [narxlar jadvali](../../shablonlar/narxlar.md); bozor so'rovi emas, ishchi taxmin): A1 — N02; A3 — N03; B1 — N15; B3 — N08; B4 — N30; B5 — N06; B6 — N43; B7 — N44; B8 — N18; D1 — N21 ning yarmi; D2 — N04; E1 tarkibi — N42 (aloqa va bank), N15 (yo'l).
+
+**Narx takliflari:** tarjimon, yurist, zal, video va mustaqil mutaxassis bo'yicha kamida uchtadan; kelgach, 05 dagi har satr asosiga [EGASI TO'LDIRADI: kimdan, sana, narx] yoziladi.
+
 ## Yozuvchining taxminlari
 
 - **Hudud — Toshkent shahri:** vaucher shu yerda sinalgan, viloyatda ishlayotgani o'qilgan matnda ko'rinmadi. Hamkor tashkilot viloyatda bo'lsa, 2.1- va 2.2-bandlar o'zgaradi.

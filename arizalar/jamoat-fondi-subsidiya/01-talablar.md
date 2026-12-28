@@ -18,7 +18,7 @@ NNT — nodavlat notijorat tashkiloti. «Birinchi buyurtma» — 2026-yilgi «Ha
 | 4 | Pul ustavdagi vazifaga, moddiy-texnika bazasiga yoki ijtimoiy foydali maqsadga | [sahifa][sahifa] | egasidan kerak | ustav matni bizda yo'q; mos band topilmasa, topshirilmaydi |
 | 5 | Hujjatlar to'liq va muddatida: aks holda rad etiladi | [nizom][sub] | noaniq | ro'yxati ko'rilmagan [TEKSHIRILSIN]; taxminiy to'plam — 09-fayl |
 | 6 | Oldingi subsidiya, grant yoki buyurtma majburiyati bajarilgan, fonddan qarz yo'q | [nizom][sub] | egasidan kerak | birinchi buyurtmani Toshkent viloyati bo'linmasi olgan, uning yopilgani tasdiqlanmagan |
-| 7 | Shtat jadvalidagi o'rinlar to'lmagan bo'lsa, alohida qoida bor | [nizom][sub], 2.6-band, to'liq ko'rinmadi | noaniq | shtat jadvali martda tayyorlanadi; qoida matni [TEKSHIRILSIN] |
+| 7 | Shtat jadvalidagi o'rinlar to'lmagan bo'lsa, alohida qoida bor | [nizom][sub], 2.6-band, to'liq ko'rinmadi | noaniq | shtat jadvali martda tayyorlanadi; qoida matni [TEKSHIRILSIN]; xodimlar soni va tajriba — taxminiy, aniqlanadi |
 | 8 | OneID, elektron imzo, kabinet | [yo'riqnoma](../../tashkilot/royxatdan-otish/01-ngo-gov-uz.md) | egasidan kerak | birinchi buyurtma kabineti qolgan bo'lishi mumkin (taxmin) |
 | 9 | Soliq qarzi yo'qligi | grant va buyurtma nizomida bor, subsidiyada ko'rinmadi [TEKSHIRILSIN] | egasidan kerak | aprelda ma'lumotnoma olinadi |
 
@@ -42,7 +42,7 @@ Shuning uchun bu yerda «mumkin» ham, «mumkin emas» ham deyilmaydi: javobni y
 | Ilova hujjatlar | ro'yxati noma'lum | 09 |
 | So'ralmagan, ichki foydalanish uchun | — | 04, 07, 08 — qisqa; 10 — xat va fondga savollar |
 
-Shaklda belgi chegarasi chiqsa: 03 ning eng uzun bo'limi (5-bo'lim) taxminan 2 000 belgi, qolganlari 350–1 500. Avval 8-, 9- va 11-bo'lim qisqaradi; 3-, 4- va 7-bo'lim qisqartirilmaydi.
+Shaklda belgi chegarasi chiqsa: 03 ning eng uzun bo'limi (5-bo'lim) taxminan 2 200 belgi, qolganlari 700–1 850 (markdown belgilari bilan). Avval 8-, 9- va 11-bo'lim qisqaradi; 3-, 4- va 7-bo'lim qisqartirilmaydi.
 
 ## Baholash mezonlari
 

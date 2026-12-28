@@ -6,7 +6,7 @@
 | Summa | 87 419 000 so'm, 10 oy — TAXMINIY |
 | Muddat | reja: xat 15-yanvargacha, taklif martda |
 | Yutish ehtimoli | past: buyurtma amalda ishlayotgani noma'lum |
-| Donor ko'zi bilan tekshiruv | birinchi baho: 66 ball; matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 87 ball (baholovchi hisobi); vazirlik shkalasida 15, 21 kerak |
+| Donor ko'zi bilan tekshiruv | ikkinchi baho: 68 ball (75 kerak); matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 85 (baholovchi hisobi); vazirlik shkalasida 15, 21 kerak |
 
 **Taxminiy sonlar:** matnda 7 ta `TAXMIN` belgili son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
 
@@ -22,7 +22,7 @@ Toshkentda nogironligi bor 24 yosh kasb va markazni o'zi tanlaydi. Hamroh, tarji
 
 ## Sizdan kerak
 
-1. Hamkor tashkilot: nomi, ishi, roziligi (03, 5.2).
+1. Hamkor tashkilot: nomi, ishi, roziligi (03, 5.2 va 3.5).
 2. Vazirlik javobi: mablag', miqdor, vaucher huquqi (03, 1.3).
 3. Jamoa nomzodlari (03, 5.3); shtat soni (11-maydon; jadvalning 1, 10, 11-qatorlari).
 4. «Hamkorlik maydoni»: hisobot sanasi va sonlar (03, 5.1; 13–15-qatorlar).

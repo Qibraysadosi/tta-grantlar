@@ -83,7 +83,7 @@ Assotsiatsiyadan — umumiy javobgarning vaqti, uztira.uz sahifasi, yakundan 3 o
 
 ## 1. Organ ustuvorligiga moslik
 
-> **Qisqa javob.** Bu buyurtma vazirlikka qaror bilan yuklangan. Taklif uning uch ishini birma-bir bajaradi va davlat to'lagan kursga pul so'ramaydi. Yollanma ishga yordamni vazirlik tasdiqlamasa, hujjatli daromad maqsadi 8 kishidan o'z ishini boshlaydigan 4 kishiga tushadi, koordinatorning shu ishga ajratilgan 142 soati qayta hisoblanadi (TAXMINIY).
+> **Qisqa javob.** Bu buyurtma vazirlikka qaror bilan yuklangan. Taklif uning uch ishini birma-bir bajaradi va davlat to'lagan kursga pul so'ramaydi. Yollanma ishga yordamni vazirlik tasdiqlamasa, hujjatli daromad maqsadi 8 kishidan o'z ishini boshlaydigan 4 kishiga tushadi, koordinatorning ish beruvchilar (90 soat) va ish suhbati hamda kuzatuvga (56 soat) ajratilgan vaqti qayta hisoblanadi (TAXMINIY).
 
 ### 1.1. Qarordagi uch ish va loyiha
 
@@ -93,7 +93,7 @@ Assotsiatsiyadan — umumiy javobgarning vaqti, uztira.uz sahifasi, yakundan 3 o
 | 2. Tadbirkorlik va o'zini o'zi band qilishga jalb etish | mentor; yollanib ishlamoqchi bo'lganga ish beruvchi bilan uchrashuv | 8 kishi hujjatli daromad boshlaydi |
 | 3. Ijtimoiy ta'minot bo'yicha maslahat va huquqiy bilim | yurist qabuli va yozma javob, huquq kunlari, videolar; ish beruvchiga 405-son qaror to'lovini tushuntirish | 24 yozma javob, 10 ish beruvchi |
 
-Dars, jihoz, ta'mir va mikrogrant yo'q. Ish beruvchiga imtiyozlardan foydalanishda yordam Prezidentning [PQ-57-son qarorida][pq57] shu buyurtma ichida aytilgan (12-band; 2024-yil 1-yanvar holati o'qilgan, amaldagisi solishtiriladi [TEKSHIRILSIN]).
+Dars, jihoz, ta'mir va mikrogrant yo'q. Ish beruvchiga imtiyozlardan foydalanishda yordam Prezidentning [PQ-57-son qarorida][pq57] shu buyurtma ichida aytilgan (12-band) [TEKSHIRILSIN].
 
 **Hajmi ham qarorda bor:** 200 bazaviy hisoblash miqdori, hozir 88 mln so'm. 3-band bekor qilinmagan, 2025-yil noyabrda 709-son qaror bilan tahrirlangan.
 
@@ -120,7 +120,7 @@ Me'yorga ko'ra bitta eshitmaydigan yoshni olgan korxona tarjimon pulini ololmasl
 
 ### 1.3. Vazirlikdan nima kerak
 
-- **Taklifdan oldin:** 3-band bo'yicha buyurtmaga 2027-yilda mablag' borligi; ismsiz sonlar (2.1-band); nafaqa yoki pensiya oladigan odam vaucher olishga haqlimi. Javobsiz taklif topshirilmaydi.
+- **Taklifdan oldin:** 3-band bo'yicha buyurtmaga 2027-yilda mablag' borligi; ismsiz sonlar (2.1-band); nafaqa yoki pensiya oladigan odam vaucher olishga haqlimi.
 - **Shartnomagacha:** mas'ul xodim. **1–2-oyda:** e'lonni bandlik bo'limlari orqali yetkazish (ismli ro'yxat so'ralmaydi); ta'lim tashkilotlari reyestridan markazlar ro'yxati.
 - **4-oydan:** qatnashchi roziligi bilan uning rasmiy ishini tasdiqlash.
 
@@ -141,6 +141,7 @@ Me'yorga ko'ra bitta eshitmaydigan yoshni olgan korxona tarjimon pulini ololmasl
 | Son (butun mamlakat) | Loyihada nimani belgilaydi |
 |---|---|
 | 2025-yilda nogironligi bor 892,7 ming kattaning 91 foizi I yoki II guruhda (hisob; [Statistika qo'mitasi, 2026][stat]) | hamroh, tarjimon va sharoit asosiy yordam; 9 o'rin ko'proq yordam so'raganlarga |
+| 2025-yilda nogironligi bor shaxslarning 45,3 foizi ayollar: 481,1 ming ([Statistika qo'mitasi, 2026][stat]) | o'rinlarning kamida yarmi ayollarga |
 | 2025-yilda ishsizlik 15–24 yoshda 11,4 foiz ([Yevropa ta'lim jamg'armasi, 2026][etf]), jami 4,6 foiz ([Jahon banki, 2026][wdi]); Xalqaro mehnat tashkiloti modeli | loyiha yoshlardan boshlanadi |
 | 2022-yilgi so'rovda 15–24 yoshli erkaklarning 40 foizi, ayollarning 13 foizi ishlagan; ko'plari hali o'qiydi ([Jahon banki, 2024][gender]) | o'rinlarning kamida yarmi ayollarga |
 
@@ -196,7 +197,7 @@ Me'yorga ko'ra bitta eshitmaydigan yoshni olgan korxona tarjimon pulini ololmasl
 - Ruandada kursga naqd pul qo'shish qo'shimcha foyda bermagan — hammaga pul tarqatilmaydi: yo'lkira 6, hamroh yoki taksi 3 kishiga, faqat kelgan kuni uchun;
 - ayollar uchun tuzilgan yoki ular imkoniyatini kengaytiradigan 6 dasturning hammasi ayollarning mehnat bozoridagi natijasini yaxshilagan — kamida 12 o'rin ayollarga (guruh aralash: bunday natija va'da qilinmaydi).
 
-**Cheklovi.** Sharh nogironligi bor odamlar haqida emas, unda O'zbekiston misoli ham ko'rinmadi. Nogironligi bor odamni ishda kuzatib borish haqidagi tadqiqot sharhlari bu taklif uchun o'qilmagan, shu sababli 8-ko'rsatkich sinov sifatida o'lchanadi. Maqsad past qo'yilgan va uch taxmin ish davomida sinaladi: yosh kursga yo'l, tarjimon yoki hujjat sababli bormaydi; nafaqa haqidagi aniq javob hujjatli ishga yaqinlashtiradi; davlat to'lovi ish beruvchini suhbatga rozi qiladi. Tekshirish tartibi — 4-ilovada. Taqqoslash guruhi yo'q: 24 kishida farq — ishora, isbot emas.
+**Cheklovi.** Sharh nogironligi bor odamlar haqida emas, unda O'zbekiston misoli ham ko'rinmadi. Bizda bu guruh uchun dalil yetarli emas, shu sababli 8-ko'rsatkich sinov sifatida o'lchanadi. Maqsad past qo'yilgan va uch taxmin ish davomida sinaladi: yosh kursga yo'l, tarjimon yoki hujjat sababli bormaydi; nafaqa haqidagi aniq javob hujjatli ishga yaqinlashtiradi; davlat to'lovi ish beruvchini suhbatga rozi qiladi. Tekshirish tartibi — 4-ilovada. Taqqoslash guruhi yo'q: 24 kishida farq — ishora, isbot emas.
 
 ### 3.3. Ishlar
 
@@ -211,7 +212,7 @@ Me'yorga ko'ra bitta eshitmaydigan yoshni olgan korxona tarjimon pulini ololmasl
 | 7 | 2, 3 | **Ish beruvchi va ishdagi uch oy.** 10 ish beruvchi, 2 umumiy uchrashuv, 4 korxona ko'rish kuni, suhbatga birga borish; ish boshlaganlar bilan oyiga bir marta aloqa | 3–10 | koordinator, maslahatchi |
 | 8 | hammasi | **Ochiq hisob va tekshiruv.** uztira.uz da sonlar, xarajat, «Nima chiqmadi»; 4 kunlik mustaqil tekshiruv | 3, 6, 10 | koordinator, buxgalter, mustaqil mutaxassis |
 
-1-oy — 2027-yil may (taxmin); shartnoma kechiksa, oylar suriladi. Oyma-oy natija — 3-, byudjet satrlari — 2-ilovada. Yoshdan ham, ish beruvchidan ham haq olinmaydi. Ishga joylashtirishga yordam uchun ruxsatnoma kerakmi, yurist topshirishdan oldin aytadi [TEKSHIRILSIN].
+1-oy — 2027-yil may (taxmin); shartnoma kechiksa, oylar suriladi. Oyma-oy natija — 3-, byudjet satrlari — 2-ilovada. Yoshdan ham, ish beruvchidan ham haq olinmaydi.
 
 ### 3.4. Kurs va markazni kim tanlaydi
 
@@ -230,6 +231,8 @@ Me'yorga ko'ra bitta eshitmaydigan yoshni olgan korxona tarjimon pulini ololmasl
 | 203-son qaror bo'yicha keyingi buyurtma | yangi 24 yosh, tayyor varaq va video bilan | Bandlikka ko'maklashish davlat jamg'armasi; 85 814 000 so'm (TAXMINIY) |
 | Bandlik bo'limi o'z ishiga qo'shadi | yo'l varag'i, qulay markazlar ro'yxati, ish beruvchi varag'i | bo'lim xodimi vaqti; yakunda bir kun o'rgatiladi |
 | 405-son qaror, 4-band | ishga kirganlarga hamroh va surdotarjimon | Ijtimoiy himoya milliy agentligi buyurtmasi |
+
+**Pul talab qilmaydigan davom (taklif):** hamkor tashkilot yo'l varag'i, qulay markazlar ro'yxati va videolardan o'z a'zolari bilan 12 oy foydalanadi; yurist javoblari ismsiz savol-javob to'plami qilib uztira.uz ga qo'yiladi. [EGASI TO'LDIRADI: hamkorning yozma roziligi, sanasi].
 
 Hech biri bo'lmasa, yo'lkira, hamroh, tarjimon va yurist qabuli to'xtaydi; varaq va videolar uztira.uz da ochiq qoladi. Har holda daromad boshlagan 8 kishi yakundan 3 oy keyin so'raladi, natija vazirlikka yoziladi.
 
@@ -270,12 +273,12 @@ Hisobotda 15-sana holatidagi sonlar turadi, shuning uchun shartlar oy oxiri reja
 
 - **To'xtash nuqtasi.** 3-oyning 15-sanasida rejasi borlar 12 kishidan kam bo'lsa, ikkinchi to'lov so'ralmaydi: reja qisqartiriladi yoki shartnoma to'xtatilib, sarflanmagan pul qaytariladi.
 - **Shart bajarilmasa,** 5 ish kunida tuzatish rejasi beriladi, to'lov u kelishilgach o'tkaziladi. Ortgan pul qaytariladi.
-- **Yakuniy natija 30 ballik o'lchovda 1–14 ball bo'lsa,** 50 foizi, 43 709 500 so'm qaytariladi; pul maqsadsiz ishlatilsa — hammasi ([nizom][n135], 33⁵–33⁶-bandlar). Reja bo'yicha ball — 21, o'rta samara (4-ilova).
-- **Qaytarish manbasi:** [EGASI TO'LDIRADI: 43 709 500 so'm qaysi mablag'dan qaytariladi]. Manba boshqaruv organi qarori bilan tasdiqlanmaguncha shartnoma imzolanmaydi (taklif).
+- **Yakuniy natija 30 ballik o'lchovda 1–14 ball bo'lsa,** 50 foizi, 43 709 500 so'm qaytariladi; pul maqsadsiz ishlatilsa — hammasi ([nizom][n135], 33⁵–33⁶-bandlar). Reja bo'yicha ball — 20–21, o'rta samara (4-ilova).
+- **Qaytarish manbasi:** [EGASI TO'LDIRADI: 43 709 500 so'm qaysi mablag'dan qaytariladi].
 
 ## 5. Tashkilot qobiliyati
 
-> **Qisqa javob.** Davlat buyurtmasini assotsiatsiyaning viloyat bo'linmasi olgan, nogironligi bor odamlar bilan ishlash tajribasi tasdiqlanmagan. Bu bo'shliqni hamkor tashkilot, haq oladigan tengdosh maslahatchi va kichik hajm yopadi.
+> **Qisqa javob.** Davlat buyurtmasini assotsiatsiyaning viloyat bo'linmasi olgan. Nogironligi bor odamlar bilan ishlash — yangi yo'nalish: bu bo'shliqni hamkor tashkilot, haq oladigan tengdosh maslahatchi va kichik hajm yopadi.
 
 ### 5.1. Ariza beruvchi va tajriba
 
@@ -284,11 +287,10 @@ UZTIRA — assotsiatsiya shaklidagi NNT, 2021-yilda ro'yxatdan, 2022-yilda qayta
 - **Davlat buyurtmasi:** 2026-yilda assotsiatsiyaning Toshkent viloyati bo'linmasi «Hamkorlik maydoni» buyurtmasini olgan: 340 mln so'm, 4 oy, 8 arizadan bittasi, buyurtmachi — viloyat hokimligi ([tanlov sahifasi][t118]). 19-avgustdagi 01-10/90-son qarordan 41 kun o'tib, 29-sentabrda ochilish marosimi bo'lgan.
 - **Uning natijasi:** markazga kelgan odamlar — [TAXMIN 150 · kovorking_odam], tashkilotlar — [TAXMIN 12 · kovorking_tashkilot], seminar va uchrashuvlar — [TAXMIN 6 · kovorking_seminar]; [EGASI TO'LDIRADI: hisobot qabul qilingan sana].
 - **Nogironligi bor odamlar bilan loyiha:** tasdiqlangan ma'lumot yo'q.
-- **Boshqa takliflar:** Nurafshondagi kovorking markazi (viloyat hokimligiga) va nogironligi bor yoshlar uchun o'quv xonasi jihozi (Yaponiya elchixonasiga): [EGASI TO'LDIRADI: qaysi biri topshirilgan, sanasi]. Bu loyihada xona ham, jihoz ham so'ralmaydi.
 
 ### 5.2. Hamkor tashkilot va Loyiha kengashi
 
-**Hamkor tashkilot** — nogironligi bor odamlar boshqaradigan NNT: [EGASI TO'LDIRADI: nomi, shahri, shu sohadagi ishi, yozma rozilik sanasi]. Uning roziligisiz taklif topshirilmaydi.
+**Hamkor tashkilot** — nogironligi bor odamlar boshqaradigan NNT: [EGASI TO'LDIRADI: nomi, shahri, shu sohadagi ishi, yozma rozilik sanasi].
 
 Hamkor tashkilot ishi uchun haq oladi: topish va e'lon — 1 500 000 so'm (1-ilova, D1), vakilining Loyiha kengashidagi haqi — 400 000 so'm. Tengdosh maslahatchi (8 400 000 so'm) tanlovida uning nomzodi ham qatnashadi.
 
@@ -327,11 +329,11 @@ Tasdig'i: [EGASI TO'LDIRADI: raisning shu tartibga yozma roziligi, sanasi]. Bosh
 - Pul, garov yoki pasport so'ragan ish beruvchi yoki mijoz bilan aloqa to'xtatiladi.
 - Shikoyat ikki joyga beriladi: Loyiha kengashi va vazirlikning mas'ul xodimi. Javob 10 ish kunida.
 
-**Nima yetishmaydi.** Topshirishdan oldin yopiladi: vazirlik javobi, hamkor roziligi, narx takliflari, huquqiy savollar. Shartnomagacha: jamoa, qaytarish manbasi, ichki tartib hujjatlari (shaxsiy ma'lumot, manfaatlar to'qnashuvi, himoya, shikoyat; hozir tasdiqlanmagan loyiha). Xavflar — 5-ilovada.
+Xavflar — 5-ilovada.
 
 ## Manbalar
 
-2026-yil 22-dekabrda ochilgan nusxalar bo'yicha; topshirishdan oldin amaldagi matnlar qayta solishtiriladi.
+2026-yil 22-dekabrda ochilgan nusxalar bo'yicha.
 
 - **Hujjatlar:** [«Ijtimoiy sheriklik to'g'risida»gi Qonun][qonun], 2014; [135-son nizom][n135], 2018; [203-son][n203] va [341-son][n341] qarorlar, 2022; [405-son qaror][n405] va [527-son vaucher qarori][vaucher], 2025; [PQ-57][pq57]; [PF-115][bhm], 2026 (bazaviy hisoblash miqdori)
 - **Sonlar:** Milliy statistika qo'mitasi, [ijtimoiy himoya 2025-yil uchun][stat], 2026; Yevropa ta'lim jamg'armasi, [Active Labour Market Measures for Youth][etf], 2026, va Jahon banki, [World Development Indicators][wdi], 2026 (ikkalasida Xalqaro mehnat tashkiloti modeli); Jahon banki, [Country Gender Assessment][gender], 2024

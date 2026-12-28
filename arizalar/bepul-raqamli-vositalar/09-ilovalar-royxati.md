@@ -15,7 +15,7 @@ Hujjatlar bir marta tayyorlanadi va repodan tashqarida, yopiq papkada turadi: re
 | 9 | Yuristning to'rt savolga yozma javobi (08) | ichki, arizadan oldin shart | o'zbekcha | noma'lum; 1-kuni so'raladi | yuristdan |
 | 10 | Adliya organiga xabarnoma | ichki, faqat yurist «kerak» desa | elektron, portal orqali | hali kerak emas | rais topshiradi (06) |
 | 11 | Vositalar jadvali: xizmat, hisob pochtasi, foydalanuvchi, yangilash sanasi, narx. Parol yozilmaydi | ichki | jadval | 10-kuni tuziladi | mas'ul |
-| 12 | Tayyor inglizcha javoblar va xat | hamma shaklga | 03 va 10 | bor, belgilari to'ldirilmagan | shu papkada |
+| 12 | Tayyor inglizcha javoblar va xat | hamma shaklga | 03 va 10 | bor, belgilari to'ldirilmagan; sonlar taxminiy, aniqlanadi | shu papkada |
 
 «Holat» [faktlar.yaml](../../tashkilot/faktlar.yaml) va `kirish/` papkasiga qarab yozildi: hujjat nusxalari u yerda yo'q. Umumiy ro'yxat: [hujjatlar-royxati.md](../../tashkilot/hujjatlar-royxati.md), 1-, 2-, 4-, 17-, 30- va 31-qatorlar.
 

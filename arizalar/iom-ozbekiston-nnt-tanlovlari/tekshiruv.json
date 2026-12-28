@@ -1,15 +1,15 @@
 {
-  "ball": 61,
+  "ball": 65,
   "hukm": "otmadi",
   "mezonlar": {
-    "moslik": 13,
-    "muammo": 6,
-    "yondashuv": 14,
+    "moslik": 15,
+    "muammo": 7,
+    "yondashuv": 15,
     "salohiyat": 4,
-    "tasir": 9,
+    "tasir": 10,
     "byudjet": 7,
     "monitoring": 4,
-    "shakl": 4
+    "shakl": 3
   },
   "majburiy": {
     "faktlar": true,
@@ -18,86 +18,62 @@
     "shakl": true
   },
   "kuchli_tomonlar": [
-    "Migratsiya tajribasi yo'qligi, tasdiqlanmagan hamkorlar va Rais bilan bog'liqlik ochiq aytilgan",
-    "Byudjet arifmetikasi to'g'ri, md va csv bir xil (23 satr), 206 156 900 so'm ≈ 17 079 dollar, chegara 18 000 dan past",
-    "Qo'rqitmaydigan, ro'yxat tuzmaydigan yondashuv; qonuniy uchta yo'l; himoya tartibi aniq",
-    "Ko'rsatkichlar 03, 04, 07 da bir xil; va'da qilinmaydigan narsalar aytilgan",
-    "Fond shakli ko'rilmagani ochiq yozilgan; 00 xulosa 300 so'zdan oshmaydi"
+    "Oldingi 10 kamchilikning hammasi matnda bajarilgan; o'z ulush va varaqni yangilash egasi tasdig'ini kutyapti",
+    "Byudjet 24 satr, arifmetika to'g'ri, md va csv bir xil, jami 214 181 900 so'm ≈ 17 744 dollar, chegaradan past (zaxira 1,4 foiz)",
+    "2025-yilgi sonlar zaxira bilan rejalangan; Shvetsiya va YeI mazmuni mashg'ulot, test va videoga kiritilgan",
+    "Migratsiya tajribasi yo'qligi va manfaatlar to'qnashuvi ochiq; himoya tartibi aniq",
+    "Tekshirilgan raqamlar (S01, S02, S03, S11, S38, S39, S41) raqamlar bankiga mos; fond shakli ko'rilmagani ochiq aytilgan"
   ],
   "zaif_tomonlar": [
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "6-bo'lim, 2.1 mashg'ulot, 2.2 uchrashuv, 3.1 videolar; 04, 07 test savollari",
-      "muammo": "2025- va 2026-yil tanlovi mavzusi — Shvetsiya va Yevropa Ittifoqiga noqonuniy ketish xavfi. Mashg'ulot, uchrashuv va 5 videoning birortasida shu yo'nalishga xos mazmun yozilmagan: matn umumiy «soxta ish taklifi» loyihasiga o'xshaydi (moslik).",
-      "tavsiya": "2.1 jadvalidan oldin qo'shing: «Har mashg'ulot va uchrashuvda Shvetsiya va Yevropa Ittifoqi yo'nalishi alohida ko'riladi: sayyohlik yoki boshqa viza ishlash huquqini beradimi; ruxsatsiz qolish yoki ishlash qanday oqibatga olib keladi; boshpana so'rash ishga kirish yo'li emasligi; ishlash uchun qonuniy kirishning rasmiy tartibi qayerdan tekshiriladi. Huquqiy javoblar IOM tasdiqlagan rasmiy manbadan olinadi. Testdagi 10 savolning kamida 4 tasi va 5 videoning kamida 2 tasi shu yo'nalishga bag'ishlanadi.»"
+      "joy": "sarlavha ostidagi «LOYIHA, hech qayerga topshirilmagan» blok; 2-bo'lim «Topshirishdan oldin qo'shiladi»; 3-bo'lim «Topshirishdan oldin suhbat o'tkaziladi»; 6-bo'lim 1.1 va vaucher bandidagi [TEKSHIRILSIN]; 7-bo'lim «topshirish sharti», «yetakchi bo'lishni istasa», «UZTIRA yolg'iz...»; 10-bo'lim 1-band",
+      "muammo": "Komissiyaga boradigan matnda ichki eslatmalar turibdi: «topshirilmaydi», «oltidan biri, xolos», IOM'ning o'zi haqida «ro'yxatda bormi — [TEKSHIRILSIN]». Arizachi o'ziga ishonmaydigandek ko'rinadi (shakl, salohiyat taassuroti).",
+      "tavsiya": "Topshiriladigan nusxada: sarlavha bloki va «UZTIRA yolg'iz...» xatboshisi o'chiriladi (ular 01-faylda bor). 1.1 da: «IOM mablag'ni to'g'ridan-to'g'ri bersa va ro'yxatdagi xalqaro tashkilot bo'lsa, xabarnoma yuboriladi (10-band), aks holda kelishuv olinadi; ikkala holga 45 kun rejalandi.» Vaucherda: «Qolgan hududlardagi holat har hududda ishdan bir hafta oldin bandlik bo'limidan aniqlanadi.» 7-bo'limda sarlavha: «Tajribali hamkorga talablar»; 10-bo'limda: «hamkorlar — kamida ikki yillik tajriba talabi bilan tanlanadi»."
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "7-bo'lim, jamoa jadvali; 05-byudjet A3",
-      "muammo": "Migratsiya mutaxassisiga 28 kun: 24 kuni hududlarda, mazmun, test, 10 yosh bilan sinov, IOM tuzatishlari, koordinatorlar tayyorlovi, 5 video ko'rigi, testlar va yo'naltirish uchun atigi 4 kun. Real emas (yondashuv, byudjet).",
-      "tavsiya": "A3: 35 kun × 900 000 = 31 500 000 so'm; asos: «6 hudud × 4 kun + mazmun, sinov va IOM tuzatishlari 7 kun + tayyorlov 1 kun + video, test va hisobot 3 kun». 2-bandning qo'shimchasi bilan birga: to'g'ridan-to'g'ri xarajat 199 630 000, G1 13 974 100, jami 213 604 100 so'm ≈ 17 696 dollar (TAXMINIY). Faqat shu band bajarilsa: jami 212 897 900 so'm. Summani hamma faylda yangilang."
+      "joy": "6-bo'lim, «To'rtinchi soatda ko'rsatiladigan uchta yo'l», «Vakansiya» bandi",
+      "muammo": "Mashg'ulotda Rais bilan bog'liq markazlarning vakansiya portali ko'rsatiladi («ochiq bo'lsa»). Bu 8-bo'limdagi «hech bir markaz nomi aytilmaydi» va ajratish va'dasiga zid tuyuladi: manfaatlar to'qnashuvi savoli (moslik, yondashuv).",
+      "tavsiya": "Portal haqidagi ikki gap o'chiriladi. Band: «**Vakansiya.** Hududiy bandlik bo'limidagi bo'sh ishlar. Haq ochiq aytiladi, chet eldagidan past bo'lsa ham.»"
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "4-bo'lim jadvali va tanlash tartibi; 5-bo'lim 1-2-ko'rsatkich",
-      "muammo": "Zaxira deyarli yo'q: uchrashuvlar rejasi aniq 3 000 (18×120+12×70), mashg'ulot 45×75%≈34 ga tayanib 612 (talab 600). Bitta uchrashuvga kam odam kelsa, fond talabi bajarilmaydi.",
-      "tavsiya": "«Har mashg'ulotga 48 kishi yoziladi (75 foiz kelsa, 36 kishi). Uchrashuvlar ta'lim muassasasida 130, mahallada 75 kishiga mo'ljallanadi — jami 3 240 o'rin, maqsad 3 000 (zaxira 8 foiz).» B4 = 2 340 × 2 000 = 4 680 000; B5 = 900 × 5 000 = 4 500 000; mashg'ulot zali sig'imi 36 kishidan kam bo'lmasin."
+      "joy": "3-bo'lim, muammo jadvalidan keyin",
+      "muammo": "Tanlovning asosiy muammosi — Shvetsiya va YeIga noqonuniy ketish — bo'yicha dalil yo'q: jadval Rossiya, ishsizlik va pul o'tkazmalari haqida. 6-bo'limdagi yechim muammoga bog'lanmay qolgan (muammo).",
+      "tavsiya": "«**Shvetsiya va Yevropa Ittifoqi yo'nalishi.** 2025-yil kuzdagi tanlov aynan shu xavfni mavzu qilib belgilagan ([e'lon][E61]). Uning ko'lami bo'yicha rasmiy son biz ko'rgan manbalarda yo'q, shuning uchun sonni o'ylab topmaymiz: birinchi oyda IOM'dan yo'nalish, ko'p uchraydigan va'da turlari va mahallalar ro'yxatini so'raymiz, sinov hududidagi testda esa Yevropadan ish taklifi olgan yoki tanishi olganlar ulushini ismsiz o'lchaymiz.» Suhbat natijasi (egasi) shu yerga qo'shiladi."
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "3-bo'lim (muammo) va 9-bo'lim",
-      "muammo": "Muammoda ayollar va erkaklar farqi haqida bitta ham dalil yo'q, holbuki gender ko'nikmasi alohida baholanadi va bankda manbali raqamlar bor.",
-      "tavsiya": "3-bo'lim jadvaliga: «2025-yilda ayollar ishsizligi 6,6 foiz, jami 4,6 foiz (XMT modeli; [Yevropa ta'lim jamg'armasi, 2026][ETF]). 15–25 yoshda ishlamaydigan, o'qimaydigan va kasb o'rganmaydiganlar ayollarda 42 foiz, erkaklarda 8,8 foiz (Jahon banki, «Uzbekistan Country Gender Assessment», 2024; ma'lumot yili aytilmagan) | Ayolga shu yerdagi yo'l va qulay vaqt kerak: joylarning yarmi ayollarga.» Manbani statistika.md S11 havolasi bilan qo'shing."
+      "joy": "5-bo'lim jadvali, 3- va 5-ko'rsatkich; 04 va 07 da ham",
+      "muammo": "Natija ko'rsatkichlari o'zgarishni talab qilmaydi: 70% test boshida ham chiqishi mumkin. Shvetsiya/YeI bilimi alohida o'lchanmaydi. 3-ko'rsatkichda «Boshida 0», 6-bo'limda esa kirishdagi javob o'lchanadi (tasir, monitoring).",
+      "tavsiya": "5-ko'rsatkich: «428 (70 foiz); 7+ ball olganlar ulushi mashg'ulot boshidagidan kamida 20 foiz punkt yuqori (TAXMINIY); Shvetsiya va YeI bo'yicha 4 savol natijasi alohida hisoblanadi». 3-ko'rsatkich «Boshida»: «sinov hududida kirishdagi javob bilan o'lchanadi»."
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "«Qo'llangan qoidalar», «Asosiy sonlar», «Satrlarga izoh», «Grantga kirmagan xarajat», «Summa kamaysa»; 05-byudjet.csv G1 «asos»",
+      "muammo": "Byudjet ham topshiriladi, lekin unda ichki hisoblar bor: «umumiy qoidamiz», «ichki qoidamiz», «bu arizada so'ralmaydi», «yettinchi hudud sig'maydi», «Summa kamaysa», «audit sig'maydi» (byudjet, shakl).",
+      "tavsiya": "Topshiriladigan nusxada faqat jadval, guruhlar, kurs, o'z ulush va satr asoslari qoladi; «Asosiy sonlar» (Toshkent varianti, yettinchi hudud) va «Summa kamaysa» egasi uchun 01-faylga ko'chiriladi. G1 asosi: «to'g'ridan-to'g'ri xarajatning 7 foizi: ofis, kommunal, kanselyariya; shundan 4 000 000 — 5 hududiy hamkorga»."
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "7-bo'lim, «Beshta hududdagi hamkorlar»; 05-byudjet G1 va izoh",
-      "muammo": "Hamkorga faqat koordinatorning yarim oylik haqi (viloyatga 3,5 mln) boradi, tashkilot xarajati yo'q; vazifa taqsimoti va ma'lumot himoyasi majburiyati yozilmagan. Rozilik olish qiyin, konsorsium ishonchsiz ko'rinadi.",
-      "tavsiya": "«Har hududiy hamkorga koordinator haqidan tashqari ma'muriy ulushdan 800 000 so'm (5 hamkorga 4 000 000, TAXMINIY) beriladi; jami summa o'zgarmaydi. Hamkorlik shartnomasida vazifa, bajariladigan tadbir soni, to'lov, himoya qoidalari va shaxsiy ma'lumotni saqlash hamda loyiha tugagach yo'q qilish tartibi yoziladi.»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "6-bo'lim, 2.2 «Mas'ul»",
-      "muammo": "30 ta uchrashuvni kim olib borishi noaniq: mas'ul — bir kunlik onlayn tayyorlovdan o'tgan koordinator, uning 7-bo'limdagi vazifasida esa olib borish yo'q. Kelgan kuni ikkita uchrashuv turibdi.",
-      "tavsiya": "«Uchrashuvni kasb va ish maslahatchisi yoki migratsiya mutaxassisi olib boradi, hudud koordinatori zal, kartochka va sanoqqa javob beradi. Jamoa kechiksa, birinchi kunning uchrashuvi shanbaga ko'chadi.»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "5-bo'lim, 3- va 7-ko'rsatkich; 6-bo'lim 4.1",
-      "muammo": "3-ko'rsatkichda (1 800) boshlang'ich o'lchov yo'q, shuning uchun o'zgarish isbotlanmaydi. Asosiy natija (54 qadam) grantdan keyin, haqi tasdiqlanmagan ish bilan yig'iladi; yakuniy hisobotda faqat 60 kishi bo'ladi.",
-      "tavsiya": "«3-ko'rsatkich uchun sinov hududidagi uchrashuvlarda kartochka kirishda ham to'ldiriladi va ikki javob solishtiriladi; bu chiqishdagi bilim o'lchovi, uchrashuv ta'siri haqida xulosa faqat shu tanlanma bo'yicha qilinadi. Uch oylik natijadan tashqari hamma 180 kishidan bir oylik eslatmada birinchi qadam so'raladi va yakuniy hisobotga kiradi.»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "11-bo'lim (barqarorlik)",
-      "muammo": "Grantdan keyin kim nechta mashg'ulot o'tkazishi va natijani qaysi muassasa qabul qilishi yo'q; takrorlash puli kelishilmagan.",
-      "tavsiya": "«Hamkorlar va ta'lim muassasalari bilan rozilik xatida quyidagini so'raymiz: grantdan keyingi 6 oyda har hududda kamida bitta takroriy mashg'ulot (o'z zali va xodimi bilan); ssenariyni kuratorlik soatiga kiritish. Bu hali kelishilmagan. UZTIRA «Qonuniy yo'l» varag'ini yarim yilda bir marta yangilaydi.» Oxirgi gapni faqat egasi rozi bo'lsa qoldiring."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "13-bo'lim va 05-byudjet, «Grantga kirmagan xarajat»",
-      "muammo": "O'z ulush mezonda bor, lekin so'mda ko'rsatilgan tasdiqlangan ulush yo'q: komissiya uni nol deb oladi.",
-      "tavsiya": "Egasi tasdiqlagach: «O'z ulush (grantdan tashqari): birinchi 45 kunda rahbar 8 250 000, buxgalter 3 000 000, aloqa 600 000 — jami 11 850 000 so'm, so'ralgan summaning taxminan 6 foizi; yana 7–8-oydagi so'rov uchun 4 ish kuni. Manba: [EGASI TO'LDIRADI: mablag' manbasi va qaror].» Byudjetga alohida ustun qo'shing."
-    },
-    {
-      "fayl": "10-kuzatuv-xati.md",
-      "joy": "3-xatboshi oxiri va so'nggi xatboshi",
-      "muammo": "Xatda hamkor rozilik xatlari «ilova qilinadi» deyilgan, hozir esa birorta hamkor yo'q; shu holda yuborilsa, noto'g'ri da'vo bo'ladi.",
-      "tavsiya": "«...beshta viloyatda joydagi tashkilotlar ishlaydi: [EGASI TO'LDIRADI: tashkilot nomlari va rozilik xati sanalari; xatlar olinmaguncha ariza yuborilmaydi].» Oxirgi xatboshida: «Loyiha taklifi, byudjet va ish rejasi ilova qilinadi.»"
+      "joy": "5-bo'lim jadvali, 4-ko'rsatkich; 6-bo'lim 3.2; 07 4-ko'rsatkich",
+      "muammo": "100 000 «ko'rish» faqat pullik ko'rsatish sonidir: xabar o'zlashtirilganini bildirmaydi (tasir).",
+      "tavsiya": "4-ko'rsatkichga qo'shing: «shundan kamida 15 000 akkaunt videoni oxirigacha ko'radi (TAXMINIY; birinchi haftalik sinovdan keyin aniqlanadi)». Summa o'zgarmaydi."
     }
   ],
   "egasidan_kerak": [
-    "Migratsiya bo'yicha tajribali hamkor: nomi, tajribasi, rozilik xati — salohiyat +4, moslik +2 (topshirish sharti)",
-    "Beshta viloyatdagi hamkorlarning rozilik xatlari — yondashuv +2, moslik +1 (topshirish sharti)",
-    "Yoshlar muassasalari bilan o'tgan ish va zal/qatnashchi xatlari — salohiyat +1, yondashuv +1",
-    "Ayollar va gender bo'yicha oldingi ish (hujjati bilan) — salohiyat +1",
-    "Xodimlar, ikki yil byudjeti, grantlar, rahbar tajribasi, guvohnomadagi maqom — salohiyat +2",
-    "«Hamkorlik maydoni» yakuniy natijasi va hisobot qabul qilingani — salohiyat +1",
-    "10 nafar yosh va qaytgan odam bilan suhbat natijasi — muammo +2",
-    "O'z ulush (11,85 mln so'm va 4 ish kuni) tasdig'i — byudjet +1, tasir +1",
-    "Boshqaruv organi tarkibi, siyosatlar tasdig'i, himoya mas'uli, alohida hisobvaraq — salohiyat +1",
-    "Vaucher summasi (yo'nalishlar bo'yicha), ijtimoiy tarmoq sahifalari va kuzatuvchilar, IOM adliya xabarnomasi ro'yxatida borligi — ballga kam ta'sir, ishonchni oshiradi"
+    "Migratsiya bo'yicha tajribali hamkor, mutaxassis tarjimai holi va rozilik xati — salohiyat +4, moslik +2 (topshirish sharti)",
+    "Beshta viloyat hamkorlarining rozilik xatlari — yondashuv +2, moslik +1 (topshirish sharti)",
+    "Texnikum, universitet, mahalla xatlari va yoshlar bilan o'tgan ish — salohiyat +1, yondashuv +1",
+    "Xodimlar, byudjet, oldingi grantlar, rahbar tajribasi, maqom (TAXMIN sonlar o'rniga aniqlari) — salohiyat +2",
+    "Gender bo'yicha oldingi ish, hujjati bilan — salohiyat +1",
+    "«Hamkorlik maydoni» natijasi va hisobot qabul qilingani — salohiyat +1",
+    "10 nafar yosh va qaytgan odam bilan suhbat — muammo +2",
+    "O'z ulush tasdig'i va manbasi — byudjet +1, tasir +1",
+    "Boshqaruv organi tarkibi, siyosatlar sanasi, himoya mas'uli, hisobvaraq — ball qo'shimchasi kichik, ishonch oshadi",
+    "Umumiy hisob: hozir 65 → faqat matn ≈ 69 → faqat egasi ma'lumoti ≈ 82 → ikkalasi ≈ 85"
   ],
   "tekshirilgan": "2026-12-29",
-  "urinish": 1
+  "urinish": 2
 }
