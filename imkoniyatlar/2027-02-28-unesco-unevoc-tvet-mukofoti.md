@@ -12,7 +12,7 @@ elon: "https://www.unevoc.unesco.org/en/global-awards-innovation-tvet"
 tekshirilgan: 2026-12-29
 tayyorlik: hujjat-yetishmaydi
 holat: ochiq
-moslik_bali: 66
+moslik_bali: 67
 konsepsiyalar: [K02, K01, K03, K11]
 ---
 

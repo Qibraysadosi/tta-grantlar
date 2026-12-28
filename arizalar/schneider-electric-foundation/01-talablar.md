@@ -35,7 +35,7 @@ E'lon qilingan ball yoki mezon yozuvda yo'q.
 
 ## Byudjet qoidalari
 
-Eng ko'p summa: yozilmagan. O'z hissa: kutiladi, ulushi yozilmagan. Ma'muriy xarajat chegarasi: yozilmagan (7 foiz olindi). Valyuta: EUR.
+Eng ko'p summa: yozilmagan. O'z hissa: talab qilinadi (pul yoki natura), ulushi yozilmagan. Ma'muriy xarajat chegarasi: yozilmagan (7 foiz olindi). Valyuta: EUR.
 
 ## Shakl ko'rinmagan joylar
 

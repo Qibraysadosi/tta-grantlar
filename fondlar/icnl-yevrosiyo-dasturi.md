@@ -21,9 +21,10 @@ manbalar:
   - "https://www.icnl.org/our-work/eurasian-program"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 63
+moslik_bali: 62
 mehnat_hajmi: past
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
@@ -51,13 +52,13 @@ Alohida konsepsiya bog'lanmadi. Xorijiy grant olish tartibi, ustav va hisobot ta
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 18 | Fuqarolik jamiyati huquqiy muhiti |
-| Ariza beruvchi mosligi (20) | 12 | Mahalliy tashkilotlar salohiyatini oshiradi; rasmiy shart yo'q |
+| Ariza beruvchi mosligi (20) | 11 | Mahalliy tashkilotlar salohiyatini oshiradi; rasmiy shart yo'q |
 | Geografiya (15) | 15 | O'zbekiston o'nta asosiy davlat ichida |
 | Grant hajmi (10) | 5 | Pul e'lon qilinmagan |
 | Muddat qulayligi (10) | 4 | Muddat noaniq |
 | Yutish ehtimoli (10) | 5 | Resurslar ochiq; audit talabi ko'rinmadi |
 | Ariza mehnati (5) | 4 | Maslahat so'rovi, qisqa (taxmin) |
-| **Jami** | **63** | |
+| **Jami** | **62** | |
 
 ## Xavf va cheklovlar
 Bu pul manbasi emas. O'zbekiston bo'yicha mamlakat sahifasi o'qilmadi.

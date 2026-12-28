@@ -19,11 +19,12 @@ ariza_usuli: "dastur shakllari bo'yicha (shakllar sgp.uz saytida)"
 royxatdan_otish: null
 manbalar:
   - "https://www.undp.org/uzbekistan/news/gef-small-grants-programme-sgp-uzbekistan"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 70
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K11]
 ---

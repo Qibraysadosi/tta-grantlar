@@ -1,5 +1,7 @@
 # Monitoring and Evaluation Plan: Room to Learn
 
+Themes: education (the trade courses) and social services (childcare). Planned project year: 2028 (ASSUMPTION).
+
 | Indicator (same as in 04) | Definition | Source and tool | Frequency | Responsible | Disaggregation |
 |---|---|---|---|---|---|
 | Women who start: 24 | enrolled and signed in for at least one class; a woman who leaves stays in the count, and a replacement in the first week is added to it | application form, sign-in sheet | once, June | project manager | age group, disability, trade |
@@ -46,7 +48,7 @@ The governing body will review results in July and October, and again in March. 
 
 ## Reporting to the funder
 
-The 2026 terms ask for financial documents by 15 October and a final report with photographs by 15 November. We will add a one-page note in mid-July (attendance, spending, problems) and the six-month result by the end of March. Reports will put three numbers side by side: started, finished, working. They will also say what did not work. As the foreign-funding resolution requires, information on the use of the grant will be published after each quarter, first in July, and the result reported on the justice authority's portal by 30 November.
+The 2027-round terms ask for a report on each advance before the next payment, and a signed final report and a full financial report in USD, with an accounting extract and photographs that are not altered (also not with AI), within a month of the end and by 15 November at the latest. Changes to activities or results, and budget changes of more than 10%, need written consent. We will add a one-page note in mid-July (attendance, spending, problems) and the six-month result by the end of March. Reports will put three numbers side by side: started, finished, working. They will also say what did not work. As the foreign-funding resolution requires, information on the use of the grant will be published after each quarter, first in July, and the result reported on the justice authority's portal by 30 November.
 
 ## Data protection
 

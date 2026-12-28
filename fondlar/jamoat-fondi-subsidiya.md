@@ -22,7 +22,7 @@ manbalar:
   - "https://lex.uz/docs/-2468214"
   - "https://api-ngo.gov.uz/uploads/262778a8-5316-c87c-bf87-f82b65e0dc81_pages_lang_42.pdf"
   - "https://ngo.gov.uz/media/legacy?path=1c1d7e25-96b8-ae4a-d515-7dbfa4fb872a_data_lang_401.pdf"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 69
 mehnat_hajmi: orta

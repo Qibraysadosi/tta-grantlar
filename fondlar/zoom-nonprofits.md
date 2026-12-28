@@ -19,11 +19,12 @@ ariza_usuli: "onlayn, Zoom Cares sahifasi orqali"
 royxatdan_otish: "notijorat maqomini Goodstack tasdiqlaydi"
 manbalar:
   - "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0080298"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 70
 mehnat_hajmi: past
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K04, K08]
 ---

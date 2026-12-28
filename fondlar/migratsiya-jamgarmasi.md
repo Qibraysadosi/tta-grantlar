@@ -25,7 +25,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 63
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K07, K05]
 ---
@@ -76,7 +77,7 @@ K07 (migrantlar) va K05 (malakani baholash) bilan bog'liq, lekin bizning K07 qay
 
 ## Xavf va cheklovlar
 
-- Nizomni tasdiqlagan hujjatning raqami va sanasi o'qilgan qismda ko'rinmadi; matn saqlangan nusxadan o'qildi (2026-yil noyabr).
+- Nizom matni saqlangan nusxadan o'qildi (2026-yil noyabr); 252-son qarorning 6-ilovasi matni lex.uz sahifasining o'qilgan qismida ko'rinmadi.
 - Migrant ishchini noqonuniy vositachilikka aralashtirmaslik: xorijga ishga yuborish litsenziya talab qiladigan faoliyat bo'lishi mumkin [TEKSHIRILSIN]. Biz faqat o'qitamiz.
 
 Aniqlash kerak: markaz tanlash tartibi; aprel taklifi qabul qilinganmi; bir oylik chegara kimga nisbatan; til markazi litsenziyasi yoki xabarnomasi kerakmi.

@@ -21,11 +21,13 @@ manbalar:
   - "https://ngo.gov.uz/contests/grant"
   - "https://ngo.gov.uz/contests/grants/144"
   - "https://ngo.gov.uz/assets/contest_files/bcb56cd9-925f-96eb-7409-c746e18579c4_data_lang_.pdf"
-tekshirilgan: 2026-12-22
+  - "https://uza.uz/oz/posts/uchinchi-davlat-granti-tanlovi-6-milliard-969-million-som-mablag-ajratiladi_959253"
+tekshirilgan: 2026-12-29
 ishonch: yuqori
 moslik_bali: 74
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K06, K11, K03]
 ---
@@ -75,7 +77,7 @@ Qabul davrlari:
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-2026-yil 3-tanlovining respublika qismida 360 arizadan 32 tasi yutgan, tanlov mablag'i 5 mlrd so'm ([natijalar](https://ngo.gov.uz/contests/grants/144)).
+2026-yil 3-tanlovining respublika qismida 360 arizadan 32 tasi yutgan, tanlov mablag'i 5 mlrd so'm ([natijalar](https://ngo.gov.uz/contests/grants/144)). Oktabr–noyabrda o'tgan 3-tanlov bo'yicha umumiy son — 485 arizadan 54 g'olib, 6,969 mlrd so'm; respublika va hududiy qismlar maqolada ajratilmagan ([UzA, 2026-yil 15-dekabr](https://uza.uz/oz/posts/uchinchi-davlat-granti-tanlovi-6-milliard-969-million-som-mablag-ajratiladi_959253)).
 
 2026-yilda jamg'arma tanlovlarida jami 300 ga yaqin davlat granti va 30 ga yaqin ijtimoiy buyurtma qo'llab-quvvatlangan, umumiy summa 65 mlrd so'mga yaqin ([Kun.uz, 2026-yil 5-dekabr](https://kun.uz/news/2026/12/05/fuqarolik-jamiyati-haftaligi-bolib-otdi-63671)). 2027-yilgi budjet loyihasida jamg'armaga yana 11 mlrd so'm qo'shish ko'zda tutilgan ([Spot, 15-dekabr](https://www.spot.uz/oz/2026/12/15/budget-draft)); tasdiqlangan budjet ko'rilmadi.
 
@@ -90,7 +92,7 @@ K06 ga raqamli ko'nikmalar yo'nalishi mos, K11 va K03 ga yashil iqtisodiyot va g
 | Geografiya (15) | 15 | O'zbekiston davlat dasturi |
 | Grant hajmi (10) | 9 | 200 mln so'mgacha — kichik grant |
 | Muddat qulayligi (10) | 8 | Yiliga uch marta; keyingisi may atrofida kutiladi (taxmin) |
-| Yutish ehtimoli (10) | 5 | Ichki tanlov, tajriba yili shart emas; lekin 9 foizi yutgan |
+| Yutish ehtimoli (10) | 5 | Ichki tanlov, tajriba yili shart emas; lekin 3-tanlovda 485 arizadan 54 tasi (11 foiz), respublika qismida 9 foizi yutgan |
 | Ariza mehnati (5) | 3 | Bitta elektron shakl va besh xil hujjat |
 | **Jami** | **74** | |
 

@@ -52,7 +52,7 @@ Kanada va davlat granti bir-biriga xalaqit bermaydi: birida ayollar kasbi, ikkin
 
 Maqsad: tajribali tashkilotga sherik bo'lish. Yetakchi bo'lish hali erta. Ma'lum tajribamiz — 340 mln so'mlik bitta buyurtma, uni Toshkent viloyati bo'linmasi olgan. Katta tanlovlarda esa bitta grant 4 mlrd so'mdan boshlanishi mumkin (Yevropa Ittifoqi, norasmiy ma'lumot).
 
-- **Chexiya elchixonasi** — o'z nomimizdan, oktabrda (taxmin): [matn tayyor](../arizalar/chexiya-elchixonasi-kichik-loyihalar/00-xulosa-uz.md), 426 406 krona (TAXMINIY). Loyiha rahbari va hisobchi haqi grantga kirmaydi: 60 mln so'm (TAXMINIY).
+- **Chexiya elchixonasi** — o'z nomimizdan, 2027-yil kuzida (taxmin; oldingi qabul 2026-yil 23-oktabrda ochilib, noyabrda yopilgan): [matn tayyor](../arizalar/chexiya-elchixonasi-kichik-loyihalar/00-xulosa-uz.md), 19,8 ming dollar (TAXMINIY), loyiha 2028-yilga. Loyiha rahbari va hisobchi haqi grantga kirmaydi: 60 mln so'm (TAXMINIY).
 - **Yaponiya elchixonasi** — maslahat ijobiy bo'lsa: [to'plam](../arizalar/yaponiya-elchixonasi-kusanone/00-xulosa-uz.md), 26 587 dollar (TAXMINIY).
 - **Sheriklik izlanadigan loyihalar** (ochiq tanlov emas, tanishuvdan boshlanadi):
   - Shveytsariyaning [Toshkent viloyatidagi nodavlat tashkilotlar koalitsiyasi](../fondlar/shveytsariya-fuqarolik-jamiyati-loyihasi.md): kovorking yig'ilish joyi bo'la oladi;
@@ -85,7 +85,7 @@ Maqsad: tajribali tashkilotga sherik bo'lish. Yetakchi bo'lish hali erta. Ma'lum
 | Iyun | ijtimoiy buyurtma chiqsa (2026-yilda 22-iyun – 22-iyul) | yarim yillik natija raqamlari; arizalar bahosini qayta ko'rish |
 | Iyul | ijtimoiy buyurtma, davomi | UN Women va UNDP e'lonlarini kuzatish |
 | Avgust | UNDP yoki AQSh elchixonasi, shart mos bo'lsa (taxmin) | davlat granti, 2-tur |
-| Sentabr | davlat granti, 2-tur, birinchisi chiqmasa (taxmin) | Chexiya e'loni: 2025-yilda 30-sentabrda chiqqan |
+| Sentabr | davlat granti, 2-tur, birinchisi chiqmasa (taxmin) | Chexiya e'loni kuzatiladi: 2025-yilda 30-sentabrda, 2026-yilda 23-oktabrda chiqqan |
 | Oktabr | Chexiya (taxmin) | ish haqi soliqlari chegirmasi [1-oktabrda tugaydi](../huquqiy/soliq-va-hisobot.md) |
 | Noyabr | davlat granti, 3-tur, oldingilari chiqmasa (taxmin) | Yevropa Ittifoqining yangi tanlovi: oldingisi 2026-yil 11-noyabrda e'lon qilingan |
 | Dekabr | — | yil yakuni, 2028-yil rejasi |

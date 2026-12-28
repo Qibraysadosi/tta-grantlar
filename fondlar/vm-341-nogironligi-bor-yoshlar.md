@@ -19,11 +19,12 @@ ariza_usuli: "yosh odamning o'zi: davlat xizmatlari markazi yoki Yagona interakt
 royxatdan_otish: "o'quv markazi uchun: ta'lim faoliyatini yuritishga qonuniy huquq va tanlangan yo'nalishda o'qitish vakolati; reyestrda turish sharti ko'rinmadi"
 manbalar:
   - "https://lex.uz/docs/6076304"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 78
 mehnat_hajmi: past
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K02]
 ---

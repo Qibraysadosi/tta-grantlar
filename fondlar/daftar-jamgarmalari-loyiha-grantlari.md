@@ -22,9 +22,10 @@ manbalar:
   - "https://lex.uz/docs/-5932671"
 tekshirilgan: 2026-12-29
 ishonch: orta
-moslik_bali: 78
+moslik_bali: 77
 mehnat_hajmi: past
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K03, K12, K01]
 ---
@@ -83,10 +84,10 @@ Hamkor markazga alohida iz: «Yoshlar daftari» kambag'al oiladagi 14–30 yoshl
 | Ariza beruvchi mosligi (20) | 14 | «Nodavlat tashkilotlar», yuridik shaxs deyilgan; NNT alohida aytilmagan |
 | Geografiya (15) | 15 | O'zbekistonning har bir mahallasi |
 | Grant hajmi (10) | 6 | 26,4 mln so'mgacha, ≈ 2 190 dollar |
-| Muddat qulayligi (10) | 6 | Har yili; eng yaqini 40 kundan keyin, yoshlarniki aprelda |
+| Muddat qulayligi (10) | 5 | Har yili; eng yaqini 33 kundan keyin (15–45 kun oralig'i), yoshlarniki aprelda |
 | Yutish ehtimoli (10) | 7 | Raqobat bitta mahalla ichida; 2026-yilda tanlov haqiqatan o'tgan |
 | Ariza mehnati (5) | 4 | Loyiha tavsifi va smeta |
-| **Jami** | **78** | |
+| **Jami** | **77** | |
 
 ## Xavf va cheklovlar
 

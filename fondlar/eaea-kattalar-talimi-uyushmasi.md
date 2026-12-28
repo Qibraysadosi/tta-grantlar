@@ -22,9 +22,10 @@ manbalar:
   - "https://eaea.org/"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 62
+moslik_bali: 61
 mehnat_hajmi: past
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K08]
 ---
@@ -60,13 +61,13 @@ K01 (kasbga o'qitish) va K08 (onlayn kurslar) kattalar ta'limi mavzusiga yaqin. 
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 20 | Kattalar ta'limi mavzusiga bevosita to'g'ri keladi |
-| Ariza beruvchi mosligi (20) | 12 | Assotsiatsiyalangan a'zolik bor; Yevropadan tashqaridagilar haqida savol |
+| Ariza beruvchi mosligi (20) | 11 | Assotsiatsiyalangan a'zolik bor; Yevropadan tashqaridagilar haqida savol |
 | Geografiya (15) | 6 | Yevropa uyushmasi; tashqi a'zolar haqida aniq gap yo'q |
 | Grant hajmi (10) | 5 | Pul dasturi e'lon qilinmagan |
 | Muddat qulayligi (10) | 9 | Muddatsiz, kengash yiliga bir necha marta ko'radi |
 | Yutish ehtimoli (10) | 5 | Raqobat yoki tajriba talabi ko'rsatilmagan |
 | Ariza mehnati (5) | 5 | Bitta onlayn shakl |
-| **Jami** | **62** | |
+| **Jami** | **61** | |
 
 ## Xavf va cheklovlar
 Ball a'zo bo'lish osonligini ko'rsatadi, pul imkoniyatini emas. Har yili haq to'lanadi.

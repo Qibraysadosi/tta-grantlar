@@ -14,11 +14,11 @@ Bu yerdagi hamma ariza — **loyiha**: hech biri hech qayerga yuborilmagan. Byud
 
 <!-- RAQAMLAR:BOSHI -->
 
-- Fond yozuvlari: **308** (mos-emas: 65, tekshirildi: 226, yangi: 3, yopiq: 14)
+- Fond yozuvlari: **308** (ikkinchi-tekshiruvdan-otdi: 58, mos-emas: 65, tekshirildi: 168, yangi: 3, yopiq: 14)
 - Ochiq tanlovlar (oldinda): **12**
 - Konsepsiyalar: **12** / 12
 - Ariza loyihalari: **30** (75 balldan o'tgan: 0)
-- Tekshiruv: 0 xato, 0 ogohlantirish
+- Tekshiruv: 0 xato, 37 ogohlantirish
 
 | Toifa | Nomi | Yozuvlar |
 |---|---|---|

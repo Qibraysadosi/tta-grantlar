@@ -23,9 +23,10 @@ manbalar:
   - "https://www.unevoc.unesco.org/en/articles/meet-winners-inaugural-unesco-unevoc-global-awards-innovation-tvet"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 66
+moslik_bali: 67
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K02, K01, K03, K11]
 ---
@@ -71,10 +72,10 @@ Hamkor markazlarning ishi ikki yo'nalishga to'g'ri keladi: ishsiz va Ijtimoiy re
 | Ariza beruvchi mosligi (20) | 9 | Kasb ta'limini o'zi beradigan markaz topshiradi, UZTIRA faqat hamkor; nodavlat markaz haqida alohida gap yo'q |
 | Geografiya (15) | 10 | Global mukofot, cheklov ko'rinmadi |
 | Grant hajmi (10) | 5 | Pul kafolatlanmagan, e'tirof va yo'l yordami |
-| Muddat qulayligi (10) | 8 | Ikki oy bor |
+| Muddat qulayligi (10) | 9 | Ikki oy bor |
 | Yutish ehtimoli (10) | 3 | Butun dunyo bilan raqobat |
 | Ariza mehnati (5) | 3 | Bitta onlayn shakl, lekin natija dalili kerak |
-| **Jami** | **66** | |
+| **Jami** | **67** | |
 
 ## Xavf va cheklovlar
 

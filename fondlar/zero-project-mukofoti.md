@@ -19,11 +19,12 @@ ariza_usuli: "nomzod ko'rsatish; shaklning o'zi qabul sahifasida tavsiflanmagan"
 royxatdan_otish: null
 manbalar:
   - "https://zeroproject.org/research/call-for-nominations-2027"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 69
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K02]
 ---

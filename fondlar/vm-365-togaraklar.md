@@ -19,11 +19,12 @@ ariza_usuli: "o'quv markazi elektron platformada ro'yxatdan o'tadi; ota-ona Yago
 royxatdan_otish: "o'quv markazi uchun: elektron platforma (25–26-bandlar)"
 manbalar:
   - "https://lex.uz/docs/-7574489"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 76
 mehnat_hajmi: past
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K09]
 ---

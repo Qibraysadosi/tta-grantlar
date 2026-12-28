@@ -20,11 +20,12 @@ royxatdan_otish: "GCKey hisobi va C@I portalida tashkilot profili"
 manbalar:
   - "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/kazakhstan-kyrgyzstan-tajikistan-turkmenistan-uzbekistan.aspx?lang=eng"
   - "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/index.aspx?lang=eng"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 82
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K03, K11]
 ---

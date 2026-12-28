@@ -1,6 +1,6 @@
 # Logical Framework: Room to Learn
 
-> DRAFT. Targets are planning assumptions, not past results.
+> DRAFT. Targets are planning assumptions, not past results. Themes: education (vocational training) and social services (childcare). Planned project year: 2028 (ASSUMPTION).
 
 | Level | Description | Indicator | Baseline | Target | Means of verification | Assumptions |
 |---|---|---|---|---|---|---|

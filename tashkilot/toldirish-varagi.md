@@ -276,7 +276,7 @@ Bularni hozir to'ldirmang: o'sha arizani topshirishga qaror qilganingizda kerak 
 | [Google Ad Grants (bepul reklama)](../arizalar/google-ad-grants/00-xulosa-uz.md) | doimiy ochiq | 13 | Saytda va'da qilingan xizmatlardan qaysilari bugun haqiqatan borligi va sahifa manzillari. |
 | [Microsoft dasturlari](../arizalar/microsoft-nonprofits/00-xulosa-uz.md) | doimiy ochiq | 7 | Necha kishi akkaunt ishlatishi va oxirgi 20 rasmiy xat qayerdan yuborilgani. |
 | [Kanada jamg'armasi](../arizalar/kanada-cfli/00-xulosa-uz.md) | o'tgan safar 30-aprel | 4 | O'n ayol va o'n hunarmand ayol bilan suhbat natijasi hamda hamkor idoralar xatlari. |
-| [Chexiya elchixonasi](../arizalar/chexiya-elchixonasi-kichik-loyihalar/00-xulosa-uz.md) | o'tgan safar oktabr | 6 | Markazda qaysi jihoz borligi va grantdan tashqari xarajatlarni kim to'lashi. |
+| [Chexiya elchixonasi](../arizalar/chexiya-elchixonasi-kichik-loyihalar/00-xulosa-uz.md) | 2027-yil kuzi (taxmin) | 6 | Markazda qaysi jihoz borligi va grantdan tashqari xarajatlarni kim to'lashi. |
 | [Yaponiya «Kusanone» granti](../arizalar/yaponiya-elchixonasi-kusanone/00-xulosa-uz.md) | shartnomalar oktabr–mart | 16 | Jihozlar uchun narx takliflari va grantga kirmaydigan yillik xarajatlarni kim to'lashi. |
 | [BMT Taraqqiyot dasturi](../arizalar/undp-ozbekiston-kichik-grantlar/00-xulosa-uz.md) | keyingi tanlov noma'lum | 6 | Ayollar bilan ishlaydigan ixtisoslashgan tashkilot xati va uchta xona. |
 | [Xalqaro migratsiya tashkiloti](../arizalar/iom-ozbekiston-nnt-tanlovlari/00-xulosa-uz.md) | odatda yoz va kuz | 4 | Migratsiya bo'yicha tajribali hamkor tashkilot va yoshlar bilan suhbat natijasi. |

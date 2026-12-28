@@ -20,11 +20,12 @@ royxatdan_otish: null
 manbalar:
   - "https://www.undp.org/uzbekistan/news/call-proposals-small-grants-programme-civil-society-organizations"
   - "https://www.undp.org/sites/g/files/zskgke326/files/2026-08/eng_regulations-on-the-implementation-of-the-small-grants-programme.pdf"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 69
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K03, K01]
 ---

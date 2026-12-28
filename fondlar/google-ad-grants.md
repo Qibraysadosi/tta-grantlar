@@ -22,11 +22,12 @@ manbalar:
   - "https://support.google.com/nonprofits/answer/3215869?hl=en&co=GENIE.CountryCode%3DUZ"
   - "https://support.google.com/nonprofits/answer/1657899"
   - "https://support.google.com/nonprofits/answer/117827"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 78
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K01, K04, K08]
 ---

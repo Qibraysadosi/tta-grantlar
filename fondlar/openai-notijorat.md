@@ -20,11 +20,12 @@ royxatdan_otish: "notijorat maqomini Percent tizimi tekshiradi"
 manbalar:
   - "https://help.openai.com/en/articles/9359041-openai-for-nonprofits"
   - "https://help.openai.com/en/articles/20001270-openai-academy-courses"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 74
 mehnat_hajmi: past
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K06, K02]
 ---

@@ -10,8 +10,8 @@ Har konsepsiyaga ko'pi bilan 12 ta, 45 balldan yuqori yozuv. **Ball** — moslik
 |---|---|---|---|---|
 | [Davlat organiga tashabbusli loyiha: tanlovsiz shartnoma](../fondlar/tashabbusli-loyiha-davlat-organi.md) | davlat buyurtmasi | 440 mln so'mgacha | doimiy | 86 |
 | [Jamoat fondi: davlat ijtimoiy buyurtmasi](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) | davlat buyurtmasi | 2 mlrd so'mgacha | har yili, sana e'lon qilinmagan | 82 |
-| [«Ayollar daftari», «Yoshlar daftari» va «Saxovat va ko'mak»: kamida uch ish o'rni uchun kichik grant](../fondlar/daftar-jamgarmalari-loyiha-grantlari.md) | grant | 26,4 mln so'mgacha | 2027-01-31 | 78 |
 | [Google Ad Grants: notijorat tashkilotlar uchun bepul qidiruv reklamasi](../fondlar/google-ad-grants.md) | pulsiz resurs | pul emas | doimiy | 78 |
+| [«Ayollar daftari», «Yoshlar daftari» va «Saxovat va ko'mak»: kamida uch ish o'rni uchun kichik grant](../fondlar/daftar-jamgarmalari-loyiha-grantlari.md) | grant | 26,4 mln so'mgacha | 2027-01-31 | 77 |
 | [Kasb va xorijiy tilga o'qitish vaucheri](../fondlar/kasbga-oqitish-vaucheri.md) | davlat to'lovi, hamkor orqali | yozilmagan | doimiy | 77 |
 | [«Kelajak kasblari»: yoshlarning kasb kursi haqini davlat to'laydi (o'quv markazi orqali)](../fondlar/kelajak-kasblari-yoshlar-daftari.md) | davlat to'lovi, hamkor orqali | yozilmagan | noma'lum | 76 |
 | [PQ-418: nodavlat o'quv markazlariga subsidiya va imtiyozlar («Skills Park Uzbekistan» reyestri)](../fondlar/pq-418-nodavlat-oquv-markazlari.md) | davlat to'lovi, hamkor orqali | yozilmagan | noma'lum | 74 |
@@ -48,14 +48,14 @@ Yana 22 ta yozuv bazada bor.
 |---|---|---|---|---|
 | [Jamoat fondi: davlat ijtimoiy buyurtmasi](../fondlar/jamoat-fondi-ijtimoiy-buyurtma.md) | davlat buyurtmasi | 2 mlrd so'mgacha | har yili, sana e'lon qilinmagan | 82 |
 | [Kanada: mahalliy tashabbuslar jamg'armasi (CFLI), Markaziy Osiyo](../fondlar/kanada-cfli.md) | grant | 100 000 Kanada dollarigacha | har yili, sana e'lon qilinmagan | 82 |
-| [«Ayollar daftari», «Yoshlar daftari» va «Saxovat va ko'mak»: kamida uch ish o'rni uchun kichik grant](../fondlar/daftar-jamgarmalari-loyiha-grantlari.md) | grant | 26,4 mln so'mgacha | 2027-01-31 | 78 |
+| [«Ayollar daftari», «Yoshlar daftari» va «Saxovat va ko'mak»: kamida uch ish o'rni uchun kichik grant](../fondlar/daftar-jamgarmalari-loyiha-grantlari.md) | grant | 26,4 mln so'mgacha | 2027-01-31 | 77 |
 | [Kasb va xorijiy tilga o'qitish vaucheri](../fondlar/kasbga-oqitish-vaucheri.md) | davlat to'lovi, hamkor orqali | yozilmagan | doimiy | 77 |
+| [Chexiya elchixonasi (Toshkent): kichik mahalliy loyihalar](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md) | grant | 20 000 dollargacha | har yili, sana e'lon qilinmagan | 74 |
 | [Jamoat fondi: davlat granti](../fondlar/jamoat-fondi-davlat-granti.md) | grant | 200 mln so'mgacha | har yili, sana e'lon qilinmagan | 74 |
 | [Yevropa Ittifoqi va UNOPS: Markaziy Osiyo fuqarolik jamiyatiga 15 000 dollargacha mini-grantlar](../fondlar/yevropa-ittifoqi-unops-mini-grantlar.md) | grant | 15 000 dollargacha | noma'lum | 74 |
-| [Chexiya elchixonasi (Toshkent): kichik mahalliy loyihalar](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md) | grant | 500 000 Chexiya kronasigacha | noma'lum | 72 |
 | [HP LIFE: tadbirkorlik va raqamli ko'nikmalar bo'yicha bepul onlayn kurslar](../fondlar/hp-life.md) | pulsiz resurs | pul emas | noma'lum | 71 |
 | [BMT Taraqqiyot dasturi (UNDP) O'zbekiston: nodavlat tashkilotlar uchun kichik grantlar](../fondlar/undp-ozbekiston-kichik-grantlar.md) | grant | 8 000 dollargacha | noma'lum | 69 |
-| [UNESCO-UNEVOC: kasb-hunar ta'limida innovatsiya uchun global mukofot](../fondlar/unesco-unevoc-tvet-innovatsiya-mukofoti.md) | mukofot, hamkor orqali | yozilmagan | 2027-02-28 | 66 |
+| [UNESCO-UNEVOC: kasb-hunar ta'limida innovatsiya uchun global mukofot](../fondlar/unesco-unevoc-tvet-innovatsiya-mukofoti.md) | mukofot, hamkor orqali | yozilmagan | 2027-02-28 | 67 |
 | [Yevropa Ittifoqi va UNDP: korrupsiyaga qarshi tashabbuslar uchun kichik grantlar](../fondlar/yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar.md) | grant | 6 000 dollargacha | har yili, sana e'lon qilinmagan | 66 |
 | [Xalqaro migratsiya tashkiloti (IOM) O'zbekiston: nodavlat tashkilotlar uchun tanlovlar](../fondlar/iom-ozbekiston-nnt-tanlovlari.md) | grant | 18 000 dollargacha | har yili, sana e'lon qilinmagan | 64 |
 
@@ -138,7 +138,7 @@ Yana 18 ta yozuv bazada bor.
 | [GitHub: notijorat tashkilotlarga bepul Team tarifi](../fondlar/github-nonprofits.md) | pulsiz resurs | pul emas | doimiy | 64 |
 | [Oracle Academy: muassasa va o'qituvchilarga bepul IT ta'lim resurslari](../fondlar/oracle-academy.md) | pulsiz resurs | pul emas | noma'lum | 64 |
 | [AWS: notijorat tashkilotlar uchun bulut krediti](../fondlar/aws-nonprofit-kredit.md) | pulsiz resurs | pul emas | doimiy | 63 |
-| [Kattalar ta'limi Yevropa uyushmasi (EAEA) a'zoligi](../fondlar/eaea-kattalar-talimi-uyushmasi.md) | sheriklik | — | doimiy | 62 |
+| [Kattalar ta'limi Yevropa uyushmasi (EAEA) a'zoligi](../fondlar/eaea-kattalar-talimi-uyushmasi.md) | sheriklik | — | doimiy | 61 |
 | [ALL DIGITAL raqamli ko'nikmalar tarmog'i a'zoligi](../fondlar/all-digital-raqamli-konikmalar-tarmogi.md) | sheriklik | — | doimiy | 60 |
 | [Canva: notijorat tashkilotlar uchun bepul dizayn vositasi](../fondlar/canva-nonprofits.md) | pulsiz resurs | pul emas | doimiy | 60 |
 
@@ -149,7 +149,7 @@ Yana 6 ta yozuv bazada bor.
 | Fond | Turi | Qancha | Muddat | Ball |
 |---|---|---|---|---|
 | [Ijtimoiy reyestrdagi o'quvchilar uchun to'garaklar (365-son qaror)](../fondlar/vm-365-togaraklar.md) | davlat to'lovi, hamkor orqali | yozilmagan | doimiy | 76 |
-| [Chexiya elchixonasi (Toshkent): kichik mahalliy loyihalar](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md) | grant | 500 000 Chexiya kronasigacha | noma'lum | 72 |
+| [Chexiya elchixonasi (Toshkent): kichik mahalliy loyihalar](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md) | grant | 20 000 dollargacha | har yili, sana e'lon qilinmagan | 74 |
 | [Yaponiya elchixonasining «Kusanone» kichik grantlari](../fondlar/yaponiya-elchixonasi-kusanone.md) | grant | yozilmagan | noma'lum | 70 |
 | [Dubai Cares: ta'lim dasturlari uchun hamkorlik (konsept-nota)](../fondlar/dubai-cares.md) | grant | yozilmagan | noma'lum | 64 |
 | [HundrED Global Collection: maktab ta'limidagi 100 ta yangilik](../fondlar/hundred-global-collection.md) | mukofot | yozilmagan | 2027-05-01 | 64 |
@@ -171,11 +171,11 @@ Yana 6 ta yozuv bazada bor.
 | [Jamoat fondi: davlat granti](../fondlar/jamoat-fondi-davlat-granti.md) | grant | 200 mln so'mgacha | har yili, sana e'lon qilinmagan | 74 |
 | [Global ekologik jamg'arma (GEF): kichik grantlar dasturi, O'zbekiston](../fondlar/gef-kichik-grantlar-dasturi.md) | grant | 50 000 dollargacha | noma'lum | 70 |
 | [Schneider Electric jamg'armasi: elektr va energetika kasblariga o'qitish loyihalari](../fondlar/schneider-electric-foundation.md) | grant | yozilmagan | noma'lum | 69 |
-| [«Yashil tashabbuslar» jamg'armasi: ekologik ijtimoiy loyihalar tanlovi](../fondlar/yashil-tashabbuslar-jamgarmasi.md) | grant | 500 mln so'mgacha | noma'lum | 67 |
-| [UNESCO-UNEVOC: kasb-hunar ta'limida innovatsiya uchun global mukofot](../fondlar/unesco-unevoc-tvet-innovatsiya-mukofoti.md) | mukofot, hamkor orqali | yozilmagan | 2027-02-28 | 66 |
+| [UNESCO-UNEVOC: kasb-hunar ta'limida innovatsiya uchun global mukofot](../fondlar/unesco-unevoc-tvet-innovatsiya-mukofoti.md) | mukofot, hamkor orqali | yozilmagan | 2027-02-28 | 67 |
 | [Ekologik madaniyat bo'yicha NNTlarga har yilgi ijtimoiy buyurtma](../fondlar/ekologiya-nnt-buyurtmasi.md) | davlat buyurtmasi | yozilmagan | noma'lum | 64 |
 | [Global Youth Mobilization: yoshlar loyihalari uchun kichik grantlar (Youth Empowerment Fund)](../fondlar/global-youth-mobilization.md) | grant, hamkor orqali | 5 000 yevrogacha | noma'lum | 64 |
 | [Youth4Climate: yoshlarning iqlim yechimlari tanlovi](../fondlar/youth4climate-yechimlar-tanlovi.md) | grant | 30 000 dollargacha | har yili, sana e'lon qilinmagan | 64 |
+| [«Yashil tashabbuslar» jamg'armasi: ekologik ijtimoiy loyihalar tanlovi](../fondlar/yashil-tashabbuslar-jamgarmasi.md) | grant | 500 mln so'mgacha | noma'lum | 63 |
 | [DARYA: Markaziy Osiyoda yoshlar ko'nikmalari bo'yicha muloqot (Yevropa Ittifoqi, ETF)](../fondlar/darya-yoshlar-konikmalari.md) | sheriklik | — | bir martalik | 59 |
 | [Energetika vazirligi: energiya tejash bo'yicha NNTlarga ijtimoiy buyurtma](../fondlar/energetika-vazirligi-nnt-buyurtmasi.md) | davlat buyurtmasi | yozilmagan | noma'lum | 59 |
 | [Energy Globe ekologik mukofoti](../fondlar/energy-globe-mukofoti.md) | mukofot | yozilmagan | noma'lum | 55 |
@@ -187,7 +187,7 @@ Yana 3 ta yozuv bazada bor.
 | Fond | Turi | Qancha | Muddat | Ball |
 |---|---|---|---|---|
 | [Davlat organiga tashabbusli loyiha: tanlovsiz shartnoma](../fondlar/tashabbusli-loyiha-davlat-organi.md) | davlat buyurtmasi | 440 mln so'mgacha | doimiy | 86 |
-| [«Ayollar daftari», «Yoshlar daftari» va «Saxovat va ko'mak»: kamida uch ish o'rni uchun kichik grant](../fondlar/daftar-jamgarmalari-loyiha-grantlari.md) | grant | 26,4 mln so'mgacha | 2027-01-31 | 78 |
+| [«Ayollar daftari», «Yoshlar daftari» va «Saxovat va ko'mak»: kamida uch ish o'rni uchun kichik grant](../fondlar/daftar-jamgarmalari-loyiha-grantlari.md) | grant | 26,4 mln so'mgacha | 2027-01-31 | 77 |
 | [«Kelajak kasblari»: yoshlarning kasb kursi haqini davlat to'laydi (o'quv markazi orqali)](../fondlar/kelajak-kasblari-yoshlar-daftari.md) | davlat to'lovi, hamkor orqali | yozilmagan | noma'lum | 76 |
 | [PQ-418: nodavlat o'quv markazlariga subsidiya va imtiyozlar («Skills Park Uzbekistan» reyestri)](../fondlar/pq-418-nodavlat-oquv-markazlari.md) | davlat to'lovi, hamkor orqali | yozilmagan | noma'lum | 74 |
 | [HP LIFE: tadbirkorlik va raqamli ko'nikmalar bo'yicha bepul onlayn kurslar](../fondlar/hp-life.md) | pulsiz resurs | pul emas | noma'lum | 71 |

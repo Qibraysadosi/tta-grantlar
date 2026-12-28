@@ -11,7 +11,7 @@ ariza_beruvchi_mos: ha
 grant_min: null
 grant_max: null
 valyuta: EUR
-hamkor_moliya: "mahalliy hissa (pul yoki natura) kutiladi, miqdori yozilmagan"
+hamkor_moliya: "mahalliy hissa (pul yoki natura) talab qilinadi, miqdori yozilmagan"
 muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [noaniq]
@@ -19,11 +19,12 @@ ariza_usuli: "onlayn portal (submityourproject.foundation.se.com)"
 royxatdan_otish: "portalda hisob (taxmin)"
 manbalar:
   - "https://submityourproject.foundation.se.com/en"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 69
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K11, K01, K12]
 ---
@@ -42,10 +43,10 @@ Schneider Electric jamg'armasi elektr jihozlari ishlab chiqaradigan Schneider El
 
 ## Nimani moliyalashtiradi va qancha
 
-- **Mavzular:** elektr sohasida kasbga o'qitish; yoshlarning iqlimga oid yechimlari; iqlim o'zgarishi haqida tushuntirish ishlari.
+- **Mavzular:** elektr sohasida kasbga o'qitish; energetikada tadbirkorlik; yoshlarning iqlimga oid yechimlari; iqlim o'zgarishi haqida tushuntirish ishlari.
 - **Davomiyligi (shart):** ikki yildan ortiq qo'llov kerak bo'lgan yoki tabiiy ofatdan keyin tuzilgan loyiha.
 - **Hajm:** bir necha ming yevrodan bir necha yuz ming yevrogacha; aniq chegara berilmagan.
-- **O'z hissa:** jamg'arma puliga qo'shimcha mahalliy hissa kutiladi — pul yoki natura.
+- **O'z hissa:** jamg'arma puliga qo'shimcha mahalliy hissa talab qilinadi — pul yoki natura.
 - **Olinmaydi:** bir martalik tadbir (festival, ko'rgazma, konsert, konferensiya), shaxsiy yoki talabalik loyihasi, stipendiya, chet elga o'quv safari, amaliyot, nashr va film, reklama yoki kommunikatsiya kampaniyasi. Iqlim haqida tushuntirish mavzuda bor, lekin sof kampaniya olinmaydi.
 
 ## Qanday ariza beriladi
@@ -81,4 +82,4 @@ K11 ga eng yaqin, K01 va K12 ga ham mos. Elektromontyorlik kursi hamkor o'quv ma
 - **Uzoq muddat — shart.** Bir martalik kurs mos kelmaydi: ikki yildan ortiq qo'llov kerak bo'lgan reja tuziladi.
 - **Bog'liq tashkilot.** Hamkor markazlar rais bilan bog'liq, buni arizada ochiq yozish kerak.
 
-Aniqlash kerak: O'zbekistonda Schneider Electric bo'linmasi va jamg'arma vakili bormi; ariza tili va hisob ochish tartibi; qabul muddati; hujjatlar; odatdagi summa; o'z hissaning eng kam ulushi; energetikada tadbirkorlik ham mavzuga kiradimi; mintaqadagi oldingi loyihalar.
+Aniqlash kerak: O'zbekistonda Schneider Electric bo'linmasi va jamg'arma vakili bormi; ariza tili va hisob ochish tartibi; qabul muddati; hujjatlar; odatdagi summa; o'z hissaning eng kam ulushi; mintaqadagi oldingi loyihalar.

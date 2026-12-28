@@ -162,7 +162,7 @@ Hisob: TAXMINIY, mln so'm, miqdor → summa. Narxlar — [narxlar.md](../shablon
 
 | Fond | Nega mos | Qaysi variant |
 |---|---|---|
-| [Chexiya elchixonasi](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md) | ta'limga kirish mavzusi; 8–20 ming yevro, haq va yo'l 25 foizgacha, davri mart–oktabr; hozir yopiq | o'rtaning jihoz va materiali |
+| [Chexiya elchixonasi](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md) | ta'lim mavzusi; 10–20 ming dollar, ma'muriy xarajat 8 foizgacha, hamma tadbir oktabr oxirigacha; hozir yopiq, keyingisi 2027-yil kuzi (taxmin) | o'rtaning jihoz va materiali |
 | [«Kusanone»](../fondlar/yaponiya-elchixonasi-kusanone.md) | ta'lim jihozi; ish haqi va ovqat qoplanishi noma'lum | faqat jihoz: kattada 117 mln so'm, odatdagi grantidan kam |
 | [Dubai Cares](../fondlar/dubai-cares.md) | qizlar ta'limi, texnologiya; hajmi va O'zbekistonga berishi noma'lum | o'rta, katta |
 | [UNICEF](../fondlar/unicef-ozbekiston-hamkorlik.md) | bolalar bilan ishlaydi, mahalliy nodavlat tashkilotlar bilan hamkor; tanlovi UN Partner Portal orqali, hozir ochig'i tasdiqlanmagan, summasi yozilmagan | o'rta, katta |

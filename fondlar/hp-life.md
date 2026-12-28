@@ -19,11 +19,12 @@ ariza_usuli: "tashkilot arizasi ko'rinmadi: tinglovchi saytda o'zi ro'yxatdan o'
 royxatdan_otish: "har bir tinglovchining bepul shaxsiy hisobi"
 manbalar:
   - "https://www.life-global.org/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 71
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K12, K03, K01]
 ---

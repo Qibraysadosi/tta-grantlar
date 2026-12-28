@@ -19,11 +19,12 @@ ariza_usuli: "o'quv markazi reyestrga kirish arizasini vazirlikka elektron berad
 royxatdan_otish: "hamkor o'quv markazi uchun: Ta'lim tashkilotlarining elektron reyestri (ecosys.mehnat.uz)"
 manbalar:
   - "https://lex.uz/docs/-7694451"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 77
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K01, K03, K10]
 ---

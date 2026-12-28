@@ -20,11 +20,12 @@ royxatdan_otish: null
 manbalar:
   - "https://news.samsung.com/uz_uz/samsung-ozbekistonda-kambagallikni-qisqartirish-va-bandlik-vazirligi-bilan-hamkorlikda-samsung-innovation-campus-dasturini-kengaytirmoqda"
   - "https://skillspace.uz/sic/nlp"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 70
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K06, K02, K12]
 ---

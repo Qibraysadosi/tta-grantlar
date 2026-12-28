@@ -12,7 +12,7 @@ Skript yaratadi — qo'lda tahrirlamang. Yangilangan: 2026-12-29.
 | 2027-01-31 | 33 | [«Saxovat va ko'mak»: kamida uch muhtoj odamga ish beradigan loyihaga 26,4 mln so'mgacha grant](2027-01-31-saxovat-va-komak-loyiha-granti.md) | 75 | hujjat-yetishmaydi |
 | 2027-02-01 | 34 | [Vishegrad grantlari: 2027-yil 1-fevralgacha bo'lgan qabul](2027-02-01-visegrad-grantlari.md) | 43 | hujjat-yetishmaydi |
 | 2027-02-09 | 42 | [Erasmus+: oliy ta'limda salohiyatni oshirish, 2027-yilgi tanlov](2027-02-09-erasmus-cbhe.md) | 44 | hujjat-yetishmaydi |
-| 2027-02-28 | 61 | [UNESCO-UNEVOC mukofoti 2027: kasb-hunar ta'limida innovatsiya](2027-02-28-unesco-unevoc-tvet-mukofoti.md) | 66 | hujjat-yetishmaydi |
+| 2027-02-28 | 61 | [UNESCO-UNEVOC mukofoti 2027: kasb-hunar ta'limida innovatsiya](2027-02-28-unesco-unevoc-tvet-mukofoti.md) | 67 | hujjat-yetishmaydi |
 | 2027-03-01 | 62 | [BMT qullikning zamonaviy shakllariga qarshi jamg'armasi: yillik ariza qabuli](2027-03-01-bmt-qullik-shakllari-jamgarmasi.md) | 56 | royxatdan-otish-kerak |
 | 2027-03-12 | 73 | [WSIS mukofotlari 2027: jamiyatga foyda bergan raqamli loyihalar](2027-03-12-wsis-mukofotlari-2027.md) | 70 | hujjat-yetishmaydi |
 | 2027-04-30 | 122 | [«Yoshlar daftari»: kamida uch yoshga ish beradigan loyihaga 26,4 mln so'mgacha grant](2027-04-30-yoshlar-daftari-loyiha-granti.md) | 81 | hujjat-yetishmaydi |

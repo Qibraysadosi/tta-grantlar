@@ -22,11 +22,12 @@ manbalar:
   - "https://www.microsoft.com/en-us/nonprofits/faq"
   - "https://www.microsoft.com/en-us/nonprofits/eligibility"
   - "https://learn.microsoft.com/en-us/industry/nonprofit/microsoft-for-nonprofits/eligibility"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 73
 mehnat_hajmi: past
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K04]
 ---

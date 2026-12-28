@@ -21,11 +21,12 @@ manbalar:
   - "https://www.eeas.europa.eu/delegations/uzbekistan/small-grants-competition-anti-corruption-initiatives-among-civil-society-institutions_en"
   - "https://www.undp.org/sites/g/files/zskgke326/files/2026-04/ru_regulations_lv_grants_ac-26_approved.pdf"
   - "https://www.undp.org/sites/g/files/zskgke326/files/2025-06/ru_concept_lv_grants_ac_25_last.pdf"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 66
 mehnat_hajmi: past
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K04, K03]
 ---

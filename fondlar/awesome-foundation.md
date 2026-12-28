@@ -21,11 +21,12 @@ manbalar:
   - "https://www.awesomefoundation.org/en/chapters/disability"
   - "https://www.awesomefoundation.org/en/faq"
   - "https://www.awesomefoundation.org/en/chapters"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: yuqori
 moslik_bali: 72
 mehnat_hajmi: past
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K02]
 ---

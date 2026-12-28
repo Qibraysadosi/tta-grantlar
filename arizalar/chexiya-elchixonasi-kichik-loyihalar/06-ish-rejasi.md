@@ -1,6 +1,6 @@
 # Work Plan: Room to Learn
 
-Eight months, from March (M1) to October (M8). The dates follow the 2026 round: contract signed by 31 March, financial documents by 15 October, end of project on 31 October, final report by 15 November. No year is given because the next call has not been announced; the dates will be adjusted to it.
+Eight months, from March (M1) to October (M8) 2028. **The year is an ASSUMPTION**: the call for 2027 projects closed in November 2026, and we expect the next one in autumn 2027. Its terms ([2027 round](https://mzv.gov.cz/tashkent/ru/ru_business/x2026_10_23.html)) set: contracts by the end of March, all activities and payments by 31 October, final and financial report within a month and by 15 November at the latest. The project is under the themes of education (two trade courses) and social services (childcare).
 
 | No. | Activity | Mar M1 | Apr M2 | May M3 | Jun M4 | Jul M5 | Aug M6 | Sep M7 | Oct M8 | Responsible |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -49,9 +49,10 @@ Together: 72 class days in 12 weeks, one training room and one children's room.
 | Top-ups delivered | 25 September | hand-over forms |
 | Survey and last reviewer's check | 9 October | survey file, reviewer's note |
 | Last payment | 10 October | bank statement |
-| Financial documents to the Embassy | 15 October | cover letter |
+| First advance (at most 50%, for up to three months) reported; second payment requested | as soon as the equipment is delivered, mid-June | advance report |
+| Financial papers checked and ready | 15 October | accounting file |
 | Joint equipment check, cost note published, project ends | 31 October | signed inventory, web page |
-| Final report with photographs | 15 November | report |
+| Final and financial report with photographs | by 15 November | report |
 | Result reported on the justice authority's portal | by 30 November | portal receipt |
 | Information on the use of the grant published, as the foreign-funding resolution requires | after each quarter, first in July | link |
 
@@ -63,7 +64,7 @@ As a rule, foreign funding above 100 base calculation units a year from one sour
 
 | First transfer | What we do |
 |---|---|
-| by 15 May | the plan above |
+| by 15 May | the plan above; the advance is at most half, so C4 and later costs depend on the second payment |
 | 16 May to 9 June | courses start by the first full week of July; top-ups by 5 October; the survey moves to the last week of October; the reviewer's last paid check stays in early October and covers attendance, kits and the inventory, and a sample of the survey answers is checked later at UZTIRA's own cost |
 | 10 June to 15 July | we propose to the Embassy, in writing, one group of 12 women who study six days a week for six weeks, with the targets halved; the second group follows after the grant on vouchers |
 | after 15 July | the course no longer fits before the 10 October payment date; we ask the Embassy to postpone or to cancel, and spend nothing until it answers |

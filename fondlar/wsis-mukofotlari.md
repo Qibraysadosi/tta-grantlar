@@ -21,11 +21,12 @@ manbalar:
   - "https://www.itu.int/net4/wsis/stocktaking/Prizes/Prizes/"
   - "https://www.itu.int/net4/wsis/stocktaking/Prizes/Prizes/Faq"
   - "https://www.itu.int/en/itu-wsis/Pages/ActionLines.aspx"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: yuqori
 moslik_bali: 70
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K01, K02, K04]
 ---
@@ -91,7 +92,7 @@ K08 dagi onlayn kurslar platformasi hali ishlab chiqilmoqda, shuning uchun hozir
 | Ariza beruvchi mosligi (20) | 13 | Fuqarolik jamiyati tashkilotlari aytilgan; tugagan bosqich va o'lchangan natija bizda tasdiqlanmagan, kovorkingda raqamli qism ham |
 | Geografiya (15) | 12 | Hamma uchun ochiq, mamlakat cheklovi yozilmagan |
 | Grant hajmi (10) | 5 | Pul mukofoti yo'q |
-| Muddat qulayligi (10) | 9 | 2027-yil 12-martgacha 80 kun bor |
+| Muddat qulayligi (10) | 9 | 2027-yil 12-martgacha 73 kun bor |
 | Yutish ehtimoli (10) | 2 | Butun dunyodan 360 tagacha nomzod, 72 champion, 18 g'olib; nomzod ham sertifikat oladi |
 | Ariza mehnati (5) | 3 | Bitta onlayn savolnoma, lekin sonli natija dalili kerak |
 | **Jami** | **70** | |

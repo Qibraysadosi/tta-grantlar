@@ -8,11 +8,13 @@
 |---|---|
 | Applicant | Uzbekistan Education and Innovation Development Association (UZTIRA), Uzbekistan |
 | Funder and call | Embassy of the Czech Republic in Tashkent, Small Local Projects (MLP) |
-| Themes | status of women; access to education |
-| Location and duration | [EGASI TO'LDIRADI: city and district], Uzbekistan; 8 months, March to October |
-| Amount requested | CZK 426,406 (about EUR 17,056) — ESTIMATE (TAXMINIY) |
+| Themes | education; social services |
+| Location and duration | [EGASI TO'LDIRADI: city and district], Uzbekistan; 8 months, March to October 2028 (ASSUMPTION: the next call) |
+| Amount requested | USD 19,763.36 — ESTIMATE (TAXMINIY) |
 
 ## 1. The problem
+
+This is an education project (a trade course for women) with a social service (care for their children while they learn).
 
 A course can be free and still be out of reach. Someone has to mind the children, the journey costs money, and a newly trained hairdresser without scissors and a dryer cannot take her first client.
 
@@ -36,7 +38,7 @@ The course will take place at a training centre, the host, which is to provide t
 2. **Equip two rooms (mid-May to mid-June).** One is a children's room with 12 places. The other is a training room for two trades: hairdressing, and smartphone photography and video.
 3. **Teach, with childcare next door (mid-June to late August).** Each group will have 120 academic hours over ten weeks, three mornings a week, on alternate days. Two checked and trained carers will look after the children on every class day, and the women will receive a travel allowance.
 4. **Help graduates start (late August to mid-September).** A module of 24 academic hours will cover prices, a simple ledger, registration as self-employed and finding clients. Each trade will then hold a day with real clients.
-5. **Hand over tools.** Each woman will train with her own kit and keep it if she finishes. A graduate with a one-page start-up plan will receive further tools worth up to CZK 3,869. We will buy the tools; no cash is paid.
+5. **Hand over tools.** Each woman will train with her own kit and keep it if she finishes. A graduate with a one-page start-up plan will receive further tools worth up to USD 165.69. We will buy the tools; no cash is paid.
 6. **Follow up.** Four support meetings and a survey will take place by 9 October. Calls three and six months after the course will be made at our own cost.
 
 State vouchers or the host are to pay for the teaching. It is not charged to the grant.
@@ -62,34 +64,35 @@ UZTIRA is a non-governmental, non-profit association, registered in 2021 and re-
 
 ESTIMATE (TAXMINIY); the full table is in the budget.
 
-| Cost group | Total, CZK | Share |
+| Cost group | Total, USD | Share |
 |---|---|---|
-| A. Children's room: equipment and supplies | 34,819 | 8.2% |
-| B. Training equipment for two trades | 124,586 | 29.2% |
-| C. Tools for the women and learning materials | 150,888 | 35.4% |
-| D. Access and outreach | 19,343 | 4.5% |
-| E. Payments to and for people: fees, travel, insurance (limited to 25%) | 96,770 | 22.7% |
-| F. Administrative costs (not eligible) | 0 | 0% |
-| **Total** | **426,406** | **100%** |
+| A. Children's room: equipment and supplies | 1,491.16 | 7.5% |
+| B. Training equipment for two trades | 5,335.04 | 27.0% |
+| C. Tools for the women and learning materials | 6,461.58 | 32.7% |
+| D. Access and outreach | 828.42 | 4.2% |
+| E. Payments to and for people | 4,143.02 | 21.0% |
+| F. Project administration (D1, E5 and F: 7.4%, limit 8%) | 911.24 | 4.6% |
+| G. Exchange-rate reserve | 592.90 | 3.0% |
+| **Total** | **19,763.36** | **100%** |
 
 ## 7. After the grant
 
-About 73% of the money will buy things still in use after 31 October: shared equipment and kits (CZK 197,896) and the graduates' own tools (CZK 111,420).
+About 67% of the money will buy things still in use after 31 October: shared equipment and kits (USD 8,474.75) and the graduates' own tools (USD 4,771.62).
 
 The shared equipment will stay on UZTIRA's books and be lent to the host for at least three years. In return the host will pay for upkeep and run at least one free intake a year for women on low incomes, with the children's room open under the same child-safety rules. If it stops, the equipment will move to the runner-up from the open call.
 
-The weak point is childcare, which costs about CZK 59,763 for one intake. We will therefore accept only a host that commits in writing to a smaller service after the grant: one carer and the children's insurance at its own cost (about CZK 29,975 for an intake), a checked member of its staff as the second adult, up to 10 children. No centre has signed this yet. Women in later intakes will train with shared kits but will not keep them unless another funder pays.
+The weak point is childcare, which costs about USD 2,559.72 for one intake. We will therefore accept only a host that commits in writing to a smaller service after the grant: one carer and the children's insurance at its own cost (about USD 1,283.97 for an intake), a checked member of its staff as the second adult, up to 10 children. No centre has signed this yet. Women in later intakes will train with shared kits but will not keep them unless another funder pays.
 
 ## Sources
 
-Opened on 22 December 2026.
+Opened on 22 December 2026; the Embassy's call on 29 December 2026.
 
-- Embassy of the Czech Republic in Tashkent, [call for Small Local Projects, 2026 round][MLP] (in Russian).
+- Embassy of the Czech Republic in Tashkent, [call for Small Local Projects, 2027 round, closed][MLP] (in Russian).
 - World Bank, [Uzbekistan Country Gender Assessment][WB], 2024.
 - European Training Foundation (ETF), [Uzbekistan: Active Labour Market Measures for Youth][ETF], 2026.
 - Official record of the state social order, [ngo.gov.uz][NGO].
 
-[MLP]: https://mzv.gov.cz/tashkent/ru/novosti/mlp_3.html
+[MLP]: https://mzv.gov.cz/tashkent/ru/ru_business/x2026_10_23.html
 [WB]: https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf
 [ETF]: https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf
 [NGO]: https://ngo.gov.uz/contests/social-orders/118

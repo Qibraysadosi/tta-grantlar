@@ -21,9 +21,10 @@ manbalar:
   - "https://yashiltashabbus.uz/competitions"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 67
+moslik_bali: 63
 mehnat_hajmi: past
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K11]
 ---
@@ -67,10 +68,10 @@ K11 (yashil ish o'rinlari uchun ko'nikmalar) dan kichik bo'lak mos: mahallada en
 | Ariza beruvchi mosligi (20) | 17 | NNT savol-javobda aniq sanalgan; nizomi o'qilmagan |
 | Geografiya (15) | 15 | O'zbekiston ichki tanlovi |
 | Grant hajmi (10) | 7 | 10–500 mln so'm; 2026-yilda bu yo'nalishga 20,6 mln so'm |
-| Muddat qulayligi (10) | 6 | Hozir yopiq; 2026-yilda yanvar–fevralda bo'lgan |
+| Muddat qulayligi (10) | 2 | Joriy tur yopiq, takrorlanishi tasdiqlanmagan |
 | Yutish ehtimoli (10) | 4 | Baho 25 foizi oldingi ekologik ishga |
 | Ariza mehnati (5) | 4 | Onlayn, qisqa hujjatlar |
-| **Jami** | **67** | |
+| **Jami** | **63** | |
 
 ## Xavf va cheklovlar
 
