@@ -102,3 +102,11 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Statistika: Osiyo taraqqiyot banki kasb ta'limi loyihasini muvaffaqiyatsiz deb topgani (S66).
 - Dars: yordamchilarda qidiruv faqat sarlavha va havola qaytaradi. 44 nomzod uchun aniq ichki sahifa havolalari yig'ildi (`nomzodlar.csv`, «sayt» ustuni): keyingi siklda bittadan so'rov bilan ochiladi.
 - Veb-so'rovlar: 100.
+
+## 2026-12-28 20:51–21:20 UTC · asosiy (12-sikl)
+- G2: 63 yangi yozuv. Baza 270 ta. 30 ta chegaraga yetgan toifalar: F02 (30), F03 (30), F11 (34); F01 da 29.
+- Yangi davlat yozuvlari: Migratsiya jamg'armasi (xorijga ketayotganlarni o'qitish shartnomasi), «Yashil tashabbuslar» jamg'armasi, ekologik madaniyat bo'yicha buyurtma (PQ-184). Qishloq ayollari granti (PF-87) joriy matnda yo'qligi aniqlandi.
+- G3-02: ochiq tanlov qidiruvi, 18 qidiruv. O'zbekiston NNTi uchun yangi pul tanlovi topilmadi. Yangi: UNESCO-UNEVOC kasb ta'limi mukofoti (28-fevral, hamkor markaz uchun), BMT qullikka qarshi jamg'armasi (1-mart, 56 ball, qabul 15-yanvarda ochiladi). O'zbekiston kirmagani aniqlandi: Digital Spark 2.0, Citi Foundation, UN Women AI maktabi.
+- 6.9-band: potensial sheriklar xaritasi (`hisobot/SHERIKLAR-XARITASI.md`), har konsepsiyaga mos fondlar jadvali (`hisobot/MOS-FONDLAR.md`, skript yaratadi).
+- Yangi vosita: `tools/yuborish.py` to'plamdagi bo'sh joylarni sanaydi va ichki izohlarsiz Word nusxa yasaydi. Hozir 29 to'plamda 640 ga yaqin noyob bo'sh joy, 199 taxminiy son bor.
+- Veb-so'rovlar: 97.
