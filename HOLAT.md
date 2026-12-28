@@ -1,10 +1,10 @@
 # HOLAT — UZTIRA grant va donorlar
-Yangilandi: 2026-12-29 01:22 (Toshkent) · Ishchi: asosiy
+Yangilandi: 2026-12-29 01:28 (Toshkent) · Ishchi: asosiy
 
 ## Bir qarashda
-- Bajarildi: 31 / 78 band (40%); yana 28 tasining matni tayyor, sizdagi ma'lumot kutilyapti (jami 76%)
-- Oxirgi 12 soatda: 0 band va 15 ta ariza to'plami (matni tayyor)
-- Hozir: ariza to'plamlari yakunlanyapti (30 tadan 29 tasi yozildi); keyin — fondlar bazasi, 152 dan 300 ga
+- Bajarildi: 31 / 78 band (40%); yana 29 tasining matni tayyor, sizdagi ma'lumot kutilyapti (jami 77%)
+- Oxirgi 12 soatda: 0 band va 16 ta ariza to'plami (matni tayyor)
+- Hozir: 30 ta ariza to'plamidan 29 tasi yozildi va baholandi; endi fondlar bazasi to'ldiriladi, 152 dan 300 ga
 
 ## Ko'rishga tayyor
 - **[Ariza to'plamlari jadvali](arizalar/README.md)** — 29 ta, sanasi bo'yicha: qancha, qaysi kun, sizning birinchi ishingiz. Har biri mustaqil baholangan
@@ -34,5 +34,5 @@ Yangilandi: 2026-12-29 01:22 (Toshkent) · Ishchi: asosiy
 | G3 — chuqurlik | 3 | 0 |
 | G4 — loyiha konsepsiyalari | 12 | 12 |
 | G5 — tashkilot to'plami | 12 | 12 |
-| G6 — ariza loyihalari | 30 | 0 (yana 28 tasining matni tayyor) |
+| G6 — ariza loyihalari | 30 | 0 (yana 29 tasining matni tayyor) |
 | G7 — strategiya | 3 | 0 |

@@ -1,81 +1,59 @@
 {
-  "ball": 74,
+  "ball": 73,
   "hukm": "otmadi",
-  "mezonlar": {"moslik": 17, "muammo": 7, "yondashuv": 17, "salohiyat": 5, "tasir": 11, "byudjet": 8, "monitoring": 5, "shakl": 4},
-  "majburiy": {"faktlar": true, "statistika": true, "byudjet_belgisi": true, "shakl": true},
+  "mezonlar": {
+    "moslik": 17,
+    "muammo": 7,
+    "yondashuv": 17,
+    "salohiyat": 5,
+    "tasir": 11,
+    "byudjet": 7,
+    "monitoring": 5,
+    "shakl": 4
+  },
+  "majburiy": {
+    "faktlar": true,
+    "statistika": true,
+    "byudjet_belgisi": true,
+    "shakl": true
+  },
   "kuchli_tomonlar": [
-    "1-urinishdagi 12 kamchilikdan 10 tasi to'liq tuzatildi, 2 tasi qisman: HOLAT.md dagi sana va koordinator maoshi. Faktlar, sanalar, arifmetika va fayllar orasidagi raqamlarda jiddiy yangi xato topilmadi.",
-    "Halollik kuchaydi (03, 2-bo'lim): ulush buyurtmadan jami 1,3 yoki 3 baravar kattaligi, byudjet hujjatlashmaguncha yadro xavfsizroq tanlov ekani va joy tasdiqlanmagani yozilgan. Buyurtmani bo'linma olgani hamma joyda to'g'ri.",
-    "Yetakchiga tayyor matn bor (10): xat 1 bet, oxirida 204 so'zli qo'yma va to'liq paket raqamlari; buyurtma bo'linmaniki ekani va «ESTIMATE» belgisi qo'ymaning o'zida.",
-    "Moslik ko'rinadi (03, 3-bo'lim): har rasmiy mavzu bitta ishga va ko'rsatkichga bog'langan, inson huquqlari bo'yicha nima qilinmasligi ham aytilgan.",
-    "Byudjet skript bilan qayta tekshirildi: 31 satrda xato yo'q, yadro €34,638, to'liq €80,143, md va csv bir xil, narxlar narxlar.md ga mos. Yangi raqamlar ham to'g'ri: €1,822, €1,739, €2,732, €1,278, €453, €825.",
-    "Monitoring izchil: 14 ko'rsatkich nomi 03, 04 va 07 da bir xil, G va 1a birinchi murojaatda o'lchanadi, 3b 24-oyda qayta tekshiriladi, 06 dagi jadval 4/8 klinika, 7 uchrashuv va 4/10 tuman sikliga mos.",
-    "Barqarorlik ochiq hisoblangan (05; 03, 15-bo'lim; 08, 14-qator): haq xarajatning 35 foizini qoplaydi, qolganiga manba yo'q, savol hokimlikka shartnomadan oldin beriladi, yopilish tartibi bor.",
-    "Statistika mos: S21, S22, S46, S61, S64 (statistika.md), internet 90 foiz (konsepsiya-raqamlari.md), 32/360 va 400 mln so'm (K04). O'rtacha ish haqi havolasi bankdagi bilan bir xil.",
-    "Shakl: 02 e'lon qilinganidek 2 bet, 10 — 1 bet, 03 — 10 bet (Arial 10, hoshiya 2 sm). 35 ta bo'sh joy 00 dagi songa teng. Yo'riqnoma va shakl ko'rilmagani ochiq aytilgan."
+    "Byudjet skript bilan tekshirildi: yadro €34,638, to'liq €80,143; 31 satr arifmetikasi va csv–md mosligida xato yo'q; matndagi summalar mos, TAXMINIY belgisi bor.",
+    "Reja izchil: maslahat sig'imi (630/1 260), 4/8 klinika, 7 uchrashuv, 4/10 tuman sikli, 455/835 tashrif 03, 04, 05, 06 va 07 da bir-biriga mos.",
+    "Zaif joylar yetakchidan yashirilmagan: bo'linma maqomi, tugagan bo'lishi mumkin bo'lgan buyurtma, moliyalash uzilishi, tasdiqlanmagan siyosatlar, hujjat yetishmasa kichikroq rol.",
+    "29-dekabr bilan sanalar mos: 5, 8, 12, 20 va 28-yanvar kelajakda, hafta kunlari to'g'ri; buyurtma tugashi o'tgan zamonda, ehtiyot bilan yozilgan.",
+    "01 va 08 ga qo'shilgan subsidiya bandi satr kodlari bo'yicha to'g'ri: subsidiya smetasidagi A1–A4, B3, C1–C7 chiqadi (160 810 600 so'm).",
+    "Oldingi baholashning 7 ta matn tavsiyasi bajarilgan (18-bo'lim zaxira varianti, moliyalash uzilishi va ijara, HOLAT.md sanasi, koordinator maoshi, G va 1a ta'rifi, ayollar maqsadi, €1,278 va iboralar)."
   ],
   "zaif_tomonlar": [
     {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "2-bo'lim, «Dates», «Results» va «Size of the organisation»; 18-bo'lim oxiri",
-      "muammo": "Qatorlar tayyor, lekin hammasi bo'sh: salohiyat 5/15 da qoldi, matn buni tuzata olmaydi. Hujjatlar 20-yanvargacha to'lmasa nima bo'lishi yozilmagan, yetakchi esa zaif sherik o'z balini tushirishidan xavfsiraydi (01 dagi Uganda misoli).",
-      "tavsiya": "Egasi rozi bo'lsa, 18-bo'lim oxiriga: «**If our papers are not complete by 20 January 2027,** we would rather take a smaller role than weaken the application: the core package only, as a recipient of a grant to third parties, if the lead plans such grants and the call allows them (to be verified).» «Results» qatori uchun raqamlarni buyurtmaning yakuniy hisobotidan oling, u baribir yoziladi (HOLAT.md, 1-band)."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "2-bo'lim, «What a lead should know», yangi band; 05, «Not included», «Rent»",
-      "muammo": "Birinchi bahoda aytilmagan edi. Davlat buyurtmasi 2026-yil dekabrda tugagan bo'lishi mumkin, loyiha esa tanlov va shartnomadan keyin, ehtimol 2027-yilning ikkinchi yarmida boshlanadi (taxmin). Shu oraliqda markazni kim ushlab turishi hech qayerda yozilmagan. Joy yo'qolsa, ijara 22 oyda yadroni qariyb uchdan birga qimmatlashtiradi (€10,900), matnda esa faqat oylik €497 turibdi.",
-      "tavsiya": "03 ga: «- *There may be a funding gap before the project.* Selection and contracting usually take many months after the deadline (typical EU practice, to be verified), so the project may not start before the second half of 2027. Who pays for the centre until then: [EGASI TO'LDIRADI: source, or \"nobody yet\"]. If the centre closes, the advice point can start online and in a rented room.» 05 da: «If not, a 20-seat room costs about €497 a month (N10, administration included), or about €10,900 for 22 months.» Shunda 00 dagi 35 ta bo'sh joy 36 ta bo'ladi."
-    },
-    {
-      "fayl": "HOLAT.md",
-      "joy": "«25-dekabrgacha» bilan boshlanadigan 2-band (to'plamdan tashqarida)",
-      "muammo": "1-urinishdagi 3-kamchilikdan qolgani. 00, 10 va tanlov yozuvi 23–24-dekabrga o'tgan, egasi birinchi ochadigan HOLAT.md da esa «25-dekabrgacha» turibdi va xat haqida gap yo'q. Shunga qarasa, xat bayram ta'tilidan oldin ketmaydi.",
-      "tavsiya": "Band boshini almashtiring: «2. **23-dekabr, chorshanba:** Yevropa Ittifoqi tanlovining portal sahifasini o'z brauzeringizda ochib, yo'riqnomani (Guidelines) `kirish/` papkasiga tashlang. **24-dekabr, payshanba:** yetakchi izlaymizmi, qaror qiling; «ha» bo'lsa, xatni shu kuni o'zingiz yuborasiz ([xulosa](arizalar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md)).» Portal va tanlov yozuvi havolalari qoladi."
-    },
-    {
       "fayl": "08-xavflar.md",
-      "joy": "12-qator va «The three that need a decision before submission»; 03, 14-bo'lim; 00, «Sizdan kerak»",
-      "muammo": "1-urinishdagi 10-kamchilik qisman tuzatildi: maosh pastligi va oshirish narxi ochiq aytildi, byudjetda esa o'sha 7 mln so'm qoldi. Yangi nomuvofiqlik ham chiqdi: bu endi 08 dagi yagona «high / high» xavf, lekin 03 dagi «Main risks» da, 08 dagi qarorlar ro'yxatida va egasiga savollarda yo'q.",
-      "tavsiya": "03, 14-bo'lim boshiga: «- **The coordinator's post is hard to fill.** The planned rate is below the average wage. It will be checked against vacancies before submission, the budget shows the price of a higher rate, and a named substitute will know the bookings and the data.» 08 da sarlavha: «The four that need a decision before submission», yangi band: «4. **Coordinator's rate (12).** Keep UZS 7 million a month or raise it. At UZS 9 million the core package would cost €38,281 (ESTIMATE, TAXMINIY).» 00 ga: «7. Koordinator maoshi: 7 mln so'm o'rtacha ish haqidan past. Qoldiramizmi yoki oshiramizmi? Har qo'shimcha 1 mln so'm yadroga 1 822 yevro qo'shadi (TAXMINIY) — 05, «Notes».»"
-    },
-    {
-      "fayl": "07-monitoring.md",
-      "joy": "G qatori, «Definition»; 04, «Notes», 1a",
-      "muammo": "Kichik bo'shliq, ballga ta'sir qilmadi. Davlat tanloviga yuborilgan grant arizasi yoki majburiy yillik hisobot ham «proposal to a public body» deb sanalishi mumkin: shunda klinikadan chiqqan arizalar G ni yana o'zi bajarib qo'yadi (bu ta'rif birinchi bahodagi tavsiyadan olingan, bo'shliq o'sha yerdan). 1a uchun 90 foizlik qoida qachon qo'llanishi ham aytilmagan.",
-      "tavsiya": "07, G, Definition oxiriga: «; grant applications and compulsory reports are not counted». 04, Notes, 1a: «If it is 90% or more at the month 12 review, the lead and UZTIRA will replace 1a with a measure of quality…» (davomi o'zgarmaydi)."
+      "joy": "Jadval ostidagi «State subsidy for 2028» bandi; 05-byudjet.md, «Notes», «No double funding»; 03-toliq-ariza.md, 2-bo'lim, «funding gap» bandi; 01-talablar.md, «ustma-ustlik» qatori",
+      "muammo": "Ustma-ustlik to'liq ochilmagan. Faqat birinchi buyurtma va 2028-yil subsidiyasi aytilgan. Hokimlikka rejalangan taklif (arizalar/tashabbusli-loyiha-davlat-organi-k04: 2027-yil mart – 2028-yil fevral, 241 mln so'm) shu markazning koordinatori, buxgalteri, yuristi, markaz xarajati, klinika, uchrashuv, tarjimon, e'lon va monitoringini qamraydi va YI loyihasi oylariga to'g'ridan-to'g'ri tushadi. Davlat granti arizasida ham shu xodimlar vaqti o'z hissa sifatida yozilgan. Yetakchi buni keyin bilsa, ikki marta moliyalash shubhasi tug'iladi.",
+      "tavsiya": "08 dagi bandni almashtiring: «**Other requests with similar lines.** UZTIRA also plans three requests, none submitted yet: to the Tashkent region administration, to run the centre and an advice service for 12 months from March 2027 (coordinator, accountant, lawyer, running costs, clinics, meetings, interpreter, announcements, monitoring; UZS 241 million, about €18,600, TAXMINIY); a state grant for August 2027 – March 2028 on another topic, with part of the coordinator's and accountant's time as our own contribution; and a state subsidy for April–December 2028. If this component is funded, a cost paid by another source for the same month will be charged only once, staff time will be divided by timesheet, and no person will be booked for more than one full post. We will tell the lead the outcome of each request within five working days.» 05, «No double funding» oxiriga: «The same rule applies to the planned requests to the regional administration (from March 2027), for a state grant and for a 2028 subsidy (risk register).» 03, «funding gap» bandidagi bo'sh joydan oldin: «We plan to ask the regional administration to fund the centre for 12 months from March 2027; this request has not been submitted. If it is granted, overlapping costs will be charged only once.» 01 dagi qatorga: «Hokimlikka taklif (2027-yil mart – 2028-yil fevral, 241 mln so'm, yuborilmagan) va davlat granti (2027-yil avgust – 2028-yil mart) bilan ham ustma-ust: loyiha yutsa, bir oyning xarajati bitta manbadan, xodim vaqti tabel bilan.»"
     },
     {
       "fayl": "04-mantiqiy-ramka.md",
-      "joy": "«Inclusion targets», I1; 03, 6-bo'lim (I1) va 9-bo'lim («Women»); 07, «If we see» jadvali",
-      "muammo": "Ayollar ulushi faqat klinika o'rinlariga qo'yilgan: yadroda rejalangan 455 tashrifdan 80 tasi. Mahalliy qaror muhokama qilinadigan uchrashuv va tuman sessiyalari uchun maqsad yo'q, holbuki jins bo'yicha ma'lumot baribir yig'iladi (07, 3.3). Birinchi bahoda aytilmagan edi.",
-      "tavsiya": "I1 (03 va 04): «Share of women in clinic places; among people in meetings and district sessions», maqsad: «at least 50%; at least 40%». 03, 9-bo'lim, «Women» ga: «We also aim for at least 40% women among people in meetings and district sessions (our proposal, to be checked after the month 3 survey).» 07 jadvaliga: «| women are fewer than 40% of people in meetings or district sessions | change the time, place or invitation channel for the next event |»."
-    },
-    {
-      "fayl": "02-konsept-nota.md",
-      "joy": "8-bo'lim; 03, 15-bo'lim, «What would need money»; 00, «Baho» qatori",
-      "muammo": "Mayda nomuvofiqliklar. Qisqa xizmatning oylik narxi 02 da €1,280, 03 va 05 da €1,278. 03 dagi «nobody has promised it yet» faktlar.yaml da yo'q gap, 05 dagi ibora aniqroq. 00 dagi «Baho» qatori shu natijadan keyin eskirdi.",
-      "tavsiya": "02: «A reduced service would cost about €1,278 a month. Fees might cover about 35%, an estimate we have not tested;». 03: «and nobody has promised it yet» o'rniga «and has no confirmed source yet». 00: «| Baho | ikkinchi baho: 74 ball (chegara 75), majburiy tekshiruvlar bajarilgan; «Hamkorlik maydoni» natijalari yozilsa 76, hamma ma'lumot to'ldirilsa ≈ 86 (baholovchi hisobi) |»."
+      "joy": "Outcome 2; 03, 6-bo'lim jadvali; 07, ko'rsatkichlar jadvali",
+      "muammo": "2-natijaning yagona ko'rsatkichi yuborilgan arizalar soni (2a). Klinika ariza sifatini oshirganini hech narsa o'lchamaydi: to'liq bo'lmagan yoki shartga mos kelmaydigan ariza ham sanaladi.",
+      "tavsiya": "04 va 03 ga qator: «2b. Submitted applications that pass the funder's formal check, where the funder reports it», baseline 0, target «at least 80%» (both packages). 07 ga: «| 2b | Applications that pass the formal check | accepted as complete and eligible, divided by submitted applications for which the funder reports a result | funder's letter or published list | six months after each clinic | coordinator | place |». 04 «Notes» ga: «The 80% is our assumption; the first two clinics will test it.»"
     }
   ],
   "egasidan_kerak": [
-    "«Hamkorlik maydoni»: shartnoma va tugash sanasi, yakuniy hisobot qabul qilinganmi, markazni hozir kim yuritadi, jihozlar ro'yxati (03, 2-bo'lim, «Dates»; 02, 5-bo'lim; 05; 08; SAVOLLAR, 2-savol). Hisobot qabul qilingan bo'lsa: salohiyat +2.",
-    "Markazdan foydalangan NNT va odamlar, o'tgan seminarlar soni, imzo varaqlari bilan (03, 2-bo'lim, «Results»; 02, 5-bo'lim; 04). To'ldirilsa: salohiyat +2.",
-    "Bo'linma alohida yuridik shaxsmi (03, 2-bo'lim; 08; SAVOLLAR, 2-savol). Aniqlansa: salohiyat +1. Alohida bo'lsa, arizadagi o'rnini yurist va yetakchi bilan hal qiling.",
-    "Oxirgi uch yillik byudjet va xodimlar soni (03, 2-bo'lim; SAVOLLAR, 4- va 5-savollar). To'ldirilsa: salohiyat +1.",
-    "To'qqiz ichki siyosatni boshqaruv organi 20-yanvargacha tasdiqlashi, bayonnoma bilan (03, 2-bo'lim; 09, 13-qator). Tasdiqlansa: salohiyat +1; faqat oyi yozilsa: 0.",
-    "Toshkent viloyati va Nurafshondagi NNTlar soni, Adliya vazirligidan (02, 2-bo'lim; 03, 4-bo'lim). To'ldirilsa: muammo +1.",
-    "NNTlardan olingan o'nga yaqin taklif nima haqida edi (03, 4-bo'lim, «Signs of demand»). To'ldirilsa: muammo +1.",
-    "Uchrashuvlarga rozi idoralar, yaxshisi hokimlikdan bir betlik xat (03, 7-bo'lim; 09, 20-qator). To'ldirilsa: yondashuv +1.",
-    "Joy 24 oyga berilishi haqida xat, zinasiz kirish va qulay hojatxona bormi, loyiha boshlanguncha markazni kim to'laydi (09, 12-qator; 03, 2- va 9-bo'limlar). To'ldirilsa: yondashuv +1.",
-    "Ustav va joy kelishuvi haq olishga yo'l qo'yadimi (03, 15-bo'lim). «Ha» bo'lsa: tasir +1.",
-    "Koordinator maoshi bo'yicha qaror: 7 mln so'm qoladimi yoki oshiriladimi (05, «Notes»; 08, 12-qator). Oshirilib, jami qayta hisoblansa: byudjet +1 (hisobga qo'shilmagan).",
-    "Yo'riqnoma (Guidelines) va, bo'lsa, tuzatish fayli, `kirish/` ga, 23-dekabrda. Shartlar taxminimizga mos chiqsa: moslik +1, shakl +1 (hisobga qo'shilmagan). Mos chiqmasa, 02–06 qayta hisoblanadi.",
-    "O'z hissa va zaxira: «yo'q» yoki summa va manbasi (01; 05, «Notes»; 03, 18-bo'lim; SAVOLLAR, 9-savol). Summa bo'lsa: byudjet +1 (hisobga qo'shilmagan).",
-    "Oldingi grantlar va aniq nomzodlar, repoga ism emas, lavozim va tajriba (03, 2- va 8-bo'limlar; SAVOLLAR, 7-savol). Bo'lsa: salohiyat +1 (hisobga qo'shilmagan); bo'lmasa «none» deb yozing.",
-    "Ball qo'shmaydi, lekin usiz yuborib bo'lmaydi: yetakchi nomi, xat sanasi va aloqa (02, 03, 10); ustav maqsadi va ro'yxatdan o'tkazgan organ (03, 2- va 13-bo'limlar); markazlar nomi, raisning vazifasi, ularga bog'liq bo'lmagan a'zolar soni (03, 11-bo'lim); himoya va ma'lumotlar mas'uli (03, 10-bo'lim; 07).",
-    "Umumiy hisob (taxminan, ±2): hozir 74, o'tish chegarasi 75. Qolgan 7 ta matn tavsiyasi ballni deyarli o'zgartirmaydi (74–75): asosiy kamchilik matnda emas, dalilda. Birinchi ikki banddan bittasi to'ldirilsa 76. Birinchi o'n band to'liq bo'lsa 86 (salohiyat 12, muammo 9, yondashuv 19, tasir 12)."
+    "«Hamkorlik maydoni»: shartnoma, tugash sanasi, qabul qilingan yakuniy hisobot, markazni hozir kim yuritishi (03, 2-bo'lim). Salohiyat +2.",
+    "Foydalanuvchilar va seminarlar soni, imzo varaqlari bilan (13 ta TAXMIN sonning bir qismi). Salohiyat +2. 20-yanvargacha yozuv topilmasa, namuna son o'rniga «not yet documented» yozing: namuna son yetakchiga ketmasin.",
+    "Bo'linma alohida yuridik shaxsmi (03, 2-bo'lim). Salohiyat +1.",
+    "Uch yillik byudjet, xodimlar, boshqaruv tarkibi. Salohiyat +1.",
+    "To'qqiz siyosatni 20-yanvargacha tasdiqlash. Salohiyat +1.",
+    "Viloyat va Nurafshondagi NNTlar soni (Adliya vazirligi). Muammo +1.",
+    "NNTlardan kelgan takliflarning mavzulari va soni. Muammo +1.",
+    "Uchrashuvlarga rozi idoralar, hokimlik xati. Yondashuv +1.",
+    "Joyni 24 oyga berish xati, kirish qulayligi, loyihagacha markazni kim to'lashi. Yondashuv +1.",
+    "Ustav va joy kelishuvi haq olishga yo'l qo'yadimi. Ta'sir +1.",
+    "Hokimlikka taklif va davlat granti yuboriladimi (ustma-ustlik matni shunga qarab qisqaradi). Ball hisobiga qo'shilmagan.",
+    "Ball qo'shmaydi, lekin yuborishdan oldin shart: yetakchi, aloqa, ustav maqsadi, ro'yxatdan o'tkazgan organ, markazlar nomi, mas'ul shaxslar, yo'riqnoma (Guidelines) fayli `kirish/` ga.",
+    "Umumiy hisob (taxminan, ±2): hozir 73 → faqat matn 74 → faqat egasi ma'lumoti 85 → ikkalasi 86. Matnning o'zi 75 ga yetkazmaydi."
   ],
-  "tekshirilgan": "2026-12-22",
-  "urinish": 2
+  "tekshirilgan": "2026-12-29",
+  "urinish": 3
 }

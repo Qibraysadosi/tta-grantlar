@@ -80,9 +80,10 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 
 ## 2026-12-28 19:04–20:40 UTC (29-dekabr, Toshkent) · asosiy (9-sikl)
 - Egasi: «Davom ettir», muddat 5-yanvar 06:00 gacha uzaytirildi («Ha»), ko'proq yordamchiga va taxminiy sonlarga ruxsat berdi (27–29-qarorlar).
-- G6: 30 to'plamdan 29 tasi yozilib, mustaqil baholandi. Bu siklda yozilgani: 203-son buyurtma (68), davlat subsidiyasi (68), «Yoshlar daftari» (71), 341-son subsidiya (70), «Kelajak kasblari» (72), BMT Taraqqiyot dasturi (67), Xalqaro migratsiya tashkiloti (65), ijtimoiy buyurtma 2027, HundrED (53), olti raqamli dastur (73), Dubai Cares (64), Schneider Electric (61). Yakunlangani: K01 (69), Latviya (67), korrupsiyaga qarshi (70), «Ayollar daftari» (68).
+- G6: 30 to'plamdan 29 tasi yozilib, mustaqil baholandi. Bu siklda yozilgani: 203-son buyurtma (68), davlat subsidiyasi (68), «Yoshlar daftari» (71), 341-son subsidiya (70), «Kelajak kasblari» (72), BMT Taraqqiyot dasturi (67), Xalqaro migratsiya tashkiloti (65), ijtimoiy buyurtma 2027 (74), HundrED (53), olti raqamli dastur (73), Dubai Cares (64), Schneider Electric (61). Yakunlangani: K01 (69), Latviya (67), korrupsiyaga qarshi (70), «Ayollar daftari» (68).
 - Taxminiy sonlar tizimi: 29 ta son bitta jadvalda, matnda `[TAXMIN …]` belgisi, `tools/aniqlash.py` ularni bir yo'la almashtiradi.
 - 19 to'plamdan ichki izohlar tozalandi; umumiy jadval `arizalar/README.md`.
+- Uchinchi baho: raqamli dasturlar 73, Yevropa Ittifoqi 73, ijtimoiy buyurtma 74. Matn bilan yetadigan chegara 74–75 ekani uch marta tasdiqlandi, qolgani egasi ma'lumoti.
 - G7: TOP-20, 15 harakat va strategiyaning yangi nusxalari; hisobotlar mustaqil solishtirildi.
 - Tekshiruv: 5 davlat yozuvi (kelajak-kasblari, vm-405, bandlik jamg'armasi, daftar, iom) birinchi tekshiruvdan o'tdi; K08 uchun onlayn kurslar ko'rigi.
 - Veb-so'rovlar: 19.

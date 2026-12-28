@@ -177,7 +177,7 @@ Dastlabki kasblar, har biri ikki guruh: sartaroshlik; vizaj; tikuvchilik; ofis d
 
 **1.5. Qatnashish sharoiti.**
 
-- *Bolalar xonasi* — ikki manzilda, har birida bir vaqtda 10 bolagacha. Avval tuman bog'chasi bilan kelishiladi, bo'lmasa xona rais bilan bog'liq bo'lmagan markazda ochiladi. Yonida doim ikki tekshirilgan katta odam: loyiha to'laydigan qarovchi va bog'cha yoki markaz xodimi.
+- *Bolalar xonasi* — ikki manzilda, har birida bir vaqtda 10 bolagacha. Avval tuman bog'chasi bilan kelishiladi, bo'lmasa xona rais bilan bog'liq bo'lmagan markazda ochiladi. Yonida doim ikki tekshirilgan katta odam: loyiha to'laydigan qarovchi va bog'cha yoki markaz xodimi. Xona dars joyi bilan bir binoda yoki piyoda 10 daqiqagacha bo'ladi. Shu sababli bir oqim guruhlarining darsi ikki bolalar xonasi atrofiga jamlanadi. Xona amaliyot kunlari ham ishlaydi: smetadagi 10 xona/oy har oqimning 10 hafta darsi va 1 hafta amaliyotini taxminan qoplaydi.
 - *Yo'lkira* — transport bilan keladigan 100 nafargacha qatnashchiga, kelgan kuni uchun 15 000 so'm.
 - *Moslashuv* — zinasiz kirish markaz uchun shart, ostona qolgan joyga ko'chma pandus; bitta guruhga to'liq imo-ishora tarjimasi; 10 kishiga yordamchi vosita.
 - *Sug'urta* — hamma qatnashchiga, kurs va amaliyot davriga.
@@ -198,7 +198,7 @@ Dastlabki kasblar, har biri ikki guruh: sartaroshlik; vizaj; tikuvchilik; ofis d
 **2.3. Asbob va o'z ishini boshlash.** Sartaroshlik, vizaj va tikuvchilik guruhlarida 90 kishi birinchi haftada tilxat bilan asbob to'plamini oladi va u bilan o'qiydi. Kursni tugatsa — o'ziniki (72 ta kutiladi), tashlab ketsa — qaytaradi. Maslahatchi o'zini o'zi band qilgan sifatida ro'yxatdan o'tish, narx va birinchi mijozlar bo'yicha yordam beradi.
 *Mas'ul:* rahbar, maslahatchilar. *Vaqti:* 3-, 5- va 8-oy.
 
-**2.4. Kuzatuv.** Maslahatchi har bitiruvchi bilan oyda kamida bir marta gaplashadi: ish bormi, nima to'sayapti, qaysi bo'sh o'ringa yo'llash mumkin. Bolalar xonasi yopilgach, qarov yana to'siq bo'lib qolmasin: bog'chaga joylashtirish masalasi kurs davridayoq ko'riladi.
+**2.4. Kuzatuv.** Maslahatchi har bitiruvchi bilan oyda kamida bir marta gaplashadi: ish bormi, nima to'sayapti, qaysi bo'sh o'ringa yo'llash mumkin. Bolalar xonasi yopilgach, qarov yana to'siq bo'lib qolmasin: bog'chaga joylashtirish masalasi kurs davridayoq ko'riladi. 9-oyda maslahatchi ish topmagan har bitiruvchi bilan yakuniy suhbat o'tkazadi, bir betlik keyingi qadam rejasini beradi va uning roziligi bilan ma'lumotini tuman bandlik bo'limiga topshiradi.
 *Mas'ul:* maslahatchilar. *Vaqti:* 5–9-oy.
 
 ### 3-natija: natija tekshiriladi va buyurtmachiga qoladi
@@ -224,14 +224,14 @@ Tajriba: loyiha rahbari loyiha yuritishda [TAXMIN 4 · rahbar_tajriba] yil, buxg
 | Hamkor | Vazifasi | Puli |
 |---|---|---|
 | Buyurtmachi organ | markazlar tanlovida kuzatuvchi, ish beruvchilarni uchrashuvga chaqirish | yo'q |
-| Tuman bandlik bo'limi | vaucher ro'yxatini solishtirish, bo'sh ish o'rinlari | yo'q |
+| Tuman bandlik bo'limi | vaucher ro'yxatini solishtirish, bo'sh ish o'rinlari, ish topmagan bitiruvchilarni qabul qilish | yo'q |
 | Mahallalar | e'lon, uydan chiqmaydigan ayollarga xabar | yo'q |
 | Nogironligi bor shaxslar tashkiloti | qabul hay'ati, tarjimon va moslashuv maslahati | tarjimon haqi smetadagi tarjimon satridan |
 | Tuman bog'chasi | bolalar xonasi, ikkinchi katta odam | qarovchi haqi smetadagi qarovchi satridan |
 | Kamida 8 ish beruvchi | amaliyot, «ish kuni», bo'sh o'rinlar | faqat ustoz haqi, smetadagi ustoz satridan |
 | Ishga joylashtirish tajribasi bor tashkilot | maslahatchilarni o'rgatadi, ish beruvchilar bilan aloqasini ochadi | alohida pul yo'q; maslahatchilardan biri shu tashkilotdan olinishi mumkin (maslahatchi satridan) |
 
-**Kimni olamiz.** Rahbar: kamida 3 yil loyiha yuritgan, davlat yoki donor puliga hisobot topshirgan. Maslahatchilardan kamida bittasi: 2 yil ishga joylashtirish yoki kadrlar bo'limida ishlagan. Buxgalter: kamida 3 yil nodavlat tashkilot yoki byudjet hisobini yuritgan. Himoya mas'uli: [EGASI TO'LDIRADI: assotsiatsiyadagi lavozimi, bolalar yoki ayollar bilan ish tajribasi]. Shu talabga mos kelmagan nomzod tayinlanmaydi.
+**Kimni olamiz.** Rahbar: kamida 3 yil loyiha yuritgan, davlat yoki donor puliga hisobot topshirgan. Maslahatchilardan kamida bittasi: 2 yil ishga joylashtirish yoki kadrlar bo'limida ishlagan. Buxgalter: kamida 3 yil nodavlat tashkilot yoki byudjet hisobini yuritgan. Himoya mas'uli: [EGASI TO'LDIRADI: assotsiatsiyadagi lavozimi, bolalar yoki ayollar bilan ish tajribasi]. U ishga haftasiga kamida [EGASI TO'LDIRADI: soat] ajratadi, rais va bog'liq markaz xodimi emas, birinchi oqimdan oldin boshqaruv organi qarori bilan tayinlanadi (taklif). Vazifasi: har bolalar xonasiga ikki haftada bir marta borish, xodimlarga yo'riqnoma, shikoyat raqami va qutisini yuritish. Shu talabga mos kelmagan nomzod tayinlanmaydi.
 
 Yozma roziliklar: [EGASI TO'LDIRADI: qaysi hamkor xat bergan va sanasi; topshirishdan oldin kamida bandlik bo'limi, bog'cha, nogironligi bor shaxslar tashkiloti, ishga joylashtirish tajribasi bor tashkilot va uch ish beruvchi].
 
@@ -252,7 +252,7 @@ Har kasb — alohida lot, ikki guruh. Bitta markaz ko'pi bilan uch lot oladi, sh
 
 ### 8.2. Shart va baho
 
-**Markaz uchun shartlar:** ta'lim faoliyatiga litsenziya yoki xabarnoma; tumanda o'quv xonasi (o'ziniki yoki ijarada), zinasiz kirish va hojatxona; qishda isitish va elektr uzilganda zaxira manba; bolalar uchun alohida xona yoki bog'chaga yaqin joy; oldingi natijasi (boshlagan, tugatgan, ishlayotganlar soni); 4.5-banddagi majburiyatga yozma rozilik.
+**Markaz uchun shartlar:** ta'lim faoliyatiga litsenziya yoki xabarnoma; tumanda o'quv xonasi (o'ziniki yoki ijarada), zinasiz kirish va hojatxona; qishda isitish va elektr uzilganda zaxira manba; dars xonasi loyihaning ikki bolalar xonasidan biriga piyoda 10 daqiqagacha (manzillar e'londa yoziladi); oldingi natijasi (boshlagan, tugatgan, ishlayotganlar soni); 4.5-banddagi majburiyatga yozma rozilik.
 
 **Baho, 100 ball:** o'qituvchi tajribasi va oldingi natija — 35; amaliyot bazasi — 25; narx — 20; masofa, bolalar uchun sharoit va kirish — 20.
 
@@ -289,7 +289,7 @@ Bog'liqlik markazlar tanlovi e'lonida ham, bayonnomada ham yoziladi.
 
 To'liq ro'yxat — Xavflar ilovasida. Loyihani uch narsa yiqitishi mumkin:
 
-- **vaqt ketadi, pul kechikadi:** muddat qaror kunidan sanaladi, 1–2-oydagi ish haqi, 39 750 000 so'm (TAXMINIY), uchun pul kelguncha hozircha manba yo'q: [EGASI TO'LDIRADI: qaysi manbadan to'lanadi yoki shartnomalar birinchi to'lov kunidan tuziladi];
+- **vaqt ketadi, pul kechikadi:** muddat qaror kunidan sanaladi, pul shartnomadan keyin keladi. Taklif (boshqaruv organi tasdiqlagach): mehnat shartnomalari birinchi to'lov kunidan tuziladi, 1–8-hafta ishlari shu kundan sanaladi; kechikish ikki haftadan oshsa, platforma orqali muddatni uzaytirish so'raladi;
 - **ish beruvchi topilmaydi:** kelishuvsiz yollanma kasb ochilmaydi, o'rniga talab bori olinadi;
 - **vaucher bilan ustma-ust to'lov:** uch tekshiruv va markaz pulini ushlab qolish (4.5-band).
 
@@ -303,7 +303,7 @@ To'liq ro'yxat — Xavflar ilovasida. Loyihani uch narsa yiqitishi mumkin:
 | Bolalar xonasi jihozi va pandus, 20 000 000 so'm | xona ochilgan bog'cha yoki bog'liq bo'lmagan markazda, bepul foydalanishga | saqlash — qabul qilgan tashkilotda; shartnomada mulk haqidagi qoida bo'lsa, o'sha ustun |
 | Maslahatchi, yo'lkira, qarovchi | **to'xtaydi** | hozircha manba yo'q |
 
-Oxirgi satr bo'yicha va'da bermaymiz: bu xizmatlar buyurtmasiz davom etmaydi. Ularga eng yaqin pul — keyingi buyurtma, vaqt ham bunga yetadi. Loyiha 2027-yil avgustda boshlansa, 1-oqim bo'yicha uch oylik natija 2028-yil mart oxirida tayyor bo'ladi, organ esa yangi buyurtmani 15-maygacha yuboradi. Qaysi kasb ish bergani va bir kishi qancha turgani o'shanda qo'lida bo'ladi.
+Oxirgi satr bo'yicha va'da bermaymiz: bu xizmatlar buyurtmasiz davom etmaydi. Ularga eng yaqin pul — keyingi buyurtma, vaqt ham bunga yetadi. Loyiha 2027-yil avgustda boshlansa, 1-oqim bo'yicha uch oylik natija 2028-yil mart oxirida tayyor bo'ladi, organ esa yangi buyurtmani 15-maygacha yuboradi. Qaysi kasb ish bergani va bir kishi qancha turgani o'shanda qo'lida bo'ladi. 9-oyda ish topmagan bitiruvchi bandlik bo'limiga topshiriladi (2.4-ish). Bu topshirish qo'shimcha pul talab qilmaydi; bandlik bo'limining qabul qilishi yozma kelishiladi.
 
 ## 12. Monitoring va hisobot
 

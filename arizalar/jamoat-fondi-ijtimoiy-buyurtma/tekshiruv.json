@@ -18,61 +18,55 @@
     "shakl": true
   },
   "kuchli_tomonlar": [
-    "Hisob toza (skript): 25 satr, 770 290 000 so'm, md va csv bir xil; 00, 02, 03, 05 dagi jami bir xil; 26,0 / 29,3 / 36,8 / 44,2 foiz to'g'ri.",
-    "Ikki marta to'lovga qarshi shartlar 03, 04, 07, 08 (va 02) da bir xil: 12 oy, hozir ham ishsiz, boshqa kasb, ko'pi bilan 30 nafar, alohida satr.",
-    "Vaucher hududi haqidagi gap fond yozuvi (kasbga-oqitish-vaucheri.md, qarorning 1-bandi) bilan mos; lex.uz bu tekshiruvda ochilmadi. Tumanda ishlashi noma'lum deb ochiq yozilgan.",
-    "Rais bilan bog'liqlik ochiq va chegaralangan; «ishlayotgan» ta'rifi qattiq, chegara qiymatlar va taqqoslash guruhi bor.",
-    "Tekshirilgan raqamlar (41,2/57,5; 19,3/14,2; 1 mln ish; 9 foiz punkti, S18; 7,1 mln) raqamlar bankiga mos.",
-    "Oldingi 12 kamchilikdan 11 tasi matnda bajarilgan; 7-si qisman: uch buyurtma (15/4, 15/17, 15/22) sahifasi hali ko'rilmagan, faqat qoida yozilgan."
+    "Hisob toza (skript): 25 satr, 770 290 000 so'm, md va csv bir xil, hammasida TAXMINIY belgisi; 26,0 / 29,3 / 36,8 / 44,2 foiz to'g'ri.",
+    "Raqamlar bankiga mos: 41,2/57,5; 19,3/14,2; 1 mln ish o'rni; 17,0→5,8 va 9 foiz punkti; 7,1 mln so'm. 75 foiz K03 va konsepsiya-raqamlari bilan mos. J-PAL sonlari konsepsiyalardagi yozuv bilan mos; asl manbalar bu tekshiruvda ochilmadi.",
+    "Rais bilan bog'liqlik ochiq, cheklangan va «taklif» deb yozilgan; vaucher bilan ikki marta to'lovga qarshi shartlar aniq.",
+    "«Ishlayotgan» ta'rifi qattiq, mustaqil tekshiruv, chegara qiymatlar va zaxiradagilar bilan taqqoslash bor.",
+    "Shakl ko'rilmagani 01-faylda ochiq aytilgan; [TAXMIN] sonlar belgilangan.",
+    "Oldingi baholashdagi 6 kamchilikdan 5 tasi bajarilgan (tasdiqlanmagan tartib, xat, smeta ichki yozuvlari, tekshiruvchini tanlash, 3.2 dagi ziddiyat); uch buyurtma sahifasi hali ko'rilmagan."
   ],
   "zaif_tomonlar": [
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "8.3-band, «Shuning uchun:» satri va 3, 7, 10-shartlar; 06-fayl «A qism» jadvali; 02-fayl 5-bo'lim",
-      "muammo": "Boshqaruv organi va rahbar roziligi kerak bo'lgan tartib tasdiqlangandek yozilgan: shartnomani kim imzolaydi, rahbarni kim tayinlaydi, kasb va tumanni kim tanlaydi. 00-fayl egasidan rozilikni endi so'rayapti; bayonnoma yo'q.",
-      "tavsiya": "03, 8.3: «Shuning uchun:» o'rniga «Shuning uchun quyidagi tartib taklif qilinadi; u boshqaruv organi tasdiqlagach kuchga kiradi [EGASI TO'LDIRADI: bayonnoma sanasi va raqami]. Tasdiqlanmasa, bog'liq markazlar tanlovga qo'yilmaydi:». 02-fayl, 5-bo'lim, «Qaror raissiz qabul qilinadi» o'rniga «Qaror raissiz qabul qilinishi taklif qilinadi (boshqaruv organi tasdiqlagach)». 06, yanvar–fevral satri: «tuman bo'yicha taklif tayyorlash», Kim: «rais sonlarni yig'adi»; mart satri: «boshqaruv organi 8.3-tartibni tasdiqlaydi, markazlarga aloqasi yo'q a'zolar tumanni tanlaydi, xat to'ldiriladi»."
-    },
-    {
-      "fayl": "10-kuzatuv-xati.md",
-      "joy": "ikkinchi va uchinchi xatboshi orasi; 1-ilova, «Muddat» satri",
-      "muammo": "Xat hokimlikni to'liq ishontirmaydi: asosiy qismida natija ham, summa ham, bola qarovi va yo'l to'sig'i ham yo'q (faqat ilovada). Vaucher tizimi shu viloyatda ishlashi noma'lumligi aytilmagan, xat esa uni ishlayapti deb ko'rsatadi. 4 oylik variantda 48 nafar loyiha yakunida emas, ikki oy keyin sanalishi ilovada yo'q.",
-      "tavsiya": "Ikkinchi xatboshi oxiriga: «Vaucher tizimi 2025-yilda Toshkent shahri va Samarqand viloyatida sinalgan; tumanda u qaysi sanadan berilishini bandlik bo'limidan aniqlash kerak. Vaucher kurs xarajatini qoplaydi, lekin bolaga qarash va yo'l ko'pincha ayolning o'ziga qoladi. Taklifimiz: kurs tumanning o'zida, bolalar xonasi va yo'lkira bilan, keyin ishga yo'llash. Reja (TAXMINIY): 150 kishidan 120 nafari kursni tugatadi, yakunda 48 nafari, olti oydan keyin kamida 36 nafari ishlaydi; qiymati 800 mln so'mgacha.» 1-ilova «Muddat» oxiriga: «4 oylik variantda 48 nafar yakundan ikki oy keyin sanaladi»."
-    },
-    {
-      "fayl": "05-byudjet.md",
-      "joy": "«Fond qoidalari» jadvali, 1-, 2- va 4-izohlar (topshiriladigan smeta ilovasi)",
-      "muammo": "Ilovada ichki yozuvlar qolgan: «ko'rilgan bandlari bo'yicha», «800 000 000 so'm deb olindi», «44,2 foiz chiqib, chegaradan oshadi», «ariza berilmaydi». Komissiya buni o'zi shubha qilayotgan ariza deb o'qiydi.",
-      "tavsiya": "4-izohda «Buyurtma puli bilan» gapidan izoh oxirigacha o'chiriladi va 01-faylning «Ichki eslatmalar» bo'limiga ko'chiriladi; o'rniga: «Markazga xizmat haqi shartnoma va fond tartibiga muvofiq to'lanadi.» 2-izohdagi «Ular ham yakka shaxsga...» gapi ham 01 ga ko'chiriladi. Jadval ustidagi gap: «Buyurtma nizomining talablari bo'yicha.»; summa satri: «770 290 000 so'm, buyurtma summasi doirasida»."
+      "joy": "6-bo'lim, 1.5-ish «Bolalar xonasi»; 8.2-band «Markaz uchun shartlar»",
+      "muammo": "Bolalar xonasi ikki manzilda, darsni esa beshtagacha markaz o'z manzilida o'tishi mumkin. Boshqa manzildagi onaga xona yordam bermaydi, asosiy to'siq yechilmay qoladi. Amaliyot kunlari xona ishlashi ham yozilmagan.",
+      "tavsiya": "1.5, «Bolalar xonasi» bandi oxiriga: «Xona dars joyi bilan bir binoda yoki piyoda 10 daqiqagacha bo'ladi. Shu sababli bir oqim guruhlari ko'pi bilan ikki manzilga jamlanadi. Xona amaliyot kunlari ham ishlaydi: smetadagi 10 xona/oy har oqimning 10 hafta darsi va 1 hafta amaliyotini qoplaydi.» 8.2 shartlariga: «dars xonasi loyihaning ikki bolalar xonasidan biriga piyoda 10 daqiqagacha (manzillar e'londa yoziladi)»."
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "6-bo'lim, 3.1-ish; 05-fayl D3, D4",
-      "muammo": "Mustaqil tekshiruvchi, sinov eksperti va auditorni kim tanlashi yozilmagan. Rais tanlasa, natija va bog'liq markaz ustidan tekshiruv mustaqil bo'lmaydi; buyurtmachi vakili buni birinchi so'raydi.",
-      "tavsiya": "3.1 oxiriga: «Taklif (boshqaruv organi tasdiqlagach): tekshiruvchi, sinov eksperti va auditorni markazlarga aloqasi yo'q a'zolar tanlaydi va shartnomasini tasdiqlaydi. Ular raisning qarindoshi emas, bog'liq markazlarda ishlamaydi va ulardan haq olmaydi.»"
+      "joy": "7-bo'lim, vazifalar jadvali, «Himoya mas'uli» va «Kimni olamiz»",
+      "muammo": "Ikki bolalar xonasi, shikoyat va zo'ravonlik xabarlari loyihadan haq olmaydigan, kimligi va vaqti noma'lum odamga yuklangan. Ekspert buni bajarilmaydigan va'da deb ko'radi.",
+      "tavsiya": "«Kimni olamiz»dagi himoya mas'uli gapidan keyin: «U ishga haftasiga kamida [EGASI TO'LDIRADI: soat] ajratadi, rais va bog'liq markaz xodimi emas, birinchi oqimdan oldin boshqaruv organi qarori bilan tayinlanadi (taklif). Vazifasi: har bolalar xonasiga ikki haftada bir marta borish, xodimlarga yo'riqnoma, shikoyat raqami va qutisini yuritish.»"
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "3.2-band, «Vaucher yetgan joyda bu loyiha kerak emas» gapi",
-      "muammo": "Gap jadvalning to'rtinchi satriga zid: u yerda vaucher olishi mumkin, lekin bola yoki yo'l sabab qatnay olmaydigan odam ham loyihaga olinadi. Ekspert «unda nega?» deb so'raydi.",
-      "tavsiya": "«Vaucher yetgan joyda bu loyiha kerak emas. Lekin u to'rt guruhga yetmaydi» o'rniga: «Vaucherdan foydalana oladigan odamga loyiha kurs haqini to'lamaydi. Loyiha vaucher yetmaydigan yoki undan foydalana olmaydigan to'rt guruh uchun»."
+      "joy": "10-bo'lim, «vaqt ketadi, pul kechikadi» bandi; 06-fayl «Pul kechiksa»",
+      "muammo": "Topshiriladigan matnda 39 750 000 so'm ish haqiga «hozircha manba yo'q» deyilgan va yechim tanlanmagan. Buyurtmachi loyiha vaqtida boshlanishiga ishonmaydi.",
+      "tavsiya": "Egasining alohida manbasi bo'lmasa (u rozi bo'lsa), band shunday yozilsin: «muddat qaror kunidan sanaladi, pul shartnomadan keyin keladi. Mehnat shartnomalari birinchi to'lov kunidan tuziladi, 1–8-hafta ishlari shu kundan sanaladi; kechikish ikki haftadan oshsa, platforma orqali muddatni uzaytirish so'raladi;». 06-faylda ham shu variant qoldirilsin."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "11-bo'lim, jadvaldan keyingi xatboshi; 6-bo'lim, 2.4-ish",
+      "muammo": "Maslahatchi to'xtagach, ishsiz qolgan bitiruvchi bilan nima bo'lishi yozilmagan. Barqarorlik «yangi buyurtma bo'lsa» degan umidga tayanadi.",
+      "tavsiya": "2.4 oxiriga: «9-oyda maslahatchi ish topmagan har bitiruvchi bilan yakuniy suhbat o'tkazadi, bir betlik keyingi qadam rejasini beradi va uning roziligi bilan ma'lumotini tuman bandlik bo'limiga topshiradi.» 11-bo'limga: «Bu topshirish qo'shimcha pul talab qilmaydi; bandlik bo'limining qabul qilishi yozma kelishiladi.» Bandlik bo'limi xatiga (7-bo'lim roziliklari) shu band qo'shilsin."
     },
     {
       "fayl": "01-talablar.md",
       "joy": "«Uch oldingi buyurtma (hali ko'rilmagan)»",
-      "muammo": "9 oylik muddat va 40 foizlik maqsad hali taxmin: ma'lum yagona muddat 4 oy. Matn tuzatish bilan yopilmaydi, sahifalarni ochish kerak.",
-      "tavsiya": "Boshqaruvchi 15/4, 15/17, 15/22 sahifalaridan muddat, g'olib va talab qilingan natijani jadvalga yozadi; uchalasi dekabrgacha bo'lsa, 03, 04, 06 da 4 oylik reja asosiy qilinadi."
+      "muammo": "9 oylik muddat va 40 foizlik bandlik maqsadi taxmin; ma'lum yagona buyurtma muddati 4 oy. Bu matn tuzatish bilan yopilmaydi.",
+      "tavsiya": "Internetga chiqa oladigan ishchi 15/4, 15/17, 15/22 sahifalaridan muddat, g'olib va talab qilingan natijani jadvalga yozsin. Uchalasi dekabrgacha tugagan bo'lsa, 03, 04, 06-fayllarda 4 oylik reja asosiy qilinsin."
     }
   ],
   "egasidan_kerak": [
     "«Hamkorlik maydoni» tugagan sana, hisobot qabul qilingani va yopilgani hujjati, foydalanganlar soni: salohiyat +2 (usiz platforma to'sishi mumkin).",
-    "Xodimlar, byudjet, rahbar, buxgalter, maslahatchilar tajribasi; kasbga o'qitish bo'yicha o'z tajribasi: salohiyat +2.",
+    "Xodimlar, byudjet, rahbar, buxgalter, maslahatchilar va himoya mas'uli tajribasi; kasbga o'qitishdagi o'z tajribasi: salohiyat +2.",
     "Tuman, bandlik bo'limining besh soni (vaucher shu tumanda ishlaydimi), 10 ayol suhbati: muammo +2, moslik +1.",
     "Bandlik bo'limi, bog'cha, nogironlar tashkiloti, ishga joylashtirish tashkiloti va uch ish beruvchi xatlari: salohiyat +1, yondashuv +1.",
-    "Bog'liq markazlar, raisning vazifasi, aloqasiz a'zolar; 8.3-tartibni va 3.1 tekshiruvchi tanlovini tasdiqlagan boshqaruv organi bayonnomasi: salohiyat +1.",
-    "Narx takliflari va yozma natura hissasi: byudjet +1.",
-    "1–2-oy ish haqi (39 750 000 so'm) manbai; ustav bandi; arizani assotsiatsiya yoki bo'linma berishi: ball qo'shmaydi, lekin usiz ariza yoki boshlanish to'xtashi mumkin.",
-    "UMUMIY HISOB: hozir 74 → faqat matn tuzatilsa 76 → faqat egasi ma'lumoti to'ldirilsa 85 → ikkalasi 87 (ma'lumot yaxshi chiqsa; taxminiy baho)."
+    "Bog'liq markazlar, raisning vazifasi, aloqasiz a'zolar; 8.3 va 3.1 tartibini tasdiqlagan boshqaruv organi bayonnomasi: salohiyat +1.",
+    "Narx takliflari va yozma natura hissasi (20 foizga yaqin): byudjet +1.",
+    "1–2-oy ish haqi manbai, ustav bandi, arizani assotsiatsiya yoki bo'linma berishi: ball qo'shilmaydi, lekin usiz ariza yoki boshlanish to'xtashi mumkin.",
+    "UMUMIY HISOB: hozir 74 → faqat matn tuzatilsa 75 (chegarada, kafolat emas) → faqat egasi ma'lumoti to'ldirilsa 85 → ikkalasi 86 (ma'lumot yaxshi chiqsa; taxminiy baho)."
   ],
   "tekshirilgan": "2026-12-29",
-  "urinish": 2
+  "urinish": 3
 }

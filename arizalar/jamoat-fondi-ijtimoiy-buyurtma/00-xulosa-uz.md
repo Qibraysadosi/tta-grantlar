@@ -8,7 +8,7 @@
 | Summa | 770 290 000 so'm, 9 oy, TAXMINIY |
 | Muddat | xat: mart–15-aprel. Buyurtma «kelgusi moliya yili» uchun: 2028-yilga qolishi ham mumkin, fonddan so'rang |
 | Yutish ehtimoli | past–o'rta: 2026-yilda uch buyurtmaga 39 ariza |
-| Baho | ikkinchi baho: 74 ball (75 kerak); matn tuzatildi, qayta baholanadi; egasi ma'lumoti bilan ≈ 87 |
+| Baho | uchinchi baho: 74 ball (75 kerak); qolgan ball egasi ma'lumotiga bog'liq (to'ldirilsa ≈ 86) |
 
 **Taxminiy sonlar:** matnda 10 ta `[TAXMIN]` son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
 
@@ -23,13 +23,13 @@ Vaucher yetmagan 150 kishi (kamida 120 ayol) tumanda o'qiydi; 48 nafari ishlaydi
 5. Markazlaringiz, vazifangiz, aloqasiz a'zolar (03, 8.3; 4-qator). Boshqaruv organi bayonnomasi: 8.3-tartib (imzo, rahbar tayinlash ularga o'tadi) va 3.1-banddagi tekshiruvchi tanlovi.
 6. Narx takliflari, natura hissasi (05, 1- va 3-izoh).
 7. Ustav bandi, arizani kim berishi (01, B; 03, 2).
-8. 1–2-oy ish haqi manbai (06, «Pul kechiksa»).
+8. Ish haqi birinchi to'lovdan boshlanishi taklifiga rozilik (06); himoya mas'uli soati (03, 7).
 
 ## Zaif joylari
 - Kasbga o'qitish tajribasi ko'rsatilmagan.
 - Vaucher viloyatda ishlashi noma'lum.
 - Besh kasbdan to'rttasi markazlaringizda ham o'qitiladi.
-- 39 750 000 so'm ish haqiga manba yo'q.
+- Pul kechiksa jadval suriladi.
 - O'z hissasi 0 so'm.
 - 9 oy va 40 foiz — taxmin: 15/4, 15/17, 15/22 sahifalarini ochib, 01-fayl jadvalini to'ldiring.
 

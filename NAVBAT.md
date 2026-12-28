@@ -63,7 +63,7 @@ Tartib yuqoridan pastga; bir bosqich ichidagi bandlar parallel bajariladi. Band 
 ## G6 — ariza loyihalari (eng mos 30 ta imkoniyat)
 Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
 - [!] G6-01 — ariza to'plami: DataCamp Donates (67 ball; matn tayyor, egasi ma'lumoti kerak)
-- [!] G6-02 — ariza to'plami: Yevropa Ittifoqi tanlovi 187607, sherik sifatida (74 ball; matn tayyor, egasi ma'lumoti kerak)
+- [!] G6-02 — ariza to'plami: Yevropa Ittifoqi tanlovi 187607, sherik sifatida (uchinchi baho 73 ball; matn tayyor, yetakchi tashkilot va egasi ma'lumoti kerak)
 - [!] G6-03 — ariza to'plami: Google Ad Grants (71 ball; matn tayyor, egasi ma'lumoti kerak)
 - [!] G6-04 — ariza to'plami: tashabbusli loyiha, Toshkent viloyati hokimligiga (K04; 69 ball; matn tayyor, egasi ma'lumoti kerak)
 - [!] G6-05 — ariza to'plami: Chexiya elchixonasining kichik loyihalari (K03; 71 ball; matn tayyor, egasi ma'lumoti kerak)
@@ -86,7 +86,7 @@ Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
 - [!] G6-22 — to'plam: «Kelajak kasblari» dasturiga hamkor markazning qo'shilishi (K12, K06; 72 ball; matn tayyor, bitta markaz ma'lumoti kerak)
 - [!] G6-23 — ariza to'plami: BMT Taraqqiyot dasturining kichik grantlari (K03; 67 ball; matn tayyor, besh yillik tajriba dalili va egasi ma'lumoti kerak)
 - [!] G6-24 — ariza to'plami: Xalqaro migratsiya tashkiloti tanlovi (K07; 65 ball; matn tayyor, migratsiya bo'yicha hamkor va egasi ma'lumoti kerak)
-- [ ] G6-25 — ariza to'plami: Jamoat fondining davlat ijtimoiy buyurtmasi 2027, kasbga o'qitish (K01, K03)
+- [!] G6-25 — ariza to'plami: Jamoat fondining davlat ijtimoiy buyurtmasi 2027, kasbga o'qitish (K01, K03; 74 ball; matn tayyor, tuman sonlari va egasi ma'lumoti kerak)
 - [!] G6-26 — ariza to'plami: HundrED Global Collection, 1-maygacha (K09; 53 ball; 1000 bola va bir yillik ish tasdiqlanmasa, topshirilmaydi)
 - [!] G6-27 — ariza to'plami: Dubai Cares, konsept-nota (K12; 64 ball; matn tayyor, O'zbekiston kirishi va egasi ma'lumoti kerak)
 - [!] G6-28 — to'plam: bir xil hujjatlar bilan oltita bepul yoki arzon raqamli dastur (OpenAI, Anthropic, Zoom, Slack, Canva, GitHub; K06; 73 ball; matn tayyor, egasi ma'lumoti kerak)

@@ -21,7 +21,7 @@ Buyurtma uchun rasmiy ro'yxat ko'rilmagan [TEKSHIRILSIN]. B qism davlat granti n
 | 4 | Balans va asosiy vositalar ro'yxati | majburiy (taxmin) | buxgalter imzosi bilan | noma'lum | buxgalter |
 | 5 | Soliq qarzi yo'qligi haqida ma'lumotnoma | tekshiriladi, platforma o'zi olishi mumkin | elektron | noma'lum | soliq kabineti, ariza haftasida |
 | 6 | Birinchi buyurtma yopilganini ko'rsatadigan hujjat | biz uchun shart | nusxa | noma'lum | fond yoki platforma kabineti |
-| 7 | Bandlik bo'limi xati: besh son, ro'yxatni vaucher va rasmiy ish yozuvi bilan solishtirishga rozilik | biz uchun shart | o'zbek, muhr bilan | so'raladi | [namuna](../../tashkilot/namunalar/02-qollab-quvvatlash-xati.md) asosida |
+| 7 | Bandlik bo'limi xati: besh son, ro'yxatni vaucher va rasmiy ish yozuvi bilan solishtirishga rozilik, ish topmagan bitiruvchilarni qabul qilish | biz uchun shart | o'zbek, muhr bilan | so'raladi | [namuna](../../tashkilot/namunalar/02-qollab-quvvatlash-xati.md) asosida |
 | 8 | Bog'cha, nogironligi bor shaxslar tashkiloti va ishga joylashtirish tajribasi bor tashkilot xatlari | qo'llab-quvvatlash xati | o'zbek | so'raladi | shu namuna asosida |
 | 9 | Kamida uch ish beruvchining dastlabki xati | qo'llab-quvvatlash xati | o'zbek: nechta o'rin, qaysi kasb | so'raladi | ish beruvchilar |
 | 10 | Tavsiya xati | ixtiyoriy (taxmin) | o'zbek | so'raladi | «NNT va do'stlik uyi» yoki boshqa hamkor; buyurtmachi organdan olinmaydi: tanlovga ta'sir bo'lib ko'rinadi |

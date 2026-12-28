@@ -55,11 +55,11 @@ Dars 09:30–13:40, bog'cha va maktab vaqtida. Ramazon va bayram kunlari jadvali
 
 ## Pul kechiksa
 
-Tanlov pulni kutmaydi, faqat shartnoma kutadi. 1-oqimning 45 asbob to'plami bo'yicha tanlov 4-haftada e'lon qilinadi, g'olib 7-haftagacha aniqlanadi, shartnoma pul kelgan kuni imzolanadi, yetkazish muddati — 5 ish kuni. Shuning uchun birinchi to'lovning oxirgi muddati — 7-hafta oxiri. Undan kech kelsa, 1-oqim 9-haftada boshlanmaydi: markazlar bilan shartnoma ham pul kelgach imzolanadi.
+Muddat qaror kunidan sanaladi, pul shartnomadan keyin keladi. Taklif (boshqaruv organi tasdiqlagach): mehnat shartnomalari birinchi to'lov kunidan tuziladi, 1–8-hafta ishlari shu kundan sanaladi. Shuning uchun 1–2-oydagi ish haqi, 39 750 000 so'm (TAXMINIY), pul kelmasdan oldin hisoblanmaydi. Birinchi buyurtmada pul qarordan [EGASI TO'LDIRADI: necha kun] keyin kelgan.
 
-1–2-oydagi ish haqi, 39 750 000 so'm (TAXMINIY), uchun pul kelguncha manba hozircha yo'q: [EGASI TO'LDIRADI: qaysi manbadan to'lanadi; manba bo'lmasa — mehnat shartnomalari birinchi to'lov kunidan tuziladi va 1–8-hafta ishlari shu kundan sanaladi]. Birinchi buyurtmada pul qarordan [EGASI TO'LDIRADI: necha kun] keyin kelgan.
+1-oqimning 45 asbob to'plami bo'yicha tanlov shu sanoqning 4-haftasida e'lon qilinadi, g'olib 7-haftagacha aniqlanadi, yetkazish muddati — 5 ish kuni. Markazlar bilan shartnoma ham pul kelgach imzolanadi.
 
-Kechikish ikki haftagacha bo'lsa, 1-oqim shuncha kech boshlanadi, sinov va amaliyoti 2-oqimning birinchi haftalariga tushadi. Undan ko'p bo'lsa, platforma orqali muddatni uzaytirish so'raladi. Rad etilsa, 2-oqim baribir 21-haftada boshlanadi va bir necha hafta 1-oqim bilan yonma-yon o'qiydi: shu kunlarga xona berish markaz shartnomasida oldindan yoziladi.
+Kechikish ikki haftagacha bo'lsa, 1-oqim shuncha kech boshlanadi, sinov va amaliyoti 2-oqimning birinchi haftalariga tushadi. Undan ko'p bo'lsa, platforma orqali muddatni uzaytirish so'raladi. Rad etilsa, 2-oqim baribir asl taqvimdagi 21-haftada boshlanadi va bir necha hafta 1-oqim bilan yonma-yon o'qiydi: shu kunlarga xona berish markaz shartnomasida oldindan yoziladi.
 
 ## Muddat 4 oy bo'lsa
 

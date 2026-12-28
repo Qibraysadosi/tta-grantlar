@@ -12,6 +12,7 @@
 | | | 1.2. Consultations given | 0 | 400 / 800 | advice notes | |
 | | | 1.3. Model documents published; captioned videos | 0; 0 | 10; 0 / 10; 12 | uztira.uz | UZTIRA's own policies are approved first |
 | Outcome 2 | Small NGOs and youth groups submit their own applications | 2a. Applications submitted by clinic participants, UZTIRA's own not counted | 0 | 16 / 32 | submission confirmation | Suitable competitions open during the project |
+| | | 2b. Submitted applications that pass the funder's formal check, where the funder reports it | 0 | at least 80% / at least 80% | funder's letter or published list | The funder reports the result of the formal check |
 | Output 2 | Application clinics are held | 2.1. Clinics held; places for organisations | 0; 0 | 4; 40 / 8; 80 | attendance sheets, reviewed drafts | |
 | Outcome 3 | NGOs, residents and public bodies discuss local questions regularly, and answers are recorded | 3a. Questions and proposals answered in writing within 30 days | no record kept yet | 60% | public tracker on uztira.uz | Offices name a contact person |
 | | | 3b. District proposals with at least one agreed step carried out | 0 | 2 of 4 / 5 of 10 | check two months after the second session and again in month 24: visit or letter | The step fits the office's budget and powers |
@@ -43,6 +44,7 @@
 - **Indicator G** leaves out our own meetings and sessions, so the component cannot meet it simply by holding events. Grant applications and compulsory reports are not counted either.
 - **Annual report, indicator 1a.** Filing is a legal duty, so the baseline may already be high. If it is 90% or more at the month 12 review, the lead and UZTIRA will replace 1a with a measure of quality, for example the share of NGOs whose report was accepted without a request for correction.
 - **Applications, indicator 2a.** 40% of the places for organisations: 40 × 0.4 = 16 and 80 × 0.4 = 32. The 40% is our assumption; the first two clinics will test it.
+- **Formal check, indicator 2b.** The 80% is our assumption; the first two clinics will test it.
 - **People, indicator 3.3.** Attendance is planned at 455 places in the core package (clinics 80, meetings 175, district sessions 200) and 835 in the full (160, 175, 500). Divided by 1.8 events per person and rounded, this gives 250 and 460.
 - **Starting point.** Use of the centre under the state social order will be reported separately and never counted as a result of this component: from 29 September 2026 to the end of the order, [TAXMIN 12 · kovorking_tashkilot] organisations and [TAXMIN 150 · kovorking_odam] people.
 - **Disaggregation.** All figures for people will be broken down by sex, age group and disability, and by place.

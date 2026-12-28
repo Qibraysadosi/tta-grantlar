@@ -16,7 +16,7 @@ Sanasi eng yaqinlari. Avval «Birinchi ish» ustunini bajaring.
 | o'zimiz qo'ygan sana: 15-yanvar | [«Kelajak kasblari»: hamkor markaz Yoshlar ishlari agentligiga qo'shiladi](kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md) | bir yoshga oyiga 1,76 mln so'mgacha | 72 | bitta markazni tanlang va uning o'n ikki ma'lumotini yig'ing |
 | xat 15-yanvargacha, taklif martda | [Bandlik vazirligiga nogironligi bor yoshlar loyihasi (203-son qaror)](bandlik-jamgarmasi-nogironlik-buyurtmasi/00-xulosa-uz.md) | 87,4 mln so'm | 68 | vazirlikka bitta savol: buyurtma amalda bormi |
 | 29-yanvar, juma | [«Ayollar daftari» granti: uch ayolga ish o'rni](daftar-jamgarmalari-loyiha-grantlari/00-xulosa-uz.md) | 26,3 mln so'm | 68 | 30-dekabr: tuman xotin-qizlar bo'limiga qo'ng'iroq |
-| 29-yanvar, juma | [Yevropa Ittifoqi tanlovi, sherik sifatida](yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md) | 34,6–80,1 ming yevro | 74 | 5-yanvargacha qaror: yetakchi tashkilot izlaymizmi |
+| 29-yanvar, juma | [Yevropa Ittifoqi tanlovi, sherik sifatida](yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md) | 34,6–80,1 ming yevro | 73 | 5-yanvargacha qaror: yetakchi tashkilot izlaymizmi |
 | sanasi yo'q; hisobot qabul qilingach | [Hokimlikka tashabbusli loyiha: «Hamkorlik maydoni»ni kengaytirish](tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) | 241 mln so'm | 69 | 8-yanvargacha savol: 2027-yilda mablag' bormi |
 | sanasi yo'q; hisobot qabul qilingach | [Bandlik vazirligiga tashabbusli loyiha: kasb va ishga joylashtirish](tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md) | 245,9 mln so'm | 69 | 8-yanvargacha savol: 2027-yilda mablag' bormi |
 

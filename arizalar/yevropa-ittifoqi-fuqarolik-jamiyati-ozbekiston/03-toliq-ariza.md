@@ -38,7 +38,7 @@ The core package would serve 50 organisations (40 NGOs and 10 youth groups) for 
 **What a lead should know before choosing us**
 
 - *The order may already have ended.* Counted from the decision, the four months ran out on 19 December 2026; for the actual dates see the table above. Who runs the centre now: [EGASI TO'LDIRADI: name of the organisation].
-- *There may be a funding gap before the project.* We assume that selection and contracting will take many months after the January deadline (to be verified), so the project may not start before the second half of 2027. Who pays for the centre until then: [EGASI TO'LDIRADI: source, or "nobody yet"]. If the centre closes, the advice point could start online and in a rented room.
+- *There may be a funding gap before the project.* We assume that selection and contracting will take many months after the January deadline (to be verified), so the project may not start before the second half of 2027. We plan to ask the regional administration to fund the centre for 12 months from March 2027; this request has not been submitted. If it is granted, overlapping costs will be charged only once. Who pays for the centre until then: [EGASI TO'LDIRADI: source, or "nobody yet"]. If the centre closes, the advice point could start online and in a rented room.
 - *Results are not documented here yet.* See the "Results" row in the table above.
 - *The order went to the branch.* Is the branch a separate legal entity: [EGASI TO'LDIRADI: yes or no]. If it is, the association may not be able to present the order as its own experience, and the branch may need its own place in the application.
 - *This order is the only project we can document today.* Other grants: [EGASI TO'LDIRADI: donor, year, amount; or "none"]. We cannot document experience with EU grants.
@@ -121,6 +121,7 @@ Residents of the districts where these organisations work would benefit indirect
 | 1.3 | Model documents published; captioned videos | 10; 0 | 10; 12 |
 | | **Outcome 2. Small NGOs and youth groups submit their own applications** | | |
 | 2a | Applications submitted by clinic participants, UZTIRA's own not counted | 16 | 32 |
+| 2b | Submitted applications that pass the funder's formal check, where the funder reports it | at least 80% | at least 80% |
 | 2.1 | Clinics held; places for organisations | 4; 40 | 8; 80 |
 | | **Outcome 3. NGOs, residents and public bodies discuss local questions regularly, and answers are recorded** | | |
 | 3a | Questions and proposals answered in writing within 30 days | 60% | 60% |

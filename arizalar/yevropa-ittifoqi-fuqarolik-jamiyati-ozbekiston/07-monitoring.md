@@ -12,6 +12,7 @@
 | 1.2 | Consultations given | one client, one topic, one written note | advice notes | monthly | accountant, lawyer | topic, online or in person |
 | 1.3 | Model documents published; captioned videos | free to download on uztira.uz | website | quarterly | coordinator | language |
 | 2a | Applications submitted by clinic participants, UZTIRA's own not counted | sent to a funder within two months of the clinic | submission confirmation | two months after each clinic | coordinator | place, NGO or youth group |
+| 2b | Applications that pass the formal check | accepted as complete and eligible, divided by submitted applications for which the funder reports a result | funder's letter or published list | six months after each clinic | coordinator | place |
 | 2.1 | Clinics held; places for organisations | an organisation counts if its people signed in on both days | attendance sheets | after each clinic | trainer | sex, age group, disability, place |
 | 3a | Questions and proposals answered in writing within 30 days | answered by letter, by e-mail or in published minutes, divided by all questions and proposals sent | public tracker | monthly | coordinator | public body, topic |
 | 3b | District proposals with at least one agreed step carried out | the step can be seen or is confirmed in writing two months after the second session or in month 24 | visit or letter | after each cycle and in month 24 | coordinator or outreach officer | district |

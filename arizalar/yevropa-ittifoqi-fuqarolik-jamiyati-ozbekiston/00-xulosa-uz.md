@@ -6,15 +6,15 @@
 | Summa | yadro 34 638 yoki to'liq 80 143 yevro (TAXMINIY) |
 | Muddat | 2027-yil 29-yanvar |
 | Yutish ehtimoli | past: **yetakchi hali yo'q**, topilsa ham, arizasi yutishi kerak |
-| Baho | 66 → 74 ball (ikki mustaqil baho, chegara 75); qolgan kamchiliklar tuzatildi; «Hamkorlik maydoni» natijalari yozilsa ≈ 76, hamma ma'lumot to'ldirilsa ≈ 86 (baholovchi hisobi) |
+| Baho | uchinchi baho: 73 ball (75 kerak); qolgan ball egasi ma'lumotiga bog'liq (to'ldirilsa ≈ 86) |
 
-**Taxminiy sonlar:** matnda 13 ta TAXMIN belgili son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
+**Taxminiy sonlar:** 13 ta TAXMIN son — o'ylab topilgan namuna; aniqlarini [jadvalga](../../tashkilot/aniq-malumotlar.md) yozasiz.
 
 ## Qaror sanalari
 
-**Vaqt boy berildi, sherik topish ehtimoli past:** yetakchini 24-dekabrdan izlash rejalangan edi, muddatgacha bir oy qoldi.
+**Vaqt boy berildi:** yetakchini 24-dekabrdan izlash rejalangan edi.
 
-Reja bizniki; xatni faqat siz yuborasiz.
+Xatni faqat siz yuborasiz.
 
 - **5-yanvar, seshanbagacha:** qaror; «ha» bo'lsa, [portaldan](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN) yo'riqnomani `kirish/` ga tashlaysiz va shu kuni 2–3 tashkilotning mahalliy idorasiga [xat](10-kuzatuv-xati.md), [konsept](02-konsept-nota.md) va [byudjetni](05-byudjet.md) yuborasiz ([kimga](../../holat/topilmalar/yi-187607.md)).
 - **8-yanvar:** javob bermaganlarga bir marta eslatasiz.
@@ -23,11 +23,11 @@ Reja bizniki; xatni faqat siz yuborasiz.
 
 ## Loyiha
 
-24 oyda Toshkent viloyatidagi 50 (to'liqda 100) tashkilotga maslahat, ariza yozishda yordam, idoralar bilan uchrashuv.
+24 oy, viloyatda 50 (100) tashkilotga maslahat va ariza yordami.
 
 ## Sizdan kerak
 
-34 ta bo'sh joydan eng muhimlari (qavsda ball):
+Eng muhimlari (qavsda ball):
 
 1. «Hamkorlik maydoni» shartnomasi, tugash sanasi, hisobot qabuli (2): 03, 2-bo'lim jadvali.
 2. Foydalanganlar va seminarlar soni (2): jadvalning 13–15-qatorlari.
@@ -39,7 +39,8 @@ Reja bizniki; xatni faqat siz yuborasiz.
 
 ## Zaif joylari
 
-- Yetakchilar jamoasini tuzib bo'lgan bo'lishi mumkin (taxmin).
+- Yetakchilar jamoani tuzib bo'lgandir (taxmin).
 - Yo'riqnoma o'qilmagan: davomiylik, o'z hissa noma'lum.
-- Ma'lum tajriba bitta: bo'linma olgan buyurtma, 19-dekabrda tugagan bo'lishi mumkin.
-- Loyiha boshlanguncha va 24 oydan keyin markazni kim to'lashi noma'lum.
+- Ma'lum tajriba bitta: bo'linma buyurtmasi (tugagan bo'lishi mumkin).
+- Markazni loyihagacha va keyin kim to'lashi noma'lum.
+- Hokimlik taklifi, davlat granti bilan ustma-ustlik (08).
