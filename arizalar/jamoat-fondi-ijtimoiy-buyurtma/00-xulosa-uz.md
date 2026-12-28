@@ -31,6 +31,6 @@ Vaucher yetmagan 150 kishi (kamida 120 ayol) tumanda o'qiydi; 48 nafari ishlaydi
 - Besh kasbdan to'rttasi markazlaringizda ham o'qitiladi.
 - Pul kechiksa jadval suriladi.
 - O'z hissasi 0 so'm.
-- 9 oy va 40 foiz — taxmin: 15/4, 15/17, 15/22 sahifalarini ochib, 01-fayl jadvalini to'ldiring.
+- 40 foizlik ish natijasi — taxmin. 9 oylik muddat esa asosli: [2026-yilgi shunday buyurtma](https://ngo.gov.uz/contests/social-orders/112) g'olibi ham 9 oylik, 150 kishilik.
 
 Hech narsa yuborilmagan. Mart: [xat](10-kuzatuv-xati.md).

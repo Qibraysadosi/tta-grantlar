@@ -71,7 +71,7 @@ Ish raqamlari — arizaning 6-bo'limida.
 | Boshqaruv, e'lon, nazorat, audit | 192 940 000 | 1 286 267 | 25,0 |
 | **Jami** | **770 290 000** | **5 135 267** | **100** |
 
-- **2026-yilgi buyurtma bilan solishtirish.** Karmanada 150 kishilik qisqa kurslarga 800 000 000 so'm ajratilgan ([ro'yxat](https://ngo.gov.uz/contests/social-orders)): kishi boshiga 5 333 333 so'm. Bu loyihada — 5 135 267 so'm, 3,7 foiz kam. O'sha buyurtmaning dars soati va tarkibi bizga ma'lum emas, shuning uchun faqat kishi boshiga summa solishtirildi.
+- **2026-yilgi buyurtma bilan solishtirish.** Karmanada 150 kishilik qisqa kurslarga 800 000 000 so'm ajratilgan ([ro'yxat](https://ngo.gov.uz/contests/social-orders)): kishi boshiga 5 333 333 so'm. Bu loyihada — 5 135 267 so'm, 3,7 foiz kam. Muddati ham bir xil, 9 oy; u yerda 10 turdagi kasb o'rgatiladi ([tanlov sahifasi](https://ngo.gov.uz/contests/social-orders/112)). Dars soati ko'rsatilmagan, shuning uchun faqat summa va muddat solishtirildi.
 - **Kursning o'zi** (B1–B3) — kishi boshiga 1 290 000 so'm, 135 soat uchun. U tuman bandlik bo'limi aytadigan, shu kasb bo'yicha vaucherning eng yuqori narxi bilan solishtiriladi. Oshsa, markazlar tanlovidagi chegara tushiriladi.
 - **Natija narxi:** loyiha yakunida ishlayotgan bir kishiga 16 047 708 so'm (÷ 48), kursdan olti oy keyin ham ishlayotgan bir kishiga 21 396 944 so'm (÷ 36).
 

@@ -1,0 +1,21 @@
+---
+nomi: "Yaponiya fondi (Japan Foundation): grant dasturlari"
+nomi_asl: "The Japan Foundation: Grant Programs"
+toifa: F05
+turi: grant
+mamlakat: "Yaponiya"
+sayt: "https://www.jpf.go.jp/e/program/index.html"
+geografiya_mos: noaniq
+ariza_beruvchi_mos: noaniq
+muddat_turi: noaniq
+manbalar:
+  - "https://www.jpf.go.jp/e/program/index.html"
+tekshirilgan: 2026-12-29
+ishonch: orta
+holat: mos-emas
+qayta_korish: null
+---
+
+## Qisqacha
+
+Japan Foundation xalqaro almashinuv loyihalarini qo'llab-quvvatlaydi. Mos emas, chunki dastur sahifasida yo'nalishlar faqat san'at va madaniyat almashinuvi, yapon tili ta'limi, yaponshunoslik va global hamkorlik dasturlari deb ko'rsatilgan; bizning mavzularimizdan birortasi yo'q ([dasturlar sahifasi](https://www.jpf.go.jp/e/program/index.html)). Madaniy almashinuv yoki yapon tiliga oid loyiha paydo bo'lsa, fondning xorijdagi ofisi yoki Yaponiya elchixonasi orqali shartlarni qayta ko'rish mumkin.

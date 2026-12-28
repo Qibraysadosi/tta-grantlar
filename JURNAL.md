@@ -87,3 +87,9 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - G7: TOP-20, 15 harakat va strategiyaning yangi nusxalari; hisobotlar mustaqil solishtirildi.
 - Tekshiruv: 5 davlat yozuvi (kelajak-kasblari, vm-405, bandlik jamg'armasi, daftar, iom) birinchi tekshiruvdan o'tdi; K08 uchun onlayn kurslar ko'rigi.
 - Veb-so'rovlar: 19.
+
+## 2026-12-28 20:30–20:42 UTC · asosiy (10-sikl)
+- G2: 32 yangi yozuv (F05 — 14, F06 — 9, F09 — 9). Baza 184 ta. Eng foydalisi — AGFUND loyiha grantlari (68 ball: aprel va oktabr o'rtasida qabul, uch yillik audit kerak) va Islom taraqqiyot bankining fuqarolik jamiyati granti (63, faolligi noaniq).
+- Dars: bosh sahifa havolasi kam natija beradi (98 so'rovdan 32 yozuv), chunki shartlar ichki sahifada. Keyingi sikllarda aniq «ariza» yoki «mamlakatlar» sahifasi beriladi.
+- G6-25: Karmana buyurtmasi (15/17, 2026) sahifasi ochildi: g'olib loyiha ham 150 kishilik va 9 oylik, 800 mln so'm. Bizning reja muddati shu bilan asoslandi.
+- Veb-so'rovlar: 102 (chegaradan ikkitaga oshdi: ikki yordamchi bittadan ortiq ishlatgan).

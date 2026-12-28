@@ -20,6 +20,7 @@ royxatdan_otish: "grant tartibi bo'yicha platforma kabineti: OneID va tashkilotn
 manbalar:
   - "https://ngo.gov.uz/contests/social-orders"
   - "https://ngo.gov.uz/contests/social-orders/118"
+  - "https://ngo.gov.uz/contests/social-orders/112"
   - "https://ngo.gov.uz/assets/contest_files/bcb56cd9-925f-96eb-7409-c746e18579c4_data_lang_.pdf"
   - "https://lex.uz/docs/-2468214"
   - "https://lex.uz/uz/docs/-7083841"
@@ -75,7 +76,7 @@ Qabul davrlari:
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-2026-yilda 29 buyurtmaga 217 ariza tushgan, bittasiga o'rtacha 7–8 tadan. G'olib, summa va muddat har tanlovning o'z sahifasida ochiq turadi ([ro'yxat](https://ngo.gov.uz/contests/social-orders)).
+2026-yilda 29 buyurtmaga 217 ariza tushgan, bittasiga o'rtacha 7–8 tadan. Masalan, Karmanadagi 15/17 buyurtmasida 14 arizadan bittasi, Navoiy viloyatining o'z tashkiloti yutgan: 150 kishi, 10 kasb, 9 oy, 800 mln so'm. Arizachilar 6–12 oylik muddat taklif qilgan ([tanlov sahifasi](https://ngo.gov.uz/contests/social-orders/112), 2026-12-29). G'olib, summa va muddat har tanlovning o'z sahifasida ochiq turadi ([ro'yxat](https://ngo.gov.uz/contests/social-orders)).
 
 2026-yilda jamg'arma tanlovlarida jami 300 ga yaqin davlat granti va 30 ga yaqin ijtimoiy buyurtma qo'llab-quvvatlangan, umumiy summa 65 mlrd so'mga yaqin ([Kun.uz, 2026-yil 5-dekabr](https://kun.uz/news/2026/12/05/fuqarolik-jamiyati-haftaligi-bolib-otdi-63671)). 2027-yilgi budjet loyihasida jamg'armaga yana 11 mlrd so'm qo'shish ko'zda tutilgan ([Spot, 15-dekabr](https://www.spot.uz/oz/2026/12/15/budget-draft)); tasdiqlangan budjet ko'rilmadi.
 
@@ -100,4 +101,4 @@ K01 (kasbga o'qitish) va K03 (ayollar) eng mos; K02, K04 va K07 mavzularida ham 
 - **Mavzu oldindan shakllanadi.** Organlar buyurtmani kelgusi moliya yili uchun yuboradi. Boshqa ikki yo'l: tashabbusli loyihani bevosita organga berish (muddati ko'rsatilmagan, pul organning byudjetdan tashqari mablag'idan) va davlat organlarining davlat xaridlari tizimidagi o'z tanlovlari ([tartib](../huquqiy/davlat-grantlari-tartibi.md)).
 - **Faol loyiha to'sishi mumkin.** [Davlat granti](jamoat-fondi-davlat-granti.md) nizomida bajarilayotgan buyurtma yangi arizani to'xtatadi. Bu yerda ham shundaymi — yurist tekshirsin.
 
-Aniqlash kerak (nizomning o'qilmagan qismidan): faol loyiha to'sadimi, hujjatlar ro'yxati, baholash ballari, to'lov tartibi, yakuniy hisobot muddati; bitta buyurtmada nechta g'olib bo'lishi (15/23 da bitta edi).
+Aniqlash kerak (nizomning o'qilmagan qismidan): faol loyiha to'sadimi, hujjatlar ro'yxati, baholash ballari, to'lov tartibi, yakuniy hisobot muddati; bitta buyurtmada nechta g'olib bo'lishi (15/23 va 15/17 da bittadan edi).

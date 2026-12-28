@@ -115,23 +115,23 @@ Nizomning to'liq matnidan yoki platformadan bir marta aniqlanadi:
 4. smetaning birinchi bo'limiga nima kiradi;
 5. pul necha bo'lakda va qachon beriladi;
 6. **buyurtma puli bilan markazga xizmat haqi to'lash mumkinmi** (butun loyiha shunga tayanadi; quyida «Byudjet (05) bo'yicha»);
-7. loyiha keyingi moliya yiliga o'ta oladimi: 2026-yilgi buyurtmalardan muddati bizga ma'lum yagonasi (15/23) 4 oylik, ya'ni dekabrgacha bo'lgan;
+7. loyiha keyingi moliya yiliga o'ta oladimi: 2026-yilgi 15/17 buyurtmasi (qabul 22-iyulgacha) 9 oylik loyihaga berilgan, ya'ni 2027-yilga o'tadi (hisob), 15/23 esa 4 oylik bo'lgan — fonddan tasdiqlatiladi;
 8. yakuniy hisobot necha kunda va qaysi shaklda;
 9. ariza nomsiz ko'riladimi: davlat grantida fond tashkilot nomini yashirib yuboradi (grant nizomi, 6.3-band). Shunday bo'lsa, 03-faylning mazmun qismidan tashkilot, rais va kovorking nomlari olinadi.
 
 ## Ichki eslatmalar (topshirilmaydi)
 
-### Uch oldingi buyurtma (hali ko'rilmagan)
+### Uch oldingi buyurtma (15/17 ko'rildi, qolgan ikkitasi yo'q)
 
-[Ro'yxat](https://ngo.gov.uz/contests/social-orders) orqali uch tanlov sahifasini ochib to'ldiriladi.
+15/17 sahifasi 2026-12-29 da ochildi ([tanlov sahifasi](https://ngo.gov.uz/contests/social-orders/112)). Qolgan ikkitasi [ro'yxat](https://ngo.gov.uz/contests/social-orders) orqali ochiladi: 15/4 — 99-tanlov sahifasi.
 
 | Buyurtma | Muddat | G'olib | Necha kishi va qanday natija talab qilingan |
 |---|---|---|---|
 | 15/4 | ko'rilmagan | ko'rilmagan | ko'rilmagan |
-| 15/17 | ko'rilmagan | ko'rilmagan | ko'rilmagan |
+| 15/17 | **9 oy** (14 arizada 6–12 oy taklif qilingan) | «Ziyokor» ayollar va yoshlar markazi, Navoiy viloyati; 800 mln so'mning hammasi bitta loyihaga | 150 kishi, 10 turdagi kasb, bandlikka ko'maklashish, oilaviy hayotga tayyorlash seminarlari; ishga kirganlar soni yoki foizi yozilmagan |
 | 15/22 | ko'rilmagan | ko'rilmagan | ko'rilmagan |
 
-Qoida: uchalasi ham dekabrgacha tugagan bo'lsa, quyidagi 4 oylik ustun asosiy, 9 oylik — muqobil bo'ladi. Talab qilingan bandlik 48 nafardan yuqori bo'lsa, ish beruvchi kelishuvlari shu songa yetguncha ariza berilmaydi. 9 oy — bizning taxmin: 2026-yilgi kasb kurslari buyurtmalarining muddati ko'rinmadi.
+Qoida: 9 oylik reja asosiy bo'lib qoladi, chunki 15/17 g'olibining loyihasi ham 9 oylik va muddatni ariza beruvchining o'zi taklif qilgan; 4 oylik ustun — muqobil. Talab qilingan bandlik 48 nafardan yuqori bo'lsa, ish beruvchi kelishuvlari shu songa yetguncha ariza berilmaydi. 14 arizadan 13 tasi Navoiy viloyatidan bo'lgan, g'olib ham mahalliy: shuning uchun tuman bilan bog'liqlik va hamkor xatlari muhim.
 
 ### Ariza qolipi (03) bo'yicha
 

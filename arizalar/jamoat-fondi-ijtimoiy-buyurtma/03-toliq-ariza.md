@@ -18,7 +18,7 @@ Loyiha 150 nafar ishsiz va ehtiyojmand odamni, shundan kamida 120 ayolni, tumann
 
 Reja: 120 kishi kursni tugatadi, loyiha yakunida 48 nafari hujjat bilan tasdiqlangan ishda bo'ladi, kursdan olti oy keyin ham kamida 36 nafari ishlaydi. Vaucher bilan o'qiyotgan odamga loyihadan pul sarflanmaydi.
 
-So'raladigan summa — 770 290 000 so'm (TAXMINIY), kishi boshiga 5,14 mln so'm. 2026-yilda 150 kishilik shunga o'xshash buyurtmaga 800 mln so'm, kishi boshiga 5,33 mln so'm ajratilgan ([ro'yxat][buyurtmalar]).
+So'raladigan summa — 770 290 000 so'm (TAXMINIY), kishi boshiga 5,14 mln so'm. 2026-yilda 150 kishilik shunga o'xshash buyurtmada 9 oylik loyihaga 800 mln so'm, kishi boshiga 5,33 mln so'm ajratilgan ([Karmana buyurtmasi](https://ngo.gov.uz/contests/social-orders/112)). Bu loyihaning muddati ham 9 oy.
 
 ## 2. Ariza beruvchi
 
