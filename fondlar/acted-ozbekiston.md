@@ -55,7 +55,7 @@ Rasmiy shakl, til va muddat topilmadi. Amaliy yo'l (taklif): tashkilotning O'zbe
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Sahifada grant olgan tashkilotlar ro'yxati yo'q. "Yuksalish" bilan qo'shma trening aytilgan.
+Sahifada grant olgan tashkilotlar ro'yxati yo'q. "Yuksalish" bilan qo'shma trening aytilgan. Yevropa Ittifoqi vakolatxonasi 2025-yil 28-aprelda e'lon qilgan beshta fuqarolik jamiyati loyihasidan birida ACTED yetakchi, mahalliy tashkilotlar sherik bo'lgan ([rasmiy xabar](https://www.eeas.europa.eu/delegations/uzbekistan/european-union-launches-civil-society-initiatives-support-uzbekistan%E2%80%99s-reform-agenda_en), batafsil — [Yevropa Ittifoqi yozuvida](yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston.md)). Demak, bizga eng yaqin yo'l — shunday loyihada sherik bo'lish.
 
 ## UZTIRA uchun
 

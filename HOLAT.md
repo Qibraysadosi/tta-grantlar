@@ -1,5 +1,5 @@
 # HOLAT — UZTIRA grant va donorlar
-Yangilandi: 2026-12-29 02:05 (Toshkent) · Ishchi: asosiy
+Yangilandi: 2026-12-29 02:08 (Toshkent) · Ishchi: asosiy
 
 ## Bir qarashda
 - Bajarildi: 31 / 78 band (40%); yana 29 tasining matni tayyor, sizdagi ma'lumot kutilyapti (jami 77%)
@@ -11,7 +11,7 @@ Yangilandi: 2026-12-29 02:05 (Toshkent) · Ishchi: asosiy
 - **[Nogironligi bor yoshlar subsidiyasi, 10-yanvar](arizalar/vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md)** — kunma-kun reja, e'lon, varaqa va shartnoma qolipi; ish 30-dekabrdan boshlanadi
 - **[Siz uchun 15 harakat](hisobot/EGASI-UCHUN.md)** — muhimlik tartibida, sanalari bilan
 - **[TOP-20](hisobot/TOP-20.md)** va **[12 oylik strategiya](hisobot/STRATEGIYA.md)** — nima beradi, qachon, nima to'sadi
-- [Fondlar bazasi](fondlar/_INDEKS.md) — 270 yozuv, yarmiga yaqini hali mustaqil tekshirilmagan · [har loyihaga mos fondlar](hisobot/MOS-FONDLAR.md) · [ochiq tanlovlar taqvimi](imkoniyatlar/TAQVIM.md) · [12 loyiha konsepsiyasi](konsepsiyalar/README.md) · [tayyor shakllar](tashkilot/namunalar/README.md) · [davlat tanlovlari tartibi](huquqiy/davlat-grantlari-tartibi.md)
+- [Fondlar bazasi](fondlar/_INDEKS.md) — 270 yozuv, yarmiga yaqini hali mustaqil tekshirilmagan · [har loyihaga mos fondlar](hisobot/MOS-FONDLAR.md) · [kim bilan sherik bo'lish mumkin](hisobot/SHERIKLAR-XARITASI.md) · [ochiq tanlovlar taqvimi](imkoniyatlar/TAQVIM.md) · [12 loyiha konsepsiyasi](konsepsiyalar/README.md) · [tayyor shakllar](tashkilot/namunalar/README.md) · [davlat tanlovlari tartibi](huquqiy/davlat-grantlari-tartibi.md)
 
 ## Sizdan kerak
 1. **30-dekabr, chorshanba, ikki ish.** (a) Nogironligi bor yoshlar subsidiyasi uchun mas'ul odam va uning o'rinbosarini tayinlang, qisqa e'lonni joylang ([reja](arizalar/vm-341-nogironligi-bor-yoshlar/06-ish-rejasi.md)). (b) Tuman xotin-qizlar bo'limiga bitta qo'ng'iroq: «Ayollar daftari» grantiga 2027-yilda pul bormi, tashkilot qatnasha oladimi ([22-savol](SAVOLLAR.md))

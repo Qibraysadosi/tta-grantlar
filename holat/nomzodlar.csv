@@ -160,7 +160,7 @@ F04-26,F04,2,Norad (Norvegiya),navbatda,,https://www.norad.no/en/front/funding/,
 F04-27,F04,1,OSCE Project Co-ordinator in Uzbekistan,yozildi,yxht-ozbekiston-loyihalar-koordinatori,,
 F04-28,F04,2,OSCE ODIHR: fuqarolik jamiyati uchun dasturlar,navbatda,,,
 F04-29,F04,2,Yevropa Kengashi: Markaziy Osiyo dasturi,navbatda,,https://www.coe.int/en/web/programmes/central-asia,havola yoddan: ochilmasligi mumkin
-F04-30,F04,2,Agence Francaise de Developpement: O'zbekiston,navbatda,,https://ouzbekistan.afd.fr/en/financing-cso-projects,
+F04-30,F04,2,Agence Francaise de Developpement: O'zbekiston,yozildi,fransiya-afd-fuqarolik-jamiyati,https://ouzbekistan.afd.fr/en/financing-cso-projects,
 F04-31,F04,1,People in Need: Markaziy Osiyo,yozildi,people-in-need-subgrantlar,,
 F04-32,F04,2,ACTED: O'zbekiston,yozildi,acted-ozbekiston,,
 F04-33,F04,1,Hilfswerk International: O'zbekiston,yozildi,hilfswerk-international-markaziy-osiyo,,
@@ -173,7 +173,7 @@ F04-39,F04,2,Sequa va nemis palatalari hamkorligi,yozildi,sequa-uzbekistan-palat
 F04-40,F04,2,Internews: Markaziy Osiyo,yozildi,internews-ozbekiston,https://internews.org/?region=uzbekistan,
 F04-41,F04,2,Search for Common Ground: Markaziy Osiyo,yozildi,search-for-common-ground-ozbekiston,https://www.sfcg.org/asia/uzbekistan/,
 F04-42,F04,3,DanChurchAid / Danish aid: Markaziy Osiyo,navbatda,,,
-F04-43,F04,2,Caritas: Markaziy Osiyo,navbatda,,https://www.caritas.org/where-we-work-country/uzbekistan/,
+F04-43,F04,2,Caritas: Markaziy Osiyo,yozildi,caritas-ozbekiston,https://www.caritas.org/where-we-work-country/uzbekistan/,
 F05-01,F05,1,JICA Partnership Program (mahalliy texnik hamkorlik),yozildi,jica-hamkorlik-dasturi-jpp,https://www.jica.go.jp/english/activities/schemes/partner/partner.html,
 F05-02,F05,1,JICA Uzbekistan: ko'ngillilar va o'quv dasturlari,navbatda,,https://www.jica.go.jp/english/overseas/uzbekistan/index.html,havola yoddan: ochilmasligi mumkin
 F05-03,F05,2,Japan Foundation: grant dasturlari,yozildi,japan-foundation-grantlari,,
@@ -556,8 +556,8 @@ F04-50,F04,2,"Digital Spark 2.0 (Metamorphosis, CIVICUS)",yozildi,digital-spark-
 F01-68,F01,1,"Madaniyat vazirligi: nodavlat sektorga grantlar (madaniyat ta'limi, inklyuziya, sun'iy intellekt; 1–1,5 mlrd so'mgacha)",navbatda,,,"12-siklda topildi. Nizom loyihasi: regulation.adliya.uz, loyiha 11801, 37836; Spot 2026-04-24 (madaniyatgrant.uz platformasi, 2026-yil 1-avgustdan), talimxabarlari.uz/81899 (2026-10-24). Rasmiy matn (qaror raqami) topilsin"
 F01-69,F01,2,"«Ijodga investitsiya» jamg'armasi (PF-103, 2026-06-02)",navbatda,,https://lex.uz/doc-passport/-8244005,12-siklda topildi
 F07-62,F07,2,"Atlassian Foundation: sun'iy intellekt davrida ta'lim (yopilgan, 2026-10-30)",navbatda,,,12-siklda topildi; rasmiy sahifa havolasi topilsin; grant yetakchi tashkilot byudjetining 25 foizigacha
-F10-41,F10,1,UNESCO-UNEVOC: kasb ta'limida innovatsiya mukofoti 2027 (muddat 28-fevral),navbatda,,https://www.unevoc.unesco.org/en/global-awards-innovation-tvet,12-siklda topildi; shartlar: unevoc.unesco.org/en/node/99?hub=98
-F10-42,F10,2,UNESCO global fuqarolik ta'limi mukofoti 2027 (muddat 23-mart),navbatda,,https://www.unesco.org/en/prizes/global-citizenship-education,12-siklda topildi
+F10-41,F10,1,UNESCO-UNEVOC: kasb ta'limida innovatsiya mukofoti 2027 (muddat 28-fevral),yozildi,unesco-unevoc-tvet-innovatsiya-mukofoti,https://www.unevoc.unesco.org/en/global-awards-innovation-tvet,12-siklda topildi; shartlar: unevoc.unesco.org/en/node/99?hub=98
+F10-42,F10,2,UNESCO global fuqarolik ta'limi mukofoti 2027 (muddat 23-mart),yozildi,unesco-global-fuqarolik-talimi-mukofoti,https://www.unesco.org/en/prizes/global-citizenship-education,12-siklda topildi
 F09-43,F09,2,"Business Disability Forum: Disability Smart Impact Awards 2027 (muddat 21-yanvar, bepul)",navbatda,,,12-siklda topildi; rasmiy sahifa topilsin
 F04-51,F04,2,Renovabis (Germaniya): Sharqiy Yevropa va Markaziy Osiyo loyihalari,navbatda,,https://www.renovabis.de/en/,13-sikl uchun; havola yoddan
 F04-52,F04,2,Brot fur die Welt: loyihalarni moliyalashtirish,navbatda,,https://www.brot-fuer-die-welt.de/en/bread-for-the-world/project-funding/,13-sikl uchun; havola yoddan
