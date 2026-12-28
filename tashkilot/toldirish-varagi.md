@@ -1,6 +1,6 @@
 # To'ldirish varag'i: bir marta javob bering
 
-Tayyor arizalarda 672 ta bo'sh joy bor. Ularning ko'pi bir xil narsani so'raydi, shuning uchun bu yerda 40 ta umumiy savol yig'ildi. Javobingizni bir marta yozasiz, keyin u hamma kerakli arizaga qo'yiladi. Bu varaq taxminan 30–45 daqiqa oladi (taxmin). Javobni shu faylda «Javob:» qatoriga yoki jadvaldagi bo'sh katakka yozing, yoki chatga kodi bilan yuboring (masalan, «T01: ...»). Bilmasangiz, bo'sh qoldiring: hech narsani o'ylab yozmang.
+Tayyor arizalarda 672 ta bo'sh joy bor, ularning taxminan yarmi bir xil narsalarni qayta-qayta so'raydi. Shu yarmini [savollar ro'yxati](../SAVOLLAR.md), [aniq sonlar jadvali](aniq-malumotlar.md) va shu varaqdagi 40 ta savol yopadi. Javobni bir marta yozasiz, keyin u hamma kerakli arizaga qo'yiladi. Bu varaq taxminan 30–45 daqiqa oladi (taxmin), qolgan ikki ro'yxat bunga kirmaydi. Javobni shu faylda «Javob:» qatoriga yoki bo'sh katakka yozing, yoki chatga kodi bilan yuboring (masalan, «T01: ...»). Bilmasangiz, bo'sh qoldiring va hech narsani o'ylab yozmang.
 
 **OGOHLANTIRISH: bu repo (loyiha papkasi) hammaga ochiq.** Telefon, pasport, manzil, STIR (soliq to'lovchining raqami), hisob raqami, xodim va tinglovchi ismini yozmang. «Bor» yoki «yo'q» yetadi.
 
@@ -258,9 +258,9 @@ Bularni hozir to'ldirmang: o'sha arizani topshirishga qaror qilganingizda kerak 
 | [«Kelajak kasblari»](../arizalar/kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md) | 15-yanvar | 19 | Markazning ta'lim faoliyati hujjati va uch kursning o'qituvchilari. |
 | [Bandlik vazirligi: nogironligi bor yoshlar](../arizalar/bandlik-jamgarmasi-nogironlik-buyurtmasi/00-xulosa-uz.md) | xat 15-yanvargacha | 3 | Narx takliflari bilan ish haqi solishtirmasi va rais aloqasi bo'yicha yozma rozilik. |
 | [«Ayollar daftari» granti](../arizalar/daftar-jamgarmalari-loyiha-grantlari/00-xulosa-uz.md) | 29-yanvar | 16 | Bepul xona (12 oyga yozma rozilik) va 30 xonadon so'rovi natijasi. |
-| [Yevropa Ittifoqi tanlovi (sherik sifatida)](../arizalar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md) | 29-yanvar | 3 | Buyurtma puliga olingan jihozlar ro'yxati va yetakchi tashkilot javoblari. |
+| [Yevropa Ittifoqi tanlovi (sherik sifatida)](../arizalar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md) | 29-yanvar | 3 | Yetakchi tashkilotning javoblari va yordam xizmatlari narxini qoldirish yoki o'zgartirish qarori. |
 | [Hokimlikka tashabbusli loyiha](../arizalar/tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) | sanasi yo'q; 8-yanvargacha savol | 4 | Hokimlikning 2027-yilgi rejasidagi mos band va narx takliflari. |
-| [Bandlik vazirligiga tashabbusli loyiha](../arizalar/tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md) | sanasi yo'q; 8-yanvargacha savol | 3 | Markazlar ro'yxati bo'yicha qarindoshlik (aloqadorlik) ochiq yozilishi va narx takliflari. |
+| [Bandlik vazirligiga tashabbusli loyiha](../arizalar/tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md) | sanasi yo'q; 8-yanvargacha savol | 3 | Narx takliflari bilan ish haqi solishtirmasi va boshqa ariza topshirilgan-topshirilmagani. |
 | [Awesome Foundation](../arizalar/awesome-foundation/00-xulosa-uz.md) | 1–10-fevral | 11 | Ochiq savolga o'z so'zingiz bilan 3–4 gaplik javob va filmga olish uchun ikki narx taklifi. |
 | [UNESCO-UNEVOC mukofoti](../arizalar/unesco-unevoc-tvet-innovatsiya-mukofoti/00-xulosa-uz.md) | 26-fevral | 17 | Kursda o'qigan va tugatganlarning sanab chiqilgan soni va bitta odatiy darsning tavsifi. |
 | [Latviya tanlovi](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/00-xulosa-uz.md) | fevral–mart (taxmin) | 4 | Yuristning xulosasi va o'nta tadbirkorning javoblari. |
@@ -269,8 +269,8 @@ Bularni hozir to'ldirmang: o'sha arizani topshirishga qaror qilganingizda kerak 
 | [«Yoshlar daftari» granti](../arizalar/yoshlar-daftari-loyiha-granti/00-xulosa-uz.md) | 28-aprel | 13 | Uch yoshni va kamida uch yil tajribali mentorni topish. |
 | [HundrED (bolalar to'garaklari)](../arizalar/hundred-global-collection/00-xulosa-uz.md) | 30-aprel | 16 | Kamida 8 darsda qatnashgan bolalar soni va o'lchangan bitta natija. |
 | [Korrupsiyaga qarshi kichik grant](../arizalar/yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar/00-xulosa-uz.md) | aprel–may (taxmin) | 2 | 10 NNT bilan so'rov natijasi va adliya boshqarmasining javobi. |
-| [Davlat subsidiyasi (2028)](../arizalar/jamoat-fondi-subsidiya/00-xulosa-uz.md) | 7-may | 6 | NNTlar bilan so'rov natijasi va jihozlarni ikki smetada solishtirish. |
-| [Jamoat fondining davlat granti](../arizalar/jamoat-fondi-davlat-granti/00-xulosa-uz.md) | may–iyun (taxmin) | 3 | To'rt tuman nomi bilan bog'liq so'rov natijasi va o'z hissa manbasi. |
+| [Davlat subsidiyasi (2028)](../arizalar/jamoat-fondi-subsidiya/00-xulosa-uz.md) | 7-may | 6 | NNTlar bilan so'rov natijasi va xarajatlar bo'yicha narx takliflari. |
+| [Jamoat fondining davlat granti](../arizalar/jamoat-fondi-davlat-granti/00-xulosa-uz.md) | may–iyun (taxmin) | 3 | Yoshlar va kattalar bilan so'rov natijasi va har buyum uchun ikkitadan narx taklifi. |
 | [DataCamp](../arizalar/datacamp-donates/00-xulosa-uz.md) | doimiy ochiq | 7 | Tinglovchilar so'rovi (nechtasi darsdan tashqari mashq qila olmaydi) va o'rin sonini tasdiqlash. |
 | [Oltita raqamli dastur](../arizalar/bepul-raqamli-vositalar/00-xulosa-uz.md) | doimiy ochiq | 9 | Dasturlarning pulli qismini kim to'lashi va har dasturga necha o'rin kerakligi. |
 | [Google Ad Grants (bepul reklama)](../arizalar/google-ad-grants/00-xulosa-uz.md) | doimiy ochiq | 13 | Saytda va'da qilingan xizmatlardan qaysilari bugun haqiqatan borligi va sahifa manzillari. |
@@ -281,6 +281,6 @@ Bularni hozir to'ldirmang: o'sha arizani topshirishga qaror qilganingizda kerak 
 | [BMT Taraqqiyot dasturi](../arizalar/undp-ozbekiston-kichik-grantlar/00-xulosa-uz.md) | keyingi tanlov noma'lum | 6 | Ayollar bilan ishlaydigan ixtisoslashgan tashkilot xati va uchta xona. |
 | [Xalqaro migratsiya tashkiloti](../arizalar/iom-ozbekiston-nnt-tanlovlari/00-xulosa-uz.md) | odatda yoz va kuz | 4 | Migratsiya bo'yicha tajribali hamkor tashkilot va yoshlar bilan suhbat natijasi. |
 | [GEF kichik grantlari (energiya)](../arizalar/gef-kichik-grantlar-dasturi/00-xulosa-uz.md) | keyingi tanlov noma'lum | 23 | Texnik hamkorning imzolangan xati va binoning 24 oylik elektr va gaz hisoblari. |
-| [Fransiya innovatsiyalar jamg'armasi](../arizalar/fransiya-fid-tayyorlov-granti/00-xulosa-uz.md) | 2027-yilda ochiladi | 2 | Mustaqil ilmiy hamkor va tumanlardagi joy egalarining xatlari. |
+| [Fransiya innovatsiyalar jamg'armasi](../arizalar/fransiya-fid-tayyorlov-granti/00-xulosa-uz.md) | 2027-yilda ochiladi | 2 | Onlayn ta'lim tajribasining tavsifi va mustaqil ilmiy hamkor. |
 | [Schneider Electric jamg'armasi](../arizalar/schneider-electric-foundation/00-xulosa-uz.md) | portal ochiq, sanasi yo'q | 5 | Kamida 5 o'rnatuvchi firma bilan suhbat va amaliyot uchun bino egasining roziligi. |
 | [Dubai Cares](../arizalar/dubai-cares/00-xulosa-uz.md) | sanasi yo'q | 5 | Kamida 10 yosh va 10 tadbirkor bilan suhbat hamda tumandagi markazlar va o'rinlar soni. |

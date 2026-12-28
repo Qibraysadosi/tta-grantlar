@@ -118,3 +118,11 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Birinchi tekshiruv: 13 yozuvdan 11 tasi tasdiqlandi, 2 tasi chala (sahifasi ochilmadi). Endi tekshiruvchi xatoni shu yerda tuzatadi.
 - Xato va dars: yettita yordamchiga yoddan yozilgan havolalar berilgan edi, hammasi ruxsat kutib 10 daqiqa to'xtab turdi. Ular to'xtatildi, ish qidiruv orqali qayta boshlandi.
 - Veb-so'rovlar: 98 (to'xtab qolgan 7 tasi ham hisobga olindi).
+
+## 2026-12-28 21:30–21:55 UTC · asosiy (14-sikl)
+- G6: 30-to'plam yozildi — UNESCO-UNEVOC kasb ta'limi mukofoti. Birinchi baho 53 (tashabbus almashtirildi: nogironligi bor yoshlar kursi), ikkinchisi 54, keyin matn yana tuzatildi. Bir yil sharti va sanalgan natija tasdiqlanmasa, topshirilmaydi. Endi 30 to'plamning hammasi yozilgan va mustaqil baholangan.
+- Yangi: [to'ldirish varag'i](tashkilot/toldirish-varagi.md). 30 to'plamdagi 672 bo'sh joy kodlandi (`holat/bosh-joylar.csv`): 347 tasini umumiy savollar yopadi (varaqda 40 ta), 65 tasi faqat yuborishda yoziladi, 260 tasi bitta to'plamga xos.
+- Yangi: o'nta inglizcha xatning o'zbekcha matni ([XATLAR-OZBEKCHA](arizalar/XATLAR-OZBEKCHA.md)). WSIS xatida ichki kod qolib ketgani topildi va tuzatildi.
+- Birinchi tekshiruv: 19 yozuv tasdiqlandi. Navbatda 147 ta.
+- Dars: olti tekshiruvchi yana ruxsat kutib to'xtadi. Sabab topildi: 22-dekabrda yozilgan yozuvlarning havolasi (21 ta). Ular endi qidiruv orqali tekshiriladi, 29-dekabrdagilari sinovda muammosiz ochildi.
+- Veb-so'rovlar: ko'pi bilan 99 (to'xtagan oltitasi to'liq hisoblandi).
