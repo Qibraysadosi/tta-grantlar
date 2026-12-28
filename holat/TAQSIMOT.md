@@ -9,6 +9,8 @@ Ikki sessiya bitta faylni ikki marta yozib qo'ymasligi uchun. Har kim faqat o'z 
 
 ### Keyingi sikllar rejasi (bir siklda veb jami 100 dan oshmaydi)
 
+**Tugash nuqtasi (34-qaror):** G8-06, G8-07 va G9-05 tugab, yakuniy tekshiruv o'tsa, egasiga «TAYYOR» deb yoziladi va ish to'xtaydi. Shungacha chatga qisqa xabar.
+
 1. **Yangi ochilgan tanlovlar skaneri** (har ikkinchi siklda, asosiy ishchi, 10–12 qidiruv): O'zbekiston, Markaziy Osiyo, kasbiy ta'lim, nogironlik, ayollar, yoshlar bo'yicha 2027-yil yanvar–may muddatlari. Topilgani `imkoniyatlar/` ga, egasiga foydalisi `HOLAT.md` ga.
 2. **Birinchi tekshiruv:** 21-siklda yozilgan 26 yozuv (`birinchi_tekshiruv` maydoni yo'q) va eski 4 tasi: rotary-global-grants, xmt-ozbekiston-hamkorlar, yevropa-birdamlik-korpusi, hamdan-bin-rashid-talim-mukofotlari. Topshiriq — `shablonlar/topshiriqlar/fond-tekshiruvchi-tuzatuvchi.md`: har yozuvga bitta so'rov. 29-dekabrda yozilganlari yordamchida to'g'ridan-to'g'ri ochiladi; 22-dekabrdagilari ruxsat so'raydi, ularni asosiy ishchi qidiruv orqali tekshiradi.
 3. **Baza: 363 yozuv.** Maqsad — 500 (TZ 6.9), nomzodlar `holat/nomzodlar.csv` da (214 tasi navbatda). Qolganlari asosan past ustuvor yoki sayti ochilmaydi: bir siklda 15–20 yozuvdan ortiq vaqt sarflanmaydi. Usul: yordamchiga nomzod nomi (havolasiz) beriladi, faqat qidiruv natijasida chiqqan havola ochiladi. **Dars:** yoddan yozilgan havola yordamchini ruxsat kutishda to'xtatadi. Yordamchi qidiruvida faqat sarlavha chiqadi, asosiy ishchida sahifa matni ham keladi.
