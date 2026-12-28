@@ -12,7 +12,7 @@ Yangilandi: 2026-12-29 03:06 (Toshkent) · Ishchi: asosiy
 - **[Siz uchun 15 harakat](hisobot/EGASI-UCHUN.md)** — muhimlik tartibida, sanalari bilan
 - **[TOP-20](hisobot/TOP-20.md)** va **[12 oylik strategiya](hisobot/STRATEGIYA.md)** — nima beradi, qachon, nima to'sadi
 - **Yangi: [PQ-418-son qaror](fondlar/pq-418-nodavlat-oquv-markazlari.md)** (2026-yil 10-dekabr) — nodavlat o'quv markaziga davlat xarajatning 30–50 foizini qaytaradi; reyestr tartibi fevralda kutiladi (taxmin)
-- [Fondlar bazasi](fondlar/_INDEKS.md) — 308 yozuv, 245 tasi mustaqil tekshirilgan · [har loyihaga mos fondlar](hisobot/MOS-FONDLAR.md) · [kim bilan sherik bo'lish mumkin](hisobot/SHERIKLAR-XARITASI.md) · [ochiq tanlovlar taqvimi](imkoniyatlar/TAQVIM.md) · [12 loyiha konsepsiyasi](konsepsiyalar/README.md) · [tayyor shakllar](tashkilot/namunalar/README.md) · [davlat tanlovlari tartibi](huquqiy/davlat-grantlari-tartibi.md)
+- [Fondlar bazasi](fondlar/_INDEKS.md) — 308 yozuv, 305 tasi mustaqil tekshirilgan · [har loyihaga mos fondlar](hisobot/MOS-FONDLAR.md) · [kim bilan sherik bo'lish mumkin](hisobot/SHERIKLAR-XARITASI.md) · [ochiq tanlovlar taqvimi](imkoniyatlar/TAQVIM.md) · [12 loyiha konsepsiyasi](konsepsiyalar/README.md) · [tayyor shakllar](tashkilot/namunalar/README.md) · [davlat tanlovlari tartibi](huquqiy/davlat-grantlari-tartibi.md)
 
 ## Sizdan kerak
 1. **30-dekabr, chorshanba, ikki ish.** (a) Nogironligi bor yoshlar subsidiyasi uchun mas'ul odam va uning o'rinbosarini tayinlang, qisqa e'lonni joylang ([reja](arizalar/vm-341-nogironligi-bor-yoshlar/06-ish-rejasi.md)). (b) Tuman xotin-qizlar bo'limiga bitta qo'ng'iroq: «Ayollar daftari» grantiga 2027-yilda pul bormi, tashkilot qatnasha oladimi ([22-savol](SAVOLLAR.md))
