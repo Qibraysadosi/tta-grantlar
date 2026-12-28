@@ -244,7 +244,7 @@ The ads do not say "free": we have not confirmed it for these courses. Add the w
 | | Uzbek | Russian |
 |---|---|---|
 | Headline 1 | Nogironligi borlarga kurslar (28) | Для молодёжи с инвалидностью (28) |
-| Headline 2 | IT va ingliz tili, 18–30 yosh (29) | Курсы ИИ и английского языка (28) |
+| Headline 2 | IT va ingliz tili, 18–30 yosh (29) | Курсы IT и английского языка (28) |
 | Description 1 | Sun'iy intellekt va ingliz tili kurslari 341-son qaror asosida hamkor markazda o'tiladi. (88) | Курсы для молодёжи 18–30 лет ведут партнёрские центры на основании постановления № 341. (87) |
 | Description 2 | Kim o'qiy oladi va qanday hujjatlar kerak — sahifada. Savolingiz bo'lsa, yozib qoldiring. (89) | Кто может учиться и какие документы нужны — на странице. Оставьте вопрос или заявку. (84) |
 

@@ -6,7 +6,7 @@
 |---|---|
 | Applicant | Uzbekistan Education and Innovation Development Association (UZTIRA), Uzbekistan |
 | Programme | [Microsoft for Nonprofits](https://www.microsoft.com/en-us/nonprofits/offers-for-nonprofits); no closing date is published. The pages we read do not name Uzbekistan |
-| Request | Up to 10 licences of Microsoft 365 Business Basic, no money: exactly as many as there are staff and leaders who will use an account. Value of 10: about USD 660 a year — ESTIMATE (TAXMINIY), counted at the nonprofit price of a larger plan, because the price of Business Basic has not been checked. Paid staff: [TAXMIN 3 · xodimlar_soni]; unpaid leaders, the chair included: [TAXMIN 5 · boshqaruv_soni]. Real number of licences: [EGASI TO'LDIRADI: how many of them will use an account] |
+| Request | 8 licences of Microsoft 365 Business Basic, no money: one for each staff member and leader who will use an account. Value: about USD 528 a year — ESTIMATE (TAXMINIY), counted at the nonprofit price of a larger plan, because the price of Business Basic has not been checked. Paid staff: [TAXMIN 3 · xodimlar_soni]; unpaid leaders, the chair included: [TAXMIN 5 · boshqaruv_soni]. Real number of licences: [EGASI TO'LDIRADI: how many of them will use an account] |
 
 **Need.** Letters, contracts and reports should belong to the organisation, not to one person's private mailbox or phone. Today official mail and documents are kept in: [EGASI TO'LDIRADI: where official mail and documents are kept now]. We counted the last 20 official letters of the association: [EGASI TO'LDIRADI: how many from uztira.uz, from private mailboxes, by messenger or on paper]. Shared documents are kept in [EGASI TO'LDIRADI: place; who can open them]. When a person leaves, the association loses access to [EGASI TO'LDIRADI: what exactly, or nothing].
 
@@ -14,7 +14,7 @@
 
 **What.** In the first 90 days: e-mail on the association's own domain, one shared folder, two-step sign-in, a weekly backup copy, a procedure for people who leave and a monthly check of active use.
 
-**Target for day 90.** 10 of 10 accounts with two-step sign-in, at least 9 of 10 in active use, all official letters sent from the association's domain, no licence outside the association.
+**Target for day 90.** 8 of 8 accounts with two-step sign-in, at least 7 of 8 in active use, all official letters sent from the association's domain, no licence outside the association.
 
 **Azure.** The yearly credit of USD 2,000 is not requested now. It will be considered only when somebody writes down what would run there and what it would cost a month: when the credit ends, the bank card is charged.
 

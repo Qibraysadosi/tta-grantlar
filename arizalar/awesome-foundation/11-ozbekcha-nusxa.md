@@ -13,8 +13,8 @@
 | Darsni sinovdan o'tkazish | 8 kishidan 6 tasidan kami bajarsa, dars o'zgartiriladi | 03, 2-savol |
 | Ko'rish va sinab ko'rish | umid (taxmin): 3 oyda 300 ko'rish, 20 kar tomoshabin; va'da emas | 03, 2-savol |
 | Tomoshabinlardan so'rash | e'londan 3 oy keyin | 02 |
-| Grantdan hech narsa olmaslik | UZTIRA va raisga aloqador markazlar | 03, 3-savol |
-| Hujjat ishlarida haqsiz yordam | taxminan 30 soat | 03, 3-savol |
+| Grantdan pul olmaslik | UZTIRA va raisga aloqador markazlar | 03, 3-savol |
+| Hujjat ishlarida haq olmasdan yordam | taxminan 30 soat | 03, 3-savol |
 | Narx oshsa | 4 o'rniga 3 dars, hech kimning haqi kamaytirilmaydi | 03, 5-savol |
 | Kirim haqida adliyaga xabar | pul kelishidan kamida 3 ish kuni oldin | 03, qo'shimcha |
 
@@ -41,19 +41,19 @@ Arizachi: [EGASI TO'LDIRADI: karlar yoki nogironlar boshqaradigan hamkor tashkil
 To'rt dars, mavzular qoralama, oxirgi so'z kar jamoaniki. 2025-yilda rasmiy nogironlik ro'yxatida taxminan 1,06 million kishi bo'lgan, karlar soni aytilmagan. [EGASI TO'LDIRADI: yetakchining o'z so'zi; nutqni matnga va SI xatosi sinovi natijalari; YouTube, Telegram, Instagram qidiruvi].
 
 ### 2. Kim foyda ko'radi
-Avval 18-30 yoshli kar va zaif eshituvchilar. Havolani kar odamlar guruhlariga yuborish va kamida uch klub, maktab yoki tashkilotdan tarqatishni so'rash rejalashtirilgan.
+Birinchi navbatda 18-30 yoshli kar va zaif eshituvchilar. Havolani kar odamlar guruhlariga yuborish va kamida uch klub, maktab yoki tashkilotdan tarqatishni so'rash rejalashtirilgan.
 
 ### 3. Kim boshqaradi
 Yetakchi kar va haq oladi; boshlovchilarni ochiq tanlovda o'zi tanlaydi (18-30 yosh, kamida biri ayol). Shartnoma va pulni hamkor tashkilot yuritadi. UZTIRA g'oyani taklif qilgan, yetakchilik qilmaydi. [EGASI TO'LDIRADI: yetakchi haqida roziligi bilan; kim va necha soat yordam beradi].
 
 ### 4. Nogironlarning roli
-Mavzu, yangi imo-ishora so'zlar, yollash va byudjet o'zgarishini karlar hal qiladi. Eshituvchilar maslahat beradi, ovoz bermaydi. [EGASI TO'LDIRADI: yetakchi qoralamada nimani o'zgartirdi].
+Mavzu, yangi atamalar uchun qaysi imo-ishora ishlatilishi, yollash va byudjet o'zgarishini karlar hal qiladi. Eshituvchilar maslahat beradi, ovoz bermaydi. [EGASI TO'LDIRADI: yetakchi qoralamada nimani o'zgartirdi].
 
 ### 5. Pul nimaga
-473 USD: 11 kar ishtirokchi (yetakchi 19 soat, boshlovchilar jami 30 soat, soatiga taxminan 8,30). 174 USD: tarjimon, 14 soat, taxminan 12,40 dan. 149 USD: 12 daqiqa video. 33 USD: SI treneri, 4 soat. 29 USD: yo'l. 82 USD: 12% ijtimoiy soliq. 60 USD: bank, kurs, qayta sinov. Xona bepul: [EGASI TO'LDIRADI: qaysi xona, kim beradi].
+473 USD: 11 kar ishtirokchi (yetakchi 19 soat, boshlovchilar jami 30 soat, soatiga taxminan 8,30 USD; 8 sinovchining har biri bitta ikki soatlik uchrashuv uchun taxminan 8,30 USD). 174 USD: tarjimon, 14 soat, taxminan 12,40 dan. 149 USD: 12 daqiqa video. 33 USD: SI treneri, 4 soat. 29 USD: yo'l. 82 USD: 12% ijtimoiy soliq. 60 USD: bank, kurs, qayta sinov. Xona bepul: [EGASI TO'LDIRADI: qaysi xona, kim beradi].
 
 ### Qo'shimcha
-Donordan pul yuborishdan oldin yozishi va summa, maqsad haqida yozma tasdiq so'raladi.
+Donordan pulni yuborishdan oldin bizga yozishi so'raladi. Kim, qancha va nima uchun berayotgani haqida qisqa yozma tasdiq ham kerak bo'ladi.
 
 ### Kichik maydonlar uchun qisqa javoblar
 Har savolga 280 belgigacha qisqa variant tayyor.
@@ -69,4 +69,4 @@ UZTIRA shartnoma, to'lov va hisobotni yuritadi, lekin ovozi yo'q va video chiqar
 - UZTIRA'da karlar bilan oldingi loyiha yo'qligi to'g'rimi (03, 3-savol).
 - Taxminan 30 soat haqsiz yordamni kim beradi (03, 3-savol).
 - Bepul, zinasiz xonani kim beradi (03, 5-savol).
-- Kovorking buyurtmasi va 2021-yil ro'yxati (03, 3-savol va UZTIRA varianti).
+- Kovorking buyurtmasi va 2021-yilda ro'yxatdan o'tgani (03, 3-savol va UZTIRA varianti).

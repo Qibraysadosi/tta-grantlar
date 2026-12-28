@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | Tanlov | [Microsoft for Nonprofits](https://www.microsoft.com/en-us/nonprofits/offers-for-nonprofits), doimiy dastur |
-| Summa | pul emas: 10 ta litsenziya, yiliga ≈ 660 dollar — TAXMINIY, kattaroq tarif narxida (05) |
-| O'z xarajatimiz | 5,06 mln so'm — TAXMINIY (05) |
+| Summa | pul emas: 8 ta litsenziya (3 xodim va 5 rahbar, taxminiy son), yiliga ≈ 528 dollar — TAXMINIY, kattaroq tarif narxida (05) |
+| O'z xarajatimiz | 4,86 mln so'm — TAXMINIY (05) |
 | Muddat | ko'rsatilmagan; maqom tekshiruvi 3–7 ish kuni |
 | Yutish ehtimoli | o'rta — tanlov yo'q, mamlakat va «assotsiatsiya» shakli savol ostida |
 | Tayyorlik | matn tayyor; sizdan 13 narsa: 8 tasi quyida, hammasi 09 da |

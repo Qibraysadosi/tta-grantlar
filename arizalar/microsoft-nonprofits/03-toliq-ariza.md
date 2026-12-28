@@ -17,7 +17,7 @@
 | Is influencing public policy the main activity? | [EGASI TO'LDIRADI: confirm "no" by the list of activities in the charter] |
 | Person who registers | A staff member or an authorised volunteer, not an outside IT contractor: [EGASI TO'LDIRADI: job title] |
 | Offer requested | Microsoft 365 Business Basic, the free plan |
-| Number of licences | [EGASI TO'LDIRADI: number of users]; 10 in our calculations (TAXMINIY) |
+| Number of licences | [EGASI TO'LDIRADI: number of users]; 8 in our calculations (TAXMINIY) |
 | Azure credit | Not requested now; only if a need is proven in writing |
 
 ## 1. What is your mission?

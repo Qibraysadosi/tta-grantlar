@@ -30,13 +30,13 @@ Yozuvlarimizdan hisoblash mumkin bo'lgan tejam: yiliga 120 AQSh dollari, faqat v
 
 ## To'liq ariza, bo'limma-bo'lim
 
-Holati: qoralama, yuborilmagan. Jonli shakllar ochilmagan, savollar 22-dekabrdagi yozuvlardan taxmin qilingan. Qo'yishdan oldin jonli shakl bilan solishtiring.
+Holati: qoralama, yuborilmagan. Jonli shakllar ochilmagan, savollar 22-dekabrdagi yozuvlardan taxmin qilingan. Qo'yishdan oldin jonli shakl bilan solishtiring. Pastdagi "Qo'shiladi" so'zi har dastur shakliga qaysi tayyor matn bo'laklari (A, B1, E1 va hokazo) qo'yilishini bildiradi. E bo'laklari nega kerakligini tushuntiradi.
 
 ### A. Qisqa maydonlar
 Nom, huquqiy shakl (NNT, assotsiatsiya), 2021-yil ro'yxat va 2022-yil qayta ro'yxat, uztira.uz, rais Shohrux Yerjanov. O'tgan yil byudjeti [TAXMIN 90 · byudjet_2025] million so'm. Raqam va manzil faqat jonli shaklga yoziladi.
 
 ### B. Biz kimmiz (to'rt uzunlikda)
-UZTIRA maktab, universitet yoki o'quv markazi emas. Asosiy loyiha: Nurafshondagi "Hamkorlik maydoni" kovorking markazi, 2026-yil 29-sentabrda ochilgan. Viloyat bo'limi 340 million so'mlik, to'rt oylik davlat ijtimoiy buyurtmasini 2026-yil avgustda yutgan (sakkiz arizadan bittasi). Talab: bir vaqtda 20 o'rin va 40 dan ortiq fuqarolik instituti uchun seminar. Bu natija emas.
+UZTIRA maktab, universitet yoki o'quv markazi emas. Asosiy loyiha: Nurafshondagi "Hamkorlik maydoni" kovorking markazi, 2026-yil 29-sentabrda ochilgan. Viloyat bo'limi 340 million so'mlik, to'rt oylik davlat ijtimoiy buyurtmasini 2026-yil avgustda yutgan (sakkiz arizadan bittasi). Buyurtma talabi: bir vaqtda 20 o'rin va 40 dan ortiq fuqarolik jamiyati tashkiloti uchun seminar. Bu talab, erishilgan natija emas.
 
 Ochilgandan beri [TAXMIN 12 · kovorking_tashkilot] tashkilot va [TAXMIN 150 · kovorking_odam] kishi foydalangan. NNT va do'stlik uyi hamda mahalliy hokimlik bilan kelishuv imzolangan, NNTlardan o'nga yaqin taklif tushgan.
 
@@ -55,19 +55,19 @@ Maqsad jumlasi: [EGASI TO'LDIRADI: nizomdagi asosiy maqsad]; 2026-yilgi asosiy l
 Arizalar va tarjimalarning birinchi qoralamasi uchun ikkita o'rin so'raladi. Oxirgi 30 kundagi ingliz tilidagi hujjatlar soni: [EGASI TO'LDIRADI: soni]. Qo'shiladi: A, B1, E1, F2, F6.
 
 ### Anthropic (Claude Team)
-Xuddi shu ish uchun ikkita o'rin, past va o'rta daromadli davlatlar narxida (8 emas, 3 dollarlik). Jahon banki O'zbekistonni o'rtadan past daromadli deb biladi. Hujjatlar soni: [EGASI TO'LDIRADI: soni]. Qo'shiladi: A, B1, E2, F5, F6.
+Xuddi shu ish uchun ikkita o'rin, past va o'rta daromadli davlatlar narxida (8 dollarlik emas, 3 dollarlik narx). Jahon banki O'zbekistonni o'rtadan past daromadli deb biladi. Hujjatlar soni: [EGASI TO'LDIRADI: soni]. Qo'shiladi: A, B1, E2, F5, F6.
 
 ### Zoom (50% chegirma)
-Nurafshondan uzoq tumanlardagi NNTlar uchun. Chegirma faqat yillik to'lovga, narxni ko'rib qaror qilasiz. Chegara: byudjet 10 million dollargacha; faqat yangi mijoz yoki yangilash paytida. Rasmiy pochta bilan yoziling; Microsoft javobidan keyin, kerak bo'lsagina to'lang. Qo'shiladi: A, B1, E3, F1, F2.
+Nurafshondan uzoq tumanlardagi NNTlar uchun. Chegirma faqat yillik to'lovga, narxni ko'rib qaror qilasiz. Chegara: byudjet 10 million dollargacha; faqat yangi mijoz yoki yangilash paytida. Rasmiy pochta bilan yoziling; Microsoft bo'yicha javob kelgandan keyin, kerak bo'lsagina to'lang. Qo'shiladi: A, B1, E3, F1, F2.
 
 ### GitHub (bepul Team)
 Sayt kodi dasturchi ketsa ham qoladi. Saytni kim yuritishi va necha kishiga so'ralishi: [EGASI TO'LDIRADI: ism va son]. Hamkor markazlarning onlayn kurs platformasi kirmaydi. Shaxsiy emas, tashkilot akkauntidan yuboriladi. Qo'shiladi: A, B1, E4, F2, F6.
 
 ### Slack (bepul Pro)
-Loyiha, hisobot va seminarlar alohida kanallarda yuritiladi. So'raladigan odam soni: [EGASI TO'LDIRADI: soni], chegara 250 a'zo. Shaklni ish maydoni (workspace) egasi to'ldiradi. Jamoatchilik fikriga ta'sir qilishga urinadigan tashkilotlar rad etiladi. Qo'shiladi: A, B0 yoki B1, D, E5, F2, F4.
+Loyiha, hisobot va seminarlar alohida kanallarda yuritiladi. So'raladigan odam soni: [EGASI TO'LDIRADI: soni], chegara 250 a'zo. Shaklni ish maydoni (workspace) egasi to'ldiradi. Slack jamoatchilik fikriga ta'sir qilishga urinadigan tashkilotlarni rad etadi. Ustavda bunday ish bo'lsa, buni ochiq ayting. Qo'shiladi: A, B0 yoki B1, D, E5, F2, F4.
 
 ### Canva (bepul notijorat tarif)
-E'lon, post va slaydlar uchun. O'rinlar 50 ta emas, faqat o'z xodimlarga: [EGASI TO'LDIRADI: soni]. Davlat bilan xizmat shartnomasi bor tashkilotni Canva rad etadi: huquqshunos javobigacha buyurtmani "grant" demang. Yakuniy qaror Canva'niki. Qo'shiladi: A, B2 yoki B3, C, E6, F1, F2, F3, F5.
+E'lon, post va slaydlar uchun. 50 ta o'rinning hammasi emas, faqat o'z xodimlarimizga keraklisi so'raladi: [EGASI TO'LDIRADI: soni]. Davlat bilan xizmat shartnomasi bor tashkilotni Canva rad etadi: buyurtmani yashirmang va huquqshunos javob bermaguncha uni "grant" demang. Yakuniy qaror Canva'niki. Qo'shiladi: A, B2 yoki B3, C, E6, F1, F2, F3, F5.
 
 Nom, manzil va tavsif oltala shaklda va saytda bir xil bo'lishi kerak.
 

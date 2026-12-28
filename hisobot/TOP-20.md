@@ -1,8 +1,8 @@
 # TOP-20: eng istiqbolli imkoniyatlar
 
-**3-nusxa, 2026-yil 29-dekabr.** Bazadagi 150 dan ortiq yozuv asosida. Tartib faqat [moslik bali](../fondlar/_INDEKS.md) (100 dan, bizning hisobimiz) bo'yicha emas: qabul vaqti va bugungi tayyorligimiz ham hisobga olingan.
+**4-nusxa, 2026-yil 29-dekabr.** Bazadagi 314 yozuv asosida. Tartib faqat [moslik bali](../fondlar/_INDEKS.md) (100 dan, bizning hisobimiz) bo'yicha emas: qabul vaqti va bugungi tayyorligimiz ham hisobga olingan.
 
-Summa va sanalar fond yozuvlaridan, 2026-yil 22–29-dekabr holati; taxmin bo'lsa, shunday deyilgan. Hamma yozuv kamida bir marta mustaqil tekshirilgan. 7-, 10-, 11-, 12- va 20-raqamda rasmiy ma'lumot kam: ishonch past.
+Summa va sanalar fond yozuvlaridan, 2026-yil 22–29-dekabr holati; taxmin bo'lsa, shunday deyilgan. Yigirmatasining hammasi ikki marta mustaqil tekshirilgan. 10-, 11-, 12- va 20-raqamda rasmiy ma'lumot kam: ishonch past.
 
 **Hozir harakat kerak:**
 
@@ -64,7 +64,7 @@ Uchinchi shunday jamg'arma — «Saxovat va ko'mak»: uch muhtoj odamga ish, mud
 
 **6. Davlat subsidiyasi.** Bitta loyihaga emas, tashkilotning o'z ishiga beriladi. Buyurtma har yili 15-maygacha platforma orqali topshiriladi, pul keyingi yilga: 2027-yil mayda berilgan buyurtma 2028-yil uchun. 15-may 2027-yilda shanba, rejamiz — 7-may, juma. Kerak: «Hamkorlik maydoni» yopilgani va bir yillik ish dasturi. [Yozuv](../fondlar/jamoat-fondi-subsidiya.md)
 
-**7. Chexiya elchixonasi.** 29-dekabrdagi ikkinchi tekshiruvda aniqlandi: 2027-yilgi loyihalar uchun qabul 2026-yil 23-oktabrda e'lon qilingan va noyabrda yopilgan. Keyingisi 2027-yil kuzida kutiladi (taxmin). Shartlar o'zgargan: 10–20 ming dollar, mavzular — atrof-muhit, qishloq xo'jaligi, sog'liqni saqlash, ta'lim va ijtimoiy xizmatlar, ma'muriy xarajat 8 foizgacha, avans 50 foizdan oshmaydi. To'plam shu shartlarga moslandi: 19,8 ming dollar (TAXMINIY). Kerak: jihoz loyihadan keyin ham ishlashiga markazning yozma kafolati. Loyiha rahbari va hisobchi haqi (60 mln so'm, TAXMINIY) grantga kirmaydi: kim to'lashi oldin hal qilinadi. [Yozuv](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md)
+**7. Chexiya elchixonasi.** 29-dekabrdagi ikkinchi tekshiruvda aniqlandi: 2027-yilgi loyihalar uchun qabul 2026-yil 23-oktabrda e'lon qilingan va noyabrda yopilgan. Keyingisi 2027-yil kuzida kutiladi (taxmin). Shartlar o'zgargan: 10–20 ming dollar, mavzular — atrof-muhit, qishloq xo'jaligi, sog'liqni saqlash, ta'lim va ijtimoiy xizmatlar, ma'muriy xarajat 8 foizgacha, avans 50 foizdan oshmaydi. To'plam shu shartlarga moslandi: 19,8 ming dollar (TAXMINIY). Kerak: jihoz loyihadan keyin ham ishlashiga markazning yozma kafolati. Loyiha rahbari va hisobchi haqining 52 mln so'mi (TAXMINIY) grantga kirmaydi: kim to'lashi oldin hal qilinadi. [Yozuv](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md)
 
 **8. Fransiya innovatsiya jamg'armasi (FID).** Bizga mos tayyorlov grantiga qabul hozir yopiq, 2027-yilda qayta ochiladi: sahifani har oy ko'rish kerak. 20-yanvarda, chorshanba kuni inglizcha onlayn savol-javob bo'ladi. Mahalliy NNT yolg'iz bera oladi, tajriba yili va audit talabi ko'rinmadi. Pul kurs o'tishga emas, yangi yechimni sinashga tayyorlanishga beriladi; keyin 200 000 yevrogacha sinov grantiga yo'l ochiladi. Eng mos g'oya — o'zbekcha onlayn kasb kursini oxirigacha o'qitish: bepul kurslar bor, tugatadigan odam kam ([ko'rik](../konsepsiyalar/dalillar/onlayn-kurslar-korigi.md)). To'siq: xarajat samarasi qattiq baholanadi, ilmiy hamkor kerak. [Yozuv](../fondlar/fransiya-fid-innovatsiya-jamgarmasi.md)
 
@@ -82,7 +82,7 @@ Uchinchi shunday jamg'arma — «Saxovat va ko'mak»: uch muhtoj odamga ish, mud
 
 Bu pul assotsiatsiyaga emas, o'quv markaziga yoki ish beruvchiga mo'ljallangan. Assotsiatsiyaning grantlari shu puldan ortib qolgan bo'shliqni yopadi: bitta kursga ikki marta pul olinmaydi.
 
-**15. Nogironligi bor yoshlar uchun subsidiya (341-son qaror).** Qabul har yili 10-yanvarda ochiladi, butun mamlakatga 500 o'rin kelgan tartibda to'ladi. Arizani yoshning o'zi topshiradi. Kerak: tinglovchilar ro'yxati va shartnomalar 8-yanvargacha tayyor tursin. [Yozuv](../fondlar/vm-341-nogironligi-bor-yoshlar.md)
+**15. Nogironligi bor yoshlar uchun subsidiya (341-son qaror).** Qabul har yili 10-yanvarda ochiladi, butun mamlakatga 500 o'rin kelgan tartibda to'ladi. Arizani yoshning o'zi topshiradi. Kerak: tinglovchilar ro'yxati va shartnomalar 8-yanvargacha tayyor tursin. Shartnoma qolipini avval yurist ko'radi: 30-dekabrda beriladi, javob 6-yanvargacha. [Yozuv](../fondlar/vm-341-nogironligi-bor-yoshlar.md)
 
 **16. Kasbga o'qitish vaucheri (527-son qaror).** Yarmi shartnomadan keyin, yarmi imtihondan so'ng to'lanadi; o'tish bali 71. Pul dars boshlangandan keyin tushishi mumkin: birinchi kunlar xarajatini markaz o'zi ko'taradi. [Yozuv](../fondlar/kasbga-oqitish-vaucheri.md)
 
@@ -123,9 +123,12 @@ Hammasida bitta savol ochiq: bular xorijiy mablag'ni kelishish tartibiga tushadi
 **Pul beradi, hozir yopiq:**
 
 - Yevropa Ittifoqi va BMT Taraqqiyot dasturining (UNDP) korrupsiyaga qarshi kichik grantlari, 6 000 dollargacha: bahorda kutiladi (taxmin). [Matn tayyor](../arizalar/yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar/00-xulosa-uz.md), bahosi 70 ball.
+- Yevropa Ittifoqi va BMT loyiha xizmatlari idorasining (UNOPS) Markaziy Osiyo tashkilotlariga mini-grantlari, 15 000 dollargacha: O'zbekiston nomma-nom yozilgan, mavzulari orasida raqamlashtirish, ayollar va yoshlar bor. 2026-yilda ikki qabul bo'lgan, uchinchisi bo'lishi noaniq ([yozuv](../fondlar/yevropa-ittifoqi-unops-mini-grantlar.md)).
 - UNDPning boshqa kichik grantlari, 8 000 dollargacha: mavzusi ayollar bandligi, lekin 2026-yilda shu sohada besh yillik tajriba so'ralgan ([yozuv](../fondlar/undp-ozbekiston-kichik-grantlar.md)).
 - AQSh almashinuv dasturlari bitiruvchilari jamg'armasi (AEIF), 5 000–35 000 dollar: arizani kamida ikki bitiruvchi beradi, assotsiatsiya sherik bo'ladi. 2026-yilda 8-aprel – 6-may ([yozuv](../fondlar/aqsh-aeif-bitiruvchilar-fondi.md)).
 - Xalqaro migratsiya tashkiloti: 2024-yildan beri nodavlat tashkilotlarga besh e'lon chiqqan ([yozuv](../fondlar/iom-ozbekiston-nnt-tanlovlari.md)).
+
+**Bepul litsenziya, qabuli kutiladi:** Coursera kurslari nodavlat tashkilot orqali muhtoj tinglovchilarga bepul beriladi. Keyingi qabul 2027-yil boshida, aniq sanasi yo'q. Shart: kamida 250 tinglovchi va xayriya tashkilotlari reyestrida (Benevity) ro'yxat; O'zbekiston kirishi tasdiqlanmagan ([yozuv](../fondlar/coursera-ijtimoiy-dastur.md)).
 
 **Ariza shart emas:** [OpenAI](../fondlar/openai-notijorat.md) va [Anthropic](../fondlar/anthropic-notijorat.md) ochiq kurslari, [HP LIFE](../fondlar/hp-life.md) tadbirkorlik kurslari (o'zbekchasi bor-yo'qligi noma'lum). OpenAI va Anthropic pullik tarifga chegirma ham qiladi, lekin u ariza va maqom tekshiruvidan keyin beriladi.
 

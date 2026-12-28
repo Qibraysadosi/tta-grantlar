@@ -1,6 +1,6 @@
 # Strategiya: 2027-yil uchun 12 oylik reja
 
-**2-nusxa, 2026-yil 29-dekabr.** Bazadagi yozuvlar va ariza to'plamlari asosida. Sana yonida «taxmin» tursa, 2027-yil e'loni hali chiqmagan va sana oldingi tanlovdan olingan. Reja — taklif: qarorni siz va boshqaruv organi qabul qiladi.
+**3-nusxa, 2026-yil 29-dekabr.** Bazadagi yozuvlar va ariza to'plamlari asosida. Sana yonida «taxmin» tursa, 2027-yil e'loni hali chiqmagan va sana oldingi tanlovdan olingan. Reja — taklif: qarorni siz va boshqaruv organi qabul qiladi.
 
 ## Bir qarashda
 
@@ -25,7 +25,7 @@ Maqsad: hujjatlar tayyor, bepul vositalar ishlayapti. Hokimlik yoki vazirlikda p
 | [UNESCO-UNEVOC mukofoti](../arizalar/unesco-unevoc-tvet-innovatsiya-mukofoti/00-xulosa-uz.md), 28-fevralgacha, hamkor markaz nomidan | xalqaro tanilish, pul yo'q | 8-yanvarda bir yil sharti, 12-fevralda sonlar bo'yicha qaror; bo'lmasa o'tkazib yuboriladi |
 | Raqamli loyihalar uchun xalqaro [WSIS mukofoti](../arizalar/wsis-mukofotlari/00-xulosa-uz.md), 12-martgacha | xalqaro tanilish, pul yo'q | 26-fevralda sanalgan natija bo'lsa topshiriladi, bo'lmasa o'tkazib yuboriladi |
 | Markazlar orqali: [341-son qaror](../fondlar/vm-341-nogironligi-bor-yoshlar.md), qabul 10-yanvardan; [«Kelajak kasblari»](../fondlar/kelajak-kasblari-yoshlar-daftari.md), chaqiruvda tugash sanasi yo'q | markazda o'qish haqini davlat to'laydi | shartnomalar soni |
-| Markazlar uchun yangi: [PQ-418-son qaror](../fondlar/pq-418-nodavlat-oquv-markazlari.md), 2026-yil 10-dekabr | reyestrga kirgan markazga jihoz, trener va baholash vositasi xarajatining 30–50 foizi, soliq va boj yengilligi | reyestr tartibi chiqqach (fevral o'rtasi, taxmin) markaz ariza beradi |
+| Markazlar uchun yangi: [PQ-418-son qaror](../fondlar/pq-418-nodavlat-oquv-markazlari.md), 2026-yil 10-dekabr | reyestrga kirgan markazga malakani baholash vositasi va dastur litsenziyasi xarajatining 30 foizi, xorijiy trener ish haqining 50 foizi; o'xshashi bizda ishlab chiqarilmaydigan uskunaga boj yo'q | reyestr tartibi chiqqach (fevral o'rtasi, taxmin) markaz ariza beradi |
 
 **Latviya bo'yicha tartib:** arizani Latviya tashkiloti beradi, O'zbekistondan sherik bo'lishi shart. O'tgani 2026-yil 12-fevral – 15-martda bo'lgan. Xatlar 11-yanvarda ketadi, birinchisi O'zbekistondagi loyihaga pul olgan Baltic Education and Development Centre uyushmasiga. To'plam bahosi 67 ball.
 
@@ -52,7 +52,7 @@ Kanada va davlat granti bir-biriga xalaqit bermaydi: birida ayollar kasbi, ikkin
 
 Maqsad: tajribali tashkilotga sherik bo'lish. Yetakchi bo'lish hali erta. Ma'lum tajribamiz — 340 mln so'mlik bitta buyurtma, uni Toshkent viloyati bo'linmasi olgan. Katta tanlovlarda esa bitta grant 4 mlrd so'mdan boshlanishi mumkin (Yevropa Ittifoqi, norasmiy ma'lumot).
 
-- **Chexiya elchixonasi** — o'z nomimizdan, 2027-yil kuzida (taxmin; oldingi qabul 2026-yil 23-oktabrda ochilib, noyabrda yopilgan): [matn tayyor](../arizalar/chexiya-elchixonasi-kichik-loyihalar/00-xulosa-uz.md), 19,8 ming dollar (TAXMINIY), loyiha 2028-yilga. Loyiha rahbari va hisobchi haqi grantga kirmaydi: 60 mln so'm (TAXMINIY).
+- **Chexiya elchixonasi** — o'z nomimizdan, 2027-yil kuzida (taxmin; oldingi qabul 2026-yil 23-oktabrda ochilib, noyabrda yopilgan): [matn tayyor](../arizalar/chexiya-elchixonasi-kichik-loyihalar/00-xulosa-uz.md), 19,8 ming dollar (TAXMINIY), loyiha 2028-yilga. Loyiha rahbari va hisobchi haqining 52 mln so'mi (TAXMINIY) grantga kirmaydi.
 - **Yaponiya elchixonasi** — maslahat ijobiy bo'lsa: [to'plam](../arizalar/yaponiya-elchixonasi-kusanone/00-xulosa-uz.md), 26 587 dollar (TAXMINIY).
 - **Sheriklik izlanadigan loyihalar** (ochiq tanlov emas, tanishuvdan boshlanadi):
   - Shveytsariyaning [Toshkent viloyatidagi nodavlat tashkilotlar koalitsiyasi](../fondlar/shveytsariya-fuqarolik-jamiyati-loyihasi.md): kovorking yig'ilish joyi bo'la oladi;
@@ -76,9 +76,9 @@ Maqsad: tajribali tashkilotga sherik bo'lish. Yetakchi bo'lish hali erta. Ma'lum
 
 | Oy | Topshirish | Tayyorlash va kuzatish |
 |---|---|---|
-| Dekabr oxiri (29–31) | — | buyurtma hisobotini tayyorlash, foydalanganlarni sanash; «Ayollar daftari» bo'yicha bitta qo'ng'iroq (30-dekabr) |
-| Yanvar | buyurtmaning chorak va yil hisoboti (5-yanvargacha); 341-son qabul (10-yanvardan); **«Ayollar daftari» granti (29-yanvargacha)**; Yevropa Ittifoqi, yetakchi topilsa (29-yanvar); adliyaga yillik hisobot ([1-fevralgacha](../huquqiy/soliq-va-hisobot.md)) | Yevropa Ittifoqi bo'yicha qaror (5-yanvar); hokimlik va vazirlikdan pul haqida so'rash, sakkizta javob (8-yanvar); Latviya: o'n tadbirkor bilan so'rov (4–8-yanvar), xatlar (11-yanvar); yurist (15-yanvar); Fransiya jamg'armasining onlayn savol-javobi (20-yanvar); boshqaruv organi yig'ilishi (22-yanvar); Kanada sahifasini har hafta, Fransiyanikini har oy ko'rish; [«Yashil tashabbuslar»](../fondlar/yashil-tashabbuslar-jamgarmasi.md) yangi tanlovi chiqdimi (20-yanvar) |
-| Fevral | Awesome Foundation (1–10-fevral); DataCamp; hokimlikka yoki vazirlikka tashabbusli loyiha, buyurtma hisoboti qabul qilingan bo'lsa | foyda solig'i hisoboti (1-martgacha); Latviya sherigi 5-fevralgacha rozi bo'lsa, o'z qismimiz; «Yoshlar daftari»: yetakchidan so'rash (15-fevral); WSIS bo'yicha qaror (26-fevral); hamkor markaz natijalari sanalgan bo'lsa, u [UNESCOning kasb ta'limi mukofotiga](../imkoniyatlar/2027-02-28-unesco-unevoc-tvet-mukofoti.md) topshiradi (26-fevralgacha, pul berilishi yozilmagan) |
+| Dekabr oxiri (29–31) | — | buyurtma hisobotini tayyorlash, foydalanganlarni sanash; 30-dekabrda: «Ayollar daftari» bo'yicha bitta qo'ng'iroq; 341-son shartnoma qolipi yuristga; [«Kelajak kasblari»](../arizalar/kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md) uchun markaz tanlash va 1093 ga qo'ng'iroq |
+| Yanvar | buyurtmaning chorak va yil hisoboti (5-yanvargacha); 341-son qabul (10-yanvardan); **«Ayollar daftari» granti (29-yanvargacha)**; Yevropa Ittifoqi, yetakchi topilsa (29-yanvar); adliyaga yillik hisobot ([1-fevralgacha](../huquqiy/soliq-va-hisobot.md)) | Yevropa Ittifoqi bo'yicha qaror (5-yanvar); hokimlik va vazirlikdan pul haqida so'rash, sakkizta javob (8-yanvar); Latviya: o'n tadbirkor bilan so'rov (4–8-yanvar), xatlar (11-yanvar); «Yoshlar daftari» bo'yicha besh savol (11–15-yanvar); yurist (15-yanvar); Fransiya jamg'armasining onlayn savol-javobi (20-yanvar); boshqaruv organi yig'ilishi (22-yanvar); Kanada sahifasini har hafta, Fransiya, [Coursera](../fondlar/coursera-ijtimoiy-dastur.md) va [UNOPS mini-grantlari](../fondlar/yevropa-ittifoqi-unops-mini-grantlar.md) sahifalarini har oy ko'rish; [«Yashil tashabbuslar»](../fondlar/yashil-tashabbuslar-jamgarmasi.md) yangi tanlovi chiqdimi (20-yanvar) |
+| Fevral | Awesome Foundation (1–10-fevral); DataCamp; hokimlikka yoki vazirlikka tashabbusli loyiha, buyurtma hisoboti qabul qilingan bo'lsa | foyda solig'i hisoboti (1-martgacha); Latviya sherigi 5-fevralgacha rozi bo'lsa, o'z qismimiz; «Yoshlar daftari» bo'yicha qaror (15-fevral); WSIS bo'yicha qaror (26-fevral); hamkor markaz natijalari sanalgan bo'lsa, u [UNESCOning kasb ta'limi mukofotiga](../imkoniyatlar/2027-02-28-unesco-unevoc-tvet-mukofoti.md) topshiradi (26-fevralgacha, pul berilishi yozilmagan) |
 | Mart | WSIS (12-martgacha, rejamiz 1-mart); Latviya, sherik bo'lsa (2026-yilda 15-martgacha edi); Microsoft va Google | tarjimalar, SAM.gov; hokimlik va vazirlikka 2028-yil buyurtmasi uchun mavzu taklifi; Yaponiya elchixonasi bilan maslahat; Kanada shartlarini yopish (31-mart) |
 | Aprel | Kanada (taxmin); «Yoshlar daftari» granti (28-aprel, oxirgi kun 30-aprel) | subsidiya uchun yillik dastur; [HundrED](../imkoniyatlar/2027-05-01-hundred-global-collection-2028.md) sharti bajarilsa, 30-aprelgacha (muddat 1-may, shanba) |
 | May | **[davlat subsidiyasi](../imkoniyatlar/2027-05-15-jamoat-fondi-subsidiyasi.md) — 7-may (oxirgi kun 15-may, shanba)**; davlat granti, 1-tur (taxmin); kuch yetsa, GEF yoki korrupsiyaga qarshi kichik grant (taxmin) | 15-maygacha hokimlik yoki vazirlik keyingi yil [buyurtmasini](../huquqiy/davlat-grantlari-tartibi.md) fondga yuboradi |
@@ -92,7 +92,7 @@ Maqsad: tajribali tashkilotga sherik bo'lish. Yetakchi bo'lish hali erta. Ma'lum
 
 ## Qoidalar
 
-1. **Bir vaqtda ko'pi bilan ikkita ariza.** Har biriga bitta mas'ul va ikki hafta zaxira. Aprel–mayda to'qnashsa, tartib shunday (taklif):
+1. **Bir vaqtda ko'pi bilan ikkita katta ariza.** Har biriga bitta mas'ul va ikki hafta zaxira. Shakli qisqa arizalar (Awesome, DataCamp, Google, Microsoft) va markaz o'zi topshiradigan mukofotlar bu songa kirmaydi. Aprel–mayda to'qnashsa, tartib shunday (taklif):
    - avval Kanada;
    - keyin davlat subsidiyasi va davlat granti, buyurtma yopilgan bo'lsa;
    - GEF — faqat 1-martgacha texnik hamkor topilsa;

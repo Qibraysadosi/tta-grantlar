@@ -48,7 +48,7 @@ Istagan kuni topshiriladi.
 | doimiy ochiq | [DataCamp: bepul onlayn kurslar](datacamp-donates/00-xulosa-uz.md) · [o'zbekcha matni](datacamp-donates/11-ozbekcha-nusxa.md) | 40 o'rin, bir yil | 67 | yurist javobi va markaz tasdig'i |
 | doimiy ochiq | [Oltita raqamli dastur: OpenAI, Anthropic, Zoom, Slack, Canva, GitHub](bepul-raqamli-vositalar/00-xulosa-uz.md) · [o'zbekcha matni](bepul-raqamli-vositalar/11-ozbekcha-nusxa.md) | bepul yoki chegirma | 73 | guvohnoma, soliq hujjati, ustav |
 | doimiy ochiq | [Google Ad Grants: bepul qidiruv reklamasi](google-ad-grants/00-xulosa-uz.md) · [o'zbekcha matni](google-ad-grants/11-ozbekcha-nusxa.md) | oyiga 10 000 dollarlik reklama | 71 | sayt o'n talabga mosligini tekshiring |
-| doimiy ochiq | [Microsoft: ofis dasturlari](microsoft-nonprofits/00-xulosa-uz.md) · [o'zbekcha matni](microsoft-nonprofits/11-ozbekcha-nusxa.md) | 10 ta litsenziya | 69 | ustavdagi maqsad va a'zolar soni |
+| doimiy ochiq | [Microsoft: ofis dasturlari](microsoft-nonprofits/00-xulosa-uz.md) · [o'zbekcha matni](microsoft-nonprofits/11-ozbekcha-nusxa.md) | 8 ta litsenziya (taxminiy son) | 69 | ustavdagi maqsad va a'zolar soni |
 
 ## Qabul e'lon qilinishi kutiladi
 
@@ -61,7 +61,7 @@ Matn oldindan tayyor turadi: e'lon chiqqach, shartlar qayta solishtiriladi.
 | shartnomalar oktabr–martda | [Yaponiya «Kusanone» granti: nogironligi bor yoshlarga jihoz](yaponiya-elchixonasi-kusanone/00-xulosa-uz.md) · [o'zbekcha matni](yaponiya-elchixonasi-kusanone/11-ozbekcha-nusxa.md) | 26,6 ming dollar | 68 | elchixonaga 12 savol |
 | keyingi tanlov noma'lum | [BMT Taraqqiyot dasturi: ayollar daromadi](undp-ozbekiston-kichik-grantlar/00-xulosa-uz.md) · [o'zbekcha matni](undp-ozbekiston-kichik-grantlar/11-ozbekcha-nusxa.md) | 7,8 ming dollar | 67 | besh yillik tajriba dalili |
 | odatda yoz va kuz | [Xalqaro migratsiya tashkiloti tanlovi](iom-ozbekiston-nnt-tanlovlari/00-xulosa-uz.md) | 17,7 ming dollar | 65 | migratsiya bo'yicha tajribali hamkor |
-| keyingi tanlov noma'lum | [GEF kichik grantlari: quyosh va energiya tejash](gef-kichik-grantlar-dasturi/00-xulosa-uz.md) · [o'zbekcha matni](gef-kichik-grantlar-dasturi/11-ozbekcha-nusxa.md) | 29,5 ming dollar | 65 | texnik hamkor xati |
+| may–iyun (taxmin) | [GEF kichik grantlari: quyosh va energiya tejash](gef-kichik-grantlar-dasturi/00-xulosa-uz.md) · [o'zbekcha matni](gef-kichik-grantlar-dasturi/11-ozbekcha-nusxa.md) | 29,5 ming dollar | 65 | texnik hamkor xati |
 | 2027-yilda qayta ochiladi | [Fransiya innovatsiyalar jamg'armasi: onlayn kurs sinovi](fransiya-fid-tayyorlov-granti/00-xulosa-uz.md) · [o'zbekcha matni](fransiya-fid-tayyorlov-granti/11-ozbekcha-nusxa.md) | 30,8 ming yevro | 68 | ilmiy hamkorning dastlabki xati |
 | portal ochiq, sanasi yo'q | [Schneider Electric jamg'armasi: quyosh va energiya kasblari](schneider-electric-foundation/00-xulosa-uz.md) · [o'zbekcha matni](schneider-electric-foundation/11-ozbekcha-nusxa.md) | 91,4 ming yevro | 61 | O'zbekiston kiradimi: xat bilan so'raladi |
 | sanasi yo'q | [Dubai Cares: yoshlarga kasb va birinchi mijoz](dubai-cares/00-xulosa-uz.md) · [o'zbekcha matni](dubai-cares/11-ozbekcha-nusxa.md) | 37,3 ming dollar | 64 | O'zbekiston kiradimi: xat bilan so'raladi |

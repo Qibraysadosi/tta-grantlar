@@ -15,7 +15,7 @@ Preparing a pilot of vocational courses for remote districts of Uzbekistan
 
 ## 1. The problem
 
-Free vocational courses in Uzbek are already online, but very few people seem to finish them. On 29 December 2026 we looked at three courses on the state platform [e-kasb.uz](https://e-kasb.uz/): [accounting](https://e-kasb.uz/courses/30), [children's clothes](https://e-kasb.uz/courses/12) and [sewing](https://e-kasb.uz/courses/209). Together their page counters showed 5,005 people enrolled and 15 who had finished. We do not know how the counter works; it may include everyone who opened a course once, so this is not a completion rate. On the pages we opened we saw no mentor and no practice.
+Free vocational courses in Uzbek are already online, but very few people seem to finish them. On 29 December 2026 we looked at three courses on the state platform [e-kasb.uz](https://e-kasb.uz/): [accounting](https://e-kasb.uz/courses/30), [sewing](https://e-kasb.uz/courses/209) and [children's clothes](https://e-kasb.uz/courses/12), the last one only in search results. Together their counters showed 5,005 people enrolled and 15 who had finished. We do not know how the counter works; it may include everyone who opened a course once, so this is not a completion rate. On the pages we opened we saw no mentor and no practice.
 
 A centre course offers practice, but is no help to a person who cannot get there every day. This project is about adults without regular work who live far from a training centre, above all women who look after a home. Published figures describe the country, not these districts:
 

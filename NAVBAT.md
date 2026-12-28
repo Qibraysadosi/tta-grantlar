@@ -94,9 +94,9 @@ Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
 - [!] G6-30 — ariza to'plami: yangi yozuvlar orasidan eng mos imkoniyatga: UNESCO-UNEVOC mukofoti, nogironligi bor yoshlar kursi (K02; 54 ball; bir yil sharti, natija va jamoa tarkibi tasdiqlanmasa, topshirilmaydi)
 
 ## G7 — strategiya
-- [ ] G7-01 — hisobot/TOP-20.md
-- [ ] G7-02 — hisobot/STRATEGIYA.md
-- [ ] G7-03 — hisobot/EGASI-UCHUN.md
+- [x] G7-01 — hisobot/TOP-20.md
+- [x] G7-02 — hisobot/STRATEGIYA.md
+- [x] G7-03 — hisobot/EGASI-UCHUN.md
 
 ## G8 — navbat tugasa
 TZ.md 6.9-band bo'yicha to'ldiriladi.

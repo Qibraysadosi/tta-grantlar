@@ -34,7 +34,7 @@ To'ldirilgan hujjatlarni bu repoga yuklamang: u ochiq.
 | 5 | Hisob mas'uli va o'rinbosari: lavozimi, shunday ish tajribasi | 03, 5-savol | +1 |
 | 6 | Toshkent viloyati bo'linmasi alohida yuridik shaxsmi | 03, 4-savol; 10, 7-savol | +1 |
 | 7 | uztira.uz kimning nomida, sozlamalariga kim kira oladi; saytdagi nom guvohnoma bilan bir xilmi | 03, jadval; 06, 1-qator | +1 |
-| 8 | Sozlash ishini kim qiladi, 5,06 mln so'mni (TAXMINIY) kim to'laydi | 05, izohlar | +1 |
+| 8 | Sozlash ishini kim qiladi, 4,86 mln so'mni (TAXMINIY) kim to'laydi | 05, izohlar | +1 |
 | 9 | Yuristning yozma javobi, uchta savol | 08, 2-, 4- va 6-qator; ro'yxatdan o'tishdan oldin | — |
 | 10 | Boshqaruv organida o'quv markazlariga aloqasi yo'q a'zo bormi; bo'lmasa, 03 dagi muqobil gap qo'yiladi | 03, 4-savol; 07 | — |
 | 11 | Portalda kim ro'yxatdan o'tkazadi, lavozimi | 03, jadval | — |

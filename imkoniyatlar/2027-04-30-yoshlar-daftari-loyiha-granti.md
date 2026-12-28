@@ -16,7 +16,7 @@ moslik_bali: 81
 konsepsiyalar: [K12]
 ---
 
-**Muddat qonundan: 2027-yil uchun alohida e'lon bor-yo'qligi hali tekshirilmagan**, shuning uchun holat «noaniq». Shartlar «Yoshlar daftari» nizomidagi grant pasportidan ([462-son qaror](https://lex.uz/docs/-7645251)). Ular bir marta o'qilgan: topshirishdan oldin asl matnga qarang.
+**Muddat qonundan: 2027-yil uchun alohida e'lon ko'rinmadi (2026-yil 29-dekabr holati)**, shuning uchun holat «noaniq». Shartlar «Yoshlar daftari» nizomidagi grant pasportidan ([462-son qaror](https://lex.uz/docs/-7645251)). Ular bir marta o'qilgan: topshirishdan oldin asl matnga qarang.
 
 ## Shartlar
 
@@ -49,7 +49,8 @@ Loyiha mahalla yoshlar yetakchisiga beriladi. «Mahalla yettiligi» may oxirigac
 
 | Qachongacha (taklif) | Egasi nima qiladi |
 |---|---|
-| 2027-yil 15-fevral | Yoshlar yetakchisidan so'raydi: NNT qatnasha oladimi, tumanda pul bormi |
+| 2027-yil 11–15-yanvar | Shahar yoshlar ishlari bo'limidan so'raydi: NNT qatnasha oladimi, pul bormi ([besh savol](../arizalar/yoshlar-daftari-loyiha-granti/10-kuzatuv-xati.md)) |
+| 2027-yil 15-fevral | Qaror qiladi: kim nomidan beriladi yoki to'xtaymiz |
 | 2027-yil 31-mart | Mahalla va uch yoshni tanlaydi, rozilik oladi |
 | 2027-yil 15-aprel | Tavsif va smeta tayyor |
 | 2027-yil 28-aprel | Topshiradi |

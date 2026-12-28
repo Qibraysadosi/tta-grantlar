@@ -16,6 +16,8 @@
 | Bog'liq markazga cheklov | ko'pi bilan EUR 649,60 (2,1%); tanlov va qarorlarda qatnashmaysiz | 03, 10-bo'lim |
 | Ishtirokchilarni himoya qilasiz | faqat kattalar, yozma rozilik, istalgan payt chiqish; so'rov etik ko'rikdan o'tadi | 03, 11-bo'lim |
 | Shartnomadan oldin siyosatlarni tasdiqlaysiz | 9 ta ichki siyosat | 03, 8-bo'lim |
+| Suratga olishdan ortgan pulni o'zboshimchalik bilan ishlatmaysiz | faqat FID rozi bo'lgan tarzda | 03, 7-bo'lim |
+| Muhim mutaxassis topilmasa, donorga yozasiz | tadqiqot hamkori yoki metodist 3-oy oxirigacha topilmasa, pul sarflashni davom ettirishdan oldin | 03, 9-bo'lim |
 
 ## Konsept-nota, o'zbekcha
 
@@ -56,7 +58,7 @@ Model hozircha faqat qog'ozda. Shuning uchun pilot emas, tayyorgarlik granti so'
 
 ### 4. Nima qilamiz
 
-1. Mustaqil tadqiqot hamkorini tanlaymiz, kamida 6 amaliyot joyini kelishamiz, to'lashi mumkin bo'lganlardan fikr so'raymiz.
+1. Mustaqil tadqiqot hamkorini tanlaymiz, kamida 6 amaliyot joyini kelishamiz, amaliyot va testga keyinchalik pul to'lashi mumkin bo'lgan tashkilotlardan fikrini so'raymiz.
 2. So'rov va mavjud kurslar sharhini o'tkazamiz, keyin fanni tanlaymiz.
 3. 20 darslik bitta 5 haftalik modul yasaymiz va sinovdan keyin tuzatamiz.
 4. Sinaymiz: bir yarmiga mentor va 5 amaliy mashg'ulot, hammaga mustaqil test.
@@ -67,17 +69,17 @@ Model hozircha faqat qog'ozda. Shuning uchun pilot emas, tayyorgarlik granti so'
 ### 5. Yakunda nima bo'ladi
 
 - So'rov hisoboti; sinalgan, ochiq litsenziyali modul, qo'llanma va baholash varaqasi.
-- Tashqaridan ko'rilgan o'zgarishlar nazariyasi va o'lchov rejasi.
+- O'zgarishlar nazariyasi (loyiha qanday qilib natija berishi mantig'i) va o'lchov rejasi, ikkalasi ham tashqi mutaxassis ko'rigidan o'tgan.
 - Xarajat modeli, to'lashi mumkin bo'lganlarning yozma fikri va imzolangan qaror: davom etish, qayta ishlash yoki to'xtash.
 - Tadqiqot hamkori bilan shartnoma, kamida 6 amaliyot joyi va, «davom» bo'lsa, FIDning pilot bosqichiga to'liq ariza (EUR 200 000 gacha).
 
 ### 6. Qachon to'xtaymiz
 
-Modelning zaif tomoni xarajat. O'z taxminimizcha, 6 oydan keyin ishlayotgan bitta odam birinchi bosqichda EUR 2 590, keyinroq (darslar tayyor bo'lgach) EUR 1 876 turadi. Markazdagi kurs EUR 1 953 turadi va kurssiz ham ish topadiganlar chiqarilsa, arzonroq bo'lishi ehtimol. Shuning uchun arzon ish o'rni yaratamiz demaymiz. Da'vomiz kichikroq: markaz yetolmaydigan odamlarni o'qitishning arzonroq yo'li bo'lishi mumkin. Keyingi bosqichda o'quvchisiga EUR 188, tumanda o'sha soatlarni o'qitishda EUR 208 dan 218 gacha, agar shuncha odam tugatsa. Bu raqamlarning hech biri o'lchanmagan. Quyidagilardan biri bo'lsa, pilotga ariza bermaymiz:
+Modelning zaif tomoni xarajat. O'z taxminimizcha, 6 oydan keyin ishlayotgan har bir odamga hisoblaganda xarajat birinchi bosqichda EUR 2 590, keyinroq (darslar tayyor bo'lgach) EUR 1 876 bo'ladi. Markazdagi kursda bu EUR 1 953. Kurssiz ham ish topadigan odamlar hisobdan chiqarilsa, markaz bizning modeldan arzonroq bo'lishi ehtimol. Shuning uchun arzon ish o'rni yaratamiz demaymiz. Da'vomiz kichikroq: markaz yetolmaydigan odamlarni o'qitishning arzonroq yo'li bo'lishi mumkin. Keyingi bosqichda bizda har bir o'quvchiga EUR 188 ketadi. O'sha soatlar tumanning o'zida o'qitilsa, EUR 208 dan 218 gacha ketadi. Bu ikkala yo'lda ham kursni tugatadiganlar soni teng bo'lsagina to'g'ri. Bu raqamlarning hech biri o'lchanmagan. Quyidagilardan biri bo'lsa, pilotga ariza bermaymiz:
 
-- so'rovdagi 300 kishidan 45 tadan kami shunday kursga muhtoj va qatnay oladi;
-- amaliyot yarmiga tushgan 24 kishidan 8 tadan kami modulni tugatib testdan o'tadi;
-- keyingi bosqich o'quvchisiga xarajati filmsiz va mentorsiz tuman kursicha yoki undan qimmat chiqadi;
+- so'rovdagi 300 kishidan 45 nafardan kami shunday kursga muhtoj va qatnay oladi;
+- amaliyot yarmiga tushgan 24 kishidan 8 nafardan kami modulni tugatib testdan o'tadi;
+- keyingi bosqichda bir o'quvchiga xarajat tumanda video darslarsiz va mentorsiz o'sha soatlarni o'qitish xarajatiga teng yoki undan qimmat chiqadi;
 - hech bir tashkilot amaliyot va testga to'lashini yozma aytmaydi.
 
 ### 7. Kim bajaradi
@@ -104,39 +106,39 @@ Sahifalar 2026-yil 22-dekabrda ochilgan, e-kasb.uz esa 29-dekabrda; ariza platfo
 Ma'lumotlar butun mamlakatga tegishli: 15–25 yoshli ayollarning 42% i (erkaklarda 8,8%) ishlamaydi va o'qimaydi. Kambag'allik chizig'idan pastda 5,8% (2025). Bitta manbada davlatning 1 000 o'qitish nuqtasi rejasi aytilgan, asli tekshirilishi kerak. Muammo hozircha gipoteza.
 
 ### 2. Sinaladigan yechim
-To'liq kurs 10 hafta, 50 akademik soat: 20 telefonda, 30 amaliyotda. Dars videosi 6 daqiqagacha, 20 MB gacha. Mentor 1 ish kunida javob beradi. Faqat natijasi fayl sifatida tekshiriladigan ko'nikmalar. Hozircha hech narsa suratga olinmagan.
+To'liq kurs 10 hafta, 50 akademik soat: 20 telefonda, 30 amaliyotda. Dars videosi 6 daqiqagacha, 20 MB gacha. Mentor 1 ish kunida javob beradi. Faqat natijasini fayl ko'rinishida tekshirsa bo'ladigan ko'nikmalar o'rgatiladi. Hozircha hech narsa suratga olinmagan.
 
 ### 3. Nega tayyorgarlik granti
-Pilot uchun prototip, nazariya, monitoring va arzonlik dalili kerak, bizda hali yo'q. Sinov byudjetning 7,5% i, xodim va tadqiqot vaqti bilan 19,0%.
+Pilot uchun prototip, nazariya, monitoring va arzonlik dalili kerak, bizda hali yo'q. Sinovning bevosita xarajati byudjetning 7,5% i, xodim va tadqiqot vaqti qo'shilsa 19,0%.
 
 ### 4. Innovatsiya
-2024-yilda aholining 90% i internet ishlatgan. 4 telefon qarzga beriladi, amaliyot maktab va bog'cha soatlarida, bolaga qarov bilan. Arizadan oldin kamida 15 kurs ko'riladi.
+2024-yilda aholining 90% i internet ishlatgan. 4 ta telefon vaqtincha foydalanishga beriladi. Amaliyot maktab va bog'cha ishlayotgan soatlarda, bolaga qarov bilan o'tadi. Arizadan oldin kamida 15 kurs ko'riladi.
 
 ### 5. Ta'sir dalili
-28 tadqiqot sharhida natija aralash. Masofadan yordam haqidagi 5 manba faqat qidiruv xulosasidan o'qilgan, to'liq matn tekshiriladi. Sinov ta'sirni isbotlash uchun kichik. 8 haftadan keyin 48 dan 39 kishiga yetish maqsad. Pilot ish o'rniga ta'sirni isbotlay olmaydi.
+28 tadqiqot sharhida natija aralash. Masofadan yordam haqidagi 5 manba faqat qidiruv xulosasidan o'qilgan, to'liq matn tekshiriladi. Sinov ta'sirni isbotlash uchun kichik. Maqsad: testdan 8 hafta keyin 48 kishidan 39 nafari bilan qayta bog'lanish. Pilot ham kursning ish bilan bandlikka ta'sirini isbotlay olmaydi.
 
 ### 6. Xarajat samaradorligi
 Birinchi bosqich tuman kursidan 19% qimmat, keyingisi 14% arzon. «Davom» mezonlari: ehtiyoj 90 va undan ko'p, testdan o'tish 15/24 va undan ko'p, xarajat kamida 10% arzon, kamida 2 to'lovchi. Oraliqda: qayta ishlash (ehtiyoj 45–89, o'tish 8–14, 10% dan kam arzon, 1 to'lovchi). Bugungi taxminda xarajat 9,9% arzon, ya'ni «qayta ishlash».
 
 ### 7. Kengayish va barqarorlik
-Yana 20 kishilik guruh taxminan EUR 1 370; kursni yangilash yiliga EUR 450. Butun pilot taxminan EUR 95 500 (TAXMINIY). To'lashga hali hech kim rozi bo'lmagan.
+Darslar tayyor bo'lgach, yana 20 kishilik guruh taxminan EUR 1 370 (boshqaruv va bola qarovi xarajatisiz); kursni yangilash yiliga EUR 450. Butun pilot taxminan EUR 95 500 (TAXMINIY). To'lashga hali hech kim rozi bo'lmagan.
 
 ### 8. Ijro
-7 faoliyat, 10 oy. Adliya bilan kelishuvga kamida 45 kun. Byudjet 2024-yilda UZS [TAXMIN 60 · byudjet_2024] million, 2025-yilda UZS [TAXMIN 90 · byudjet_2025] million, 2026-yilda UZS [TAXMIN 430 · byudjet_2026] million; xodim [TAXMIN 3 · xodimlar_soni]. Kovorking: [TAXMIN 150 · kovorking_odam] kishi, [TAXMIN 12 · kovorking_tashkilot] tashkilot, [TAXMIN 6 · kovorking_seminar] seminar va uchrashuv.
+7 faoliyat, 10 oy. Xorijdan bir manbadan yiliga UZS 44 milliondan ortiq pul kelsa, odatda adliya organi bilan oldindan kelishiladi. Bunga kamida 45 kun rejalangan. Byudjet 2024-yilda UZS [TAXMIN 60 · byudjet_2024] million, 2025-yilda UZS [TAXMIN 90 · byudjet_2025] million, 2026-yilda UZS [TAXMIN 430 · byudjet_2026] million; haq oladigan xodim [TAXMIN 3 · xodimlar_soni]. Kovorking: [TAXMIN 150 · kovorking_odam] kishi, [TAXMIN 12 · kovorking_tashkilot] tashkilot, [TAXMIN 6 · kovorking_seminar] seminar va uchrashuv.
 
 ### 9. Jamoa
-Loyiha rahbari yarim stavka, [TAXMIN 4 · rahbar_tajriba] yil; koordinator to'liq stavka, [TAXMIN 3 · koordinator_tajriba] yil; hisobchi chorak stavka, [TAXMIN 6 · hisobchi_tajriba] yil. Metodist 35 kun, tadqiqot hamkori 75 kun, maslahatchi 5 kun: topilmagan. 3-oy oxirigacha topilmasa, FIDga yoziladi.
+Loyiha rahbari yarim stavka, [TAXMIN 4 · rahbar_tajriba] yil; koordinator to'liq stavka, [TAXMIN 3 · koordinator_tajriba] yil; hisobchi chorak stavka, [TAXMIN 6 · hisobchi_tajriba] yil. Metodist (35 kun), tadqiqot hamkori (75 kun) va maslahatchi (5 kun) hali topilmagan. Metodist yoki tadqiqot hamkori 3-oy oxirigacha topilmasa, FIDga yoziladi.
 
 ### 10. Bog'liq tashkilotlar
-Raissiz qaror qiladigan bog'liq bo'lmagan a'zolar: [TAXMIN 2 · mustaqil_azolar]. Film, telefon, xona, so'rov va test bog'liq tashkilotdan olinmaydi.
+Qarorni rais qatnashmagan holda, markazlarga aloqasi yo'q a'zolar qabul qiladi: [TAXMIN 2 · mustaqil_azolar]. Suratga olish, telefon, xosting, xona, so'rov, test va tekshiruvlar raisdan yoki unga bog'liq tashkilotdan sotib olinmaydi.
 
 ### 11. Ishtirokchilarni himoya qilish
-Ismlar javoblardan alohida saqlanadi. Tashxis so'ralmaydi. Shikoyat o'qituvchilar guruhidan tashqariga boradi.
+Ismlar javoblardan alohida saqlanadi. Tashxis so'ralmaydi. Shikoyatni o'qituvchilar jamoasiga kirmaydigan odam qabul qiladi.
 
 ## O'qiyotganda tekshiring
 - Ustav maqsadi shu ishni qamraydimi (03, 8-bo'lim)?
 - Onlayn ta'lim tajribasi va avvalgi grantlar bormi (03, 8-bo'lim)?
 - Filial yutgan buyurtma, kovorking sonlari va byudjet TAXMIN sonlari to'g'rimi (03, 8-bo'lim)?
 - Markazlaringiz nomi, rolingiz, ulardan daromadingiz va loyihadan haq olishingiz (03, 10-bo'lim).
-- Jamoa a'zolari va ularning tajribasi, tuman egalaridan xatlar (03, 9-bo'lim).
+- Jamoa a'zolari va ularning tajribasi, tumandagi joy egalaridan (maktab, mahalla, ustaxona yoki hokimlik) xatlar (03, 9-bo'lim).
 - Platforma ishlab chiqayotgan markazlaringiz va bu loyiha chegarasi to'g'ri yozilganmi (02, 7-bo'lim)?

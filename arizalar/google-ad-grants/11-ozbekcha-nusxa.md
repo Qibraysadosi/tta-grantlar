@@ -14,7 +14,7 @@
 | Tijorat va siyosiy reklama qilmaslik | pullik kurs, mahsulot, siyosiy kontent va markaz brendlari yo'q | 03, B3 |
 | Kurs reklamasi faqat raissiz qaror bilan | kamida 2 mustaqil ovoz beruvchi, imzolangan bayonnoma | 03, Annex, 3-kampaniya |
 | Nogironlik yoki ishsizlik bo'yicha auditoriya ro'yxati tuzmaslik | doimiy | 03, Annex, 3-kampaniya |
-| Google qoidalarini bajarish | hisob CTR har oy kamida 5% | 03, Annex |
+| Google qoidalarini bajarish | reklamani ko'rganlarning har oy kamida 5% i uni bosishi kerak (CTR); ketma-ket 2 oy past bo'lsa, hisob vaqtincha o'chiriladi | 03, Annex |
 | Hisobot va tekshiruv | haftalik tekshiruv, oylik taqqoslash, raisga oyiga 1 hisobot | 03, B4 va B6 |
 | Grant tugasa | tuzatilgan sayt, qo'llanmalar va so'rov shakllari qoladi | 02, If the credit ends |
 
@@ -31,7 +31,7 @@
 | So'rov | Google qidiruvida oyiga 10 000 USD gacha bepul matnli reklama; pul emas, TAXMINIY |
 
 ### Nega mos
-Yangi kovorking markazi borligini biladigan NNTlar va yoshlar kerak; bepul kursga uni izlayotgan odamlar kerak. 2024-yilda O'zbekistonda odamlarning 90% internetdan foydalangan (Jahon banki). Qidiruv reklamasi odamga aynan savol yozgan paytda ko'rinadi va bizga pul emas, xodim vaqti sarflanadi. Mavzularimizni qancha odam qidirishi hali noma'lum: ishga tushirishdan oldin tekshiramiz.
+Yangi kovorking markaziga uning borligidan xabardor NNTlar va yoshlar kerak. Bepul kursga esa shunday kurs izlayotgan odamlar kerak. 2024-yilda O'zbekistonda odamlarning 90% internetdan foydalangan (Jahon banki). Qidiruv reklamasi odamga aynan savol yozgan paytda ko'rinadi va bizga pul emas, xodim vaqti sarflanadi. Mavzularimizni qancha odam qidirishi hali noma'lum: ishga tushirishdan oldin tekshiramiz.
 
 ### Reklamani kim ko'radi
 Toshkent viloyatidagi NNTlar va yoshlar: bo'limimiz kovorking markazini ular uchun ochgan. Xizmatlar tayyor bo'lsa: hisobot yoki grant arizasida yordamga muhtoj, butun O'zbekistondagi NNTlar va ko'ngilli bo'lmoqchilar. Boshqaruv organi raissiz tasdiqlasa: raisga aloqador yoki u boshqaradigan hamkor markazlarda kurs izlayotgan ishsizlar va nogironligi bor yoshlar.
@@ -40,15 +40,15 @@ Toshkent viloyatidagi NNTlar va yoshlar: bo'limimiz kovorking markazini ular uch
 Avval a'zolik so'raymiz va uztira.uz ni tartibga keltiramiz. Ad Grants O'zbekiston uchun ochiq bo'lib chiqsa, o'zbek va rus tilida to'rttagacha kichik kampaniya boshlaymiz, har biri faqat xizmati ochiq va sahifasi ishlayotgan bo'lsa. NNTlarga maslahat va ko'ngillilik hali tasdiqlanmagan: rais tasdiqlaguncha ular faqat reja.
 
 ### Nima o'zgarishi kerak
-Reklamaning uchinchi to'liq oyiga kelib: oyiga 400 klik va 20 so'rov. Sakkiz so'rov natija bilan tugaydi: taxminan oltitasi o'z yordamimizda (masalan, kovorking markaziga tashrif), taxminan ikkitasi hamkor markaz kursida o'rin (bu markazning natijasi). Oldingi ma'lumotimiz yo'q; pastroq ssenariylar mantiqiy ramkada.
+Reklamaning uchinchi to'liq oyiga kelib: oyiga 400 klik va 20 so'rov. Sakkiz so'rov natija bilan tugaydi: taxminan oltitasi o'z yordamimizda (masalan, kovorking markaziga tashrif), taxminan ikkitasi hamkor markaz kursida o'rin (bu markazning natijasi). Oldingi ma'lumotimiz yo'q; natija pastroq chiqadigan variantlar loyihaning mantiqiy jadvalida (logical framework) yozilgan.
 
 ### Biz nima qo'shamiz
 Xodim vaqti: dastlabki 13 haftada haftasiga taxminan o'n soat, keyin uch soat.
 
 ### Hali ochiq masalalar
-Besh narsa rejani to'xtatishi yoki qisqartirishi mumkin: Ad Grants O'zbekiston uchun tasdiqlanmagan; sayt Google'ning o'nta talabiga tekshirilmagan; Google o'zbekcha reklamani qabul qilmasligi mumkin; mavzularimizni juda kam odam qidirishi mumkin; o'z xizmatlarimizning birortasi ochiq bo'lmasligi mumkin, chunki kovorking davlat buyurtmasi, taxminimizcha, 2026-yil 19-dekabrda tugagan. Shu oxirgi holatda xizmatlardan biri ochilmaguncha Ad Grants so'ramaymiz.
+Besh narsa rejani to'xtatishi yoki qisqartirishi mumkin: Ad Grants O'zbekiston uchun tasdiqlanmagan; sayt Google'ning o'nta talabiga tekshirilmagan; Google o'zbekcha reklamani qabul qilmasligi mumkin; mavzularimizni juda kam odam qidirishi mumkin; o'z xizmatlarimizning birortasi ochiq bo'lmasligi mumkin, chunki kovorking uchun davlat buyurtmasi, taxminimizcha, 2026-yil 19-dekabrda tugagan. Shu oxirgi holatda xizmatlardan biri ochilmaguncha Ad Grants so'ramaymiz.
 
-### Kredit tugasa
+### Bepul reklama tugasa
 Tuzatilgan sayt, qo'llanmalar va so'rov shakllari ishlatishda qoladi.
 
 ## To'liq ariza, bo'limma-bo'lim
@@ -63,13 +63,13 @@ UZTIRA 2021-yilda ro'yxatdan o'tgan, 2022-yilda qayta ro'yxatdan o'tgan NNT. [EG
 2026-yil 29-sentabrda Nurafshonda Hamkorlik maydoni ochilgan, undan [TAXMIN 12 · kovorking_tashkilot] tashkilot va [TAXMIN 150 · kovorking_odam] kishi foydalangan. Kurslarni markazlar o'tadi, bu bizning ishimiz emas. [EGASI TO'LDIRADI: bugun ochiqmi].
 
 ### B1. Sayt
-uztira.uz da ish joyi so'rash, NNT maslahati, kurs arizasi va ko'ngillilik bo'ladi. Faqat ishlayotgan sahifalarni qoldirish kerak.
+uztira.uz da kovorkingda joy so'rash, NNT maslahati, kurs arizasi va ko'ngillilik bo'ladi. Faqat ishlayotgan sahifalarni qoldirish kerak.
 
 ### B2. Kimga xizmat
 NNTlar, yoshlar, ishsizlar, Ijtimoiy reyestrdagilar, 18-30 yoshli nogironligi borlar, ko'ngillilar. Hamkor markaz bitiruvchilari alohida: [TAXMIN 600 · markaz_oqitgan].
 
 ### B3. Reklama maqsadi
-Qidirayotgan odamni javob beradigan sahifaga olib borish. Qidiruv sinovidan keyingi variantda [EGASI TO'LDIRADI: javobsiz iboralar soni].
+Qidirayotgan odamni javob beradigan sahifaga olib borish. Muqobil javob varianti bor. Unda Google'da sinab ko'rilgan o'nta iboradan nechtasiga o'zbekcha aniq javob chiqmagani yoziladi: [EGASI TO'LDIRADI: javobsiz iboralar soni].
 
 ### B4. Saytdagi harakat (konversiya)
 Yuborilgan shakl va telefon raqamini bosish sanaladi, sahifa ko'rish sanalmaydi. Oyiga 20 ta = 400 klik × 5% (TAXMINIY).
@@ -81,12 +81,12 @@ Kovorking: Toshkent viloyati. NNT maslahati: butun O'zbekiston. Ko'ngillilik: To
 [EGASI TO'LDIRADI: menejer ismi, lavozimi, tajribasi]. Dastlabki 13 haftada haftasiga taxminan 10 soat, keyin 3 soat, shundan 15 daqiqa doimiy tekshiruv.
 
 ### Ilova. Kampaniyalar rejasi
-Ishga tushirilmagan. To'rt kampaniya: kovorking, NNT maslahati, bepul kurslar (kuniga ko'pi bilan 2 USD, TAXMINIY), ko'ngillilar. Kurs kampaniyasi besh shart bajarilsa, oxirida boshlanadi va yolg'iz ishlamaydi. Nogironlar kursi reklamasida markaz tasdiqlamaguncha "bepul" deyilmaydi. NNT hisobotlari 1-fevralgacha topshiriladi; misol rejada reklama martda boshlanadi.
+Ishga tushirilmagan. To'rt kampaniya: kovorking, NNT maslahati, bepul kurslar (kuniga ko'pi bilan 2 USD, TAXMINIY), ko'ngillilar. Kurs kampaniyasi besh shart bajarilsa, oxirida boshlanadi va yolg'iz ishlamaydi. Nogironlar kursi reklamasida markaz tasdiqlamaguncha "bepul" deyilmaydi. NNTlar o'z hisobotini 1-fevralgacha topshiradi. Namunaviy rejada reklama martda boshlanadi.
 
 ## O'qiyotganda tekshiring
 - Kovorking bugun ochiqmi, kim yuritadi: davlat buyurtmasi 19-dekabrda tugagan deb taxmin qilingan (02, ochiq masalalar).
 - NNT maslahati va ko'ngillilik dasturi rostdan bormi (03, B1 va ilova).
 - Saytda pullik xizmat yo'qligi va ikki tildagi versiya (03, B1, B5).
 - TAXMIN raqamlari: 150 kishi, 12 tashkilot, 600 bitiruvchi (03, A2, B2).
-- Aloqasiz kamida ikki boshqaruv a'zosi bormi (03, ilova, 3-kampaniya).
+- Markazlarga va raisga aloqasi yo'q kamida ikki boshqaruv a'zosi bormi (03, ilova, 3-kampaniya).
 - Haftasiga 10 soat ajrata oladigan odam bormi (02, What we bring).

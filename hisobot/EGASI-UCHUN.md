@@ -1,6 +1,6 @@
 # Egasi uchun: 15 ta harakat, muhimlik tartibida
 
-**3-nusxa, 2026-yil 29-dekabr, seshanba.** Hammasini siz yoki xodimlaringiz qiladi: bu yerdan hech kimga hech narsa yuborilmagan. Ish bir hafta to'xtab turgani uchun sanalar qayta qo'yildi. Bajarib bo'lganingizni o'tkazib yuboring. Vaqtlar taxminiy. Sana taxmin bo'lsa, shunday yozilgan.
+**4-nusxa, 2026-yil 29-dekabr, seshanba.** Hammasini siz yoki xodimlaringiz qiladi: bu yerdan hech kimga hech narsa yuborilmagan. Ish bir hafta to'xtab turgani uchun sanalar qayta qo'yildi. Bajarib bo'lganingizni o'tkazib yuboring. Vaqtlar taxminiy. Sana taxmin bo'lsa, shunday yozilgan.
 
 **Faqat uchtasiga vaqtingiz bo'lsa — birinchi uchtasi.** 1-band davlat puliga yo'lni ochiq saqlaydi. 2-band tanlovsiz pul bor-yo'qligini bildiradi. 3-band ko'p arizani kuchaytiradi.
 
@@ -8,10 +8,10 @@
 
 | Qachongacha | Qaysi band |
 |---|---|
-| 30-dekabr, chorshanba | 7 (bitta qo'ng'iroq), 6 (koordinator va qisqa e'lon) |
+| 30-dekabr, chorshanba | 7 (bitta qo'ng'iroq), 6 (koordinator, qisqa e'lon, shartnoma yuristga; «Kelajak kasblari» uchun markaz tanlash) |
 | 31-dekabr, payshanba | 1 (tayyor bo'lsin), 4 |
 | 5-yanvar, seshanba | 1 (oxirgi kun), 13 (qaror) |
-| 6-yanvar, chorshanba | 7 (qaror) |
+| 6-yanvar, chorshanba | 7 (qaror), 6 (shartnoma bo'yicha yurist javobi) |
 | 8-yanvar, juma | 2, 3, 6 (ro'yxat), 12 (xat), 14 |
 | 15-yanvar, juma | 6 (ikkinchi ish), 8, 10 |
 | 22-yanvar, juma | 9 |
@@ -22,7 +22,7 @@
 
 ## 1. «Hamkorlik maydoni» hisobotini topshiring
 
-- **Qachongacha:** 31-dekabr, payshanba — tayyor. Oxirgi kun — 5-yanvar, seshanba.
+- **Qachongacha:** 31-dekabr, payshanba — tayyor. Chorak va yil hisobotining oxirgi kuni — 5-yanvar, seshanba. Yakuniy hisobotniki shartnomada: 3-yanvar bo'lishi mumkin.
 - **Vaqt:** shartnomani ko'rish — 30 daqiqa, hisobotning o'zi — hisobchi bilan 1–2 kun.
 - **Nima ochadi:** davlat granti, davlat subsidiyasi va tashabbusli loyiha yo'lini. Hisobot qabul qilinmasa, uchalasi ham to'silishi mumkin.
 
@@ -72,13 +72,13 @@ Elektron imzo bilan topshirsa bo'ladi. Shu imzo davlat granti platformasiga ham 
 
 ## 6. Hamkor markazlarga ikki ish bering
 
-- **Qachongacha:** mas'ul va e'lon — 30-dekabr, chorshanba. Shartnomalar — 8-yanvar, juma. Ikkinchi ish — 15-yanvar, juma.
+- **Qachongacha:** mas'ul, e'lon va markaz tanlash — 30-dekabr, chorshanba. Shartnomalar — 8-yanvar, juma. Ikkinchi ish — 15-yanvar, juma.
 - **Vaqt:** markaz xodimlariga 2–3 kun.
 - **Nima ochadi:** o'qish haqini davlat to'laydi. Nogironligi bor bir yoshga 22 mln so'mgacha.
 
-**Nogironligi bor yoshlar (341-son qaror).** Qabul 10-yanvarda, yakshanba kuni ochiladi. Butun mamlakatga yiliga 500 o'rin, kelgan tartibda. Arizani yoshning o'zi topshiradi, unga markaz bilan shartnoma kerak. **30-dekabrda** markazda ishlamaydigan ikki odamni mas'ul qiling va qisqa e'lonni joylang. [Kunma-kun reja, e'lon, varaqa va shartnoma tayyor](../arizalar/vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md)
+**Nogironligi bor yoshlar (341-son qaror).** Qabul 10-yanvarda, yakshanba kuni ochiladi. Butun mamlakatga yiliga 500 o'rin, kelgan tartibda. Arizani yoshning o'zi topshiradi, unga markaz bilan shartnoma kerak. **30-dekabrda** markazda ishlamaydigan ikki odamni mas'ul qiling, qisqa e'lonni joylang va shartnoma qolipini yuristga bering: javob 6-yanvargacha kerak, yurist ko'rmaguncha imzolanmaydi. [Kunma-kun reja, e'lon, varaqa va shartnoma tayyor](../arizalar/vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md)
 
-**«Kelajak kasblari».** Davlat kambag'al oiladagi yoshning kursiga oyiga 1,76 mln so'mgacha to'laydi. Yoshlar ishlari agentligi 2026-yil sentabrda markazlarni hamkorlikka chaqirgan, tugash sanasi yozilmagan. Arizani markaz elektron imzo bilan beradi. Avval bitta markazni tanlang. [Matni tayyor](../arizalar/kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md)
+**«Kelajak kasblari».** Davlat kambag'al oiladagi yoshning kursiga oyiga 1,76 mln so'mgacha to'laydi. Yoshlar ishlari agentligi 2026-yil sentabrda markazlarni hamkorlikka chaqirgan, tugash sanasi yozilmagan. Arizani markaz elektron imzo bilan beradi. **30-dekabrda** bitta markazni tanlang va 1093 raqamidan bugungi talablarni so'rang. [Matni tayyor](../arizalar/kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md)
 
 **Yangi: PQ-418-son qaror (2026-yil 10-dekabr).** Reyestrga kirgan nodavlat o'quv markaziga davlat xarajatining bir qismini qaytaradi. Malakani baholash vositalarining 30 foizi, har yo'nalishga 88 mln so'mgacha; xorijiy trener ish haqining 50 foizi. Reyestr tartibi hali ko'rinmadi, taxminan fevral o'rtasida kutiladi. Tartib chiqmaguncha subsidiyaga suyanib jihoz olmang. Markaz hozir uch dalilni tayyorlaydi: o'quv dasturi, baza, o'qituvchilar malakasi. [Batafsil](../fondlar/pq-418-nodavlat-oquv-markazlari.md)
 
@@ -93,7 +93,7 @@ Tuman xotin-qizlar bo'limidan so'rang: 2027-yilga pul bormi, nodavlat notijorat 
 Pul yo'q bo'lsa, to'xtaymiz. Pul bo'lsa, ikki yo'l bor:
 
 - **Ayol o'z nomidan beradi** — tavsiya shu. Assotsiatsiya bepul maslahat beradi. Yutgan ayolga pul emas, jihoz beriladi.
-- **Assotsiatsiya beradi** — faqat tuman bo'limi va yurist «mumkin» desa.
+- **Assotsiatsiya beradi** — faqat tuman bo'limi, yurist va hisobchi «mumkin» desa. Yurist va hisobchiga 4–5-yanvarda alohida savol beriladi; 22-yanvargacha javob bo'lmasa, bu yo'l to'xtaydi.
 
 [Xulosa va reja](../arizalar/daftar-jamgarmalari-loyiha-grantlari/00-xulosa-uz.md)
 
@@ -103,7 +103,9 @@ Pul yo'q bo'lsa, to'xtaymiz. Pul bo'lsa, ikki yo'l bor:
 - **Vaqt:** 1–2 soat.
 - **Nima ochadi:** DataCamp, Google va Microsoft arizalarini, davlat puliga yo'lni.
 
-Savollar:
+Ikki narsa uchrashuvni kutmaydi: 341-son qaror bo'yicha shartnoma qolipi (30-dekabr, 6-band) va «Ayollar daftari» savollari (4–5-yanvar, 7-band).
+
+Uchrashuv savollari:
 
 1. Toshkent viloyati bo'linmasi alohida yuridik shaxsmi? Uning yopilmagan buyurtmasi assotsiatsiyaning grantini yoki hokimlikka loyihasini to'sadimi?
 2. «Ayollar daftari» qaroridagi «nodavlat tashkilot»ga assotsiatsiya kiradimi?
@@ -183,15 +185,16 @@ Sanalgan son bo'lmasa, mukofotga topshirmaymiz.
 - 4–8-yanvar — Latviya arizasi uchun o'n tadbirkorga besh savol.
 - 8-yanvar, juma — [UNESCOning kasb ta'limi mukofoti](../arizalar/unesco-unevoc-tvet-innovatsiya-mukofoti/00-xulosa-uz.md) uchun markaz bitta hujjatni topadi: nogironligi bor yoshlarga sun'iy intellekt darslari 2026-yil 28-fevraldan oldin boshlanganmi. Boshlangan bo'lsa, 5-fevralgacha natija sanaladi, markaz 26-fevralda topshiradi. Bo'lmasa, to'xtaymiz.
 - 11-yanvar, dushanba — Latviya tashkilotlariga [taklif xati](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/10-kuzatuv-xati.md). Birinchisi — Baltic Education and Development Centre: u O'zbekistondagi loyihaga pul olgan. 5-fevralgacha (juma) rozilik bo'lmasa, to'xtaymiz.
+- 11–15-yanvar — «Yoshlar daftari» granti: shahar yoshlar ishlari bo'limiga [besh savol](../arizalar/yoshlar-daftari-loyiha-granti/10-kuzatuv-xati.md), bitta qo'ng'iroq.
 - 20-yanvar, chorshanba — [Fransiya jamg'armasining](../fondlar/fransiya-fid-innovatsiya-jamgarmasi.md) inglizcha onlayn savol-javobi. Bitta savol: tayyorlov granti qachon ochiladi. O'zbekiston ro'yxatda bor, bu 29-dekabrda tasdiqlandi ([manba](../konsepsiyalar/dalillar/onlayn-kurslar-korigi.md)).
-- 22-yanvar, juma — Google'ga [savol xati](../arizalar/google-ad-grants/10-kuzatuv-xati.md): bepul reklama O'zbekistonda ochiqmi. Oldin uztira.uz domeni kimning nomida ekanini tekshiring.
 - 20-yanvar, chorshanba — [«Yashil tashabbuslar» jamg'armasi](../fondlar/yashil-tashabbuslar-jamgarmasi.md) sahifasi: ekologik loyihalar tanlovi 2026-yilda 20-yanvarda ochilgan edi (norasmiy manba).
-- Har hafta — [Kanada jamg'armasi](../fondlar/kanada-cfli.md) sahifasi (2026-yilda qabul 30-aprelda yopilgan). Har oy — Fransiya jamg'armasi sahifasi.
+- 22-yanvar, juma — Google'ga [savol xati](../arizalar/google-ad-grants/10-kuzatuv-xati.md): bepul reklama O'zbekistonda ochiqmi. Oldin uztira.uz domeni kimning nomida ekanini tekshiring.
+- Har hafta — [Kanada jamg'armasi](../fondlar/kanada-cfli.md) sahifasi (2026-yilda qabul 30-aprelda yopilgan). Har oy — uch sahifa: Fransiya jamg'armasi; [Coursera](../fondlar/coursera-ijtimoiy-dastur.md) (bepul litsenziya, keyingi qabul yil boshida kutiladi); [Yevropa Ittifoqi va UNOPS mini-grantlari](../fondlar/yevropa-ittifoqi-unops-mini-grantlar.md) (15 000 dollargacha, yangi qabul bo'lishi noaniq).
 
 **Fevraldan maygacha:**
 
 - 15-fevral, dushanba — lex.uz va Bandlik vazirligi sahifasi: PQ-418 bo'yicha o'quv markazlari reyestri tartibi chiqdimi ([yozuv](../fondlar/pq-418-nodavlat-oquv-markazlari.md)).
-- 15-fevral, dushanba — [«Yoshlar daftari» granti](../imkoniyatlar/2027-04-30-yoshlar-daftari-loyiha-granti.md) bo'yicha mahalla yoshlar yetakchisidan so'rash. Topshirish — 28-aprel, chorshanba (muddat 30-aprel).
+- 15-fevral, dushanba — [«Yoshlar daftari» granti](../arizalar/yoshlar-daftari-loyiha-granti/00-xulosa-uz.md) bo'yicha qaror. Topshirish — 28-aprel, chorshanba (muddat 30-aprel).
 - Mart — hokimlik va vazirlikka 2028-yilgi ijtimoiy buyurtma uchun mavzu taklifi. Ular buyurtmani 15-maygacha yuboradi.
 - Mart — guvohnoma va ustavning inglizcha tarjimasi.
 - Mart–aprel — AQSh hukumati grantlari uchun tashkilotlar reyestri ([SAM.gov](../tashkilot/royxatdan-otish/05-sam-gov.md), 4–8 hafta), Yaponiya elchixonasi bilan maslahat.
@@ -199,4 +202,4 @@ Sanalgan son bo'lmasa, mukofotga topshirmaymiz.
 
 ---
 
-Inglizcha xatga imzo qo'yishdan oldin [o'zbekcha matnini](../arizalar/XATLAR-OZBEKCHA.md) o'qing. Qaysi imkoniyat nima beradi — [TOP-20](TOP-20.md). Butun yil rejasi — [strategiya](STRATEGIYA.md). Har loyiha g'oyasiga qaysi fond mos — [jadvallar](MOS-FONDLAR.md).
+Inglizcha arizaga imzo qo'yishdan oldin o'zbekcha matnini o'qing: [arizalar jadvalida](../arizalar/README.md) har inglizcha arizaning yonida «o'zbekcha matni» havolasi bor, xatlarniki — [alohida faylda](../arizalar/XATLAR-OZBEKCHA.md). Qaysi imkoniyat nima beradi — [TOP-20](TOP-20.md). Butun yil rejasi — [strategiya](STRATEGIYA.md). Har loyiha g'oyasiga qaysi fond mos — [jadvallar](MOS-FONDLAR.md).

@@ -150,3 +150,12 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - 598-son qaror (2026-yil 30-oktabr) «Ayollar daftari» grantlariga aloqasi ko'rinmadi; matnning ikkinchi yarmi keyingi siklda o'qiladi.
 - «Ikkinchi tekshiruvdan o'tgan, lekin ishonch past» degan 37 ogohlantirish qoldirildi: bu yozuvlarda rasmiy sahifaning o'zi muddat yoki ariza beruvchini aniq yozmagan, TZ 5.1 bo'yicha ishonch past turishi kerak.
 - Veb-so'rovlar: 98.
+
+## 2026-12-28 22:21–22:38 UTC · asosiy (18-sikl)
+- G3-01, ikkinchi tekshiruv: yana 37 yozuv o'tdi, jami 95. Eng yuqori ballli 100 tadan 93 tasi tugadi, 7 tasi qoldi. Yevropa Ittifoqi tanlovining muddati jonli sahifada tasdiqlandi: 29-yanvar 2027.
+- Topildi: Coursera'ning notijorat dasturi 2027-yil boshida qayta ochiladi (sanasi yo'q; 250 tinglovchi va Benevity reyestri shart). ngo.gov.uz: hozir ochiq buyurtma 0, grant 0, subsidiya 0.
+- G2: 6 yangi yozuv (F04 — 5, F01 — 1). Baza 314. «GIZ ayollar tanlovi» Kosovo uchun ekan, ro'yxatdagi ta'rif xato edi. 598-son qarorda nodavlat ta'lim uchun grant emas, foizsiz qarz bor.
+- 6.9-band: 18 ta inglizcha arizaning o'zbekcha o'qish nusxasi (`11-ozbekcha-nusxa.md`): va'dalar jadvali, konsept-notaning to'liq tarjimasi, arizaning bo'limma-bo'lim bayoni. Boshqa yordamchilar mustaqil tekshirib, 70 ga yaqin ma'no xatosini tuzatdi (masalan, «vaqtincha foydalanishga» o'rniga «qarzga» deyilgan). Sonlar skript bilan solishtirildi; asl matn o'zgarsa, `tools/tekshir.py` ogohlantiradi.
+- Tarjima paytida inglizcha matnlarda 13 nomuvofiqlik topildi va tuzatildi: Microsoft'da 8 kishiga 10 litsenziya, GEF'da xarid maqsad imzolanishidan oldin, Chexiyada «xarajatsiz tayyorgarlik», WSIS'da tashrif foydalanuvchi deb yozilgani va boshqalar.
+- G7: uch hisobot bazadagi yozuvlar bilan mustaqil solishtirildi (150 ga yaqin sana va summa), 7 muhim va 4 mayda farq tuzatildi. G7 bandlari yopildi.
+- Veb-so'rovlar: 100.

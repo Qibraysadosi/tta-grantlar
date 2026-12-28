@@ -7,12 +7,12 @@
 | Va'da | Son yoki muddat | Asl matnda |
 |---|---|---|
 | Foydalanuvchilarni sanash va natijani o'lchash | 2027-yil 11-yanvardan 21-fevralgacha; 100 tagacha bitiruvchiga qo'ng'iroq, 50 vakansiya tekshiruvi | 02 |
-| Topshirish sharti: ma'lumotdan foydalanish qog'ozi va kamida 5 ishli bitiruvchi | maqsad: 5 (TAXMINIY) | 02 |
+| Topshirish sharti: ma'lumotdan foydalanish qog'ozi va kamida 5 ishli bitiruvchi | shart: kamida 5 (bizning shart, TAXMINIY) | 02 |
 | Raqamlar kichik bo'lsa ham e'lon qilinadi | uztira.uz, topshirilsa ham, topshirilmasa ham | 02; 03, 3-bo'lim |
 | Bitiruvchi ismi e'lon qilinmaydi, raqami faqat roziligi bilan UZTIRA'ga beriladi | har doim | 03, 3-bo'lim |
 | Har chorak hisobni takrorlash (reja) | 2027-yil martdan sentyabrgacha | 03, 2- va 8-bo'lim |
-| Ishga kirganlarni qayta chaqirish | 2027-yil may oxiri | 03, 8-bo'lim |
-| Vakansiyalar eskirsa, avval yangilashni tuzatish | ikki chorak ketma-ket 50 tadan 40 dan kam bo'lsa | 03, 8-bo'lim |
+| Ishga kirganlarga qayta qo'ng'iroq qilish (reja) | 2027-yil may oxiri | 03, 8-bo'lim |
+| Vakansiyalar eskirsa, avval yangilashni tuzatish | ketma-ket ikki chorak tekshiruvida 50 ta vakansiyadan 40 tadan kami vazirlik bazasida qolgan bo'lsa | 03, 8-bo'lim |
 | Modelni ikki betda yozib tarqatish (reja) | 2027-yil sentyabrgacha, o'zbek va ingliz tilida | 03, 9-bo'lim |
 | Pul so'ralmaydi va berilmaydi | tayyorlash xarajati 6,22 million so'm (TAXMINIY) | 02 |
 
@@ -24,7 +24,7 @@ Mukofot konsept-nota so'ramaydi. Bu sahifa ma'lumoti yoki vaqti birinchi kerak b
 |---|---|
 | Kim topshiradi | portal egasi bo'lgan o'quv markazi (tavsiya) |
 | Hamkor | O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA), notijorat assotsiatsiya. Uning raisi markazni yuritadi yoki unga bog'liq |
-| Dastur | WSIS Prizes 2027 (Axborot jamiyati bo'yicha sammit mukofoti), C7 harakat yo'nalishi, elektron bandlik; 2027-yil 12-martda yopiladi |
+| Dastur | WSIS Prizes 2027 (Axborot jamiyati bo'yicha sammit mukofoti), C7 harakat yo'nalishi, elektron bandlik; arizalar qabuli 2027-yil 12-martda yopiladi |
 | Pul | so'ralmaydi, berilmaydi. Arizani tayyorlash 6,22 million so'm, TAXMINIY, byudjetga qarang |
 
 **Muammo.** Bepul kurs o'z-o'zidan ish bilan tugamaydi. 2025-yilda O'zbekistonda ishsizlik 4,6% edi [1], ayollarda 6,6%, 15–24 yoshlilarda 11,4% [2] (Xalqaro mehnat tashkiloti modeli baholari). Shuning uchun ayollar va 30 yoshgacha bo'lganlar alohida sanaladi. Toshkent bo'yicha rasmiy raqam topmadik va o'quv markazlari bitiruvchilaridan nechtasi ish topishini bilmaymiz. Arizada avval shu bo'shliqni yopish kerak.
@@ -33,7 +33,7 @@ Mukofot konsept-nota so'ramaydi. Bu sahifa ma'lumoti yoki vaqti birinchi kerak b
 
 **Topshirishdan oldin.** 2027-yil 11-yanvardan 21-fevralgacha markaz foydalanuvchilarni sanaydi. 1–25-fevralda 100 tagacha bitiruvchiga qo'ng'iroq qiladi, 22-fevralda 50 vakansiyani tekshiradi. 26-fevralda UZTIRA jamlarni tekshiradi va ish topganini aytgan har kimga qo'ng'iroq qiladi; keyin markaz qaror qiladi.
 
-**Topshirish uchun bitta qog'oz va bitta son kerak.** Qog'oz: vazirlik ma'lumotidan qayta foydalanish shartlari. Son: portal orqali ishga kirgan kamida 5 bitiruvchi, har biri UZTIRA'ning ikkinchi qo'ng'irog'ida tasdiqlangan (bizning shart, TAXMINIY). Boshqa raqamlar yuqori yoki past, sanalganidek beriladi.
+**Topshirish uchun bitta qog'oz va bitta son kerak.** Qog'oz: vazirlik ma'lumotidan qayta foydalanish shartlari. Son: portal orqali ishga kirgan kamida 5 bitiruvchi, har biri UZTIRA'ning ikkinchi qo'ng'irog'ida tasdiqlangan (bizning shart, TAXMINIY). Boshqa raqamlar katta chiqsa ham, kichik chiqsa ham, sanalganicha yoziladi.
 
 **Agar UZTIRA topshirsa,** yana ikki qog'oz kerak: egasining imzolangan xati va UZTIRA boshqaruv organining raissiz qabul qilingan bayoni. Guvohnoma baribir markazga beriladi.
 
@@ -47,19 +47,19 @@ Mukofot konsept-nota so'ramaydi. Bu sahifa ma'lumoti yoki vaqti birinchi kerak b
 Nom: "Kursdan ishga: bepul kasb kurslari bitiruvchilari uchun Toshkent vakansiyalari" (ishchi nom). Topshiruvchi, loyiha va mukofot egasi: markaz. [EGASI TO'LDIRADI: portal nomi va manzili], [EGASI TO'LDIRADI: markazning rasmiy nomi, huquqiy shakli, domen egasi]. [EGASI TO'LDIRADI: raisning aniq roli va ulushi], [EGASI TO'LDIRADI: portalni yuritadigan lavozim], [EGASI TO'LDIRADI: sayt ishga tushgan oy va yil].
 
 ### 1. Qisqa tavsif
-Kursni tugatish yo'lning yarmi. Portalda 15 000 dan ortiq vakansiya bor; 11-yanvardan 21-fevralgacha foydalanuvchilar va telefon so'rovi natijalari (R kodlari) yoziladi.
+Kursni tugatish yo'lning yarmi. Portalda 15 000 dan ortiq vakansiya bor; 11-yanvardan 21-fevralgacha foydalanuvchilar va telefon so'rovi natijalari yoziladi. Hozircha ular o'rnida R kodlari turibdi (keyin to'ldiriladigan raqamlar).
 
 ### 2. Maqsad va muddat
 Raisga bog'liq markazlar to'qqiz yo'nalishda bepul o'qitadi: buxgalteriya, marketing, smartfonda foto va video, kompyuter savodxonligi, massaj, pardoz, sartaroshlik, elektr montaj, hamshiralik. [EGASI TO'LDIRADI: vazirlik saytida yo'q funksiya], [EGASI TO'LDIRADI: portal qanday ishlashi], [EGASI TO'LDIRADI: ma'lumotdan foydalanish asosi va sanasi].
 
 ### 3. Harakat yo'nalishi va BMT maqsadlariga bog'liqlik
-C7 va C3, 8 va 10-maqsadlar, Global raqamli kelishuv 2-maqsadi [TEKSHIRILSIN]. Ayollar va nogironligi borlar alohida sanaladi; 5 kishidan kichik guruhda taqsimot berilmaydi.
+WSISning C7 (elektron bandlik) va C3 (axborot olish imkoniyati) yo'nalishlari, BMT Barqaror rivojlanishining 8 va 10-maqsadlari, Global raqamli kelishuv 2-maqsadi [TEKSHIRILSIN]. Ayollar va nogironligi borlar alohida sanaladi; 5 kishidan kichik guruhda taqsimot berilmaydi.
 
 ### 4. Raqamlarda ta'sir
-R1: 2026-yil dekabrida 15 000 dan ortiq vakansiya. R3: 11-yanvar – 21-fevraldagi foydalanuvchilar: [EGASI TO'LDIRADI: shu sanalar uchun sanalgan foydalanuvchilar soni]; ma'lumot uchun, oylik tashriflar (foydalanuvchi emas): [TAXMIN 1500 · portal_tashrif_oy]. R2–R7: [EGASI TO'LDIRADI: tekshirilgan vakansiyalar, ish beruvchilar, so'rov va tasdiqlangan ishlar]. Cheklov: hisoblagich odamni emas, qurilmani sanaydi; UZTIRA tekshiruvi ichki.
+R1: 2026-yil dekabrida 15 000 dan ortiq vakansiya. R3: 11-yanvar – 21-fevraldagi foydalanuvchilar: [EGASI TO'LDIRADI: shu sanalar uchun sanalgan foydalanuvchilar soni]; ma'lumot uchun, oylik tashriflar (foydalanuvchi emas): [TAXMIN 1500 · portal_tashrif_oy]. R2–R7: [EGASI TO'LDIRADI: tekshirilgan vakansiyalar, ish beruvchilar, so'rov va tasdiqlangan ishlar]. Cheklov: hisoblagich odamni emas, qurilmani sanaydi; UZTIRA tekshiruvi ichki, mustaqil audit emas.
 
 ### 5. Odamlarga ta'sir
-Portal uzoq ish qidirishga imkoni kamlar uchun. [EGASI TO'LDIRADI: bitta bitiruvchi hikoyasi, ismsiz, yozma rozilik bilan], [EGASI TO'LDIRADI: saytda nima yetishmasligi haqida eng ko'p javob].
+Portal uzoq vaqt ish qidirishga imkoniyati eng kam odamlar uchun. [EGASI TO'LDIRADI: bitta bitiruvchi hikoyasi, ismsiz, yozma rozilik bilan], [EGASI TO'LDIRADI: saytda nima yetishmasligi haqida eng ko'p javob].
 
 ### 6. Hamkorlik
 Markaz portalni yuritadi va o'qitadi. UZTIRA raqamlarni solishtiradi, 10 ish beruvchiga va ish topganlarga qo'ng'iroq qiladi. Tomonlar bir-biriga to'lamaydi. Filial 2026-yil avgustida 340 million so'mlik buyurtmani yutgan (8 arizadan 1 tasi). [EGASI TO'LDIRADI: portalni yuritadiganlar], [EGASI TO'LDIRADI: ish beruvchi fikri].
@@ -68,19 +68,19 @@ Markaz portalni yuritadi va o'qitadi. UZTIRA raqamlarni solishtiradi, 10 ish ber
 Eng qiyini isbot: har bitiruvchiga qo'ng'iroq kerak. Ikkinchisi eski e'lonlar. [EGASI TO'LDIRADI: markazning o'z qiyinchiligi]. 2027-yil martdan portal har guruhning oxirgi darsida ko'rsatiladi (reja).
 
 ### 8. Kelajak
-Ro'yxat yangilanadi, imkon bo'lsa masofaviy va nogironlar uchun ochiq ishlar filtri qo'shiladi. [EGASI TO'LDIRADI: hosting uchun kim va yiliga qancha to'laydi]. Mukofot pul bermaydi.
+Reja: ro'yxat yangilanadi, imkon bo'lsa masofaviy va nogironlar uchun ochiq ishlar filtri qo'shiladi. [EGASI TO'LDIRADI: hosting uchun kim va yiliga qancha to'laydi]. Mukofot pul bermaydi.
 
 ### 9. Takrorlash
 Boshqa markazga qonuniy vakansiya ro'yxati, bitiruvchilar bilan aloqa va oddiy sayt kerak.
 
 ### 10. Ilovalar va da'vo qilinmaydigan narsalar
-Natija varag'i, hisoblagich hisoboti, uch skrinshot, hamkor sahifasi. Vakansiya ish emas; vazirlik qo'llaydi deyilmaydi.
+Natija varag'i, hisoblagich hisoboti, uch skrinshot, hamkor sahifasi. Arizada vakansiya topilgan ish deb ko'rsatilmaydi. Hujjat bo'lmasa, vazirlik portalni qo'llaydi ham deyilmaydi.
 
 ### 11. Muqobil ariza: Hamkorlik maydoni
-UZTIRA yoki filiali topshiradi, C3 va C4 yo'nalishlari. Buyurtma talabi: bir vaqtda 20 kishilik joy va 40 dan ortiq institutga seminar; bular natija emas. Hozircha [TAXMIN 150 · kovorking_odam] kishi va [TAXMIN 12 · kovorking_tashkilot] tashkilot foydalangan. [EGASI TO'LDIRADI: raqamli qism, seminarlar soni, buyurtma tugashi, hisobot va endi kim to'lashi]. Farg'onada 2026-yilda 400 million so'mlik o'xshash buyurtmaga to'qqiz ariza tushgan.
+UZTIRA yoki filiali topshiradi, C3 va C4 yo'nalishlari. Buyurtma talabi: bir vaqtda 20 kishilik joy va 40 dan ortiq fuqarolik jamiyati tashkilotiga seminar; bular natija emas. Hozircha [TAXMIN 150 · kovorking_odam] kishi va [TAXMIN 12 · kovorking_tashkilot] tashkilot foydalangan. [EGASI TO'LDIRADI: raqamli qism, seminarlar soni, buyurtma tugashi, hisobot va endi kim to'lashi]. Farg'onada 2026-yilda 400 million so'mlik o'xshash buyurtmaga to'qqiz ariza tushgan.
 
 ### 12. UZTIRA topshirsa
-Besh joy almashtiriladi: topshiruvchi UZTIRA, egasi markaz; boshqaruv raissiz qaror qiladi. [EGASI TO'LDIRADI: xat va bayon sanasi]
+Ariza matnining besh joyi almashtiriladi: topshiruvchi UZTIRA, egasi markaz; boshqaruv raissiz qaror qiladi. [EGASI TO'LDIRADI: xat va bayon sanasi]
 
 ## O'qiyotganda tekshiring
 
@@ -88,4 +88,4 @@ Besh joy almashtiriladi: topshiruvchi UZTIRA, egasi markaz; boshqaruv raissiz qa
 - Portal va 15 000 dan ortiq vakansiya hozir ishlayaptimi, ma'lumotdan foydalanish huquqi bormi (02; 03, 2-bo'lim).
 - To'qqiz yo'nalishda bepul o'qitish (03, 2-bo'lim).
 - 6-bo'limdagi "UZTIRA solishtirdi, qo'ng'iroq qildi" gaplari ishlar bajarilgandan keyingina rost bo'ladi (03, 6-bo'lim).
-- Kovorking foydalanuvchilari soni taxminiy; kelishuvlar imzolangani va "o'nga yaqin taklif" (03, 11-bo'lim).
+- Kovorking foydalanuvchilari soni taxminiy; kelishuvlar imzolangani va NNTlardan o'nga yaqin taklif tushgani to'g'rimi (03, 11-bo'lim).
