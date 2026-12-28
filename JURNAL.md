@@ -110,3 +110,11 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - 6.9-band: potensial sheriklar xaritasi (`hisobot/SHERIKLAR-XARITASI.md`), har konsepsiyaga mos fondlar jadvali (`hisobot/MOS-FONDLAR.md`, skript yaratadi).
 - Yangi vosita: `tools/yuborish.py` to'plamdagi bo'sh joylarni sanaydi va ichki izohlarsiz Word nusxa yasaydi. Hozir 29 to'plamda 640 ga yaqin noyob bo'sh joy, 199 taxminiy son bor.
 - Veb-so'rovlar: 97.
+
+## 2026-12-28 21:10–21:35 UTC · asosiy (13-sikl)
+- G2: 37 yangi yozuv (F01 2, F04 6, F05 8, F06 11, F08 2, F09 6, F10 2). Baza 307 ta: 300 talik chegaradan o'tdi. Har toifada 30 ta bo'lishi uchun yana 28 ta kerak.
+- Eng foydali topilma: Madaniyat vazirligining yangi grant platformasi (madaniyatgrant.uz, 65 ball): inklyuziya va sun'iy intellekt yo'nalishlari bor, summalar hali nizom loyihasidan. Hozir ochiq tanlov ko'rinmadi.
+- Yangi tanlov yozuvi: Vishegrad jamg'armasi, 1-fevral (uchta Vishegrad davlatidan sherik shart, 43 ball).
+- Birinchi tekshiruv: 13 yozuvdan 11 tasi tasdiqlandi, 2 tasi chala (sahifasi ochilmadi). Endi tekshiruvchi xatoni shu yerda tuzatadi.
+- Xato va dars: yettita yordamchiga yoddan yozilgan havolalar berilgan edi, hammasi ruxsat kutib 10 daqiqa to'xtab turdi. Ular to'xtatildi, ish qidiruv orqali qayta boshlandi.
+- Veb-so'rovlar: 98 (to'xtab qolgan 7 tasi ham hisobga olindi).
