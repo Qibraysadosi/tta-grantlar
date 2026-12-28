@@ -1,0 +1,9 @@
+code,group,line,unit,qty,unit_cost,total,currency,basis,mark
+A1,A,Centre coordinator: compile course records,day,6,333000,1998000,UZS,"N02 7,000,000 a month / 21 days",TAXMINIY
+A2,A,Centre manager: checks and approval,day,2,524000,1048000,UZS,"N01 11,000,000 a month / 21 days",TAXMINIY
+A3,A,Follow-up calls to all course graduates,day,2,333000,666000,UZS,N02 day rate,TAXMINIY
+A4,A,Figures check by a person not employed by the centre,day,1,900000,900000,UZS,N04,TAXMINIY
+A5,A,Accessibility feedback by a paid tester with a disability,day,1,900000,900000,UZS,estimate,TAXMINIY
+B1,B,English translation and editing,entry,1,800000,800000,UZS,estimate,TAXMINIY
+B2,B,Photographs with written consent,day,1,500000,500000,UZS,estimate,TAXMINIY
+B3,B,"Accessible consent forms, interpreter if asked, phone calls",set,1,300000,300000,UZS,estimate,TAXMINIY

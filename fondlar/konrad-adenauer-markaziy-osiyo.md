@@ -23,12 +23,13 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 45
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
-Germaniya siyosiy jamg'armasining Markaziy Osiyo mintaqaviy dasturi Toshkentda ofisga ega va faoliyat yuritmoqda. Ochilgan sahifa faqat talabalar stipendiyasi haqida.
+Germaniya siyosiy jamg'armasining Markaziy Osiyo mintaqaviy dasturi Toshkentda ofisga ega. Ochilgan sahifa faqat talabalar stipendiyasi haqida va oxirgi marta 2021-yilda yangilangan.
 
 ## Kim ariza bera oladi
 Stipendiya faqat Qirg'iziston va Tojikiston fuqarolari uchun; O'zbekiston fuqarolari kirmaydi. Sahifada ofisning NNTlarga grant berishi yoki bermasligi aytilmagan.

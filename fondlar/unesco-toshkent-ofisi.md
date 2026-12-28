@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 44
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -39,7 +40,7 @@ Sahifada ariza beruvchiga oid shart yo'q.
 
 ## Nimani moliyalashtiradi va qancha
 
-Moliyalash ko'rsatilmagan. Kasbiy ta'lim, raqamli ko'nikma yoki sun'iy intellekt bo'yicha joriy dastur ham sahifada tilga olinmagan. O'zbekistonda 9 ta UNESCO kafedrasi va tarmog'i hamda 4 ta «ta'lim shahri» borligi qayd etilgan.
+Moliyalash ko'rsatilmagan. Kasbiy ta'lim, raqamli ko'nikma yoki sun'iy intellekt bo'yicha joriy dastur ham sahifada tavsiflanmagan. O'zbekistonda 9 ta UNESCO kafedrasi va tarmog'i hamda 4 ta «ta'lim shahri» borligi qayd etilgan.
 
 ## Qanday ariza beriladi
 

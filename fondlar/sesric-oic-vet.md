@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 53
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K05]
 ---
 
@@ -33,7 +34,7 @@ Dasturni Islom hamkorlik tashkilotining statistika, iqtisodiy va ijtimoiy tadqiq
 
 ## Kim ariza bera oladi
 
-Kimlar qatnashishi yozilmagan. Dastur a'zo davlatlarga qaratilgan; nodavlat notijorat tashkilotlari (NNT) yoki xususiy o'quv markazlari tilga olinmagan. **Mahalliy NNT uchun xulosa: noaniq.**
+Sahifada a'zo davlatlarning kasbiy ta'lim muassasalari (milliy muvofiqlashtiruvchilar shulardan), o'qituvchi-murabbiylari, korxonalar va ijtimoiy sheriklar tilga olingan. Nodavlat notijorat tashkilotlari (NNT) va xususiy o'quv markazlari alohida aytilmagan. **Mahalliy NNT uchun xulosa: noaniq.**
 
 ## Nimani moliyalashtiradi va qancha
 

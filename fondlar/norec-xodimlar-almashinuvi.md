@@ -23,12 +23,13 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 47
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
-Norec — Norvegiyaning tashkilotlar o'rtasida xodim almashinuvini qo'llaydigan davlat agentligi. 1-bosqich sherik tashkilotlarga uchrashib, loyiha g'oyasini ishlab chiqish uchun mablag' beradi. Dastur ishlayapti: keyingi muddat 2027-yil 1-sentabr, yangilangan e'lon 2027-yil mart–aprelda kutiladi. Hozir ochiq tanlov matni yo'q, sahifadagi eskisi muddati o'tgan deb belgilangan.
+Norec — Norvegiyaning tashkilotlar o'rtasida xodim almashinuvini qo'llaydigan agentligi. 1-bosqich sherik tashkilotlarga uchrashib, loyiha g'oyasini ishlab chiqish uchun mablag' beradi. Dastur ishlayapti: keyingi muddat 2027-yil 1-sentabr, yangilangan e'lon 2027-yil mart–aprelda kutiladi. Hozir ochiq tanlov matni yo'q, sahifadagi eskisi muddati o'tgan deb belgilangan.
 
 ## Kim ariza bera oladi
 Kamida ikki xil davlatdan ikki yoki undan ko'p tashkilot birga ariza berishi shart. Norvegiyalik sherik majburiymi va O'zbekiston ro'yxatda bormi — sahifada yozilmagan.

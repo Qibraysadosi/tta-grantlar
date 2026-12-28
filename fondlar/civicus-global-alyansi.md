@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 57
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K04]
 ---
 
@@ -57,6 +58,6 @@ K04 («Hamkorlik maydoni», nodavlat tashkilotlar uchun umumiy makon) mavzusiga 
 | **Jami** | **57** | |
 
 ## Xavf va cheklovlar
-Jamg'armalar ma'lum toifadagi tashkilotlarga yoki inqiroz holatlariga mo'ljallangan bo'lishi mumkin. Xalqaro alyansga qo'shilishdan oldin ochiq bayonotlar va majburiyatlarni o'qib chiqish kerak.
+Jamg'armalar ma'lum toifadagi tashkilotlarga yoki inqiroz holatlariga mo'ljallangan bo'lishi mumkin (taxmin). Xalqaro alyansga qo'shilishdan oldin ochiq bayonotlar va majburiyatlarni o'qib chiqish kerak.
 
 Aniqlash kerak: a'zolik sharti va haqi, jamg'armalarning joriy holati, O'zbekiston tashkilotlari qatnasha olishi.

@@ -1,0 +1,116 @@
+{
+  "ball": 53,
+  "hukm": "otmadi",
+  "mezonlar": {
+    "moslik": 13,
+    "muammo": 5,
+    "yondashuv": 10,
+    "salohiyat": 4,
+    "tasir": 5,
+    "byudjet": 8,
+    "monitoring": 4,
+    "shakl": 4
+  },
+  "majburiy": {
+    "faktlar": false,
+    "statistika": true,
+    "byudjet_belgisi": true,
+    "shakl": true
+  },
+  "kuchli_tomonlar": [
+    "Halol: kurs yangi emasligi, sabab-natija isbotlanmagani, portal orqali ishga kirish sanalmagani ochiq aytilgan.",
+    "Rais bilan bog'liqlik ochiq; UZTIRA tekshiruvi mustaqil audit emasligi yozilgan; davlat vaucheri to'lashi yashirilmagan.",
+    "07: «ishda» ta'rifi qat'iy, 30 kishilik namuna ekstrapolyatsiya qilinmaydi, kichik guruhlar yashiriladi.",
+    "Byudjet arifmetikasi to'g'ri (7 961 000; A 6 511 000 + B 1 450 000), csv va md bir xil, TAXMINIY belgisi bor; ish rejasida davom etish/to'xtatish qarori bor.",
+    "Onlayn shakl ko'rilmagani va shartlar 2026-yilgi tur uchunligi ochiq aytilgan."
+  ],
+  "zaif_tomonlar": [
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "5-bo'lim «Related party» (faktlar: bajarilmadi)",
+      "muammo": "«Its governing body decided on this support without the chair» — qaror hali yo'q (06: 2-hafta; 09, 8-qator: «yo'q»). Belgi faqat sanani qoplaydi.",
+      "tavsiya": "UZTIRA's check is therefore not an independent audit. [EGASI TO'LDIRADI: only after the governing body has met: \"On (date) UZTIRA's governing body decided on this support without the chair.\" If it has not met, delete this line.] No money passes between UZTIRA and the centre for this entry."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "5-bo'lim «Training centre», «UZTIRA»; 7-bo'lim birinchi gap (faktlar: bajarilmadi)",
+      "muammo": "«follows up graduates», «checks the figures... shares the method» hozir ishlayotgandek yozilgan; 7-bo'limdagi koordinator va portal xodimi faktlar.yaml da yo'q. 8-bo'lim kuzatuvni faqat 2027-yilga rejalaydi: ziddiyat.",
+      "tavsiya": "- **Training centre:** teaches the courses; follow-up of graduates is planned from 2027.\n- **UZTIRA:** a non-governmental, non-profit association registered in 2021 and re-registered in 2022; before submission it plans to have the figures checked.\n\nSection 7: \"Delivery team: [EGASI TO'LDIRADI: the roles that exist today, with the number of women and men in each, and in leading roles].\""
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "3-bo'lim jadvali va 4-bo'lim «Teaching capacity» (markaz_* kalitlari); 02 «Evidence so far»",
+      "muammo": "markaz_* jadvalda HAMMA hamkor markazlar uchun (aniq-malumotlar, 18–27-qatorlar), ariza esa bitta markazniki. Matnda bu aytilmagan; aniqlash.py --almashtir umumiy sonni bitta markazga yozib qo'yadi. 00 dagi izoh donorga ko'rinmaydi.",
+      "tavsiya": "markaz_* belgilarini ariza papkasidan olib tashlang: \"[EGASI TO'LDIRADI: counted number, this applicant centre only]\". Jadval oldiga: \"All figures in this entry refer to the applicant centre only. Figures of other partner centres are not included.\""
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "2-bo'lim (vaucher 2025-yildan) bilan 3-bo'lim («since 2023») ",
+      "muammo": "Vaucher tizimi 2025-yilda joriy etilgan, natija davri esa 2023-yildan: 600 bitirgan va 240 ishdagining hammasi vaucher zanjiridan emasligi ko'rinmaydi. Boshqa yo'l bilan o'qiganlar va davlat puli natijasi aralashadi.",
+      "tavsiya": "Jadval ustiga: \"The table counts only voucher holders who started a course at this centre on or after [EGASI TO'LDIRADI: month and year of the first voucher contract]. Learners under Resolution No. 341 are shown separately. Other learners are not counted.\" Period ustuni: \"since first voucher contract\"."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "2-bo'lim oxiri: bir yil sharti",
+      "muammo": "Faqat vaucher boshlangan oy so'ralgan. Portal qachon ishga tushgani, bitiruvchilar uni qachondan ishlatgani va 341-son kurslari qachondan borligi yo'q: eng asosiy shartni hay'at tekshira olmaydi.",
+      "tavsiya": "**How long each part has run**\n\n| Part | Running since | Evidence |\n|---|---|---|\n| Voucher courses at this centre | [EGASI TO'LDIRADI: month, year] | first voucher contract |\n| Courses under Resolution No. 341 | [EGASI TO'LDIRADI: month, year] | first enrolment order |\n| Vacancy portal | [EGASI TO'LDIRADI: month, year] | dated launch record |\n| Graduates of this centre directed to the portal | [EGASI TO'LDIRADI: month, year] | dated record |"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "2-bo'lim «What we do differently...»; sarlavha «Open Vacancy»",
+      "muammo": "Yangilik zaif: «bog'lanish» — bitiruvchi portalda qidira oladi, xolos; 8-bo'lim yozuvlar ulanmaganini tan oladi. «open», «public vacancy data source» faktlarda yo'q.",
+      "tavsiya": "Short vocational courses, vouchers and vacancy websites each exist already. Our claim is modest: the same partner network that runs the courses also runs a vacancy portal for its graduates, so a learner can move from a publicly funded course to a job search. Today this is an offer to graduates, not an automatic placement: course records and portal use are not yet connected. [EGASI TO'LDIRADI: what a graduate is actually helped to do with the portal, if anything]\n\nHamma joyda: \"open vacancy database\" → \"vacancy portal\"; \"a public vacancy data source\" → \"vacancy data of the employment ministry\"."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "1 va 6-bo'lim: inklyuziya (tanlangan yo'nalish)",
+      "muammo": "Kim chetda qolayotgani va nima qilinayotgani ko'rsatilmagan: faqat bepullik va moslashuvlar uchun bo'sh joy. 341-son kurslari vaucher→kasb→portal yo'liga qanday ulanishi yozilmagan.",
+      "tavsiya": "Inclusion in this initiative has two routes. Unemployed people and people on the Social Registry take occupational courses paid by voucher. Young people with disabilities aged 18–30 take separate courses in artificial intelligence and English. [EGASI TO'LDIRADI: whether the second group can also take occupational courses and uses the portal; how many did]"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "3-bo'lim: milliy statistika",
+      "muammo": "Nogironlik bo'yicha raqam yo'q; 42 % uchun ma'lumot yili aytilmagani va usuli tushib qolgan (statistika.md, S11 talabi).",
+      "tavsiya": "A World Bank gender assessment (2024; data year not stated in the sentence, staff estimate from the household budget survey) reports that 42% of women and 8.8% of men aged 15–25 are not in employment, education or training. The National Statistics Committee counted 1,063.1 thousand people with disabilities in 2025 ([press release, 2026](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf)).\n\n(Havola matnda qoladi.)"
+    },
+    {
+      "fayl": "10-kuzatuv-xati.md",
+      "joy": "Savol xati: savollar ro'yxati",
+      "muammo": "Ikki hal qiluvchi shart so'ralmagan: 50 foiz gender qanday hisoblanadi va bir yil har bir bo'g'ingami. «privately owned» — egasi tasdiqlamagan.",
+      "tavsiya": "4. How is the 50 per cent gender balance counted: for the whole delivery team or also for its leadership?\n5. Must every part of a combined initiative have run for at least one year, and counted up to which date?\n\nVa: \"We are a [EGASI TO'LDIRADI: legal form and ownership] training centre in Uzbekistan.\""
+    },
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "Jadval: «Applicant»",
+      "muammo": "«A private partner training centre» — markaz hali tanlanmagan, shakli faktlarda yo'q.",
+      "tavsiya": "| Applicant | [EGASI TO'LDIRADI: name and legal form of the partner training centre] |"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "3-bo'lim: «We report only people whose status we could document»",
+      "muammo": "Hali hech narsa sanalmagan, gap esa bajarilgan tartibdek.",
+      "tavsiya": "\"In work\" is not the same as \"employed because of the course\". Before submission we will report only people whose status we can document; those we cannot reach will not be counted as employed."
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "A guruhi va izohlar",
+      "muammo": "UZTIRAning 06 dagi ishlari (tariflar kelishish, tekshirish, tahrir, qaror) vaqti hisoblanmagan; xarajatni markaz ko'tarishi kelishilgandek yozilgan.",
+      "tavsiya": "- A1–A3 and B1–B3 are planned to be borne by the applicant centre and A4 by UZTIRA, to be agreed with the centre. No money is to pass between them.\n- UZTIRA's own unpaid time is not costed."
+    }
+  ],
+  "egasidan_kerak": [
+    "Arizachi markaz nomi, huquqiy shakli, mulkchiligi, fanlari, raisning aniq roli va ulushi (01, 02, 03, 10): taxminan +2 ball.",
+    "Har bo'g'in boshlangan oy va sanali hujjat (vaucher, 341-son kurslari, portal, bitiruvchilarni portalga yo'naltirish): +4 ball; bu tanlov sharti, isbotlanmasa topshirilmaydi.",
+    "Faqat shu markazning sanalgan natijalari (bitirgan, ayollar, ishda, ishdagi ayollar, nogironligi borlar, 12 oy, 30 kishilik namuna, tashriflar, quvvat): +6 ball.",
+    "Jamoada ayol va erkaklar soni, rahbar lavozimlar bilan: +1 ball; 50 foiz bajarilmasa topshirilmaydi.",
+    "Portal egasi, vazirlik ma'lumotidan foydalanish asosi, yillik xarajati: +2 ball.",
+    "Nogironligi bor tinglovchilar uchun bor moslashuvlar va yo'qlari: +1 ball.",
+    "Rozilik bilan bitta bitiruvchi voqeasi: +1 ball.",
+    "Bitta real qiyinchilik va nima o'zgartirilgani: +1 ball.",
+    "Ish beruvchi bilan tasdiqlangan hamkorlik (bo'lmasa «none yet»): +1 ball.",
+    "Sizsiz qabul qilingan boshqaruv qarori va sanasi (qaror bo'lgandan keyin): ball qo'shmaydi, lekin 5-bo'limdagi da'vo uchun shart.",
+    "Umumiy hisob: hozir 53 → faqat matn tuzatilsa 65 → faqat egasi ma'lumoti to'ldirilsa 72 → ikkalasi 81. Egasi ma'lumoti bo'yicha baho sonlar va shartlar yaxshi chiqadi degan farazga tayanadi."
+  ],
+  "tekshirilgan": "2026-12-29",
+  "urinish": 1
+}

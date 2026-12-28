@@ -23,17 +23,18 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 54
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K04]
 ---
 
 ## Qisqacha
 
-Internet xavfsizligi kompaniyasi Cloudflare zaif jamoat manfaati saytlarini bepul himoya qiladi: asosan inson huquqlari, fuqarolik jamiyati, jurnalistika va demokratiya sohalari ([sahifa](https://www.cloudflare.com/galileo/)). Pul berilmaydi.
+Internet xavfsizligi kompaniyasi Cloudflare zaif jamoat manfaati saytlarini bepul himoya qiladi: asosan inson huquqlari, fuqarolik jamiyati, jurnalistika va demokratiya sohalari, san'at ham tilga olingan ([sahifa](https://www.cloudflare.com/galileo/)). Pul berilmaydi.
 
 ## Kim ariza bera oladi
 
-Ishlab turgan sayti bor tashkilot. Arizada missiya, faoliyat, notijorat maqomi, jamoat uchun foydasi va nega hujum nishoni bo'lishi mumkinligi yoziladi. Gumanitar tashkilotlar va ozchilik guruhlari ham tilga olingan. Mamlakat bo'yicha shart sahifada yo'q.
+Ishlab turgan sayti bor tashkilot. Arizada missiya, faoliyat, notijorat maqomi, jamoat uchun foydasi va nega hujum nishoni bo'lishi mumkinligi yoziladi. Mamlakat bo'yicha shart sahifada yo'q.
 
 **Mahalliy NNT uchun xulosa: noaniq** — UZTIRA «zaif» toifaga kirishi kompaniya qaroriga bog'liq.
 

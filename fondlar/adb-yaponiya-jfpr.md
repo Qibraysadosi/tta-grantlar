@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 37
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -33,7 +34,7 @@ Osiyo taraqqiyot banki (ADB) huzuridagi, Yaponiya mablag'i bilan ishlaydigan jam
 
 ## Kim ariza bera oladi
 
-Sahifaga ko'ra ADBning barcha rivojlanayotgan a'zo davlatlari qatnasha oladi; O'zbekiston bankning Markaziy va G'arbiy Osiyo yo'nalishida. Nodavlat notijorat tashkiloti (NNT) to'g'ridan-to'g'ri ariza bera olishi haqida hech narsa yozilmagan; ustuvorlik davlat loyihalari va texnik ko'makka berilgan.
+Sahifaga ko'ra ADBning barcha rivojlanayotgan a'zo davlatlari qatnasha oladi; O'zbekiston ADB ishlaydigan davlatlar orasida. Nodavlat notijorat tashkiloti (NNT) to'g'ridan-to'g'ri ariza bera olishi haqida hech narsa yozilmagan; mablag' loyiha grantlari va texnik ko'mak sifatida ajratilgan.
 
 **Mahalliy NNT uchun xulosa: noaniq** (amalda ADB loyihasi orqali bo'lishi ehtimoli bor, lekin buni sahifa aytmaydi).
 
@@ -70,7 +71,7 @@ Mos konsepsiya hozircha yo'q. Jamg'arma mustaqil tanlov o'tkazadigan manba ko'ri
 
 ## Xavf va cheklovlar
 
-- Davlat loyihalariga bog'liq.
+- ADB loyihalariga bog'liq.
 - Ko'rilgan sahifa eski ma'lumotli.
 
 Aniqlash kerak: NNT qatnashish yo'li; ariza tartibi va muddati; bitta grant hajmi; O'zbekistondagi loyihalar.

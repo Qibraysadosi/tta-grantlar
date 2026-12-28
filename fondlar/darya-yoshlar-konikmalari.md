@@ -23,12 +23,13 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 59
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K12, K11]
 ---
 
 ## Qisqacha
-DARYA — Yevropa Ittifoqi moliyalashtiradigan, Yevropa ta'lim jamg'armasi (ETF) bajaradigan mintaqaviy loyiha. Muddati: 2022-yil iyundan 2027-yil iyungacha, byudjeti 10 million yevro. Besh davlatdan biri O'zbekiston. Yakunlanishiga olti oycha qolgan.
+DARYA — Yevropa Ittifoqi moliyalashtiradigan, Yevropa ta'lim jamg'armasi (ETF) bajaradigan mintaqaviy loyiha. Muddati: 2022-yil iyundan 2027-yil iyungacha, byudjeti 10 million yevro. Besh davlatdan biri O'zbekiston. Yakunlanishiga olti oycha qolgan. Sahifa sanasi: 2025-yil 29-oktabr.
 
 ## Kim ariza bera oladi
 Sahifada NNTlar uchun grant, subgrant yoki tanlov yo'q. Ishtirokchilar sifatida kasb-hunar maktablari, ish beruvchilar, vazirliklar va yoshlar tilga olingan; yashil kompetensiyalar bo'yicha yoshlar maslahatida UNICEF (BMT Bolalar jamg'armasi) sherik bo'lgan.
@@ -42,7 +43,7 @@ Sahifada NNTlar uchun grant, subgrant yoki tanlov yo'q. Ishtirokchilar sifatida 
 Ariza tartibi yo'q. Foydali yo'l — ETF tadbirlari va e'lonlarini kuzatish, mintaqaviy ko'nikma hamkorligi yo'l xaritasini o'qish.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
-2024-yil dekabrida Toshkentda yuqori darajadagi mintaqaviy uchrashuv o'tib, ko'nikmalar hamkorligi yo'l xaritasi tayyorlangan. O'zbekistonga xos boshqa ishlar va grant oluvchilar sahifada yo'q.
+2024-yil dekabrida Toshkentda yuqori darajadagi uchrashuvlar o'tib, onlayn maslahatlar bilan birga mintaqaviy ko'nikmalar hamkorligi yo'l xaritasi tayyorlangan. O'zbekistonga xos boshqa ishlar va grant oluvchilar sahifada yo'q.
 
 ## UZTIRA uchun
 K01, K12 va K11 (yashil ko'nikmalar) mavzulari yaqin. Amaliy qiymati — aloqa va tahliliy material: Yevropa Ittifoqining boshqa tanlovlariga ariza yozishda mintaqa ustuvorliklariga tayanish mumkin.
