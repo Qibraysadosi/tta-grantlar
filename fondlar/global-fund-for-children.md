@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 57
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K09, K12]
 ---
 
 ## Qisqacha
 
-Bu xususiy xayriya jamg'armasi bolalar va yoshlar bilan ishlaydigan jamoa tashkilotlarini qo'llab-quvvatlaydi. U adolatsiz tizimlarni o'zgartirishga intiladigan va muammoni o'z boshidan o'tkazgan odamlar, shu jumladan yoshlar boshqaradigan tashkilotlarga ustunlik beradi. Ochiq tanlov yo'q: hamkorlarni jamg'armaning o'zi izlaydi.
+Bu xususiy xayriya jamg'armasi bolalar va yoshlar bilan ishlaydigan jamoa tashkilotlarini qo'llab-quvvatlaydi. U muammoni o'z boshidan o'tkazgan odamlar, shu jumladan yoshlar boshqaradigan tashkilotlarga alohida qiziqish bildiradi. Ochiq tanlov yo'q: hamkorlarni jamg'armaning o'zi izlaydi.
 
 ## Kim ariza bera oladi
 
@@ -74,7 +75,7 @@ K09 (bolalar to'garaklari) va K12 (yoshlar bandligi) g'oyalari yoshlar mavzusiga
 
 ## Xavf va cheklovlar
 
-- Shakl yuborish grant va'dasi emas, javob kelmasligi mumkin.
+- Shakl yuborish grant va'dasi emas, javob kelmasligi mumkin (taxmin).
 - Sahifaga ko'ra, shakl ba'zi brauzerlarda ochilmasligi mumkin.
 - Rais nomidan yoki tashkilot nomidan shakl yuborish qarori egasiga tegishli.
 

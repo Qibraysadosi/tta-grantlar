@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 48
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K03]
 ---
 
@@ -31,16 +32,16 @@ konsepsiyalar: [K03]
 Ayol tadbirkorlarga o'qitish, murabbiylik va mobil ilova orqali yordam beradigan jamg'arma. 2025-yilgi hisobotiga ko'ra 40 mamlakatda 29 190 ayolni qo'llab-quvvatlagan va ishlamoqda.
 
 ## Kim ariza bera oladi
-Hisobotda NNTlar uchun ochiq tanlov yoki ariza tartibi ko'rsatilmagan, faqat mahalliy sheriklarga tayanishi aytilgan. Mahalliy NNT uchun xulosa: noaniq.
+Hisobotda nodavlat notijorat tashkilotlari (NNT) uchun ochiq tanlov yoki ariza tartibi ko'rsatilmagan. Mahalliy NNT uchun xulosa: noaniq.
 
 ## Nimani moliyalashtiradi va qancha
 Dasturlari: Road to Growth, Road to Leadership, Road to Finance, Road to Markets (sinov), murabbiylik va HerVenture ilovasi. Sheriklarga grant summasi e'lon qilinmagan.
 
 ## Qanday ariza beriladi
-Ariza shakli yoki muddati topilmadi.
+Ariza shakli yoki muddati topilmadi. Hamkorlik qilmoqchi bo'lganlar uchun partnerships@cherieblairfoundation.org manzili berilgan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
-Hisobotda Markaziy Osiyo mamlakatlari ko'rinmadi. Dastur joyi sifatida Gayana, Keniya, Nigeriya, Janubiy Afrika va Hindiston nomlangan (2025).
+Hisobotda Markaziy Osiyo mamlakatlari ko'rinmadi. Dastur joyi sifatida Gayana, Keniya, Nigeriya, Janubiy Afrika, Hindiston va Vyetnam nomlangan (2025); HerVenture ilovasini Misrda 2026-yil yanvarda ishga tushirish rejalashtirilgan edi.
 
 ## UZTIRA uchun
 K03 (ayollar) bo'yicha dastur mazmuni yaqin. Pul manbai sifatida emas, ehtimoliy sheriklik yoki tayyor o'quv vositasi sifatida ko'rish mumkin.
@@ -48,7 +49,7 @@ K03 (ayollar) bo'yicha dastur mazmuni yaqin. Pul manbai sifatida emas, ehtimoliy
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 26 | Ayollar tadbirkorligi, murabbiylik va HerVenture mobil ilovasi |
-| Ariza beruvchi mosligi (20) | 5 | Mahalliy sheriklar tilga olingan, tanlash tartibi yo'q |
+| Ariza beruvchi mosligi (20) | 5 | Hamkorlik uchun pochta manzili bor, tanlash tartibi yo'q |
 | Geografiya (15) | 4 | Sanab o'tilgan mamlakatlarda Markaziy Osiyo yo'q |
 | Grant hajmi (10) | 5 | Sheriklarga summa e'lon qilinmagan |
 | Muddat qulayligi (10) | 3 | Muddat yo'q |
@@ -57,4 +58,6 @@ K03 (ayollar) bo'yicha dastur mazmuni yaqin. Pul manbai sifatida emas, ehtimoliy
 | **Jami** | **48** | |
 
 ## Xavf va cheklovlar
-Jamg'armaning o'z byudjeti kichik (2025-yil daromadi taxminan 3,06 million funt sterling), shuning uchun subgrant ehtimoli past.\n\nAniqlash kerak: yangi sherik qabul qilinadimi, HerVenture o'zbek tiliga moslashtiriladimi, O'zbekiston kiradimi.
+Jamg'armaning 2025-yil daromadi taxminan 3,06 million funt sterling; sheriklarga grant tilga olinmagan, shuning uchun subgrant ehtimoli past (taxmin).
+
+Aniqlash kerak: yangi sherik qabul qilinadimi, HerVenture o'zbek tiliga moslashtiriladimi, O'zbekiston kiradimi.

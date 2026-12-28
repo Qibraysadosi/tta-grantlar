@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 40
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K03]
 ---
 
@@ -31,13 +32,13 @@ konsepsiyalar: [K03]
 Soroptimist — ayollar klublari xalqaro tarmog'i; uning jamg'armasi loyihalarga mablag' ajratadi. Sahifada ariza shakllarini yuklab olish mumkinligi aytilgan.
 
 ## Kim ariza bera oladi
-Sahifaga ko'ra loyiha mablag'iga Soroptimist klublari va hududlari ariza bera oladi. Tashqi NNT mumkinligi aytilmagan. Urushdan zarar ko'rgan mamlakatlar fondi uchun loyiha Soroptimist federatsiyasiga kiruvchi mamlakatda bo'lishi shart. Mahalliy NNT uchun xulosa: noaniq, ehtimol faqat klub orqali.
+Sahifaga ko'ra loyiha mablag'iga Soroptimist klublari va hududlari ariza bera oladi. Tashqi nodavlat notijorat tashkiloti (NNT) ariza bera olishi aytilmagan. Urushdan zarar ko'rgan mamlakatlar fondi uchun loyiha Soroptimist federatsiyasiga kiruvchi mamlakatda bo'lishi shart. Mahalliy NNT uchun xulosa: noaniq, ehtimol faqat klub orqali.
 
 ## Nimani moliyalashtiradi va qancha
 Summa va o'z hissa talabi sahifada ko'rsatilmagan.
 
 ## Qanday ariza beriladi
-Ariza shakli sahifadan yuklab olinadi; muddat va til ko'rsatilmagan.
+Klublar va hududlar ariza shaklini sahifadan yuklab oladi; urush fondi uchun dastlabki qiziqish shakli topshiriladi. Muddat va til ko'rsatilmagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 Topilmadi.
@@ -57,4 +58,6 @@ K03 (ayollar) loyihasi faqat biror Soroptimist klubi sherik bo'lsa ko'rib chiqil
 | **Jami** | **40** | |
 
 ## Xavf va cheklovlar
-Klub sherigisiz ariza berish imkoni tasdiqlanmagan.\n\nAniqlash kerak: O'zbekistonda yoki qo'shni mamlakatda klub bormi, tashqi tashkilot qatnasha oladimi, summa va muddat.
+Klub sherigisiz ariza berish imkoni tasdiqlanmagan. Sahifada mablag' cheklanganligi aytilgan.
+
+Aniqlash kerak: O'zbekistonda yoki qo'shni mamlakatda klub bormi, tashqi tashkilot qatnasha oladimi, summa va muddat.

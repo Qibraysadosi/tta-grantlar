@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 56
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K05]
 ---
 
@@ -33,7 +34,7 @@ Germaniya xalqaro hamkorlik jamiyati (GIZ) bajarayotgan texnik yordam loyihasi. 
 
 ## Kim ariza bera oladi
 
-Sahifada nodavlat notijorat tashkilotlari (NNT) yoki xususiy o'quv markazlari uchun ariza tartibi ham, tanlov ham ko'rsatilmagan. Asosiy sherik — Oliy va o'rta maxsus ta'lim vazirligi. Maqsadli guruhlar orasida davlat idoralari, kasbiy uyushmalar, sanoat va savdo-sanoat palatalari bor; 15 tagacha texnik kasb ta'limi muassasasi loyihani sinaydi.
+Sahifada nodavlat notijorat tashkilotlari (NNT) yoki xususiy o'quv markazlari uchun ariza tartibi ham, tanlov ham ko'rsatilmagan. Sherik vazirlik sahifada Oliy va o'rta maxsus ta'lim vazirligi deb nomlangan. Maqsadli guruhlar orasida davlat idoralari, kasbiy uyushmalar, sanoat va savdo-sanoat palatalari bor; 15 tagacha texnik kasb ta'limi muassasasi loyihani sinaydi.
 
 **Mahalliy NNT uchun xulosa: noaniq.** To'g'ridan-to'g'ri ariza yo'li topilmadi, faqat hamkorlik taklifi bilan chiqish mumkin.
 

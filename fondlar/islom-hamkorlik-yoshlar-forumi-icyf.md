@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 57
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K12]
 ---
 
@@ -33,7 +34,7 @@ Forum Islom hamkorlik tashkiloti mamlakatlari yoshlari bilan ishlaydi va ulardan
 
 ## Kim ariza bera oladi
 
-Tashkilotga a'zo mamlakatlarning yoshlari: yoshlar tashkiloti a'zolari, loyiha rahbarlari, nodavlat tashkilotda faol yosh tadbirkorlar, talabalar va jamoat faollari. Tashkilot o'z nomidan ariza berishi aniq yozilmagan.
+Tashkilotga a'zo mamlakatlarning yoshlari: yoshlar tashkiloti a'zolari, loyiha rahbarlari, nodavlat tashkilotda faol yosh tadbirkorlar. Tashkilot o'z nomidan ariza berishi aniq yozilmagan.
 
 **Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq** (yosh a'zo yoki xodim orqali mumkin bo'lishi ehtimoli bor).
 

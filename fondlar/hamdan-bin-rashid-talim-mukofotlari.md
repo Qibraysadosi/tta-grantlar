@@ -34,7 +34,7 @@ Dubaydagi jamg'arma ta'lim mukofotlarini beradi; 2026-yilda yangi davra o'tkazil
 
 ## Kim ariza bera oladi
 
-Mahalliy mukofotlar Amirliklar, ko'rfaz mukofotlari ko'rfaz mamlakatlari uchun. Xalqaro deb to'rttasi ko'rsatilgan: ta'lim tadqiqoti va ta'limda raqamli innovatsiya (ikkalasi Arab davlatlari ligasining ta'lim, madaniyat va fan tashkiloti, ALECSO bilan) hamda iqtidorli bolalar ta'limi bo'yicha tadqiqot va maktab tashabbusi mukofotlari. Ularga qaysi mamlakatlar qatnashishi yozilmagan.
+Mahalliy mukofotlar Amirliklar, ko'rfaz mukofotlari ko'rfaz mamlakatlari uchun. Xalqaro deb to'rttasi ko'rsatilgan: ta'lim tadqiqoti va ta'limda raqamli innovatsiya (ikkalasi Arab davlatlari ligasining ta'lim, madaniyat va fan tashkiloti, ALECSO bilan) hamda iqtidorli bolalar ta'limi bo'yicha tadqiqot va maktab tashabbusi mukofotlari. Ularga qaysi mamlakatlar qatnashishi yozilmagan. [Ta'lim mukofotlari sahifasida](https://www.ha.ae/enrichment-programs/awards/educational-awards) tashkilotlar uchun ko'ringan yagona shart boshqa toifada: ta'limni qo'llab-quvvatlovchi muassasaning Amirliklarda rasmiy filiali bo'lishi kerak.
 
 **Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.**
 

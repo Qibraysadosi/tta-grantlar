@@ -21,7 +21,7 @@ Har konsepsiyaga ko'pi bilan 12 ta, 45 balldan yuqori yozuv. **Ball** — moslik
 | [WSIS mukofotlari 2027: jamiyatga foyda bergan raqamli loyihalar](../fondlar/wsis-mukofotlari.md) | mukofot | yozilmagan | 2027-03-12 | 70 |
 | [Schneider Electric jamg'armasi: elektr va energetika kasblariga o'qitish loyihalari](../fondlar/schneider-electric-foundation.md) | grant | yozilmagan | noma'lum | 69 |
 
-Yana 33 ta yozuv bazada bor.
+Yana 34 ta yozuv bazada bor.
 
 ## [K02](../konsepsiyalar/K02-nogironligi-bor-yoshlar-raqamli-kasb.md). Nogironligi bor yoshlar uchun raqamli ko'nikmalar, ingliz tili va masofaviy ish
 
@@ -40,7 +40,7 @@ Yana 33 ta yozuv bazada bor.
 | [Samsung Innovation Campus: O'zbekistonda raqamli kasb kurslari](../fondlar/samsung-innovation-campus.md) | pulsiz resurs | pul emas | noma'lum | 70 |
 | [WSIS mukofotlari 2027: jamiyatga foyda bergan raqamli loyihalar](../fondlar/wsis-mukofotlari.md) | mukofot | yozilmagan | 2027-03-12 | 70 |
 
-Yana 22 ta yozuv bazada bor.
+Yana 23 ta yozuv bazada bor.
 
 ## [K03](../konsepsiyalar/K03-ayollar-kasb-va-ozini-ozi-band-qilish.md). Kam ta'minlangan ayollar uchun kasb va o'zini o'zi band qilish
 
@@ -59,7 +59,7 @@ Yana 22 ta yozuv bazada bor.
 | [UNESCO-UNEVOC: kasb-hunar ta'limida innovatsiya uchun global mukofot](../fondlar/unesco-unevoc-tvet-innovatsiya-mukofoti.md) | mukofot, hamkor orqali | yozilmagan | 2027-02-28 | 67 |
 | [Yevropa Ittifoqi va UNDP: korrupsiyaga qarshi tashabbuslar uchun kichik grantlar](../fondlar/yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar.md) | grant | 6 000 dollargacha | har yili, sana e'lon qilinmagan | 66 |
 
-Yana 18 ta yozuv bazada bor.
+Yana 19 ta yozuv bazada bor.
 
 ## [K04](../konsepsiyalar/K04-hamkorlik-maydonini-kengaytirish.md). «Hamkorlik maydoni»ni kengaytirish: NNTlar va yoshlar tashabbuslari uchun kovorking va salohiyat markazi
 
@@ -89,6 +89,7 @@ Yana 19 ta yozuv bazada bor.
 | [Yevropa ta'lim jamg'armasi (ETF) kasbiy ta'lim tarmoqlari](../fondlar/etf-tarmoqlari.md) | sheriklik | — | noma'lum | 65 |
 | [Migratsiya jamg'armasi: xorijga ketayotganlarni kasb va tilga o'qitish shartnomasi](../fondlar/migratsiya-jamgarmasi.md) | davlat to'lovi, hamkor orqali | yozilmagan | noma'lum | 63 |
 | [Xalqaro kasbiy ta'lim uyushmasi (IVETA) a'zoligi](../fondlar/iveta-kasbiy-talim-uyushmasi.md) | sheriklik | — | noma'lum | 61 |
+| [GIZ: O'zbekistonda kasb ta'limi islohotini qo'llash loyihasi (II bosqich)](../fondlar/giz-ozbekiston-kasb-talimi-islohoti-2.md) | sheriklik | — | bir martalik | 56 |
 | [Sanoat, radiatsiya va yadro xavfsizligi qo'mitasi: NNTlarga kichik ijtimoiy buyurtma](../fondlar/sanoat-xavfsizligi-qomitasi-nnt-buyurtmasi.md) | davlat buyurtmasi | 33 mln so'mgacha | har yili, sana e'lon qilinmagan | 54 |
 | [SESRIC: Islom hamkorlik tashkiloti davlatlari uchun kasbiy ta'lim dasturi (OIC-VET)](../fondlar/sesric-oic-vet.md) | o'qish, tarmoq | — | noma'lum | 53 |
 | [Kollej va politexnikumlar jahon federatsiyasi (WFCP) a'zoligi](../fondlar/wfcp-jahon-federatsiyasi.md) | sheriklik | — | noma'lum | 49 |
@@ -110,7 +111,7 @@ Yana 19 ta yozuv bazada bor.
 | [Latviya: taraqqiyot hamkorligi grant tanlovi (Latviya tashkiloti orqali)](../fondlar/latviya-taraqqiyot-hamkorligi-grantlari.md) | sheriklik, hamkor orqali | 80 000 yevrogacha | har yili, sana e'lon qilinmagan | 67 |
 | [Ta'lim va ilm-fan vazirligi (sobiq Oliy ta'lim vazirligi): NNTlar uchun ijtimoiy buyurtma](../fondlar/oliy-talim-vazirligi-nnt-buyurtmasi.md) | davlat buyurtmasi | 2,64 mlrd so'mgacha | noma'lum | 66 |
 
-Yana 18 ta yozuv bazada bor.
+Yana 20 ta yozuv bazada bor.
 
 ## [K07](../konsepsiyalar/K07-qaytgan-migrantlarni-qayta-kasbga-oqitish.md). Qaytgan mehnat migrantlarini qayta kasbga o'qitish va ishga joylashtirish
 
@@ -153,6 +154,7 @@ Yana 6 ta yozuv bazada bor.
 | [Yaponiya elchixonasining «Kusanone» kichik grantlari](../fondlar/yaponiya-elchixonasi-kusanone.md) | grant | yozilmagan | noma'lum | 70 |
 | [Dubai Cares: ta'lim dasturlari uchun hamkorlik (konsept-nota)](../fondlar/dubai-cares.md) | grant | yozilmagan | noma'lum | 64 |
 | [HundrED Global Collection: maktab ta'limidagi 100 ta yangilik](../fondlar/hundred-global-collection.md) | mukofot | yozilmagan | 2027-05-01 | 64 |
+| [Bolalar uchun global jamg'arma: jamoa tashkilotlari bilan hamkorlik](../fondlar/global-fund-for-children.md) | grant | yozilmagan | noma'lum | 57 |
 | [UNICEF O'zbekiston: nodavlat tashkilotlar bilan hamkorlik (UN Partner Portal orqali)](../fondlar/unicef-ozbekiston-hamkorlik.md) | sheriklik | — | noma'lum | 57 |
 | [Intel: 8–19 yoshlilar uchun sun'iy intellekt dasturi](../fondlar/intel-ai-for-youth.md) | sheriklik | — | noma'lum | 47 |
 
@@ -178,9 +180,9 @@ Yana 6 ta yozuv bazada bor.
 | [«Yashil tashabbuslar» jamg'armasi: ekologik ijtimoiy loyihalar tanlovi](../fondlar/yashil-tashabbuslar-jamgarmasi.md) | grant | 500 mln so'mgacha | noma'lum | 63 |
 | [DARYA: Markaziy Osiyoda yoshlar ko'nikmalari bo'yicha muloqot (Yevropa Ittifoqi, ETF)](../fondlar/darya-yoshlar-konikmalari.md) | sheriklik | — | bir martalik | 59 |
 | [Energetika vazirligi: energiya tejash bo'yicha NNTlarga ijtimoiy buyurtma](../fondlar/energetika-vazirligi-nnt-buyurtmasi.md) | davlat buyurtmasi | yozilmagan | noma'lum | 59 |
-| [GIZ: Markaziy Osiyo uchun kasbiy va yashil ko'nikmalar loyihasi](../fondlar/giz-yashil-konikmalar-markaziy-osiyo.md) | sheriklik | — | noma'lum | 57* |
+| [GIZ: Markaziy Osiyo uchun kasbiy va yashil ko'nikmalar loyihasi](../fondlar/giz-yashil-konikmalar-markaziy-osiyo.md) | sheriklik | — | noma'lum | 57 |
 
-Yana 4 ta yozuv bazada bor.
+Yana 6 ta yozuv bazada bor.
 
 ## [K12](../konsepsiyalar/K12-yoshlar-bandligi-va-tadbirkorligi.md). Yoshlar bandligi va tadbirkorligi: kasb, birinchi mijoz, mentor
 
@@ -199,4 +201,4 @@ Yana 4 ta yozuv bazada bor.
 | [Volontyorlikni qo'llab-quvvatlash jamg'armasi: yoshlar loyihalariga 100 mln so'mgacha grant](../fondlar/volontyorlik-jamgarmasi-grantlari.md) | grant | 100 mln so'mgacha | noma'lum | 66 |
 | [Madaniyat vazirligi: nodavlat tashkilotlar va ijodkorlar loyihalariga grant](../fondlar/madaniyat-vazirligi-grantlari.md) | grant | 1,5 mlrd so'mgacha | har yili, sana e'lon qilinmagan | 65 |
 
-Yana 24 ta yozuv bazada bor.
+Yana 28 ta yozuv bazada bor.

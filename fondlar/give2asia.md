@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 36
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -33,7 +34,7 @@ Give2Asia xayriyachilar pulini Osiyodagi ishlarga yetkazadigan vositachi tashkil
 
 ## Kim ariza bera oladi
 
-Notijorat tashkilotlar jamg'arma ochishi mumkin. Har bir yuridik shaxs alohida tekshiruvdan o'tadi va alohida sahifaga ega bo'ladi. Qabul qilinadigan mamlakatlar ro'yxati berilmagan, O'zbekiston va Markaziy Osiyo tilga olinmagan.
+Notijorat tashkilotlar jamg'arma ochishi mumkin. Har bir yuridik shaxs alohida tekshiruvdan o'tadi va alohida sahifaga ega bo'ladi. Qabul qilinadigan mamlakatlar ro'yxati berilmagan, O'zbekiston va Markaziy Osiyo tilga olinmagan. Faqat AQSh va Gonkongdagi jamg'armalar nomma-nom aytilgan; boshqa joylar qoidasi boshqacha bo'lishi mumkin.
 
 Qonunchilikka ta'sir o'tkazish, siyosiy kampaniya va saylovchiga ta'sir qilish bilan shug'ullanadigan yoki xizmatda kamsitadigan tashkilotlarga AQShdagi Give2Asia pul bermaydi.
 

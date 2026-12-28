@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 63
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -33,9 +34,9 @@ Atlassian jamoaviy ish dasturlarini (loyiha va vazifa boshqaruvi) notijorat tash
 
 ## Kim ariza bera oladi
 
-Tashkilot nodavlat, notijorat va siyosatdan tashqari bo'lishi, o'z mamlakatida notijorat deb tan olingan bo'lishi kerak. Huquqni Goodstack xizmati tekshiradi, yakuniy qarorni Atlassian chiqaradi va chegirmani bekor qila oladi.
+Tashkilot nodavlat, notijorat va siyosatdan tashqari bo'lishi, o'z mamlakatida notijorat deb tan olingan bo'lishi kerak. Huquqni Goodstack xizmati tekshiradi, yakuniy qarorni Atlassian o'z ixtiyori bilan chiqaradi.
 
-Istisnolar orasida **kasbiy uyushmalar**, o'zaro yordam tashkilotlari, siyosiy va diniy tashkilotlar, davlat tuzilmalari, maktab va universitetlar bor. UZTIRA assotsiatsiya bo'lgani uchun u kasbiy uyushma deb baholanmasligi muhim.
+Istisnolar orasida **kasbiy uyushmalar**, o'zaro yordam tashkilotlari, siyosiy tashkilotlar, ko'pchilik diniy tashkilotlar, davlat tuzilmalari, maktab va universitetlarning aksariyati bor. UZTIRA assotsiatsiya bo'lgani uchun u kasbiy uyushma deb baholanmasligi muhim.
 
 **Mahalliy NNT uchun xulosa: noaniq,** tashkilot turiga bog'liq.
 

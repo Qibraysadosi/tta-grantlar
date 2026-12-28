@@ -1,6 +1,6 @@
 # TOP-20: eng istiqbolli imkoniyatlar
 
-**4-nusxa, 2026-yil 29-dekabr.** Bazadagi 314 yozuv asosida. Tartib faqat [moslik bali](../fondlar/_INDEKS.md) (100 dan, bizning hisobimiz) bo'yicha emas: qabul vaqti va bugungi tayyorligimiz ham hisobga olingan.
+**4-nusxa, 2026-yil 29-dekabr.** Bazadagi 337 yozuv asosida. Tartib faqat [moslik bali](../fondlar/_INDEKS.md) (100 dan, bizning hisobimiz) bo'yicha emas: qabul vaqti va bugungi tayyorligimiz ham hisobga olingan.
 
 Summa va sanalar fond yozuvlaridan, 2026-yil 22–29-dekabr holati; taxmin bo'lsa, shunday deyilgan. Yigirmatasining hammasi ikki marta mustaqil tekshirilgan. 10-, 11-, 12- va 20-raqamda rasmiy ma'lumot kam: ishonch past.
 

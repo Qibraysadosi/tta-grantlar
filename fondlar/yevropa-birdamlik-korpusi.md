@@ -29,13 +29,13 @@ konsepsiyalar: [K12]
 
 ## Qisqacha
 
-Yevropa Ittifoqining yoshlar ko'ngilliligi va birdamlik loyihalari dasturi. 2027-yil uchun qo'llanma chiqarilgan ([qo'llanma](https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2027_EN-v2.pdf)). Qo'llanmaning faqat bir qismi o'qildi: birinchi 200 000 belgi.
+Yevropa Ittifoqining yoshlar ko'ngilliligi va birdamlik loyihalari dasturi. 2027-yil uchun qo'llanma chiqarilgan ([qo'llanma](https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2027_EN-v2.pdf)). Qo'llanma to'liq o'qilmagan.
 
 ## Kim ariza bera oladi
 
-Ko'ngillilik faoliyatida davlat yoki xususiy, notijorat yoki tijorat tashkiloti qatnasha oladi. Dasturga qo'shilmagan uchinchi mamlakatda ro'yxatdan o'tgan tashkilot ham sanab o'tilgan. Lekin nomma-nom keltirilgan qo'shni mamlakatlar — G'arbiy Bolqon, Sharqiy qo'shnilik va Janubiy O'rta dengiz davlatlari; Markaziy Osiyo va O'zbekiston o'qilgan qismda uchramadi. Faoliyat boshlanishidan oxirigacha amaldagi sifat belgisi bo'lishi shart.
+Ko'ngillilik faoliyatida davlat yoki xususiy, notijorat yoki tijorat tashkiloti qatnasha oladi. Dasturga qo'shilmagan uchinchi mamlakatda ro'yxatdan o'tgan tashkilot ham sanab o'tilgan. Lekin nomma-nom keltirilgan qo'shni mamlakatlar — G'arbiy Bolqon, Sharqiy qo'shnilik va Janubiy O'rta dengiz davlatlari; Markaziy Osiyo va O'zbekiston o'qilgan qismda uchramadi. Qo'llanma izohiga ko'ra boshqa uchinchi mamlakatlar tashkilotlari ham ayrim faoliyatlarda, asoslangan hollarda va Ittifoq manfaati uchun qatnashishi mumkin; bu O'zbekistonga tegishlimi, aytilmagan. Faoliyat boshlanishidan oxirigacha amaldagi sifat belgisi bo'lishi shart.
 
-**Mahalliy NNT uchun xulosa: noaniq,** ehtimoli past. Insonparvarlik yordami bo'yicha ko'ngillilik bo'limi o'qilmadi.
+**Mahalliy nodavlat notijorat tashkiloti (NNT) uchun xulosa: noaniq,** ehtimoli past. Insonparvarlik yordami bo'yicha ko'ngillilik bo'limi o'qilmadi.
 
 ## Nimani moliyalashtiradi va qancha
 

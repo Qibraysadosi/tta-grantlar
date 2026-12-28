@@ -4,6 +4,8 @@
 
 **Faqat uchtasiga vaqtingiz bo'lsa — birinchi uchtasi.** 1-band davlat puliga yo'lni ochiq saqlaydi. 2-band tanlovsiz pul bor-yo'qligini bildiradi. 3-band ko'p arizani kuchaytiradi.
 
+**Ertangi kun uchun** xabar va qo'ng'iroq matnlari tayyor: [30-dekabr varaqasi](30-DEKABR.md).
+
 **Sana bo'yicha:**
 
 | Qachongacha | Qaysi band |

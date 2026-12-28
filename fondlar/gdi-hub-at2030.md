@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 38
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K02]
 ---
 
@@ -31,7 +32,7 @@ konsepsiyalar: [K02]
 AT2030 — Buyuk Britaniya Tashqi ishlar, Hamdo'stlik va taraqqiyot vazirligi moliyalaydigan, Global Disability Innovation Hub boshqaradigan dastur. Maqsadi past va o'rta daromadli mamlakatlarda yordamchi texnologiyalarni ommalashtirish.
 
 ## Kim ariza bera oladi
-Sahifada ariza tartibi yo'q, faqat hamkorlik bo'limi, aloqa sahifasi va xabarnoma ko'rsatilgan. Mahalliy NNT uchun xulosa: noaniq.
+Sahifada ariza tartibi yo'q, faqat hamkorlik bo'limi, aloqa sahifasi va xabarnoma ko'rsatilgan. Mahalliy nodavlat notijorat tashkiloti (NNT) uchun xulosa: noaniq.
 
 ## Nimani moliyalashtiradi va qancha
 Dastur umumiy byudjeti 2030-yilgacha 50 million funt sterling. NNTlarga beriladigan summa e'lon qilinmagan. Alohida 4 million funtlik yordamchi texnologiyalar jamg'armasi Afrikaga mo'ljallangan.
@@ -57,4 +58,6 @@ K02 uchun uzoq muddatli ma'lumot manbai. Yaqin oylarda mablag' kutmaslik kerak.
 | **Jami** | **38** | |
 
 ## Xavf va cheklovlar
-Yo'nalishi kasbga o'qitishdan ko'ra yordamchi texnologiyalarga qaratilgan.\n\nAniqlash kerak: Markaziy Osiyoda sherik qidiriladimi, yangi tanlov bo'ladimi.
+Yo'nalishi kasbga o'qitishdan ko'ra yordamchi texnologiyalarga qaratilgan.
+
+Aniqlash kerak: Markaziy Osiyoda sherik qidiriladimi, yangi tanlov bo'ladimi.

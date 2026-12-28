@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 32
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -49,7 +50,7 @@ Ariza shakli, til va muddat sahifada yo'q.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Topilmadi. Markaziy Osiyo va O'zbekiston sahifada tilga olinmagan.
+Topilmadi. Sahifada Hindiston, Janubi-Sharqiy Osiyo, Sharqiy va Janubiy Afrika, Yaqin Sharq uchraydi; Markaziy Osiyo va O'zbekiston tilga olinmagan.
 
 ## UZTIRA uchun
 
@@ -59,7 +60,7 @@ Hozircha mos konsepsiya tanlanmadi: kattalarni kasbga o'qitish yoki bandlik yo'n
 |---|---|---|
 | Mavzu mosligi (30) | 12 | Faqat keng ma'nodagi ta'lim va iqlim |
 | Ariza beruvchi mosligi (20) | 6 | Shart topilmadi |
-| Geografiya (15) | 5 | Mamlakatlar ko'rsatilmagan |
+| Geografiya (15) | 5 | Hindiston, Afrika va boshqa hududlar uchraydi, Markaziy Osiyo yo'q |
 | Grant hajmi (10) | 5 | Hajm e'lon qilinmagan |
 | Muddat qulayligi (10) | 3 | Muddat noaniq |
 | Yutish ehtimoli (10) | 1 | Jahon miqyosidagi raqobat |

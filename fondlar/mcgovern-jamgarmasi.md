@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 50
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K06]
 ---
 
 ## Qisqacha
 
-Bu xususiy jamg'arma sun'iy intellekt va ma'lumotlardan jamoat manfaatida foydalanishni moliyalashtiradi. 2025-yil 16-dekabrda u 149 tashkilotga 75,8 million dollarlik grant e'lon qilgan ([xabar](https://www.mcgovern.org/?p=9225)), ya'ni faol ishlamoqda. Ariza qabul qilish tartibi ochilgan sahifada yo'q.
+Bu xususiy jamg'arma sun'iy intellekt va ma'lumotlardan jamoat manfaatida foydalanishni moliyalashtiradi. 2025-yil 16-dekabrda u jami 75,8 million dollarlik 149 ta grant e'lon qilgan ([xabar](https://www.mcgovern.org/?p=9225)), ya'ni faol ishlamoqda. Ariza qabul qilish tartibi ochilgan sahifada yo'q.
 
 ## Kim ariza bera oladi
 
@@ -44,7 +45,6 @@ Taklif kutmasdan yuborilgan arizalar qabul qilinishi ham, rad etilishi ham yozil
 2025-yilgi e'londagi yo'nalishlar:
 
 - raqamli savodxonlik va keng raqamli imkoniyat;
-- ijtimoiy sohada ma'lumotlar bilan ishlash salohiyati;
 - sog'liqni saqlash tengligi, iqlimga bardoshlilik;
 - inson huquqlari, jurnalistika, inqirozga javob.
 

@@ -159,3 +159,12 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Tarjima paytida inglizcha matnlarda 13 nomuvofiqlik topildi va tuzatildi: Microsoft'da 8 kishiga 10 litsenziya, GEF'da xarid maqsad imzolanishidan oldin, Chexiyada «xarajatsiz tayyorgarlik», WSIS'da tashrif foydalanuvchi deb yozilgani va boshqalar.
 - G7: uch hisobot bazadagi yozuvlar bilan mustaqil solishtirildi (150 ga yaqin sana va summa), 7 muhim va 4 mayda farq tuzatildi. G7 bandlari yopildi.
 - Veb-so'rovlar: 100.
+
+## 2026-12-28 22:38–22:50 UTC · asosiy (19-sikl)
+- **G2 yopildi:** bazada 337 yozuv, 11 toifaning hammasida kamida 30 ta. 23 yangi yozuv: F04 — 3, F05 — 2, F06 — 4, F07 — 5, F08 — 1, F09 — 5, F10 — 3. Mustaqil tekshiruvdan 333 tasi o'tdi; qoldi: xmt-ozbekiston-hamkorlar, rotary-global-grants, yevropa-birdamlik-korpusi, hamdan-bin-rashid-talim-mukofotlari (sahifasi to'liq o'qilmadi).
+- Yangi yozuvlar orasida darhol pul beradigani yo'q. Eng yaqini: KOICAning 14 mln dollarlik yoshlar IT ta'limi loyihasi (59 ball, tanlov emas, tanishuv yo'li) va Atlassian'ning notijorat chegirmasi (63 ball).
+- G3-01: yana 5 yozuv ikkinchi tekshiruvdan o'tdi, jami 100. PQ-418 dagi hamma foiz va chegara rasmiy matnda qayta tasdiqlandi. Yangi yozuvlar kirgani uchun eng yuqori 100 likda 5 tasi hali bir marta tekshirilgan: atlassian-nonprofits, bepul-oqitadigan-markazlarga-yengilliklar, koica-yoshlar-it-talimi-loyihasi, energetika-vazirligi-nnt-buyurtmasi, islom-hamkorlik-yoshlar-forumi-icyf.
+- G3-02, G3-03 yopildi: 14 tanlov yozuvi, taqvim va indekslar. Yangi: Xalifa ta'lim mukofoti 31-dekabrda yopiladi, bizga mos emas.
+- Tekshiruvchi topgan xato: 598-son qarordagi foizsiz qarzni o'quv markazi emas, loyiha tashabbuskori olar ekan, yozuv tuzatildi.
+- Yangi: [30-dekabr varaqasi](hisobot/30-DEKABR.md) — e'lon, uch xabar va uch qo'ng'iroq matni. Yurist uchun shartnoma qolipi va savollar Word faylda egasiga chatda berildi (matni 341-son to'plamidan).
+- Veb-so'rovlar: 99.

@@ -186,7 +186,7 @@ F05-09,F05,3,Japan Water Forum Fund,yozildi,yaponiya-suv-forumi-jamgarmasi,https
 F05-10,F05,3,Keidanren Nature Conservation Fund,yozildi,keidanren-tabiatni-asrash-jamgarmasi,,
 F05-11,F05,1,KOICA Uzbekistan: fuqarolik jamiyati hamkorligi,yozildi,koica-fuqarolik-jamiyati-hamkorligi,https://www.koica.go.kr/koica_en/3451/subview.do,
 F05-12,F05,1,Korea Foundation: qo'llab-quvvatlash dasturlari,yozildi,korea-foundation-qollab-quvvatlash,https://www.kf.or.kr/kfEng/cm/cntnts/cntntsView.do?mi=2156&cntntsId=1648,
-F05-13,F05,1,Korea-Central Asia Cooperation Fund,navbatda,,,
+F05-13,F05,1,Korea-Central Asia Cooperation Fund,navbatda,,,"19-siklda qidirildi: 2017-yildan Korea Foundation qoshida kotibiyat bor, loyiha tanlovi yoki NNT granti haqida rasmiy sahifa chiqmadi"
 F05-14,F05,2,Good Neighbors: Markaziy Osiyo,navbatda,,,"davlat saytlari ro'yxatida QR va TJ bor, UZ yo'q"
 F05-15,F05,3,KOFIH,navbatda,,,
 F05-16,F05,2,Community Chest of Korea va Koreya xayriya fondlari: xorijiy loyihalar,navbatda,,,
@@ -236,14 +236,14 @@ F06-16,F06,2,Al Ghurair Foundation,navbatda,,,sayt xatosi; iz: AGF-RFP-Nomu-2024
 F06-17,F06,2,KSrelief (Qirol Salmon markazi),navbatda,,,sayt ochilmadi
 F06-18,F06,3,Saudi Fund for Development,yozildi,saudiya-taraqqiyot-jamgarmasi,,
 F06-19,F06,2,Alwaleed Philanthropies,yozildi,alwaleed-philanthropies,https://www.alwaleedphilanthropies.org/en,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
-F06-20,F06,2,Misk Foundation,navbatda,,https://misk.org.sa/en/,"dasturlar asosan saudiyaliklar uchun, tasdiqlanmagan; havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
+F06-20,F06,2,Misk Foundation,yozildi,misk-foundation-yoshlar-dasturlari,https://misk.org.sa/en/,"dasturlar asosan saudiyaliklar uchun, tasdiqlanmagan; havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F06-21,F06,1,OPEC Fund for International Development: grantlar,yozildi,opec-jamgarmasi-grantlar,https://opecfund.org/var/site/storage/original/application/3fb3fd4e24ee1fad84cdcafb204ff365.pdf,
 F06-22,F06,3,Kuwait Fund for Arab Economic Development,yozildi,quvayt-arab-iqtisodiy-taraqqiyot-jamgarmasi,,
 F06-23,F06,2,International Islamic Charitable Organization (Quvayt),yozildi,iico-quvayt-hamkorlik-grantlari,,
 F06-24,F06,2,Direct Aid / Rahma International (Quvayt),navbatda,,,direct-aid.org ochilmadi
 F06-25,F06,1,ICESCO: dastur va grantlar,yozildi,icesco-hamkorlik,https://icesco.org/en/get-engaged/become-a-partner/,
 F06-26,F06,1,SESRIC: OIC-VET va salohiyat dasturlari,yozildi,sesric-oic-vet,,
-F06-27,F06,1,Islamic Cooperation Youth Forum (ICYF),navbatda,,https://www.icyforum.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 13-sikl: qidiruvda rasmiy havola chiqmadi"
+F06-27,F06,1,Islamic Cooperation Youth Forum (ICYF),yozildi,islom-hamkorlik-yoshlar-forumi-icyf,https://www.icyforum.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 13-sikl: qidiruvda rasmiy havola chiqmadi"
 F06-28,F06,2,AGFUND (Arab Gulf Programme for Development),yozildi,agfund-loyiha-grantlari,,
 F06-29,F06,3,Islamic Relief Worldwide: Markaziy Osiyo,yozildi,islamic-relief-worldwide,https://islamic-relief.org/where-we-work/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F06-30,F06,3,Muslim Hands,yozildi,muslim-hands,https://muslimhands.org.uk/about-us,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
@@ -252,7 +252,7 @@ F06-32,F06,3,Muslim World League,navbatda,,https://themwl.org/en,"havola yoddan:
 F06-33,F06,3,World Assembly of Muslim Youth,navbatda,,https://wamy.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F06-34,F06,3,Oman Charitable Organization,navbatda,,https://www.oco.org.om/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F06-35,F06,3,Qatar Foundation International,yozildi,qatar-foundation-international,,
-F06-36,F06,3,Hamdan Foundation (Al Maktoum Foundation for education),navbatda,,https://ha.ae/en/,"ha.ae: Educational Awards va FAQ qaralsin; havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
+F06-36,F06,3,Hamdan Foundation (Al Maktoum Foundation for education),yozildi,hamdan-bin-rashid-talim-mukofotlari,https://ha.ae/en/,"ha.ae: Educational Awards va FAQ qaralsin; havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F06-37,F06,3,Islamic Organization for Food Security,yozildi,islom-oziq-ovqat-xavfsizligi-tashkiloti,https://www.iofs.org.kz/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F06-38,F06,3,Arab Bank for Economic Development,navbatda,,https://www.badea.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F06-39,F06,3,Zakat House Kuwait,navbatda,,https://www.zakathouse.org.kw/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
@@ -430,7 +430,7 @@ F10-14,F10,2,Elevate Prize,navbatda,,https://elevateprize.org/,"havola yoddan: r
 F10-15,F10,2,Yidan Prize,yozildi,yidan-talim-mukofoti,,
 F10-16,F10,2,World's Best School Prizes (T4 Education),yozildi,t4-worlds-best-school-prizes,https://www.worldsbestschool.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F10-17,F10,1,Zero Project Awards,yozildi,zero-project-mukofoti,,
-F10-18,F10,2,UN SDG Action Awards,navbatda,,https://sdgactionawards.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
+F10-18,F10,2,UN SDG Action Awards,yozildi,bmt-sdg-action-awards,https://sdgactionawards.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F10-19,F10,1,EQUALS in Tech Awards,yozildi,equals-in-tech-mukofoti,,
 F10-20,F10,1,ITU AI for Good: Innovation Factory va Impact Awards,yozildi,ai-for-good-impact-awards,,
 F10-21,F10,2,Islamic Development Bank Prize,navbatda,,,
@@ -442,10 +442,10 @@ F10-26,F10,2,Energy Globe Award,yozildi,energy-globe-mukofoti,,
 F10-27,F10,2,Ashden Awards,yozildi,ashden-mukofotlari,,
 F10-28,F10,1,QS Reimagine Education Awards,yozildi,qs-reimagine-education-mukofoti,,
 F10-29,F10,2,Schwab Foundation: Social Entrepreneur of the Year,navbatda,,https://www.schwabfound.org/awards,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
-F10-30,F10,2,Khalifa Award for Education,navbatda,,https://www.khalifaaward.ae/en/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
+F10-30,F10,2,Khalifa Award for Education,yozildi,khalifa-talim-mukofoti,https://www.khalifaaward.ae/en/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F10-31,F10,2,OPEC Fund Award for Development,navbatda,,,
 F10-32,F10,2,International Volunteer Award #WeAreTogether,navbatda,,,
-F10-33,F10,2,Mohammed bin Rashid Knowledge Award,navbatda,,https://knowledgeaward.com/en/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
+F10-33,F10,2,Mohammed bin Rashid Knowledge Award,yozildi,mohammed-bin-rashid-bilim-mukofoti,https://knowledgeaward.com/en/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F10-34,F10,3,XPRIZE: ta'lim va ish tanlovlari,navbatda,,https://www.xprize.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F10-35,F10,2,Hult Prize va yoshlar startap tanlovlari,navbatda,,https://www.hultprize.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F10-36,F10,1,O'zbekiston ichidagi NNT mukofot va tanlovlari,navbatda,,,
@@ -577,4 +577,4 @@ F09-44,F09,2,Youth Co:Lab (UNDP va Citi Foundation),yozildi,youth-colab-climate-
 F09-45,F09,2,EMpower: yoshlar jamg'armasi,yozildi,empower-rivojlanayotgan-bozorlar-jamgarmasi,https://empowerweb.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F09-46,F09,2,"Youth4Climate (Italiya, UNDP)",yozildi,youth4climate-yechimlar-tanlovi,https://community.youth4climate.info/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F05-47,F05,2,Unconditional Trust: Markaziy Osiyo san'at granti,yozildi,unconditional-trust-markaziy-osiyo,https://aaa.org.hk/en/programmes/programmes/open-call-for-unconditional-trust-impact-grant-for-central-asia,13-siklda topildi
-F06-48,F06,2,Islom taraqqiyot banki: ko'nikma va ta'lim bo'yicha qo'shma tanlov (STEP),navbatda,,https://www.isdb.org/events/joint-call-for-proposals-skills-training-and-education-program-step,"13-siklda topildi, sanasi noma'lum"
+F06-48,F06,2,Islom taraqqiyot banki: ko'nikma va ta'lim bo'yicha qo'shma tanlov (STEP),yozildi,islom-taraqqiyot-banki-step,https://www.isdb.org/events/joint-call-for-proposals-skills-training-and-education-program-step,"13-siklda topildi, sanasi noma'lum"

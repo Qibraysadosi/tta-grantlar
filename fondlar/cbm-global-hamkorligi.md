@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 48
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K02]
 ---
 
@@ -31,7 +32,7 @@ konsepsiyalar: [K02]
 CBM Global nogironlik inklyuziyasi bilan shug'ullanadigan xalqaro tashkilot. U loyihalarni o'zi bajarmaydi, mahalliy sheriklar orqali ishlaydi.
 
 ## Kim ariza bera oladi
-Sheriklari orasida nogironligi bor shaxslar tashkilotlari va boshqa mahalliy tashkilotlar bor. Yangi sherik qanday tanlanishi yoki taklif qabul qilinishi sahifada aytilmagan. Mahalliy NNT uchun xulosa: noaniq.
+Sahifada nogironligi bor shaxslarning xalqaro va mintaqaviy tashkilotlari bilan yaqin ishlashi va mahalliy sheriklarga tayanishi aytilgan. Yangi sherik qanday tanlanishi yoki taklif qabul qilinishi sahifada aytilmagan. Mahalliy nodavlat notijorat tashkiloti (NNT) uchun xulosa: noaniq.
 
 ## Nimani moliyalashtiradi va qancha
 Moliyalashtirish hajmi va shartlari ko'rsatilmagan.
@@ -43,7 +44,7 @@ Ariza shakli yo'q; sahifa savollar uchun hello@cbm-global.org manzilini va aloqa
 Topilmadi.
 
 ## UZTIRA uchun
-K02 (nogironligi bor yoshlar) mavzusiga mos. Nogironligi bor shaxslar tashkiloti bilan birga murojaat qilish kuchliroq bo'lardi.
+K02 (nogironligi bor yoshlar) mavzusiga mos. Nogironligi bor shaxslar tashkiloti bilan birga murojaat qilish kuchliroq bo'lardi (taxmin).
 
 | Mezon | Ball | Dalil |
 |---|---|---|
@@ -57,4 +58,6 @@ K02 (nogironligi bor yoshlar) mavzusiga mos. Nogironligi bor shaxslar tashkiloti
 | **Jami** | **48** | |
 
 ## Xavf va cheklovlar
-Ochiq tanlovsiz sheriklik uzoq davom etadigan muloqot talab qilishi mumkin.\n\nAniqlash kerak: O'zbekistonda ishlaydimi, yangi sherik oladimi, mablag' beradimi.
+Ochiq tanlovsiz sheriklik uzoq davom etadigan muloqot talab qilishi mumkin (taxmin).
+
+Aniqlash kerak: O'zbekistonda ishlaydimi, yangi sherik oladimi, mablag' beradimi.

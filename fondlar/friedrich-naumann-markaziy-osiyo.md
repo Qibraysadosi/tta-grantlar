@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 34
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K12]
 ---
 
@@ -35,7 +36,7 @@ Germaniya siyosiy jamg'armasi. 1992-yilda ochilgan Moskva bo'limi Rossiya, Qozog
 
 Grant arizasi shartlari sahifada yo'q. Jamg'arma hamkorlar bilan qo'shma tadbirlar o'tkazishi aytilgan, lekin hamkor qanday tanlanishi ko'rsatilmagan.
 
-**Mahalliy NNT uchun xulosa: noaniq.** O'zbekiston tashkiloti bilan ishlashi haqida dalil topilmadi.
+**Mahalliy nodavlat notijorat tashkiloti (NNT) uchun xulosa: noaniq.** O'zbekiston tashkiloti bilan ishlashi haqida dalil topilmadi.
 
 ## Nimani moliyalashtiradi va qancha
 
@@ -50,7 +51,7 @@ Qo'shma ishlar: kitob yarmarkalari, ko'rgazmalar, film namoyishlari, nashrlar, e
 
 ## Qanday ariza beriladi
 
-Ariza shakli, muddati va tili topilmadi. Sahifada faqat jamg'armaning umumiy aloqa shakli va ijtimoiy tarmoqlari ko'rsatilgan. Hozircha ariza tayyorlash shart emas. Avval O'zbekiston uchun qaysi vakolatxona javob berishini aniqlash kerak; murojaat qilish qarori egasida.
+Ariza shakli, muddati va tili topilmadi. Sahifada faqat jamg'armaning umumiy aloqa havolasi va ijtimoiy tarmoqlari ko'rsatilgan. Hozircha ariza tayyorlash shart emas. Avval O'zbekiston uchun qaysi vakolatxona javob berishini aniqlash kerak; murojaat qilish qarori egasida.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 

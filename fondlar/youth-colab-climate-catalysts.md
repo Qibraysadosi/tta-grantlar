@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 52
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K11, K12]
 ---
 
@@ -31,7 +32,7 @@ konsepsiyalar: [K11, K12]
 Youth Co:Lab — Birlashgan Millatlar Tashkiloti Taraqqiyot dasturi (UNDP) va Citi Foundation birga yuritadigan yoshlar tadbirkorligi tashabbusi. Ochilgan sahifa esa bitta aniq dastur haqida: Climate Catalysts, uni UNDP Microsoft bilan o'tkazadi, Youth Co:Lab unga ko'mak beradi. 2026-yil turining onlayn mashg'ulotlari aprel–may oylariga belgilangan edi.
 
 ## Kim ariza bera oladi
-Yoshlar boshqaradigan yangi startaplar, ijtimoiy korxonalar, notijorat tashkilotlar va jamoa tashabbuslari. Asoschilar 18–35 yoshda bo'lishi kerak. G'oya bosqichidan o'tgan, iqlim yoki atrof-muhit yechimini sinayotgan va ilk natijani ko'rsata oladigan jamoalar olinadi. Mahalliy NNT uchun xulosa: noaniq (yosh chegarasi va mamlakat sharti tekshirilishi kerak).
+Yoshlar boshqaradigan yangi startaplar, ijtimoiy korxonalar, notijorat tashkilotlar va jamoa tashabbuslari. Asoschilar 18–35 yoshda bo'lishi kerak. G'oya bosqichidan o'tgan, iqlim yoki atrof-muhit yechimini sinayotgan va ilk natijani ko'rsata oladigan jamoalar olinadi. Mahalliy nodavlat notijorat tashkiloti (NNT) uchun xulosa: noaniq (yosh chegarasi va mamlakat sharti tekshirilishi kerak).
 
 ## Nimani moliyalashtiradi va qancha
 Pul summasi e'lon qilinmagan. Ishtirokchilar maslahat, ko'rinish va keyingi grantlarda ustunlik oladi.
@@ -57,4 +58,6 @@ K11 (yashil ko'nikmalar) va K12 (yoshlar bandligi) yoshlar jamoasi o'z iqlim yec
 | **Jami** | **52** | |
 
 ## Xavf va cheklovlar
-Bu pul granti emas. O'zbekiston UNDP ning Osiyo va Tinch okeani dasturlariga kirishi tasdiqlanmagan.\n\nAniqlash kerak: Markaziy Osiyoda Youth Co:Lab tanlovi bormi, O'zbekiston kiradimi, keyingi tur muddati.
+Bu pul granti emas. O'zbekiston UNDP ning Osiyo va Tinch okeani dasturlariga kirishi tasdiqlanmagan.
+
+Aniqlash kerak: Markaziy Osiyoda Youth Co:Lab tanlovi bormi, O'zbekiston kiradimi, keyingi tur muddati.
