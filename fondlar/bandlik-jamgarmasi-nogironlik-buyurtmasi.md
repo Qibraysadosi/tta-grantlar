@@ -21,11 +21,12 @@ manbalar:
   - "https://lex.uz/docs/-5972535"
   - "https://lex.uz/uz/docs/-5789981?ONDATE=01.01.2024+01"
   - "https://lex.uz/uz/docs/-7609612"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 73
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K02]
 ---
 
@@ -33,7 +34,7 @@ konsepsiyalar: [K02]
 
 Bandlik vazirligi (Kambag'allikni qisqartirish va bandlik vazirligi) nogironligi bor odamlar bilan ishlaydigan nodavlat notijorat tashkilotlariga (NNT) ijtimoiy buyurtma berishi belgilangan. Miqdori — 200 bazaviy hisoblash miqdori (BHM), hozir 88 mln so'm. Pul Bandlikka ko'maklashish davlat jamg'armasidan ([203-son qaror, 3-band](https://lex.uz/docs/-5972535); [PQ-57, 12-band «a»](https://lex.uz/uz/docs/-5789981?ONDATE=01.01.2024+01)).
 
-3-band bekor qilinmagan, 2025-yil noyabrda 709-son qaror bilan tahrirlangan. Lekin faqat qonun matni o'qilgan: amalda tanlov o'tganmi va qachon bo'lishi tekshirilmagan, shu sababli ishonch past.
+3-band amalda: [405-son qarorning](https://lex.uz/uz/docs/-7609612) 7-bandi shu qarorning faqat 1- va 2-bandlari hamda 1-ilovasini bekor qilgan, 3-band esa 2025-yil noyabrda 709-son qaror bilan tahrirlangan. Lekin faqat qonun matni o'qilgan: amalda tanlov o'tganmi va qachon bo'lishi tekshirilmagan, shu sababli ishonch past.
 
 ## Kim ariza bera oladi
 

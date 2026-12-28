@@ -20,11 +20,12 @@ royxatdan_otish: null
 manbalar:
   - "https://lex.uz/docs/-7645251"
   - "https://lex.uz/docs/-5932671"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 78
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K03, K12, K01]
 ---
 
@@ -36,7 +37,7 @@ Tartib amalda: tugash sanasi yo'q, «Ayollar daftari» nizomining [joriy matnida
 
 ## Kim ariza bera oladi
 
-Uchala jamg'armada oluvchilar bir xil yozilgan: «jismoniy shaxslar va nodavlat tashkilotlar»; loyihani jismoniy yoki yuridik shaxs beradi ([462-son qaror](https://lex.uz/docs/-7645251)). «Nodavlat notijorat tashkiloti» (NNT) iborasi yo'q, «nodavlat tashkilot» ta'rifi ham o'qilgan qismda ko'rinmadi. NNTni chetda qoldiradigan shart, tashkilot yoshi yoki hujjatlariga talab ham uchramadi.
+Uchala jamg'armada oluvchilar bir xil yozilgan: «jismoniy shaxslar va nodavlat tashkilotlar»; loyihani jismoniy yoki yuridik shaxs beradi ([462-son qaror](https://lex.uz/docs/-7645251)). «Nodavlat notijorat tashkiloti» (NNT) iborasi yo'q, «nodavlat tashkilot» ta'rifi ham o'qilgan qismda ko'rinmadi. NNTni chetda qoldiradigan shart, tashkilot yoshi yoki hujjatlariga talab ham uchramadi. Qaror haqidagi yangiliklarda pul «nodavlat-notijorat tashkilotlar uchun» ishlab chiqarishni kengaytirish va o'qitishga berilishi aytilgan ([Oyina.uz, 2025-yil iyul](https://oyina.uz/uz/posts/29030)); bu rasmiy matn emas.
 
 **Mahalliy NNT uchun xulosa: bera oladi** (matnni so'zma-so'z o'qiganda). Loyiha yozishdan oldin buni tuman komissiyasi tasdiqlasin.
 

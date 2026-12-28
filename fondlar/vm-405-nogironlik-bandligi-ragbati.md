@@ -19,11 +19,12 @@ ariza_usuli: "elektron so'rovnoma: Ijtimoiy himoya milliy agentligining axborot 
 royxatdan_otish: "elektron raqamli imzo yoki OneID; xususiy bandlik tashkiloti agentlik tizimida avtorizatsiyadan o'tadi"
 manbalar:
   - "https://lex.uz/uz/docs/-7609612"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 72
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K02, K01]
 ---
 

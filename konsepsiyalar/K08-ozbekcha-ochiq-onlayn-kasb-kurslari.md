@@ -7,9 +7,9 @@
 - **Yo'l.** Kurs boshqa shaharda bo'lsa, har kungi qatnovga vaqt ham, pul ham yetmaydi. Prezident qarorlarida 16 ta «Ishga marhamat» monomarkazi, 138 ta, keyin yana 28 ta kasbga o'qitish markazi va 864 mahallada 1 000 ta o'qitish nuqtasi belgilangan ([Osiyo taraqqiyot banki, 2022][otb]) (mustaqil tekshirilmagan). Hozir qaysi tumanda markaz yo'qligi bizga ma'lum emas: eng yaqin kursgacha yo'l 1-oydagi so'rovda aniqlanadi. Mehnatga layoqatli yoshdagi, lekin ishlamayotgan ayollarning taxminan 75 foizi buning sababi uy ishi va parvarish ekanini aytgan (2022-yilgi so'rov, [Jahon banki, 2024][gender]).
 - **Ish.** Chekka tumanda doimiy ish topish qiyinroq (taxmin). 2025-yilda butun mamlakatda ishsizlik 4,6 foiz ([Jahon banki, 2026][wb]), ayollar orasida 6,6 foiz bo'lgan ([Yevropa ta'lim jamg'armasi, 2026][etf]), ikkalasi ham Xalqaro mehnat tashkiloti modeli bo'yicha; shahar va qishloq farqi bizga hali ma'lum emas.
 - **Internet.** Aholining 90 foizi internetdan foydalanadi (2024, [Jahon banki, 2026][wb]), lekin uyda kompyuter va tez aloqa borligi bundan bilinmaydi. Masofaviy o'qitishga internet tarmog'ining sustligi va kompyuter jihozi yetishmasligi xalaqit bergan ([Osiyo taraqqiyot banki, 2022][otb]) (mustaqil tekshirilmagan): shuning uchun darslar telefonda, internetsiz ham ochiladi.
-- **Video yetmaydi.** Faqat video ko'radigan odam kursni yarim yo'lda tashlab qo'yishi oson (taxmin): savol beradigan odam, mashq joyi va aniq muddat yo'q.
+- **Video yetmaydi.** O'zbekcha bepul kasb kurslari allaqachon bor, lekin tugatadigan odam deyarli yo'q. Davlatning e-kasb.uz platformasida ko'rilgan uchta kursning sahifa hisoblagichida 5 005 kishi turibdi, tugatganlar — 15 ([ko'rik](dalillar/onlayn-kurslar-korigi.md), 2026-12-29). U yerda savol beradigan odam ham, mashq joyi ham ko'rinmadi.
 
-Bu — ish taxmini, 1-oyda tumanlarda 30 kishidan so'raladi. Tayyor o'zbekcha ochiq darslar ham sanab chiqiladi: yaxshisi bor mavzu suratga olinmaydi.
+Bu — ish taxmini, 1-oyda tumanlarda 30 kishidan so'raladi. Tayyor o'zbekcha ochiq darslar ham sinab ko'riladi: yaxshisi bor mavzu (masalan, e-kasb.uz dagi buxgalteriya yoki tikuvchilik) qayta suratga olinmaydi, platformadan foydalanishga rozilik so'raladi.
 
 ## 2. Maqsadli guruh
 
@@ -45,7 +45,7 @@ Kurs 10 hafta, 50 akademik soat: 20 soat onlayn, 30 soat uchrashuv.
 
 **Kurslar.** Kichik: kompyuter savodxonligi, mobilografiya. O'rta: yana buxgalteriya, marketing, elektron jadval. Katta: yana beshtasi, so'rovga qarab (masalan, ish uchun ingliz tili, onlayn savdo).
 
-**Nega shu yo'l.** Uchrashuv aniq muddat qo'yadi, mentor to'xtab qolganni tez topadi. Ular onlayn kursni tugatishga qancha yordam berishi bizga hali ma'lum emas. Loyiha buni o'zi o'lchaydi (25 foizlik chegara — 5-bo'limda), shuning uchun kichik variantdan boshlanadi.
+**Nega shu yo'l.** Uchrashuv aniq muddat qo'yadi, mentor to'xtab qolganni tez topadi. Boshqa davlatlardagi tadqiqotlarda eslatma, muhokama guruhi va ustoz yordami kursni tugatish va o'z vaqtida bajarishni oshirgan, lekin qatnashchilar ishsiz kattalar emas, mutaxassis va talabalar edi ([ko'rik](dalillar/onlayn-kurslar-korigi.md), 3-bo'lim). Bizning sharoitda qancha yordam berishi noma'lum. Loyiha buni o'zi o'lchaydi (25 foizlik chegara — 5-bo'limda), shuning uchun kichik variantdan boshlanadi.
 
 ## 4. Faoliyatlar
 
@@ -153,6 +153,7 @@ Siyosatlar arizadan oldin tasdiqlanishi kerak. [EGASI TO'LDIRADI: platforma qach
 - **Darslar** ochiq qoladi: istagan markaz, maktab yoki kutubxona ular bilan guruh ocha oladi.
 - **Yangilash** — kursga yiliga taxminan 5,8 mln so'm (darslar narxining 10 foizi), pul manbasi hali yo'q.
 - **Uchrashuv va mentor** o'zini qoplamaydi. Hokimlik buyurtmasi yoki vaucher kerak, hali kelishilmagan; topilmasa, faqat darslar qoladi.
+- **Davlat platformasi.** Mentor va tuman mashqi tugatishni oshirgani isbotlansa, usul e-kasb.uz dagi mavjud kurslarga taklif qilinadi. Platformani kim boshqarishi va shartlari aniqlanmagan [TEKSHIRILSIN], kelishuv yo'q.
 
 ## 9. Xavflar
 

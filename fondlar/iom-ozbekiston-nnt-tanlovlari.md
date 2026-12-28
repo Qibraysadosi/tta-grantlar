@@ -22,11 +22,12 @@ manbalar:
   - "https://www.e-ngo.uz/front/grand/application/view/67"
   - "https://e-ngo.uz/front/grand/application/view/61"
   - "https://www.e-ngo.uz/front/grand/application/view/23"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 64
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K07, K03]
 ---
 

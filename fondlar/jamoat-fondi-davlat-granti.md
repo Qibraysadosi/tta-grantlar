@@ -77,6 +77,8 @@ Qabul davrlari:
 
 2026-yil 3-tanlovining respublika qismida 360 arizadan 32 tasi yutgan, tanlov mablag'i 5 mlrd so'm ([natijalar](https://ngo.gov.uz/contests/grants/144)).
 
+2026-yilda jamg'arma tanlovlarida jami 300 ga yaqin davlat granti va 30 ga yaqin ijtimoiy buyurtma qo'llab-quvvatlangan, umumiy summa 65 mlrd so'mga yaqin ([Kun.uz, 2026-yil 5-dekabr](https://kun.uz/news/2026/12/05/fuqarolik-jamiyati-haftaligi-bolib-otdi-63671)). 2027-yilgi budjet loyihasida jamg'armaga yana 11 mlrd so'm qo'shish ko'zda tutilgan ([Spot, 15-dekabr](https://www.spot.uz/oz/2026/12/15/budget-draft)); tasdiqlangan budjet ko'rilmadi.
+
 ## UZTIRA uchun
 
 K06 ga raqamli ko'nikmalar yo'nalishi mos, K11 va K03 ga yashil iqtisodiyot va gender tengligi qisman mos. Kasbga o'qitish (K01) uchun [ijtimoiy buyurtma](jamoat-fondi-ijtimoiy-buyurtma.md) yaqinroq. Hududiy tanlovda raqobat kamroq: 2026-yilda Toshkent shahrida 15–25 ariza, respublikada 345–540.
