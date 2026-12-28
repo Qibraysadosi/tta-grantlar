@@ -20,11 +20,12 @@ royxatdan_otish: "UNESCO saytidagi alohida sahifada; shaklga Microsoft hisobi bi
 manbalar:
   - "https://www.unesco.org/en/prizes/ict-education"
   - "https://www.unesco.org/sites/default/files/medias/fichiers/2026/03/ICT-in-education-prize-user-guide-en.pdf"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 65
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K02, K08]
 ---

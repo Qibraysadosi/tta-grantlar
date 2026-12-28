@@ -91,7 +91,7 @@ The research is mixed. A J-PAL review covers 28 randomised studies of vocational
 
 Outputs are in the logical framework.
 
-**Why these targets.** They are cautious planning assumptions, not past results. We do not have the partner centres' earlier results, a graduate who does not answer the survey is not counted as working, and some mothers cannot work 20 hours a week. Nine of 18 with first paid work is a low bar on purpose: three paid orders of any size in the four to five weeks after the course. Women can start with the learning kit they already have; a top-up will be ordered as soon as the plan is accepted and arrive by 25 September at the latest. The mixed evidence in section 3 is one more reason not to promise more.
+**Why these targets.** They are cautious planning assumptions, not past results. We do not have the partner centres' earlier results, a graduate who does not answer the survey is not counted as working, and some mothers cannot work 20 hours a week. Nine of 18 with first paid work is a low bar on purpose: three paid orders of any size by 9 October, three to five weeks after the last classes. Women can start with the learning kit they already have; a top-up will be ordered as soon as the plan is accepted and arrive by 25 September at the latest. The mixed evidence in section 3 is one more reason not to promise more.
 
 ## 6. Activities and approach
 

@@ -9,6 +9,8 @@
 | Tayyorlik | matn tayyor; hamkor va eshitmaydigan rahbar yo'q |
 | Donor ko'zi bilan tekshiruv | 64 → 72 ball (ikki mustaqil baho, chegara 75); qolgan kamchiliklar tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 90 (baholovchi hisobi) |
 
+**Arizaning o'zbekcha matni:** [o'qish nusxasi](11-ozbekcha-nusxa.md). Imzo qo'yishdan oldin shuni o'qing: boshida nimani va'da qilayotganingiz jadvalda.
+
 ## Bugun bitta ish
 1. **Avval ikki qaror:** UZTIRA 30 soatcha haqsiz yordam beradimi; eshitmaydigan rahbarning arizaga ketadigan 4 soatiga 400 ming so'm to'laysizmi.
 2. **Aloqa:** Nurafshondagi «NNT va do'stlik uyi»dan eshitmaydiganlar tashkiloti va nogironligi bor tadbirkor ayollarning viloyat assotsiatsiyasini so'rang.

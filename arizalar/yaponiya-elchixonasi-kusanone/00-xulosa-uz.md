@@ -13,6 +13,8 @@
 
 **Taxminiy sonlar:** matnda 11 ta `TAXMIN` belgili son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
 
+**Arizaning o'zbekcha matni:** [o'qish nusxasi](11-ozbekcha-nusxa.md). Imzo qo'yishdan oldin shuni o'qing: boshida nimani va'da qilayotganingiz jadvalda.
+
 ## Nega aynan shu fond
 Dastur asosan jihoz va sanitariyaga pul beradi. 2023-yilda ko'rishida nuqsoni borlar uyushmasi uskuna olgan.
 

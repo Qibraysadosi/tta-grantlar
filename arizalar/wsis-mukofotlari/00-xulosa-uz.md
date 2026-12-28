@@ -20,6 +20,8 @@
 
 **Taxminiy sonlar:** matnda 3 ta `TAXMIN` belgili son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz. Portal tashrifi ham shunday: sanalgan son bo'lmasa, topshirmaymiz.
 
+**Arizaning o'zbekcha matni:** [o'qish nusxasi](11-ozbekcha-nusxa.md). Imzo qo'yishdan oldin shuni o'qing: boshida nimani va'da qilayotganingiz jadvalda.
+
 ## Nega aynan shu fond
 Bepul; UZTIRAga «hamkor» degan yozuv qoladi.
 

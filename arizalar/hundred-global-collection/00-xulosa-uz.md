@@ -13,6 +13,8 @@
 | Tayyorlik | qoralama; 21 ma'lumot va shakl savollari yo'q |
 | Baho | ikkinchi baho: 53 ball (75 kerak); to'rt shart o'tib, natija o'lchansa ≈ 76 (baholovchi hisobi) |
 
+**Arizaning o'zbekcha matni:** [o'qish nusxasi](11-ozbekcha-nusxa.md). Imzo qo'yishdan oldin shuni o'qing: boshida nimani va'da qilayotganingiz jadvalda.
+
 ## Loyiha bir xatboshida
 **Haqiqiy yangilik hozircha topilmadi:** to'garak — odatdagi dars. Taklif: bola to'garakda ekan, ota-onasi shu binoda vaucher bilan kasb o'rganadi. Bitta oilaga birga taklif qilinganmi — noma'lum. Davlat IT va til to'garagi haqining 80 foizini faqat 15–18 yoshdagi reyestr o'quvchisiga to'laydi.
 

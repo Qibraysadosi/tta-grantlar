@@ -12,6 +12,8 @@
 
 **Bosh qoida:** avval bepul nusxa sinaladi; yetsa, hech narsa sotib olinmaydi. 00, 03, 06 ni o'qing.
 
+**Arizaning o'zbekcha matni:** [o'qish nusxasi](11-ozbekcha-nusxa.md). Imzo qo'yishdan oldin shuni o'qing: boshida nimani va'da qilayotganingiz jadvalda.
+
 ## Qaysi uchtasidan boshlash
 | Dastur | Nima beradi | O'zbekiston |
 |---|---|---|

@@ -12,6 +12,8 @@
 
 **Taxminiy sonlar:** matnda 11 ta TAXMIN belgili son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
 
+**Arizaning o'zbekcha matni:** [o'qish nusxasi](11-ozbekcha-nusxa.md). Imzo qo'yishdan oldin shuni o'qing: boshida nimani va'da qilayotganingiz jadvalda.
+
 ## Loyiha va nega shu fond
 e-kasb.uz dagi uchta bepul kursda sahifa hisoblagichiga ko'ra 5 005 kishi yozilgan, 15 tasi tugatgan (qanday sanashi noma'lum). Savol: shu darslarga mentor va tumandagi amaliy kun qo'shilsa, tugatish qancha oshadi? 10 oy, eng erta 2027-yil oktabrdan: 300 kishidan so'rov, 48 kishida sinov, Pilot arizasi. FID tayyorgarlikka pul beradi.
 

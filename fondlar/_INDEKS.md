@@ -31,7 +31,7 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 70 | [Global ekologik jamg'arma (GEF): kichik grantlar dasturi, O'zbekiston](gef-kichik-grantlar-dasturi.md) | F03 | grant | ha | 50 000 USD | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 70 | [Samsung Innovation Campus: O'zbekistonda raqamli kasb kurslari](samsung-innovation-campus.md) | F08 | in-kind | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 70 | [WSIS mukofotlari 2027: jamiyatga foyda bergan raqamli loyihalar](wsis-mukofotlari.md) | F10 | mukofot | ha | — | 2027-03-12 | ikkinchi-tekshiruvdan-otdi |
-| 70 | [Yaponiya elchixonasining «Kusanone» kichik grantlari](yaponiya-elchixonasi-kusanone.md) | F02 | grant | ha | — | noaniq | tekshirildi |
+| 70 | [Yaponiya elchixonasining «Kusanone» kichik grantlari](yaponiya-elchixonasi-kusanone.md) | F02 | grant | ha | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 70 | [Zoom: notijorat tashkilotlarga 50 foiz chegirma](zoom-nonprofits.md) | F08 | in-kind | ha | — | doimiy | ikkinchi-tekshiruvdan-otdi |
 | 69 | [BMT ko'ngillilari: tashkilotlar uchun onlayn ko'ngilli](bmt-kongillilari-onlayn.md) | F03 | in-kind | ha | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 69 | [Jamoat fondi: davlat subsidiyasi](jamoat-fondi-subsidiya.md) | F01 | subsidiya | ha | — | 2027-05-15 | ikkinchi-tekshiruvdan-otdi |
@@ -51,8 +51,8 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 66 | [Yevropa Ittifoqi va UNDP: korrupsiyaga qarshi tashabbuslar uchun kichik grantlar](yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar.md) | F04 | grant | ha | 6 000 USD | yillik | ikkinchi-tekshiruvdan-otdi |
 | 65 | [Yevropa ta'lim jamg'armasi (ETF) kasbiy ta'lim tarmoqlari](etf-tarmoqlari.md) | F11 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 65 | [Madaniyat vazirligi: nodavlat tashkilotlar va ijodkorlar loyihalariga grant](madaniyat-vazirligi-grantlari.md) | F01 | grant | ha | 1 500 000 000 UZS | yillik | ikkinchi-tekshiruvdan-otdi |
-| 65 | [UNESCOning Qirol Hamad mukofoti: ta'limda axborot texnologiyalari](unesco-king-hamad-mukofoti.md) | F10 | mukofot | sherik-bilan | 25 000–25 000 USD | yillik | tekshirildi |
-| 64 | [Dubai Cares: ta'lim dasturlari uchun hamkorlik (konsept-nota)](dubai-cares.md) | F06 | grant | ha | — | noaniq | tekshirildi |
+| 65 | [UNESCOning Qirol Hamad mukofoti: ta'limda axborot texnologiyalari](unesco-king-hamad-mukofoti.md) | F10 | mukofot | sherik-bilan | 25 000–25 000 USD | yillik | ikkinchi-tekshiruvdan-otdi |
+| 64 | [Dubai Cares: ta'lim dasturlari uchun hamkorlik (konsept-nota)](dubai-cares.md) | F06 | grant | ha | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 64 | [Ekologik madaniyat bo'yicha NNTlarga har yilgi ijtimoiy buyurtma](ekologiya-nnt-buyurtmasi.md) | F01 | ijtimoiy-buyurtma | ha | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 64 | [GitHub: notijorat tashkilotlarga bepul Team tarifi](github-nonprofits.md) | F08 | in-kind | ha | — | doimiy | ikkinchi-tekshiruvdan-otdi |
 | 64 | [Global Youth Mobilization: yoshlar loyihalari uchun kichik grantlar (Youth Empowerment Fund)](global-youth-mobilization.md) | F09 | grant | sherik-bilan | 500–5 000 EUR | noaniq | ikkinchi-tekshiruvdan-otdi |
@@ -81,7 +81,7 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 60 | [ACTED tashkiloti: O'zbekistonda sheriklik imkoniyati](acted-ozbekiston.md) | F11 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 60 | [AGFUND: taraqqiyot loyihalarini moliyalashtirish](agfund-loyiha-grantlari.md) | F06 | grant | noaniq | — | yillik | ikkinchi-tekshiruvdan-otdi |
 | 60 | [ALL DIGITAL raqamli ko'nikmalar tarmog'i a'zoligi](all-digital-raqamli-konikmalar-tarmogi.md) | F11 | sheriklik | noaniq | — | doimiy | ikkinchi-tekshiruvdan-otdi |
-| 60 | [Canva: notijorat tashkilotlar uchun bepul dizayn vositasi](canva-nonprofits.md) | F08 | in-kind | noaniq | — | doimiy | tekshirildi |
+| 60 | [Canva: notijorat tashkilotlar uchun bepul dizayn vositasi](canva-nonprofits.md) | F08 | in-kind | noaniq | — | doimiy | ikkinchi-tekshiruvdan-otdi |
 | 60 | [DVV International: O'zbekistonda kattalar ta'limi bo'yicha hamkorlik](dvv-international-ozbekiston.md) | F04 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 60 | [Roddenberry jamg'armasi: Catalyst Fund](roddenberry-catalyst-fund.md) | F07 | grant | ha | 2 500–15 000 USD | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 59 | [DARYA: Markaziy Osiyoda yoshlar ko'nikmalari bo'yicha muloqot (Yevropa Ittifoqi, ETF)](darya-yoshlar-konikmalari.md) | F11 | sheriklik | noaniq | — | bir-martalik | ikkinchi-tekshiruvdan-otdi |
@@ -96,7 +96,7 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 58 | [Islom taraqqiyot banki: Tadamon 2.0 (NNTlar salohiyati va kambag'allikni kamaytirish)](islom-taraqqiyot-banki-tadamon.md) | F06 | salohiyat | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 58 | [L'Oréal jamg'armasi: muhtoj ayollarni go'zallik kasblariga bepul o'qitish](loreal-beauty-for-a-better-life.md) | F08 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 58 | [WISE ta'lim mukofoti (Qatar)](wise-talim-mukofoti.md) | F10 | mukofot | ha | 100 000–500 000 USD | noaniq | ikkinchi-tekshiruvdan-otdi |
-| 58 | [Yevropa Ittifoqi: O'zbekistonda fuqarolik jamiyati tashkilotlarini qo'llab-quvvatlash (2026–2027, 2-lot)](yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston.md) | F04 | grant | noaniq | — | 2027-01-29 | tekshirildi |
+| 58 | [Yevropa Ittifoqi: O'zbekistonda fuqarolik jamiyati tashkilotlarini qo'llab-quvvatlash (2026–2027, 2-lot)](yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston.md) | F04 | grant | noaniq | — | 2027-01-29 | ikkinchi-tekshiruvdan-otdi |
 | 57 | [AI for Good Impact Awards: foydasi isbotlangan sun'iy intellekt yechimlari mukofoti](ai-for-good-impact-awards.md) | F10 | mukofot | ha | — | 2027-03-31 | ikkinchi-tekshiruvdan-otdi |
 | 57 | [Demokratiyani qo'llab-quvvatlash milliy jamg'armasi (NED): nodavlat tashkilotlar uchun grantlar](aqsh-demokratiya-jamgarmasi-ned.md) | F07 | grant | ha | — | 2027-01-27 | ikkinchi-tekshiruvdan-otdi |
 | 57 | [Xalqaro xususiy tadbirkorlik markazi (CIPE): Markaziy Osiyo](cipe-markaziy-osiyo.md) | F11 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |

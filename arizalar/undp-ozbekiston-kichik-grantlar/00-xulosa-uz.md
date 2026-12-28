@@ -13,6 +13,8 @@
 
 10 ta `TAXMIN` son [jadvalda](../../tashkilot/aniq-malumotlar.md) almashtiriladi.
 
+**Arizaning o'zbekcha matni:** [o'qish nusxasi](11-ozbekcha-nusxa.md). Imzo qo'yishdan oldin shuni o'qing: boshida nimani va'da qilayotganingiz jadvalda.
+
 ## Nega aynan shu fond
 Mavzu mos.
 

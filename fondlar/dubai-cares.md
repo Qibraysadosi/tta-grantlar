@@ -19,11 +19,12 @@ ariza_usuli: "saytdagi onlayn shakl, 3–4 betlik konsept-nota va byudjet shakli
 royxatdan_otish: null
 manbalar:
   - "https://www.dubaicares.ae/partner-us/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 64
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K01, K09, K12]
 ---
@@ -51,7 +52,7 @@ Shaklda tanlanadigan mavzular ([hamkorlik sahifasi](https://www.dubaicares.ae/pa
 - qizlar ta'limi, savodxonlik, aniq fanlar va texnologiya (STEM);
 - o'qituvchilarni tayyorlash, erta bolalik ta'limi, favqulodda vaziyatdagi ta'lim.
 
-Shu bilan birga, sahifada dasturlar maktabga qaratilgani aytilgan: bino, o'qitish sifati, suv va sanitariya, sog'liq va ovqatlanish. Byudjet va davomiylikni ariza beruvchi o'zi yozadi. Eng kam va eng ko'p summa, valyuta va o'z hissa ko'rsatilmagan.
+Sahifaning kirish qismida (29-dekabrda ko'rildi) yoshlar uchun texnik va kasbiy ta'lim, erta bolalik, boshlang'ich va o'rta ta'lim hamda favqulodda vaziyatdagi ta'lim nomma-nom aytilgan; mahalliy NNTlar bilan hamkorlik ham qayd etilgan. Avvalgi tekshiruvda dasturlar maktabga qaratilgani ham o'qilgan: bino, o'qitish sifati, suv va sanitariya, sog'liq va ovqatlanish. Byudjet va davomiylikni ariza beruvchi o'zi yozadi. Eng kam va eng ko'p summa, valyuta va o'z hissa ko'rsatilmagan.
 
 ## Qanday ariza beriladi
 
@@ -86,5 +87,7 @@ K12 (yoshlar bandligi) shakldagi «kasbiy ta'lim» hamda «yoshlar va ko'nikmala
 
 - **Asosiy urg'u maktabda.** Kattalarni kasbga o'qitish chetda qolishi mumkin: shakldagi ta'lim bosqichlari «yoshlar» bilan tugaydi.
 - **Mezonlar ochiq emas.** Qaysi davlat va qanday hajm afzal ko'rilishi aytilmagan, rad etish sababini oldindan bilib bo'lmaydi.
+
+- **Shaklning davomi qayta ko'rilmadi.** 29-dekabrda brauzerda faqat boshlang'ich maydonlar ko'rindi (ism, lavozim, telefon, pochta, shaxs yoki tashkilot). Tashkilot turi, davlat va mavzu ro'yxatlari, konsept-nota havolalari 22-dekabrdagi o'qishga tayanadi; ular «tashkilot» tanlangach ochilishi mumkin (taxmin). Qabul yopilgani haqida yozuv ko'rinmadi, ochiqligi yoki muddati ham aytilmagan.
 
 Aniqlash kerak: O'zbekistondagi loyihalar ko'riladimi; summa va valyuta; muddat va til; baholash mezonlari; xorijiy mablag' olish tartibi (yurist).

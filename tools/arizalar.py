@@ -50,7 +50,8 @@ def main() -> int:
         "**Ball** — mustaqil o'quvchi qo'ygan baho, 100 dan. Ichki chegaramiz 75. Hozircha hech biri undan o'tmagan: qolgan ball asosan sizdagi ma'lumotga bog'liq "
         "([aniq sonlar jadvali](../tashkilot/aniq-malumotlar.md), [savollar](../SAVOLLAR.md)). Summalar TAXMINIY.",
         "",
-        "Inglizcha xatlarning o'zbekcha matni: [XATLAR-OZBEKCHA.md](XATLAR-OZBEKCHA.md). Imzo qo'yishdan oldin shuni o'qing.",
+        "**Ingliz tilini bilmasangiz ham bo'ladi:** inglizcha yozilgan har arizaning yonida «o'zbekcha matni» havolasi bor. Boshida nimani va'da qilayotganingiz jadvalda, keyin konsept-notaning to'liq tarjimasi. "
+        "Inglizcha xatlarning tarjimasi alohida: [XATLAR-OZBEKCHA.md](XATLAR-OZBEKCHA.md). Imzo qo'yishdan oldin shularni o'qing.",
         "",
     ]
     for b, (nom, izoh) in BOLIMLAR.items():
@@ -59,7 +60,8 @@ def main() -> int:
             continue
         m += [f"## {nom}", "", izoh, "", "| Qachon | To'plam | Qancha | Ball | Birinchi ish |", "|---|---|---|---|---|"]
         for x in q:
-            m.append(f"| {x['qachon']} | [{x['nom']}]({x['papka']}/00-xulosa-uz.md) | {x['qancha']} | {ball(x['papka'])} | {x['birinchi_ish']} |")
+            nusxa = f" · [o'zbekcha matni]({x['papka']}/11-ozbekcha-nusxa.md)" if (PAPKA / x["papka"] / "11-ozbekcha-nusxa.md").exists() else ""
+            m.append(f"| {x['qachon']} | [{x['nom']}]({x['papka']}/00-xulosa-uz.md){nusxa} | {x['qancha']} | {ball(x['papka'])} | {x['birinchi_ish']} |")
         m.append("")
     matn = "\n".join(m).rstrip() + "\n"
     if "--tekshir" in sys.argv:

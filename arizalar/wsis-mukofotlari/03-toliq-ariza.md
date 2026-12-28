@@ -56,7 +56,7 @@
 | R1 | Vacancies listed on the day of submission | more than 15,000 in December 2026 |
 | R2 | Vacancies still in the ministry's database that day, out of 50 chosen at random | [EGASI TO'LDIRADI: number] |
 | R2a | Employers who said the job was still open, out of ten phoned | [EGASI TO'LDIRADI: number] |
-| R3 | Users of the site, 11 January – 21 February 2027 | Visits a month: [TAXMIN 1500 · portal_tashrif_oy]. [EGASI TO'LDIRADI: counted number for these dates] |
+| R3 | Users of the site, 11 January – 21 February 2027 | [EGASI TO'LDIRADI: counted number of users for these dates]. For reference, visits (not users) a month: [TAXMIN 1500 · portal_tashrif_oy] |
 | R4 | Times an employer's contacts were opened, same dates | [EGASI TO'LDIRADI: number] |
 | R5 | Graduates who answered the centre's call | [EGASI TO'LDIRADI: X of Y, answered out of called] |
 | R5a | Of them, had used the portal after the course | [EGASI TO'LDIRADI: number] |

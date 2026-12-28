@@ -12,6 +12,8 @@
 
 **Taxminiy sonlar:** 03 dagi `TAXMIN` sonlar o'ylab topilgan namuna; [jadvaldagi](../../tashkilot/aniq-malumotlar.md) aniqlariga almashtiring.
 
+**Arizaning o'zbekcha matni:** [o'qish nusxasi](11-ozbekcha-nusxa.md). Imzo qo'yishdan oldin shuni o'qing: boshida nimani va'da qilayotganingiz jadvalda.
+
 ## Loyiha
 1-bosqich: 18–24 yoshli 45 yosh (kamida 23 qiz), 12 oy. Kursni davlat to'laydi; 9 tagacha grant o'rni. Maqsad: 32 bitiruvchi, 12 daromadli.
 

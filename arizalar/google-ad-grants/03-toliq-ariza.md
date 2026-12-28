@@ -108,11 +108,11 @@ Google for Nonprofits opens the account; its partner Goodstack confirms the non-
 
 **Short** (225 characters)
 
-> [EGASI TO'LDIRADI: name and role of the account manager]. Once the ads are running, we will set aside three hours a week: a fixed 15-minute check, improvements to ads and pages, and replies to requests within one working day.
+> [EGASI TO'LDIRADI: name and role of the account manager]. We plan about ten hours a week in the first 13 weeks, while we prepare the site and start the ads, and three hours a week after that: a fixed 15-minute check, improvements to ads and pages, and replies to requests within one working day.
 
 **Long** (643 characters)
 
-> [EGASI TO'LDIRADI: name and role of the account manager; Google Ads experience, if any]. Once the ads are running, we will set aside about three hours a week. Fifteen minutes will go to a fixed checklist: notices from Google, click-through rate, search terms, conversions and the pages the ads lead to. The rest will go to better ads and pages and to answering requests within one working day. If nobody can answer, for example during holidays, we will pause the ads. The manager will report to the chair once a month. Ads for courses at centres linked to the chair will start only after our governing body has approved them without the chair.
+> [EGASI TO'LDIRADI: name and role of the account manager; Google Ads experience, if any]. We plan about ten hours a week in the first 13 weeks, while we prepare the site and start the ads, and about three hours a week after that. Fifteen minutes of the three hours will go to a fixed checklist: notices from Google, click-through rate, search terms, conversions and the pages the ads lead to. The rest will go to better ads and pages and to answering requests within one working day. If nobody can answer, for example during holidays, we will pause the ads. The manager will report to the chair once a month. Ads for courses at centres linked to the chair will start only after our governing body has approved them without the chair.
 
 ## Annex. Campaign structure
 

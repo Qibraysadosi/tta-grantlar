@@ -15,6 +15,8 @@
 
 Bu to'plamda taxminiy son yo'q: hay'at sanalgan natijani so'raydi, uni faqat markaz bera oladi.
 
+**Arizaning o'zbekcha matni:** [o'qish nusxasi](11-ozbekcha-nusxa.md). Imzo qo'yishdan oldin shuni o'qing: boshida nimani va'da qilayotganingiz jadvalda.
+
 ## Nega shu fond
 Bepul; markazga xalqaro tanilish beradi.
 

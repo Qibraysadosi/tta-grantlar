@@ -27,9 +27,9 @@ A 2024 World Bank report, which does not state the data year, puts the share of 
 ## 3. What we will do
 
 1. **Agree and measure (months 1–5).** We will sign an agreement with the owner, collect bills, have the roof, wiring and ventilation checked and install meters.
-2. **Train (months 2–6).** Each trainee will have 80 academic hours of classes and ten days of practice. The safety module will come first, and nobody will handle tools before passing its test. An independent assessor will hold the final test.
+2. **Train (months 2–6).** Selection will start in month 2, classes in month 3. Each trainee will have 80 academic hours of classes and ten days of practice. The safety module will come first, and nobody will handle tools before passing its test. An independent assessor will hold the final test.
 3. **Audit and decide (months 4–5).** The audit group will examine the building with an energy specialist. A community meeting will choose the measures, and the target in kWh will be signed before the work starts.
-4. **Buy and do the work (months 3–6).** Trainees will replace lamps, fit sensors and seal windows under a licensed electrician. A licensed company will install and connect a 5 kW solar system. If it cannot be connected, a reserve list of energy-saving measures will replace it.
+4. **Buy and do the work (months 3–6).** Meters will be bought in month 3; materials and the solar system will be ordered only after the target has been signed in month 5. Trainees will replace lamps, fit sensors and seal windows under a licensed electrician. A licensed company will install and connect a 5 kW solar system. If it cannot be connected, a reserve list of energy-saving measures will replace it.
 5. **Check homes (months 5–8).** Six pairs, always with an energy specialist, will check 36 homes and leave each family LED lamps and a list of measures. Draught strip will be given only where there is no gas or solid-fuel heater.
 6. **Read, publish, hand over (months 7–12).** Residents will read the meters every month and publish the results. An outside verifier will check them.
 

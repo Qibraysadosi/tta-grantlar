@@ -10,6 +10,8 @@
 
 `TAXMIN` belgili sonlar o'ylab topilgan namuna; aniqlari [jadvalga](../../tashkilot/aniq-malumotlar.md) yoziladi.
 
+**Arizaning o'zbekcha matni:** [o'qish nusxasi](11-ozbekcha-nusxa.md). Imzo qo'yishdan oldin shuni o'qing: boshida nimani va'da qilayotganingiz jadvalda.
+
 ## Loyiha
 18–30 yoshli 96 yosh elektrik (29 ayol) quyosh paneli yoki uyda energiya tejashni o'rganadi: 72 tasi tugatadi, 29 tasi olti oydan keyin yangi yoki yaxshiroq haqli ishda (reja).
 

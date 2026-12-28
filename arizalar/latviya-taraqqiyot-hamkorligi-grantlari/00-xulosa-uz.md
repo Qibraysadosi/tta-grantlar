@@ -13,6 +13,8 @@
 
 **Arizachi — Latviya tashkiloti, u hali yo'q.** Birinchi nomzod: Baltic Education and Development Centre (O'zbekistonda loyihasi bor). Kelishuv yo'q.
 
+**Arizaning o'zbekcha matni:** [o'qish nusxasi](11-ozbekcha-nusxa.md). Imzo qo'yishdan oldin shuni o'qing: boshida nimani va'da qilayotganingiz jadvalda.
+
 ## 11-yanvargacha
 
 - Sizdan: kovorking sonlari, jadvalning 13–15-qatorlari (+2 ball), ustavdagi inglizcha nom (03, 3-bo'lim); kim, qaysi tilda gaplashadi (03, 8-bo'lim); 2028-yil apreldagi so'rovga rozilik (07, +0,5).

@@ -430,7 +430,22 @@ def ariza_tekshir(papka: Path, h: Hisobot) -> dict:
         taxmin += len(TAXMIN.findall(m))
     if taxmin and (papka / "00-xulosa-uz.md").exists() and "aniq-malumotlar.md" not in (papka / "00-xulosa-uz.md").read_text(encoding="utf-8"):
         h.xato(papka / "00-xulosa-uz.md", f"matnda {taxmin} ta [TAXMIN …] son bor, lekin egasi ogohlantirilmagan (tashkilot/aniq-malumotlar.md ga havola kerak)")
+    nusxa = papka / "11-ozbekcha-nusxa.md"
+    if nusxa.exists() and (papka / "02-konsept-nota.md").exists():
+        bor = set(matndagi_sonlar(nusxa.read_text(encoding="utf-8")))
+        kam = sorted({x for x in matndagi_sonlar((papka / "02-konsept-nota.md").read_text(encoding="utf-8")) if x not in bor})
+        if kam:
+            h.ogoh(nusxa, f"asl matndagi son nusxada yo'q, nusxa eskirgan bo'lishi mumkin: {', '.join(kam[:8])}")
     return {"nom": papka.name, "toliq": not yoq, "ball": ball, "hukm": hukm, "toldiradi": toldiradi, "taxmin": taxmin}
+
+
+def matndagi_sonlar(matn: str) -> list[str]:
+    """Matndagi hamma son, havolalarsiz va bir xil yozuvda: «42,761», «42 761» -> 42761; «23,5» -> 23.5."""
+    matn = re.sub(r"\]\([^)]*\)", "]", matn)
+    matn = re.sub(r"^\[[^\]]+\]:.*$", "", matn, flags=re.M)
+    matn = re.sub(r"https?://\S+", "", matn)
+    matn = re.sub(r"(?<=\d)[, \u00a0\u202f](?=\d{3}(?!\d))", "", matn)
+    return [x.replace(",", ".") for x in re.findall(r"(?<![\w.])\d+(?:[.,]\d+)?", matn)]
 
 
 def konsepsiya_tekshir(fayl: Path, h: Hisobot) -> None:

@@ -10,6 +10,8 @@
 
 **Taxminiy sonlar:** 13 ta TAXMIN son — o'ylab topilgan namuna; aniqlarini [jadvalga](../../tashkilot/aniq-malumotlar.md) yozasiz.
 
+**Arizaning o'zbekcha matni:** [o'qish nusxasi](11-ozbekcha-nusxa.md). Imzo qo'yishdan oldin shuni o'qing: boshida nimani va'da qilayotganingiz jadvalda.
+
 ## Qaror sanalari
 
 **Vaqt boy berildi:** yetakchini 24-dekabrdan izlash rejalangan edi.

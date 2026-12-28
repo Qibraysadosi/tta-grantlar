@@ -34,7 +34,7 @@ Twenty-four women aged 18 or over with a low household income and no regular wor
 
 The course will take place at a training centre, the host, which is to provide two rooms and the teachers.
 
-1. **Prepare at no cost (March to mid-May).** We will obtain the justice authority's agreement to receive foreign funding, collect bids for the equipment and announce the course.
+1. **Prepare (March to mid-May).** We will obtain the justice authority's agreement to receive foreign funding, collect bids for the equipment and announce the course. Nothing will be paid before the first transfer; management, translation and announcements in these weeks will be paid in arrears from the advance.
 2. **Equip two rooms (mid-May to mid-June).** One is a children's room with 12 places. The other is a training room for two trades: hairdressing, and smartphone photography and video.
 3. **Teach, with childcare next door (mid-June to late August).** Each group will have 120 academic hours over ten weeks, three mornings a week, on alternate days. Two checked and trained carers will look after the children on every class day, and the women will receive a travel allowance.
 4. **Help graduates start (late August to mid-September).** A module of 24 academic hours will cover prices, a simple ledger, registration as self-employed and finding clients. Each trade will then hold a day with real clients.

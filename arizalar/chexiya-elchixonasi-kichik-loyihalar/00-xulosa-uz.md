@@ -12,6 +12,8 @@
 
 **Taxminiy sonlar:** matnda `TAXMIN` belgili namuna sonlar bor. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
 
+**Arizaning o'zbekcha matni:** [o'qish nusxasi](11-ozbekcha-nusxa.md). Imzo qo'yishdan oldin shuni o'qing: boshida nimani va'da qilayotganingiz jadvalda.
+
 ## Sizdan kerak
 1. Markaz: nomi, rolingiz, yozma majburiyati, jihozi, vaucher narxi tarkibi (03, 6-, 7-, 8-, 11-bo'lim): +3 ball.
 2. Jadvalning 1, 6–8, 13–14-qatorlari; grantlar, ayollar bilan tajriba, uch mas'ul (03, 2- va 7-bo'lim): +4.

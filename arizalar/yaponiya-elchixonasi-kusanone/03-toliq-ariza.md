@@ -83,7 +83,7 @@ As a rule, foreign funding above 100 base calculation units a year from one sour
 
 **1.4 Accessibility check (months 8–9).** The testers will travel from the bus stop to the desk, work for an hour, use the toilet and leave when the fire alarm sounds. Of the 15 points in our draft checklist, seven are critical for this room: entrance, doors, ground floor, desks and aisles, toilet, a screen reader that reads Uzbek, and a tested step-free way out with a named helper. Before the open call the engineer will check the building code and add measurements: door width, ramp slope, turning space.
 
-**2.1 Place, use agreement and opening (months 2 and 10).** The place will be chosen before the application, through an open call of at least 14 days on uztira.uz, through the district administration and organisations of people with disabilities. If only linked centres reply, the Embassy will be told before a choice is made. The place must offer:
+**2.1 Place, use agreement (month 2) and opening (month 10).** The place will be chosen before the application, not during the project, through an open call of at least 14 days on uztira.uz, through the district administration and organisations of people with disabilities. If only linked centres reply, the Embassy will be told before a choice is made. The place must offer:
 
 - a ground-floor room of about 45 m² (own estimate), a toilet on the same floor that can be adapted, an entrance door that a wheelchair can pass, and a step-free way out that needs no lift, because lifts stop in a fire or a power cut. The grant will buy one ramp, so if the building code asks for a second exit, it must already be step-free;
 - free use for five years from the opening, and the building owner's written consent to the works;
