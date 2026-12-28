@@ -19,11 +19,12 @@ ariza_usuli: "onlayn: hundred.org saytidagi «Submit innovation» shakli"
 royxatdan_otish: null
 manbalar:
   - "https://hundred.org/en/collections/hundred-global-collection-2028"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 64
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K09]
 ---
@@ -81,7 +82,7 @@ Faqat K09 (bolalar uchun IT va til to'garaklari) mos: hamkor o'quv markazlarida 
 | Ariza beruvchi mosligi (20) | 12 | Tashkilot turi bo'yicha cheklov yo'q; 1 yil va 1000 bola sharti bizda tasdiqlanmagan |
 | Geografiya (15) | 12 | Butun dunyodan; mamlakat cheklovi yozilmagan |
 | Grant hajmi (10) | 5 | Pul mukofoti aytilmagan |
-| Muddat qulayligi (10) | 10 | 2027-yil 1-maygacha 130 kun bor |
+| Muddat qulayligi (10) | 10 | 2027-yil 1-maygacha 123 kun bor |
 | Yutish ehtimoli (10) | 2 | Butun dunyodan 100 o'rin |
 | Ariza mehnati (5) | 3 | Onlayn shakl, lekin ta'sir va qamrov dalillari kerak |
 | **Jami** | **64** | |

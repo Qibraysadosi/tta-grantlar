@@ -19,11 +19,12 @@ ariza_usuli: "faqat e-pochta orqali, hamma hujjat bitta xatda (manzil e'londa)"
 royxatdan_otish: null
 manbalar:
   - "https://eca.unwomen.org/en/programme-implementation/2026/07/call-for-applications-for-small-grants-for-civil-society-organizations-csos-working-on-support-for-survivors-of-violence-and-legislative-advocacy-unw-eca-ro-sg-2026-1"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 59
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K03]
 ---

@@ -20,11 +20,12 @@ royxatdan_otish: null
 manbalar:
   - "https://globalyouthmobilization.org/youth-led-solutions-open-call/"
   - "https://globalyouthmobilization.org/wp-content/uploads/2024/05/Eligible-Countries-for-the-Youth-Empowerment-Fund.pdf"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 64
 mehnat_hajmi: past
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K02, K06, K11]
 ---

@@ -423,6 +423,8 @@ def ariza_tekshir(papka: Path, h: Hisobot) -> dict:
             h.ogoh(papka / n, "«TAXMINIY» belgisi yo'q — ichida summa bo'lsa qo'ying (TZ.md 8-bo'lim, 14-band)")
     toldiradi = taxmin = 0
     for f in papka.glob("*.md"):
+        if f.name.startswith("11-"):  # o'zbekcha o'qish nusxasi: bo'sh joylar asl matnda sanaladi
+            continue
         m = f.read_text(encoding="utf-8")
         toldiradi += len(re.findall(r"\[EGASI TO'LDIRADI", m))
         taxmin += len(TAXMIN.findall(m))

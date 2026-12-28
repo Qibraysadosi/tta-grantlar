@@ -19,11 +19,12 @@ ariza_usuli: null
 royxatdan_otish: null
 manbalar:
   - "https://www.fondationloreal.com/our-programs-inclusive-beauty/vocational-beauty-training"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 58
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K03, K01]
 ---

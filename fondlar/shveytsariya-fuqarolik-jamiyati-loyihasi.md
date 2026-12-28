@@ -19,11 +19,12 @@ ariza_usuli: null
 royxatdan_otish: null
 manbalar:
   - "https://www.eda.admin.ch/content/dam/countries/countries-content/uzbekistan/en/CSO.pdf"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 59
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K04, K02]
 ---

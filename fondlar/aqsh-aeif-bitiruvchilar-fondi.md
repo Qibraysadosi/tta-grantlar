@@ -19,11 +19,12 @@ ariza_usuli: null
 royxatdan_otish: null
 manbalar:
   - "https://simpler.grants.gov/opportunity/56b7b6cb-46a0-4f3a-924d-bf6839674dfc"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 61
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K06, K12]
 ---

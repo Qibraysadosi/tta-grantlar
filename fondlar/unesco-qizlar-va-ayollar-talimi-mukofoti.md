@@ -19,11 +19,12 @@ ariza_usuli: "onlayn platforma; unga faqat Milliy komissiya, UNESCO huzuridagi d
 royxatdan_otish: null
 manbalar:
   - "https://www.unesco.org/en/articles/call-nominations-2026-unesco-prize-girls-and-womens-education-now-open"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 63
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K03]
 ---

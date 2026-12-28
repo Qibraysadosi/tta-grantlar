@@ -20,7 +20,7 @@ royxatdan_otish: null
 manbalar:
   - "https://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launched-support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_en"
   - "https://www.eeas.europa.eu/delegations/uzbekistan/european-union-launches-civil-society-initiatives-support-uzbekistan%E2%80%99s-reform-agenda_en"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 58
 mehnat_hajmi: yuqori
@@ -79,6 +79,6 @@ Eng mosi — K04 («Hamkorlik maydoni»ni kengaytirish). Lot fuqarolik jamiyati 
 - **Vaqt kam.** 38 kunning bir qismi yangi yil bayramiga to'g'ri keladi.
 - **Tajriba kam.** Ma'lum tajriba — 340 mln so'mlik bitta davlat ijtimoiy buyurtmasi, uni assotsiatsiyaning Toshkent viloyati bo'linmasi olgan. Norasmiy eng kam grant shu summadan qariyb 12 baravar katta.
 - **Chet el mablag'i.** Bitta manbadan yiliga 44 mln so'mdan ko'p pul oldindan adliya organi bilan kelishiladi ([tartib](../huquqiy/xorijiy-mablag-tartibi.md)).
-- **Muddat yoki shart o'zgargan bo'lishi mumkin.** E'lon 2026-yil 18-noyabrdagi nusxadan o'qildi. Norasmiy portal yozuvi 11-dekabrda yangilangan, unda nomi «corr» bilan boshlanadigan fayl bor: tuzatish (corrigendum) bo'lishi mumkin.
+- **Muddat yoki shart o'zgargan bo'lishi mumkin.** 2026-yil 29-dekabrda jonli e'londa muddat o'sha — 29-yanvar; uzaytirish haqida yozuv yo'q. Norasmiy portal yozuvi 11-dekabrda yangilangan, unda nomi «corr» bilan boshlanadigan fayl bor: tuzatish (corrigendum) bo'lishi mumkin.
 
 Aniqlash kerak: O'zbekiston NNTi asosiy arizachi bo'la oladimi; sherik shartmi; grant hajmi va o'z hissasi; topshirish soati, tili va usuli; loyiha davomiyligi; subgrant (mahalliy NNTlarga kichik grant) bormi; e'londan keyin tuzatish chiqqanmi.

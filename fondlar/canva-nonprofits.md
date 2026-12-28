@@ -19,7 +19,7 @@ ariza_usuli: "onlayn, Canva hisobi orqali"
 royxatdan_otish: "Goodstack tekshiruvi, keyin Canva'ga ariza"
 manbalar:
   - "https://www.canva.com/canva-for-nonprofits/eligibility-guidelines/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 60
 mehnat_hajmi: past
@@ -34,11 +34,11 @@ Canva — plakat, taqdimot va ijtimoiy tarmoq rasmlarini brauzerda tayyorlash vo
 
 ## Kim ariza bera oladi
 
-Rasman ro'yxatdan o'tgan, asosiy maqsadi xayriya bo'lgan va jamoatchilikka yoki muhtojlarga xizmat qiladigan tashkilot. Davlat mablag'i olsa, u faqat grant bo'lishi kerak: davlat bilan xizmat shartnomasi yoki to'g'ridan-to'g'ri byudjet mablag'i olgan tashkilot rad etiladi.
+Rasman ro'yxatdan o'tgan, asosiy maqsadi xayriya bo'lgan va jamoatchilikka yoki muhtojlarga xizmat qiladigan tashkilot. Davlat mablag'i olsa, u faqat grant bo'lishi kerak: davlat bilan xizmat shartnomasi yoki to'g'ridan-to'g'ri byudjet mablag'i olgan tashkilot rad etiladi (sahifaning boshqa joyida yumshoqroq: asosan xizmat shartnomasi hisobiga moliyalanadigan tashkilot).
 
 Qabul qilinmaydi:
 
-- a'zolikka asoslangan va savdo assotsiatsiyalari, kasaba uyushmalari;
+- asosan a'zolari manfaati uchun tuzilgan tashkilotlar, jumladan kasbiy va savdo assotsiatsiyalari, kasaba uyushmalari;
 - davlat organlari va siyosiy tashkilotlar;
 - tijorat korxonalari, xususiy fondlar, savdo palatalari;
 - asosan ish beruvchilar manfaatiga ishlaydigan o'quv markazlari.
@@ -82,6 +82,7 @@ K04 va K08 ga yordamchi: «Hamkorlik maydoni» e'lonlari, ijtimoiy tarmoq postla
 
 ## Xavf va cheklovlar
 
+- **Jonli matn tasdiqlandi.** 29-dekabrda sahifa brauzerda ochildi (manzil canva.com/nonprofits/eligibility-guidelines/ ga yo'naltiradi): tekshiruvchi Goodstack, 50 tagacha bepul o'rin. «Percent» deyilgan boshqa nusxa hozirgi sahifaga mos emas. O'quv markazlaridan faqat asosan ish beruvchi yoki tarmoq manfaatiga ishlaydigani chiqarilgan.
 - **Davlat puli — birinchi to'siq.** Assotsiatsiyaning Toshkent viloyati bo'linmasi davlat ijtimoiy buyurtmasini bajaryapti. Bu buyurtma davlat bilan xizmat shartnomasi deb topilsa, ariza rad etiladi.
 - **Tashkiliy shakl — unga teng to'siq.** Nomdagi «assotsiatsiya» so'zi ham rad etishga sabab bo'lishi mumkin. Ijtimoiy maqsadni ustav bilan ko'rsatish kerak: [EGASI TO'LDIRADI: ustavdagi maqsad va a'zolik tartibi].
 

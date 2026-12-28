@@ -4,7 +4,7 @@ nomi_asl: "Davlat granti — O'zbekiston Respublikasi Oliy Majlisi huzuridagi Fu
 toifa: F01
 turi: grant
 mamlakat: "O'zbekiston"
-sayt: "https://ngo.gov.uz/contests/grant"
+sayt: "https://ngo.gov.uz/contests/grants"
 yonalishlar: [raqamli, ayollar, yashil, fuqarolik-jamiyati]
 geografiya_mos: ha
 ariza_beruvchi_mos: ha
@@ -18,7 +18,7 @@ ariza_tili: [uz]
 ariza_usuli: "onlayn, ngo.gov.uz yagona elektron platformasi orqali"
 royxatdan_otish: "rahbar va hisobchi OneID tizimida; kabinetga tashkilotning elektron raqamli imzosi (ERI) bog'lanadi"
 manbalar:
-  - "https://ngo.gov.uz/contests/grant"
+  - "https://ngo.gov.uz/contests/grants"
   - "https://ngo.gov.uz/contests/grants/144"
   - "https://ngo.gov.uz/assets/contest_files/bcb56cd9-925f-96eb-7409-c746e18579c4_data_lang_.pdf"
   - "https://uza.uz/oz/posts/uchinchi-davlat-granti-tanlovi-6-milliard-969-million-som-mablag-ajratiladi_959253"
@@ -36,7 +36,7 @@ konsepsiyalar: [K06, K11, K03]
 
 Davlat granti — nodavlat notijorat tashkiloti (NNT) taklif qilgan ijtimoiy loyihaga tanlov asosida beriladigan pul. Uni Oliy Majlis huzuridagi Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondi beradi. G'oliblarni shu fond mablag'larini boshqarish bo'yicha Parlament komissiyasi tanlaydi. Ijtimoiy buyurtmada vazifani davlat organi belgilaydi, subsidiya esa aniq loyihaga bog'lanmaydi.
 
-Dastur ishlayapti: 2025- va 2026-yillarda uch martadan tanlov o'tgan. Hozir ochiq tanlov yo'q ([tanlovlar ro'yxati](https://ngo.gov.uz/contests/grant)).
+Dastur ishlayapti: 2025- va 2026-yillarda uch martadan tanlov o'tgan. 2026-yil 29-dekabrda qaraldi: ochiq tanlov yo'q — amaldagi 0, yakunlangan 94 ([tanlovlar ro'yxati](https://ngo.gov.uz/contests/grants)); 2027-yil uchun e'lon ko'rinmadi.
 
 ## Kim ariza bera oladi
 
@@ -74,6 +74,14 @@ Qabul davrlari:
 - 2025-yil: 1–30-may, 1–30-avgust, 10-oktabr – 9-noyabr;
 - 2026-yil: 22-may – 22-iyun, 22-avgust – 22-sentabr, 22-oktabr – 22-noyabr;
 - 2027-yil: e'lon hali yo'q.
+
+Oxirgi yakunlangan tanlovlardan uchtasi (qabul 22-oktabr – 22-noyabr 2026; shu muddatda boshqa hududiy tanlovlar ham bor, [ro'yxat](https://ngo.gov.uz/contests/grants), 2026-12-29):
+
+| Raqam | Tanlov | Ariza | Jami mablag' | Bitta loyiha |
+|---|---|---|---|---|
+| 15/19-G/26 | Respublika: ijtimoiy muammolarni hal etishga NNTlarni jalb etish | 360 | 5 mlrd so'm | 200 mln |
+| 04/2-G/26 | Toshkent viloyati, shu nomda | 63 | 200 mln | 100 mln |
+| 06/3-G/26 | Sirdaryo viloyati, shu nomda | 8 | 309 mln | 200 mln |
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 

@@ -19,11 +19,12 @@ ariza_usuli: null
 royxatdan_otish: null
 manbalar:
   - "https://caliber.az/en/post/azerbaijan-uzbekistan-launch-first-joint-grant-programme-for-ngos"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 45
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 

@@ -20,11 +20,12 @@ royxatdan_otish: null
 manbalar:
   - "https://www.dvv-international.de/en/worldwide/asia/central-asia/uzbekistan"
   - "https://www.eeas.europa.eu/delegations/uzbekistan/european-union-launches-civil-society-initiatives-support-uzbekistan%E2%80%99s-reform-agenda_en"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 60
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K03, K12]
 ---

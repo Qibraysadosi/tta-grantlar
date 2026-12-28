@@ -26,11 +26,12 @@ manbalar:
   - "https://tadamon.community/news/tadamon-crowdfunding-academy-selected-14-csos-from-uzbekistan"
   - "https://tadamon.community/cfa"
   - "https://tadamon.community/news/tadamon-launches-grant-program-and-open-call-for-project-proposals-"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 58
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K01, K03]
 ---

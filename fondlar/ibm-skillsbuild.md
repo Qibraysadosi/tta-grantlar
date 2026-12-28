@@ -19,11 +19,12 @@ ariza_usuli: "tinglovchi saytda o'zi ro'yxatdan o'tadi; tashkilot uchun ariza sh
 royxatdan_otish: "tinglovchining bepul shaxsiy hisobi"
 manbalar:
   - "https://skillsbuild.org/organizations-supporting-adult-learners/application-form"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 58
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K01, K12]
 ---

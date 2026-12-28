@@ -19,11 +19,12 @@ ariza_usuli: "onlayn, qiziqish bildirish havolasi orqali"
 royxatdan_otish: null
 manbalar:
   - "https://blogs.microsoft.com/on-the-issues/2026/03/25/empowering-the-nonprofit-sector-to-meet-tomorrows-challenges/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 63
 mehnat_hajmi: past
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K06, K04]
 ---

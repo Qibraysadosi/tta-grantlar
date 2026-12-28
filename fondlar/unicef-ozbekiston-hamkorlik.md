@@ -21,11 +21,12 @@ manbalar:
   - "https://www.unicef.org/uzbekistan/en/partners"
   - "https://www.unicef.org/southafrica/partnerships/civil-society-partnerships"
   - "https://www.unicef.org/uzbekistan/en/tenders"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 57
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K09]
 ---

@@ -6,7 +6,7 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 |---|---|---|---|---|---|---|---|
 | 86 | [Davlat organiga tashabbusli loyiha: tanlovsiz shartnoma](tashabbusli-loyiha-davlat-organi.md) | F01 | ijtimoiy-buyurtma | ha | 440 000 000 UZS | doimiy | ikkinchi-tekshiruvdan-otdi |
 | 84 | [DataCamp Donates: notijorat tashkilotlarga bepul o'quv litsenziyasi](datacamp-donates.md) | F08 | in-kind | ha | — | doimiy | ikkinchi-tekshiruvdan-otdi |
-| 82 | [Jamoat fondi: davlat ijtimoiy buyurtmasi](jamoat-fondi-ijtimoiy-buyurtma.md) | F01 | ijtimoiy-buyurtma | ha | 340 000 000–2 000 000 000 UZS | yillik | tekshirildi |
+| 82 | [Jamoat fondi: davlat ijtimoiy buyurtmasi](jamoat-fondi-ijtimoiy-buyurtma.md) | F01 | ijtimoiy-buyurtma | ha | 340 000 000–2 000 000 000 UZS | yillik | ikkinchi-tekshiruvdan-otdi |
 | 82 | [Kanada: mahalliy tashabbuslar jamg'armasi (CFLI), Markaziy Osiyo](kanada-cfli.md) | F02 | grant | ha | 100 000 CAD | yillik | ikkinchi-tekshiruvdan-otdi |
 | 78 | [Google Ad Grants: notijorat tashkilotlar uchun bepul qidiruv reklamasi](google-ad-grants.md) | F08 | in-kind | ha | 10 000 USD | doimiy | ikkinchi-tekshiruvdan-otdi |
 | 78 | [Nogironligi bor yoshlarga o'qish subsidiyasi (341-son qaror)](vm-341-nogironligi-bor-yoshlar.md) | F01 | subsidiya | sherik-bilan | — | yillik | ikkinchi-tekshiruvdan-otdi |
@@ -34,14 +34,15 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 70 | [Yaponiya elchixonasining «Kusanone» kichik grantlari](yaponiya-elchixonasi-kusanone.md) | F02 | grant | ha | — | noaniq | tekshirildi |
 | 70 | [Zoom: notijorat tashkilotlarga 50 foiz chegirma](zoom-nonprofits.md) | F08 | in-kind | ha | — | doimiy | ikkinchi-tekshiruvdan-otdi |
 | 69 | [BMT ko'ngillilari: tashkilotlar uchun onlayn ko'ngilli](bmt-kongillilari-onlayn.md) | F03 | in-kind | ha | — | noaniq | ikkinchi-tekshiruvdan-otdi |
-| 69 | [Jamoat fondi: davlat subsidiyasi](jamoat-fondi-subsidiya.md) | F01 | subsidiya | ha | — | 2027-05-15 | tekshirildi |
+| 69 | [Jamoat fondi: davlat subsidiyasi](jamoat-fondi-subsidiya.md) | F01 | subsidiya | ha | — | 2027-05-15 | ikkinchi-tekshiruvdan-otdi |
 | 69 | [Yaponiya xalqaro hamkorlik agentligi (JICA): ko'ngillilar dasturi, O'zbekiston](jica-kongillilar-ozbekiston.md) | F05 | in-kind | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 69 | [Notion: notijorat tashkilotlarga Business tarifida 50 foiz chegirma](notion-nonprofits.md) | F08 | in-kind | ha | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 69 | [Schneider Electric jamg'armasi: elektr va energetika kasblariga o'qitish loyihalari](schneider-electric-foundation.md) | F08 | grant | ha | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 69 | [BMT Taraqqiyot dasturi (UNDP) O'zbekiston: nodavlat tashkilotlar uchun kichik grantlar](undp-ozbekiston-kichik-grantlar.md) | F03 | grant | ha | 8 000 USD | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 69 | [Zero Project mukofoti: nogironligi bor odamlar uchun ishlayotgan yechimlar](zero-project-mukofoti.md) | F10 | mukofot | ha | — | yillik | ikkinchi-tekshiruvdan-otdi |
-| 68 | [Cisco Networking Academy: tarmoq, kiberxavfsizlik va sun'iy intellekt kurslari](cisco-networking-academy.md) | F08 | in-kind | noaniq | — | noaniq | tekshirildi |
-| 67 | [Latviya: taraqqiyot hamkorligi grant tanlovi (Latviya tashkiloti orqali)](latviya-taraqqiyot-hamkorligi-grantlari.md) | F02 | sheriklik | sherik-bilan | 40 000–80 000 EUR | yillik | tekshirildi |
+| 68 | [Cisco Networking Academy: tarmoq, kiberxavfsizlik va sun'iy intellekt kurslari](cisco-networking-academy.md) | F08 | in-kind | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
+| 68 | [Coursera: muhtoj tinglovchilar uchun ijtimoiy ta'sir dasturi](coursera-ijtimoiy-dastur.md) | F08 | in-kind | ha | — | noaniq | ikkinchi-tekshiruvdan-otdi |
+| 67 | [Latviya: taraqqiyot hamkorligi grant tanlovi (Latviya tashkiloti orqali)](latviya-taraqqiyot-hamkorligi-grantlari.md) | F02 | sheriklik | sherik-bilan | 40 000–80 000 EUR | yillik | ikkinchi-tekshiruvdan-otdi |
 | 67 | [MIT Solve: global tanlovlar (2027-yil davri, ta'lim yo'nalishi)](mit-solve-global-challenges.md) | F10 | mukofot | ha | 10 000 USD | yillik | ikkinchi-tekshiruvdan-otdi |
 | 67 | [UNESCO-UNEVOC: kasb-hunar ta'limida innovatsiya uchun global mukofot](unesco-unevoc-tvet-innovatsiya-mukofoti.md) | F10 | mukofot | sherik-bilan | — | 2027-02-28 | ikkinchi-tekshiruvdan-otdi |
 | 66 | [BMT hamkorlar portali (fuqarolik jamiyati tashkilotlari ro'yxati)](bmt-hamkorlar-portali.md) | F03 | sheriklik | ha | — | doimiy | ikkinchi-tekshiruvdan-otdi |
@@ -53,57 +54,57 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 65 | [UNESCOning Qirol Hamad mukofoti: ta'limda axborot texnologiyalari](unesco-king-hamad-mukofoti.md) | F10 | mukofot | sherik-bilan | 25 000–25 000 USD | yillik | tekshirildi |
 | 64 | [Dubai Cares: ta'lim dasturlari uchun hamkorlik (konsept-nota)](dubai-cares.md) | F06 | grant | ha | — | noaniq | tekshirildi |
 | 64 | [Ekologik madaniyat bo'yicha NNTlarga har yilgi ijtimoiy buyurtma](ekologiya-nnt-buyurtmasi.md) | F01 | ijtimoiy-buyurtma | ha | — | noaniq | ikkinchi-tekshiruvdan-otdi |
-| 64 | [GitHub: notijorat tashkilotlarga bepul Team tarifi](github-nonprofits.md) | F08 | in-kind | ha | — | doimiy | tekshirildi |
-| 64 | [Global Youth Mobilization: yoshlar loyihalari uchun kichik grantlar (Youth Empowerment Fund)](global-youth-mobilization.md) | F09 | grant | sherik-bilan | 500–5 000 EUR | noaniq | tekshirildi |
-| 64 | [HundrED Global Collection: maktab ta'limidagi 100 ta yangilik](hundred-global-collection.md) | F10 | mukofot | ha | — | 2027-05-01 | tekshirildi |
-| 64 | [Xalqaro migratsiya tashkiloti (IOM) O'zbekiston: nodavlat tashkilotlar uchun tanlovlar](iom-ozbekiston-nnt-tanlovlari.md) | F03 | grant | ha | 18 000 USD | yillik | tekshirildi |
+| 64 | [GitHub: notijorat tashkilotlarga bepul Team tarifi](github-nonprofits.md) | F08 | in-kind | ha | — | doimiy | ikkinchi-tekshiruvdan-otdi |
+| 64 | [Global Youth Mobilization: yoshlar loyihalari uchun kichik grantlar (Youth Empowerment Fund)](global-youth-mobilization.md) | F09 | grant | sherik-bilan | 500–5 000 EUR | noaniq | ikkinchi-tekshiruvdan-otdi |
+| 64 | [HundrED Global Collection: maktab ta'limidagi 100 ta yangilik](hundred-global-collection.md) | F10 | mukofot | ha | — | 2027-05-01 | ikkinchi-tekshiruvdan-otdi |
+| 64 | [Xalqaro migratsiya tashkiloti (IOM) O'zbekiston: nodavlat tashkilotlar uchun tanlovlar](iom-ozbekiston-nnt-tanlovlari.md) | F03 | grant | ha | 18 000 USD | yillik | ikkinchi-tekshiruvdan-otdi |
 | 64 | [Oracle Academy: muassasa va o'qituvchilarga bepul IT ta'lim resurslari](oracle-academy.md) | F08 | in-kind | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 64 | [Youth4Climate: yoshlarning iqlim yechimlari tanlovi](youth4climate-yechimlar-tanlovi.md) | F09 | grant | noaniq | 30 000 USD | yillik | ikkinchi-tekshiruvdan-otdi |
-| 63 | [AWS: notijorat tashkilotlar uchun bulut krediti](aws-nonprofit-kredit.md) | F08 | in-kind | noaniq | 5 000 USD | doimiy | tekshirildi |
-| 63 | [Coursera: muhtoj tinglovchilar uchun ijtimoiy ta'sir dasturi](coursera-ijtimoiy-dastur.md) | F08 | in-kind | ha | — | noaniq | tekshirildi |
+| 63 | [AWS: notijorat tashkilotlar uchun bulut krediti](aws-nonprofit-kredit.md) | F08 | in-kind | noaniq | 5 000 USD | doimiy | ikkinchi-tekshiruvdan-otdi |
 | 63 | [Islom taraqqiyot banki: mahalliy fuqarolik jamiyati tashkilotlari uchun grant](islom-taraqqiyot-banki-fuqarolik-granti.md) | F06 | grant | noaniq | 150 000 USD | noaniq | ikkinchi-tekshiruvdan-otdi |
-| 63 | [Microsoft Elevate: notijorat tashkilotlar xodimlari uchun sun'iy intellekt dasturi](microsoft-elevate.md) | F08 | salohiyat | ha | — | noaniq | tekshirildi |
+| 63 | [Microsoft Elevate: notijorat tashkilotlar xodimlari uchun sun'iy intellekt dasturi](microsoft-elevate.md) | F08 | salohiyat | ha | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 63 | [Migratsiya jamg'armasi: xorijga ketayotganlarni kasb va tilga o'qitish shartnomasi](migratsiya-jamgarmasi.md) | F01 | subsidiya | sherik-bilan | — | noaniq | ikkinchi-tekshiruvdan-otdi |
-| 63 | [UNESCOning qizlar va ayollar ta'limi mukofoti](unesco-qizlar-va-ayollar-talimi-mukofoti.md) | F10 | mukofot | sherik-bilan | 50 000–50 000 USD | yillik | tekshirildi |
+| 63 | [UNESCOning qizlar va ayollar ta'limi mukofoti](unesco-qizlar-va-ayollar-talimi-mukofoti.md) | F10 | mukofot | sherik-bilan | 50 000–50 000 USD | yillik | ikkinchi-tekshiruvdan-otdi |
 | 63 | [«Yashil tashabbuslar» jamg'armasi: ekologik ijtimoiy loyihalar tanlovi](yashil-tashabbuslar-jamgarmasi.md) | F01 | grant | ha | 10 000 000–500 000 000 UZS | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 63 | [Yoshlar ishlari agentligi: yoshlar dasturlari va ijtimoiy buyurtma](yoshlar-ishlari-agentligi-tanlovlari.md) | F01 | ijtimoiy-buyurtma | sherik-bilan | — | noaniq | tekshirildi |
-| 62 | [EQUALS in Tech mukofoti: ayollar va raqamli tenglik](equals-in-tech-mukofoti.md) | F10 | mukofot | ha | — | noaniq | tekshirildi |
+| 62 | [EQUALS in Tech mukofoti: ayollar va raqamli tenglik](equals-in-tech-mukofoti.md) | F10 | mukofot | ha | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 62 | [Notijorat huquqi xalqaro markazi (ICNL): Yevrosiyo dasturi](icnl-yevrosiyo-dasturi.md) | F11 | salohiyat | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
-| 62 | [Slack: notijorat tashkilotlarga bepul yoki 85 foiz arzon ish chati](slack-nonprofits.md) | F08 | in-kind | noaniq | — | doimiy | tekshirildi |
-| 62 | [Yevropa demokratiya jamg'armasi (EED): kichik grantlar](yevropa-demokratiya-jamgarmasi-eed.md) | F04 | grant | ha | — | doimiy | tekshirildi |
-| 61 | [AQSh: almashinuv dasturlari bitiruvchilarining innovatsiya jamg'armasi (AEIF 2026), O'zbekiston](aqsh-aeif-bitiruvchilar-fondi.md) | F02 | grant | sherik-bilan | 5 000–35 000 USD | noaniq | tekshirildi |
+| 62 | [Slack: notijorat tashkilotlarga bepul yoki 85 foiz arzon ish chati](slack-nonprofits.md) | F08 | in-kind | noaniq | — | doimiy | ikkinchi-tekshiruvdan-otdi |
+| 62 | [Yevropa demokratiya jamg'armasi (EED): kichik grantlar](yevropa-demokratiya-jamgarmasi-eed.md) | F04 | grant | ha | — | doimiy | ikkinchi-tekshiruvdan-otdi |
+| 61 | [AQSh: almashinuv dasturlari bitiruvchilarining innovatsiya jamg'armasi (AEIF 2026), O'zbekiston](aqsh-aeif-bitiruvchilar-fondi.md) | F02 | grant | sherik-bilan | 5 000–35 000 USD | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 61 | [Ehtiyojmand yoshlarni bepul o'qitadigan o'quv markazlariga yengilliklar: soliq va kommunal to'lov](bepul-oqitadigan-markazlarga-yengilliklar.md) | F01 | subsidiya | sherik-bilan | — | noaniq | tekshirildi |
 | 61 | [Britaniya kengashi: nogironlik inklyuziyasi bo'yicha sheriklik grantlari (DIP)](britaniya-kengashi-ozbekiston.md) | F04 | grant | sherik-bilan | 25 000 GBP | yillik | ikkinchi-tekshiruvdan-otdi |
 | 61 | [Kattalar ta'limi Yevropa uyushmasi (EAEA) a'zoligi](eaea-kattalar-talimi-uyushmasi.md) | F11 | sheriklik | noaniq | — | doimiy | ikkinchi-tekshiruvdan-otdi |
-| 61 | [«2+6» dasturi: yoshlarning xorijiy til kursiga davlat subsidiyasi (o'quv markazi orqali)](ikki-plus-olti-til-subsidiyasi.md) | F01 | subsidiya | sherik-bilan | — | doimiy | tekshirildi |
+| 61 | [«2+6» dasturi: yoshlarning xorijiy til kursiga davlat subsidiyasi (o'quv markazi orqali)](ikki-plus-olti-til-subsidiyasi.md) | F01 | subsidiya | sherik-bilan | — | doimiy | ikkinchi-tekshiruvdan-otdi |
 | 61 | [Xalqaro kasbiy ta'lim uyushmasi (IVETA) a'zoligi](iveta-kasbiy-talim-uyushmasi.md) | F11 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
-| 61 | [UNESCOning Emir Jaber mukofoti: nogironligi bor shaxslar uchun raqamli imkoniyatlar](unesco-emir-jaber-mukofoti.md) | F10 | mukofot | sherik-bilan | 20 000–20 000 USD | noaniq | tekshirildi |
+| 61 | [UNESCOning Emir Jaber mukofoti: nogironligi bor shaxslar uchun raqamli imkoniyatlar](unesco-emir-jaber-mukofoti.md) | F10 | mukofot | sherik-bilan | 20 000–20 000 USD | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 60 | [ACTED tashkiloti: O'zbekistonda sheriklik imkoniyati](acted-ozbekiston.md) | F11 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 60 | [AGFUND: taraqqiyot loyihalarini moliyalashtirish](agfund-loyiha-grantlari.md) | F06 | grant | noaniq | — | yillik | ikkinchi-tekshiruvdan-otdi |
 | 60 | [ALL DIGITAL raqamli ko'nikmalar tarmog'i a'zoligi](all-digital-raqamli-konikmalar-tarmogi.md) | F11 | sheriklik | noaniq | — | doimiy | ikkinchi-tekshiruvdan-otdi |
 | 60 | [Canva: notijorat tashkilotlar uchun bepul dizayn vositasi](canva-nonprofits.md) | F08 | in-kind | noaniq | — | doimiy | tekshirildi |
-| 60 | [DVV International: O'zbekistonda kattalar ta'limi bo'yicha hamkorlik](dvv-international-ozbekiston.md) | F04 | sheriklik | noaniq | — | noaniq | tekshirildi |
+| 60 | [DVV International: O'zbekistonda kattalar ta'limi bo'yicha hamkorlik](dvv-international-ozbekiston.md) | F04 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 60 | [Roddenberry jamg'armasi: Catalyst Fund](roddenberry-catalyst-fund.md) | F07 | grant | ha | 2 500–15 000 USD | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 59 | [DARYA: Markaziy Osiyoda yoshlar ko'nikmalari bo'yicha muloqot (Yevropa Ittifoqi, ETF)](darya-yoshlar-konikmalari.md) | F11 | sheriklik | noaniq | — | bir-martalik | ikkinchi-tekshiruvdan-otdi |
 | 59 | [Energetika vazirligi: energiya tejash bo'yicha NNTlarga ijtimoiy buyurtma](energetika-vazirligi-nnt-buyurtmasi.md) | F01 | ijtimoiy-buyurtma | ha | — | noaniq | tekshirildi |
-| 59 | [Nippon Foundation grantlari (Yaponiya)](nippon-foundation-grantlari.md) | F05 | grant | noaniq | — | noaniq | tekshirildi |
+| 59 | [Nippon Foundation grantlari (Yaponiya)](nippon-foundation-grantlari.md) | F05 | grant | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 59 | [SALTO-YOUTH Otlas: yoshlar loyihalariga sherik topish vositasi](salto-youth-otlas.md) | F11 | sheriklik | noaniq | — | doimiy | ikkinchi-tekshiruvdan-otdi |
-| 59 | [Shveytsariya (SDC): O'zbekistonda mahalliy fuqarolik jamiyati va muloqot maydonlari loyihasi](shveytsariya-fuqarolik-jamiyati-loyihasi.md) | F04 | sheriklik | noaniq | — | noaniq | tekshirildi |
-| 59 | [UN Women: O'zbekistondagi fuqarolik jamiyati tashkilotlari uchun kichik grantlar](un-women-hamkorlar.md) | F03 | grant | ha | 8 000 USD | noaniq | tekshirildi |
+| 59 | [Shveytsariya (SDC): O'zbekistonda mahalliy fuqarolik jamiyati va muloqot maydonlari loyihasi](shveytsariya-fuqarolik-jamiyati-loyihasi.md) | F04 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
+| 59 | [UN Women: O'zbekistondagi fuqarolik jamiyati tashkilotlari uchun kichik grantlar](un-women-hamkorlar.md) | F03 | grant | ha | 8 000 USD | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 59 | [WorldSkills: O'zbekiston a'zoligi](worldskills-ozbekiston-azoligi.md) | F11 | salohiyat | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
-| 58 | [GlobalGiving: notijorat tashkilotlar uchun onlayn xayriya yig'ish platformasi](globalgiving.md) | F07 | salohiyat | ha | — | doimiy | tekshirildi |
-| 58 | [IBM SkillsBuild: kattalar va yoshlar uchun bepul onlayn kurslar](ibm-skillsbuild.md) | F08 | in-kind | noaniq | — | noaniq | tekshirildi |
-| 58 | [Islom taraqqiyot banki: Tadamon 2.0 (NNTlar salohiyati va kambag'allikni kamaytirish)](islom-taraqqiyot-banki-tadamon.md) | F06 | salohiyat | noaniq | — | noaniq | tekshirildi |
-| 58 | [L'Oréal jamg'armasi: muhtoj ayollarni go'zallik kasblariga bepul o'qitish](loreal-beauty-for-a-better-life.md) | F08 | sheriklik | noaniq | — | noaniq | tekshirildi |
-| 58 | [WISE ta'lim mukofoti (Qatar)](wise-talim-mukofoti.md) | F10 | mukofot | ha | 100 000–500 000 USD | noaniq | tekshirildi |
+| 58 | [GlobalGiving: notijorat tashkilotlar uchun onlayn xayriya yig'ish platformasi](globalgiving.md) | F07 | salohiyat | ha | — | doimiy | ikkinchi-tekshiruvdan-otdi |
+| 58 | [IBM SkillsBuild: kattalar va yoshlar uchun bepul onlayn kurslar](ibm-skillsbuild.md) | F08 | in-kind | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
+| 58 | [Islom taraqqiyot banki: Tadamon 2.0 (NNTlar salohiyati va kambag'allikni kamaytirish)](islom-taraqqiyot-banki-tadamon.md) | F06 | salohiyat | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
+| 58 | [L'Oréal jamg'armasi: muhtoj ayollarni go'zallik kasblariga bepul o'qitish](loreal-beauty-for-a-better-life.md) | F08 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
+| 58 | [WISE ta'lim mukofoti (Qatar)](wise-talim-mukofoti.md) | F10 | mukofot | ha | 100 000–500 000 USD | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 58 | [Yevropa Ittifoqi: O'zbekistonda fuqarolik jamiyati tashkilotlarini qo'llab-quvvatlash (2026–2027, 2-lot)](yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston.md) | F04 | grant | noaniq | — | 2027-01-29 | tekshirildi |
-| 57 | [AI for Good Impact Awards: foydasi isbotlangan sun'iy intellekt yechimlari mukofoti](ai-for-good-impact-awards.md) | F10 | mukofot | ha | — | 2027-03-31 | tekshirildi |
-| 57 | [Demokratiyani qo'llab-quvvatlash milliy jamg'armasi (NED): nodavlat tashkilotlar uchun grantlar](aqsh-demokratiya-jamgarmasi-ned.md) | F07 | grant | ha | — | 2027-01-27 | tekshirildi |
+| 57 | [AI for Good Impact Awards: foydasi isbotlangan sun'iy intellekt yechimlari mukofoti](ai-for-good-impact-awards.md) | F10 | mukofot | ha | — | 2027-03-31 | ikkinchi-tekshiruvdan-otdi |
+| 57 | [Demokratiyani qo'llab-quvvatlash milliy jamg'armasi (NED): nodavlat tashkilotlar uchun grantlar](aqsh-demokratiya-jamgarmasi-ned.md) | F07 | grant | ha | — | 2027-01-27 | ikkinchi-tekshiruvdan-otdi |
 | 57 | [Xalqaro xususiy tadbirkorlik markazi (CIPE): Markaziy Osiyo](cipe-markaziy-osiyo.md) | F11 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 57 | [CIVICUS fuqarolik jamiyati global alyansi a'zoligi](civicus-global-alyansi.md) | F11 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
-| 57 | [Schwarzkopf Professional: og'ir sharoitdagi yoshlarni sartaroshlikka o'qitish](schwarzkopf-shaping-futures.md) | F08 | sheriklik | noaniq | — | noaniq | tekshirildi |
-| 57 | [BMT Demokratiya jamg'armasi (UNDEF): loyiha takliflari tanlovi](undef-demokratiya-fondi.md) | F03 | grant | ha | 100 000–200 000 USD | noaniq | tekshirildi |
-| 57 | [UNICEF O'zbekiston: nodavlat tashkilotlar bilan hamkorlik (UN Partner Portal orqali)](unicef-ozbekiston-hamkorlik.md) | F03 | sheriklik | ha | — | noaniq | tekshirildi |
+| 57 | [GIZ: Markaziy Osiyo uchun kasbiy va yashil ko'nikmalar loyihasi](giz-yashil-konikmalar-markaziy-osiyo.md) | F04 | sheriklik | noaniq | — | noaniq | yangi |
+| 57 | [Schwarzkopf Professional: og'ir sharoitdagi yoshlarni sartaroshlikka o'qitish](schwarzkopf-shaping-futures.md) | F08 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
+| 57 | [BMT Demokratiya jamg'armasi (UNDEF): loyiha takliflari tanlovi](undef-demokratiya-fondi.md) | F03 | grant | ha | 100 000–200 000 USD | noaniq | ikkinchi-tekshiruvdan-otdi |
+| 57 | [UNICEF O'zbekiston: nodavlat tashkilotlar bilan hamkorlik (UN Partner Portal orqali)](unicef-ozbekiston-hamkorlik.md) | F03 | sheriklik | ha | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 57 | [Zoho: notijorat tashkilotlarga 5000 dollarlik xizmat krediti](zoho-nonprofits.md) | F08 | in-kind | noaniq | 5 000 USD | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 56 | [BMT: qullikning zamonaviy shakllariga qarshi ixtiyoriy jamg'arma](bmt-qullik-shakllariga-qarshi-jamgarma.md) | F03 | grant | ha | 15 000–35 000 USD | 2027-03-01 | tekshirildi |
 | 56 | [GIZ: Germaniyadan tashqaridagi oluvchilar bilan grant shartnomasi (O'zbekiston uchun tanlov ko'rinmadi)](giz-ozbekiston-grant-shartnomalari.md) | F04 | grant | noaniq | — | noaniq | tekshirildi |
@@ -165,7 +166,7 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 45 | [Konrad Adenauer jamg'armasi: Markaziy Osiyo dasturi](konrad-adenauer-markaziy-osiyo.md) | F04 | grant | noaniq | — | noaniq | tekshirildi |
 | 45 | [Misereor: loyiha arizasi](misereor-loyiha-arizasi.md) | F04 | grant | noaniq | — | noaniq | tekshirildi |
 | 45 | [OPEC xalqaro taraqqiyot jamg'armasi: kichik grantlar (100 000 dollargacha)](opec-jamgarmasi-grantlar.md) | F06 | grant | ha | 100 000 USD | noaniq | tekshirildi |
-| 45 | [O'zbekiston va Ozarbayjon NNTlari uchun qo'shma grant tanlovi](ozbekiston-ozarbayjon-qoshma-grant-tanlovi.md) | F05 | grant | noaniq | — | noaniq | yangi |
+| 45 | [O'zbekiston va Ozarbayjon NNTlari uchun qo'shma grant tanlovi](ozbekiston-ozarbayjon-qoshma-grant-tanlovi.md) | F05 | grant | noaniq | — | noaniq | tekshirildi |
 | 45 | [Rotary jamg'armasi: global grantlar (Rotary klubi bilan hamkorlikda)](rotary-global-grants.md) | F07 | grant | noaniq | — | noaniq | yangi |
 | 45 | [BMT Sivilizatsiyalar alyansi va BMW Group: madaniyatlararo innovatsiya markazi](unaoc-madaniyatlararo-innovatsiya-markazi.md) | F10 | mukofot | ha | — | noaniq | tekshirildi |
 | 44 | [Erasmus+: oliy ta'limda salohiyatni oshirish (CBHE), sherik sifatida](erasmus-cbhe-oliy-talim-sherik.md) | F11 | sheriklik | sherik-bilan | 200 000–1 000 000 EUR | 2027-02-09 | tekshirildi |
@@ -187,6 +188,7 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 41 | [Caritas O'zbekiston](caritas-ozbekiston.md) | F11 | sheriklik | noaniq | — | noaniq | tekshirildi |
 | 41 | [DRK jamg'armasi: ijtimoiy tadbirkorlarni moliyalashtirish](drk-foundation.md) | F07 | grant | noaniq | 300 000 USD | doimiy | tekshirildi |
 | 41 | [Finlandiya: mahalliy hamkorlik jamg'armasi (FLC), Qirg'iziston e'loni bo'yicha](finlandiya-mahalliy-hamkorlik-fondi.md) | F02 | grant | noaniq | — | noaniq | tekshirildi |
+| 41 | [Hanns Seidel jamg'armasi, Markaziy Osiyo](hanns-seidel-markaziy-osiyo.md) | F04 | sheriklik | noaniq | — | noaniq | yangi |
 | 41 | [Ufq Yevropa (Horizon Europe): tadqiqot va innovatsiya dasturi, O'zbekiston ishtiroki](horizon-europe-uchinchi-davlatlar.md) | F11 | sheriklik | noaniq | — | noaniq | tekshirildi |
 | 41 | [KOICA: fuqarolik jamiyati hamkorligi dasturi (koreys tashkiloti orqali)](koica-fuqarolik-jamiyati-hamkorligi.md) | F05 | sheriklik | sherik-bilan | — | yillik | tekshirildi |
 | 41 | [Turkiya Diyanet vaqfi: O'zbekistondagi xayriya ishlari](turkiya-diyanet-vakfi.md) | F06 | sheriklik | noaniq | — | noaniq | tekshirildi |
@@ -254,12 +256,14 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | — | [Equality Fund (Kanada): CONNECT, feministik harakatlar hamkorligi uchun grantlar](equality-fund-connect.md) | F09 | grant | noaniq | — | noaniq | mos-emas |
 | — | [Erasmus+: kasbiy ta'lim sohasida salohiyatni oshirish (CB VET)](erasmus-cb-vet-kasbiy-talim.md) | F04 | grant | yoq | — | yillik | mos-emas |
 | — | [Erasmus+: yoshlar sohasida salohiyatni oshirish (CB Youth)](erasmus-cb-youth-yoshlar.md) | F04 | grant | yoq | — | yillik | mos-emas |
+| — | [Erasmus+: oliy ta'lim va yoshlar sohasida virtual almashinuvlar](erasmus-virtual-almashinuv.md) | F04 | grant | yoq | — | yillik | mos-emas |
 | — | [ESTDEV: Estoniyaning rivojlanish loyihalari tanlovlari (2026)](estdev-estoniya.md) | F02 | grant | noaniq | — | noaniq | mos-emas |
 | — | [Favqulodda vaziyatlar vazirligi: NNTlarga kichik ijtimoiy buyurtma](favqulodda-vaziyatlar-vazirligi-nnt-buyurtmasi.md) | F01 | ijtimoiy-buyurtma | ha | 10 000 000 UZS | noaniq | mos-emas |
 | — | [Botnar jamg'armasi](fondation-botnar.md) | F07 | grant | yoq | — | noaniq | mos-emas |
 | — | [Ozodlik jamg'armasi (zamonaviy qullikka qarshi)](freedom-fund.md) | F09 | grant | noaniq | — | noaniq | mos-emas |
 | — | [FRIDA: yosh feministlar fondi](frida-yosh-feministlar-fondi.md) | F09 | grant | yoq | — | noaniq | mos-emas |
 | — | [GEF va IUCN: ekologik yechimi bor fuqarolik jamiyati tashkilotlari uchun tanlov (CSO Challenge)](gef-iucn-cso-challenge.md) | F03 | grant | ha | — | yopiq | yopiq |
+| — | [GIZ: ayollarni o'qitish va bandlik orqali iqtisodiy qo'llash tanlovi (Kosovo)](giz-ayollar-tanlovi-kosovo.md) | F04 | grant | yoq | — | yopiq | mos-emas |
 | — | [develoPPP Classic: Germaniyaning kompaniyalar uchun loyiha tanlovi](giz-developpp.md) | F04 | grant | yoq | — | yillik | mos-emas |
 | — | [GIZ: Markaziy Osiyoda o'sish sohalari uchun kasb ta'limi](giz-markaziy-osiyo-kasb-talimi.md) | F11 | sheriklik | noaniq | — | yopiq | yopiq |
 | — | [Global Changemakers: yoshlar loyihalari uchun kichik grantlar](global-changemakers-grantlari.md) | F09 | grant | yoq | — | noaniq | mos-emas |
@@ -282,6 +286,7 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | — | [MIUSA: nogironligi bor ayollar yetakchiligi dasturi (WILD)](miusa-wild.md) | F09 | salohiyat | yoq | — | noaniq | mos-emas |
 | — | [Charles Stewart Mott jamg'armasi](mott-foundation.md) | F07 | grant | yoq | — | noaniq | mos-emas |
 | — | [National Geographic jamiyati grantlari](national-geographic-society-grantlari.md) | F07 | grant | yoq | — | noaniq | mos-emas |
+| — | [Norvegiya taraqqiyot agentligi (Norad): rivojlanayotgan mamlakatlarda fuqarolik jamiyatini kuchaytirish](norad-fuqarolik-jamiyati.md) | F04 | grant | yoq | — | noaniq | mos-emas |
 | — | [Oak jamg'armasi](oak-foundation.md) | F07 | grant | noaniq | — | noaniq | mos-emas |
 | — | [Og'a Xon jamg'armasi (AKF)](oga-xon-jamgarmasi.md) | F07 | grant | yoq | — | noaniq | mos-emas |
 | — | [Osiyo-Yevropa jamg'armasi (ASEF): LinkUp ochiq tanlovi](osiyo-yevropa-jamgarmasi-asef.md) | F05 | salohiyat | yoq | — | noaniq | mos-emas |
@@ -306,6 +311,7 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | — | [Unconditional Trust: Markaziy Osiyo san'at jamoalariga 10 000 dollargacha grant](unconditional-trust-markaziy-osiyo.md) | F05 | grant | yoq | — | bir-martalik | mos-emas |
 | — | [Shoshilinch harakat jamg'armasi (Osiyo va Tinch okeani)](urgent-action-fund-asia-pacific.md) | F09 | grant | yoq | — | doimiy | mos-emas |
 | — | [USAID: AQSh tashqi yordami (yopilish bosqichida) va O'zbekiston uchun qolgan yo'l](usaid-aqsh-tashqi-yordami.md) | F11 | sheriklik | yoq | — | yopiq | yopiq |
+| — | [598-son qaror: nodavlat ta'lim tashkilotiga kasb ustaxonasi uchun foizsiz qarz](vm-598-ustaxona-foizsiz-qarz.md) | F01 | subsidiya | sherik-bilan | — | noaniq | mos-emas |
 | — | [Women's Fund Asia: Osiyodagi ayollar guruhlari uchun grantlar](womens-fund-asia.md) | F09 | grant | yoq | — | noaniq | mos-emas |
 | — | [Yaponiya suv forumi jamg'armasi: mahalliy tashkilotlar uchun suv loyihalari](yaponiya-suv-forumi-jamgarmasi.md) | F05 | grant | noaniq | — | yillik | mos-emas |
 | — | [Yevropa yoshlar jamg'armasi (Yevropa Kengashi)](yevropa-yoshlar-jamgarmasi.md) | F09 | grant | yoq | — | yillik | mos-emas |

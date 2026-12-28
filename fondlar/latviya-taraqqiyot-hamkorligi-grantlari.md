@@ -23,11 +23,12 @@ manbalar:
   - "https://www.mfa.gov.lv/en/article/foreign-ministry-announces-grant-project-competition-support-development-cooperation-recipient-countries-selected-republic-latvia-2026"
   - "https://lvportals.lv/dienaskartiba/390084-arlietu-ministrija-granta-projektu-konkursa-pieskir-finansejumu-attistibas-sadarbibas-projektiem-2026-gada-2026"
   - "https://lvportals.lv/dienaskartiba/395609-arlietu-ministrija-izsludina-lidzfinansejuma-granta-projektu-konkursu-attistibas-sadarbibas-un-globalas-izglitibas-projektiem-2026"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 67
 mehnat_hajmi: yuqori
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K06, K04]
 ---

@@ -23,7 +23,7 @@ manbalar:
   - "https://www.uz.emb-japan.go.jp/itpr_ja/kusanone-anzen.html"
   - "https://www.uz.emb-japan.go.jp/itpr_ru/kusanonesigning2023.html"
   - "https://www.mofa.go.jp/files/100334465.pdf"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 70
 mehnat_hajmi: orta
@@ -50,7 +50,7 @@ O'zbekistonning notijorat tashkilotlari, tibbiyot muassasalari va mahalliy hokim
 
 ## Qanday ariza beriladi
 
-Arizani Toshkentdagi elchixonaning o'zi qabul qiladi. **Birinchi qadam — maslahat:** loyiha aniq bo'lgach, avval elchixonaning grant bo'yicha mas'uli bilan gaplashiladi, keyin hujjatlar yig'iladi ([yaponcha dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ja/kusanone-anzen.html), 2016-yilgi matn). Aloqa telefoni shu sahifada bor, kodi ikki sahifada ikki xil (71 va 78): qo'ng'iroqdan oldin tekshiring. Grant shartnomalari 2020–2026-yillarda faqat oktabr–mart oylarida imzolangan ([elchixona ro'yxati](https://www.uz.emb-japan.go.jp/itpr_ja/cooperation.html)).
+Arizani Toshkentdagi elchixonaning o'zi qabul qiladi. **Birinchi qadam — maslahat:** loyiha aniq bo'lgach, avval elchixonaning grant bo'yicha mas'uli bilan gaplashiladi, keyin hujjatlar yig'iladi ([yaponcha dastur sahifasi](https://www.uz.emb-japan.go.jp/itpr_ja/kusanone-anzen.html), 2016-yilgi matn). Aloqa telefoni ruscha dastur sahifasida bor, lekin o'sha sahifaning o'zida kod ikki xil (71 va 78): qo'ng'iroqdan oldin tekshiring. Grant shartnomalari 2020–2026-yillarda faqat oktabr–mart oylarida imzolangan ([elchixona ro'yxati](https://www.uz.emb-japan.go.jp/itpr_ja/cooperation.html)).
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 

@@ -26,7 +26,8 @@ tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 69
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K04]
 ---
@@ -35,7 +36,7 @@ konsepsiyalar: [K04]
 
 Davlat subsidiyasi — aniq loyihaga bog'lanmagan pul yoki moddiy yordam. U ijtimoiy ahamiyatli ish qilayotgan nodavlat notijorat tashkilotining (NNT) o'zini qo'llab-quvvatlaydi. Buyurtmani Oliy Majlis huzuridagi Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondi yig'adi, hajmni Parlament komissiyasi belgilaydi.
 
-**Muddat har yili bir xil: buyurtma joriy yilning 15-mayigacha platforma orqali beriladi, pul keyingi yilga** ([subsidiya nizomi](https://api-ngo.gov.uz/uploads/262778a8-5316-c87c-bf87-f82b65e0dc81_pages_lang_42.pdf), 2025-yil 24-fevral). Tanlov e'lon qilinmaydi, shuning uchun platformadagi [subsidiya sahifasi](https://ngo.gov.uz/contests/subsidy) bo'sh ko'rinadi. Dastur ishlaydi: 2025-yil uchun 42 tashkilot ariza bergan, oldingi oluvchilar 2024-yil avgustda hisobot bergan ([fond hisoboti, 2024](https://ngo.gov.uz/media/legacy?path=1c1d7e25-96b8-ae4a-d515-7dbfa4fb872a_data_lang_401.pdf)).
+**Muddat har yili bir xil: buyurtma joriy yilning 15-mayigacha platforma orqali beriladi, pul keyingi yilga** ([subsidiya nizomi](https://api-ngo.gov.uz/uploads/262778a8-5316-c87c-bf87-f82b65e0dc81_pages_lang_42.pdf), 2025-yil 24-fevral). 2026-yil 29-dekabrda qaraldi: ochiq tanlov yo'q — platformadagi [subsidiya sahifasi](https://ngo.gov.uz/contests/subsidy)da amaldagi 0, yakunlangan 0, jami 0. Sahifada buyurtma jamoat fondiga berilishi yozilgan, 15-may muddati va platforma orqali topshirish esa unda yo'q — bular nizomdan. Subsidiya uchun tanlov e'lon qilinmasligi kerak (xulosa bizniki). Dastur ishlaydi: 2025-yil uchun 42 tashkilot ariza bergan, oldingi oluvchilar 2024-yil avgustda hisobot bergan ([fond hisoboti, 2024](https://ngo.gov.uz/media/legacy?path=1c1d7e25-96b8-ae4a-d515-7dbfa4fb872a_data_lang_401.pdf)).
 
 ## Kim ariza bera oladi
 

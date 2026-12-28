@@ -22,11 +22,12 @@ manbalar:
   - "https://support.globalgiving.org/hc/en-us/articles/360026161632-How-do-I-know-if-my-organization-is-eligible-for-GlobalGiving"
   - "https://www.globalgiving.org/nonprofit-application-documents/"
   - "https://www.globalgiving.org/accelerator/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 58
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K02, K03]
 ---

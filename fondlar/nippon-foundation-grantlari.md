@@ -20,11 +20,12 @@ royxatdan_otish: null
 manbalar:
   - "https://en.nippon-foundation.or.jp/involved/grant"
   - "https://en.nippon-foundation.or.jp/contact/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 59
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K02]
 ---

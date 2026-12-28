@@ -19,11 +19,12 @@ ariza_usuli: "onlayn shakl"
 royxatdan_otish: null
 manbalar:
   - "https://www.equalsintech.org/awards-faq"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 62
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K03, K06]
 ---

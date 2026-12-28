@@ -19,11 +19,12 @@ ariza_usuli: "onlayn, TechSoup yoki uning mamlakatdagi hamkor tashkiloti orqali"
 royxatdan_otish: "TechSoup tizimida ro'yxat va AWS hisobi"
 manbalar:
   - "https://aws.amazon.com/government-education/nonprofits/nonprofit-credit-program/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 63
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K08]
 ---

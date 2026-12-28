@@ -19,11 +19,12 @@ ariza_usuli: "onlayn shakl, Slack ish maydonining egasi nomidan"
 royxatdan_otish: "Slack ish maydoni; xayriya maqomini TechSoup tekshiradi"
 manbalar:
   - "https://slack.com/help/articles/204368833-Apply-for-the-Slack-for-Nonprofits-discount"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 62
 mehnat_hajmi: past
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K04]
 ---

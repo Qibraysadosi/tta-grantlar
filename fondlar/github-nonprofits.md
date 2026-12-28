@@ -19,11 +19,12 @@ ariza_usuli: "onlayn, GitHub'dagi tashkilot hisobi orqali"
 royxatdan_otish: "GitHub'da tashkilot hisobi; maqom avval bazadan, topilmasa hujjat bilan tekshiriladi"
 manbalar:
   - "https://github.com/solutions/industry/nonprofits"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 64
 mehnat_hajmi: past
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K08]
 ---

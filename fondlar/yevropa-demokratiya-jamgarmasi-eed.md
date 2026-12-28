@@ -19,11 +19,12 @@ ariza_usuli: "onlayn portal; elektron pochta yoki qog'oz shakl ham qabul qilinad
 royxatdan_otish: null
 manbalar:
   - "https://democracyendowment.eu/support"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: yuqori
 moslik_bali: 62
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K04]
 ---

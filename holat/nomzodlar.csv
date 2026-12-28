@@ -136,7 +136,7 @@ F04-02,F04,1,"Yevropa Ittifoqi: inson huquqlari va demokratiya (NDICI HRD, O'zbe
 F04-03,F04,1,Erasmus+ Capacity Building in VET (Markaziy Osiyo),yozildi,erasmus-cb-vet-kasbiy-talim,https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-vet,
 F04-04,F04,1,Erasmus+ Capacity Building in Youth,yozildi,erasmus-cb-youth-yoshlar,https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-youth,
 F04-05,F04,2,Erasmus+ Capacity Building in Higher Education,yozildi,erasmus-cbhe-oliy-talim-sherik,,
-F04-06,F04,2,Erasmus+ Virtual Exchanges,navbatda,,https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/virtual-exchanges-higher-education-youth,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
+F04-06,F04,2,Erasmus+ Virtual Exchanges,yozildi,erasmus-virtual-almashinuv,https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/virtual-exchanges-higher-education-youth,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F04-07,F04,3,European Solidarity Corps,navbatda,,https://youth.europa.eu/solidarity/organisations_en,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F04-08,F04,2,Horizon Europe: O'zbekiston tashkilotlari ishtiroki,navbatda,,,
 F04-09,F04,2,SWITCH-Asia,navbatda,,https://www.switch-asia.eu/grants/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 13-sikl: qidiruvda rasmiy havola chiqmadi"
@@ -146,7 +146,7 @@ F04-12,F04,2,GIZ develoPPP,yozildi,giz-developpp,,
 F04-13,F04,1,DVV International: O'zbekiston va Markaziy Osiyo,yozildi,dvv-international-ozbekiston,https://www.dvv-international.de/en/worldwide/asia/central-asia/uzbekistan,
 F04-14,F04,2,Konrad Adenauer Stiftung: Markaziy Osiyo,yozildi,konrad-adenauer-markaziy-osiyo,https://www.kas.de/en/web/zentralasien,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F04-15,F04,2,Friedrich Ebert Stiftung: O'zbekiston,navbatda,,https://uzbekistan.fes.de/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 13-sikl: qidiruvda rasmiy havola chiqmadi"
-F04-16,F04,2,Hanns Seidel Stiftung: Markaziy Osiyo,navbatda,,https://centralasia.hss.de/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
+F04-16,F04,2,Hanns Seidel Stiftung: Markaziy Osiyo,yozildi,hanns-seidel-markaziy-osiyo,https://centralasia.hss.de/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F04-17,F04,3,Rosa Luxemburg Stiftung: Markaziy Osiyo,navbatda,,,
 F04-18,F04,2,Friedrich Naumann Stiftung: Markaziy Osiyo,navbatda,,https://www.freiheit.org/central-asia,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F04-19,F04,2,Sparkassenstiftung: O'zbekiston,navbatda,,,
@@ -156,17 +156,17 @@ F04-22,F04,1,British Council Uzbekistan: grant va hamkorlik,yozildi,britaniya-ke
 F04-23,F04,2,British Council: Cultural Protection Fund,yozildi,britaniya-kengashi-madaniy-meros-jamgarmasi,https://www.britishcouncil.org/arts/culture-development/cultural-protection-fund,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F04-24,F04,3,Sida (Shvetsiya),navbatda,,https://www.sida.se/en/for-partners/civil-society-organisations,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F04-25,F04,2,Swedish Institute: Creative Force va boshqa dasturlar,navbatda,,,
-F04-26,F04,2,Norad (Norvegiya),navbatda,,https://www.norad.no/en/front/funding/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
+F04-26,F04,2,Norad (Norvegiya),yozildi,norad-fuqarolik-jamiyati,https://www.norad.no/en/front/funding/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F04-27,F04,1,OSCE Project Co-ordinator in Uzbekistan,yozildi,yxht-ozbekiston-loyihalar-koordinatori,,
 F04-28,F04,2,OSCE ODIHR: fuqarolik jamiyati uchun dasturlar,navbatda,,,
-F04-29,F04,2,Yevropa Kengashi: Markaziy Osiyo dasturi,navbatda,,https://www.coe.int/en/web/programmes/central-asia,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
+F04-29,F04,2,Yevropa Kengashi: Markaziy Osiyo dasturi,navbatda,,https://www.coe.int/en/web/programmes/central-asia,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 18-siklda mos rasmiy havola chiqmadi"
 F04-30,F04,2,Agence Francaise de Developpement: O'zbekiston,yozildi,fransiya-afd-fuqarolik-jamiyati,https://ouzbekistan.afd.fr/en/financing-cso-projects,
 F04-31,F04,1,People in Need: Markaziy Osiyo,yozildi,people-in-need-subgrantlar,,
 F04-32,F04,2,ACTED: O'zbekiston,yozildi,acted-ozbekiston,,
 F04-33,F04,1,Hilfswerk International: O'zbekiston,yozildi,hilfswerk-international-markaziy-osiyo,,
 F04-34,F04,2,Save the Children: Markaziy Osiyo,navbatda,,,
 F04-35,F04,2,Mercy Corps: Markaziy Osiyo,navbatda,,https://ap9.mercycorps.org/where-we-work/uzbekistan,2026-12-29: sahifa ochilmadi
-F04-36,F04,2,Swisscontact: O'zbekiston,navbatda,,https://www.swisscontact.org/en/countries/uzbekistan,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 13-sikl: qidiruvda rasmiy havola chiqmadi"
+F04-36,F04,2,Swisscontact: O'zbekiston,navbatda,,https://www.swisscontact.org/en/countries/uzbekistan,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 13-sikl: qidiruvda rasmiy havola chiqmadi; 18-siklda rasmiy sahifa topilmadi"
 F04-37,F04,2,European Training Foundation: Network for Excellence va boshqa tashabbuslar,yozildi,etf-tarmoqlari,https://www.etf.europa.eu/hu/media-centre/newsroom/3-reasons-become-member-etf-networks,
 F04-38,F04,3,International Visegrad Fund,yozildi,visegrad-jamgarmasi-grantlari,https://www.visegradfund.org/apply/grants/visegrad-grants/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F04-39,F04,2,Sequa va nemis palatalari hamkorligi,yozildi,sequa-uzbekistan-palatalar-sherikligi,https://www.sequa.de/en/news/uzbekistan-second-phase-of-bsw-cciu-partnership-launched/,
@@ -507,8 +507,8 @@ F08-59,F08,2,Google.org Impact Challenge: AI for Science,navbatda,,,
 F02-49,F02,2,Shveytsariya elchixonasi: madaniyat tanlovi (2023-yilgi yo'riqnoma),navbatda,,,
 F03-47,F03,1,"UNDP «Borderlands» grantlari (2026-09, UNDP O'zbekiston hujjatlarida)",navbatda,,,
 F03-48,F03,1,UNGM 320903: mintaqaviy subgrantlar (FSTP) e'loni,yozildi,yevropa-ittifoqi-unops-mini-grantlar,,
-F04-47,F04,1,GIZ: ayollarni o'qitish va bandlik orqali iqtisodiy qo'llash tanlovi (call for proposals),navbatda,,,
-F04-48,F04,1,GIZ: Professional and Green Skills in Central Asia loyihasi,navbatda,,,
+F04-47,F04,1,GIZ: ayollarni o'qitish va bandlik orqali iqtisodiy qo'llash tanlovi (call for proposals),yozildi,giz-ayollar-tanlovi-kosovo,,
+F04-48,F04,1,GIZ: Professional and Green Skills in Central Asia loyihasi,yozildi,giz-yashil-konikmalar-markaziy-osiyo,,
 F04-49,F04,1,GIZ: O'zbekiston kasb ta'limi islohotini qo'llash II,navbatda,,,
 F07-58,F07,1,"Awesome Foundation: Toshkent bo'limi (rasmiy ro'yxatda bor, sahifasi ochilmadi)",navbatda,,,
 F07-59,F07,2,Awesome Foundation: iqlim va tabiat bo'limi (K11),navbatda,,,
@@ -563,7 +563,7 @@ F04-51,F04,2,Renovabis (Germaniya): Sharqiy Yevropa va Markaziy Osiyo loyihalari
 F04-52,F04,2,Brot fur die Welt: loyihalarni moliyalashtirish,yozildi,brot-fuer-die-welt,https://www.brot-fuer-die-welt.de/en/bread-for-the-world/project-funding/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F04-53,F04,2,Misereor: loyiha arizasi,yozildi,misereor-loyiha-arizasi,https://www.misereor.org/cooperation-and-service/project-application,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F04-54,F04,2,Solidarity Fund PL (Polsha birdamlik jamg'armasi),navbatda,,https://solidarityfund.pl/en/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 13-sikl: qidiruvda rasmiy havola chiqmadi"
-F04-55,F04,2,Expertise France: O'zbekiston loyihalari,navbatda,,https://www.expertisefrance.fr/en/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
+F04-55,F04,2,Expertise France: O'zbekiston loyihalari,navbatda,,https://www.expertisefrance.fr/en/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 18-siklda mos rasmiy havola chiqmadi"
 F05-44,F05,2,The Asia Foundation,navbatda,,https://asiafoundation.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F05-45,F05,2,Give2Asia: Osiyo NNTlariga xayriya vositachisi,navbatda,,https://give2asia.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F05-46,F05,3,Saemaul Globalization Foundation (Koreya),navbatda,,https://www.saemaulgf.or.kr/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"

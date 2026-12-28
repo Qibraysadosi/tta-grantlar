@@ -21,11 +21,12 @@ manbalar:
   - "https://www.ned.org/apply-for-grant/en/"
   - "https://www.ned.org/about/faqs/"
   - "https://www.ned.org/ned-grantmaking/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 57
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K04]
 ---
@@ -88,7 +89,7 @@ Eng yaqini — K04 g'oyasi: NNTlar va yoshlar tashabbuslari uchun salohiyat dast
 | Ariza beruvchi mosligi (20) | 15 | Faqat nodavlat tashkilotlar uchun; davlat buyurtmasini olgan NNT bo'yicha savol bor |
 | Geografiya (15) | 11 | Deyarli butun dunyo, Yevrosiyo bo'limi bor; O'zbekiston nomma-nom aytilmagan |
 | Grant hajmi (10) | 5 | Hajm e'lon qilinmagan |
-| Muddat qulayligi (10) | 5 | 27-yanvargacha 36 kun; keyingi muddat — 28-may |
+| Muddat qulayligi (10) | 5 | 27-yanvargacha 29 kun; keyingi muddat — 28-may |
 | Yutish ehtimoli (10) | 2 | Jahon miqyosidagi raqobat; ishimiz mavzudan chetda, tajriba esa mezonlardan biri |
 | Ariza mehnati (5) | 3 | Ikki shakl, loyiha bayoni va byudjet |
 | **Jami** | **57** | |

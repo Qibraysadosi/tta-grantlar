@@ -25,11 +25,12 @@ manbalar:
   - "https://lex.uz/docs/-2468214"
   - "https://lex.uz/uz/docs/-7083841"
   - "https://ngo.gov.uz/media/legacy?path=9f1be1c6-c014-3e61-1711-56da572baa19_data_lang_.pdf"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 82
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K01, K03, K02, K04, K07]
 ---
@@ -38,7 +39,7 @@ konsepsiyalar: [K01, K03, K02, K04, K07]
 
 Davlat ijtimoiy buyurtmasi — davlat organi belgilagan aniq ishni nodavlat notijorat tashkiloti (NNT) shartnoma asosida bajarishi. Vazirlik, agentlik yoki hokimlik mavzu, shart va summani taklif qiladi, Parlament komissiyasi tasdiqlaydi. Tanlovni Oliy Majlis huzuridagi Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondi o'tkazadi.
 
-Dastur ishlayapti: 2026-yilda 29 ta buyurtma chiqqan. Hozir ochiq tanlov yo'q ([buyurtmalar ro'yxati](https://ngo.gov.uz/contests/social-orders)).
+Dastur ishlayapti: 2026-yilda 29 ta buyurtma chiqqan. 2026-yil 29-dekabrda qaraldi: ochiq tanlov yo'q — amaldagi 0, yakunlangan 45, jami 45 ([buyurtmalar ro'yxati](https://ngo.gov.uz/contests/social-orders)).
 
 ## Kim ariza bera oladi
 

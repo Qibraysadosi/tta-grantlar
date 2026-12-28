@@ -9,7 +9,7 @@ grant_max: null
 valyuta: null
 ariza_tili: [noaniq]
 elon: "https://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launched-support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_en"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 tayyorlik: hujjat-yetishmaydi
 holat: ochiq
 moslik_bali: 58
@@ -22,7 +22,7 @@ konsepsiyalar: [K04, K02]
 - **Kim asosiy arizachi (yetakchi) bo'la oladi:** rasmiy javob hali yo'q — e'londa yozilmagan, yo'riqnoma o'qilmagan. Norasmiy, tasdiqlanmagan: yetakchi O'zbekistondan ham bo'lishi mumkin; sherik sharti to'liq ko'rinmaydi.
 - **Bizning tavsiya: yetakchi emas, sherik bo'lish (2-lot).** Norasmiy eng kam grant (≈ 4 mlrd so'm) yagona ma'lum loyihamizdan (340 mln so'm) qariyb 12 baravar katta. 12-yanvargacha yetakchi tashkilot topilmasa, bu turni o'tkazib yuborib, keyingisiga tayyorlanamiz; u qachon bo'lishi noma'lum.
 
-Tanlovni Yevropa Ittifoqining O'zbekistondagi vakolatxonasi 2026-yil 11-noyabrda e'lon qilgan ([rasmiy e'lon](https://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launched-support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_en), 2026-yil 18-noyabrdagi holati bo'yicha o'qildi). Yo'riqnoma va ariza hujjatlari portalda: [187607-raqamli tanlov sahifasi](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN).
+Tanlovni Yevropa Ittifoqining O'zbekistondagi vakolatxonasi 2026-yil 11-noyabrda e'lon qilgan ([rasmiy e'lon](https://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launched-support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_en), 2026-yil 29-dekabrda jonli sahifada qayta ko'rildi: muddat o'zgarmagan). Yo'riqnoma va ariza hujjatlari portalda: [187607-raqamli tanlov sahifasi](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN).
 
 - **1-lot:** inson huquqlari va demokratiya ([yozuv](../fondlar/yevropa-ittifoqi-inson-huquqlari-ozbekiston.md), 47 ball, K02).
 - **2-lot:** fuqarolik jamiyati tashkilotlari ([yozuv](../fondlar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston.md), 58 ball, K04). Bizga shu lot yaqinroq.

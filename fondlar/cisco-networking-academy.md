@@ -19,11 +19,12 @@ ariza_usuli: null
 royxatdan_otish: null
 manbalar:
   - "https://www.cisco.com/c/m/en_us/about/purpose/reporting-hub/community-resilience/digital-skills.html"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 68
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K02, K06, K12]
 ---

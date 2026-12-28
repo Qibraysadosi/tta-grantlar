@@ -19,11 +19,12 @@ ariza_usuli: "onlayn ariza: tavsif, o'lchangan ta'sir, tasdiqlovchi hujjatlar"
 royxatdan_otish: null
 manbalar:
   - "https://aiforgood.itu.int/ai-for-good-impact-awards/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 57
 mehnat_hajmi: orta
-holat: tekshirildi
+holat: ikkinchi-tekshiruvdan-otdi
+ikkinchi_tekshiruv: 2026-12-29
 birinchi_tekshiruv: 2026-12-22
 konsepsiyalar: [K08]
 ---
@@ -75,7 +76,7 @@ Hozir topshiradigan narsa ko'rinmaydi. SI savodxonligi (K06) va hamkor markazlar
 | Ariza beruvchi mosligi (20) | 10 | Notijorat tashkilotlar aytilgan; ishlab turgan SI yechimi shart, bizda borligi ma'lum emas |
 | Geografiya (15) | 11 | Xalqaro tanlov, mamlakat cheklovi yozilmagan |
 | Grant hajmi (10) | 5 | Pul mukofoti ko'rsatilmagan |
-| Muddat qulayligi (10) | 9 | 2027-yil 31-martgacha 99 kun; qabul 15-yanvardan |
+| Muddat qulayligi (10) | 9 | 2027-yil 31-martgacha 92 kun; qabul 15-yanvardan |
 | Yutish ehtimoli (10) | 1 | Butun dunyodan yiliga uch g'olib |
 | Ariza mehnati (5) | 3 | Tavsif, ta'sir dalili va hujjatlar |
 | **Jami** | **57** | |
