@@ -19,17 +19,18 @@ ariza_usuli: "belgilangan elektron resurs orqali, qo'lda yoki pochta bilan (nizo
 royxatdan_otish: null
 manbalar:
   - "https://api-portal.gov.uz/uploads/7/2025/09/10/91945e02-8709-d859-7623-dd5f9eb45232_media_23666.pdf"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 66
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K06, K02]
 ---
 
 ## Qisqacha
 
-Vazirlik ijtimoiy ahamiyatga ega ishlarni nodavlat notijorat tashkilotlariga (NNT) o'zining byudjetdan tashqari mablag'i hisobidan topshiradi. Tartib vazirlikning o'z [nizomida](https://api-portal.gov.uz/uploads/7/2025/09/10/91945e02-8709-d859-7623-dd5f9eb45232_media_23666.pdf) yozilgan: 347-son buyruq, 2025-yil 10-sentabr. Vazirlik saytidagi [tanlov e'loni](https://gov.uz/oz/edu/news/view/103644) 2025-yil 15-sentabrda chiqqan, loyihalar 1-oktabrgacha olingan; faqat qidiruvda chiqqan parchasi ko'rildi, mavzusi va summasi tasdiqlanmagan, shu sababli ishonch past. 2026- va 2027-yil uchun e'lon ko'rinmadi.
+Vazirlik ijtimoiy ahamiyatga ega ishlarni nodavlat notijorat tashkilotlariga (NNT) o'zining byudjetdan tashqari mablag'i hisobidan topshiradi. Tartib vazirlikning o'z [nizomida](https://api-portal.gov.uz/uploads/7/2025/09/10/91945e02-8709-d859-7623-dd5f9eb45232_media_23666.pdf) yozilgan: 347-son buyruq, 2025-yil 10-sentabr. Vazirlik saytidagi [tanlov e'loni](https://gov.uz/oz/edu/news/view/103644) 2025-yil 15-sentabrda chiqqan, loyihalar 1-oktabrgacha olingan; faqat qidiruvda chiqqan parchasi ko'rildi: qatnashchi — NNT, hujjatlar vazirlikning ijtimoiy-loyiha@edu.uz manziliga olingan. Mavzusi va summasi tasdiqlanmagan, shu sababli ishonch past. 2026- va 2027-yil uchun e'lon ko'rinmadi (29-dekabrda qayta qaraldi).
 
 **Vazirlik o'zgargan:** 2026-yil 3-oktabrda u Maktabgacha va maktab ta'limi vazirligi bilan birlashtirilib, Ta'lim va ilm-fan vazirligi tuzildi ([PF-213](https://president.uz/oz/lists/view/9683)). Eski nizom amalda qolganini vazirlikdan aniqlash kerak.
 

@@ -10,9 +10,10 @@ ariza_beruvchi_mos: yoq
 muddat_turi: noaniq
 manbalar:
   - "https://www.womensfundasia.org/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: null
 ---
 
@@ -25,4 +26,4 @@ Mos emas, ikki sababi bor ([fond sayti](https://www.womensfundasia.org/)):
 - **Hudud.** Fond 22 mamlakat va hududda ishlaydi, ular Janubiy, Janubi-Sharqiy va Sharqiy Osiyoda. Markaziy Osiyo va O'zbekiston tilga olinmagan.
 - **Ariza beruvchi.** Pul ayollar, trans va interseks odamlar boshqaradigan guruhlarga mo'ljallangan. UZTIRA — umumiy ta'lim assotsiatsiyasi.
 
-Ishonch past, chunki ko'rilgan sahifada mamlakatlar nomma-nom sanalmagan, ariza muddati va grant hajmi ham yo'q. Ish mintaqasi esa aniq aytilgan. Fond Markaziy Osiyoga kengaysa, hudud to'sig'i yo'qoladi, ikkinchisi qoladi.
+Ishonch past, chunki rasmiy sahifada mamlakatlar nomma-nom sanalmagan, ariza muddati va grant hajmi ham yo'q. Ish mintaqasi esa aniq aytilgan. Yig'uvchi saytdagi 2018–2024-yilgi e'lonlarda 16–19 mamlakat sanalgan, Markaziy Osiyodan biri ham yo'q ([masalan, 2022-yil](https://www2.fundsforngos.org/latest-funds-for-ngos/leading-from-the-south-grant-programme/)). Fond Markaziy Osiyoga kengaysa, hudud to'sig'i yo'qoladi, ikkinchisi qoladi.

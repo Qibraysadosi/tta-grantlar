@@ -12,9 +12,10 @@ valyuta: UZS
 muddat_turi: noaniq
 manbalar:
   - "https://gov.uz/oz/fvv/sections/view/30840"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: 2027-12
 ---
 
@@ -24,4 +25,4 @@ Favqulodda vaziyatlar vazirligi 2025-yil uchun nodavlat notijorat tashkilotlari 
 
 Mos emas, ikki sabab: mavzu favqulodda vaziyatlarga oid (bizning yo'nalishlardan emas), pul esa juda kichik. NNT davlat ro'yxatidan o'tgan bo'lishi, ariza, ustav nusxasi va rahbar imzolagan kuzatuv xati so'ralgan.
 
-Sahifaning faqat qidiruvda chiqqan parchalari ko'rildi, 2026- va 2027-yilgi tanlov topilmadi. Mavzu xavfsizlik ko'nikmalari yoki nogironligi bor odamlarni tayyorlash bo'lsa, qayta ko'rish mumkin.
+Sahifaning faqat qidiruvda chiqqan parchalari ko'rildi (22- va 29-dekabrda, summa va sanalar bir xil), 2026- va 2027-yilgi tanlov topilmadi. Mavzu xavfsizlik ko'nikmalari yoki nogironligi bor odamlarni tayyorlash bo'lsa, qayta ko'rish mumkin.

@@ -19,11 +19,12 @@ ariza_usuli: "hujjatlar vazirlikka topshiriladi; shakli 135-son nizomdan"
 royxatdan_otish: null
 manbalar:
   - "https://gov.uz/oz/minenergy/sections/view/63585"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 59
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K11]
 ---
 
@@ -31,7 +32,7 @@ konsepsiyalar: [K11]
 
 Energetika vazirligi 2025-yilda nodavlat notijorat tashkilotlari (NNT) o'rtasida ijtimoiy buyurtma tanlovini e'lon qilgan. Maqsad — aholining energiya samaradorligi va energiya tejash haqidagi bilimini oshirish ([e'lon](https://gov.uz/oz/minenergy/sections/view/63585)). Hujjatlar 2025-yil 10-iyundan 10-iyulgacha olingan. **Hozir ochiq tanlov ko'rinmadi**: 2026-yilda takrorlangani tasdiqlanmagan.
 
-Sahifaning faqat qidiruvda chiqqan parchalari ko'rildi, shuning uchun ishonch past.
+Sahifaning faqat qidiruvda chiqqan parchalari ko'rildi (29-dekabrda qayta, maqsad bir xil, yangi e'lon chiqmadi), shuning uchun ishonch past.
 
 ## Kim ariza bera oladi
 

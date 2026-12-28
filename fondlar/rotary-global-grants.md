@@ -29,7 +29,7 @@ konsepsiyalar: [K01, K12]
 
 ## Qisqacha
 
-Rotary jamg'armasi (The Rotary Foundation) «global grant» deb ataladigan grantlar beradi. Rasmiy maqoladagi misol bizga yaqin: AQShning Kaliforniya shtatida xavf ostidagi yoshlar uchun avtomobil ta'mirlash kursining birinchi uch yili 56 000 dollardan ko'p global grant bilan qoplangan ([Rotary maqolasi, 2024-yil 1-fevral](https://www.rotary.org/en/articles/2024/02/classic-car-repair-program-opens-path-risk-youth)). **Hal qiluvchi savol: O'zbekistonda Rotary klubi bormi.** Javob hozircha yo'q.
+Rotary jamg'armasi (The Rotary Foundation) «global grant» deb ataladigan grantlar beradi. Rasmiy maqoladagi misol bizga yaqin: AQShning Kaliforniya shtatida xavf ostidagi yoshlar uchun avtomobil ta'mirlash kursining birinchi uch yili 56 000 dollardan ko'p global grant bilan qoplangan ([Rotary maqolasi, 2024-yil 1-fevral](https://www.rotary.org/en/articles/2024/02/classic-car-repair-program-opens-path-risk-youth)). **Hal qiluvchi savol: O'zbekistonda Rotary klubi bormi.** Bu savolga hali javob topilmadi.
 
 ## Kim ariza bera oladi
 

@@ -10,9 +10,10 @@ ariza_beruvchi_mos: noaniq
 muddat_turi: yopiq
 manbalar:
   - "https://www.ungm.org/Public/Notice/315237"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 holat: yopiq
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: null
 ---
 

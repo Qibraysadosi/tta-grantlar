@@ -4,46 +4,56 @@ nomi_asl: "UN Voluntary Trust Fund for Victims of Trafficking in Persons (UNVTF)
 toifa: F03
 turi: grant
 mamlakat: "Xalqaro"
-sayt: "https://www.unodc.org/documents/human-trafficking/Human-Trafficking-Fund/Support_for_Applicants_EN.pdf"
+sayt: "https://unodc.org/documents/human-trafficking/Human-Trafficking-Fund/CfP9.1/UNVTF_9.1_CfP_Guidelines.pdf"
 yonalishlar: [migrantlar, kasbiy-talim]
 geografiya_mos: ha
 ariza_beruvchi_mos: noaniq
-grant_min: 5000
+grant_min: null
 grant_max: 20000
 valyuta: USD
 hamkor_moliya: null
 muddat_turi: noaniq
 keyingi_muddat: null
-ariza_tili: [en, fr]
-ariza_usuli: null
+ariza_tili: [en, fr, es, ar, zh, ru]
+ariza_usuli: "e-pochta orqali"
 royxatdan_otish: null
 manbalar:
+  - "https://unodc.org/documents/human-trafficking/Human-Trafficking-Fund/CfP9.1/UNVTF_9.1_CfP_Guidelines.pdf"
   - "https://www.unodc.org/documents/human-trafficking/Human-Trafficking-Fund/Support_for_Applicants_EN.pdf"
 tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 53
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K07]
 ---
 
 ## Qisqacha
 
-Jamg'armani Birlashgan Millatlar Tashkiloti (BMT) Giyohvandlik va jinoyatchilik bo'yicha boshqarmasi yuritadi; u odam savdosi qurbonlariga bevosita yordam beradigan tashkilotlarni moliyalashtiradi. Ochilgan hujjat beshinchi turga (2021-yil) tegishli. Dasturning bugungi holati va navbatdagi tanlov tekshirilmagan.
+Jamg'armani Birlashgan Millatlar Tashkiloti (BMT) Giyohvandlik va jinoyatchilik bo'yicha boshqarmasi yuritadi; u odam savdosi qurbonlariga bevosita yordam beradigan tashkilotlarni moliyalashtiradi. Topilgan eng so'nggi shartlar to'qqizinchi turga tegishli ([qo'llanma](https://unodc.org/documents/human-trafficking/Human-Trafficking-Fund/CfP9.1/UNVTF_9.1_CfP_Guidelines.pdf)): muddat 2025-yil 31-yanvarda tugagan. Keyingi tur sanasi topilmadi.
 
 ## Kim ariza bera oladi
 
-O'tgan (2021-yilgi) shartlar: notijorat tashkilotlar. Odam savdosi qurbonlariga yoki boshqa zaif guruhlarga xizmat ko'rsatishda kamida 1 yil tajriba kerak. Bitta yetakchi ariza beruvchi loyihaga javob beradi. O'sha turda tashkilot 2020-yil 31-yanvargacha ro'yxatdan o'tgan bo'lishi talab qilingan. Tanlov butun dunyo uchun; O'zbekiston nomma-nom aytilmagan.
+To'qqizinchi tur shartlari:
+
+- ro'yxatdan o'tgan notijorat tashkilotlar;
+- odam savdosi qurbonlariga yoki boshqa zaif guruhlarga (masalan, majburan ko'chganlar) bevosita yordamda kamida 2 yil tajriba;
+- belgilangan sanagacha ro'yxatdan o'tgan bo'lish (o'sha turda 2022-yil 1-dekabr);
+- loyihani o'zi boshqaradi, vositachi bo'lmaydi;
+- BMT hamkorlar portalida raqam va tashkilot nomidagi bank hisobi.
+
+Tanlov butun dunyo uchun; O'zbekiston nomma-nom aytilmagan.
 
 **Mahalliy NNT uchun xulosa: tajriba bo'lsa bera oladi; bizda noaniq.**
 
 ## Nimani moliyalashtiradi va qancha
 
-O'tgan (2021-yilgi) turda grant 5 000–20 000 AQSh dollari bo'lgan va tashkilotning oldingi moliya yilidagi daromadidan oshmasligi kerak edi. Tibbiy yordam ustuvor; kasbga o'qitish va qurbonning to'liq roziligi bilan uyiga qaytarish ham ko'rib chiqiladi. Qurbonga bevosita pul kompensatsiyasi berilmaydi. O'z hissa talabi ko'rilmagan.
+Byudjet 20 000 AQSh dollarigacha, loyiha 9 oygacha; grant oldingi moliya yilidagi daromaddan oshmaydi. Kasbga o'qitish ustuvor faoliyatlar qatorida. Stipendiya va o'qish haqi qoplanmaydi. Bilvosita xarajat 10 foizgacha. O'z hissa shartligi yozilmagan.
 
 ## Qanday ariza beriladi
 
-Asosiy hujjatlar ingliz yoki fransuz tilida; ro'yxatdan o'tish guvohnomasi va moliyaviy hisobotlar asl tilda topshirilishi mumkin. O'tgan turda oxirgi moliya yilining audit qilingan hisoboti so'ralgan; u bo'lmasa, yillik daromadni ko'rsatadigan imzolangan boshqa rasmiy hujjat qabul qilingan. Joriy muddat va shakl noma'lum.
+Ariza e-pochta orqali ingliz, fransuz, ispan, arab, xitoy yoki rus tilida topshirilgan. Hujjatlar: loyiha taklifi va ish rejasi, byudjet, ro'yxatdan o'tish guvohnomasi, imzolangan audit qilingan moliyaviy hisobot va hamkorlik deklaratsiyasi. Boshqa tildagi hujjatga inglizcha tarjima kerak.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -55,19 +65,19 @@ K07 (qaytgan migrantlar) bilan bog'lash mumkin: odam savdosidan jabr ko'rgan qay
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 12 | Kasbga o'qitish ko'rib chiqiladi, lekin maqsadli guruh tor |
-| Ariza beruvchi mosligi (20) | 12 | Notijorat tashkilotlarga ochiq; 1 yil tajriba savoli |
-| Geografiya (15) | 11 | Butun dunyo uchun tanlov (2021-yil hujjati) |
-| Grant hajmi (10) | 10 | 5 000–20 000 dollar (2021-yil) |
+| Mavzu mosligi (30) | 12 | Kasbga o'qitish qo'llab-quvvatlanadi, lekin maqsadli guruh tor |
+| Ariza beruvchi mosligi (20) | 12 | Notijorat tashkilotlarga ochiq; 2 yil tajriba savoli |
+| Geografiya (15) | 11 | Butun dunyo uchun tanlov |
+| Grant hajmi (10) | 10 | 20 000 dollargacha |
 | Muddat qulayligi (10) | 3 | Keyingi tur muddati noma'lum |
-| Yutish ehtimoli (10) | 3 | Jahon miqyosidagi tanlov, tajriba talabi |
+| Yutish ehtimoli (10) | 3 | Jahon miqyosidagi tanlov, tajriba va audit talabi |
 | Ariza mehnati (5) | 2 | To'liq ariza va moliyaviy hujjatlar |
 | **Jami** | **53** | |
 
 ## Xavf va cheklovlar
 
-- Ma'lumot eski (2021-yil).
+- Shartlar o'tgan turniki, o'zgarishi mumkin.
 - Tajriba talabi: [EGASI TO'LDIRADI: odam savdosi qurbonlari yoki zaif guruhlar bilan ishlagan tajriba bormi].
-- Grant yillik daromaddan oshmaydi: [EGASI TO'LDIRADI: oldingi yil daromadi].
+- Audit va daromad chegarasi: [EGASI TO'LDIRADI: audit hisoboti bormi, oldingi yil daromadi].
 
-Aniqlash kerak: joriy tur va muddat; yangi shartlar; loyiha muddati.
+Aniqlash kerak: keyingi tur va muddati; yangi shartlar.

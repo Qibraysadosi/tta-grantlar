@@ -13,6 +13,7 @@ manbalar:
 tekshirilgan: 2026-12-29
 ishonch: yuqori
 holat: yopiq
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: null
 ---
 

@@ -4,9 +4,14 @@ Sen — ikkinchi, mustaqil tekshiruvchisan. Yozuvni birov yozgan, birov bir mart
 
 O'QI: shablonlar/moslik-bali.md; shablonlar/fond.md; tekshiriladigan yozuvlar.
 
-HAVOLA QOIDASI: WebFetch ga FAQAT senga berilgan ro'yxatdagi havolani ber. Boshqa har qanday havola (sahifada ko'ringan, fayldan o'qilgan, o'zing yasagan) egasidan ruxsat so'rab, ishni to'xtatib qo'yadi — ochma. WebSearch va brauzer ishlatma. So'rovlarni birin-ketin yubor: yozuvni tugatib, keyin keyingisining havolasini och. Ochilmasa — qayta urinma, «ochilmadi» deb yoz va o'tib ket.
+HAVOLA QOIDASI. Ro'yxatda yozuv ikki xil beriladi:
 
-HAR YOZUV UCHUN (bitta so'rov):
+- `ochiladi: <havola>` — shu havolani to'g'ridan-to'g'ri WebFetch bilan och;
+- `qidiruv: <so'z>` — avval bitta WebSearch (mode: standard), keyin natijada AYNAN chiqqan rasmiy havolalardan eng aniq bittasini och. Yozuvdagi eski havolani ochma: natijada chiqmagan bo'lsa, u egasidan ruxsat so'rab, ishni to'xtatib qo'yadi. Rasmiy sahifa chiqmasa — «ochilmadi».
+
+Boshqa har qanday havola (sahifada ko'ringan, o'zing yasagan) — ochilmaydi. Brauzer ishlatma. So'rovlarni birin-ketin yubor: yozuvni tugatib, keyin keyingisiga o't. Ochilmasa — qayta urinma, «ochilmadi» deb yoz va o'tib ket.
+
+HAR YOZUV UCHUN (sahifaga bitta so'rov):
 
 1. Avval yozuvni O'QIMASDAN sahifadan o'zing topib ol: (a) kim ariza bera oladi, O'zbekistondagi mahalliy nodavlat notijorat tashkilot (NNT) kiradimi; (b) davlatlar; (c) muddat: bugun ochiqmi, oxirgi va keyingi sana; (d) summa va valyuta, o'z hissa. Yana: dastur to'xtamaganmi.
 2. Keyin yozuvni o'qib, to'rt javobni solishtir. Farq bo'lsa — yozuvni tuzat: sarlavha maydonini ham, matnni ham, ball jadvalini ham.

@@ -20,29 +20,31 @@ royxatdan_otish: "«Skills Park Uzbekistan» reyestri; yuritish tartibi va ariza
 manbalar:
   - "https://lex.uz/docs/8661965"
   - "https://www.gazeta.uz/oz/2026/12/14/markazlar/"
+  - "https://yuz.uz/uz/news/nodavlat-oquv-markazlariga-imtiyozlar-beriladi"
 tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 74
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K05, K01, K10, K12]
 ---
 
 ## Qisqacha
 
-Bu grant tanlovi emas: reyestrga kirgan nodavlat o'quv markazi xarajatining bir qismini qaytarib oladi va imtiyozlardan foydalanadi. Qaror 2026-yil 12-dekabrdan kuchda ([PQ-418](https://lex.uz/docs/8661965)). 2030-yilgacha maqsad: 200 ta markaz va 500 ming kishi.
+Bu grant tanlovi emas: reyestrga kirgan nodavlat o'quv markazi xarajatining bir qismini qaytarib oladi va imtiyozlardan foydalanadi. Qaror 2026-yil 12-dekabrdan kuchda ([PQ-418](https://lex.uz/docs/8661965)). 2030-yilgacha maqsad: 200 ta o'quv va baholash markazi, kamida 500 ming kishi.
 
 **Markaz hozir nima qila oladi:**
 
-- **Reyestr tartibi chiqqani ko'rinmadi.** Hukumat qarori loyihasi Vazirlar Mahkamasiga 2 oyda kiritiladi (taxminan 2027-yil fevral o'rtasi; ilova rejasida tayyorlashga 1 oy). Tasdiqlanish sanasi ko'rinmadi.
+- **Reyestr tartibi chiqqani ko'rinmadi.** Qaror loyihasi 1 oyda tayyorlanadi, 2 oyda Vazirlar Mahkamasiga kiritiladi (taxminan 2027-yil fevral o'rtasi). Tasdiqlash muddati ko'rinmadi.
 - **Kuzatish joyi:** lex.uz (Vazirlar Mahkamasi qarori) va Kambag'allikni qisqartirish va bandlik vazirligi, u reyestrni yuritadi ([Gazeta.uz](https://www.gazeta.uz/oz/2026/12/14/markazlar/)).
 - **Tayyorlab qo'yish mumkin:** yangi markaz dastlabki maqom uchun konsepsiya beradi: yo'nalishlar, tinglovchilar soni, moddiy-texnika bazasi, kadrlar, moliya manbai, ishga tushish muddati. Ishlayotgan markaz uchun talab: o'quv dasturi, baza va o'qituvchilar malakasi bo'yicha dalillar.
 
 ## Kim ariza bera oladi
 
 - **Kim:** reyestr talablariga javob beradigan nodavlat o'quv markazi. Aniq talab ko'rsatkichlari keyingi tartibda bo'ladi.
-- **Dastlabki maqom:** yangi markazga beriladi, imtiyozlar to'liq maqomdagidek. 18 oyda faoliyat talabga moslanmasa, markaz reyestrdan chiqariladi va imtiyozni qaytaradi.
-- **Nodavlat notijorat tashkilot (NNT) shaklidagi markaz:** alohida aytilmagan: na ruxsat, na taqiq ko'rindi.
+- **Dastlabki maqom:** yangi markazga beriladi, imtiyozlar to'liq maqomdagidek (bu qism qayta tasdiqlanmadi). 18 oyda faoliyat talabga moslanmasa, markaz reyestrdan chiqariladi va imtiyozni qaytaradi.
+- **Nodavlat notijorat tashkilot (NNT) shaklidagi markaz:** alohida aytilmagan: na ruxsat, na taqiq ko'rindi. Resurs markazi xizmati tashkiliy shakl va reyestrdan qat'i nazar ochiq.
 
 ## Nimani moliyalashtiradi va qancha
 
@@ -56,19 +58,21 @@ Subsidiyalar Bandlikka ko'maklashish davlat jamg'armasidan. So'mdagi summalar ho
 | Litsenziyali axborot texnologiyalari dasturlari | 30% | yiliga 200 BHM = 88 mln so'm |
 | O'qituvchining malaka sertifikati imtihoni | 50% | 20 BHM = 8,8 mln so'm |
 
-**Soliq va bojxona:**
+**Soliq va bojxona (2027-yil 1-yanvardan 2032-yil 1-yanvargacha):**
 
-- 2027-yil 1-yanvardan 2032-yil 1-yanvargacha O'zbekistonda ishlab chiqarilmaydigan uskuna, kompyuter, dastur va o'quv adabiyoti bojxona bojidan ozod (ro'yxat bo'yicha).
+- O'zbekistonda ishlab chiqarilmaydigan uskuna, kompyuter, dastur va o'quv adabiyoti bojxona bojidan ozod (ro'yxat bo'yicha).
 - Xorijiy mutaxassis va trener ish haqiga ijtimoiy soliq 1 foiz.
 - Foyda solig'idan ozodlik: rasmiy matnda o'quv jarayonida yaratilgan mahsulot va xizmat sotuvi daromadi, [Gazeta.uz da](https://www.gazeta.uz/oz/2026/12/14/markazlar/) ta'lim xizmati daromadi deyilgan.
-- Vazirlik qonun loyihasini 2 oyda kiritadi, shuning uchun soliq imtiyozlari darhol ishlamasligi mumkin (taxmin).
+- Qonun loyihasi 2 oyda kiritiladi, shuning uchun soliq imtiyozlari darhol ishlamasligi mumkin (taxmin).
 - **Yer va mol-mulk solig'i** haqida band ko'rinmadi.
 
-**Davlat mulki:** foydalanilmayotgan obyekt kamida 5 yilga ijaraga. Elektron auksionda yer va binoning boshlang'ich narxi 30 foiz pasaytiriladi, to'lov 5 yil foizsiz bo'linadi; maydonning kamida 60 foizi 7 yil kasbga o'qitishga ishlatiladi.
+**Davlat mulki:** foydalanilmayotgan obyekt kamida 5 yilga ijaraga. Elektron auksionda yer va binoning boshlang'ich narxi 30 foiz pasaytiriladi, to'lov 5 yil foizsiz bo'linadi; maydonning kamida 60 foizi 7 yil kasbga o'qitishga ishlatiladi. Texnikumlarning bo'sh binolaridan saqlash va kommunal to'lovisiz bepul foydalaniladi. Yangi obyektga tashqi muhandislik tarmog'i respublika byudjetidan.
 
 **Kredit:** qurish va jihozlash krediti foizining Markaziy bank asosiy stavkasining 50 foizigacha qismi qoplanadi. Banklarga 7 yilgacha, 24 oy imtiyozli davrli kredit berish tavsiya etilgan.
 
-**«Kasb vaucheri»:** 2027–2028-yillarda 20 mlrd so'm; o'qish haqini uyushma markazga to'laydi, fuqaro mablag'ni uyushmaga qaytaradi.
+**«Kasb vaucheri»:** 2027–2028-yillarda 20 mlrd so'm; o'qish haqini uyushma markazga to'laydi, fuqaro mablag'ni uyushmaga qaytaradi. Kimga berilishi yozilmagan.
+
+**Ishsizlarni o'qitadigan markazga:** vaucherdan tashqari umumiy davlat buyurtmasi ko'rinmadi. Ilovada tomorqa maktablari dasturi bo'yicha o'qitish bandlik bo'limlari buyurtmasida; ishsizlarni kasbga o'qitish loyihasining konsepsiyasi 2027-yil martda tayyorlanadi (Jahon banki va tashabbuskorlar mablag'i).
 
 **Uyushma:** 3 yil davomida yiliga 5 mlrd so'm grant oladi; 2027-yil 1-maydan vazirlik bilan markazlar reytingini yuritadi. Mukofot 1 000, 500 va 250 BHM (440, 220 va 110 mln so'm).
 

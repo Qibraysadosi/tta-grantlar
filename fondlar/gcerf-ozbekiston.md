@@ -20,17 +20,18 @@ royxatdan_otish: null
 manbalar:
   - "https://www.gcerf.org/uzbekistan"
   - "https://www.gcerf.org/wp-content/uploads/2015/12/Call-for-EOI-Uzbekistan-PVE.pdf"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 49
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K06, K07]
 ---
 
 ## Qisqacha
 
-GCERF (Global Community Engagement and Resilience Fund) — zo'ravon ekstremizmning oldini olishga pul beradigan xalqaro fond. O'zbekiston 2024-yildan uning hamkor mamlakati, hozir uchta grant ishlayapti, jami 2,3 million dollar ([O'zbekiston sahifasi](https://www.gcerf.org/uzbekistan)). Ochiq tanlov yo'q. Pastdagi shartlar o'tgan yilgi: ular 2025-yil 15-oktabrda yopilgan tanlovdan olindi. Keyingisi qachon bo'lishi noma'lum, shu sababli ishonch past.
+GCERF (Global Community Engagement and Resilience Fund) — zo'ravon ekstremizmning oldini olishga pul beradigan xalqaro fond. O'zbekiston 2024-yildan uning hamkor mamlakati, hozir uchta grant ishlayapti, jami 2,3 million dollar ([O'zbekiston sahifasi](https://www.gcerf.org/uzbekistan), raqamlar 2026-yil mayda yangilangan). Hozir ochiq tanlov yo'q. Pastdagi shartlar o'tgan yilgi: ular 2025-yil 15-oktabrda yopilgan tanlovdan olindi. Keyingisi qachon bo'lishi noma'lum, shu sababli ishonch past.
 
 ## Kim ariza bera oladi
 
@@ -95,4 +96,4 @@ Eng yaqini — K06 (sun'iy intellekt savodxonligi) va K07 (qaytgan mehnat migran
 - **Tajriba va audit.** [EGASI TO'LDIRADI: shu mavzuda ish va audit hisoboti bormi].
 - **Chet el puli.** Olish [tartibi](../huquqiy/xorijiy-mablag-tartibi.md) yurist bilan ko'riladi.
 
-Aniqlash kerak: keyingi tanlov sanasi; joriy konsorsiumlarga yangi a'zo olinadimi; assotsiatsiya shakli to'g'ri keladimi; baholash mezonlari; o'z hissa; umumiy ariza qoidalari (gcerf.org/apply-for-grants ochilmadi).
+Aniqlash kerak: keyingi tanlov sanasi; joriy konsorsiumlarga yangi a'zo olinadimi; assotsiatsiya shakli to'g'ri keladimi; baholash mezonlari; o'z hissa; umumiy ariza qoidalari.

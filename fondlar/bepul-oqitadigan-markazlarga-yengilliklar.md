@@ -19,11 +19,13 @@ ariza_usuli: null
 royxatdan_otish: null
 manbalar:
   - "https://president.uz/oz/lists/view/8967"
-tekshirilgan: 2026-12-22
+  - "https://gov.uz/oz/news/view/136246"
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 61
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K12]
 ---
 
@@ -43,6 +45,7 @@ O'quv markazi: yoshlarni bepul o'qitsa. «Bepul» deganda vaucher yoki subsidiya
 
 - yer va mol-mulk solig'idan ozod qilish;
 - kommunal xarajatning 50 foizini qoplash;
+- o'qituvchi uchun to'langan daromad solig'i va ijtimoiy soliqni qaytarish («keshbek»);
 - olis hududdagi markazga ijtimoiy soliq 1 foiz, o'qituvchi daromad solig'i 7,5 foiz (hozir ikkalasi ham 12 foiz);
 - O'quv markazlari uyushmasi a'zosiga bino ijaraga bergan tadbirkor shu ijara daromadi bo'yicha soliqdan ozod.
 

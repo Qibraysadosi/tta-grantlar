@@ -20,11 +20,12 @@ royxatdan_otish: null
 manbalar:
   - "https://solve.mit.edu/challenges/2027-global-learning-challenge"
   - "https://solve.mit.edu/how-to-apply"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 67
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K08]
 ---
 
@@ -90,6 +91,6 @@ K08 (o'zbek tilida ochiq onlayn kasb kurslari) eng yaqin: tanlov sekin internetd
 - **Mahsulot kerak, kurs emas.** Oddiy o'quv kursi texnologik yechim hisoblanmasligi mumkin.
 - **Natijamiz noma'lum.** UZTIRAning tayyor, o'lchangan natijasi hozir ma'lum emas; platforma hamkor markazlarniki.
 - **Safar.** G'oliblar aprelda Kembrijga, sentabrda Nyu-Yorkka to'rt kundan boradi (ikkalasi AQShda). Yo'l xarajatini kim to'lashi yozilmagan.
-- **Shartlar to'liq tasdiqlanmagan.** Kim ariza bera olishi, mamlakat cheklovi va summalar tanlov sahifasining to'liq matnidan hali qayta tekshirilmagan, shuning uchun ishonch past.
+- **Shartlar to'liq tasdiqlanmagan.** Qayta tekshiruvda tanlov sahifasining saqlangan nusxasida (2026-yil 27-oktabr) faqat qabul sanalari ko'rindi. Uchinchi tomon saytlari qolganini tasdiqlaydi: notijorat va tijorat jamoalari har qanday davlatdan, kamida prototip, har jamoaga 10 000 dollar, qabul 6-noyabrda yopilgan, ariza inglizcha ([masalan](https://granthub.org.ua/en/grants/mit-solve-2027-global-challenges)). Rasmiy matn to'liq ochilmagani uchun ishonch past.
 
 Aniqlash kerak: keyingi davr sanasi; 75 000, 100 000 va 150 000 dollarlik mukofot jami summami yoki har bir jamoagami; O'zbekiston jamoasiga cheklov bormi va ariza tili (qarash joyi — [Become a Solver](https://solve.mit.edu/innovators/become-a-solver) va [foydalanish shartlari](https://solve.mit.edu/terms-of-service) sahifalari); safar xarajati; bandlikka yaqinroq [Economic Prosperity tanlovi](https://solve.mit.edu/challenges/2027-global-economic-prosperity-challenge) shartlari.

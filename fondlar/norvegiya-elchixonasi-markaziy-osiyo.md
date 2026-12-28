@@ -18,18 +18,20 @@ ariza_tili: [noaniq]
 ariza_usuli: null
 royxatdan_otish: null
 manbalar:
+  - "https://nhc.no/?p=27885"
   - "https://www.norway.no/en/kazakhstan/"
 tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 29
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-Ochilgan sahifa Norvegiyaning Qozog'iston bo'yicha rasmiy sahifasi. Unda Qozog'iston bilan aloqalar Norvegiyada o'tiradigan elchi orqali yuritilishi va Osloda Markaziy Osiyo bo'yicha elchi borligi ko'rsatilgan. NNT uchun grant dasturi haqida hech narsa yozilmagan.
+Ochilgan sahifa Norvegiyaning Qozog'iston bo'yicha rasmiy sahifasi. Unda Qozog'iston bilan aloqalar Norvegiyada o'tiradigan elchi orqali yuritilishi va Osloda Markaziy Osiyo bo'yicha elchi borligi ko'rsatilgan. NNT uchun grant dasturi haqida hech narsa yozilmagan. Elchixonaning grant dasturi qidiruvda ham topilmadi.
 
 ## Kim ariza bera oladi
 
@@ -40,6 +42,8 @@ Ariza beruvchi shartlari ko'rilmadi. Sahifa O'zbekistonni qamrab olishini ham ay
 ## Nimani moliyalashtiradi va qancha
 
 Mavzular, summa, muddat, o'z hissa va taqiqlangan xarajatlar ko'rinmadi. Kichik grant chaqirig'i ham topilmadi. Sarlavhadagi fuqarolik jamiyati yo'nalishi shartli qo'yilgan: sahifa buni tasdiqlamaydi.
+
+Alohida dastur bor, lekin u elchixonaniki emas: Norvegiya Xelsinki qo'mitasi (inson huquqlari tashkiloti) Markaziy Osiyoga, jumladan O'zbekistonga, 500–9 999 AQSh dollarlik kichik grantlar e'lon qilgan ([qo'mita sahifasi](https://nhc.no/?p=27885)). Mavzusi — inson huquqlari va demokratiya; muddat 2026-yil 15-yanvarda tugagan.
 
 ## Qanday ariza beriladi
 

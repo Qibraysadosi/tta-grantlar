@@ -13,9 +13,10 @@ manbalar:
 tekshirilgan: 2026-12-29
 ishonch: orta
 holat: yopiq
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: null
 ---
 
 ## Qisqacha
 
-Farmonning birinchi matnida 2023-yildan qishloq ayollarini kasbga o'qitish loyihalari uchun nodavlat tashkilotlarga har yili 7 000 bazaviy hisoblash miqdorigacha grant va buning uchun kamida 50 mlrd so'm ko'zda tutilgan edi. [Joriy matnda](https://lex.uz/uz/docs/-5899498) bu gap ko'rinmadi: 8-bandning shu qismi 2024-yil 27-dekabrdagi PF-227-son farmon bilan almashtirilgan, o'rnida qishloq ayollari uchun o'quv xonasi haqidagi talab turibdi. 2022-yilgi yangiliklarda bu grant hamon uchraydi — unga tayanib reja tuzmang. Yaqin imkoniyatlar: [«Ayollar daftari» granti](daftar-jamgarmalari-loyiha-grantlari.md) va [ijtimoiy buyurtma](jamoat-fondi-ijtimoiy-buyurtma.md).
+Farmonning birinchi matnida 2023-yildan qishloq ayollarini kasbga o'qitish loyihalari uchun nodavlat tashkilotlarga har yili 7 000 bazaviy hisoblash miqdorigacha grant va buning uchun kamida 50 mlrd so'm ko'zda tutilgani yozib olingan (oldingi tahrir 2026-12-29 dagi tekshiruvda ochilmadi). [Joriy matnda](https://lex.uz/uz/docs/-5899498) bunday grant ko'rinmadi: 8-bandning ikkinchi–to'rtinchi xatboshilari 2024-yil 27-dekabrdagi PF-227-son farmon bilan almashtirilgan. Bandda faqat 2022-yilda shunday tashkilotlarga 17,1 milliard so'm grant ajratilgani ma'lumot sifatida qayd etilgan, shu eski raqamlarga tayanib reja tuzmang. Yaqin imkoniyatlar: [«Ayollar daftari» granti](daftar-jamgarmalari-loyiha-grantlari.md) va [ijtimoiy buyurtma](jamoat-fondi-ijtimoiy-buyurtma.md).

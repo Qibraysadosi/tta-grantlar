@@ -10,9 +10,10 @@ ariza_beruvchi_mos: yoq
 muddat_turi: noaniq
 manbalar:
   - "https://www.light-for-the-world.org/our-work/project-countries/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: null
 ---
 

@@ -20,11 +20,12 @@ royxatdan_otish: null
 manbalar:
   - "https://www.britishcouncil.org.ua/sites/default/files/disability_inclusion_partnerships_call_guidance_2026.pdf"
   - "https://www.britishcouncil.uz/en/programmes/education-society"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 61
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K02]
 ---
 
@@ -75,7 +76,7 @@ Kurs: Markaziy bank, 2026-12-22.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-DIP 2024- va 2025-yillarda ham o'tgan. 2025-yilgi loyihalar orasida O'zbekiston bilan qilingani bor; Qozog'iston, Qirg'iziston va Tojikiston uchramaydi ([yo'riqnoma, 2-ilova](https://www.britishcouncil.org.ua/sites/default/files/disability_inclusion_partnerships_call_guidance_2026.pdf)).
+DIP 2024- va 2025-yillarda ham o'tgan. 2025-yilgi loyihalardan ikkitasi O'zbekiston bilan qilingan; Qozog'iston, Qirg'iziston va Tojikiston uchramaydi ([yo'riqnoma, 2-ilova](https://www.britishcouncil.org.ua/sites/default/files/disability_inclusion_partnerships_call_guidance_2026.pdf)).
 
 ## UZTIRA uchun
 

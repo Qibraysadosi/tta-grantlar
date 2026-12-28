@@ -11,9 +11,10 @@ muddat_turi: yopiq
 manbalar:
   - "https://iucn.org/node/46757?language=en"
   - "https://iucn.org/sites/default/files/2026-08/Program%20Announcement%20-%20Flyer%20English%20%2807.14.26%29.pdf"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: yuqori
 holat: yopiq
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: 2027-06
 ---
 

@@ -15,8 +15,8 @@ Tartib yuqoridan pastga; bir bosqich ichidagi bandlar parallel bajariladi. Band 
 - [x] G1-04 — tashkilot/royxatdan-otish/: asosiy portallar bo'yicha yo'riqnomalar
 
 ## G2 — fondlar bazasi: kenglik (har toifada kamida 30 yozuv)
-- [ ] G2-F01 — O'zbekiston ichki manbalari
-- [ ] G2-F02 — Elchixonalar va hukumat agentliklari
+- [x] G2-F01 — O'zbekiston ichki manbalari
+- [x] G2-F02 — Elchixonalar va hukumat agentliklari
 - [ ] G2-F03 — BMT va xalqaro moliya institutlari
 - [ ] G2-F04 — Yevropa
 - [ ] G2-F05 — Osiyo donorlari
@@ -25,7 +25,7 @@ Tartib yuqoridan pastga; bir bosqich ichidagi bandlar parallel bajariladi. Band 
 - [ ] G2-F08 — Korporativ va texnologik dasturlar
 - [ ] G2-F09 — Ixtisoslashgan fondlar: nogironlik, ayollar, yoshlar
 - [ ] G2-F10 — Mukofot va tanlovlar
-- [ ] G2-F11 — Konsorsium imkoniyatlari
+- [x] G2-F11 — Konsorsium imkoniyatlari
 
 ## G3 — chuqurlik
 - [ ] G3-01 — eng yuqori ballli 100 ta yozuvni ikkinchi, mustaqil tekshiruv

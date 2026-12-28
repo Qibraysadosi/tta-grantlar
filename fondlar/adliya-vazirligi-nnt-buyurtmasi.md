@@ -11,9 +11,11 @@ muddat_turi: yopiq
 manbalar:
   - "https://e-ngo.uz/front/grand/application/view/22"
   - "https://e-ngo.uz/front/grand/application/list/0"
-tekshirilgan: 2026-12-22
+  - "https://nnt.adliya.uz/front/grand/application/view/22"
+tekshirilgan: 2026-12-29
 ishonch: orta
 holat: yopiq
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: 2027-07
 ---
 

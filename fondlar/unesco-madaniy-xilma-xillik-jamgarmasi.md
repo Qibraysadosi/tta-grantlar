@@ -9,21 +9,23 @@ yonalishlar: [fuqarolik-jamiyati]
 geografiya_mos: noaniq
 ariza_beruvchi_mos: noaniq
 grant_min: null
-grant_max: null
-valyuta: null
+grant_max: 100000
+valyuta: USD
 hamkor_moliya: null
 muddat_turi: noaniq
 keyingi_muddat: null
-ariza_tili: [noaniq]
-ariza_usuli: null
+ariza_tili: [en, fr]
+ariza_usuli: "onlayn hisob orqali"
 royxatdan_otish: null
 manbalar:
+  - "https://en.unesco.org/creativity/ifcd/apply"
   - "https://www.unesco.org/creativity/en/international-fund-cultural-diversity"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 33
+moslik_bali: 41
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -33,17 +35,23 @@ Birlashgan Millatlar Tashkilotining Ta'lim, fan va madaniyat tashkiloti (UNESCO)
 
 ## Kim ariza bera oladi
 
-Dastur sahifasida kim ariza bera olishi, jumladan nodavlat notijorat tashkilotlari (NNT) uchun shartlar, tasdiqlanmadi. O'zbekiston kirishi ko'rsatilmagan.
+[Ariza sahifasi](https://en.unesco.org/creativity/ifcd/apply) 2021-yilgi 12-tanlovga tegishli. Unga ko'ra uch toifa ariza beradi:
 
-**Mahalliy NNT uchun xulosa: noaniq.**
+- mos mamlakatlarning davlat organlari va muassasalari;
+- mos mamlakatlarning nodavlat notijorat tashkilotlari (NNT);
+- UNESCOning 2005-yilgi madaniy ifodalar xilma-xilligi konvensiyasiga a'zo davlatlarda ro'yxatdan o'tgan xalqaro NNTlar.
+
+Mos mamlakat — shu konvensiyaga a'zo rivojlanayotgan davlat. Sahifada mamlakatlar ro'yxati yo'q, O'zbekiston kirishi tasdiqlanmadi.
+
+**Mahalliy NNT uchun xulosa: noaniq** — O'zbekiston konvensiyaga a'zo bo'lsagina ochiladi.
 
 ## Nimani moliyalashtiradi va qancha
 
-Asosiy yo'nalish madaniyat. Bitta loyihaga beriladigan summa, loyiha muddati, ruxsat etilmagan xarajatlar va o'z hissa talabi ko'rilmadi.
+Yo'nalish — madaniyat. O'sha tanlovda bitta loyihaga ko'pi bilan 100 000 AQSh dollari, muddati 12–24 oy. O'z hissa talabi ko'rilmadi.
 
 ## Qanday ariza beriladi
 
-Ariza tartibi, shakli, tili, hujjatlar va qaror muddati ko'rilmadi. Sahifa savollar uchun convention2005.ifcd@unesco.org manzilini ko'rsatgan.
+Hujjatlar yuklab olinadi va onlayn hisob orqali ingliz yoki fransuz tilida topshiriladi. O'sha tanlov muddati 2021-yil 16-iyunda tugagan. Joriy shartlar va muddat ko'rilmadi.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -56,16 +64,16 @@ Mos konsepsiya yo'q: assotsiatsiyaning asosiy mavzulari kasbiy ta'lim va bandlik
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 8 | Madaniyat sohasi; bizning mavzularga faqat bilvosita bog'lanadi |
-| Ariza beruvchi mosligi (20) | 6 | Ariza beruvchi sharti sahifada tasdiqlanmadi |
+| Ariza beruvchi mosligi (20) | 12 | Mos mamlakat NNTlari ariza beradi (2021-yil) |
 | Geografiya (15) | 6 | Rivojlanayotgan mamlakatlar deyilgan; O'zbekiston holati noaniq |
-| Grant hajmi (10) | 5 | Loyiha summasi ko'rilmadi |
+| Grant hajmi (10) | 7 | 100 000 dollargacha (2021-yil) |
 | Muddat qulayligi (10) | 4 | Joriy muddat noaniq |
 | Yutish ehtimoli (10) | 2 | Jahon miqyosidagi tanlov |
-| Ariza mehnati (5) | 2 | Tartib ko'rilmadi; to'liq loyiha arizasi kutiladi (taxmin) |
-| **Jami** | **33** | |
+| Ariza mehnati (5) | 2 | Onlayn loyiha arizasi va hujjatlar; hajmi taxmin |
+| **Jami** | **41** | |
 
 ## Xavf va cheklovlar
 
 - Loyiha madaniyat sohasiga bog'lanmasa, ariza mos kelmaydi.
 
-Aniqlash kerak: O'zbekiston qatnasha olishi (UNESCOning 2005-yilgi madaniy ifodalar xilma-xilligi konvensiyasiga a'zoligi); NNT uchun shartlar; summa; o'z hissa; muddat; ariza tili va shakli.
+Aniqlash kerak: O'zbekiston qatnasha olishi (UNESCOning 2005-yilgi madaniy ifodalar xilma-xilligi konvensiyasiga a'zoligi); joriy shartlar va summa; o'z hissa; muddat.

@@ -15,60 +15,73 @@ hamkor_moliya: null
 muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [noaniq]
-ariza_usuli: null
+ariza_usuli: "onlayn shakl, keyin a'zolik guruhi bilan uchrashuv"
 royxatdan_otish: null
 manbalar:
+  - "https://youthbusiness.org/become-a-member/"
   - "https://youthbusiness.org/blog/news/growing-our-network-growing-our-impact/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 43
+moslik_bali: 51
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K12]
 ---
 
 ## Qisqacha
 
-Youth Business International (YBI) — yosh tadbirkorlarga yordam beradigan tashkilotlarning xalqaro tarmog'i. Bu grant tanlovi emas, a'zolik. 2024-yil 22-apreldagi xabarga ko'ra, tarmoqda olti qit'adan 60 dan ortiq a'zo bor, maqsad — 80 taga yetkazish ([xabar](https://youthbusiness.org/blog/news/growing-our-network-growing-our-impact/)). Unda O'zbekiston va Markaziy Osiyodan a'zo yoki hamkor tilga olinmagan. A'zolik shartlari ham yozilmagan, shu sababli ishonch past.
+Youth Business International (YBI) — yosh tadbirkorlarga yordam beradigan tashkilotlarning xalqaro tarmog'i. Bu grant tanlovi emas, pullik a'zolik. 2024-yil 22-apreldagi xabarga ko'ra, tarmoqda olti qit'adan 60 dan ortiq a'zo bor, maqsad — 80 taga yetkazish ([xabar](https://youthbusiness.org/blog/news/growing-our-network-growing-our-impact/)). [A'zolik sahifasi](https://youthbusiness.org/become-a-member/) ishlayapti (2026-yil iyunda yangilangan).
 
 ## Kim ariza bera oladi
 
-A'zolar — tadbirkorlikni qo'llab-quvvatlovchi tashkilotlar. Ular yordam kam yetib boradigan yosh tadbirkorlar bilan ishlaydi ([xabar](https://youthbusiness.org/blog/news/growing-our-network-growing-our-impact/)). O'sha paytda qo'shilgan sakkizta yangi a'zo Germaniya, Fransiya, Janubiy Afrika va Ganadan edi.
+Shartlar ([a'zolik sahifasi](https://youthbusiness.org/become-a-member/)):
 
-Tashkilot shakli, tajriba yili, byudjet, audit va a'zolik to'lovi haqida xabarda ma'lumot yo'q.
+- ro'yxatdan o'tgan notijorat tashkilot, ijtimoiy korxona yoki ijtimoiy maqsadli tashkilot;
+- 18–35 yoshli tadbirkorlarga biznes boshlash, kengaytirish va davom ettirishda yordam beradi;
+- kamida 3 yil faoliyat yuritgan;
+- yiliga ikki marta natija ko'rsatkichlarini topshiradi va tarmoq ishida qatnashadi.
 
-**Mahalliy nodavlat notijorat tashkiloti (NNT) uchun xulosa: noaniq.**
+O'zbekiston yoki Markaziy Osiyo haqida sahifada gap yo'q.
+
+**Mahalliy nodavlat notijorat tashkiloti (NNT) uchun xulosa: noaniq** — tashkilot shakli mos, lekin 3 yillik ish va mamlakat cheklovi aniqlanishi kerak.
 
 ## Nimani moliyalashtiradi va qancha
 
-Pul miqdori ko'rsatilmagan. A'zolikning foydasi — tarmoq resurslari, boshqa a'zolar tajribasi va birgalikdagi ish ([xabar](https://youthbusiness.org/blog/news/growing-our-network-growing-our-impact/)). Tarmoqni qo'llab-quvvatlovchilar qatorida Bank of America, Accenture, Visa va Hogan Lovells bor. A'zolarga loyiha puli berilishi yoki berilmasligi aytilmagan.
+A'zolarga pul berilishi sahifada aytilmagan. Aksincha, yillik a'zolik haqi bor: tashkilotning yillik daromadi 750 000 dollardan kam bo'lsa 500 funt sterling (taxminan 7,7 mln so'm), shu summa va undan yuqori bo'lsa 1 000 funt. Yangi a'zo yilning qolgan qismiga mutanosib haq to'laydi.
+
+2024-yilgi [xabarga](https://youthbusiness.org/blog/news/growing-our-network-growing-our-impact/) ko'ra, a'zolik foydasi — tarmoq resurslari, boshqalar tajribasi va birgalikdagi ish.
 
 ## Qanday ariza beriladi
 
-Xabar qo'shilmoqchi bo'lganlarni [a'zolik sahifasiga](https://youthbusiness.org/become-a-member/) yo'naltiradi. Shakl, til, hujjatlar, qaror muddati va qabul hozir ochiqligi aniqlanmagan.
+1. Onlayn shakl to'ldiriladi.
+2. Mos kelganlar a'zolik guruhi bilan uchrashuvga chaqirilishi mumkin.
+3. Ma'qullansa, a'zolik shartnomasi imzolanadi, haq to'lanadi va tanishtiruv o'tiladi.
+
+Muddat, ariza tili va qabul hozir ochiqligi yozilmagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Topilmadi. To'liq [a'zolar ro'yxati](https://youthbusiness.org/blog/members/) alohida sahifada turadi.
+Topilmadi.
 
 ## UZTIRA uchun
 
-Mos konsepsiya — K12 (yoshlar bandligi va tadbirkorligi). A'zolik darhol pul bermaydi, foydasi — tajriba va xalqaro hamkorlar bilan tanishuv. Tarmoq tadbirkorlarga xizmat ko'rsatadigan tashkilotlardan iborat, shuning uchun shu sohadagi ish so'ralishi mumkin: [EGASI TO'LDIRADI: yosh tadbirkorlar bilan qilingan ishlar bormi].
+Mos konsepsiya — K12 (yoshlar bandligi va tadbirkorligi). A'zolik pul bermaydi, foydasi — tajriba va xalqaro hamkorlar. Yosh tadbirkorlar bilan ish talab qilinadi: [EGASI TO'LDIRADI: yosh tadbirkorlar bilan qilingan ishlar va necha yildan beri].
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 18 | Yoshlar tadbirkorligi K12 ga to'g'ri keladi; tarmoqning ishi biznesga yordam, kasb o'rgatish emas |
-| Ariza beruvchi mosligi (20) | 5 | Shartlar noma'lum; a'zolar tadbirkorlikni qo'llab-quvvatlovchi tashkilotlar |
-| Geografiya (15) | 6 | A'zolar olti qit'ada, Markaziy Osiyo tilga olinmagan |
-| Grant hajmi (10) | 5 | E'lon qilinmagan |
-| Muddat qulayligi (10) | 4 | Qabul vaqti noaniq; 2024-yilda tarmoq kengayayotgan edi |
-| Yutish ehtimoli (10) | 2 | Butun dunyodan 60 dan ortiq a'zo, saralash qattiq bo'lishi mumkin (taxmin) |
-| Ariza mehnati (5) | 3 | Tartib noma'lum, o'rtacha deb olindi (taxmin) |
-| **Jami** | **43** | |
+| Mavzu mosligi (30) | 18 | Yoshlar tadbirkorligi K12 ga to'g'ri keladi; kasb o'rgatish emas, biznesga yordam |
+| Ariza beruvchi mosligi (20) | 12 | Notijorat tashkilotga ochiq; 3 yillik faoliyat savoli |
+| Geografiya (15) | 6 | Mamlakatlar ro'yxati yoki cheklov sahifada yo'q |
+| Grant hajmi (10) | 5 | Grant e'lon qilinmagan |
+| Muddat qulayligi (10) | 4 | Qabul muddati yozilmagan |
+| Yutish ehtimoli (10) | 3 | 3 yillik tajriba va muntazam hisobot talabi |
+| Ariza mehnati (5) | 3 | Onlayn shakl, uchrashuv va shartnoma |
+| **Jami** | **51** | |
 
 ## Xavf va cheklovlar
 
-- **Pul va'da qilinmagan.** A'zolik uchun haq so'ralishi ham mumkin (taxmin).
-- **Ma'lumot eski.** Xabar 2024-yilga oid: a'zolar soni va qabul tartibi o'zgargan bo'lishi mumkin.
+- **Pul chiqimi.** Har yili a'zolik haqi to'lanadi.
+- **Hisobot yuki.** Ko'rsatkichlar yiliga ikki marta topshiriladi.
 
-Aniqlash kerak: O'zbekistonda a'zo yoki hamkor bormi; a'zolik shartlari, to'lovi va tili; qabul hozir ochiqmi; a'zolarga loyiha puli beriladimi.
+Aniqlash kerak: O'zbekiston tashkiloti qabul qilinadimi; O'zbekistonda a'zo bormi; audit talabi; ariza tili; qabul hozir ochiqmi; a'zolarga loyiha puli beriladimi.

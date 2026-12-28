@@ -15,22 +15,24 @@ hamkor_moliya: null
 muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [uz]
-ariza_usuli: "ochiq tanlov yozilmagan; Migratsiya agentligi ta'lim tashkiloti bilan to'g'ridan-to'g'ri shartnoma tuzadi"
+ariza_usuli: "ochiq tanlov yozilmagan; pul Migratsiya agentligi bilan shartnoma orqali o'tadi"
 royxatdan_otish: null
 manbalar:
   - "https://api-portal.gov.uz/uploads/130/2025/09/05/d86843fb-3505-e21f-031a-f9943f67d004_media_.pdf"
   - "https://gov.uz/oz/news/view/155956"
+  - "https://lex.uz/uz/docs/-7487706?ONDATE=22.04.2025+00"
 tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 63
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K07, K05]
 ---
 
 ## Qisqacha
 
-Bu — grant tanlovi emas, davlat jamg'armasi. U Migratsiya agentligi huzurida turadi va vaqtincha ishlash uchun xorijga ketayotgan fuqarolarni kasb va chet tiliga o'qitish xarajatini to'laydi ([jamg'arma nizomi](https://api-portal.gov.uz/uploads/130/2025/09/05/d86843fb-3505-e21f-031a-f9943f67d004_media_.pdf)). Nizomga ko'ra pul davlat va nodavlat ta'lim tashkilotlariga agentlik bilan shartnoma orqali o'tadi.
+Bu — grant tanlovi emas, davlat jamg'armasi. U Migratsiya agentligi huzurida turadi va vaqtincha ishlash uchun xorijga ketayotgan fuqarolarni kasb va chet tiliga o'qitish xarajatini to'laydi ([jamg'arma nizomi](https://api-portal.gov.uz/uploads/130/2025/09/05/d86843fb-3505-e21f-031a-f9943f67d004_media_.pdf)). Nizomga ko'ra pul davlat va nodavlat ta'lim tashkilotlariga agentlik bilan shartnoma orqali o'tadi. Nizom hukumatning [252-son qarori](https://lex.uz/uz/docs/-7487706?ONDATE=22.04.2025+00) (2025-yil 22-aprel) bilan tasdiqlangan, 6-ilova.
 
 **Tartib o'zgarishi mumkin:** 2026-yil aprelda Prezident huzuridagi yig'ilishda pulni o'quv markaziga emas, fuqaroning o'ziga berish taklif qilingan ([hukumat portali, 2026-yil 21-aprel](https://gov.uz/oz/news/view/155956)). Bu taklif qaror bo'lgani tekshirilmagan.
 
@@ -38,7 +40,7 @@ Bu — grant tanlovi emas, davlat jamg'armasi. U Migratsiya agentligi huzurida t
 
 Nizomda «nodavlat ta'lim tashkiloti» deyilgan. Bu — o'quv markazi; nodavlat notijorat tashkilot (NNT) alohida aytilmagan. Shuning uchun ijrochi hamkor markaz bo'ladi, UZTIRA esa loyihani muvofiqlashtiradi.
 
-Markaz qanday tanlanishi nizomda yozilmagan: ochiq tanlov ham, ariza shakli ham ko'rinmadi.
+Markaz qanday tanlanishi ko'rinmadi: ochiq tanlov ham, ariza shakli ham yozilmagan. Nizom jadvalida «to'g'ridan-to'g'ri shartnoma» faqat davlat ta'lim tashkilotlari yonida turgandek o'qiladi: nodavlat markaz uchun boshqa tartib bo'lishi mumkin (aniqlash kerak).
 
 **Mahalliy NNT uchun xulosa: faqat hamkor markaz orqali.**
 

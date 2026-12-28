@@ -19,11 +19,13 @@ ariza_usuli: "o'quv markazi 2plus6.uz da, yosh «Yonda» ilovasida ro'yxatdan o'
 royxatdan_otish: "markaz platformada ro'yxatdan o'tadi va kunlik elektron davomatga ulanadi"
 manbalar:
   - "https://2plus6.uz/"
-tekshirilgan: 2026-12-22
+  - "https://lex.uz/docs/-7759309"
+tekshirilgan: 2026-12-29
 ishonch: orta
-moslik_bali: 62
+moslik_bali: 61
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K12]
 ---
 
@@ -36,7 +38,8 @@ Muhim shart: yoshda **B2 dan past bo'lmagan, oxirgi 365 kunda olingan til sertif
 ## Kim ariza bera oladi
 
 - **Yosh:** 14–30 yosh, yuqoridagi sertifikat bilan, shu til bo'yicha oldin subsidiya olmagan.
-- **O'quv markazi:** platformada ro'yxatdan o'tgan, darsga qatnashuvni har kuni elektron qayd etadigan, agentlik tasdiqlagan markaz.
+- **O'quv markazi** ([632-son qaror](https://lex.uz/docs/-7759309)): litsenziyasi yoki xabarnomasi bor nodavlat ta'lim tashkiloti; binoga egalik yoki ijara hujjati; o'qituvchilarda kamida B2 sertifikati; kunlik davomatni yonda.uz bilan ulaydi; platformada ro'yxatdan o'tib, agentlik ro'yxatiga kiradi.
+- **Tillar:** ingliz, nemis, fransuz, yapon, koreys, xitoy; faqat oflayn darslar.
 
 **Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa:** o'zi emas, til kursi bor hamkor markaz orqali.
 
@@ -55,7 +58,7 @@ Saytda eski BHM bo'yicha summa turgan edi (1,5 BHM — 618 000 so'm).
 ## Qanday ariza beriladi
 
 1. Markaz [2plus6.uz](https://2plus6.uz/) da ro'yxatdan o'tadi, agentlik tekshiradi.
-2. Yosh «Yonda» ilovasida ariza beradi va markazni tanlaydi.
+2. Yosh «Yonda» ilovasida ariza beradi va markazni tanlaydi; markaz shartnomani 7 kunda tasdiqlaydi yoki rad etadi.
 3. Ikki oy o'z hisobidan o'qiydi, keyin subsidiya davomatga qarab har oy hisoblanadi.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
@@ -71,15 +74,15 @@ Hamkor markazda yuqori darajali ingliz tili guruhi bo'lsagina foydali. Nogironli
 | Mavzu mosligi (30) | 11 | Til kursi, B2 dan yuqori yoshlar: bizning asosiy guruhimiz emas |
 | Ariza beruvchi mosligi (20) | 9 | Faqat o'quv markazi orqali |
 | Geografiya (15) | 15 | O'zbekiston davlat dasturi |
-| Grant hajmi (10) | 9 | Bir yoshga olti oyda 5,28 mln so'mgacha |
+| Grant hajmi (10) | 8 | Bir yoshga olti oyda 5,28 mln so'mgacha |
 | Muddat qulayligi (10) | 9 | Ro'yxat ochiq, 20 ming o'rin to'lmagan |
 | Yutish ehtimoli (10) | 7 | Tanlov emas, shart bajarilsa beriladi |
 | Ariza mehnati (5) | 2 | Elektron davomat tizimiga ulanish kerak |
-| **Jami** | **62** | |
+| **Jami** | **61** | |
 
 ## Xavf va cheklovlar
 
 - Yillik 20 ming o'rin to'lsa, subsidiya keyingi yilgacha to'xtaydi.
-- Sayt sahifasining faqat qidiruvda chiqqan parchalari ko'rildi, 632-son qaror matni o'qilmagan.
+- Dastur saytining faqat qidiruvda chiqqan parchalari ko'rildi; 632-son qaror qisqa bayonda o'qildi.
 
-Aniqlash kerak: markazga qo'yiladigan to'liq talablar; davomat tizimi narxi; pul qancha vaqtda tushishi.
+Aniqlash kerak: davomat tizimi narxi; pul qancha vaqtda tushishi.

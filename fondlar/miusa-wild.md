@@ -13,9 +13,10 @@ manbalar:
 tekshirilgan: 2026-12-29
 ishonch: orta
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: null
 ---
 
 ## Qisqacha
 
-Bu AQShda o'tadigan uch haftalik yetakchilik dasturi; unga nogironligi bor ayollarning o'zi saralab olinadi. Rasmiy sahifaga ko'ra bu shaxsiy ishtirok dasturi, tashkilotga grant haqida gap yo'q, keyingi tur sanasi ham ko'rsatilmagan. Yangi tur e'lon qilinsa, UZTIRA tinglovchilariga ma'lumot sifatida yetkazish mumkin.
+Bu AQShda o'tadigan uch haftalik yetakchilik dasturi; unga nogironligi bor ayollarning o'zi saralab olinadi. Rasmiy sahifada ishtirokchilar sifatida ayollar tilga olingan, tashkilot qanday ariza berishi yozilmagan. Kichik boshlang'ich grantlar nomi eslatilgan, lekin kimga berilishi aytilmagan. Keyingi tur sanasi ham yo'q (sahifada ko'ringan eng so'nggi tadbir 2019-yilga oid). Yangi tur e'lon qilinsa, UZTIRA tinglovchilariga ma'lumot sifatida yetkazish mumkin.

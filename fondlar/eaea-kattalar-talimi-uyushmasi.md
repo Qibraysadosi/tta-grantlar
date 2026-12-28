@@ -4,7 +4,7 @@ nomi_asl: "European Association for the Education of Adults (EAEA)"
 toifa: F11
 turi: sheriklik
 mamlakat: null
-sayt: "https://eaea.org/"
+sayt: "https://eaea.org/our-members/how-to-join/"
 yonalishlar: [talim-innovatsiya, kasbiy-talim]
 geografiya_mos: noaniq
 ariza_beruvchi_mos: noaniq
@@ -12,51 +12,63 @@ grant_min: null
 grant_max: null
 valyuta: null
 hamkor_moliya: null
-muddat_turi: noaniq
+muddat_turi: doimiy
 keyingi_muddat: null
 ariza_tili: [noaniq]
-ariza_usuli: null
+ariza_usuli: "onlayn shakl"
 royxatdan_otish: null
 manbalar:
+  - "https://eaea.org/our-members/how-to-join/"
   - "https://eaea.org/"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 45
-mehnat_hajmi: orta
-holat: yangi
+moslik_bali: 62
+mehnat_hajmi: past
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K08]
 ---
 
 ## Qisqacha
-EAEA kattalar ta'limi bilan shug'ullanadigan tashkilotlarning Yevropa uyushmasi. Sayti ishlayapti: eng so'nggi yangiliklar 2026-yil dekabriga tegishli. Bu grant beruvchi fond emas, a'zolik tarmog'i sifatida ko'rib chiqildi.
+EAEA kattalar ta'limi bilan shug'ullanadigan tashkilotlarning Yevropa uyushmasi. Bu grant beruvchi fond emas, pullik a'zolik tarmog'i. A'zolik tartibi [rasmiy sahifada](https://eaea.org/our-members/how-to-join/) yozilgan (2026-yil avgustda yangilangan).
 
 ## Kim ariza bera oladi
-Bosh sahifada a'zo bo'lish shartlari yozilmagan. «Nega qo'shilish kerak» va «Qanday qo'shilish mumkin» bo'limlari borligi ko'rindi, ammo ularning matni ochilmadi. Yevropadan tashqaridagi, jumladan Markaziy Osiyodagi tashkilot a'zo bo'la olishi noma'lum. O'zbekistondagi nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.
+Ikki toifa bor:
+
+- **to'liq a'zo** — Yevropadagi milliy muvofiqlashtiruvchi yoki milliy tashkilotlar, ovoz beradi;
+- **assotsiatsiyalangan a'zo** — mahalliy, mintaqaviy va xalqaro tashkilotlar.
+
+Yevropadan tashqaridagi tashkilot qabul qilinishi ochiq yozilmagan. O'zbekistondagi nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.
 
 ## Nimani moliyalashtiradi va qancha
-Bosh sahifada grant, mablag' yoki a'zolik haqi miqdori ko'rsatilmagan. A'zolik nima berishi ham sanab o'tilmagan. Sherik topish xizmati yoki sanali ochiq tanlov ko'rinmadi. Shu sababli undan pul kutib bo'lmaydi; foydasi bor bo'lsa, u tajriba almashish va tanilish bo'lishi mumkin, lekin buni alohida tasdiqlash kerak.
+A'zolarga grant berilishi aytilmagan. Aksincha, yillik a'zolik haqi bor: 2026-yilda assotsiatsiyalangan a'zo uchun yillik aylanmasi 750 000 yevrodan kam bo'lsa 231 yevro (taxminan 3 mln so'm), kattaroq tashkilotlarga 924 yoki 1 502 yevro. Bank xarajatlari ham a'zo zimmasida. Haq har yili indekslanadi.
 
 ## Qanday ariza beriladi
-Bosh sahifada a'zolik qadamlari tasvirlanmagan. A'zolik arizasining shakli, tili, hujjatlari va muddati noma'lum. Egasi keyinroq uyushmaning a'zolik bo'limini o'qib, shartlarni aniqlashi mumkin.
+1. Onlayn ariza shakli to'ldiriladi.
+2. Ijroiya kengashi uni navbatdagi yig'ilishida ko'radi (yiliga 3–6 marta yig'iladi).
+3. Ma'qullangan tashkilot nomzod bo'ladi va axborot xizmatlaridan foydalanadi.
+4. Bosh assambleya tasdiqlagach, rasmiy a'zo bo'ladi.
+
+Muddat ko'rsatilmagan. Ariza tili aytilmagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
-Ko'rilgan sahifada O'zbekiston yoki Markaziy Osiyodan a'zo yoki oluvchi haqida ma'lumot topilmadi.
+O'zbekiston yoki Markaziy Osiyodan a'zo haqida ma'lumot topilmadi.
 
 ## UZTIRA uchun
-K01 (kasbga o'qitish) va K08 (onlayn kurslar) kattalar ta'limi mavzusiga yaqin. Hozircha bu yo'nalishni kuzatuvda saqlash kifoya: shartlar ma'lum bo'lmaguncha kuch sarflash tavsiya etilmaydi.
+K01 (kasbga o'qitish) va K08 (onlayn kurslar) kattalar ta'limi mavzusiga yaqin. Foyda — tajriba va tanilish (taxmin); pul kelmaydi, haq to'lanadi.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 20 | Kattalar ta'limi mavzusiga bevosita to'g'ri keladi |
-| Ariza beruvchi mosligi (20) | 6 | A'zolik sharti ko'rinmadi |
-| Geografiya (15) | 5 | Yevropa uyushmasi; tashqi a'zolar haqida ma'lumot yo'q |
-| Grant hajmi (10) | 5 | Pul beradigan dastur sifatida ko'rilmadi |
-| Muddat qulayligi (10) | 3 | Qabul muddati noaniq |
-| Yutish ehtimoli (10) | 3 | Dalil yo'q, ehtiyot bahosi |
-| Ariza mehnati (5) | 3 | Ariza hajmi noma'lum |
-| **Jami** | **45** | |
+| Ariza beruvchi mosligi (20) | 12 | Assotsiatsiyalangan a'zolik bor; Yevropadan tashqaridagilar haqida savol |
+| Geografiya (15) | 6 | Yevropa uyushmasi; tashqi a'zolar haqida aniq gap yo'q |
+| Grant hajmi (10) | 5 | Pul dasturi e'lon qilinmagan |
+| Muddat qulayligi (10) | 9 | Muddatsiz, kengash yiliga bir necha marta ko'radi |
+| Yutish ehtimoli (10) | 5 | Raqobat yoki tajriba talabi ko'rsatilmagan |
+| Ariza mehnati (5) | 5 | Bitta onlayn shakl |
+| **Jami** | **62** | |
 
 ## Xavf va cheklovlar
-Uyushma nomidan ko'rinishicha u Yevropaga yo'naltirilgan, shuning uchun tashqi tashkilotga a'zolik cheklangan bo'lishi mumkin. A'zolik haqi ham noma'lum.
+Ball a'zo bo'lish osonligini ko'rsatadi, pul imkoniyatini emas. Har yili haq to'lanadi.
 
-Aniqlash kerak: kim a'zo bo'la oladi, a'zolik haqi, a'zolik beradigan imkoniyatlar, ariza tartibi va muddati.
+Aniqlash kerak: O'zbekiston tashkiloti qabul qilinadimi; assotsiatsiyalangan a'zoga qanday huquqlar beriladi; ariza tili.
