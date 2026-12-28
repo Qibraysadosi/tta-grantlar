@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 73
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K05]
 ---
 
@@ -43,7 +44,7 @@ Onlayn shakl to'ldiriladi, boshqaruv kengashi 4–6 haftada ko'rib chiqadi, keyi
 Ko'rilgan sahifada O'zbekiston yoki Markaziy Osiyodan a'zo yoki oluvchi haqida ma'lumot topilmadi.
 
 ## UZTIRA uchun
-K01 (kasbga o'qitish) va K05 (malakani tan olish) uchun foydali: Erasmus+ loyihalarida sherik bo'ladigan Yevropa tashkilotlari bilan tanishish mumkin. Haq past yoki nol bo'lsa, urinib ko'rishga arziydi.
+K01 (kasbga o'qitish) va K05 (malakani tan olish) uchun foydali: Erasmus+ (Yevropa Ittifoqining ta'lim dasturi) loyihalari uchun Yevropa sheriklari bilan tanishish mumkin (taxmin). Haq past yoki nol bo'lsa, urinib ko'rishga arziydi.
 
 | Mezon | Ball | Dalil |
 |---|---|---|

@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 60
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K03, K04]
 ---
 
@@ -45,7 +46,7 @@ Grant summasi va o'z hissa talabi e'lon qilinmagan. Sahifada ko'rsatilgan ishlar
 - jamoaga asoslangan turizm: kichik bizneslarni kuchaytirish, Yevropa bozori bilan bog'lash, energiya tejash;
 - iqtisodiy rivojlanish uchun samarali boshqaruv;
 - xavf ostidagi va oilaviy zo'ravonlikdan jabr ko'rgan ayollarni himoya qilishda fuqarolik jamiyatini kuchaytirish;
-- Farg'ona vodiysida mahalladagi ayol yetakchilar bilan ish, Andijonda salomatlik mashg'ulotlari.
+- Farg'ona vodiysida mahalladagi ayol yetakchilar bilan ish, Andijonda jamoa salomatligini tahlil qilish yig'ini.
 
 Kasb ta'limi va yoshlar bo'yicha alohida loyiha sahifada ko'rinmadi.
 
@@ -74,7 +75,7 @@ Eng yaqini K03 (ayollar): tashkilot mahalladagi ayol yetakchilar va jabr ko'rgan
 
 ## Xavf va cheklovlar
 
-- Sahifa eskirgan bo'lishi mumkin: foyda oluvchilar soni 2020-yil bo'yicha berilgan.
+- Sahifa eskirgan bo'lishi mumkin: foyda oluvchilar haqidagi ma'lumot 2020-yilga tegishli.
 - Sahifaning saqlangan nusxasi o'qildi, nusxa sanasi noma'lum.
 
 Aniqlash kerak: joriy loyihalarning muddati va donorlari; mahalliy sherik tanlash tartibi; kichik grantlar bor-yo'qligi; vakolatxonaning rasmiy aloqa manzili.

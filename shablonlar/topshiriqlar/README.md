@@ -6,6 +6,7 @@ Boshqaruvchi `<…>` joylarni to'ldirib, matnni subagentga to'liq beradi: subage
 |---|---|
 | [tadqiqotchi.md](tadqiqotchi.md) | fondlarni o'rganib, yozuv yozadi (G2); namuna: `jamoat-fondi-davlat-granti`, `jamoat-fondi-ijtimoiy-buyurtma` |
 | [fond-tekshiruvchi.md](fond-tekshiruvchi.md) | yozuvlarni mustaqil tekshiradi (birinchi va ikkinchi tekshiruv) |
+| [fond-tekshiruvchi-tuzatuvchi.md](fond-tekshiruvchi-tuzatuvchi.md) | yozuvni mustaqil tekshirib, xatosini shu yerda tuzatadi (12-sikldan keyingi katta to'lqin uchun: bitta yozuvga bitta so'rov); holatni boshqaruvchi qo'yadi |
 | [tanlov-qidiruvchi.md](tanlov-qidiruvchi.md) | joriy ochiq tanlovlarni topadi (G3-02) |
 | [konsepsiya-yozuvchi.md](konsepsiya-yozuvchi.md) | loyiha konsepsiyasini yozadi (G4) |
 | [hujjat-tekshiruvchi.md](hujjat-tekshiruvchi.md) | konsepsiya, siyosat, profil, huquqiy yo'riqnomani tekshiradi |

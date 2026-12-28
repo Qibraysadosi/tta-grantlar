@@ -23,12 +23,13 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 60
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K06, K08]
 ---
 
 ## Qisqacha
-ALL DIGITAL raqamli ko'nikmalarni rivojlantiruvchi tashkilotlar tarmog'i. Sayti a'zolik so'rovlarini qabul qilayotganini ko'rsatadi. Bu grant beruvchi fond emas, sheriklik tarmog'i.
+ALL DIGITAL raqamli ko'nikmalarni rivojlantiruvchi tashkilotlar tarmog'i (Belgiyadagi xalqaro notijorat uyushma). Sayti a'zolik so'rovlarini qabul qilayotganini ko'rsatadi. Bu grant beruvchi fond emas, sheriklik tarmog'i.
 
 ## Kim ariza bera oladi
 Sahifada o'z yo'nalishlarida raqamli ko'nikmalarni kuchaytirishga ishlayotgan milliy yoki mintaqaviy tashkilotlardan ariza qabul qilinishi aytilgan. Yevropadan tashqaridagi tashkilotlar kira olishi yozilmagan. O'zbekistondagi nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq, chunki geografik shart to'liq shartlar faylida bo'lishi mumkin.
@@ -37,7 +38,7 @@ Sahifada o'z yo'nalishlarida raqamli ko'nikmalarni kuchaytirishga ishlayotgan mi
 Grant ko'rsatilmagan. A'zolik haqi bosh sahifada yozilmagan. A'zolik muayyan huquq va majburiyatlar berishi aytilgan, ammo ular sanab o'tilmagan. Muddatli ochiq tanlov ko'rinmadi.
 
 ## Qanday ariza beriladi
-Avval a'zolik shartlari (PDF fayl) o'qiladi, keyin a'zolik so'rovi shakli to'ldiriladi. Rasmiy javob topshirilgandan keyin 10 ish kuni ichida beriladi. Umumiy savollar uchun contact@all-digital.org ko'rsatilgan. Ariza muddati belgilanmagan.
+Avval a'zolik shartlari (2020-yilgi PDF fayl) o'qiladi, keyin a'zolik so'rovi shakli to'ldiriladi. Rasmiy javob topshirilgandan keyin 10 ish kuni ichida beriladi. Umumiy savollar uchun contact@all-digital.org ko'rsatilgan. Ariza muddati belgilanmagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 Ko'rilgan sahifada O'zbekiston yoki Markaziy Osiyodan a'zo yoki oluvchi haqida ma'lumot topilmadi.

@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 66
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K04]
 ---
 
 ## Qisqacha
 
-Bu grant emas: Birlashgan Millatlar Tashkiloti (BMT) agentliklari bilan hamkorlik qilmoqchi bo'lgan tashkilotlar profil ochadigan portal. Yordam sahifasida ro'yxatdan o'tish tartibi tushuntirilgan.
+Bu grant emas: Birlashgan Millatlar Tashkiloti (BMT) agentliklari bilan hamkorlik qilmoqchi bo'lgan tashkilotlar profil ochadigan portal. Yordam sahifasida ro'yxatdan o'tish tartibi tushuntirilgan (2026-yil 26-dekabrda yangilangan).
 
 ## Kim ariza bera oladi
 
@@ -47,6 +48,7 @@ Portalning o'zi pul bermaydi. Qaysi agentliklar O'zbekiston bo'yicha tanlov e'lo
 2. Elektron pochta, shartlarga rozilik, ism-familiya va pochtaga kelgan tasdiqlash kodi kiritiladi.
 3. Tashkilot turi tanlanadi, asosiy ma'lumot, huquqiy maqom va hamkor deklaratsiyasi to'ldiriladi.
 4. Kamida bitta davlat ro'yxati hujjati yuklanadi.
+5. Foydalanish shartlari va maxfiylik siyosati qabul qilinadi. Deklaratsiyasi BMT qadriyatlariga mos kelmagan tashkilot davom eta olmaydi.
 
 Bu ishni faqat egasi yoki vakolatli xodim qiladi.
 

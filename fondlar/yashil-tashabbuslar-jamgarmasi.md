@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 67
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K11]
 ---
 
 ## Qisqacha
 
-Jamg'arma Yoshlar ishlari agentligi huzurida ishlaydi va ekologik loyihalarga grant hamda stipendiya beradi. Uchta tanlovi bor, ulardan biri — «Ekologik ijtimoiy loyihalar» — ko'ngillilar va nodavlat tashkilotlarga mo'ljallangan ([rasmiy sahifa](https://yashiltashabbus.uz/competitions)). **Hozir bu tanlov yopiq.** 2026-yilgi qabul 20-yanvardan 20-fevralgacha bo'lgan ([grant e'lonlari sayti](https://grantgo.uz/grant/innovatsion-ekologik-loyiha-va-goyalarga-ega-yoshlar-uchun-maxsus-tanlovlar), rasmiy emas). 2027-yil uchun e'lon ko'rinmadi; shu davrda takrorlanishi mumkin (taxmin).
+Jamg'arma Yoshlar ishlari agentligi huzurida ishlaydi va ekologik loyihalarga grant hamda stipendiya beradi. Uchta tanlovi bor, ulardan biri — «Ekologik ijtimoiy loyihalar» — ko'ngillilar va nodavlat tashkilotlarga mo'ljallangan ([rasmiy sahifa](https://yashiltashabbus.uz/competitions)). **Hozir bu tanlov yopiq** (rasmiy sahifa). 2026-yilgi qabul 20-yanvardan 20-fevralgacha bo'lgan ([grant e'lonlari sayti](https://grantgo.uz/grant/innovatsion-ekologik-loyiha-va-goyalarga-ega-yoshlar-uchun-maxsus-tanlovlar), rasmiy emas). 2027-yil uchun e'lon ko'rinmadi; shu davrda takrorlanishi mumkin (taxmin).
 
 ## Kim ariza bera oladi
 
@@ -42,12 +43,12 @@ Rasmiy sahifadagi savol-javobda O'zbekiston fuqarolari, yuridik shaxslar va noda
 - **Hajm:** rasmiy sahifada tanlov turi va loyiha hajmiga qarab 10–500 mln so'm deyilgan.
 - **2026-yilda aynan shu yo'nalishga** 20,6 mln so'm mukofot yozilgan (e'lonlar sayti). Ikki son farq qiladi, shuning uchun kichigiga tayangan ma'qul.
 - **Mavzu:** atrof-muhitni asrash va jamoat foydasiga ekologik ish.
-- Boshqa ikki tanlov — 14–30 yoshlilar uchun «Yashil innovatsiyalar» va yosh tadqiqotchilar stipendiyasi — tashkilotga emas, odamga beriladi. Hamkor markaz tinglovchilariga aytib qo'yish mumkin.
+- Boshqa ikki tanlov — 14–30 yoshlilar uchun «Yashil innovatsiyalar» va yosh tadqiqotchilar stipendiyasi — tashkilotga emas, odamga beriladi. «Yashil innovatsiyalar» qabuli ochiq, muddati 2026-yil 31-dekabr (rasmiy sahifa). Hamkor markaz tinglovchilariga aytib qo'yish mumkin.
 
 ## Qanday ariza beriladi
 
 1. yashiltashabbus.uz da shaxsiy kabinet ochiladi (buni egasi o'zi qiladi).
-2. Loyiha tavsifi, taqdimot va hujjatlar elektron yuklanadi.
+2. Loyiha tavsifi, taqdimot va hujjatlar elektron yuklanadi (bu tekshiruvda rasmiy sahifadan tasdiqlanmadi).
 3. Natija qabul tugagach 30–45 ish kunida e'lon qilinadi (rasmiy sahifa).
 
 2026-yilgi mezonlar (e'lonlar sayti): dolzarblik va ijtimoiy foyda — 30 foiz, oldingi ekologik loyihalar soni va sifati — 25, amalda bajarilishi — 25, ekologik savodxonlik — 20.

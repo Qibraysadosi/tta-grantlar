@@ -24,7 +24,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 63
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K03]
 ---
 
@@ -43,7 +44,7 @@ O'zbekiston bankka a'zo ([Tadamon yozuvi](islom-taraqqiyot-banki-tadamon.md)). *
 
 ## Nimani moliyalashtiradi va qancha
 
-Salohiyat oshirish va kambag'allarga yordam beradigan loyihalar: ko'nikma o'rgatish, ma'rifiy ishlar, targ'ibot, mahalliy texnologiya, jihoz. Sohalar orasida ta'lim, ayollar imkoniyati va yoshlar bor. Infratuzilma moliyalanmaydi. Bitta loyihaga eng ko'pi 100 000–150 000 dollar. O'z hissa pul va natura ko'rinishida shart.
+Salohiyat oshirish va kambag'allarga yordam beradigan loyihalar: ko'nikma o'rgatish, ma'rifiy ishlar, targ'ibot, mahalliy texnologiya, jihoz. Sohalar orasida tirikchilik manbalari, kambag'allikni kamaytirish, ijtimoiy himoya, yoshlarni jamiyatga qayta qo'shish va ayollar imkoniyati bor. Infratuzilma moliyalanmaydi. Bitta loyihaga eng ko'pi 100 000–150 000 dollar. O'z hissa pul va natura ko'rinishida shart.
 
 ## Qanday ariza beriladi
 
@@ -59,7 +60,7 @@ Topilmadi.
 
 ## UZTIRA uchun
 
-K01 (ishsizlarni kasbga o'qitish) va K03 (ayollar uchun kasb) dastur sohalariga to'g'ri keladi. Birinchi qadam — tavsiya xati tartibi va dastur ishlayotganini aniqlash.
+K01 (ishsizlarni kasbga o'qitish) va K03 (ayollar uchun kasb) ko'nikma o'rgatish va tirikchilik sohalariga to'g'ri keladi. Birinchi qadam — tavsiya xati tartibi va dastur ishlayotganini aniqlash.
 
 | Mezon | Ball | Dalil |
 |---|---|---|

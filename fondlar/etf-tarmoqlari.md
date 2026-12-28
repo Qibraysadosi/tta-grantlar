@@ -21,9 +21,10 @@ manbalar:
   - "https://www.etf.europa.eu/hu/media-centre/newsroom/3-reasons-become-member-etf-networks"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 63
+moslik_bali: 65
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K05]
 ---
 
@@ -37,7 +38,7 @@ Mahorat markazlari tarmog'iga kasb-hunar o'quv markazlari murojaat qiladi. Sifat
 Grant bermaydi, a'zolik haqi maqolada aytilmagan. Foydasi: yangi bilim va g'oya almashish, kasbiy aloqalarni kengaytirish, mutaxassis sifatida tanilish va ETF'ning ochiq tadbirlarida qatnashish.
 
 ## Qanday ariza beriladi
-Mahorat markazlari etf.network.for.excellence@etf.europa.eu manziliga yozadi. Qolgan uch tarmoqqa qo'shilish yo'riqnomasi ETF'ning Open Space sahifalarida. Muddat va hujjatlar ro'yxati ko'rsatilmagan. Ish tili sahifada aytilmagan; maqola ingliz tilida o'qildi.
+Mahorat markazlari etf.network.for.excellence@etf.europa.eu manziliga yozadi. Ko'nikmalar laboratoriyasi va pedagoglar hamjamiyatiga ETF'ning Open Space sahifalari orqali qo'shiladi, Sifat forumi uchun faqat ma'lumot havolasi berilgan. Muddat va hujjatlar ro'yxati ko'rsatilmagan. Ish tili sahifada aytilmagan; maqola ingliz tilida o'qildi.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 Ko'rilgan sahifada O'zbekiston yoki Markaziy Osiyodan a'zo yoki oluvchi haqida ma'lumot topilmadi.
@@ -47,14 +48,14 @@ K01 (kasbga o'qitish) va K05 (malakani tan olish) uchun bepul bilim va aloqa man
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 24 | Kasbiy ta'lim va sifat mavzulariga bevosita mos |
+| Mavzu mosligi (30) | 26 | Ikki yo'nalishga bevosita: kasbiy ta'lim va ta'limda innovatsiya (Innovator pedagoglar) |
 | Ariza beruvchi mosligi (20) | 10 | O'quv markazi va mutaxassislar uchun; NNT aytilmagan |
 | Geografiya (15) | 9 | O'zbekiston maqolada tilga olinmagan |
 | Grant hajmi (10) | 5 | Pul beradigan dastur sifatida ko'rilmadi |
 | Muddat qulayligi (10) | 5 | Muddat ko'rsatilmagan |
 | Yutish ehtimoli (10) | 6 | Murojaat oddiy, qabul sharti qisman ko'rinadi |
 | Ariza mehnati (5) | 4 | Elektron xat yoki qisqa shakl; hujjatlar noma'lum |
-| **Jami** | **63** | |
+| **Jami** | **65** | |
 
 ## Xavf va cheklovlar
 Manba 2021-yilgi maqola: tarmoq nomlari, manzil va tartib o'zgargan bo'lishi mumkin. Bog'liq o'quv markazlarining tajribasi assotsiatsiyaniki deb ko'rsatilmasin.

@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 69
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -72,6 +73,6 @@ Alohida konsepsiya emas, hamma arizalarga yordamchi vosita: ingliz tilidagi matn
 ## Xavf va cheklovlar
 
 - Rad etilishi mumkin.
-- Sahifa saqlangan nusxadan o'qildi (2026-yil oktabr).
+- Muvofiqlik mezonlarining o'zi sahifada yozilmagan.
 
 Aniqlash kerak: xizmat to'lovi; O'zbekiston tashkilotlari uchun cheklov; kerakli hujjatlarning to'liq ro'yxati; ko'rib chiqish muddati.
