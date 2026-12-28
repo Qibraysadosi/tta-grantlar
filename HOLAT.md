@@ -1,10 +1,10 @@
 # HOLAT — UZTIRA grant va donorlar
-Yangilandi: 2026-12-22 15:23 (Toshkent) · Ishchi: yo'q (to'xtatilgan)
+Yangilandi: 2026-12-29 00:20 (Toshkent) · Ishchi: asosiy
 
 ## Bir qarashda
 - Bajarildi: 31 / 78 band (40%)
 - Oxirgi 12 soatda: 31 band
-- Hozir: TO'XTATILGAN — egasi so'rovi bilan, 22-dekabr 15:22. Davom ettirish: chatga «davom et»
+- Hozir: chala qolgan ariza to'plamlari tugatilyapti; ish muddati 5-yanvar 06:00 gacha uzaytirildi
 
 ## Ko'rishga tayyor
 - **[TOP-20](hisobot/TOP-20.md)** — eng istiqbolli 20 imkoniyat: nima beradi, qachon, nima to'sadi (2-nusxa, oltita yangi yo'l bilan)
@@ -23,8 +23,7 @@ Yangilandi: 2026-12-22 15:23 (Toshkent) · Ishchi: yo'q (to'xtatilgan)
 5. **10-yanvargacha:** nogironligi bor yoshlarga davlat subsidiyasi (341-son qaror) qabuli shu kuni ochiladi, yiliga 500 o'rin, kelgan tartibda. Hamkor markazlarda ro'yxat va shartnomalar tayyor tursin — [yozuv](fondlar/vm-341-nogironligi-bor-yoshlar.md)
 
 ## Muammolar
-- **Ish to'xtatilgan** (22-dekabr 15:22, egasining so'rovi bilan). Soatlik vazifa ham o'chirib qo'yilgan, o'chirib tashlanmagan. Davom ettirish uchun chatga «davom et» deb yozing.
-- **Haftalik limit** 22-dekabr 14:22 atrofida tugadi, 29-dekabr 01:00 da tiklanadi (Toshkent vaqti). Ish oynasi esa 29-dekabr 06:00 da tugaydi: limit ertaroq ochilmasa, muddatni uzaytirish kerak bo'ladi.
+- **Haftalik limit** 22-dekabr 14:22 da tugab, ish olti kundan ortiq to'xtab turdi. Limit yana tugasa, ish to'xtaydi va ochilganda soatlik vazifa davom ettiradi.
 - Ariza to'plamlarining birortasi hali 75 ballik chegaradan o'tmagan: matn tuzatilgan, qolgan ball tashkilot ma'lumotiga bog'liq ([26-qaror](QARORLAR.md)).
 - Ba'zi saytlar ochilmaydi yoki ilova ruxsat so'raydi. Ular o'tkazib yuborilib, keyingi siklga yozib boriladi; ish to'xtamaydi.
 - Bir siklda ko'pi bilan 100 ta sahifa so'rovi: fondlar bazasi bosqichma-bosqich to'ladi.

@@ -1,6 +1,6 @@
 # TZ-4. UZTIRA uchun grant va donorlar: baza, strategiya, ariza loyihalari
 
-**Versiya:** 1.0 · **Sana:** 2026-12-22 · **Egasi:** Shohrux Yerjanov · **Repo:** `Qibraysadosi/tta-grantlar` · **Ish oynasi:** 2026-12-29 06:00 gacha (Toshkent vaqti)
+**Versiya:** 1.0 · **Sana:** 2026-12-22 · **Egasi:** Shohrux Yerjanov · **Repo:** `Qibraysadosi/tta-grantlar` · **Ish oynasi:** 2027-01-05 06:00 gacha (Toshkent vaqti; 2026-12-29 da egasi uzaytirdi, oldin 2026-12-29 06:00 edi)
 
 ---
 
@@ -485,7 +485,7 @@ Limit tugashi, xato yoki sessiya o'chishi asosiy chatni to'xtatib qo'yishi mumki
 Sen «UZTIRA grant va donorlar» loyihasining soatlik davomchi ishchisisan. Egasi uxlayapti yoki band: savol berma, tasdiq so'rama. Bu vazifani egasining o'zi yaratgan.
 1) Qibraysadosi/tta-grantlar reposini yozish huquqi bilan ula (add_repo, access: push) va klonla. Ulab bo'lmasa — sababini bitta qatorda yozib, ishni tugat.
 2) Repodagi TZ.md ni to'liq o'qi — u sening topshirig'ing. HOLAT.md, NAVBAT.md, holat/ijara.json ni o'qi.
-3) `date -u` bilan vaqtni ol. Sana 2026-12-29 01:00 UTC dan o'tgan bo'lsa — ishlamasdan, HOLAT.md boshiga «Muddat tugadi, soatlik vazifani o'chirish mumkin» deb yozib, push qilib tugat.
+3) `date -u` bilan vaqtni ol. Sana 2027-01-05 01:00 UTC dan o'tgan bo'lsa — ishlamasdan, HOLAT.md boshiga «Muddat tugadi, soatlik vazifani o'chirish mumkin» deb yozib, push qilib tugat.
 4) TZ.md 7.4-bandidagi ijara qoidasini tekshir: boshqa ishchi faol bo'lsa (yangilandi 90 daqiqadan yangi va tugadi: false) — hech narsa qilmasdan tugat.
 5) Aks holda «soatlik-<hozirgi vaqt>» nomi bilan ijarani ol va TZ.md 7.4-sikl bo'yicha taxminan 45 daqiqa ishla: parallel subagentlar bilan (7.7), har natijani mustaqil tekshiruvchi bilan. 8-bo'limdagi taqiqlarga qat'iy amal qil.
 6) Oxirida holat/ijara.json da tugadi: true qil, HOLAT.md va JURNAL.md ni yangila, commit + push qil. Hamma ish shu reponing main shoxiga push qilinadi — yangi shox ochma, pull request ochma.
@@ -510,7 +510,7 @@ Egasi buni aniq so'rayapti: **subagentlardan foydalaning** (Agent / Task vositas
 
 ### 7.9. Muddat va yakun
 
-- Ish oynasi: **2026-yil 29-dekabr 06:00 gacha (Toshkent vaqti; 01:00 UTC)**.
+- Ish oynasi: **2027-yil 5-yanvar 06:00 gacha (Toshkent vaqti; 01:00 UTC)**. Egasi 2026-yil 29-dekabrda uzaytirdi.
 - Muddat kelganda: yangi band boshlamang; `HOLAT.md` ga yakuniy hisobot yozing; o'z-o'ziga xabar rejalashtirishni to'xtating; soatlik davomchi vazifani o'chiring (o'chira olmasangiz, `HOLAT.md` boshida egasiga eslating).
 - Egasi chatga «to'xta» deb yozsa — darhol to'xtang: holatni push qiling, o'z-o'ziga xabar rejalashtirmang, `holat/ijara.json` da `tugadi: true` qiling. Soatlik davomchini ham o'chirish kerakmi — egasidan so'rang.
 
