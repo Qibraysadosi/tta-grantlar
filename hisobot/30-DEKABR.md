@@ -37,13 +37,14 @@ Bugun markaz rahbaridan so'rang: o'qitish huquqi hujjatini ko'rsatsin; oldin mur
 
 «Ayollar daftari» granti: bitta mahalladagi uch ayolga ish, 26,4 mln so'mgacha.
 
-> Assalomu alaykum. Men UZTIRA assotsiatsiyasidanman, bu — nodavlat notijorat tashkilot. «Ayollar daftari» jamg'armasining «Eng yaxshi ijtimoiy loyihalar» tanlovi bo'yicha to'rt savolim bor.
+> Assalomu alaykum. Men UZTIRA assotsiatsiyasidanman, bu — nodavlat notijorat tashkilot. «Ayollar daftari» jamg'armasining «Eng yaxshi ijtimoiy loyihalar» tanlovi va mahalladagi xotin-qizlar markazlari bo'yicha besh savolim bor.
 > 1. Loyihani bizdek tashkilot ham bera oladimi yoki faqat ayolning o'zimi?
 > 2. Ayolning o'zi bersa, u ish bilan ta'minlanadigan uch kishiga kiradimi?
 > 3. 2027-yilda bu tanlovga pul bormi, loyiha qaysi kungacha olinadi?
 > 4. Loyiha qaysi shaklda beriladi, ayollarning ishi nima bilan tasdiqlanadi?
+> 5. Xotin-qizlar markazida ishsiz ayolni o'qitib ishga olgan tadbirkorga grant bor (650-son qaror, har ayolga 3 mln so'mgacha). 2027-yilda beriladimi, qaysi jamg'armadan?
 
-3-savolga «yo'q» deyilsa, bu ish to'xtaydi: vaqtingizni sarflamaysiz. Boshqa javoblarda nima qilish — [jadvalda](../arizalar/daftar-jamgarmalari-loyiha-grantlari/10-kuzatuv-xati.md).
+3-savolga «yo'q» deyilsa, bu ish to'xtaydi: vaqtingizni sarflamaysiz. Boshqa javoblarda nima qilish — [jadvalda](../arizalar/daftar-jamgarmalari-loyiha-grantlari/10-kuzatuv-xati.md). 5-savol [alohida grant](../fondlar/xotin-qizlar-markazlari-granti-650.md) haqida: uni assotsiatsiya emas, markaz ochgan korxona oladi.
 
 ## 5. Ikkinchi qo'ng'iroq: 1093, «Kelajak kasblari»
 
@@ -86,7 +87,7 @@ Chorak va yil hisoboti 5-yanvargacha platformaga kiritiladi. Yakuniy hisobot san
 
 Ism yozmang, lavozimi yetadi.
 
-- Xotin-qizlar bo'limi: tashkilot bera oladimi; pul bormi; qaysi kungacha.
+- Xotin-qizlar bo'limi: tashkilot bera oladimi; pul bormi; qaysi kungacha; markazlar uchun grant (650-son) bormi.
 - 1093: qabul ochiqmi; yangi tartib raqami; talablar; to'lov qachon; qaysi markazni tanladingiz («birinchi» yoki «ikkinchi»).
 - Yoshlar bo'limi: 10-yanvar tartibi; 2027-yilga pul.
 - Hisobot: uch sana.

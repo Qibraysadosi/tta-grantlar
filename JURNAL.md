@@ -179,7 +179,7 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Tekshiruvchi ikki hisobotda 10 ta jiddiy va 6 ta mayda xato topdi, hammasi tuzatildi.
 - Veb-so'rovlar: 98.
 
-## 2026-12-28 23:10–23:45 UTC · asosiy (21-sikl)
+## 2026-12-28 23:10–23:38 UTC · asosiy (21-sikl)
 - **Qishloq ayollarini o'qitishga 7 000 BHMlik grant (PF-87) haqidagi savolga javob:** farmonning eski va joriy tahriri ochildi, bunday grant endi yo'q. O'rniga topildi: mahalladagi xotin-qizlar markazlari uchun 650-son qaror, ishsiz ayolni o'qitib ishga olgan tadbirkorga har ayol uchun 3 mln so'mgacha (yangi yozuv, 71 ball).
 - **Markazlar uchun muhim topilma:** PQ-49 (2026-yil fevral), 25-band — 2026-yil 1-iyuldan bosqichma-bosqich vaucher bilan o'qitadigan tashkilotda o'qituvchi va ustaning diplomi yoki malaka pasporti bo'lishi kerak; 24-band — sertifikat xarajatining yarmi qaytariladi. Vaucher va PQ-418 yozuvlariga, egasi uchun ro'yxatga kiritildi.
 - Yangi hujjat: [o'quv markazi uchun varaq](hisobot/MARKAZLAR-UCHUN.md) — qaysi tinglovchiga davlat qancha to'laydi. Mustaqil tekshiruvchi 60 ga yaqin sonni yozuvlar bilan solishtirib, to'rtta jiddiy noaniqlikni tuzatdi.
