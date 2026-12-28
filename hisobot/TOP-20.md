@@ -135,6 +135,6 @@ Hammasida bitta savol ochiq: bular xorijiy mablag'ni kelishish tartibiga tushadi
 
 ## Arizalarimiz qanchalik tayyor
 
-30 ariza to'plamining hammasi mustaqil baholangan: 28 tasi 61–74 ball, ikki mukofot (HundrED va UNESCO-UNEVOC) 53–54 ball. 75 — bizning ichki chegaramiz, donorniki emas. [Hammasi bitta jadvalda](../arizalar/README.md).
+34 ariza to'plamining hammasi mustaqil baholangan: 30 tasi 61–74 ball, to'rttasi 53–59 ball (HundrED, UNESCO-UNEVOC, Toshkent viloyati granti, «Yashil tashabbuslar»). 75 — bizning ichki chegaramiz, donorniki emas. [Hammasi bitta jadvalda](../arizalar/README.md).
 
 Qolgan ball ikki narsaga bog'liq: tashkilot haqidagi [sakkizta javob](../SAVOLLAR.md) va har arizaning o'z hujjatlari (markaz majburiyati, hamkor xati, narx takliflari). Nima qilish kerakligi — [15 ta harakat](EGASI-UCHUN.md).

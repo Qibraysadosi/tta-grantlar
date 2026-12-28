@@ -56,7 +56,7 @@ Shart: 1-banddagi hisobot qabul qilingan bo'lsin. Hozir topshirsak, o'tmaymiz: h
 
 Markazlardan ikki sonni so'rang: nechta odam o'qitgan, to'garaklarida nechta bola bor. Ism va hisob raqamini yozmang.
 
-Keyin, vaqt bo'lganda, [to'ldirish varag'i](../tashkilot/toldirish-varagi.md): 40 ta qisqa savol, 30–45 daqiqa. 30 to'plamda 672 ta bo'sh joy bor, sakkiz javob, qolgan savollar va shu varaq birga ularning yarmini bir yo'la yopadi.
+Keyin, vaqt bo'lganda, [to'ldirish varag'i](../tashkilot/toldirish-varagi.md): 40 ta qisqa savol, 30–45 daqiqa. 34 to'plamda 733 ta bo'sh joy bor, sakkiz javob, qolgan savollar va shu varaq birga ularning yarmini bir yo'la yopadi.
 
 ## 4. Kovorkingdan foydalanganlarni sanang
 
@@ -86,9 +86,9 @@ Markaz rahbariga bitta varaq bering: [qaysi tinglovchiga davlat qancha to'laydi]
 
 **«Kelajak kasblari».** Davlat kambag'al oiladagi yoshning kursiga oyiga 1,76 mln so'mgacha to'laydi. Yoshlar ishlari agentligi 2026-yil sentabrda markazlarni hamkorlikka chaqirgan, tugash sanasi yozilmagan. Arizani markaz elektron imzo bilan beradi. **30-dekabrda** bitta markazni tanlang va 1093 raqamidan bugungi talablarni so'rang. [Matni tayyor](../arizalar/kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md)
 
-**Yangi: PQ-418-son qaror (2026-yil 10-dekabr).** Reyestrga kirgan nodavlat o'quv markaziga davlat xarajatining bir qismini qaytaradi. Malakani baholash vositalarining 30 foizi, har yo'nalishga 88 mln so'mgacha; xorijiy trener ish haqining 50 foizi. Reyestr tartibi hali ko'rinmadi, taxminan fevral o'rtasida kutiladi. Tartib chiqmaguncha subsidiyaga suyanib jihoz olmang. Markaz hozir uch dalilni tayyorlaydi: o'quv dasturi, baza, o'qituvchilar malakasi. [Batafsil](../fondlar/pq-418-nodavlat-oquv-markazlari.md)
+**Yangi: PQ-418-son qaror (2026-yil 10-dekabr).** Reyestrga kirgan nodavlat o'quv markaziga davlat xarajatining bir qismini qaytaradi. Malakani baholash vositalarining 30 foizi, har yo'nalishga 88 mln so'mgacha; xorijiy trener ish haqining 50 foizi. Reyestr tartibi hali ko'rinmadi: loyihasi taxminan fevral o'rtasida Vazirlar Mahkamasiga kiritiladi. Tartib chiqmaguncha subsidiyaga suyanib jihoz olmang. Markaz hozir uch dalilni tayyorlaydi: o'quv dasturi, baza, o'qituvchilar malakasi. [Batafsil](../fondlar/pq-418-nodavlat-oquv-markazlari.md)
 
-**Vaucher bilan o'qitadigan markazlar: o'qituvchi hujjatlarini tekshiring.** PQ-49-son qarorga ko'ra, 2026-yil 1-iyuldan bosqichma-bosqich har o'qituvchi va ustada o'z yo'nalishi bo'yicha diplom yoki malaka pasporti bo'lishi kerak. Bosqichlar sanasi va bajarilmasa nima bo'lishi biz o'qigan qismda yo'q: bandlik bo'limidan so'rang. Sertifikat olish pulining yarmi, 8,8 mln so'mgacha, 2028-yil 1-yanvargacha qaytariladi. [Batafsil](../fondlar/kasbga-oqitish-vaucheri.md)
+**Vaucher bilan o'qitadigan markazlar: o'qituvchi hujjatlarini tekshiring.** PQ-49-son qarorga ko'ra, 2026-yil 1-iyuldan bosqichma-bosqich har o'qituvchi va ustada o'z yo'nalishi bo'yicha diplom yoki malaka pasporti bo'lishi kerak. Bosqichlar sanasi va bajarilmasa nima bo'lishi biz o'qigan qismda yo'q: bandlik bo'limidan so'rang. 2026-yil 1-iyuldan 2028-yil 1-yanvargacha o'qituvchi sertifikati xarajatining yarmi, 8,8 mln so'mgacha, qaytariladi. [Batafsil](../fondlar/kasbga-oqitish-vaucheri.md)
 
 ## 7. «Ayollar daftari» granti: avval bitta qo'ng'iroq
 

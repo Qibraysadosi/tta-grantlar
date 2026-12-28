@@ -76,7 +76,7 @@ Pul hissasi ko'rsatilmaydi.
 
 ## 1. Organ ustuvorligiga moslik
 
-> **1-mezon.** Ta'lim — nizomning 4-bandidagi soha; dastur vazirlik tizimidagi o'qituvchi va o'quvchiga qaratilgan.
+> **1-mezon.** Ta'lim — nizomning 4-bandidagi soha; dastur texnikum o'qituvchisi va o'quvchisiga qaratilgan. Texnikumlar vazirlik tizimida ekani tasdiqlanmagan; yozma so'raladi, javobsiz taklif topshirilmaydi; boshqa organga qarasa, taklif o'sha organga yuboriladi.
 
 - Vazirlikning NNTlar uchun nizomida raqamlashtirish yo'nalishlar orasida ([347-son buyruq][b347], 4-band; amaldaligi so'raladi). U sobiq oliy ta'lim vazirligining hujjati.
 - SI ko'nikmasini oshirish davlat strategiyasida bor ([PQ-358][pq358]).
@@ -136,7 +136,7 @@ Qatnashchiga mavjud kurslar qo'shimcha o'qish sifatida ko'rsatiladi. Ularni tuga
 | 4 | Ikkala mashg'ulotni o'tgan o'qituvchilar | 0 | 96 | noyabr oxiri | koordinator |
 | 5 | Takrorsiz qatnashgan o'quvchilar | 0 | 3 400 | noyabr oxiri | koordinator, baholovchi tanlab |
 | 6 | O'quvchi tanlanmasida o'rtacha balning o'sishi (12 guruh) | mashg'ulot oldi sinovi | kamida 15 ball (100 dan) | dekabr | baholovchi |
-| 7 | 3 oydan keyin darsida haftada kamida bir marta tekshirish topshirig'ini beradigan bitiruvchilar | 0 | 102 dan 51 | 2027-yil dekabr – 2028-yil yanvar | koordinator, so'rov |
+| 7 | 3 oydan keyin (ikkinchi oqimda taxminan 2,5 oy) darsida haftada kamida bir marta tekshirish topshirig'ini beradigan bitiruvchilar | 0 | 102 dan 51 | 2027-yil dekabr – 2028-yil yanvar | koordinator, so'rov |
 | 8 | Ochiq o'quv to'plami | 0 | 1 | 2028-yil yanvar | koordinator |
 
 **Qamrov hisobi.** 96 o'qituvchi × 2 guruh = 192 guruh. Kutilayotgan son (taxmin): 192 × 25 kishi × 80 foiz davomat = 3 840. Maqsad — kamida 3 400; farq 440 o'quvchi (11,5 foiz) — yo'qotishga zaxira. U 22 guruh (11 o'qituvchi) tushib qolishini (170 × 20 = 3 400) yoki 192 guruhda davomat taxminan 71 foizga tushishini (192 × 25 × 71 foiz = 3 408) ko'taradi, ikkalasi birga bo'lsa, yetmaydi. Hamma 120 kishi o'tsa ham yuqori chegara 6 000 (240 × 25); u maqsad emas.
@@ -158,9 +158,11 @@ Qatnashchiga mavjud kurslar qo'shimcha o'qish sifatida ko'rsatiladi. Ularni tuga
 | 5 | Soxta rasm, ovoz va firibgar xabar | dars topshirig'i |
 | 6 | 3 soatlik mashg'ulotni hamkasblarga sinab o'tish | tayyor dars |
 
-**6-ko'rsatkich dastur samarasining isboti emas:** taqqoslash guruhi yo'q, u faqat mashg'ulotdan keyingi o'zgarishni ko'rsatadi. Ikki 20 daqiqalik sinov 3 soatdan tashqarida o'tkaziladi; variantlarni baholovchi tayyorlaydi, javob kaliti o'qituvchiga berilmaydi. 12 guruh qur'a bilan tanlanadi, oldindan e'lon qilinmaydi; o'qituvchi dastlabki sinovdan buni bilib qolishi mumkin. Qaror chegarasi faqat o'qituvchilar natijasiga tegishli.
+**6-ko'rsatkich dastur samarasining isboti emas:** taqqoslash guruhi yo'q, u faqat mashg'ulotdan keyingi o'zgarishni ko'rsatadi. Ikki 20 daqiqalik sinov 3 soatdan tashqarida o'tkaziladi; variantlarni baholovchi tayyorlaydi, javob kaliti o'qituvchiga berilmaydi. 12 guruh qur'a bilan tanlanadi, oldindan e'lon qilinmaydi; o'qituvchi oldindan bilib qolishi mumkin. Qaror chegarasi faqat o'qituvchilar natijasiga tegishli.
 
-**Qaysi soatdan.** O'quvchi mashg'uloti 3 × 1 soat (akademik) qilib o'tiladi: tarbiyaviy soat, to'garak yoki fan darsining tekshirish topshirig'iga mos qismi hisobidan. Soat texnikum o'quv bo'limi bilan kursdan oldin yozma belgilanadi; o'quv rejasidagi mavzular qisqartirilmaydi [TEKSHIRILSIN: vazirlik tartibi].
+**Qaysi soatdan.** O'quvchi mashg'uloti 3 × 1 akademik soat. Uni tarbiyaviy soat yoki to'garak vaqtida o'tish taklif qilinadi; fan soati olinmaydi. Yakuniy javob vazirlik va texnikumdan (10-fayl, 7-savol). Soat texnikum o'quv bo'limi bilan kursdan oldin yozma belgilanadi.
+
+**6-ko'rsatkich sinovi.** 12 tanlangan guruhda (har texnikumda bitta) ikkala 20 daqiqalik sinovni kuzatuvga kelgan trener o'tkazadi — shu texnikumda kurs o'tmagan trener; ishlarni baholovchi kodlangan holda tekshiradi. Shu guruhlarda uch soat bir kunda o'tiladi; kuzatuv kuni texnikum bilan kelishiladi, qaysi guruh tanlangani o'qituvchiga shu kuni ertalab aytiladi.
 
 **O'quvchi mashg'ulotida hisob ochilmaydi:** o'qituvchi SI javobini ko'rsatadi yoki bosma varaqda beradi, o'quvchi xatoni topadi va qaysi ma'lumot berilmasligini belgilaydi.
 
@@ -183,7 +185,9 @@ Qatnashchiga mavjud kurslar qo'shimcha o'qish sifatida ko'rsatiladi. Ularni tuga
 | So'rov va rozilik | 1 | taxmin |
 | **Jami** | **35–36** | |
 
-Kurs 4 haftaga, o'quv yili boshiga tushadi: haftasiga 2 kundan ko'p emas, darsdan bo'sh vaqtda; soatni rahbar yozma ajratadi. Bir trener oqimda 3 guruh, 72 soat (taxminan 18 kun) o'tadi; kasal bo'lsa, ikkinchi trener almashtirishi uchun guruhlar har xil kunlarga qo'yiladi.
+Kurs 4 haftaga, o'quv yili boshiga tushadi: haftasiga 2 kundan ko'p emas, darsdan bo'sh vaqtda; soatni rahbar yozma ajratadi; 4 soatlik mashg'ulot kunlari 10 o'qituvchining dars jadvali bilan kursdan oldin kelishiladi. Bir trener oqimda 3 guruh, 72 soat (18 kun) o'tadi (ish kunlari hisobi — 3-ilova). Trener kasal bo'lsa, mashg'ulot shu oqim ichida boshqa kunga ko'chiriladi yoki tanlov zaxirasidagi nomzod yakka shartnoma bilan, B2 satridagi soat haqiga o'tadi.
+
+**O'qituvchiga nima beriladi.** Kursni tugatganga assotsiatsiyaning qatnashganlik ma'lumotnomasi beriladi. U davlat hujjati yoki davlat namunasidagi malaka oshirish hujjati emas; attestatsiyada hisobga olinishi va'da qilinmaydi. 24 soat malaka oshirish soatiga hisoblanishi vazirlikdan so'raladi (10-fayl, 8-savol).
 
 ### 3.3. Tanlov
 
@@ -200,7 +204,7 @@ Kurs 4 haftaga, o'quv yili boshiga tushadi: haftasiga 2 kundan ko'p emas, darsda
 | iyul | zaxira: mashg'ulot va trener ishi yo'q |
 | avgust | material sinovi, chop etish |
 | sentabr | kirish topshirig'i, birinchi oqim |
-| oktabr | ikkinchi oqim; birinchi oqim o'quvchi mashg'ulotlari |
+| oktabr | ikkinchi oqim; birinchi oqim o'quvchi mashg'ulotlari (kuzatuv shanba kunlarida) |
 | noyabr | ikkinchi oqim o'quvchi mashg'ulotlari |
 | dekabr – 2028-yil yanvar | 3 oylik so'rov, o'lchov, hisobot |
 
@@ -249,10 +253,10 @@ UZTIRA 2021-yilda ro'yxatdan, 2022-yilda qayta ro'yxatdan o'tgan.
 ### 5.2. Tajriba va bo'shliq
 
 - 2026-yilda davlat ijtimoiy buyurtmasi (Parlament komissiyasining 01-10/90-son qarori), Toshkent viloyati bo'linmasi oluvchi. Holati: [EGASI TO'LDIRADI: buyurtma tugagan va hisoboti qabul qilingan sana yoki hali davom etayotgani]
-- Hamkor o'quv markazlari nogironligi bor yoshlarga SI kurslari o'tadi (bu markazlarning ishi, assotsiatsiyaniki emas): [TAXMIN 20 · markaz_nogironligi_bor] nafar yosh o'qigan.
+- Rais bilan bog'liq o'quv markazlari (bu loyihada ijrochi ham, hamkor ham emas) nogironligi bor yoshlarga SI kurslari o'tadi; bu assotsiatsiyaning tajribasi emas: [TAXMIN 20 · markaz_nogironligi_bor] nafar yosh o'qigan.
 - O'qituvchilarni o'qitish tajribasi uchun hamkor kerak: [EGASI TO'LDIRADI: o'qituvchi o'qitgan metodist yoki muassasa, tajribasi, vazifasi, haq olish-olmasligi, yozma roziligi]
 
-Hamkor dasturni ko'rib chiqadi va sinov darsida qatnashadi. Byudjetda unga satr yo'q; haq so'rasa, byudjet topshirishdan oldin qayta hisoblanadi.
+Metodistning vazifasi (reja): dasturni kurs oldidan ko'rib chiqish, ikki trenerning sinov darsini kuzatib yozma fikr berish, birinchi oqim o'rtasida bitta mashg'ulotni kuzatish (jami [EGASI TO'LDIRADI: soat, haqli yoki haqsizligi, safar xarajatini kim qoplashi]). Byudjetda unga satr yo'q; haq so'rasa, byudjet topshirishdan oldin qayta hisoblanadi.
 
 ### 5.3. Jamoa
 
@@ -273,7 +277,9 @@ Assotsiatsiya raisi bir nechta o'quv markazi bilan bog'liq: [EGASI TO'LDIRADI: r
 
 - Mashqda faqat o'ylab topilgan hujjat ishlatiladi. Sinov ishlari SI xizmatiga yuklanmaydi.
 - O'quvchi ishi ismsiz, kod bilan; suratga olinmaydi.
-- Trener o'quvchi bilan yolg'iz qolmaydi: mashg'ulotda texnikum o'qituvchisi bor.
+- **Boshlash sharti:** bolalar himoyasi (voyaga yetmaganlarni himoya qilish) va shikoyat siyosati tasdiqlanmaguncha va mas'ul tayinlanmaguncha o'quvchi mashg'uloti boshlanmaydi.
+- Trener va baholovchi odob qoidasini imzolaydi va o'quvchi bilan yolg'iz qolmaydi; mashg'ulot va sinovda texnikum o'qituvchisi bor.
+- Ismli ro'yxat texnikumda qoladi, loyihaga faqat guruh kodi va son beriladi.
 - Zinasiz sinf sharti; imo-ishora tarjimoni 60 soat, yordamchi vosita 8 kishiga (13 000 000 so'm); katta shriftli varaq.
 - **O'quvchi sinovi ixtiyoriy:** rad etish bahoga ta'sir qilmaydi. Mashg'ulotdan oldin texnikum orqali o'quvchi va ota-onasiga sodda tilda xabar beriladi; rozilik tartibini yurist belgilaydi.
 - **Shikoyat** texnikum mas'uliga yoki assotsiatsiyaga, ism aytmasdan ham beriladi: [bolalar himoyasi siyosati](../../tashkilot/siyosatlar/05-bolalar-va-zaif-guruhlar-himoyasi.md) va [shikoyat tartibi](../../tashkilot/siyosatlar/08-shikoyatlarni-korib-chiqish.md) bo'yicha. Ikkalasi hali loyiha, tasdiqlanmagan. [EGASI TO'LDIRADI: Himoya mas'uli va ishlaydigan shikoyat kanali]

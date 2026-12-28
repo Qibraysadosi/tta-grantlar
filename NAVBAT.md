@@ -111,7 +111,7 @@ TZ.md 6.9-band bo'yicha. Bular — qo'shimcha ish: asosiy hisobga kirmaydi, `HOL
 ## G9 — ikkinchi o'ttizlik ariza to'plamlari
 TZ.md 6.9, 2-band. Bu ham qo'shimcha ish. Fond tanlangach, band oxiriga nomi yoziladi.
 - [!] G9-01 — ariza to'plami: Toshkent viloyati hududiy granti, ishsizlarga usta yonida kasb (K01, K12; 58 ball; matn tayyor, tuman ma'lumoti, xatlar va mos yo'nalish kerak)
-- [ ] G9-02 — ariza to'plami: Yevropa Ittifoqi va UNOPS mini-granti (K06; chaqiriq hujjati topilsa)
-- [ ] G9-03 — ariza to'plami: «Yashil tashabbuslar» jamg'armasi, elektron chiqindi va ta'mir kunlari (K11; qabul 20-yanvarda ochilishi mumkin)
-- [ ] G9-04 — ariza to'plami: Ta'lim va ilm-fan vazirligiga tashabbusli loyiha, o'qituvchilar uchun sun'iy intellekt javobini tekshirish (K06)
+- [!] G9-02 — ariza to'plami: Yevropa Ittifoqi va UNOPS mini-granti (K06; 61 ball; matn tayyor, yangi qabul va boshqa davlatdan sherik kerak)
+- [!] G9-03 — ariza to'plami: «Yashil tashabbuslar» jamg'armasi, elektron chiqindi va ta'mir kunlari (K11; 59 ball; matn tayyor, ikki usta, chiqindi qabul qiluvchi va ekologik maslahatchi kerak; qabul 20-yanvarda ochilishi mumkin)
+- [!] G9-04 — ariza to'plami: Ta'lim va ilm-fan vazirligiga tashabbusli loyiha, o'qituvchilar uchun sun'iy intellekt javobini tekshirish (K06; 63 ball; matn tayyor, vazirlik javobi va metodist kerak)
 - [ ] G9-05 — to'plam: bepul xalqaro o'quv dasturlari (HP LIFE, Cisco, IBM, Oracle, Coursera), hamkor markaz uchun

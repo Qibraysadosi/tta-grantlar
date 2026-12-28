@@ -26,4 +26,6 @@
 
 **Ochiq aytamiz.** SI savodxonligi kurslari samarasi o'lchangan tadqiqot topmadik; o'qituvchilarni o'qitish assotsiatsiya uchun yangi yo'nalish.
 
+**Tasdiqlanmagan.** Texnikumlar vazirlik tizimida ekani tasdiqlanmagan; boshqa organga qarasa, taklif o'sha organga yuboriladi.
+
 **Vazirlikdan so'raladi:** byudjetdan tashqari mablag' borligi, 12 texnikum va ularning hududi, sinf va mas'ul xodim.

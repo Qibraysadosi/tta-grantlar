@@ -5,7 +5,7 @@
 ## Bir qarashda
 
 - **Tartib:** avval «Hamkorlik maydoni» buyurtmasini yopib, natijani raqam bilan yozish. Yopilgan degani: yakuniy hisobot qabul qilinib, fond loyihani yakunlangan deb topgan. Keyin tanlovsiz va kichik pul, so'ng xorijiy grant, oxirida katta loyihada sherik bo'lish.
-- **Nega shunday:** arizalarni hozir matn emas, tashkilot haqidagi ma'lumot to'xtatib turibdi. 30 to'plam baholangan, eng yuqorisi 74 ball, ichki chegaramiz 75: asosiy sabab shu ([26-qaror](../QARORLAR.md)).
+- **Nega shunday:** arizalarni hozir matn emas, tashkilot haqidagi ma'lumot to'xtatib turibdi. 34 to'plam baholangan, eng yuqorisi 74 ball, ichki chegaramiz 75: asosiy sabab shu ([26-qaror](../QARORLAR.md)).
 - **Yil maqsadi (taklif):** 7–8 ta ariza topshirish. Oylar jadvalida 20 ta imkoniyat bor: hammasi emas, saralangani topshiriladi. Ko'pida yutish ehtimoli past: 2026-yilgi davlat granti 3-tanlovining respublika qismida 360 arizadan 32 tasi, Latviya tanlovida 54 tadan 9 tasi yutgan. Shuning uchun bitta donorga suyanib bo'lmaydi.
 - **Yo'nalish:** uchta mavzu bilan boramiz — [kovorking markazi](../konsepsiyalar/K04-hamkorlik-maydonini-kengaytirish.md), [ayollar uchun kasb](../konsepsiyalar/K03-ayollar-kasb-va-ozini-ozi-band-qilish.md), [nogironligi bor yoshlar](../konsepsiyalar/K02-nogironligi-bor-yoshlar-raqamli-kasb.md). Qolgan g'oyalar faqat aniq mos tanlov chiqsa ishga tushadi.
 

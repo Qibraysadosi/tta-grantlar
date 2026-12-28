@@ -671,3 +671,64 @@ id,papka,fayllar,bosh_joy,kod
 670,yoshlar-daftari-loyiha-granti,03,lavozimi,S17
 671,yoshlar-daftari-loyiha-granti,05,A1–B3 satrlariga uchta do'kon narxi; assotsiatsiya raisi va xodimlariga bog'liq do'kon olinmaydi,B
 672,yoshlar-daftari-loyiha-granti,10,"faqat qog'oz nusxada, 2- va 3-xat uchun",J
+673,jamoat-fondi-viloyat-bandlik,02 03,tuman nomi,S18
+674,jamoat-fondi-viloyat-bandlik,02 03,mahallalar nomi,S18
+675,jamoat-fondi-viloyat-bandlik,02 03,"ishsizlar soni, sanasi va kim bergani",B
+676,jamoat-fondi-viloyat-bandlik,03,bir gap va band raqami,S03
+677,jamoat-fondi-viloyat-bandlik,03,"yil, ish, qatnashchi soni, summa, tasdiqlovchi hujjat; bo'lmasa bu qator olib tashlanadi",S07
+678,jamoat-fondi-viloyat-bandlik,03,"kimdan, sanasi va raqami",S18
+679,jamoat-fondi-viloyat-bandlik,03,"pul yoki mehnat, qaysi hujjat bilan",S09
+680,jamoat-fondi-viloyat-bandlik,03,"necha kishi bilan suhbat, nechtasi ish joyida o'rganmoqchi, eng ko'p so'ralgan uch hunar, asosiy to'siq",B
+681,jamoat-fondi-viloyat-bandlik,03,"ma'lumoti, ismsiz",S17
+682,jamoat-fondi-viloyat-bandlik,03,shtatdagi yoki shartnoma asosida,S17
+683,jamoat-fondi-viloyat-bandlik,03,«loyihada vazifasi va haqi yo'q» yoki vazifasi,S13
+684,jamoat-fondi-viloyat-bandlik,05,10 000 000 so'm pul o'z hissa qilib ajratila oladimi,S09
+685,yashil-tashabbuslar-ekologik-loyiha,03,mahalla nomi va tanlash sababi,S18
+686,yashil-tashabbuslar-ekologik-loyiha,03,"ekologiyaga aloqador har qanday oldingi ish (yil, nima, necha kishi, tasdiq) yoki «yo'q»",B
+687,yashil-tashabbuslar-ekologik-loyiha,03,"kim, roli, xat sanasi; nomzodlar — O'zbekiston ekoforumi, «Ekolog» jamoat birlashmasi, ularga hali murojaat qilinmagan; kelishuv olinmasa, bu band arizadan olib tashlanadi",B
+688,yashil-tashabbuslar-ekologik-loyiha,03,ekologiya yoki atrof-muhitga oid ustav bandi,S03
+689,yashil-tashabbuslar-ekologik-loyiha,03,"kim (ismsiz), tajribasi",S17
+690,yashil-tashabbuslar-ekologik-loyiha,03,ustalarning tajribasi va yozma roziligi,B
+691,yashil-tashabbuslar-ekologik-loyiha,03,tashkilot nomi va shartnoma,B
+692,yashil-tashabbuslar-ekologik-loyiha,03,"kovorking, maktab yoki mahalla binosi va roziligi",B
+693,yashil-tashabbuslar-ekologik-loyiha,03,joy va mas'ul,B
+694,yashil-tashabbuslar-ekologik-loyiha,03,hujjat nomi,B
+695,yashil-tashabbuslar-ekologik-loyiha,03,ustada izolyatsiya o'lchagich bormi,B
+696,tashabbusli-loyiha-davlat-organi-k06,03,faqat qog'oz nusxada,J
+697,tashabbusli-loyiha-davlat-organi-k06,03,tasdiqlangan soni,S04
+698,tashabbusli-loyiha-davlat-organi-k06,03,tasdiqlang yoki ro'yxatini yozing,S07
+699,tashabbusli-loyiha-davlat-organi-k06,03,"vazirlik javobidan — kelishilgan hudud va 12 texnikum nomzodi, ulardagi o'qituvchi va guruh soni, sanasi",T36
+700,tashabbusli-loyiha-davlat-organi-k06,03,"sinov o'tgan sana, qatnashchilar soni, kirish va yakuniy o'rtacha ball, nima o'zgartirildi",B
+701,tashabbusli-loyiha-davlat-organi-k06,03,qaytarish qaysi mablag'dan va boshqaruv qarori,T38
+702,tashabbusli-loyiha-davlat-organi-k06,03,buyurtma tugagan va hisoboti qabul qilingan sana yoki hali davom etayotgani,T08
+703,tashabbusli-loyiha-davlat-organi-k06,03,"o'qituvchi o'qitgan metodist yoki muassasa, tajribasi, vazifasi, haq olish-olmasligi, yozma roziligi",B
+704,tashabbusli-loyiha-davlat-organi-k06,03,"soat, haqli yoki haqsizligi, safar xarajatini kim qoplashi",B
+705,tashabbusli-loyiha-davlat-organi-k06,03,"lavozimi, rais bo'lsa shunday yoziladi",S17
+706,tashabbusli-loyiha-davlat-organi-k06,03,raisning ulardagi vazifasi va ulushi,S13
+707,tashabbusli-loyiha-davlat-organi-k06,03,Himoya mas'uli va ishlaydigan shikoyat kanali,T25
+708,tashabbusli-loyiha-davlat-organi-k06,05,"trener haqi, safar kuni, chop etish va tarjimon bo'yicha takliflar, manbasi va sanasi",B
+709,tashabbusli-loyiha-davlat-organi-k06,10,yuborish kuni,J
+710,yevropa-ittifoqi-unops-mini-grantlar,02 03,"hujjat va idora, sherikdan",B
+711,yevropa-ittifoqi-unops-mini-grantlar,02,"any survey or consultation work, with dates",B
+712,yevropa-ittifoqi-unops-mini-grantlar,03,…,J
+713,yevropa-ittifoqi-unops-mini-grantlar,03,completed or running; whether the final report is accepted,T08
+714,yevropa-ittifoqi-unops-mini-grantlar,03,"surveys, policy consultations or AI work by the association, with dates; if none, write ""none""",B
+715,yevropa-ittifoqi-unops-mini-grantlar,03,"donor, year and amount, or ""none""",S07
+716,yevropa-ittifoqi-unops-mini-grantlar,03 05,town in Tashkent region,S18
+717,yevropa-ittifoqi-unops-mini-grantlar,03,who pays them until the first transfer and whether the funder can repay them,T37
+718,yevropa-ittifoqi-unops-mini-grantlar,03,clauses,S03
+719,yevropa-ittifoqi-unops-mini-grantlar,03,authority named in the registration certificate,T01
+720,yevropa-ittifoqi-unops-mini-grantlar,03 05,"% of time, from the partner",B
+721,yevropa-ittifoqi-unops-mini-grantlar,03,"name and country, signed letter",B
+722,yevropa-ittifoqi-unops-mini-grantlar,03,"two or three facts from the partner, with dates",B
+723,yevropa-ittifoqi-unops-mini-grantlar,03,"instalments agreed with the partner, e.g. on signature, survey, testing, final report",B
+724,yevropa-ittifoqi-unops-mini-grantlar,03,named networks or organisations and who contacts them,B
+725,yevropa-ittifoqi-unops-mini-grantlar,03,outside person who joins the decision,S16
+726,yevropa-ittifoqi-unops-mini-grantlar,03,date of the decision,T19
+727,yevropa-ittifoqi-unops-mini-grantlar,03,independent member of the governing body authorised to sign; confirm that the charter allows it,S16
+728,yevropa-ittifoqi-unops-mini-grantlar,03 07,months,B
+729,yevropa-ittifoqi-unops-mini-grantlar,03 10,date,S15
+730,yevropa-ittifoqi-unops-mini-grantlar,03,who does this and how their time is paid,T24
+731,yevropa-ittifoqi-unops-mini-grantlar,05,checked round-trip fare for line B7,B
+732,yevropa-ittifoqi-unops-mini-grantlar,05,confirm that the project lead and the accountant can work at the rates in A1 and A3,S17
+733,yevropa-ittifoqi-unops-mini-grantlar,10,contact details,J

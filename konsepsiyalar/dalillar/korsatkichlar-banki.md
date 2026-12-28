@@ -209,15 +209,17 @@ Arizada «loyiha qaysi umumiy maqsadga xizmat qiladi» degan savol bo'lsa, shu j
 
 | Bizning ko'rsatkich | BMT maqsadi (SDG) | Yevropa Ittifoqi (GERF) | UNDP O'zbekiston, 2026–2030 | Konsepsiya |
 |---|---|---|---|---|
-| O'qishni boshlagan va tugatganlar | 4.3.1 kurslarda qatnashish; 15–24 yosh uchun 4.3.3 | 2.14 (a) kasbiy ko'nikma dasturidan foydalanganlar | 2.3.2 ko'nikma dasturlari soni | K01, K03, K05, K07, K10, K11, K12 |
+| O'qishni boshlagan va tugatganlar | 4.3.1 kurslarda qatnashish; 15–24 yosh uchun 4.3.3 | 2.14 (a) kasbiy ko'nikma dasturidan foydalanganlar | 2.3.2 ko'nikma dasturlari soni (odam emas) | K01, K03, K05, K07, K10, K11, K12 |
 | Raqamli yoki sun'iy intellekt ko'nikmasi oshganlar | 4.4.1 raqamli ko'nikmasi borlar | 2.14 (b) raqamli ko'nikma olganlar | — | K02, K06, K08 |
-| 3 va 6 oydan keyin ishda | 8.5.2 ishsizlik; 15–24 yosh uchun 8.6.1 | soha to'plami: ish topishga ketgan haftalar | — | K01, K03, K07, K10, K12 |
-| Hujjatli ishga o'tganlar | 8.3.1 norasmiy ish ulushi | soha to'plami: ro'yxatga olingan bizneslar | — | K05, K07 |
+| 3 va 6 oydan keyin ishda | 8.5.2 ishsizlik; 15–24 yosh uchun 8.6.1 | soha to'plami: ish topishga ketgan haftalar | — | K01, K02, K03, K07, K08, K10, K11, K12 |
+| Hujjatli ishga o'tganlar | 8.3.1 norasmiy ish ulushi | soha to'plami: norasmiydan ro'yxatga olingan bizneslar (odam emas) | 2.3.3 rasmiy ishga o'tishga yordam choralari (odam emas) | K05, K07 |
 | Daromadi oshganlar | 8.5.1 o'rtacha daromad | 2.39 tengsizlikni kamaytirish | — | K01, K03 |
-| O'z ishini boshlaganlar | 8.3 tadbirkorlik vazifasi | soha to'plami: yangi ochilgan bizneslar | 2.4.1 tadbirkorlik ko'nikmasi, yarmi ayol | K03, K12 |
-| Nogironligi borlar ulushi | 4.5 va 8.5: teng kirish | 3.14 inklyuziya (dastur darajasida) | — | K02 va hammasi |
-| Salohiyati oshgan NNTlar | 17.17 hamkorlik vazifasi | 2.28 yordam olgan quyi bo'g'in tashkilotlari | — | K04 |
-| Idora javob bergan yoki qabul qilgan taklif | 16.7 qarorda qatnashish vazifasi | 2.29 tashkilotlar ishtirokidagi siyosat | — | K04, K06 |
+| O'z ishini boshlaganlar | 8.3 tadbirkorlik vazifasi [TEKSHIRILSIN] | soha to'plami: yangi ochilgan bizneslar | 2.4.1 tadbirkorlik ko'nikmasi, yarmi ayol | K03, K12 |
+| Nogironligi borlar ulushi | 4.5 ta'limga teng kirish; 8.5 to'liq bandlik va teng haq [TEKSHIRILSIN] | 3.14 inklyuziya (dastur darajasida) | — | K02 va hammasi |
+| Salohiyati oshgan NNTlar | 17.17 hamkorlik vazifasi [TEKSHIRILSIN] | 2.28 yordam olgan quyi bo'g'in tashkilotlari | 2.1.2 salohiyati oshgan tashkilotlar, shundan NNT | K04 |
+| Idora javob bergan yoki qabul qilgan taklif | 16.7 qarorda qatnashish vazifasi [TEKSHIRILSIN] | 2.29 tashkilotlar ishtirokidagi siyosat | — | K04, K06 |
+
+[TEKSHIRILSIN] — bu kod xom topilmalarda yo'q; arizaga qo'yishdan oldin BMTning rasmiy matnidan tekshiring. UNDP ustuni [donorlar strategiyasi](../../hisobot/DONORLAR-STRATEGIYASI.md) dan. «Idora javob bergan taklif» uchun bankda hali alohida ta'rif yo'q.
 
 **Boshqa donorlar o'lchovi:**
 

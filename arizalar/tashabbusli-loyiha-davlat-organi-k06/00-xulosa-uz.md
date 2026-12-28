@@ -6,8 +6,7 @@
 | Summa | 213 679 000 so'm, 9 oy — TAXMINIY |
 | Yutish ehtimoli | hozir past |
 | Tayyorlik | matn tayyor; 5 majburiy banddan 2 tasi tayyor, 3 hujjat sizdan |
-| Baho | birinchi baho: 60 ball; matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 88 ball (baholovchi hisobi) |
-| Kengash mezoni | baholovchi: 25 dan 14, kerak 21 |
+| Baho | ikki mustaqil baho: 60 → 63; qolgan kamchiliklar tuzatildi; egasi ma'lumoti va vazirlik javobi bilan ≈ 87; nizom bo'yicha 25 dan 14, 21 kerak (baholovchi hisobi) |
 
 **Nega shu yo'l:** e'lon kutilmaydi, nizomda ta'lim sohasi bor, shartnoma 440 mln so'mgacha.
 
@@ -22,7 +21,7 @@
 3. 6 o'qituvchi bilan sinov natijasi (03, 3.2).
 4. Narx takliflari (05, 3-izoh).
 5. Jamoa tajribasi, javobgar lavozimi (03, 5.3); taxminiy sonlar ([jadval](../../tashkilot/aniq-malumotlar.md)).
-6. Birinchi buyurtma holati va hisoboti (03, 5.2); guvohnoma, ustav, soliq ma'lumotnomasi (09).
+6. Birinchi buyurtma holati va hisoboti (03, 5.2); himoya mas'uli, tasdiqlangan siyosatlar (03, 5.5); guvohnoma, ustav, soliq ma'lumotnomasi (09).
 7. Yurist javobi (01), qaytarish manbasi (03, 4.4), raisning markazlardagi ulushi (03, 5.4).
 
 ## Yuborish qadamlari
@@ -32,6 +31,7 @@ So'rov xati → yozma javob → belgilarni to'ldirish → yurist va buxgalter �
 ## Zaif joylari
 
 - Kurs samarasi o'lchangan tadqiqot topilmagan; o'quvchi natijasida taqqoslash yo'q.
-- Vazirlikda pul borligi va texnikumlar unga qarashi tasdiqlanmagan.
+- Vazirlikda pul borligi tasdiqlanmagan. Texnikumlar vazirlik tizimida ekani tasdiqlanmagan; boshqa organga qarasa, taklif o'sha organga yuboriladi.
+- O'quvchi mashg'uloti soati kelishilmagan.
 - O'qituvchi o'qitish tajribasi ko'rsatilmagan.
 - O'qituvchidan 35–36 soat haqsiz vaqt so'raladi.

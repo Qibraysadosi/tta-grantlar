@@ -12,7 +12,7 @@ M1,M,"Ehtiyot qism va sarf (sim, vilka, tugma, kavshar)",ta'mir kuni,4,300000,12
 T1,T,Tarozi,dona,1,300000,300000,UZS,1 dona; taxmin,TAXMINIY,,grant
 T2,T,"Yig'ish idishlari (batareya, kichik asbob, sim)",dona,3,150000,450000,UZS,3 tur; taxmin,TAXMINIY,,grant
 T3,T,Chiqindini qabul qiluvchi tashkilotga olib borish,safar,1,500000,500000,UZS,loyiha oxirida 1 safar; taxmin,TAXMINIY,,grant
-E1,E,E'lon: varaqalar va 3 plakat,komplekt,1,600000,600000,UZS,1 komplekt; taxmin,TAXMINIY,,grant
+E1,E,E'lon va ekologik tarqatma: varaqalar va 3 plakat,komplekt,1,600000,600000,UZS,1 komplekt; taxmin,TAXMINIY,,grant
 C1,C,"Choy va yengil ovqat, ta'mir kunlari",kishi-kun,56,35000,1960000,UZS,14 kishi × 4 kun; N16,TAXMINIY,,grant
 Y1,Y,Yo'lkira (ehtiyojmand ko'ngillilar),kun,48,15000,720000,UZS,6 kishi × 8 kun; N15,TAXMINIY,,grant
 I1,I,Imo-ishora tili tarjimoni (so'rov bo'lsa),soat,6,150000,900000,UZS,6 soat; N08,TAXMINIY,,grant

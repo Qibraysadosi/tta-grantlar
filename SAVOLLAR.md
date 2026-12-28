@@ -6,7 +6,7 @@ Repo ochiq turgan paytda bank rekvizitlari va shaxsiy hujjatlarni bu yerga yozma
 
 ## Avval shu 8 tasi: hamma arizaga bir yo'la ta'sir qiladi
 
-Mustaqil baho: 30 to'plamning eng yuqorisi 74 ball, ichki chegaramiz 75 (donorniki emas). Quyidagi sakkiz javob ko'p arizaga taxminan 4–8 ball qo'shadi, qolgani to'plamdagi «Sizdan kerak» ro'yxatiga bog'liq.
+Mustaqil baho: 34 to'plamning eng yuqorisi 74 ball, ichki chegaramiz 75 (donorniki emas). Quyidagi sakkiz javob ko'p arizaga taxminan 4–8 ball qo'shadi, qolgani to'plamdagi «Sizdan kerak» ro'yxatiga bog'liq.
 
 1. «Hamkorlik maydoni»: foydalangan odam va tashkilotlar, o'tgan seminarlar soni; tugagan sana; hisobot qabul qilinganmi — 2- va 6-savollar. Har arizaga 2–4 ball.
 2. Ustavdagi maqsadlar — 3-savol.

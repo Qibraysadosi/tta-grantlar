@@ -1,13 +1,13 @@
 {
-  "ball": 60,
+  "ball": 63,
   "hukm": "otmadi",
   "mezonlar": {
     "moslik": 13,
     "muammo": 5,
-    "yondashuv": 13,
+    "yondashuv": 14,
     "salohiyat": 5,
-    "tasir": 9,
-    "byudjet": 7,
+    "tasir": 10,
+    "byudjet": 8,
     "monitoring": 4,
     "shakl": 4
   },
@@ -17,92 +17,87 @@
     "byudjet_belgisi": true,
     "shakl": true
   },
-  "izoh": "Nizomning besh mezoni (1–5): organ ustuvorligiga moslik 3 (vazirlik so'ramagan, texnikumlar tizimi tasdiqlanmagan); muammo dolzarbligi 3 (texnikum o'qituvchilari bo'yicha son yo'q); yechim asosi va samarasi 3 (tadqiqot topilmagan, taqqoslash zaif); xarajat asosi 3 (hisob to'g'ri, narx taklifi yo'q); tashkilot qobiliyati 2 (o'qituvchi o'qitish tajribasi ko'rsatilmagan). Jami 14/25; kerak 21 — o'tmaydi. Majburiylar: faktlar va rais bog'liqligi joyida ([TAXMIN] sonlariga ball berilmadi); statistika 90% (statistika.md S49), 100 ga yaqin kurs va 1 million (fond yozuvi), PQ-358 (K06 konsepsiya) solishtirildi; byudjet skript bilan: 213 679 000, md=csv, ma'muriy 7% to'g'ri; 2²-ilova shaklining asl matni bu to'plamda ochilmagan, bu 01-faylda ochiq aytilgan. Platforma kursi bilan ikki marta to'lov ko'rinmadi: unga 0 so'm.",
+  "izoh": "Nizomning besh mezoni (1–5): organ ustuvorligiga moslik 3; muammo dolzarbligi 3; yechim asosi va samarasi 3; xarajat asosi 3; tashkilot qobiliyati 2. Jami 14/25, kerak 21: o'tmaydi. Oldingi 11 kamchilik matnda bajarilgan. Sonlar bir xil: 3 400, 62 847 (qisqasi 63 ming), to'lov 20/40/35/5 foiz, chegara 8 texnikum va 80 o'qituvchi; skript: jami 213 679 000, md=csv, ma'muriy 7 foiz. 90 foiz (S49), 100 ga yaqin kurs va 1 million (fond yozuvi) mos; «Arizaga yozilmaydi» raqamlari ko'rilmadi. Rais bog'liqligi ochiq; [TAXMIN] sonlarga ball berilmadi. 2²-ilova asl matni ochilmagani 01-faylda aytilgan. Vazirlik xodimining ehtimoliy birinchi savollari: texnikumlar bizdami, pul bormi (03 da ochiq javob yo'q, aksincha «vazirlik tizimidagi» deyilgan).",
   "kuchli_tomonlar": [
-    "Zaif joylar va dalil yo'qligi ochiq aytilgan, natija va'da qilinmaydi",
-    "Platforma bilan farq va to'lov jadvali aniq; rais bilan bog'liq markazlarga 0 so'm",
-    "Ikki oqimli taqqoslash, qaror chegarasi, to'xtash nuqtasi",
-    "Byudjet arifmetikasi toza, chegaraning 48,6 foizi",
-    "O'quvchi hisob ochmaydi, ishlar ismsiz"
+    "Dalil yo'qligi va yangi yo'nalish ochiq aytilgan",
+    "Sonlar, to'lov shartlari va to'xtash chegarasi fayllarda bir xil",
+    "Byudjet arifmetikasi va pul oqimi to'g'ri, chegaraning 48,6 foizi",
+    "Ikki oqimli taqqoslash, qaror chegarasi, mutanosib qaytarish",
+    "O'quvchi hisob ochmaydi, sinov ixtiyoriy va ismsiz"
   ],
   "zaif_tomonlar": [
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "4.3, to'lov jadvali va «To'xtash nuqtasi»",
-      "muammo": "Ziddiyat: 2-to'lov sharti 12 texnikum va 120 o'qituvchi, to'xtash chegarasi 8 va 80. 8–11 texnikum yig'ilsa nima bo'lishi noma'lum (06-faylda ham).",
-      "tavsiya": "2-bosqich sharti: «kamida 8 texnikum va 80 o'qituvchi ro'yxati, trenerlar, dastur». Qo'shimcha: «12 tadan kam, lekin 8 tadan ko'p bo'lsa, to'lovlar qatnashchi soniga mos kamaytiriladi, ortgani qaytariladi; smeta vazirlik bilan yozma qayta tasdiqlanadi»."
+      "joy": "1-bo'lim, «1-mezon» iqtibosi",
+      "muammo": "«Dastur vazirlik tizimidagi o'qituvchi va o'quvchiga qaratilgan» tasdiqlanmagan: 01 va 10-fayllarda texnikumlar qaysi tizimda ekani [TEKSHIRILSIN]. Kengash uchun eng birinchi savol.",
+      "tavsiya": "«> **1-mezon.** Ta'lim — nizomning 4-bandidagi soha; dastur texnikum o'qituvchisi va o'quvchisiga qaratilgan. Texnikumlar vazirlik tizimida ekani yozma so'raladi; javobsiz taklif topshirilmaydi.»"
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "3.2, «O'quvchi mashg'ulotida» oldidan",
-      "muammo": "192 guruhda 3 soatlik mashg'ulot qaysi dars soatidan olinishi yozilmagan. Fani farqsiz o'qituvchi o'z fanidan soat ajratsa, o'quv dasturi buziladi; vazirlik uchun birinchi savol.",
-      "tavsiya": "«O'quvchi mashg'uloti 3 × 1 soat (akademik) qilib o'tiladi: tarbiyaviy soat, to'garak yoki fan darsining tekshirish topshirig'iga mos qismi hisobidan. Qaysi soatdan olinishi texnikum o'quv bo'limi bilan kursdan oldin yozma belgilanadi; o'quv rejasidagi mavzular qisqartirilmaydi [TEKSHIRILSIN: vazirlik tartibi]»."
+      "joy": "3.2, «Qaysi soatdan»",
+      "muammo": "«Fan darsi qismi hisobidan» va «mavzular qisqartirilmaydi» birga turmaydi: fani farqsiz o'qituvchida 3 soatlik SI mashg'uloti fan vaqtini oladi. Vazirlik tartibi hali [TEKSHIRILSIN].",
+      "tavsiya": "«O'quvchi mashg'uloti 3 × 1 akademik soat: tarbiyaviy soat yoki to'garak vaqtida. Fan darsida faqat tekshirish topshirig'i shu darsning rejadagi mavzusi ustida bajarilsa o'tiladi. Soat texnikum o'quv bo'limi bilan kursdan oldin yozma belgilanadi; fan soati kamaytirilmaydi.» 10-faylga 7-savol: «O'quvchilarga 3 soatlik mashg'ulot qaysi soatdan o'tilishi mumkin?»"
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "3.3 oxiri (yangi «Yuklama» bandi); 5.3",
-      "muammo": "O'qituvchi vaqti (24 + 6 soat, sinov va so'rov) haqsiz, 4 haftaga, o'quv yili boshiga tushadi. Trenerga ham bir oqimda har biriga 3 guruh, taxminan 18 mashg'ulot kuni; o'rinbosar yo'q.",
-      "tavsiya": "«Bir o'qituvchidan taxminan 33–35 soat (taxmin): 24 soat kurs, 6 soat o'quvchi mashg'uloti, 3–5 soat sinov topshirig'i va so'rov. Haftasiga 2 kundan ko'p emas (6 mashg'ulot 4 haftada), darsdan bo'sh vaqtda; soatni rahbar yozma ajratadi. Bir trener oqimda 3 guruh, 72 soat (taxminan 18 kun) o'tadi; kasal bo'lsa, ikkinchi trener almashtirishi uchun guruhlar har xil kunlarga qo'yiladi»."
-    },
-    {
-      "fayl": "06-ish-rejasi.md",
-      "joy": "«Oylar» jadvali va 03 3.4 «iyun–iyul» satri",
-      "muammo": "03: dastur iyun–iyulda yoziladi. 06: iyulda trener ishi yo'q, jadvalda iyul belgilanmagan. Bundan tashqari, shartnoma aprel oxirida, 120 o'qituvchi ro'yxati 31-mayda — juda tig'iz.",
-      "tavsiya": "03 3.4: «iyun | dastur va topshiriq»; «iyul | zaxira: mashg'ulot va trener ishi yo'q»; «avgust | material sinovi, chop etish». 06 izohi: «Texnikumlar ro'yxati shartnomagacha vazirlik bilan kelishiladi, may oyida faqat o'qituvchi arizalari va trener tanlovi qoladi»."
+      "joy": "3.2, yuklama jadvalidan keyin; 10, 1-xat",
+      "muammo": "O'qituvchi 35–36 soat haqsiz sarflaydi, lekin evaziga nima olishi yozilmagan: qatnashganlik hujjati, malaka oshirishga hisoblanish-hisoblanmasligi noma'lum. 120 kishi boshlashi va 102 kishi tugatishi shunga bog'liq; 4 soatlik mashg'ulot darsdan bo'sh vaqtga sig'ishi ham tekshirilmagan.",
+      "tavsiya": "«Kursni tugatganga assotsiatsiyaning qatnashganlik ma'lumotnomasi beriladi. U davlat namunasidagi malaka oshirish hujjati emas; attestatsiyada hisobga olinishi va'da qilinmaydi. 4 soatlik mashg'ulot kunlari 10 o'qituvchining dars jadvali bilan kursdan oldin kelishiladi.» 10-faylga savol: «Bu 24 soat malaka oshirishda hisobga olinishi mumkinmi?»"
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "3.1, «Qamrov hisobi»; 19; 4.1; 02, 04, 00, 10",
-      "muammo": "3 800 zaxirasiz: kutilgan 3 840 dan 1 foiz kam, ikkala farazga (25 kishi, 80 foiz) o'lchov yo'q. Ismsiz davomat shaxsni emas, guruhni takrorsiz qiladi.",
-      "tavsiya": "«Kutilayotgan son — 3 840 (taxmin), maqsad — kamida 3 400 (guruhda o'rtacha 22 kishi, davomat 80 foiz). Takrorsizlik guruh bo'yicha: har guruhga loyihada faqat bitta o'qituvchi mashg'ulot o'tadi, har guruh bir marta, eng ko'p kelgan mashg'ulotdagi son bilan sanaladi». Hamma faylda 3 800 → 3 400, o'quvchiga 56 231 → 62 847 so'm."
+      "joy": "3.2, «6-ko'rsatkich» bandi; 07, 6-satr",
+      "muammo": "O'quvchi sinovini kim o'tkazishi yozilmagan. Baholovchiga yo'l xarajati yo'q, kuzatuv safari har texnikumga bir kun, mashg'ulot esa uch alohida soatga bo'linishi mumkin. O'qituvchi o'zi o'tkazsa, natija xolis emas.",
+      "tavsiya": "«12 tanlangan guruhda ikkala 20 daqiqalik sinovni kuzatuvga kelgan trener o'tkazadi (o'z texnikumida kurs o'tmagan trener), ishlarni baholovchi kodlangan holda tekshiradi. Shu guruhlarda uch soat bir kunda o'tiladi; guruh o'qituvchiga kuzatuv kuni ertalab aytiladi.»"
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "3.1 jadvalidan keyin; 07 «Taqqoslash»",
-      "muammo": "6-ko'rsatkich taqqoslash guruhisiz: mashg'ulot oldidan va keyin o'sish deyarli muqarrar. Topshiriqni kim o'tkazishi va 3 soatning ichidami, yozilmagan. Qaror chegarasi faqat o'qituvchiga tegishli.",
-      "tavsiya": "«6-ko'rsatkich dastur samarasining isboti emas: u faqat mashg'ulotdan darhol keyingi o'zgarishni ko'rsatadi, taqqoslash guruhi yo'q. Ikki 20 daqiqalik sinov 3 soatdan tashqarida o'tkaziladi, variantlarni baholovchi beradi, javob kalitini o'qituvchi oldindan ko'rmaydi. 12 guruh qur'a bilan tanlanadi va tanlangani o'qituvchiga mashg'ulotdan keyingina aytiladi»."
+      "joy": "3.2, yuklama jadvalidan keyingi oxirgi gap",
+      "muammo": "«Guruhlar har xil kunlarga qo'yiladi» bajarib bo'lmaydi: bir oqimda 6 guruh × 6 kun = 36 trener-kun, 4 haftada ko'pi bilan 24 ish kuni. Ikki trener kamida 12 kun parallel band, o'rinbosar yo'q.",
+      "tavsiya": "«Trener kasal bo'lsa, mashg'ulot shu oqim ichida boshqa kunga ko'chiriladi yoki tanlov zaxirasidagi nomzod yakka shartnoma bilan, B2 satridagi soat haqiga o'tadi.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "5.2, ikkinchi band",
+      "muammo": "«Hamkor o'quv markazlari» deyilgan, 18/21-bandda esa «O'quv markazlari hamkor emas». Bu markazlar rais bilan bog'liq; kengash ziddiyat deb o'qiydi.",
+      "tavsiya": "«Rais bilan bog'liq o'quv markazlari (bu loyihada ijrochi ham, hamkor ham emas) nogironligi bor yoshlarga SI kurslari o'tadi; bu assotsiatsiyaning tajribasi emas: [TAXMIN 20 · markaz_nogironligi_bor] nafar yosh o'qigan.» Yoki band butunlay olib tashlansin."
     },
     {
       "fayl": "03-toliq-ariza.md",
       "joy": "5.5",
-      "muammo": "Voyaga yetmaganlar uchun sinovdan bosh tortish huquqi, ota-onaga xabar va shikoyat yo'li yo'q; o'qituvchi SI hisobi va nogironlik belgisi haqida qoida yo'q.",
-      "tavsiya": "«O'quvchi sinovi ixtiyoriy: rad etish bahoga ta'sir qilmaydi. Mashg'ulotdan oldin texnikum orqali o'quvchi va ota-onaga sodda tilda xabar beriladi; rozilik tartibini yurist belgilaydi. Shikoyat texnikum mas'uliga yoki assotsiatsiyaga, ism aytmasdan ham beriladi. Darsda haqiqiy odamning surati yoki ovozi soxtalashtirilmaydi. O'qituvchidan shaxsiy telefon bilan SI hisobi ochish talab qilinmaydi: bosma javob varianti bor. Nogironlik haqida ma'lumot ixtiyoriy, alohida rozilik bilan»."
-    },
-    {
-      "fayl": "05-byudjet.md",
-      "joy": "Izohlar (C4, C1)",
-      "muammo": "C4: 6 000 to'plam (240 guruh × 25), reja esa 192 guruh (4 800) — 2,4 mln so'm ortiq ko'rinadi. Safar 25,2 mln trener haqining (32,4 mln) 78 foizi, hudud noma'lum.",
-      "tavsiya": "«C4 yuqori chegara bo'yicha (120 o'qituvchi × 2 guruh); 192 guruhda 4 800 to'plam ketadi, chop etish guruh ro'yxatiga qarab buyurtma qilinadi, ortgan 2 400 000 so'mgacha qaytariladi. C1 eng yuqori hol (tunab qolish bilan); trener shu hududdan tanlansa, faqat haqiqiy yo'l va ovqat xarajati to'lanadi»."
+      "muammo": "Siyosatlar hali loyiha, lekin o'quvchi mashg'uloti boshlanishidan oldin tasdiqlanishi shart qilinmagan. Baholovchi uchun yolg'iz qolmaslik qoidasi yo'q; 04-fayldagi «guruh ro'yxati» ismli ma'lumot loyihaga o'tadimi, noaniq.",
+      "tavsiya": "«Bolalar himoyasi va shikoyat siyosati tasdiqlanmaguncha va mas'ul tayinlanmaguncha o'quvchi mashg'uloti boshlanmaydi. Trener va baholovchi odob qoidasini imzolaydi va o'quvchi bilan yolg'iz qolmaydi. Ismli ro'yxat texnikumda qoladi, loyihaga faqat guruh kodi va son beriladi.»"
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "1-bo'lim, «Ikki marta to'lov» oxiri",
-      "muammo": "Faqat malaka oshirish so'raladi; shu loyiha uchun boshqa manbadan pul yo'qligi va platforma tanlovi bilan chegara aytilmagan.",
-      "tavsiya": "«Shu loyiha yoki uning qismi uchun boshqa organ yoki donordan pul olinmagan va so'ralmagan [EGASI TO'LDIRADI: tasdiqlang yoki ro'yxatini yozing]. Platforma kursida o'tgan soat loyihaning 24 soatiga qo'shib sanalmaydi; platforma tanlovidagi mukofot loyiha natijasi deb ko'rsatilmaydi»."
+      "joy": "5-bo'lim, 5.2",
+      "muammo": "O'qituvchi o'qitish tajribasi yo'q, hamkor hali nomsiz; unga byudjet satri ham, aniq vazifa ham yo'q. 5-mezon 2 balda qoladi, 21 ga yetib bo'lmaydi.",
+      "tavsiya": "«Metodistning vazifasi: dasturni kurs oldidan ko'rib chiqish, ikki trenerning sinov darsini kuzatib yozma fikr berish, birinchi oqim o'rtasida bitta mashg'ulotni kuzatish (jami [EGASI TO'LDIRADI: soat va haqli yoki haqsizligi]).»"
     },
     {
-      "fayl": "10-kuzatuv-xati.md",
-      "joy": "2-xat, «Ikki holatni ochiq aytamiz»",
-      "muammo": "Kengashga boradigan xatda rais bilan bog'liq markazlar aytilmagan (1-xatda bor).",
-      "tavsiya": "«Assotsiatsiya raisi bir nechta o'quv markazi bilan bog'liq; bu loyihada ularga pul o'tmaydi va ular ijrochi emas»."
+      "fayl": "06-ish-rejasi.md",
+      "joy": "«Bosqichlar va isboti», 31-yanvar satri",
+      "muammo": "Ikkinchi oqim so'rovi yanvar oxirida tugaydi, loyiha ham shu kuni yopiladi: tahlil va yakuniy hisobotga vaqt yo'q.",
+      "tavsiya": "«So'rov: birinchi oqim dekabrda, ikkinchisi 20-yanvargacha | 20-yanvar»; «Tahlil va yakuniy hisobot | 31-yanvar». Qo'shimcha izoh: «Ikkinchi oqimda oraliq 3 oydan qisqaroq (taxminan 2,5 oy), hisobotda shunday yoziladi.»"
     },
     {
       "fayl": "00-xulosa-uz.md",
-      "joy": "jadval, «Tayyorlik»",
-      "muammo": "«4 majburiy hujjatdan 3 tasi» — 09-faylda majburiy deb 5 satr belgilangan.",
-      "tavsiya": "«matn tayyor; 5 majburiy banddan 2 tasi tayyor, 3 hujjat sizdan»."
+      "joy": "jadval, «Baho» va «Kengash mezoni»",
+      "muammo": "Faqat 1-baho turibdi.",
+      "tavsiya": "«Ikkinchi baho: 63 ball (otmadi); faqat matn ≈ 69, egasi ma'lumoti bilan ≈ 87 (baholovchi hisobi)»; «Kengash mezoni: 25 dan 14, kerak 21»."
     }
   ],
   "egasidan_kerak": [
-    "Vazirlik javobi: texnikumlar tizimidami, byudjetdan tashqari mablag', hudud va 12 texnikum (moslik +4, muammo +2)",
-    "O'qituvchi o'qitgan metodist yoki muassasa: tajriba va yozma rozilik (salohiyat +5; 5-mezon 2→4)",
+    "Vazirlik javobi: texnikumlar tizimi, byudjetdan tashqari mablag', hudud, 12 texnikum, takror yo'qligi (moslik +4, muammo +2)",
+    "O'qituvchi o'qitgan metodist yoki muassasa: tajriba, soat, yozma rozilik (salohiyat +5; 5-mezon 2→4)",
     "6 o'qituvchi bilan sinov natijasi (yondashuv +2, muammo +1)",
-    "Narx takliflari (byudjet +2)",
-    "Jamoa tajribasi, umumiy javobgar lavozimi, [TAXMIN] sonlarini haqiqiysi bilan almashtirish (salohiyat +1)",
-    "Birinchi buyurtma holati va hisoboti; guvohnoma, ustav, soliq ma'lumotnomasi (usiz topshirib bo'lmaydi; tasir +1)",
-    "Yurist javobi (litsenziya, rozilik), qaytarish mablag'i manbasi, raisning markazlardagi vazifasi va ulushi (ball bilan alohida hisoblanmadi, topshirishdan oldin shart)",
-    "Umumiy hisob: hozir 60 → faqat matn 71 → faqat egasi ma'lumoti 78 → ikkalasi 88 (taxmin)"
+    "Narx takliflari (byudjet +1)",
+    "Jamoa tajribasi va javobgar lavozimi, [TAXMIN] o'rniga haqiqiy son (salohiyat +1)",
+    "Birinchi buyurtma holati va hisoboti (tasir +1, salohiyat +1)",
+    "Himoya mas'uli, shikoyat kanali, tasdiqlangan siyosatlar (tasir +1)",
+    "Guvohnoma, ustav, soliq ma'lumotnomasi, yurist javobi, qaytarish manbasi, raisning markazlardagi ulushi, boshqa puldan olinmaganini tasdiqlash (ball alohida emas, topshirishdan oldin shart)",
+    "Umumiy hisob (taxmin): hozir 63 → faqat matn 69 → faqat egasi ma'lumoti 81 → ikkalasi 87"
   ],
   "tekshirilgan": "2026-12-29",
-  "urinish": 1
+  "urinish": 2
 }

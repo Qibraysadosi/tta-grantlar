@@ -1,6 +1,6 @@
 # Ish rejasi: «Javobni tekshir»
 
-> Taklifga 3-ilova. Sanalar — reja (taxmin). O'quv yili, ta'til va amaliyot muddatlari texnikum jadvali bilan solishtiriladi [TEKSHIRILSIN].
+> Taklifga 3-ilova. Sanalar — reja (taxmin). O'quv yili, ta'til va amaliyot muddatlari texnikum jadvali bilan solishtiriladi.
 
 ## Shartnomagacha
 
@@ -42,10 +42,26 @@ Iyul — zaxira oyi: mashg'ulot va trener ishi yo'q.
 | Kirish topshirig'i: 120 kishi | sentabr boshi | kodli ishlar |
 | Birinchi oqim tugagan | 30-sentabr | davomat, ishlar |
 | Ikkinchi oqim tugagan | 31-oktabr | davomat, ishlar |
+| Himoya va shikoyat siyosati tasdiqlangan, mas'ul tayinlangan (usiz o'quvchi mashg'uloti boshlanmaydi) | 30-sentabr | boshqaruv qarori |
 | 192 guruhga mashg'ulot | 30-noyabr | ismsiz davomat |
-| So'rov: birinchi oqim dekabrda, ikkinchisi yanvar oxirida | 31-yanvar | so'rov jadvali |
+| So'rov: birinchi oqim dekabrda, ikkinchisi 20-yanvargacha | 20-yanvar | so'rov jadvali |
+| Tahlil va yakuniy hisobot | 31-yanvar | hisobot |
 | Yakuniy hujjatlar | 31-yanvardan keyin 5 ish kuni | hisobot, dalolatnoma |
 | Haqsiz keyingi so'rov | 2028-yil aprel–may | vazirlikka xat |
+
+Ikkinchi oqimda so'rovgacha oraliq 3 oydan qisqaroq (taxminan 2,5 oy), hisobotda shunday yoziladi.
+
+## Trener kunlari
+
+Bir oqim: 6 texnikum × 6 mashg'ulot = 36 trener-kun, ikki trenerga 18 kundan. Bir kunda bitta 4 soatlik mashg'ulot.
+
+| Oy (2027) | Har trenerda kurs kuni | Kuzatuv kuni | Jami | Ish kuni, dush–juma / dush–shanba |
+|---|---|---|---|---|
+| sentabr | 18 | 0 | 18 | 21 / 25 |
+| oktabr | 18 | 3 | 21 | 20 / 25 |
+| noyabr | 0 | 3 | 3 | 22 / 26 |
+
+Ish kunidan 1-sentabr va 1-oktabr chiqarilgan; boshqa dam olish kunlari va texnikumning shanba tartibi kelishuvda aniqlanadi. Oktabrda 21 kun dush–jumaga sig'maydi, shuning uchun birinchi oqim kuzatuvi shanba kunlariga qo'yiladi. Uchinchi doimiy trener va qo'shimcha oy kerak emas; kasallik holida tanlov zaxirasidagi nomzod chaqiriladi.
 
 ## Tadbirlar
 

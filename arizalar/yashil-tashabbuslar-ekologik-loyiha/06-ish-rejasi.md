@@ -7,8 +7,8 @@ Qabul sanalari taxmin. Mas'ul: E — egasi, K — koordinator.
 | Kunlar | Ish | Mas'ul | Tayyor bo'ldi belgisi |
 |---|---|---|---|
 | 30-dekabr – 8-yanvar | mahalla va koordinatorni tanlash, ustavni ko'rish | E | ustav bandi yozildi |
-| 11–15-yanvar | ikki usta, ekologik hamkor, chiqindi qabul qiluvchi bilan suhbat | E, K | yozma rozilik xati: ikki usta, ekologik hamkor, chiqindi qabul qiluvchi (turlari, sharti va narxi bilan) |
-| 18–19-yanvar | joyni ko'rish (zina, rozetka, shamollatish), narxlarni so'rash | K | ikki narx taklifi |
+| 11–15-yanvar | ikki usta, ekologik maslahatchi, chiqindi qabul qiluvchi bilan suhbat | E, K | yozma rozilik xati: ikki usta (o'z izolyatsiya o'lchagichini olib kelishi va elektr xavfsizligi hujjati nusxasi bilan), ekologik maslahatchi, chiqindi qabul qiluvchi (turlari, sharti va narxi bilan) |
+| 18–19-yanvar | joyni ko'rish (zina, rozetka, shamollatish), narxlarni so'rash va 10–15 xonadondan dastlabki so'rov (uyda nechta buzilgan asbob, batareya qayerga tashlanadi; ism yozilmaydi); natija arizaga faqat o'tkazilgandan keyin, soni va sanasi bilan yoziladi | K | ikki narx taklifi, so'rov yozuvi |
 | **20-yanvar (chorshanba)** | yashiltashabbus.uz: qabul va nizomni o'qish; kabinetni egasi ochadi | E | summa, muddat, mezon, shakl ma'lum |
 | 21–29-yanvar | matnni shaklga ko'chirish, byudjetni nizomga moslash, taqdimot | K | qoralama tayyor |
 | 1–8-fevral | rozilik va qo'llab-quvvatlash xatlari, soliq qarzini tekshirish | E | xatlar qo'lda |
@@ -33,4 +33,4 @@ Natija qabuldan 30–45 ish kuni o'tib e'lon qilinadi (rasmiy sahifa); loyiha 20
 | Bir oylik qo'ng'iroqlar | | | ✓ | ✓ |
 | Yakuniy hisobot | | | | ✓ |
 
-4-ta'mir kuni 4-oyning birinchi haftasida o'tadi, shunda bir oylik qo'ng'iroq loyiha ichiga sig'adi. 3 oylik qo'shimcha qo'ng'iroq — 7-oyda, grantsiz.
+4-ta'mir kuni 4-oyning birinchi kunlarida o'tadi; uning asboblari bo'yicha qo'ng'iroq 3 haftadan keyin qilinadi va hisobotda alohida ko'rsatiladi, shunda natija loyiha ichiga sig'adi. 3 oylik qo'shimcha qo'ng'iroq — 7-oyda, grantsiz.

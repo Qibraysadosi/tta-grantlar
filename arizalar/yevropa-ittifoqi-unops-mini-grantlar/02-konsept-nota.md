@@ -12,7 +12,7 @@
 
 ## 1. The problem
 
-Adults take short courses to get a job or earn on their own. AI tools are now part of that work, yet we know of no agreed minimum of what such a course should teach about them, or how it should protect its learners. A learner may copy a wrong answer into real work, give personal data to a service, fall for a faked voice or message, or find that a tool does not work with a screen reader.
+Adults taking short job-skills courses may need to use AI tools at work, but we know of no agreed minimum of what such a course should teach about them, or how it should protect its learners. A learner may copy a wrong answer into real work, give personal data to a service, fall for a faked voice or message, or find that a tool does not work with a screen reader.
 
 Access is not the same as skill. In Uzbekistan 90% of people used the internet in 2024 ([World Bank, 2026](https://data.worldbank.org/country/uzbekistan)). The state runs a free online AI programme, "Five million AI leaders" ([Ministry of Digital Technologies, 2026](https://gov.uz/oz/digital/news/view/198667)), and its AI strategy to 2030 includes building the population's AI skills ([Resolution PQ-358](https://lex.uz/docs/-7158604)). Our project does not repeat this. It asks what a short job-skills course should do, whoever runs it.
 
@@ -32,8 +32,8 @@ Centres join through an open call with published criteria; if more qualify than 
 
 1. **Ask** (months 1–3): a short anonymous survey of centres and learners on which AI tools are used and what harm has happened, and two conversations with people with disabilities.
 2. **Draft and test** (months 3–5): a minimum standard of eight skills and five protection rules, tried with 40 learners through an entry task, six academic hours of lessons and an exit task.
-3. **Discuss** (months 5–8): two online regional roundtables and a joint meeting in Tashkent, with public bodies invited. In Uzbekistan our proposals concern two official documents: the rules for state training vouchers ([Cabinet Resolution No. 527 of 20 August 2025](https://lex.uz/docs/-7694451); Ministry of Poverty Reduction and Employment) and the AI strategy to 2030 ([Resolution PQ-358](https://lex.uz/docs/-7158604); addressed to the Ministry of Digital Technologies). In the partner country: [EGASI TO'LDIRADI: hujjat va idora, sherikdan].
-4. **Publish** (month 8): recommendations in English, Russian and Uzbek under an open licence, with a public record of which body looked at which point and how it replied.
+3. **Discuss** (months 5–8): two online regional roundtables and a joint meeting in Tashkent, with public bodies invited. We will ask one question: should publicly funded short courses require a minimum of AI literacy and learner protection? In Uzbekistan we will ask the Ministry of Poverty Reduction and Employment to consider adding the five protection rules to the requirements for courses taught under state vouchers ([Cabinet Resolution No. 527 of 20 August 2025](https://lex.uz/docs/-7694451)), and the Ministry of Digital Technologies to consider the minimum standard in work on the population's AI skills under the AI strategy to 2030 ([Resolution PQ-358](https://lex.uz/docs/-7158604)). In the partner country: [EGASI TO'LDIRADI: hujjat va idora, sherikdan]. In month 6 each draft is filed as a formal written appeal, so that it is registered as official correspondence.
+4. **Publish** (month 8): recommendations in English, Russian and Uzbek under an open licence, with a regional part (what organisations at the roundtables see as common and where they differ) and a public record of which body looked at which point and how it replied.
 
 ## 4. What will change
 
@@ -48,7 +48,7 @@ The work contributes to the EU results indicator on government policies develope
 
 UZTIRA is a non-governmental, non-profit organisation registered in 2021 and re-registered in 2022. In August 2026 its Tashkent region branch won a state social order for a coworking centre for NGOs and young people. AI literacy and policy dialogue are a new field for the association. [EGASI TO'LDIRADI: any survey or consultation work, with dates]. A partner organisation in a second Central Asian country, still to be chosen and named in the full proposal, will run the fieldwork there under a contract and co-host the roundtables.
 
-**Related parties.** UZTIRA's chair runs or is linked to training centres. They receive no money and take no part in the survey or the testing.
+**Related parties.** UZTIRA's chair runs or is linked to training centres. They receive no money and take no part in the survey or the testing. Training centres linked to the chair teach unemployed people under state vouchers, so a change to the voucher rules would apply to them directly, including any cost or advantage it brings. The chair therefore does not edit or sign the recommendations; the independent members of the governing body and the partner approve them, the draft proposal to the Ministry of Poverty Reduction and Employment states this interest, and any point that would benefit those centres is marked separately.
 
 ## 6. Budget at a glance
 

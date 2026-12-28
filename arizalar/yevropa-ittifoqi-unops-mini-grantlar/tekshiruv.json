@@ -1,15 +1,15 @@
 {
-  "ball": 50,
+  "ball": 61,
   "hukm": "otmadi",
   "mezonlar": {
-    "moslik": 11,
+    "moslik": 13,
     "muammo": 6,
-    "yondashuv": 11,
-    "salohiyat": 4,
-    "tasir": 6,
-    "byudjet": 6,
-    "monitoring": 3,
-    "shakl": 3
+    "yondashuv": 14,
+    "salohiyat": 5,
+    "tasir": 8,
+    "byudjet": 7,
+    "monitoring": 4,
+    "shakl": 4
   },
   "majburiy": {
     "faktlar": true,
@@ -18,96 +18,96 @@
     "shakl": true
   },
   "kuchli_tomonlar": [
-    "Va'dalar halol: siyosat o'zgarishi va'da qilinmagan, taqqoslash guruhi yo'qligi va yangi soha ekani ochiq aytilgan.",
-    "Raisga bog'liq markazlar puldan, so'rov va sinovdan chiqarilgan; bog'liqlik ochiq.",
-    "Byudjet arifmetikasi to'g'ri (14 910), csv va md bir xil, hamma satr TAXMINIY; sherik 7% va UZTIRA 7% hisobi mos.",
-    "Tekshirilgan raqamlar (90%, 41,2/57,5%, 1 063,1 ming, vaucher 2025) bankdagiga mos; yozilmaydigan raqamlar ishlatilmagan.",
-    "Rasmiy shakl va qo'llanma ko'rilmagani 01 va 00 da ochiq; 11 dagi konsept-notaning sonlari asl bilan bir xil."
+    "Va'dalar halol: siyosat o'zgarishi va'da qilinmagan, yangi soha ekani, sherik yo'qligi va taqqoslash guruhi yo'qligi ochiq.",
+    "Byudjet skript bilan tekshirildi: 14 856 (A 5 832, F 4 794) csv, md, 02, 03, 10, 11, 00 da bir xil; satr ko'paytmalari, kurs, ikki 7% hisobi to'g'ri; hamma satr TAXMINIY.",
+    "Idora javobi aniq ta'riflangan (qabul/rad/o'rganiladi va sababi; qabul qildik xati sanalmaydi), loyiha xati 6-oyda yuboriladi.",
+    "Ismsiz so'rov, belgi bilan rozilik, safar puli uchun ismlarni alohida saqlash asosan ziddiyatsiz.",
+    "90%, 41,2/57,5%, 1 063,1 ming statistika.md (S49, S27, S21) ga mos; yozilmaydigan raqamlar yo'q. Rasmiy shakl ko'rilmagani ochiq aytilgan."
   ],
   "zaif_tomonlar": [
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "3-bo'lim 'What already exists' dan keyin; 5-bo'lim",
-      "muammo": "Siyosat muloqotining nishoni yo'q: qaysi hujjat, qaysi qaror yoki jarayonga tavsiya berilishi aytilmagan; sherik davlatda umuman nishon yo'q. GERF 2.29 ga hissa shu sababli bo'sh.",
-      "tavsiya": "**The policy question.** Our recommendations answer one question: should publicly funded short courses require a minimum of AI literacy and learner protection? In Uzbekistan the entry point is [EGASI TO'LDIRADI: the document or procedure, e.g. course requirements under the voucher system, checked on lex.uz, and the body that owns it]. In the partner country it is [EGASI TO'LDIRADI: document and body, from the partner]."
-    },
-    {
-      "fayl": "04-mantiqiy-ramka.md",
-      "joy": "Outcome 1-2; 03 5- va 6-bo'lim",
-      "muammo": "'Natija'ni loyihaning o'zi bajaradi: ball o'sishi o'z darsidan, muhokama va nashr esa chiqish mahsuli. Yagona tashqi natija (2 yozma javob) mazmunsiz javob bilan ham bajarilishi mumkin; 8-oyda nashr qilib shu oyda javob olish real emas.",
-      "tavsiya": "Outcome 2: at least two public bodies answer in writing and, for at least one named point each, state whether they accept, reject or will study it, with a reason; a letter that only confirms receipt or forwards ours is not counted. Draft recommendations are sent in month 6, replies are recorded by month 8, the final publication follows in month 8."
-    },
-    {
-      "fayl": "05-byudjet.csv",
-      "joy": "A2, A1, A3 (05-byudjet.md, 02 6-bo'lim, 03 13-bo'lim, 10, 11 summalari ham)",
-      "muammo": "Tadqiqot mas'uliga 22 kun yetmaydi: anketa, 120 anketani kiritish va tahlil, andoza, ikki teng topshiriq, 6 soatlik dars rejasi, ikki davra, uchrashuv, tavsiyanoma taxminan 40 ish kuni (baholovchi hisobi). Ayni paytda muvofiqlashtirish, hisob va ma'muriyat (A1, A3, F1, F8, G1) 8 018 dollar, ya'ni 54%.",
-      "tavsiya": "A1: about 30% time, 8 x 273.38 = 2,187. A2: 40 days x 74.56 = 2,982, 'survey design, data entry and analysis, draft standard, tasks, lesson plans, roundtable summaries, recommendations'. A3: 8 x 82.85 = 663. G1 = 658. New total USD 14,856 (ESTIMATE, TAXMINIY); A = 5,832. [EGASI TO'LDIRADI: confirm that the lead and accountant can work at these rates]"
+      "joy": "8-bo'lim (xuddi shu gap: 02 5-bo'lim, 10, 11 8-bo'lim)",
+      "muammo": "Tavsiya davlat vaucheri bilan o'qitiladigan kurslarga talab qo'yishni so'raydi, rais bilan bog'liq markazlar esa vaucher hisobidan o'qitadi (faktlar.yaml). Bu aytilmagan: eng kuchli manfaatlar to'qnashuvi yashirin qolgandek ko'rinadi.",
+      "tavsiya": "Training centres linked to the chair teach unemployed people under state vouchers, so a change to the voucher rules would apply to them directly, including any cost or advantage it brings. The draft proposal to the Ministry of Poverty Reduction and Employment states this interest, and the governing body, without the chair, approves its wording before it is sent."
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "7-bo'lim, sherik haqidagi xatboshi",
-      "muammo": "Sherik amalda pudratchi: loyihalashda va siyosat natijasida roli, javobgarligi, to'lov jadvali, kechiksa nima bo'lishi yo'q; qolgan uch davlatni kim jalb qilishi aytilmagan. F1 sherik pulining 58%i.",
-      "tavsiya": "The partner comments on the questionnaire and draft standard before they are used, answers for its country's results (4 centres, 40 learners, 16 testers, one conversation), leads the second roundtable and sends the recommendations to the responsible bodies in its country. Payment: [EGASI TO'LDIRADI: instalments agreed with the partner, e.g. on signature, survey, testing, final report]. If a deliverable is missing, the related instalment is withheld. To reach the other three states: [EGASI TO'LDIRADI: named networks or organisations and who contacts them]."
+      "joy": "3-bo'lim jadvali, PQ-358 satri (02 3-bo'lim, 11)",
+      "muammo": "PQ-358 bo'yicha mas'ul vazirlik tasdiqlanmagan: 'reports on the state AI programme' manbasi (K06, gov.uz yangiligi) buni aytmaydi, TEKSHIRILSIN belgisi ham yo'q.",
+      "tavsiya": "Ministry of Digital Technologies, which has published information on the state AI programme; we have not yet confirmed that it is the body responsible for this part of PQ-358 [TEKSHIRILSIN]"
     },
     {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "6-bo'lim 1.2 va 9-bo'lim",
-      "muammo": "'Ism yozilmaydi' bilan yozma rozilik va safar puli to'lovi (ism, imzo) ziddiyatli; saqlash muddati, rozilikni qaytarib olish, nogironlik haqidagi ma'lumot va kichik guruhlarni e'lon qilish tartibi yo'q.",
-      "tavsiya": "Before the survey each person hears or reads who collects the data, why, and that any question may be skipped and participation stopped at any time without consequence. Survey consent is a tick box, not a signature. Disability is an optional yes/no question with separate consent. Testers' names needed for travel payments are kept by the accountant, apart from scripts; the code list is held by the research lead only. Paper forms and the code list are destroyed [EGASI TO'LDIRADI: months] after the final report, unless the grant agreement or law requires longer. We do not publish any breakdown with fewer than five people. Rules on storing personal data in each country are checked before fieldwork [TEKSHIRILSIN]."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "3-bo'lim, 'What already exists'; 1-bo'limdagi 'we know of no agreed minimum'",
-      "muammo": "Xalqaro andozalar (DigComp, UNESCO) tilga olinmagan: baholovchi 'nega yangi andoza?' deb so'raydi.",
-      "tavsiya": "Wider frameworks exist, such as the European Commission's DigComp and UNESCO's AI competency frameworks for students and teachers [TEKSHIRILSIN: current editions and links]. We know of none adapted as a short minimum, with protection rules, for job-skills courses in Central Asia. In month 1 we compare our draft with them and reuse what fits."
+      "fayl": "02-konsept-nota.md",
+      "joy": "3-bo'lim, 3-band (Discuss)",
+      "muammo": "Konsept-notada nima taklif qilinishi umuman yozilmagan: faqat ikki hujjat va idora. 'our proposals concern ... addressed to' g'aliz.",
+      "tavsiya": "We will ask one question: should publicly funded short courses require a minimum of AI literacy and learner protection? In Uzbekistan we will ask the Ministry of Poverty Reduction and Employment to consider such a minimum for voucher courses (Cabinet Resolution No. 527 of 20 August 2025), and the Ministry of Digital Technologies to consider it in work on the AI strategy to 2030 (Resolution PQ-358)."
     },
     {
       "fayl": "06-ish-rejasi.md",
-      "joy": "1.1-3.3 va Milestones; 03 6-bo'lim",
-      "muammo": "45 kunlik kelishuv 2-oy o'rtasigacha cho'ziladi, so'rov esa 2-3-oyda 16 tashrif; kechiksa zaxira yo'q. Dars rejasi va topshiriqlarni tayyorlash, sinov topshirig'ini avval sinab ko'rish ishlari rejada yo'q.",
-      "tavsiya": "Month 1-2: decision, contract, funding step, call for centres; questionnaire, lesson plans and both tasks are prepared and tried with three volunteers. Months 2.5-3: survey. Month 6: draft recommendations sent. If clearance is not received by the end of month 2, we ask the funder in writing for a no-cost extension before any fieldwork starts."
+      "joy": "1.1 (va 03 6-bo'lim 1.1)",
+      "muammo": "Tadqiqot mas'uli ochiq tanlov bilan olinadi, lekin tanlov rejada yo'q; u 1–2-oyda anketa, dars rejasi va topshiriqlarni tayyorlashi kerak.",
+      "tavsiya": "Weeks 1–3: open call for the research and policy lead; the governing body, without the chair, selects in week 4. Weeks 5–8: questionnaire, consent sheet, lesson plans and both tasks are prepared and tried with three volunteers."
     },
     {
-      "fayl": "11-ozbekcha-nusxa.md",
-      "joy": "'Imzo qo'ysangiz' jadvali",
-      "muammo": "Muhim va'da tushib qolgan: 12 markazdan 6 tasi yangi himoya qoidasini qo'llaydi (6 oydan keyin); sinovchilarda ayollar ulushi ham yo'q. '5-bo'lim: yettita maqsad (yuqoridagi jadval)' degani to'g'ri emas.",
-      "tavsiya": "| Markazlarda amaliyot o'zgarishi | maqsad: 12 markazdan 6 tasi ilgari qo'llamagan himoya qoidasini qo'llaydi, loyihadan 6 oy keyin | 03, 5-bo'lim |\n| Ayollar ulushi sinovda | sinovchilar kamida 20 ayol, ikkala topshiriqni bajarganlar kamida 16 ayol | 03, 4-5-bo'lim |"
+      "fayl": "03-toliq-ariza.md",
+      "joy": "6-bo'lim 3.1 (04, 07)",
+      "muammo": "2 idora javobi uchun mexanizm yo'q: xat oddiy 'yuboriladi', 8-xavf esa javobsizlikni yuqori deb baholaydi.",
+      "tavsiya": "In month 6 each draft is filed with the body as a formal written appeal from the association, with no more than three numbered questions, so that it is registered and falls under the statutory time limit for replies [TEKSHIRILSIN: law and time limit]. We remind the body after 30 days and record silence as silence."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "5-bo'lim maqsadidan keyin / 3.3",
+      "muammo": "Fond mintaqaviy siyosat muloqotini so'raydi; natijalar ikki davlat idoralari va davra suhbati ishtirokchilari soni bilan cheklangan, mintaqaviy mahsulot yo'q, qolgan uch davlat placeholder.",
+      "tavsiya": "The recommendations include a regional part: the points that organisations at the roundtables agree are common to their countries, the points on which they differ, and who supports each. Organisations are named only with their written consent."
     },
     {
       "fayl": "05-byudjet.csv",
-      "joy": "B7",
-      "muammo": "Toshkent viloyatidan kelgan sinovchiga kuniga 15 000 so'm yo'lkira yetmasligi mumkin; 8 markaz 2 guruhga qayerda yig'ilishi aytilmagan.",
-      "tavsiya": "Trial groups meet in Tashkent city and in [EGASI TO'LDIRADI: town in Tashkent region]; travel is repaid at actual public transport cost. B7 unit cost: [EGASI TO'LDIRADI: checked round-trip fare]."
+      "joy": "F1 (md Notes, 03 7-bo'lim)",
+      "muammo": "Sherik koordinatori 2 800 dollar (sherik pulining 58%), bandlik ulushi va vazifasi yozilmagan; UZTIRA rahbaridan qimmat (273 dollar/oy, 30%). Muvofiqlashtirish va ma'muriyat jami 6 622 dollar (45%).",
+      "tavsiya": "Basis: 'partner coordinator, about [EGASI TO'LDIRADI: % of time, from the partner] for 8 months: recruits 4 centres, runs the survey, testing and disability conversation, leads roundtable 2, accounts for the funds; partner country prices not yet checked'"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "3-bo'lim, 'What already exists'",
+      "muammo": "Xalqaro andozalar nomlanmagan ('which ones will be decided in month 1'): baholovchi 'nega yangi andoza?' deb so'raydi; 1-urinishdagi tavsiya yarim bajarilgan.",
+      "tavsiya": "Wider frameworks exist, such as the European Commission's DigComp and UNESCO's AI competency frameworks for students and teachers [TEKSHIRILSIN: current editions and links]. In month 1 we compare our draft with them and reuse what fits; our addition is a short minimum, with protection rules, for job-skills courses."
     },
     {
       "fayl": "07-monitoring.md",
-      "joy": "Jadvaldan keyin; 14-oy ko'rsatkichlari",
-      "muammo": "Barqarorlik ko'rsatkichlari grant tugagach, to'lovsiz o'lchanadi; grant hisobotida nima ko'rsatilishi aytilmagan.",
-      "tavsiya": "The final report gives, for each centre, the protection rules it applied at the survey (baseline) and, in writing, which rule it intends to add; the month-14 check is reported to the funder separately and is not counted as achieved before it is made."
+      "joy": "Disaggregation ustuni; 03 6-bo'lim 2.2 Output",
+      "muammo": "Sinovda nogironlik bo'yicha 4 o'rin, 5 kishidan kam guruh e'lon qilinmaydi: va'da qilingan kesim ko'pincha chiqmaydi.",
+      "tavsiya": "Results by disability are reported only when a group has at least five people; otherwise they are included in the totals and the barriers are described without figures."
     },
     {
-      "fayl": "02-konsept-nota.md",
-      "joy": "5-bo'lim 'We have no confirmed record...' va 3-bo'lim 'mixed meeting'",
-      "muammo": "'Tasdiqlangan qayd yo'q' iborasi donorga ichki eslatma kabi o'qiladi; 'mixed meeting' tarjima ohangida.",
-      "tavsiya": "AI literacy and policy dialogue are a new field for the association. [EGASI TO'LDIRADI: any survey or consultation work, with dates]. 'Mixed meeting' o'rniga hamma joyda: 'a joint meeting in Tashkent'."
+      "fayl": "11-ozbekcha-nusxa.md",
+      "joy": "To'liq ariza 3, 7, 9-bo'limlar",
+      "muammo": "Imzo qo'yuvchi muhim narsalarni ko'rmaydi: idoralarga nima taklif qilinishi (vaucher kurslariga talab), sherik javob beradigan natijalar va to'lov ushlab qolinishi, qog'ozlarni yo'q qilish muddati, siyosatlar tasdiqlanmagani faqat qisqa aytilgan.",
+      "tavsiya": "3: «Bandlik vazirligidan eng kam andozani vaucher kurslariga talab sifatida, Raqamli texnologiyalar vazirligidan aholining SI ko'nikmasi ishlarida ko'rib chiqishni so'raymiz.» 7: «Sherik 4 markaz, 40 tinglovchi, 16 sinovchi va bitta suhbat uchun javob beradi; ish topshirilmasa, tegishli to'lov ushlab qolinadi.» 9: «Qog'ozlar va kodlar ro'yxati yakuniy hisobotdan [EGASI TO'LDIRADI: necha] oy keyin yo'q qilinadi.»"
     },
     {
-      "fayl": "02-konsept-nota.md",
-      "joy": "1-bo'lim, nogironlik gapi",
-      "muammo": "Ma'lumot yili yo'q (to'liq arizada 2025 bor).",
-      "tavsiya": "and 1,063.1 thousand people had a registered disability in 2025 ([Statistics Committee, 2026](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf))."
+      "fayl": "03-toliq-ariza.md",
+      "joy": "5-bo'lim Objective 3; 1-bo'lim; 02/03 1-gap",
+      "muammo": "Ayrim inglizcha gaplar tarjima ohangida: 'Put the standard into regional dialogue', 'Adults on short job-skills courses now meet AI tools at work'.",
+      "tavsiya": "Objective 3: 'Discuss the standard with civil society across the region and send recommendations to public bodies.' Opening: 'Adults taking short job-skills courses increasingly need to use AI tools at work, but we know of no agreed minimum...'"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "9-bo'lim",
+      "muammo": "Sinovchilar va guruh suhbati uchun rozilik aytilmagan (faqat so'rov va nogironlik savoli uchun).",
+      "tavsiya": "Testers and participants in the group conversations receive the same information and consent separately before they start; testers may withdraw and have their scripts removed until the results are combined."
     }
   ],
   "egasidan_kerak": [
-    "Sherik: nomi, davlati, imzolangan xat, tajribasi, to'lov jadvali, o'z narxlari (+7)",
-    "Assotsiatsiyaning so'rov/siyosat/SI tajribasi va oldingi grantlar; bo'lmasa 'none' (haqiqiy tajriba bo'lsa +3, bo'lmasa 0)",
-    "Siyosat nishoni: ikki davlatda hujjat va mas'ul idora (+2)",
-    "Ijtimoiy buyurtma holati va hisobot qabul qilingani; TAXMIN sonlarni haqiqiysiga almashtirish",
-    "Boshqaruv organi qarori, mustaqil a'zolar, siyosatlar tasdiqlangan sana",
-    "Birinchi to'lovgacha xarajat, 6 oydan keyingi ishni kim bajarishi, ustav bandlari, adliya organi (oxirgi uch band birga +2)",
-    "Qabul ochilsa: rasmiy qo'llanma va shakl (ball qayta hisoblanadi)",
-    "Hisob (taxmin): hozir 50 → faqat matn tuzatilsa 65 → faqat egasi ma'lumoti to'ldirilsa 64 → ikkalasi 79"
+    "Sherik: nomi, davlati, imzolangan xat, tajribasi, to'lov jadvali, narx va koordinator ulushi (+6)",
+    "Sherik davlatdagi hujjat va idora (+2)",
+    "So'rov/siyosat/SI tajribasi va oldingi grantlar; bo'lmasa 'none' (haqiqiy tajriba bo'lsa +3, bo'lmasa 0)",
+    "Ijtimoiy buyurtma holati va TAXMIN o'rniga haqiqiy sonlar (+1)",
+    "Boshqaruv qarori, mustaqil a'zolar, siyosatlar sanasi (+1)",
+    "Birinchi to'lovgacha xarajat, 6 oydan keyingi ijrochi, ustav bandlari, adliya organi (+1)",
+    "Viloyatdagi shahar, yo'lkira, A1/A3 stavkalariga rozilik, saqlash muddati (+0–1)",
+    "Hisob (taxmin): hozir 61 → faqat matn tuzatilsa 68 → faqat egasi ma'lumoti to'ldirilsa 73 → ikkalasi 80"
   ],
   "tekshirilgan": "2026-12-29",
-  "urinish": 1
+  "urinish": 2
 }

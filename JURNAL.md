@@ -178,3 +178,13 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Vositalar: `tools/aniqlash.py` sonlar almashgach ogohlantirishni o'zi olib tashlaydi; `tools/yuborish.py` Word faylga ichki izlarni chiqarmaydi, `--variant` qo'shildi; `tools/holat.py` qo'shimcha ishni alohida sanaydi.
 - Tekshiruvchi ikki hisobotda 10 ta jiddiy va 6 ta mayda xato topdi, hammasi tuzatildi.
 - Veb-so'rovlar: 98.
+
+## 2026-12-28 23:10–23:45 UTC · asosiy (21-sikl)
+- **Qishloq ayollarini o'qitishga 7 000 BHMlik grant (PF-87) haqidagi savolga javob:** farmonning eski va joriy tahriri ochildi, bunday grant endi yo'q. O'rniga topildi: mahalladagi xotin-qizlar markazlari uchun 650-son qaror, ishsiz ayolni o'qitib ishga olgan tadbirkorga har ayol uchun 3 mln so'mgacha (yangi yozuv, 71 ball).
+- **Markazlar uchun muhim topilma:** PQ-49 (2026-yil fevral), 25-band — 2026-yil 1-iyuldan bosqichma-bosqich vaucher bilan o'qitadigan tashkilotda o'qituvchi va ustaning diplomi yoki malaka pasporti bo'lishi kerak; 24-band — sertifikat xarajatining yarmi qaytariladi. Vaucher va PQ-418 yozuvlariga, egasi uchun ro'yxatga kiritildi.
+- Yangi hujjat: [o'quv markazi uchun varaq](hisobot/MARKAZLAR-UCHUN.md) — qaysi tinglovchiga davlat qancha to'laydi. Mustaqil tekshiruvchi 60 ga yaqin sonni yozuvlar bilan solishtirib, to'rtta jiddiy noaniqlikni tuzatdi.
+- **G9: uchta yangi ariza to'plami,** har biri ikki marta mustaqil baholanib, tuzatildi: «Yashil tashabbuslar» jamg'armasi, mahallada bepul ta'mir kunlari, 21,6 mln so'm (49 → 59 ball); Ta'lim va ilm-fan vazirligiga tashabbusli loyiha, texnikum o'qituvchilari uchun sun'iy intellekt, 213,7 mln so'm (60 → 63); Yevropa Ittifoqi va UNOPS mini-granti, 14 856 dollar (50 → 61). Bo'sh joylar ro'yxati va to'ldirish varag'i 34 to'plamga moslandi (733 ta joy).
+- G8-05 yopildi: ko'rsatkichlar bankiga donor tizimiga bog'lash jadvali qo'shildi (BMT maqsadlari, Yevropa Ittifoqi 2.14, UNDP).
+- Baza: 26 yangi yozuv (F01 — 6, F03 — 4, F04 — 4, F07 — 1, F08 — 4, F09 — 1, F10 — 6), jami 363. Yangilar hali mustaqil tekshirilmagan. Ochiq tanlov bitta: Disability Smart Impact Awards, 21-yanvar, chet el tashkiloti qatnasha olishi noma'lum.
+- Korrupsiyaga qarshi NNT grantlari yozuviga xavf qo'shildi: 2025-yilda «Ezgulik» jamiyati yutgan 500 mln so'm berilmagan, chunki agentlik shartnomani imzolamagan.
+- Veb-so'rovlar: 97.

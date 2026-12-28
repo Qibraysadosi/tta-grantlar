@@ -5,16 +5,16 @@
 | № | Xavf | Ehtimoli | Ta'siri | Nima qilinadi | Mas'ul |
 |---|---|---|---|---|---|
 | 1 | Vazirlikda byudjetdan tashqari mablag' yo'q | yuqori | juda yuqori | javobsiz topshirilmaydi | rahbar |
-| 2 | Texnikumlar vazirlik tizimida emas | noma'lum | juda yuqori | birinchi savol; kerak bo'lsa, boshqa organga qayta yoziladi | rahbar |
+| 2 | Texnikumlar vazirlik tizimida ekani tasdiqlanmagan | noma'lum | juda yuqori | birinchi savol; boshqa organga qarasa, taklif o'sha organga yuboriladi | rahbar |
 | 3 | **Ikki marta to'lov:** shu o'qituvchilarga shu mavzuda boshqa puldan malaka oshirish | o'rta | yuqori | topshirishdan oldin yozma so'rov; takror chiqsa, o'qituvchi yoki qism chiqariladi | koordinator |
 | 4 | **Platforma kursi bilan takror** yoki trenerga ayni soat uchun boshqa manbadan haq | o'rta | o'rta | 2-bo'lim jadvali; platforma kursiga 0 so'm; trener yozma tasdiqlaydi | buxgalter |
-| 5 | O'qituvchi yuklamasi: kursga yoki darsga ulgurmaydi | yuqori | yuqori | rahbarning yozma soat ajratishi; jadval o'qituvchi bilan; zaxira ro'yxat birinchi mashg'ulotgacha | koordinator |
+| 5 | O'qituvchi yuklamasi: kursga yoki darsga ulgurmaydi | yuqori | yuqori | rahbarning yozma soat ajratishi; jadval o'qituvchi bilan; zaxira ro'yxat birinchi mashg'ulotgacha; qatnashganlik ma'lumotnomasi (davlat hujjati emas) | koordinator |
 | 6 | Qatnashish majburlab tashkil qilinadi | o'rta | yuqori | ixtiyoriy ariza, rad etganga oqibat yo'q, shikoyat yo'li | rahbar |
 | 7 | Kirish sinovidan keyin o'qituvchi natijasi rahbarga «reyting» bo'ladi | o'rta | yuqori | shaxsiy ball berilmaydi, shartnomaga yoziladi | koordinator |
 | 8 | SIga shaxsiy ma'lumot kiritiladi | o'rta | yuqori | birinchi mashg'ulot shu haqda; faqat o'ylab topilgan hujjat; o'quvchi hisob ochmaydi | trener |
 | 9 | Bepul tarif o'zgaradi, o'zbekcha javob sifatsiz, yosh cheklovi | yuqori | o'rta | ikki vosita va bosma javoblar zaxirasi; foydalanish shartlari avgustda tekshiriladi | trener |
 | 10 | Internet uzilishi | o'rta | o'rta | zaxira mobil internet, oflayn material | trener |
-| 11 | O'quvchi sinovida rozilik yoki himoya buziladi | past | yuqori | ixtiyoriy, ismsiz ish; ota-onaga xabar; shikoyat yo'li ([05](../../tashkilot/siyosatlar/05-bolalar-va-zaif-guruhlar-himoyasi.md) va [08](../../tashkilot/siyosatlar/08-shikoyatlarni-korib-chiqish.md), hali loyiha); yurist javobi | koordinator |
+| 11 | O'quvchi sinovida rozilik yoki himoya buziladi | past | yuqori | siyosat tasdiqlanmaguncha mashg'ulot boshlanmaydi; ixtiyoriy, ismsiz ish; ota-onaga xabar; shikoyat yo'li ([05](../../tashkilot/siyosatlar/05-bolalar-va-zaif-guruhlar-himoyasi.md) va [08](../../tashkilot/siyosatlar/08-shikoyatlarni-korib-chiqish.md), hali loyiha); yurist javobi | koordinator |
 | 12 | Nogironligi bor qatnashchi kira olmaydi | o'rta | yuqori | zinasiz sinf tanlov sharti, tarjimon, vosita | koordinator |
 | 13 | Rais bilan bog'liq tashkilotga foyda ko'rinishi | o'rta | yuqori | markazlarga 0 so'm, trener va texnikum tanlovi raissiz, ochiq e'lon | boshqaruv organi |
 | 14 | Natija past baholanib, 50 foiz qaytariladi | past | juda yuqori | to'xtash nuqtasi, chorak hisobida 30 ball; qaytarish manbasi imzodan oldin | boshqaruv organi |

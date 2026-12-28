@@ -4,12 +4,12 @@
 
 | Daraja | Tavsif | Ko'rsatkich | Boshlang'ich | Maqsad | Tekshirish manbasi | Taxmin |
 |---|---|---|---|---|---|---|
-| Umumiy maqsad | Texnikum darsida SI javobi tekshirib ishlatiladi | 3 oydan keyin haftada kamida bir marta topshiriq beradigan bitiruvchilar | 0 | 102 dan 51 | so'rov, dars rejasi namunasi | o'qituvchi texnikumda qoladi |
+| Umumiy maqsad | Texnikum darsida SI javobi tekshirib ishlatiladi | 3 oydan keyin haftada kamida bir marta topshiriq beradigan bitiruvchilar (ikkinchi oqimda oraliq taxminan 2,5 oy) | 0 | 102 dan 51 | so'rov, dars rejasi namunasi | o'qituvchi texnikumda qoladi |
 | 1-natija | O'qituvchi tekshira oladi | kursni boshlaganlar | 0 | 120, kamida 60 ayol | davomat | rahbar soat ajratadi |
 | | | tugatganlar | 0 | 102 | davomat, yakuniy ish | yuklama kursga sig'adi |
 | | | bali kamida 20 ga oshganlar | kirish ishi | 70 foiz | kodlangan ishlar | uch variant teng qiyin |
-| 2-natija | O'quvchi ko'nikmani darsda oladi | ikkala mashg'ulotni o'tgan o'qituvchilar | 0 | 96 | dars jurnali | guruhlar jadvali bo'sh soat beradi |
-| | | takrorsiz o'quvchilar | 0 | 3 400 | ismsiz davomat, guruh ro'yxati | 192 guruh × 25 kishi × 80 foiz = 3 840; 440 zaxira |
+| 2-natija | O'quvchi ko'nikmani darsda oladi | ikkala mashg'ulotni o'tgan o'qituvchilar | 0 | 96 | dars jurnali | tarbiyaviy soat yoki to'garak vaqti ajratiladi; himoya siyosati tasdiqlangan |
+| | | takrorsiz o'quvchilar | 0 | 3 400 | ismsiz davomat, guruh kodi va soni | 192 guruh × 25 kishi × 80 foiz = 3 840; 440 zaxira |
 | | | tanlanmada o'rtacha ball o'sishi | mashg'ulot oldi sinovi | 15 ball | 12 guruhning kodli ishlari | ikkala sinovda o'sha guruh |
 | 3-natija | Natija va material ochiq | o'quv to'plami | 0 | 1 | sayt sahifasi | mualliflik bandi shartnomada |
 

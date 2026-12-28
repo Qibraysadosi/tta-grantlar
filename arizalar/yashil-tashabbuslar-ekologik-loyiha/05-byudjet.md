@@ -21,7 +21,7 @@
 | T1 | Tarozi | dona | 1 | 300 000 | 300 000 | 1 dona | taxmin | TAXMINIY |
 | T2 | Yig'ish idishlari (batareya, kichik asbob, sim) | dona | 3 | 150 000 | 450 000 | 3 tur | taxmin | TAXMINIY |
 | T3 | Chiqindini qabul qiluvchi tashkilotga olib borish | safar | 1 | 500 000 | 500 000 | loyiha oxirida 1 safar | taxmin | TAXMINIY |
-| E1 | E'lon: varaqalar va 3 plakat | komplekt | 1 | 600 000 | 600 000 | 1 komplekt | taxmin | TAXMINIY |
+| E1 | E'lon va ekologik tarqatma: varaqalar va 3 plakat | komplekt | 1 | 600 000 | 600 000 | 1 komplekt | taxmin | TAXMINIY |
 | C1 | Choy va yengil ovqat, ta'mir kunlari | kishi-kun | 56 | 35 000 | 1 960 000 | 14 kishi × 4 kun | N16 | TAXMINIY |
 | Y1 | Yo'lkira (ehtiyojmand ko'ngillilar) | kun | 48 | 15 000 | 720 000 | 6 kishi × 8 kun | N15 | TAXMINIY |
 | I1 | Imo-ishora tili tarjimoni (so'rov bo'lsa) | soat | 6 | 150 000 | 900 000 | 6 soat | N08 | TAXMINIY |
@@ -46,7 +46,7 @@
 
 Foizlar yaxlitlangan. Bir ko'ngilliga: 21 590 000 ÷ 12 = 1 799 167 so'm (ta'mir kuniga kelgan aholi ham foyda ko'radi, u bu hisobga kirmagan).
 
-Pul faqat asbob tuzatishga ketmaydi: 12 yoshga ko'nikma (U1, A1) 4 020 000 so'm — 18,6 %; chiqindini to'g'ri topshirish (T1–T3) 1 250 000 — 5,8 %; ekologik mashg'ulotga alohida satr yo'q — 0 %; ta'mir kunlari (U2, M1) 3 600 000 — 16,7 %; xavfsizlik 3 640 000 — 16,9 %; moslashuv 2 400 000 — 11,1 %; koordinator va aloqa 3 400 000 — 15,7 %; e'lon, choy, yo'lkira 3 280 000 — 15,2 %.
+Pul faqat asbob tuzatishga ketmaydi: 12 yoshga ko'nikma (U1, A1) 4 020 000 so'm — 18,6 %; chiqindini to'g'ri topshirish (T1–T3) 1 250 000 — 5,8 %; ekologik mashg'ulot alohida haq talab qilmaydi: uni o'qitilgan ko'ngillilar o'tkazadi, tarqatma varaqa E1 satri ichida; ta'mir kunlari (U2, M1) 3 600 000 — 16,7 %; xavfsizlik 3 640 000 — 16,9 %; moslashuv 2 400 000 — 11,1 %; koordinator va aloqa 3 400 000 — 15,7 %; e'lon, choy, yo'lkira 3 280 000 — 15,2 %.
 
 ## 3. Qoidalar
 

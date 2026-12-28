@@ -1,31 +1,30 @@
 {
-  "ball": 49,
+  "ball": 59,
   "hukm": "otmadi",
   "mezonlar": {
-    "moslik": 11,
-    "muammo": 4,
-    "yondashuv": 12,
+    "moslik": 12,
+    "muammo": 5,
+    "yondashuv": 15,
     "salohiyat": 4,
-    "tasir": 7,
-    "byudjet": 5,
-    "monitoring": 3,
-    "shakl": 3
+    "tasir": 8,
+    "byudjet": 7,
+    "monitoring": 4,
+    "shakl": 4
   },
   "izoh": {
     "fond_mezonlari_2026_norasmiy": {
-      "dolzarblik_va_ijtimoiy_foyda": "19/30",
+      "dolzarblik_va_ijtimoiy_foyda": "21/30",
       "oldingi_ekologik_loyihalar": "3/25",
-      "amalda_bajarilishi": "15/25",
-      "ekologik_savodxonlik": "12/20",
-      "jami": "49/100"
+      "amalda_bajarilishi": "19/25",
+      "ekologik_savodxonlik": "16/20",
+      "jami": "59/100"
     },
-    "sakkiz_kalit": "moslik 11/20 + muammo 4/10 + yondashuv 12/20 + salohiyat 4/15 + tasir 7/15 + byudjet 5/10 + monitoring 3/5 + shakl 3/5 = 49. Kalitlarga taqsimlash - baholovchi fikri; jami fond hisobiga teng.",
-    "tuzatilgan_asbob_narxi": "21 590 000 / 40 = 539 750 so'm; bir oydan keyin ishlab turgani: / 28 = 771 071; olib kelingani: / 80 = 269 875; faqat ta'mir kuni ustasi va ehtiyot qism (U2+M1 = 3 600 000) / 40 = 90 000. Donor 540 ming so'mni yangi kichik asbob narxi bilan solishtirib, qimmat deb ko'rishi mumkin (bozor narxi tekshirilmagan).",
-    "olchov": "80 asbob / 4 kun = kuniga 20; 2 usta x 5 soat = 10 usta-soat, ya'ni bittasiga 30 daqiqa (tekshiruv bilan): zich, lekin mumkin. 40 tuzatish = 50 foiz: tasdiqlanmagan taxmin. 50 kg mos emas: qolgan 40 asbobning hammasi topshirilsa ham o'rtacha 1,25 kg kerak, ayrimlari esa egasiga qaytadi.",
-    "byudjet_tekshiruvi": "20 satr: miqdor x narx = jami, csv = md, 21 590 000; 03 dagi guruhlar mos; kengaytirilgan variant 79 260 000 to'g'ri.",
+    "izchillik": "00, 02-08, 10 va csv da asosiy sonlar (12, 80, 40, 28, 30 kg, 21 590 000, 4 oy) bir xil; chiqindi yo'li bir xil. Yagona vaqt nomuvofiqligi: 4-ta'mir kunining bir oylik qo'ng'irog'i.",
+    "byudjet_tekshiruvi": "Skript: 20 satr, miqdor x narx = jami, csv = md, 21 590 000; guruh ulushlari mos; 4-bo'lim varianti 79 260 000.",
+    "statistika": "Arizada statistik raqam yo'q; PQ-184, 10-500 mln, 20,6 mln, mezon ulushlari fond yozuviga mos; 01 dagi 412 000 [TEKSHIRILSIN] deb belgilangan.",
     "shakl": "Fond shakli ko'rilmagan - 01 va 03 da ochiq aytilgan.",
-    "statistika": "02 va 03 da statistik raqam yo'q; PQ-184 sanasi, 10-500 mln, 20,6 mln va mezon ulushlari fond yozuvlariga mos; taqiqlangan raqamlar yo'q. 01 dagi 412 000 / 440 000 (bazaviy hisoblash miqdori) yonida manba havolasi yo'q - ichki hujjat, qo'shish kerak.",
-    "umumiy_hisob": "hozir 49 -> faqat matn 59 -> faqat egasi ma'lumoti 62 -> ikkalasi 72 (oldingi ekologik ish bo'lmasa); tasdiqlangan ekologik ish bo'lsa ~80 gacha."
+    "oldingi_tekshiruv": "1-bahodagi 10 ta kamchilik matnda bajarilgan.",
+    "umumiy_hisob": "hozir 59 -> faqat matn 63 -> faqat egasi ma'lumoti 72 -> ikkalasi 76 (oldingi ekologik ish yo'q bo'lsa); tasdiqlangan ekologik ish bo'lsa ~86."
   },
   "majburiy": {
     "faktlar": true,
@@ -35,84 +34,90 @@
   },
   "kuchli_tomonlar": [
     "Ekologik tajriba yo'qligi va taxminlar ochiq aytilgan",
-    "Tok ostidagi ish faqat ustaga; xavfli asboblar ro'yxati, usta tekshiruvi, qabul varag'i",
-    "Qabul qiluvchi shartnomasisiz chiqindi yig'ilmaydi",
-    "Byudjet arifmetikasi to'g'ri; bog'liq markazlarga 0 so'm ochiq yozilgan",
-    "Natijalar jadvalida boshlang'ich, maqsad, muddat, o'lchovchi bor"
+    "Xavfsizlik jadvali, usta tekshiruvi, qabul qilinmaydigan buyumlar aniq",
+    "Chiqindi yo'li to'liq va shartnomasiz yig'ilmaydi",
+    "Byudjet arifmetikasi to'g'ri; bog'liq markazlarga 0 so'm",
+    "Natijalar jadvali o'lchanadigan"
   ],
   "zaif_tomonlar": [
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "3-bo'lim, «Xavfsizlik»: birinchi ikki band ostiga",
-      "muammo": "Ko'ngilli chegarasi to'liq emas: uzilgan asbobdagi kondensator zaryadi, litiy batareyali chiroq, issiqlik himoyasi, tarmoqqa ulanadigan kavsharlagich va tutuni haqida qoida yo'q.",
-      "tavsiya": "- Ko'ngilli qila oladi: tarmoqdan uzilgan asbobni ko'zdan kechirish, multimetrda uzilishni tekshirish, usta ruxsati bilan vilka, sim va tugmani almashtirish.\n- Ko'ngilli qila olmaydi: asbobni tarmoqqa ulash, quvvat bloki va kondensatorli platani ochish, ichki litiy batareyani chiqarish yoki kavsharlash, termosaqlagich va termostatni chetlab o'tish yoki olib tashlash (buni usta ham qilmaydi).\n- Vilkani rozetkadan sug'urib, asbobni stolga qo'ygan odam uni ochishdan oldin ustaga ko'rsatadi.\n- Kavsharlagich faqat usta nazoratida, avtomatik uzgichli uzaytirgichdan, taglik bilan va shamollatiladigan joyda ishlatiladi."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "3-bo'lim, «Xavfsizlik»: «Tuzatilgan tarmoq asbobi usta tekshirgach beriladi»",
-      "muammo": "Tekshiruv mazmuni yo'q. Choynak va dazmol uchun izolyatsiya va yerga ulanish muhim; multimetr izolyatsiyani to'liq tekshirmaydi, byudjetda bunday o'lchagich yo'q.",
-      "tavsiya": "- Tuzatilgan tarmoq asbobini usta berishdan oldin tekshiradi: korpus va sim butunligi, yerga ulanish uzilmagani, tok qismi bilan korpus orasidagi izolyatsiya, avtomatik uzgichli uzaytirgichda sinov. Natija va usta imzosi qayd daftariga yoziladi; tekshirib bo'lmagan asbob ta'mirlangan deb berilmaydi.\n(Izolyatsiya o'lchagich ustada bormi yoki byudjetga satr kerakmi - usta bilan aniqlanadi.)"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "3-bo'lim, «Bosqichlar» dan keyin yangi «Chiqindi yo'li» bandi (07 qabul varag'iga ham)",
-      "muammo": "Yig'ishdan topshirishgacha yo'l yozilmagan: kim nimani beradi, egasining roziligi, saqlash joyi, batareya xavfsizligi, qabul qiluvchi haq so'rashi. 00 da «tuzalmagani topshiriladi», 03 da esa «qaytariladi».",
-      "tavsiya": "**Chiqindi yo'li.** 1) Ta'mir kunlarida aholi ishlatilgan batareya va yaroqsiz kichik asbobini ham topshiradi. 2) Tuzalmagan asbob faqat egasi qabul varag'ida rozi bo'lsa yig'ishga olinadi, aks holda qaytariladi. 3) Batareya qutblari yopishqoq tasma bilan yopilib, qopqoqli idishda alohida saqlanadi; saqlash joyi: [EGASI TO'LDIRADI: joy va mas'ul]. 4) Har kuni tur bo'yicha tortiladi. 5) Qabul qiluvchi dalolatnoma bilan oladi; u qaysi turlarni va qanday shartda (haq bilan yoki bepul) olishi ariza topshirishdan oldin yozma aniqlanadi."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "«Natijalar», 5-qator (02, 04 bilan birga)",
-      "muammo": "50 kg 80 asbob va 40 tuzatishdan kelib chiqmaydi va alohida yig'ish faoliyati yozilmagan.",
-      "tavsiya": "| 5 | Ruxsatli tashkilotga topshirilgan chiqindi (ta'mir kunlarida aholidan qabul qilingan batareya va yaroqsiz kichik asboblar bilan), kg | 0 | 30 | 4-oy | tarozi, dalolatnoma |\nIzoh: 30 kg - taxmin; 60 xonadon so'rovidan keyin qayta ko'riladi."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "«Byudjet (TAXMINIY)» jadvalidan keyin",
-      "muammo": "Bitta tuzatishga 539 750 so'm chiqadi; izoh bo'lmasa donor «yangisi arzonroq» deydi.",
-      "tavsiya": "Byudjet faqat ta'mir xizmati emas: 12 yoshni o'qitish, himoya vositalari, qayta ishlatiladigan asboblar, moslashuv va ekologik mashg'ulot ham shu ichida. Hammasi 40 ta tuzatishga bo'linsa, 539 750 so'm; ta'mir kunlaridagi usta haqi va ehtiyot qismning o'zi - 90 000 so'm (3 600 000 / 40). Loyiha arzon ta'mirxona sifatida emas, mahallada ko'nikma va odat sinovi sifatida baholanadi."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "1-bo'lim, «Foyda» ro'yxati",
-      "muammo": "Va'da natijadan katta: hamma asbob tuzaladi va hech biri chiqindiga tushmaydi degandek o'qiladi.",
-      "tavsiya": "- olib kelingan asboblarning bir qismi (maqsad - yarmi) bepul tuzatiladi va yangisini olish kechiktiriladi;\n- yig'ilgan batareya va yaroqsiz asbob maishiy chiqindiga emas, qabul qiluvchi tashkilotga boradi;\n- 12 yosh, shu jumladan qizlar va nogironligi bor yoshlar, ta'mir ko'nikmasini o'rganadi."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "4-bo'lim, «Mashg'ulot» bandi",
-      "muammo": "Ekologik savodxonlik (20 foiz) yuzaki: ikki qisqa suhbat, asosiy tushunchalar va ko'ngillilar uchun ekologik dars yo'q.",
-      "tavsiya": "- **Mazmun tartibi:** kamroq sotib olish, ta'mirlab uzoqroq ishlatish, qayta foydalanish, so'ng qayta ishlashga topshirish; nima uchun batareya va elektron plata oddiy chiqindiga qo'shilmaydi; mahallada ularni qayerga berish mumkin. Ko'ngillilarning 16 soatlik mashg'ulotida 2 soat shu mavzuga va batareyani xavfsiz saqlashga ajratiladi; matnni ekologik hamkor yoki mutaxassis tekshiradi."
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "1-bo'lim, «Muammo» oxiri; 02 «Kim uchun»",
-      "muammo": "02 «taklif - Nurafshon, 03, 1-bo'lim» deydi, 03 da bunday taklif yo'q. Muammoga dalil yo'q, [TEKSHIRILSIN] yuboriladigan matnda qolgan.",
-      "tavsiya": "Taklif etilayotgan hudud - Nurafshon shahridagi bitta mahalla: [EGASI TO'LDIRADI: mahalla nomi va tanlash sababi]. Mahalla bo'yicha elektron chiqindi ma'lumoti bizda yo'q, shuning uchun loyiha 60 xonadon so'rovidan boshlanadi va natijasi mahallaga e'lon qilinadi.\n([TEKSHIRILSIN] yuborishdan oldin olib tashlanadi.)"
+      "joy": "3-bo'lim, «Usta topshirishdan oldin tekshiradi» oxiridagi izolyatsiya abzatsi",
+      "muammo": "Izolyatsiya o'lchagich yo'q bo'lsa, ro'yxatning 3-bandi bajarilmaydi va «tekshirib bo'lmagan asbob berilmaydi» qoidasi bilan tarmoq asboblari berilmaydi: 40 tuzatish maqsadi xavf ostida.",
+      "tavsiya": "Multimetr izolyatsiyani to'liq tekshirmaydi. Izolyatsiya har tarmoq asbobida usta olib keladigan izolyatsiya o'lchagich bilan tekshiriladi; bu usta bilan yozma rozilikda kelishiladi. O'lchagich bo'lmasa, byudjetga satr qo'shilmaguncha tarmoqqa ulanadigan asbob ta'mirga qabul qilinmaydi.\n[EGASI TO'LDIRADI: ustada o'lchagich bormi]"
     },
     {
       "fayl": "06-ish-rejasi.md",
-      "joy": "A jadval, «11-15-yanvar» qatori, «Tayyor bo'ldi belgisi»",
-      "muammo": "«Kamida og'zaki rozilik» 08 dagi «ariza topshirishdan oldin hal qilinadi» va 09 dagi shartnoma talabiga yetmaydi.",
-      "tavsiya": "yozma rozilik xati: ikki usta, ekologik hamkor, chiqindi qabul qiluvchi (turlari, sharti va narxi bilan)"
+      "joy": "B bo'lim, jadval ostidagi «4-ta'mir kuni 4-oyning birinchi haftasida...» (03 «Bosqichlar», 4-oy ham)",
+      "muammo": "4-oyning birinchi haftasidagi kundan bir oy keyingi qo'ng'iroq loyiha tugaganidan bir necha kun keyinga tushishi mumkin; 28 ta natijasi hisobotga sig'masligi mumkin.",
+      "tavsiya": "4-ta'mir kuni 4-oyning birinchi kunlarida o'tadi; uning asboblari bo'yicha qo'ng'iroq 3 haftadan keyin qilinadi va hisobotda alohida ko'rsatiladi, shunda natija loyiha ichiga sig'adi. (07 va 03 jadvalining 4-qatoriga: «4-ta'mir kuni uchun 3 haftadan keyin».)"
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "3-bo'lim, «Har ta'mir kuni 5 soat» abzatsi",
-      "muammo": "Kuniga 20 asbobni 2 usta tekshiradi; navbat chegarasi yo'q.",
-      "tavsiya": "Bir kunda ko'pi bilan 20 ta asbob oldindan yozilish bilan qabul qilinadi; usta tekshirishga ulgurmagan asbob berilmaydi, keyingi ta'mir kuniga yoziladi."
+      "joy": "3-bo'lim, «Bosqichlar» dan oldin yangi «16 soatlik mashg'ulot» bandi",
+      "muammo": "16 soatning faqat 2 soati (ekologiya) tavsiflangan; qolgan 14 soatda nima o'rgatilishi va amaliy sinov mezoni yo'q, holbuki 1-natija shunga tayanadi.",
+      "tavsiya": "**16 soat (4 kun × 4 soat).** 1-kun: elektr xavfsizligi va taqiqlar; 2-kun: nosozlikni ko'z bilan va multimetrda topish; 3-kun: sim, vilka va tugmani almashtirish, usta nazoratida kavsharlash; 4-kun: elektron chiqindi va batareyani saqlash (2 soat), amaliy sinov (2 soat). Sinovda ko'ngilli tarmoqdan uzilgan namunada nosozlikni topadi, vilkani to'g'ri almashtiradi va qilish mumkin bo'lmagan ishlarni aytadi; usta «o'tdi/o'tmadi» deb yozadi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "2-bo'lim, «Bo'shliqni qanday qoplaymiz», 1-band",
+      "muammo": "Mezonning 25 foizi bo'yicha dalil yo'q, hamkor ham yo'q; «birga topshiramiz yoki maslahatchi» ikkilanishi bir vaqtda bitta tanlov qoidasi va hamkor roli haqida savol qoldiradi.",
+      "tavsiya": "1. Ekologik tashkilot yoki mutaxassisni maslahatchi qilib olamiz (arizachi — assotsiatsiya): u chiqindini saralash, saqlash va topshirish tartibini, mashg'ulot matni va test kalitini yozma tasdiqlaydi. Kelishuv: [EGASI TO'LDIRADI: kim, roli, xat sanasi]. (Kelishuv olinmasa, bu band arizadan olib tashlanadi.)"
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "2-bo'lim oxirgi abzatsi: «ekologik mashg'ulotga alohida satr yo'q — 0 %»; E1 satri (csv ham)",
+      "muammo": "Ekologik tanlov byudjetida «ekologiya 0 %» deb yozish bahoni tushiradi; 03 dagi «Tarqatma» varaqasi uchun satr ko'rsatilmagan.",
+      "tavsiya": "Matn: «ekologik mashg'ulot alohida haq talab qilmaydi: uni o'qitilgan ko'ngillilar o'tkazadi, tarqatma varaqa E1 satri ichida». E1 nomi (md va csv): «E'lon va ekologik tarqatma: varaqalar va 3 plakat»; summa o'zgarmaydi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "3-bo'lim, «Loyihadan keyin»",
+      "muammo": "«Usta rozi bo'lsa» ko'ngillilar ustasiz davom ettirishi mumkindek o'qiladi.",
+      "tavsiya": "Asbob to'plamlari assotsiatsiyada qoladi. Ta'mir kuni faqat usta shaxsan qatnashsa va shu arizadagi xavfsizlik va tekshiruv qoidalari saqlansa davom etadi; ustasiz ko'ngillilar ta'mir o'tkazmaydi. Usta haqi va ehtiyot qismga yangi mablag' kerak, u va'da qilinmaydi. Qo'llanma va natijalar mahallaga beriladi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "3-bo'lim, «Nogironligi bor qatnashchilar»",
+      "muammo": "«Ko'chma pandus bor» — hali sotib olinmagan narsa (I2 satri) mavjuddek yozilgan.",
+      "tavsiya": "Joy zinasiz tanlanadi, ostona uchun ko'chma pandus grant hisobidan olinadi; so'rov bo'lsa imo-ishora tarjimoni va yordamchi vosita ta'minlanadi; vazifa (qabul, qayd, tashxis, ta'mir) odamning o'zi bilan kelishiladi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "3-bo'lim: «Kim qiladi» jadvali (ruxsat turi) va «Xavfsizlik» oxirgi bandi",
+      "muammo": "Yuboriladigan matnda ikkita [TEKSHIRILSIN] qolgan.",
+      "tavsiya": "Jadvalda: «amaldagi ruxsat hujjati shartnomaga ilova qilinadi». Xavfsizlikda: «Ustalarning elektr xavfsizligi bo'yicha hujjati nusxasi rozilik xatiga ilova qilinadi: [EGASI TO'LDIRADI: hujjat nomi]». Talab turi yuborishdan oldin tekshiriladi (01 yoki 09 da qoladi)."
+    },
+    {
+      "fayl": "08-xavflar.md",
+      "joy": "«Shishgan litiy batareya» qatori, «Nima qilamiz»",
+      "muammo": "Hali yo'q «ekologik hamkor ko'rsatgan joy»ga tayanadi.",
+      "tavsiya": "qabul qilinmaydi; egasiga uni ishlatmaslik, teshmaslik, yonuvchi narsalardan uzoqda saqlash aytiladi; topshirish joyi qabul qiluvchi tashkilot bilan oldindan aniqlanadi"
+    },
+    {
+      "fayl": "06-ish-rejasi.md",
+      "joy": "A jadval, «18–19-yanvar» qatori",
+      "muammo": "Muammo butunlay taxmin; topshirishgacha birorta mahalliy dalil rejalanmagan (60 xonadon so'rovi loyiha ichida).",
+      "tavsiya": "joyni ko'rish, narxlarni so'rash va 10–15 xonadondan dastlabki so'rov (uyda nechta buzilgan asbob, batareya qayerga tashlanadi; ism yozilmaydi). Natija arizaga faqat o'tkazilgandan keyin, soni va sanasi bilan yoziladi."
+    },
+    {
+      "fayl": "01-talablar.md",
+      "joy": "«Summa nega 22 000 000...» abzatsi",
+      "muammo": "412 000 so'm manbasiz ([TEKSHIRILSIN]).",
+      "tavsiya": "Manba topilmasa birinchi gap olib tashlanadi: «Yuqori chegara sifatida 22 000 000 so'm oldik: bu hozirgi bazaviy hisoblash miqdorining (440 000 so'm, PF-115) 50 baravari. Bu bizning ehtiyot chegaramiz, fond qoidasi emas.»"
     }
   ],
   "egasidan_kerak": [
-    "Oldingi ekologik ish (yil, nima, necha kishi, tasdiq) yoki «yo'q»: tasdiqlangan ish bo'lsa +8...+12, «yo'q» bo'lsa 0",
-    "Ekologik hamkor yoki mutaxassisning rozilik xati: +5",
-    "Chiqindi qabul qiluvchi (nomi, ruxsati, qabul turlari, narxi): +3; busiz loyiha bajarilmaydi",
-    "Ikki ustaning tajribasi va yozma roziligi, elektr xavfsizligi hujjati: +3",
-    "Joy (zinasiz, shamollatiladigan) va mahalla nomi, roziligi: +1",
+    "Oldingi ekologik ish yoki «yo'q»: tasdiqlangan bo'lsa +8...+12, «yo'q» bo'lsa 0",
+    "Ekologik hamkor/mutaxassis xati: +4",
+    "Chiqindi qabul qiluvchi (nomi, ruxsati, turlari, narxi, shartnoma): +3; busiz loyiha bajarilmaydi",
+    "Ikki usta: tajriba, rozilik, elektr xavfsizligi hujjati, izolyatsiya o'lchagich: +3",
+    "Mahalla nomi, zinasiz joy va saqlash joyi/mas'ul, rozilik: +1",
     "Koordinator tajribasi: +1",
-    "Ustavning ekologiyaga oid bandi: +1 (band bo'lmasa qatnashish huquqini nizomdan tekshirish)",
-    "Soliq qarzi va boshqa faol ariza yo'qligi: ball bermaydi, to'siq bo'lishi mumkin",
+    "Ustavning ekologiya bandi: +1",
+    "Mahalla/joy xatlari (09, 7-band) va soliq qarzi, boshqa faol ariza yo'qligi: ball bermaydi, to'siq bo'lishi mumkin",
     "[TAXMIN 8] ko'ngillilar sonini haqiqiy son bilan almashtirish: ball bermaydi"
   ],
   "tekshirilgan": "2026-12-29",
-  "urinish": 1
+  "urinish": 2
 }

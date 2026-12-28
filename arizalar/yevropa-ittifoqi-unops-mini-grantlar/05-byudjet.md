@@ -28,7 +28,7 @@ Total requested: **USD 14,856** (about UZS 179.3 million). Partner share: USD 4,
 | D1 | Sign-language interpreter | hour | 12 | 12.43 | 149 | UZS 150,000 per unit; N08 | TAXMINIY |
 | D2 | Assistive devices and accessible formats | participant | 4 | 41.42 | 166 | UZS 500,000 per unit; N29 | TAXMINIY |
 | E1 | Independent reviewer: checks data, marking and written replies | day | 6 | 74.56 | 447 | UZS 900,000 per unit; N04 | TAXMINIY |
-| F1 | Partner: coordinator, part-time | month | 8 | 350.00 | 2,800 | estimate; partner country prices not yet checked | TAXMINIY |
+| F1 | Partner: coordinator, part-time | month | 8 | 350.00 | 2,800 | partner coordinator, about [EGASI TO'LDIRADI: % of time, from the partner] for 8 months: runs the open call for 4 centres, organises the survey, testing and disability conversation, leads roundtable 2, accounts for the funds; estimate, partner country prices not yet checked | TAXMINIY |
 | F2 | Partner: interviewers for 4 centres and 40 learners | day | 8 | 35.00 | 280 | estimate; partner country prices not yet checked | TAXMINIY |
 | F3 | Partner: disability interview, fee and travel | person | 4 | 10.00 | 40 | estimate; partner country prices not yet checked | TAXMINIY |
 | F4 | Partner: trial lessons, 1 group x 6 academic hours | academic hour | 6 | 10.00 | 60 | estimate; partner country prices not yet checked | TAXMINIY |

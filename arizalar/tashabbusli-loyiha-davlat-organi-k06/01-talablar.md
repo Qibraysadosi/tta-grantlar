@@ -4,7 +4,7 @@ Asos: [Vazirlar Mahkamasining 135-son nizomi][n135], 30²–30⁵-bandlar. **Bu 
 
 ## Qaysi organ
 
-2026-yil 3-oktabrda ikki ta'lim vazirligi birlashtirilib, Ta'lim va ilm-fan vazirligi tuzilgan ([PF-213](https://president.uz/oz/lists/view/9683); [fond yozuvi](../../fondlar/oliy-talim-vazirligi-nnt-buyurtmasi.md) orqali). Kasbiy ta'lim (texnikumlar) hozir aynan shu vazirlik tizimidami, repoda dalil topilmadi [TEKSHIRILSIN]. Bu — 10-faylning birinchi savoli. Javob «yo'q» bo'lsa, taklif texnikumlarga mas'ul organga qayta yoziladi.
+2026-yil 3-oktabrda ikki ta'lim vazirligi birlashtirilib, Ta'lim va ilm-fan vazirligi tuzilgan ([PF-213](https://president.uz/oz/lists/view/9683); [fond yozuvi](../../fondlar/oliy-talim-vazirligi-nnt-buyurtmasi.md) orqali). Texnikumlar vazirlik tizimida ekani tasdiqlanmagan: repoda dalil topilmadi [TEKSHIRILSIN]. Bu — 10-faylning birinchi savoli. Texnikumlar boshqa organga qarasa, taklif o'sha organga yuboriladi.
 
 Ikkinchi savol: byudjetdan tashqari mablag' bormi. Uchinchi savol: eski vazirlikning [347-son buyrug'i][b347] (2025-yil 10-sentabr) amaldami. Unda tanlovsiz shartnoma 1 000 bazaviy hisoblash miqdorigacha (BHM), 21–22-bandlar bo'yicha besh mezondan jami 81 foizdan yuqori baho bilan; ariza shakli — 4-ilova. 4-ilova ko'rilmagan: buyruq amalda bo'lsa, A qism shu shaklga solishtiriladi.
 
@@ -37,7 +37,7 @@ Kengashniki emas, yozuvchining taxmini.
 
 | Mezon | Hozir | Nega | Hujjat, hamkor va sinov bilan |
 |---|---|---|---|
-| Organ ustuvorligiga moslik | 3 | vazirlik bunday xizmatni so'ramagan, texnikumlar tasdiqlanmagan | 5 |
+| Organ ustuvorligiga moslik | 3 | vazirlik bunday xizmatni so'ramagan; texnikumlar vazirlik tizimida ekani tasdiqlanmagan | 5 |
 | Muammo dolzarbligi | 3 | texnikum o'qituvchilari bo'yicha son yo'q | 4 |
 | Ilmiy asos, samara, o'ziga xoslik | 3 | samara tadqiqoti topilmagan, taqqoslash rejasi bor | 4 (sinov natijasi bilan) |
 | Xarajat asosi | 3 | hisob to'liq, narxlar taxmin | 4 |
@@ -57,6 +57,13 @@ Kengashniki emas, yozuvchining taxmini.
 - **O'quvchi hisob ochmaydi:** javoblar bosma varaqda beriladi. Voyaga yetmaganlarning ma'lumoti himoyalanadi, telefoni yo'q o'quvchi ham qatnashadi.
 - **Trener safari** (25,2 mln so'm) qo'shildi: ijara 0 bo'lsa ham, trener 12 texnikumga boradi.
 - **Loyiha 2027-yil mayda boshlanadi:** o'qituvchilar yozgi ta'tildan oldin yoziladi (ta'til oylari [TEKSHIRILSIN]).
+
+## Ichki eslatmalar
+
+Taklifdan olib tashlangan, topshirishdan oldin aniqlanadigan narsalar [TEKSHIRILSIN]:
+
+- 03 (3.2-band): o'quvchi mashg'uloti tarbiyaviy soat yoki to'garak vaqtida o'tishi mumkinmi — vazirlik tartibi (so'rov xatida savol bor).
+- 06: 2027/2028-o'quv yili jadvali, ta'til va amaliyot muddatlari; sentabr–oktabrdagi dam olish kunlari; texnikumda shanba dars bor-yo'qligi.
 
 [n135]: https://lex.uz/uz/docs/-3568990
 [b347]: https://api-portal.gov.uz/uploads/7/2025/09/10/91945e02-8709-d859-7623-dd5f9eb45232_media_23666.pdf

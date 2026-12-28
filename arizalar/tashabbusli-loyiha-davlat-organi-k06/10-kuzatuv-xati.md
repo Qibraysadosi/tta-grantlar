@@ -9,12 +9,14 @@
 
 O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) 135-son nizom (30²–30⁵-bandlar) bo'yicha «Javobni tekshir» loyihasini tayyorlamoqda: 12 texnikumning 120 o'qituvchisi sun'iy intellekt javobini tekshirish va shaxsiy ma'lumotni himoya qilishni o'rganadi, keyin o'quvchilariga o'rgatadi. Yozma javobingizni so'raymiz:
 
-1. Texnikumlar (kasbiy ta'lim) hozir vazirligingiz tizimidami? Bo'lmasa, qaysi organ mas'ul?
+1. Texnikumlar (kasbiy ta'lim) hozir vazirligingiz tizimidami? Bu bizda tasdiqlanmagan. Texnikumlar boshqa organga qarasa, taklif o'sha organga yuboriladi; qaysi organ mas'ul?
 2. 2027-yilda tashabbusli loyihaga byudjetdan tashqari mablag'ingiz bormi va qaysi manbadan?
 3. Oliy ta'lim, fan va innovatsiyalar vazirligining 2025-yil 10-sentabrdagi 347-son buyrug'i (tanlovsiz shartnoma 1 000 BHMgacha, 21–22-bandlar) amaldami? Ariza uning 4-ilovasi shaklida ham beriladimi?
 4. Loyiha uchun qaysi hudud va texnikumlarni tavsiya qilasiz?
 5. Shu o'qituvchilarga shu mavzuda boshqa mablag'dan malaka oshirish rejalashtirilganmi?
 6. Jamoatchilik kengashi takliflarni qachon va qaysi shaklda qabul qiladi?
+7. O'quvchilarga 3 soatlik mashg'ulot qaysi soatdan o'tilishi mumkin? Taklifimiz: fan soatidan emas, tarbiyaviy soat yoki to'garak vaqtidan.
+8. O'qituvchining 24 soatlik mashg'uloti malaka oshirish soatiga hisoblanishi mumkinmi? Biz faqat qatnashganlik ma'lumotnomasi beramiz, u davlat hujjati emas.
 
 Assotsiatsiya raisi bir nechta o'quv markazi bilan bog'liq; bu loyihada ularga pul o'tmaydi.
 

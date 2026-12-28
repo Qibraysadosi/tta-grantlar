@@ -44,3 +44,14 @@ Dastur [g'oliblari](https://eucsfacilityca.project.unops.org/pages/the-winners-o
 3. **Ikki suhbat** har davlatda bittadan, 4 kishigacha guruh suhbati.
 4. **O'zbekistonda dala ishi** Toshkent shahri va viloyatida (taxmin). Sababi: safar puli kichik.
 5. **Adliya kelishuvi:** xalqaro tashkilot to'g'ridan-to'g'ri bergan pulga xabarnoma yetishi mumkin; UNOPS shu ro'yxatdami, aniqlanmagan. Rejada baribir 45 kun qoldirildi.
+
+## Ichki eslatmalar
+
+Arizadan olib tashlangan, yuborishdan oldin aniqlanadigan narsalar [TEKSHIRILSIN]:
+
+- 02, 03 (3-bo'lim): sun'iy intellekt strategiyasi (PQ-358) dagi aholi ko'nikmasi qismiga aynan Raqamli texnologiyalar vazirligi mas'ulmi. Boshqa idora bo'lsa, nomi almashtiriladi.
+- 03 (3-bo'lim): Yevropa Komissiyasining DigComp va UNESCOning o'quvchi hamda o'qituvchilar uchun sun'iy intellekt andozalari: oxirgi nashri va havolasi qo'shiladi. Matnda faqat umumiy bilimdan nomi aytilgan.
+- 03 (3.1), 04, 08: idoraga rasmiy murojaatga qancha vaqtda javob berilishi kerak, qaysi qonun bo'yicha. Yurist aytadi.
+- 03 (Legal steps): UNOPS Adliya vazirligining xalqaro tashkilotlar ro'yxatida bormi (bo'lsa, kelishuv o'rniga xabarnoma yetadi).
+- 03 (9-bo'lim), 07: ikki davlatda shaxsiy ma'lumotni saqlash qoidasi.
+- 08: sherik davlatda xorijiy pul olishga cheklov bormi.

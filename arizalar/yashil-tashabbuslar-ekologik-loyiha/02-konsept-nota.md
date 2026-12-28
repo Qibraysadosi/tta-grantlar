@@ -10,6 +10,6 @@
 
 **Nima qilinadi.** 16 soatlik mashg'ulot; to'rtta ochiq «ta'mir kuni»; ikki qisqa ekologik mashg'ulot; chiqindini topshirish: tuzalmagan asbob egasi qabul varag'ida rozi bo'lsagina yig'ishga olinadi, aks holda qaytariladi; yig'ilgani batareyalar bilan birga ruxsatnomasi bor tashkilotga dalolatnoma bilan topshiriladi.
 
-**Natija.** 80 ta asbob olib kelinadi, 40 tasi tuzatiladi, bir oydan keyin 28 tasi ishlab turadi, 30 kg chiqindi topshiriladi.
+**Natija.** 80 ta asbob olib kelinadi, 40 tasi tuzatiladi, bir oydan keyin (4-ta'mir kuni uchun 3 haftadan keyin) 28 tasi ishlab turadi, 30 kg chiqindi topshiriladi.
 
 **Muddat va summa.** 4 oy, 21 590 000 so'm (TAXMINIY). Rais bilan bog'liq o'quv markazlariga 0 so'm.

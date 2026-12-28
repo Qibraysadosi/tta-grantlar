@@ -15,7 +15,8 @@
 | Activity 3.1–3.3 | Roundtables, joint meeting, draft (month 6) and final (month 8) recommendations | — | — | — | minutes, publication | political setting stays open to dialogue |
 
 Notes
-- Proposals go to the bodies and documents named in section 3 of the full proposal.
+- Proposals go to the bodies and documents named in section 3 of the full proposal, in month 6, as formal written appeals; they are approved by the independent members and the partner, not edited or signed by the chair.
+- The recommendations include a regional part; organisations are named only with written consent.
 - Outcome 3: the final report gives each centre's rules at the survey and the rule it intends to add; the month-14 check is reported separately and is not counted before it is made.
-- Survey and testing figures are disaggregated by sex, age group and disability.
+- Survey and testing figures are disaggregated by sex and age group, and by disability only when a group has at least five people.
 - People with disabilities: two testing places per country are reserved; this is not a numeric result.

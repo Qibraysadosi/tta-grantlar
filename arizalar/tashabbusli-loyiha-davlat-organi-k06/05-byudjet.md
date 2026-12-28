@@ -69,3 +69,4 @@ Jadval 12 texnikum va 120 o'qituvchi uchun. Oyma-oy hisobda ham qoldiq manfiy em
 6. **Satrlar orasida o'tkazish** faqat vazirlikning yozma roziligi bilan; ortgan pul qaytariladi.
 7. **C4** yuqori chegara bo'yicha (120 o'qituvchi × 2 guruh × 25 = 6 000 to'plam); 192 guruhda 4 800 to'plam ketadi. Chop etish guruh ro'yxatiga qarab buyurtma qilinadi, ortgan 2 400 000 so'mgacha qaytariladi.
 8. **C1** eng yuqori hol (tunab qolish bilan); trener shu hududdan tanlansa, faqat haqiqiy yo'l va ovqat xarajati to'lanadi.
+9. **B3** — bir kuzatuv kuni 3 soat: 3 akademik soatlik mashg'ulot (135 daqiqa) va ikki 20 daqiqalik sinov, jami 175 daqiqa.

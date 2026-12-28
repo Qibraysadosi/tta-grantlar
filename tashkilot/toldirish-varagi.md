@@ -1,6 +1,6 @@
 # To'ldirish varag'i: bir marta javob bering
 
-Tayyor arizalarda 672 ta bo'sh joy bor, ularning taxminan yarmi bir xil narsalarni qayta-qayta so'raydi. Shu yarmini [savollar ro'yxati](../SAVOLLAR.md), [aniq sonlar jadvali](aniq-malumotlar.md) va shu varaqdagi 40 ta savol yopadi. Javobni bir marta yozasiz, keyin u hamma kerakli arizaga qo'yiladi. Bu varaq taxminan 30–45 daqiqa oladi (taxmin), qolgan ikki ro'yxat bunga kirmaydi. Javobni shu faylda «Javob:» qatoriga yoki bo'sh katakka yozing, yoki chatga kodi bilan yuboring (masalan, «T01: ...»). Bilmasangiz, bo'sh qoldiring va hech narsani o'ylab yozmang.
+Tayyor arizalarda 733 ta bo'sh joy bor, ularning taxminan yarmi bir xil narsalarni qayta-qayta so'raydi. Shu yarmini [savollar ro'yxati](../SAVOLLAR.md), [aniq sonlar jadvali](aniq-malumotlar.md) va shu varaqdagi 40 ta savol yopadi. Javobni bir marta yozasiz, keyin u hamma kerakli arizaga qo'yiladi. Bu varaq taxminan 30–45 daqiqa oladi (taxmin), qolgan ikki ro'yxat bunga kirmaydi. Javobni shu faylda «Javob:» qatoriga yoki bo'sh katakka yozing, yoki chatga kodi bilan yuboring (masalan, «T01: ...»). Bilmasangiz, bo'sh qoldiring va hech narsani o'ylab yozmang.
 
 **OGOHLANTIRISH: bu repo (loyiha papkasi) hammaga ochiq.** Telefon, pasport, manzil, STIR (soliq to'lovchining raqami), hisob raqami, xodim va tinglovchi ismini yozmang. «Bor» yoki «yo'q» yetadi.
 
@@ -12,12 +12,12 @@ Bu jadval ishning hajmini ko'rsatadi.
 
 | Ro'yxat | Yopadigan bo'sh joylar | To'plamlar |
 |---|---|---|
-| [Savollar ro'yxati](../SAVOLLAR.md) | 166 | 29 |
+| [Savollar ro'yxati](../SAVOLLAR.md) | 190 | 33 |
 | [Aniq sonlar jadvali](aniq-malumotlar.md) | 5 | 4 |
-| Shu varaqdagi savollar | 176 | 29 |
-| Faqat yuborishda yoziladi (sana, imzo, aloqa, raqam, manzil) | 65 | 30 |
-| Faqat bitta to'plamga xos (oxirgi jadval) | 260 | 30 |
-| Jami | 672 | 30 |
+| Shu varaqdagi savollar | 185 | 31 |
+| Faqat yuborishda yoziladi (sana, imzo, aloqa, raqam, manzil) | 69 | 32 |
+| Faqat bitta to'plamga xos (oxirgi jadval) | 284 | 34 |
+| Jami | 733 | 34 |
 
 Ayrim bo'sh joy ikki-uch narsani birga so'raydi. Bunday joyda bitta javob yetmasligi mumkin, qolgani yuborishdan oldin aniqlanadi.
 
@@ -59,7 +59,7 @@ Qisqa javoblar:
 
 | Kod | Savol | To'plam | Javob |
 |---|---|---|---|
-| T01 | Guvohnomada tashkilotni ro'yxatga olgan idora qanday yozilgan? Masalan: Adliya boshqarmasi (namuna) | 4 | |
+| T01 | Guvohnomada tashkilotni ro'yxatga olgan idora qanday yozilgan? Masalan: Adliya boshqarmasi (namuna) | 5 | |
 | T03 | Guvohnomaga ko'ra tashkilot qayerda ishlay oladi: butun respublikadami yoki bitta hududdami? Masalan: respublika (namuna) | 3 | |
 
 ## «Hamkorlik maydoni» (kovorking — umumiy ish joyi)
@@ -94,7 +94,7 @@ Qisqa javoblar:
 
 | Kod | Savol | To'plam | Javob |
 |---|---|---|---|
-| T08 | Ijtimoiy buyurtmaning yakuniy hisoboti qabul qilindimi? Qabul qilingan bo'lsa, qaysi sanada? Masalan: ha, 2027-yil 15-yanvar (namuna) | 20 | |
+| T08 | Ijtimoiy buyurtmaning yakuniy hisoboti qabul qilindimi? Qabul qilingan bo'lsa, qaysi sanada? Masalan: ha, 2027-yil 15-yanvar (namuna) | 22 | |
 | T10 | Kovorkingga kelganlar va seminarlar soni qaysi sanagacha sanaladi? Masalan: 2027-yil 1-yanvargacha (namuna) | 4 | |
 | T14 | Kovorking binosiga nogironlik aravachasida kirsa bo'ladimi (kirish va hojatxona)? Masalan: kirish mumkin, hojatxona mos emas (namuna) | 3 | |
 
@@ -137,7 +137,7 @@ Qisqa javoblar:
 | Kod | Savol | To'plam | Javob |
 |---|---|---|---|
 | T16 | Kamida bitta hamkor markaz loyihaga xona yoki bepul o'rin berishini yozma tasdiqlaydimi? Masalan: ha (namuna) | 4 | |
-| T19 | Markazingizga aloqador yordam yoki arizani boshqaruv organi sizsiz (raissiz) ko'rib, bayonnoma qila oladimi? Masalan: ha (namuna) | 3 | |
+| T19 | Markazingizga aloqador yordam yoki arizani boshqaruv organi sizsiz (raissiz) ko'rib, bayonnoma qila oladimi? Masalan: ha (namuna) | 4 | |
 | T20 | Nogironligi bor yoshlar (341-son qaror) guruhlari qaysi oy va yildan boshlangan? Masalan: 2025-yil mart (namuna) | 2 | |
 | T23 | Vakansiyalar portali qaysi oy va yilda ishga tushgan? Masalan: 2026-yil may (namuna) | 2 | |
 
@@ -145,13 +145,13 @@ Qisqa javoblar:
 
 Donor ishni kim bajarishini bilmoqchi. Ism yozmang.
 
-**T24** · 7 to'plam
+**T24** · 8 to'plam
 Oylik to'lanmaydigan ishlarni (qo'ng'iroq, keyingi so'rov, texnik ish) kim bepul qiladi? Lavozimini yozing, bo'lmasa «hech kim».  
 Masalan: koordinator, oyiga 2 kun (namuna)
 
 Javob:
 
-**T25** · 4 to'plam
+**T25** · 5 to'plam
 Bolalar va ayollar xavfsizligi uchun kim javob beradi? Rais emas. Lavozimi va shu sohadagi tajribasini yozing.  
 Masalan: koordinator o'rinbosari, 2 yil o'qituvchi (namuna)
 
@@ -218,19 +218,19 @@ Qisqa javoblar:
 |---|---|---|---|
 | T32 | Toshkent viloyatida nechta NNT ro'yxatda (adliya boshqarmasi javobi)? Bilmasangiz, «so'rayman» yoki «so'ramayman». Masalan: so'rayman (namuna) | 4 | |
 | T34 | Tuman bandlik bo'limidan ishsizlar va vaucher olganlar sonini yozma so'rab bera olasizmi? Masalan: ha, yanvarda (namuna) | 3 | |
-| T36 | Bandlik vazirligidan «2027-yilda tashabbus loyihasiga pul bormi» degan savolga javob oldingizmi? Masalan: hali so'ralmagan (namuna) | 2 | |
+| T36 | Bandlik vazirligidan «2027-yilda tashabbus loyihasiga pul bormi» degan savolga javob oldingizmi? Masalan: hali so'ralmagan (namuna) | 3 | |
 
 ## Pul
 
 Donor pul kechiksa yoki qaytarilsa nima qilishingizni so'raydi.
 
-**T37** · 5 to'plam
+**T37** · 6 to'plam
 Grant puli kechiksa yoki xarajat rad etilsa, assotsiatsiya o'z hisobidan eng ko'pi bilan qancha to'lab tura oladi va qaysi puldan? Bo'lmasa «0».  
 Masalan: 10 million so'm, a'zolik badalidan (namuna)
 
 Javob:
 
-**T38** · 3 to'plam
+**T38** · 4 to'plam
 Loyiha natijasi past baholanib, davlat pulni qaytarishni so'rasa, qaysi mablag'dan qaytarasiz?  
 Masalan: o'z daromadimizdan; yoki: manba yo'q (namuna)
 
@@ -261,6 +261,8 @@ Bularni hozir to'ldirmang: o'sha arizani topshirishga qaror qilganingizda kerak 
 | [Yevropa Ittifoqi tanlovi (sherik sifatida)](../arizalar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md) | 29-yanvar | 3 | Yetakchi tashkilotning javoblari va yordam xizmatlari narxini qoldirish yoki o'zgartirish qarori. |
 | [Hokimlikka tashabbusli loyiha](../arizalar/tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) | sanasi yo'q; 8-yanvargacha savol | 4 | Hokimlikning 2027-yilgi rejasidagi mos band va narx takliflari. |
 | [Bandlik vazirligiga tashabbusli loyiha](../arizalar/tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md) | sanasi yo'q; 8-yanvargacha savol | 3 | Narx takliflari bilan ish haqi solishtirmasi va boshqa ariza topshirilgan-topshirilmagani. |
+| [Ta'lim va ilm-fan vazirligiga tashabbusli loyiha](../arizalar/tashabbusli-loyiha-davlat-organi-k06/00-xulosa-uz.md) | sanasi yo'q; avval so'rov xati | 4 | O'qituvchi o'qitgan metodist yoki muassasa va 6 o'qituvchi bilan sinov natijasi. |
+| [«Yashil tashabbuslar» jamg'armasi](../arizalar/yashil-tashabbuslar-ekologik-loyiha/00-xulosa-uz.md) | 20-yanvar – 20-fevral (taxmin) | 8 | Ikki ustaning roziligi va batareyani qabul qiladigan ruxsatli tashkilot. |
 | [Awesome Foundation](../arizalar/awesome-foundation/00-xulosa-uz.md) | 1–10-fevral | 11 | Ochiq savolga o'z so'zingiz bilan 3–4 gaplik javob va filmga olish uchun ikki narx taklifi. |
 | [UNESCO-UNEVOC mukofoti](../arizalar/unesco-unevoc-tvet-innovatsiya-mukofoti/00-xulosa-uz.md) | 26-fevral | 17 | Kursda o'qigan va tugatganlarning sanab chiqilgan soni va bitta odatiy darsning tavsifi. |
 | [Latviya tanlovi](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/00-xulosa-uz.md) | fevral–mart (taxmin) | 4 | Yuristning xulosasi va o'nta tadbirkorning javoblari. |
@@ -271,6 +273,7 @@ Bularni hozir to'ldirmang: o'sha arizani topshirishga qaror qilganingizda kerak 
 | [Korrupsiyaga qarshi kichik grant](../arizalar/yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar/00-xulosa-uz.md) | aprel–may (taxmin) | 2 | 10 NNT bilan so'rov natijasi va adliya boshqarmasining javobi. |
 | [Davlat subsidiyasi (2028)](../arizalar/jamoat-fondi-subsidiya/00-xulosa-uz.md) | 7-may | 6 | NNTlar bilan so'rov natijasi va xarajatlar bo'yicha narx takliflari. |
 | [Jamoat fondining davlat granti](../arizalar/jamoat-fondi-davlat-granti/00-xulosa-uz.md) | may–iyun (taxmin) | 3 | Yoshlar va kattalar bilan so'rov natijasi va har buyum uchun ikkitadan narx taklifi. |
+| [Toshkent viloyati granti](../arizalar/jamoat-fondi-viloyat-bandlik/00-xulosa-uz.md) | may–iyun (taxmin) | 2 | Tumandagi ishsizlar soni (kim bergani bilan) va ular bilan suhbat natijasi. |
 | [DataCamp](../arizalar/datacamp-donates/00-xulosa-uz.md) | doimiy ochiq | 7 | Tinglovchilar so'rovi (nechtasi darsdan tashqari mashq qila olmaydi) va o'rin sonini tasdiqlash. |
 | [Oltita raqamli dastur](../arizalar/bepul-raqamli-vositalar/00-xulosa-uz.md) | doimiy ochiq | 9 | Dasturlarning pulli qismini kim to'lashi va har dasturga necha o'rin kerakligi. |
 | [Google Ad Grants (bepul reklama)](../arizalar/google-ad-grants/00-xulosa-uz.md) | doimiy ochiq | 13 | Saytda va'da qilingan xizmatlardan qaysilari bugun haqiqatan borligi va sahifa manzillari. |
@@ -280,6 +283,7 @@ Bularni hozir to'ldirmang: o'sha arizani topshirishga qaror qilganingizda kerak 
 | [Yaponiya «Kusanone» granti](../arizalar/yaponiya-elchixonasi-kusanone/00-xulosa-uz.md) | shartnomalar oktabr–mart | 16 | Jihozlar uchun narx takliflari va grantga kirmaydigan yillik xarajatlarni kim to'lashi. |
 | [BMT Taraqqiyot dasturi](../arizalar/undp-ozbekiston-kichik-grantlar/00-xulosa-uz.md) | keyingi tanlov noma'lum | 6 | Ayollar bilan ishlaydigan ixtisoslashgan tashkilot xati va uchta xona. |
 | [Xalqaro migratsiya tashkiloti](../arizalar/iom-ozbekiston-nnt-tanlovlari/00-xulosa-uz.md) | odatda yoz va kuz | 4 | Migratsiya bo'yicha tajribali hamkor tashkilot va yoshlar bilan suhbat natijasi. |
+| [Yevropa Ittifoqi va UNOPS mini-granti](../arizalar/yevropa-ittifoqi-unops-mini-grantlar/00-xulosa-uz.md) | yangi qabul noaniq | 10 | Boshqa Markaziy Osiyo davlatidan sherik tashkilot va uning imzolangan xati. |
 | [GEF kichik grantlari (energiya)](../arizalar/gef-kichik-grantlar-dasturi/00-xulosa-uz.md) | keyingi tanlov noma'lum | 23 | Texnik hamkorning imzolangan xati va binoning 24 oylik elektr va gaz hisoblari. |
 | [Fransiya innovatsiyalar jamg'armasi](../arizalar/fransiya-fid-tayyorlov-granti/00-xulosa-uz.md) | 2027-yilda ochiladi | 2 | Onlayn ta'lim tajribasining tavsifi va mustaqil ilmiy hamkor. |
 | [Schneider Electric jamg'armasi](../arizalar/schneider-electric-foundation/00-xulosa-uz.md) | portal ochiq, sanasi yo'q | 5 | Kamida 5 o'rnatuvchi firma bilan suhbat va amaliyot uchun bino egasining roziligi. |

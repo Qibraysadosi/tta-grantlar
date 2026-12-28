@@ -3,7 +3,8 @@
 | Xavf | Ehtimoli | Ta'siri | Nima qilamiz |
 |---|---|---|---|
 | Tok urishi, kuyish, yong'in | o'rta | yuqori | tok ostidagi ish faqat ustaniki, uzgichli uzaytirgich, o't o'chirgich; sabab aniqlanmaguncha ish to'xtaydi |
-| Shishgan litiy batareya keltirilishi | o'rta | yuqori | qabul qilinmaydi; egasiga xavfsiz saqlash va ekologik hamkor ko'rsatgan joy aytiladi |
+| Izolyatsiya tekshirilmagan asbobdan tok urishi | o'rta | yuqori | Usta o'z izolyatsiya o'lchagichini olib keladi (rozilik xatiga yoziladi); o'lchagich bo'lmasa, tarmoqqa ulanadigan metall korpusli asbob (choynak, dazmol) qabul qilinmaydi. |
+| Shishgan litiy batareya keltirilishi | o'rta | yuqori | qabul qilinmaydi; egasiga uni ishlatmaslik, teshmaslik, yonuvchi narsalardan uzoqda saqlash aytiladi; topshirish joyi qabul qiluvchi tashkilot bilan oldindan aniqlanadi |
 | Chiqindi qabul qiluvchi topilmaydi | o'rta | yuqori | shartnomasiz yig'ilmaydi; ariza topshirishdan oldin hal qilinadi |
 | Usta topilmaydi yoki kelmaydi | o'rta | yuqori | yozma rozilik, bitta zaxira usta; ustasiz ta'mir kuni o'tkazilmaydi |
 | Asbob tuzatishdan keyin yomonlashadi yoki egasi da'vo qiladi | o'rta | o'rta | qabul varag'ida ogohlantirish, qiymati yuqori buyum olinmaydi |

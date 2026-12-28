@@ -21,7 +21,7 @@
 
 ## Summa nega 22 000 000 so'mdan oshmaydi
 
-2026-yilgi 20,6 mln so'm o'sha paytdagi bazaviy hisoblash miqdorining (412 000 so'm [TEKSHIRILSIN: manba]) 50 baravari bo'lib chiqadi; hozirgi miqdor (440 000 so'm, [PF-115](https://lex.uz/docs/-8283656)) bilan 50 baravari 22 mln so'm. Bu — bizning hisobimiz, qoida emas: nizomda tekshiriladi [TEKSHIRILSIN]. Nizom kattaroq summaga ruxsat bersa, 05 ning 4-bo'limidagi to'rt mahallalik variant ko'riladi.
+Yuqori chegara sifatida 22 000 000 so'm oldik: bu hozirgi bazaviy hisoblash miqdorining (440 000 so'm, [PF-115](https://lex.uz/docs/-8283656)) 50 baravari. Bu bizning ehtiyot chegaramiz, fond qoidasi emas. Nizom kattaroq summaga ruxsat bersa, 05 ning 4-bo'limidagi to'rt mahallalik variant ko'riladi.
 
 ## Mezonlar (2026-yil, norasmiy manbadan)
 
