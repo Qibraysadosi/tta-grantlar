@@ -19,6 +19,7 @@ ariza_usuli: "o'quv markazi reyestrga kirish arizasini vazirlikka elektron berad
 royxatdan_otish: "hamkor o'quv markazi uchun: Ta'lim tashkilotlarining elektron reyestri (ecosys.mehnat.uz)"
 manbalar:
   - "https://lex.uz/docs/-7694451"
+  - "https://www.lex.uz/uz/docs/-8038302?ONDATE=09.02.2026"
 tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 77
@@ -82,6 +83,8 @@ Markaz zimmasidagi shartlar:
 - darslarning yarmidan ko'pini sababsiz qoldirgan tinglovchi chetlatiladi, u uchun olingan 50 foiz qaytariladi (29-band);
 - soxta ma'lumot, o'tilmagan dars yoki litsenziyasizlikda pul qaytariladi, bo'lmasa sud orqali undiriladi (33–34-bandlar);
 - sifatsiz o'qitgan markaz reyestrdan chiqariladi (9-band).
+
+**O'qituvchiga yangi talab.** 2026-yil 1-iyuldan bosqichma-bosqich: vaucher bilan o'qitadigan tashkilotning o'qituvchi va ustalari o'z yo'nalishi bo'yicha diplom yoki malaka pasportiga ega bo'lishi kerak ([PQ-49, 25-band](https://www.lex.uz/uz/docs/-8038302?ONDATE=09.02.2026)). Pasportni malakani baholash markazi beradi. Bajarilmasa nima bo'lishi o'qilgan qismda yo'q. Sertifikat olish xarajatining 50 foizi, 8,8 mln so'mgacha, 2028-yil 1-yanvargacha qoplanadi (24-band). Har o'qituvchining hujjatini hozir tekshirib qo'ying.
 
 Bitiruvchini ishga joylash markaz majburiyati sifatida ko'rinmadi. Uch tomonlama shartnomada kamida 6 oy ish bilan ta'minlashni ish beruvchi oladi (17-band).
 

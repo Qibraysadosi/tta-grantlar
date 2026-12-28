@@ -59,6 +59,8 @@ Subsidiyalar Bandlikka ko'maklashish davlat jamg'armasidan. So'mdagi summalar ho
 | Litsenziyali axborot texnologiyalari dasturlari | 30% | yiliga 200 BHM = 88 mln so'm |
 | O'qituvchining malaka sertifikati imtihoni | 50% | 20 BHM = 8,8 mln so'm |
 
+Oxirgi yo'nalish — o'qituvchi sertifikati — va baholash vositalari uchun shu miqdorlar oldinroq, 2026-yil 1-iyuldan 2028-yil 1-yanvargacha deb [PQ-49 ning 24-bandida](https://www.lex.uz/uz/docs/-8038302?ONDATE=09.02.2026) ham belgilangan: u reyestrni shart qilgani ko'rinmadi. Demak, bu ikkitasini reyestr tartibi chiqishini kutmasdan bandlik bo'limidan so'rash mumkin.
+
 **Soliq va bojxona (2027-yil 1-yanvardan 2032-yil 1-yanvargacha):**
 
 - O'zbekistonda ishlab chiqarilmaydigan uskuna, kompyuter, dastur va o'quv adabiyoti bojxona bojidan ozod (ro'yxat bo'yicha).

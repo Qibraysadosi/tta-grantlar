@@ -86,6 +86,8 @@ Elektron imzo bilan topshirsa bo'ladi. Shu imzo davlat granti platformasiga ham 
 
 **Yangi: PQ-418-son qaror (2026-yil 10-dekabr).** Reyestrga kirgan nodavlat o'quv markaziga davlat xarajatining bir qismini qaytaradi. Malakani baholash vositalarining 30 foizi, har yo'nalishga 88 mln so'mgacha; xorijiy trener ish haqining 50 foizi. Reyestr tartibi hali ko'rinmadi, taxminan fevral o'rtasida kutiladi. Tartib chiqmaguncha subsidiyaga suyanib jihoz olmang. Markaz hozir uch dalilni tayyorlaydi: o'quv dasturi, baza, o'qituvchilar malakasi. [Batafsil](../fondlar/pq-418-nodavlat-oquv-markazlari.md)
 
+**Vaucher bilan o'qitadigan markazlar: o'qituvchi hujjatlarini tekshiring.** PQ-49-son qarorga ko'ra, 2026-yil 1-iyuldan bosqichma-bosqich har o'qituvchi va ustada o'z yo'nalishi bo'yicha diplom yoki malaka pasporti bo'lishi kerak. Bosqichlar sanasi va bajarilmasa nima bo'lishi biz o'qigan qismda yo'q: bandlik bo'limidan so'rang. Sertifikat olish pulining yarmi, 8,8 mln so'mgacha, 2028-yil 1-yanvargacha qaytariladi. [Batafsil](../fondlar/kasbga-oqitish-vaucheri.md)
+
 ## 7. «Ayollar daftari» granti: avval bitta qo'ng'iroq
 
 - **Qachongacha:** qo'ng'iroq — 30-dekabr, chorshanba. Qaror — 6-yanvar, chorshanba. Topshirish — 29-yanvar, juma.

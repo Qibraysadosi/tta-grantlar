@@ -14,25 +14,25 @@ F01-12,F01,1,VM 365-son qarori: ayrim toifadagi o'quvchilar uchun to'garaklar (k
 F01-13,F01,2,Oila va xotin-qizlar bo'yicha davlat organi: ijtimoiy buyurtma va jamg'arma,navbatda,,,
 F01-14,F01,2,Xotin-qizlarni qo'llab-quvvatlash jamg'armasi («Ayollar daftari» mablag'lari),otkazildi,,,daftar-jamgarmalari-loyiha-grantlari yozuvida qamralgan
 F01-15,F01,2,Migratsiya agentligi: mehnat migrantlarini tayyorlash va qo'llab-quvvatlash jamg'armasi,navbatda,,,
-F01-16,F01,2,Korrupsiyaga qarshi kurashish agentligi: NNTlar uchun tanlov va hamkorlik,navbatda,,,
+F01-16,F01,2,Korrupsiyaga qarshi kurashish agentligi: NNTlar uchun tanlov va hamkorlik,yozildi,korrupsiyaga-qarshi-nnt-grantlari,,
 F01-17,F01,2,Ekologiya sohasidagi davlat organi: ekologiya bo'yicha ijtimoiy buyurtma,navbatda,,,
-F01-18,F01,2,Sog'liqni saqlash vazirligi: NNTlar uchun ijtimoiy buyurtma,navbatda,,,
+F01-18,F01,2,Sog'liqni saqlash vazirligi: NNTlar uchun ijtimoiy buyurtma,navbatda,,,21-sikl: gov.uz/oz/ssv/contest faqat menyu beradi; iz: gov.uz/oz/ssv/sections/tenderlar
 F01-19,F01,2,Madaniyat va san'atni rivojlantirish jamg'armasi (ACDF): tanlovlar,navbatda,,,
-F01-20,F01,2,Millatlararo munosabatlar va do'stlik aloqalari bo'yicha davlat organi: ijtimoiy buyurtma,navbatda,,,
-F01-21,F01,3,«Vatandoshlar» jamoat fondi,navbatda,,,
+F01-20,F01,2,Millatlararo munosabatlar va do'stlik aloqalari bo'yicha davlat organi: ijtimoiy buyurtma,navbatda,,,21-sikl: rasmiy shart topilmadi
+F01-21,F01,3,«Vatandoshlar» jamoat fondi,navbatda,,,21-sikl: rasmiy shart topilmadi
 F01-22,F01,2,"Oliy ta'lim, fan va innovatsiyalar vazirligi: innovatsion va ijtimoiy loyihalar tanlovi",navbatda,,,
 F01-23,F01,1,IT Park Uzbekistan: ta'lim va hamkorlik dasturlari,yozildi,fondlar/it-park-dasturlari.md,,
 F01-24,F01,1,«Besh million sun'iy intellekt yetakchisi» loyihasi: hamkor o'quv markazlari,yozildi,besh-million-suniy-intellekt-yetakchilari,,gov.uz va president.uz ochilmadi; tanlov 31-dekabrda tugashi mumkin — tekshirilsin
-F01-25,F01,2,Raqamli texnologiyalar vazirligi: «Raqamli avlod» va kompyuter savodxonligi dasturlari,navbatda,,,
-F01-26,F01,2,«Yuksalish» umummilliy harakati: loyihalar va NNTlar uchun tanlovlar,navbatda,,,
-F01-27,F01,2,O'zbekiston NNTlar milliy assotsiatsiyasi (O'zNNTMA): NNTlar uchun dasturlar,navbatda,,,
+F01-25,F01,2,Raqamli texnologiyalar vazirligi: «Raqamli avlod» va kompyuter savodxonligi dasturlari,navbatda,,,21-sikl: tasdiq yo'q; iz: gov.uz/oz/digital/contest
+F01-26,F01,2,«Yuksalish» umummilliy harakati: loyihalar va NNTlar uchun tanlovlar,navbatda,,,21-sikl: rasmiy sahifa ochilmadi
+F01-27,F01,2,O'zbekiston NNTlar milliy assotsiatsiyasi (O'zNNTMA): NNTlar uchun dasturlar,navbatda,,,21-sikl: rasmiy sahifa topilmadi
 F01-28,F01,2,«Taraqqiyot strategiyasi» markazi: NNTlar bilan hamkorlik,navbatda,,,
 F01-29,F01,3,«Vaqf» xayriya jamoat fondi,navbatda,,,
 F01-30,F01,3,«Mahalla» tizimi: O'zbekiston mahallalari uyushmasi mablag'lari,navbatda,,,
-F01-31,F01,2,Zamin xalqaro jamoat fondi,navbatda,,,
+F01-31,F01,2,Zamin xalqaro jamoat fondi,navbatda,,,21-sikl: rasmiy sahifa topilmadi (zamin.uz yangiliklar sayti)
 F01-32,F01,3,«Nuroniy» jamg'armasi,navbatda,,,
 F01-33,F01,2,Savdo-sanoat palatasi: kasb-hunar va tadbirkorlik dasturlari,navbatda,,,
-F01-34,F01,2,Uzum: ijtimoiy va ta'lim dasturlari,navbatda,,,
+F01-34,F01,2,Uzum: ijtimoiy va ta'lim dasturlari,yozildi,uzum-taraqqiyot-dasturi-hamkorligi,,
 F01-35,F01,2,Beeline Uzbekistan: ijtimoiy va ta'lim dasturlari,navbatda,,,
 F01-36,F01,2,Ucell: ijtimoiy dasturlar,navbatda,,,
 F01-37,F01,3,TBC Bank Uzbekistan: ijtimoiy dasturlar,navbatda,,,
@@ -40,7 +40,7 @@ F01-38,F01,3,Kapitalbank: ijtimoiy dasturlar,navbatda,,,
 F01-39,F01,3,Ipak Yo'li banki: ijtimoiy dasturlar,navbatda,,,
 F01-40,F01,3,Hamkorbank: ijtimoiy dasturlar,navbatda,,,
 F01-41,F01,2,Navoiy kon-metallurgiya kombinati: homiylik va ijtimoiy loyihalar,navbatda,,,
-F01-42,F01,2,Olmaliq kon-metallurgiya kombinati: homiylik va ijtimoiy loyihalar,navbatda,,,
+F01-42,F01,2,Olmaliq kon-metallurgiya kombinati: homiylik va ijtimoiy loyihalar,navbatda,,,21-sikl: tanlov yoki dastur sahifasi topilmadi
 F01-43,F01,3,Coca-Cola Ichimligi Uzbekistan: ijtimoiy dasturlar,navbatda,,,
 F01-44,F01,2,Mahalliy hokimliklar ijtimoiy buyurtmasi (Toshkent shahri va viloyati),navbatda,,,
 F01-45,F01,3,«El-yurt umidi» jamg'armasi,navbatda,,,
@@ -101,11 +101,11 @@ F03-09,F03,1,Xalqaro mehnat tashkiloti (ILO): O'zbekistondagi ijrochi hamkorlar,
 F03-10,F03,1,UN Women Uzbekistan / Markaziy Osiyo: hamkorlar tanlovi,yozildi,fondlar/un-women-hamkorlar.md,,
 F03-11,F03,2,UN Trust Fund to End Violence against Women,yozildi,bmt-untf-ayollarga-zoravonlik,https://untf.unwomen.org/en/grant-giving/call-for-proposals,
 F03-12,F03,2,Women's Peace and Humanitarian Fund,yozildi,bmt-ayollar-tinchlik-va-gumanitar-jamgarma,https://wphfund.org/regular-funding-cycle/,
-F03-13,F03,2,UNFPA Uzbekistan: ijrochi hamkorlar,navbatda,,,
+F03-13,F03,2,UNFPA Uzbekistan: ijrochi hamkorlar,yozildi,unfpa-ozbekiston-nnt-royxati,,
 F03-14,F03,1,IOM Uzbekistan: ijrochi hamkorlar va migrantlar dasturlari,yozildi,iom-ozbekiston-nnt-tanlovlari,,
 F03-15,F03,3,IOM Development Fund,navbatda,,https://www.iom.int/eligible-member-states,2026-12-29: havola ochilmadi
 F03-16,F03,2,BMT ko'ngillilari (UNV),yozildi,bmt-kongillilari-onlayn,https://explore.unv.org/hostentityregistration/onlinevolunteering,
-F03-17,F03,2,UNODC: fuqarolik jamiyati uchun grantlar va yoshlar profilaktika granti,navbatda,,https://www.unodc.org/documents/drug-prevention-and-treatment/Youth%20Initiative/DAPC-Grant-Forms-2024/1._Call_for_Proposals_DAPC_Grants_2024_Phase_1_FINAL.pdf,2026-12-29: havola ochilmadi
+F03-17,F03,2,UNODC: fuqarolik jamiyati uchun grantlar va yoshlar profilaktika granti,yozildi,unodc-dapc-yoshlar-profilaktika-granti,https://www.unodc.org/documents/drug-prevention-and-treatment/Youth%20Initiative/DAPC-Grant-Forms-2024/1._Call_for_Proposals_DAPC_Grants_2024_Phase_1_FINAL.pdf,2026-12-29: havola ochilmadi
 F03-18,F03,2,UNODC: odam savdosi qurbonlari uchun ko'ngilli jamg'arma (UNVTF),yozildi,bmt-odam-savdosi-qurbonlari-jamgarmasi,https://www.unodc.org/documents/human-trafficking/Human-Trafficking-Fund/Support_for_Applicants_EN.pdf,
 F03-19,F03,2,UN Voluntary Trust Fund on Contemporary Forms of Slavery,yozildi,bmt-qullik-shakllariga-qarshi-jamgarma,https://www.ohchr.org/en/about-us/funding-and-budget/trust-funds/united-nations-voluntary-trust-fund-contemporary-forms-slavery/how-apply-grant,
 F03-20,F03,1,UN Democracy Fund (UNDEF),yozildi,fondlar/undef-demokratiya-fondi.md,,
@@ -114,9 +114,9 @@ F03-22,F03,2,UNAOC Youth Solidarity Fund,yozildi,bmt-yoshlar-birdamligi-jamgarma
 F03-23,F03,3,UNHCR: hamkorlar va qochqinlar dasturlari (O'zbekiston),navbatda,,,
 F03-24,F03,3,FAO Uzbekistan: NNTlar bilan hamkorlik,navbatda,,,
 F03-25,F03,2,ITU: raqamli ko'nikmalar dasturlari,yozildi,itu-raqamli-transformatsiya-markazlari,https://academy.itu.int/dtc-selection-criteria-and-application,
-F03-26,F03,2,UNIDO Uzbekistan: kasb-hunar loyihalari,navbatda,,,
+F03-26,F03,2,UNIDO Uzbekistan: kasb-hunar loyihalari,navbatda,,,21-sikl: qidiruvda rasmiy sahifa chiqmadi
 F03-27,F03,1,UN Partner Portal (UNPP): ro'yxatdan o'tish va e'lonlar,yozildi,bmt-hamkorlar-portali,https://supportcso.unpartnerportal.org/hc/en-us/articles/27430005571351-Partner-Registration,
-F03-28,F03,2,Orol bo'yi uchun Multi-Partner Human Security Trust Fund,navbatda,,https://mptf.undp.org/sites/default/files/documents/35000/20200517_ops_manual_aral_sea_mphstf.pdf,
+F03-28,F03,2,Orol bo'yi uchun Multi-Partner Human Security Trust Fund,yozildi,orol-boyi-inson-xavfsizligi-jamgarmasi,https://mptf.undp.org/sites/default/files/documents/35000/20200517_ops_manual_aral_sea_mphstf.pdf,
 F03-29,F03,2,Jahon banki: Global Partnership for Social Accountability,yozildi,jahon-banki-gpsa,https://thegpsa.org/wp-content/uploads/2021/06/gpsa_operations_manual.pdf,
 F03-30,F03,3,Jahon banki: Japan Social Development Fund,yozildi,jahon-banki-jsdf,https://www.worldbank.org/en/programs/japan-social-development-fund/faqs,
 F03-31,F03,2,Jahon banki O'zbekiston loyihalari: NNTlar uchun komponentlar,navbatda,,,
@@ -149,7 +149,7 @@ F04-15,F04,2,Friedrich Ebert Stiftung: O'zbekiston,navbatda,,https://uzbekistan.
 F04-16,F04,2,Hanns Seidel Stiftung: Markaziy Osiyo,yozildi,hanns-seidel-markaziy-osiyo,https://centralasia.hss.de/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F04-17,F04,3,Rosa Luxemburg Stiftung: Markaziy Osiyo,navbatda,,,
 F04-18,F04,2,Friedrich Naumann Stiftung: Markaziy Osiyo,yozildi,friedrich-naumann-markaziy-osiyo,https://www.freiheit.org/central-asia,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
-F04-19,F04,2,Sparkassenstiftung: O'zbekiston,navbatda,,,
+F04-19,F04,2,Sparkassenstiftung: O'zbekiston,yozildi,sparkassenstiftung-ozbekiston,,
 F04-20,F04,1,Helvetas Uzbekistan,yozildi,helvetas-ozbekiston,,
 F04-21,F04,1,Shveytsariya taraqqiyot va hamkorlik agentligi (SDC): Markaziy Osiyo,yozildi,shveytsariya-fuqarolik-jamiyati-loyihasi,,
 F04-22,F04,1,British Council Uzbekistan: grant va hamkorlik,yozildi,britaniya-kengashi-ozbekiston,https://www.britishcouncil.org.ua/sites/default/files/disability_inclusion_partnerships_call_guidance_2026.pdf,qayta yozilgan matnni boshqa tekshiruvchi yo'riqnoma bilan solishtirsin
@@ -158,7 +158,7 @@ F04-24,F04,3,Sida (Shvetsiya),navbatda,,https://www.sida.se/en/for-partners/civi
 F04-25,F04,2,Swedish Institute: Creative Force va boshqa dasturlar,yozildi,shvetsiya-instituti-grantlari,,
 F04-26,F04,2,Norad (Norvegiya),yozildi,norad-fuqarolik-jamiyati,https://www.norad.no/en/front/funding/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F04-27,F04,1,OSCE Project Co-ordinator in Uzbekistan,yozildi,yxht-ozbekiston-loyihalar-koordinatori,,
-F04-28,F04,2,OSCE ODIHR: fuqarolik jamiyati uchun dasturlar,navbatda,,,
+F04-28,F04,2,OSCE ODIHR: fuqarolik jamiyati uchun dasturlar,navbatda,,,21-sikl: grant sahifasi topilmadi
 F04-29,F04,2,Yevropa Kengashi: Markaziy Osiyo dasturi,navbatda,,https://www.coe.int/en/web/programmes/central-asia,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 18-siklda mos rasmiy havola chiqmadi"
 F04-30,F04,2,Agence Francaise de Developpement: O'zbekiston,yozildi,fransiya-afd-fuqarolik-jamiyati,https://ouzbekistan.afd.fr/en/financing-cso-projects,
 F04-31,F04,1,People in Need: Markaziy Osiyo,yozildi,people-in-need-subgrantlar,,
@@ -288,7 +288,7 @@ F07-28,F07,3,Gates Foundation: Grand Challenges,navbatda,,,
 F07-29,F07,3,Open Philanthropy / Coefficient Giving,navbatda,,,
 F07-30,F07,2,Rockefeller Foundation,navbatda,,https://www.rockefellerfoundation.org/grants/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F07-31,F07,3,Hewlett Foundation,navbatda,,,
-F07-32,F07,2,MetLife Foundation,navbatda,,,
+F07-32,F07,2,MetLife Foundation,yozildi,metlife-foundation,,
 F07-33,F07,2,Citi Foundation,navbatda,,,
 F07-34,F07,1,The Pollination Project,yozildi,pollination-project-daily-grants,https://thepollinationproject.org/apply/,
 F07-35,F07,1,Awesome Foundation,yozildi,awesome-foundation,,
@@ -348,7 +348,7 @@ F08-31,F08,2,Cloudflare Project Galileo,yozildi,cloudflare-project-galileo,,
 F08-32,F08,2,Twilio.org Impact Access,navbatda,,,
 F08-33,F08,3,Okta for Good,navbatda,,,
 F08-34,F08,2,Oracle Academy,yozildi,oracle-academy,,
-F08-35,F08,2,Huawei ICT Academy (O'zbekiston),navbatda,,,
+F08-35,F08,2,Huawei ICT Academy (O'zbekiston),yozildi,huawei-ict-academy,,
 F08-36,F08,1,Samsung Innovation Campus (O'zbekiston),yozildi,fondlar/samsung-innovation-campus.md,,
 F08-37,F08,2,Samsung Solve for Tomorrow,navbatda,,https://www.samsung.com/us/solvefortomorrow/faq/,
 F08-38,F08,2,Visa Foundation,navbatda,,https://usa.visa.com/about-visa/visa-foundation.html,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
@@ -358,9 +358,9 @@ F08-41,F08,1,Schneider Electric Foundation: energetika kasblari dasturi,yozildi,
 F08-42,F08,1,L'Oreal Foundation: Beauty for a Better Life,yozildi,fondlar/loreal-beauty-for-a-better-life.md,,
 F08-43,F08,1,Schwarzkopf Professional: Shaping Futures,yozildi,fondlar/schwarzkopf-shaping-futures.md,,
 F08-44,F08,2,TotalEnergies Foundation,navbatda,,,
-F08-45,F08,2,Masdar: Youth 4 Sustainability va ijtimoiy dasturlar,navbatda,,,
-F08-46,F08,2,ACWA Power: O'zbekistondagi ijtimoiy dasturlar,navbatda,,,
-F08-47,F08,2,EPAM University / EPAM ijtimoiy dasturlari,navbatda,,https://campus.epam.com/en/training/4493,
+F08-45,F08,2,Masdar: Youth 4 Sustainability va ijtimoiy dasturlar,yozildi,masdar-youth-4-sustainability,,
+F08-46,F08,2,ACWA Power: O'zbekistondagi ijtimoiy dasturlar,yozildi,acwa-power-ozbekiston,,
+F08-47,F08,2,EPAM University / EPAM ijtimoiy dasturlari,yozildi,epam-ozbekiston,https://campus.epam.com/en/training/4493,
 F08-48,F08,3,Esri Nonprofit Program,navbatda,,,
 F08-49,F08,3,Tableau Foundation,navbatda,,,
 F08-50,F08,3,Autodesk: notijorat va ta'lim,navbatda,,https://www.autodesk.com/foundation,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
@@ -433,7 +433,7 @@ F10-17,F10,1,Zero Project Awards,yozildi,zero-project-mukofoti,,
 F10-18,F10,2,UN SDG Action Awards,yozildi,bmt-sdg-action-awards,https://sdgactionawards.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F10-19,F10,1,EQUALS in Tech Awards,yozildi,equals-in-tech-mukofoti,,
 F10-20,F10,1,ITU AI for Good: Innovation Factory va Impact Awards,yozildi,ai-for-good-impact-awards,,
-F10-21,F10,2,Islamic Development Bank Prize,navbatda,,,
+F10-21,F10,2,Islamic Development Bank Prize,yozildi,islom-taraqqiyot-banki-mukofoti,,
 F10-22,F10,1,AGFUND International Prize,yozildi,agfund-xalqaro-mukofoti,,
 F10-23,F10,2,UNAOC-BMW Intercultural Innovation Hub,yozildi,unaoc-madaniyatlararo-innovatsiya-markazi,,
 F10-24,F10,3,Aurora Prize,navbatda,,,
@@ -443,8 +443,8 @@ F10-27,F10,2,Ashden Awards,yozildi,ashden-mukofotlari,,
 F10-28,F10,1,QS Reimagine Education Awards,yozildi,qs-reimagine-education-mukofoti,,
 F10-29,F10,2,Schwab Foundation: Social Entrepreneur of the Year,navbatda,,https://www.schwabfound.org/awards,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F10-30,F10,2,Khalifa Award for Education,yozildi,khalifa-talim-mukofoti,https://www.khalifaaward.ae/en/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
-F10-31,F10,2,OPEC Fund Award for Development,navbatda,,,
-F10-32,F10,2,International Volunteer Award #WeAreTogether,navbatda,,,
+F10-31,F10,2,OPEC Fund Award for Development,yozildi,opec-jamgarmasi-taraqqiyot-mukofoti,,
+F10-32,F10,2,International Volunteer Award #WeAreTogether,yozildi,wearetogether-xalqaro-mukofoti,,
 F10-33,F10,2,Mohammed bin Rashid Knowledge Award,yozildi,mohammed-bin-rashid-bilim-mukofoti,https://knowledgeaward.com/en/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F10-34,F10,3,XPRIZE: ta'lim va ish tanlovlari,navbatda,,https://www.xprize.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F10-35,F10,2,Hult Prize va yoshlar startap tanlovlari,navbatda,,https://www.hultprize.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
@@ -493,7 +493,7 @@ F08-58,F08,1,AWS Educate va AWS Academy (o'quv markazlari uchun),yozildi,aws-aca
 F01-46,F01,1,"Davlat organiga tashabbusli loyiha: tanlovsiz ijtimoiy sheriklik shartnomasi (O'RQ-376, 135-son nizom)",yozildi,fondlar/tashabbusli-loyiha-davlat-organi.md,,
 F02-46,F02,1,AQSh: Alumni Engagement Innovation Fund (AEIF) 2026,yozildi,aqsh-aeif-bitiruvchilar-fondi,,
 F04-44,F04,1,"Yevropa Ittifoqi: korrupsiyaga qarshi tashabbuslar uchun kichik grantlar (O'zbekiston, 2026)",otkazildi,,https://www.eeas.europa.eu/delegations/uzbekistan/small-grants-competition-anti-corruption-initiatives-among-civil-society-institutions_en,F04-46 bilan bir tanlov: yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar
-F04-45,F04,2,British Council: English and Inclusion Partnerships grants,navbatda,,https://opportunities-insight.britishcouncil.org/short-articles/opportunities/english-and-inclusion-partnerships-grants,"qidiruvda ko'rindi, ochilmagan; O'zbekiston kirishi noma'lum; 2026-12-29: sahifa ochilmadi"
+F04-45,F04,2,British Council: English and Inclusion Partnerships grants,yozildi,britaniya-kengashi-inklyuziya-ingliz-tili,https://opportunities-insight.britishcouncil.org/short-articles/opportunities/english-and-inclusion-partnerships-grants,"qidiruvda ko'rindi, ochilmagan; O'zbekiston kirishi noma'lum; 2026-12-29: sahifa ochilmadi"
 F06-41,F06,1,Islom taraqqiyot banki: Local Civil Society Grant,yozildi,islom-taraqqiyot-banki-fuqarolik-granti,,"Tadamon o'rganilganda risolasi ko'rindi, ochilmagan"
 F02-47,F02,1,"Fransiya: FID (Fund for Innovation in Development), tayyorlov bosqichi 50 000 yevrogacha",yozildi,fransiya-fid-innovatsiya-jamgarmasi,,
 F03-43,F03,1,UNDP/GEF SGP: Call for Project Proposals from NGOs (undp.org/node/609711) — davlati va muddati tekshirilsin,otkazildi,,,"bu e'lon Qirg'izistonniki, 2026-11-15 da yopilgan; asosiy yozuv: gef-kichik-grantlar-dasturi"
@@ -528,14 +528,14 @@ F01-53,F01,2,"Sanoat, radiatsiya va yadro xavfsizligi qo'mitasi: NNTlar uchun ij
 F01-54,F01,2,Favqulodda vaziyatlar vazirligi: NNTlar uchun ijtimoiy buyurtma (2025: 10 mln so'm) https://gov.uz/oz/fvv/sections/view/30840,yozildi,favqulodda-vaziyatlar-vazirligi-nnt-buyurtmasi,,
 F01-55,F01,2,Adliya vazirligi: huquqiy savodxonlik bo'yicha NNTlarga ijtimoiy buyurtma (2024) https://e-ngo.uz/front/grand/application/view/21,yozildi,adliya-vazirligi-nnt-buyurtmasi,,
 F03-50,F03,1,"IOM O'zbekiston: NNTlar uchun loyihalar tanlovi (18 000 dollargacha, 2025-10-31 – 2026-01-30; 2026-06-18 – 07-10; 2024 ayollarni kasbga o'qitish) https://e-ngo.uz/front/grand/application/view/61",otkazildi,,,F03-14 bilan bitta yozuv
-F01-56,F01,1,PF-87 (2022): qishloq ayollarini kasbga o'qitish loyihalariga nodavlat tashkilotlarga 7 000 BHM gacha grant; amaldami tekshirilsin https://lex.uz/docs/-5899498,navbatda,,,
-F01-57,F01,2,"650-son qaror (2022): mahallalarda xotin-qizlar bandligi markazlari, tadbirkorlarga davlat granti https://lex.uz/docs/-6277196",navbatda,,,
+F01-56,F01,1,PF-87 (2022): qishloq ayollarini kasbga o'qitish loyihalariga nodavlat tashkilotlarga 7 000 BHM gacha grant; amaldami tekshirilsin https://lex.uz/docs/-5899498,yozildi,qishloq-ayollari-granti-pf-87,,21-siklda eski va yangi tahrir ochildi: joriy matnda yo'q
+F01-57,F01,2,"650-son qaror (2022): mahallalarda xotin-qizlar bandligi markazlari, tadbirkorlarga davlat granti https://lex.uz/docs/-6277196",yozildi,xotin-qizlar-markazlari-granti-650,,
 F01-58,F01,1,"«Yoshlar daftari»: kambag'al oiladagi 14-30 yoshlilarning kasb kursiga oyiga 4 BHM, 6 oygacha (462-son qaror, 8-ilova; pul o'quv tashkilotiga) https://lex.uz/docs/-7645251",yozildi,kelajak-kasblari-yoshlar-daftari,,
 F01-59,F01,1,"«Yoshlar daftari»: olis qishloqdagi nodavlat ta'lim tashkilotiga ijara yoki jihoz uchun 50 BHM gacha (462-son qaror, 11-ilova) https://lex.uz/docs/-7645251",yozildi,kelajak-kasblari-yoshlar-daftari,,
 F01-60,F01,1,"O'quv markazlariga yengilliklar: ehtiyojmand oila farzandini bepul o'qitsa, yer va mulk solig'idan ozod, kommunal xarajatning 50 foizi qoplanadi (2026-yil fevralda e'lon qilingan; PF-66 yoki PQ-148 matnidan tekshirilsin) https://lex.uz/docs/-8155028",yozildi,bepul-oqitadigan-markazlarga-yengilliklar,,
-F01-61,F01,2,"O'quv markazlari uyushmasi (PQ-148, 20-band): a'zolik nima beradi https://lex.uz/docs/-8154679",navbatda,,,
-F01-62,F01,2,Ekologiya jamg'armasi 2027: umummilliy va ijtimoiy ekologik loyihalarga pul (budjetnoma 2027-2029) https://api-portal.gov.uz/uploads/3/2026/12/09/868a6243-2ac8-3d66-3083-8df5e25521bb_media_.pdf,navbatda,,,
-F01-63,F01,1,"PQ-49 (2026-02-05), 33-band: reyestrdagi oilalarning 36 ming farzandini bepul IT, til, marketing kurslarida o'qitish, 5 mingiga 6 oylik intensiv kurs; ijrochi markazlar qanday tanlanadi? https://lex.uz/ru/docs/-8038302",navbatda,,,
+F01-61,F01,2,"O'quv markazlari uyushmasi (PQ-148, 20-band): a'zolik nima beradi https://lex.uz/docs/-8154679",yozildi,oquv-markazlari-uyushmasi-pq-148,,
+F01-62,F01,2,Ekologiya jamg'armasi 2027: umummilliy va ijtimoiy ekologik loyihalarga pul (budjetnoma 2027-2029) https://api-portal.gov.uz/uploads/3/2026/12/09/868a6243-2ac8-3d66-3083-8df5e25521bb_media_.pdf,yozildi,umummilliy-ekologik-jamgarma,,
+F01-63,F01,1,"PQ-49 (2026-02-05), 33-band: reyestrdagi oilalarning 36 ming farzandini bepul IT, til, marketing kurslarida o'qitish, 5 mingiga 6 oylik intensiv kurs; ijrochi markazlar qanday tanlanadi? https://lex.uz/ru/docs/-8038302",mos-emas,,,"21-sikl: PQ-49 matni ochildi: kurslar masofaviy (2026-yil mart-aprel), ijrochi - Raqamli texnologiyalar vazirligi, xarajat ijrochilar mablag'idan; nodavlat markazga pul yo'q"
 F11-38,F11,1,UNESCO-UNEVOC: kasb ta'limi markazlari tarmog'i,navbatda,,https://unevoc.unesco.org/home/UNEVOC+Network,12-siklda qo'shildi; 2026-12-29: manzil o'zgargan (connect.unevoc.unesco.org/home/UNEVOC+Network)
 F11-39,F11,2,EAEA: kattalar ta'limi Yevropa uyushmasi,yozildi,eaea-kattalar-talimi-uyushmasi,https://eaea.org/,12-siklda qo'shildi
 F11-40,F11,2,EfVET: kasb ta'limi Yevropa forumi,yozildi,efvet-kasbiy-talim-forumi,https://efvet.org/membership/,12-siklda qo'shildi
@@ -558,11 +558,11 @@ F01-69,F01,2,"«Ijodga investitsiya» jamg'armasi (PF-103, 2026-06-02)",yozildi,
 F07-62,F07,2,"Atlassian Foundation: sun'iy intellekt davrida ta'lim (yopilgan, 2026-10-30)",navbatda,,,12-siklda topildi; rasmiy sahifa havolasi topilsin; grant yetakchi tashkilot byudjetining 25 foizigacha
 F10-41,F10,1,UNESCO-UNEVOC: kasb ta'limida innovatsiya mukofoti 2027 (muddat 28-fevral),yozildi,unesco-unevoc-tvet-innovatsiya-mukofoti,https://www.unevoc.unesco.org/en/global-awards-innovation-tvet,12-siklda topildi; shartlar: unevoc.unesco.org/en/node/99?hub=98; 2026-12-29: shartlar sahifasi ochilmadi (sayt qoidalari o'qilmadi)
 F10-42,F10,2,UNESCO global fuqarolik ta'limi mukofoti 2027 (muddat 23-mart),yozildi,unesco-global-fuqarolik-talimi-mukofoti,https://www.unesco.org/en/prizes/global-citizenship-education,12-siklda topildi
-F09-43,F09,2,"Business Disability Forum: Disability Smart Impact Awards 2027 (muddat 21-yanvar, bepul)",navbatda,,,12-siklda topildi; rasmiy sahifa topilsin; 19-siklda rasmiy sahifa chiqmadi; 21-yanvar muddati tasdiqlanmagan
+F09-43,F09,2,"Business Disability Forum: Disability Smart Impact Awards 2027 (muddat 21-yanvar, bepul)",yozildi,disability-smart-impact-awards,,12-siklda topildi; rasmiy sahifa topilsin; 19-siklda rasmiy sahifa chiqmadi; 21-yanvar muddati tasdiqlanmagan
 F04-51,F04,2,Renovabis (Germaniya): Sharqiy Yevropa va Markaziy Osiyo loyihalari,yozildi,renovabis-loyihalari,https://www.renovabis.de/en/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F04-52,F04,2,Brot fur die Welt: loyihalarni moliyalashtirish,yozildi,brot-fuer-die-welt,https://www.brot-fuer-die-welt.de/en/bread-for-the-world/project-funding/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F04-53,F04,2,Misereor: loyiha arizasi,yozildi,misereor-loyiha-arizasi,https://www.misereor.org/cooperation-and-service/project-application,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
-F04-54,F04,2,Solidarity Fund PL (Polsha birdamlik jamg'armasi),navbatda,,https://solidarityfund.pl/en/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 13-sikl: qidiruvda rasmiy havola chiqmadi"
+F04-54,F04,2,Solidarity Fund PL (Polsha birdamlik jamg'armasi),yozildi,polsha-birdamlik-jamgarmasi,https://solidarityfund.pl/en/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 13-sikl: qidiruvda rasmiy havola chiqmadi"
 F04-55,F04,2,Expertise France: O'zbekiston loyihalari,navbatda,,https://www.expertisefrance.fr/en/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 18-siklda mos rasmiy havola chiqmadi"
 F05-44,F05,2,The Asia Foundation,navbatda,,https://asiafoundation.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 19-siklda qidiruvda aniq rasmiy sahifa chiqmadi"
 F05-45,F05,2,Give2Asia: Osiyo NNTlariga xayriya vositachisi,yozildi,give2asia,https://give2asia.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
@@ -578,6 +578,13 @@ F09-45,F09,2,EMpower: yoshlar jamg'armasi,yozildi,empower-rivojlanayotgan-bozorl
 F09-46,F09,2,"Youth4Climate (Italiya, UNDP)",yozildi,youth4climate-yechimlar-tanlovi,https://community.youth4climate.info/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F05-47,F05,2,Unconditional Trust: Markaziy Osiyo san'at granti,yozildi,unconditional-trust-markaziy-osiyo,https://aaa.org.hk/en/programmes/programmes/open-call-for-unconditional-trust-impact-grant-for-central-asia,13-siklda topildi
 F06-48,F06,2,Islom taraqqiyot banki: ko'nikma va ta'lim bo'yicha qo'shma tanlov (STEP),yozildi,islom-taraqqiyot-banki-step,https://www.isdb.org/events/joint-call-for-proposals-skills-training-and-education-program-step,"13-siklda topildi, sanasi noma'lum"
-F11-49,F11,1,SKILL UP: Shveytsariyaning ko'nikma va mehnat bozori loyihasi,navbatda,,https://www.eda.admin.ch/content/countries/uzbekistan/en/home/international-cooperation/projects.html,20-siklda topildi: 2025-04 – 2031-02; ijrochisi va sherik bo'lish yo'li aniqlansin
+F11-49,F11,1,SKILL UP: Shveytsariyaning ko'nikma va mehnat bozori loyihasi,yozildi,shveytsariya-skill-up,https://www.eda.admin.ch/content/countries/uzbekistan/en/home/international-cooperation/projects.html,20-siklda topildi: 2025-04 – 2031-02; ijrochisi va sherik bo'lish yo'li aniqlansin
 F11-50,F11,1,"VET4UZ: Shveytsariyaning kasb ta'limi loyihasi, 2026–2029",navbatda,,https://www.eda.admin.ch/content/countries/uzbekistan/en/home/international-cooperation/projects.html,20-siklda topildi; helvetas-ozbekiston yozuvida ham bor
 F11-51,F11,1,Markaziy Osiyoda mehnat migratsiyasini boshqarish (Shveytsariya; IOM va ACTED),navbatda,,https://www.eda.admin.ch/content/countries/uzbekistan/en/home/international-cooperation/projects.html,20-siklda topildi: 2026-09 – 2030-08; mahalliy ayollar tashabbuslari tilga olingan
+F10-43,F10,3,President Tech Award: raqamli startaplar tanlovi,yozildi,president-tech-award,https://awards.gov.uz/uz,21-sikl
+F10-44,F10,3,President AI Award (288-son qaror),yozildi,president-ai-award,https://lex.uz/docs/-8253911,21-sikl
+F10-45,F10,3,«Startaplar makoni» (593-son qaror),yozildi,startaplar-makoni-land-of-startups,https://gov.uz/oz/digital/news/view/241589,21-sikl
+F01-70,F01,3,Raqamli startaplarga grant (303-son qaror),yozildi,vm-303-it-startap-grantlari,https://lex.uz/docs/-6947651,21-sikl
+F03-51,F03,2,UN Women ECA: zo'ravonlikdan omon qolganlarga yordam beradigan tashkilotlarga kichik grant (UNW-ECA-RO-SG-2026-1),navbatda,,https://eca.unwomen.org/en/programme-implementation/2026/07/call-for-applications-for-small-grants-for-civil-society-organizations-csos-working-on-support-for-survivors-of-violence-and-legislative-advocacy-unw-eca-ro-sg-2026-1,"21-sikl: qidiruvda chiqdi, ochilmagan; un-women-hamkorlar yozuvi bilan solishtirilsin"
+F01-71,F01,2,Uchinchi davlat granti tanlovi (6 milliard 969 million so'm): kim uchun,navbatda,,https://uza.uz/oz/posts/uchinchi-davlat-granti-tanlovi-6-milliard-969-million-som-mablag-ajratiladi_959253,"21-sikl: qidiruvda chiqdi, ochilmagan"
+F01-72,F01,2,617-son qaror (2026-11-11): madaniyat tanlovlari ishtirokini qo'llash,navbatda,,http://lex.uz/uz/docs/-8584243,"21-sikl: qidiruvda chiqdi, ochilmagan"

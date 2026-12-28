@@ -47,8 +47,9 @@ Tajriba yili, audit va boshqa davlatdan sherik shartmi — e'lon sahifasida yo'q
 ## Nimani moliyalashtiradi va qancha
 
 - **Hajm:** bitta loyihaga 15 000 dollargacha, taxminan 181 mln so'm (summa portallardan, rasmiy sahifada yo'q).
-- **Davomiyligi:** 12 oygacha.
+- **Davomiyligi:** 3–12 oy. 2026-yil kuzgi qabul (UNOPS/FO/2026/127) loyihalari 2027-yil martda boshlanishi kerak (e'lonlar portalidagi nusxadan, norasmiy).
 - **Mavzular** ([e'lon](https://www.ungm.org/Public/Notice/288345)): iqlim va atrof-muhit; raqamlashtirish va texnologiya; boshqaruv, ijtimoiy va mas'uliyatli biznes; ayollar imkoniyatlari; yoshlarning siyosat va qaror qabul qilishda qatnashishi.
+- **Ish turlari** (norasmiy nusxadan): targ'ibot, salohiyat oshirish, jamoani jalb qilish, tadqiqot, bilim almashish, mintaqaviy hamkorlik.
 - **Sharti:** ish mintaqaviy bo'lsin: siyosat va muloqot, bitta tumandagi kurs emas.
 
 ## Qanday ariza beriladi
@@ -82,6 +83,7 @@ Hajmi kichik tashkilotga juda mos, O'zbekiston nomma-nom yozilgan. K06 (sun'iy i
 
 - Siyosat haqidagi muloqot sezgir bo'lishi mumkin: boshqaruv organi qarori kerak.
 - Xorijiy pul: adliya organi bilan kelishish tartibi ([yo'riqnoma](../huquqiy/xorijiy-mablag-tartibi.md)).
+- Butun dastur 2028-yil sentabrgacha (forum haqidagi xabardan, norasmiy), shuning uchun uchinchi qabul ehtimoli bor, lekin e'lon qilinmagan.
 - Grantlar tugagan bo'lishi mumkin: UNOPS ish e'lonida butun dastur uchun jami 30 ta grant, o'rtacha 15 000 dollardan, deyilgan ([ish e'loni nusxasi](https://www.unjobnet.org/jobs/detail/80132996)).
 - Chaqiriq hujjati (PDF) ochilmadi; Grant+ ro'yxati va ish e'lonining faqat qidiruvda chiqqan parchasi ko'rildi.
 

@@ -203,6 +203,39 @@ Mustaqil baholovchilar ariza qoralamalarida topgan kamchiliklar asosida.
 7. **6 oylik natija muddatga sig'maydi:** kurs kech tugasa, o'lchab bo'lmaydi. Oxirgi oqim sanasini oldin hisoblang ([Dubai Cares](../../arizalar/dubai-cares/tekshiruv.json)).
 8. **Bitta natija ikki donorga va'da qilinadi.** Har loyiha faqat o'zi to'lagan ishni sanaydi ([subsidiya](../../arizalar/jamoat-fondi-subsidiya/tekshiruv.json)).
 
+## Donor tizimiga bog'lash
+
+Arizada «loyiha qaysi umumiy maqsadga xizmat qiladi» degan savol bo'lsa, shu jadvaldan bitta-ikkita kod olinadi. Bu yerda kodlar — mamlakat yoki dastur darajasida. Kichik loyiha ularni «o'zgartirdi» demaydi, «hissa qo'shadi» deb yozadi va o'z odamlarini yuqoridagi ta'riflar bilan sanaydi. Manbalar va qanday ko'rilgani: [xom topilmalar](../../holat/topilmalar/korsatkichlar-manbalar.md).
+
+| Bizning ko'rsatkich | BMT maqsadi (SDG) | Yevropa Ittifoqi (GERF) | UNDP O'zbekiston, 2026–2030 | Konsepsiya |
+|---|---|---|---|---|
+| O'qishni boshlagan va tugatganlar | 4.3.1 kurslarda qatnashish; 15–24 yosh uchun 4.3.3 | 2.14 (a) kasbiy ko'nikma dasturidan foydalanganlar | 2.3.2 ko'nikma dasturlari soni | K01, K03, K05, K07, K10, K11, K12 |
+| Raqamli yoki sun'iy intellekt ko'nikmasi oshganlar | 4.4.1 raqamli ko'nikmasi borlar | 2.14 (b) raqamli ko'nikma olganlar | — | K02, K06, K08 |
+| 3 va 6 oydan keyin ishda | 8.5.2 ishsizlik; 15–24 yosh uchun 8.6.1 | soha to'plami: ish topishga ketgan haftalar | — | K01, K03, K07, K10, K12 |
+| Hujjatli ishga o'tganlar | 8.3.1 norasmiy ish ulushi | soha to'plami: ro'yxatga olingan bizneslar | — | K05, K07 |
+| Daromadi oshganlar | 8.5.1 o'rtacha daromad | 2.39 tengsizlikni kamaytirish | — | K01, K03 |
+| O'z ishini boshlaganlar | 8.3 tadbirkorlik vazifasi | soha to'plami: yangi ochilgan bizneslar | 2.4.1 tadbirkorlik ko'nikmasi, yarmi ayol | K03, K12 |
+| Nogironligi borlar ulushi | 4.5 va 8.5: teng kirish | 3.14 inklyuziya (dastur darajasida) | — | K02 va hammasi |
+| Salohiyati oshgan NNTlar | 17.17 hamkorlik vazifasi | 2.28 yordam olgan quyi bo'g'in tashkilotlari | — | K04 |
+| Idora javob bergan yoki qabul qilgan taklif | 16.7 qarorda qatnashish vazifasi | 2.29 tashkilotlar ishtirokidagi siyosat | — | K04, K06 |
+
+**Boshqa donorlar o'lchovi:**
+
+- **Shveytsariya** — kursdan keyin barqaror yollanma yoki o'z ishi borlar. Bizdagi «6 oydan keyin ishda» shunga mos.
+- **Germaniya** — kasbiy o'qishni tugatganlar soni; **Finlandiya** — dasturga yozilganlar, jins va nogironlik bo'yicha.
+- **Jahon banki** — yangi yoki yaxshilangan ish o'rinlari, ayollar va yoshlar alohida.
+- **Buyuk Britaniya** — daromadi oshgan va ishi yaxshilanganlar; loyiha davomida kamida ikki marta o'lchanadi (eski uslub, 2018-yilgacha).
+
+**Yevropa Ittifoqi 2.14 bo'yicha sanash qoidasi** ([uslubiy eslatma, 2026-yil fevral](https://capacity4dev.europa.eu/system/files/documents/2026-03/GERF%202.14%20VET%20-%20FINAL%20260226.pdf)):
+
+- norasmiy kurs, shogirdlik, ish topishda yordam va tadbirkorlikka o'qitish sanaladi; faqat konferensiya yoki o'quv safariga borgan sanalmaydi;
+- tadbirkorlik loyihasida faqat pul yoki uskuna olib, o'qimagan odam sanalmaydi;
+- bir odam bir hisobot davrida bir marta; raqamli kursdagi odam (a) da ham, (b) da ham turadi;
+- jins majburiy, yosh ikki guruh: 15–23 va 24+. Ro'yxat anketasida tug'ilgan yil bo'lsa, bizning guruhlardan (18–30, 31+) qayta hisoblab bo'ladi;
+- eng kam soat va «boshlagan»mi yoki «tugatgan»mi — aytilmagan: arizada o'zimiz yozib qo'yamiz va ikkala sonni ham beramiz.
+
+Ikki qoida: mamlakat ko'rsatkichi loyiha maqsadi qilinmaydi («ishsizlikni 5 foizga tushiramiz» — yo'q); manbasiz «odatda bitiruvchilarning 70 foizi ishga kiradi» kabi me'yor yozilmaydi.
+
 ## Fond qaysi ko'rsatkichni ko'proq so'raydi
 
 Faqat fond yozuvida aytilganlari; har arizadan oldin joriy shartni qayta tekshiring.
