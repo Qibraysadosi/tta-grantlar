@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 41
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -31,10 +32,10 @@ konsepsiyalar: []
 Hanns Seidel Germaniyaning siyosiy jamg'armasi. Uning Markaziy Osiyo vakolatxonasi Bishkekda joylashgan va demokratiya, tinchlik hamda taraqqiyotni qo'llab-quvvatlaydi. Faoliyat davom etmoqda: 2026-yilgi tadbirlar e'lon qilingan ([mintaqaviy sahifa](https://centralasia.hss.de/)).
 
 ## Kim ariza bera oladi
-Ariza yoki hamkorlik tartibi sahifada yozilmagan. Tilga olingan sheriklar — Qirg'iziston Tabiiy resurslar vazirligi, Davlat boshqaruvi akademiyasi, Olmaotadagi Germaniya–Qozog'iston universiteti va Qozog'iston instituti. Nodavlat sherik nomi ko'rilmadi. O'zbekistondagi nodavlat notijorat tashkiloti (NNT) uchun xulosa: noaniq.
+Ariza yoki hamkorlik tartibi sahifada yozilmagan. Tilga olingan sheriklar — Qirg'iziston Tabiiy resurslar vazirligi, Tojikistondagi Davlat boshqaruvi akademiyasi, Olmaotadagi Germaniya–Qozog'iston universiteti va Qozog'iston instituti. Nodavlat sherik nomi ko'rilmadi. O'zbekistondagi nodavlat notijorat tashkiloti (NNT) uchun xulosa: noaniq.
 
 ## Nimani moliyalashtiradi va qancha
-Yo'nalishlar: yoshlar uchun davlat boshqaruvi o'qitishi, magistratura dasturi, ayollar yetakchiligi, mahalliy boshqaruv, atrof-muhit va iqlim siyosati, kichik biznesda ekologik innovatsiya. Grant, summa va o'z hissasi haqida ma'lumot yo'q.
+Yo'nalishlar: davlat boshqaruvi bo'yicha o'qitish (Tojikiston), magistratura dasturi, ayollar yetakchiligi, mahalliy boshqaruv, atrof-muhit va iqlim siyosati, kichik biznesda ekologik innovatsiya. Grant, summa va o'z hissasi haqida ma'lumot yo'q.
 
 ## Qanday ariza beriladi
 Rasmiy shakl va muddat topilmadi. Vakolatxonaning aloqa sahifasi va elektron pochtasi sayt orqali ochiq. Xat faqat rais ruxsati bilan yuboriladi.

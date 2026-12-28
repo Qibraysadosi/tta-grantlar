@@ -13,9 +13,10 @@ manbalar:
 tekshirilgan: 2026-12-29
 ishonch: orta
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: 2027-11
 ---
 
 ## Qisqacha
 
-Yoshlar tashkilotlari va universitetlar uchun onlayn muloqot loyihalari dasturi. [Qo'llanma sahifasi](https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/virtual-exchanges)ga ko'ra Yevropadan tashqaridan faqat 1, 2, 3 va 9-mintaqalar tashkilotlari sherik bo'ladi; Markaziy Osiyo esa 6-mintaqa ([bazadagi Erasmus+ yozuvi](erasmus-cb-vet-kasbiy-talim.md)), demak O'zbekiston nodavlat notijorat tashkiloti qatnasha olmaydi. 2026-yilgi tanlov muddati (26-mart) o'tgan; keyingi qo'llanmada 6-mintaqa qo'shilsa, qayta ko'rish kerak.
+Yoshlar tashkilotlari va universitetlar uchun onlayn muloqot loyihalari dasturi. [Qo'llanma sahifasi](https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/virtual-exchanges)ga ko'ra dasturga qo'shilmagan davlatlardan faqat 1, 2, 3 va 9-mintaqalar ro'yxatda; Markaziy Osiyo esa 6-mintaqa ([bazadagi Erasmus+ yozuvi](erasmus-cb-vet-kasbiy-talim.md)), demak O'zbekiston nodavlat notijorat tashkiloti ariza rahbari yoki pul oladigan konsorsium a'zosi bo'la olmaydi. 2026-yilgi tanlov muddati (26-mart) o'tgan; 2027-yilgi qo'llanma chiqqan, lekin bu yo'nalish unda hali tekshirilmadi; 6-mintaqa qo'shilsa, qayta ko'rish kerak.

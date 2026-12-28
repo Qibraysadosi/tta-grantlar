@@ -22,7 +22,7 @@ manbalar:
   - "https://gov.uz/oz/news/view/136246"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 61
+moslik_bali: 62
 mehnat_hajmi: past
 holat: tekshirildi
 birinchi_tekshiruv: 2026-12-29
@@ -67,10 +67,10 @@ Hamkor markazlar ishsiz va kam ta'minlangan yoshlarni bepul o'qitadi. Yengillik 
 | Ariza beruvchi mosligi (20) | 6 | Faqat o'quv markazi; sharti noma'lum |
 | Geografiya (15) | 15 | O'zbekiston |
 | Grant hajmi (10) | 5 | Summa markaz xarajatiga bog'liq |
-| Muddat qulayligi (10) | 2 | Amalda boshlangani tasdiqlanmagan |
+| Muddat qulayligi (10) | 3 | Amalda boshlangani tasdiqlanmagan |
 | Yutish ehtimoli (10) | 2 | Tartib ko'rinmadi |
 | Ariza mehnati (5) | 4 | Soliq idorasiga hujjat (taxmin) |
-| **Jami** | **61** | |
+| **Jami** | **62** | |
 
 ## Xavf va cheklovlar
 
