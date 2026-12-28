@@ -8,7 +8,7 @@ A qism — ichki reja, fondga berilmaydi. B qism — nizom so'ragan yillik ish d
 |---|---|---|---|---|
 | **Yanvar** | [subsidiya nizomini][sub] o'z brauzeringizda ochib, to'liq o'qing: hujjatlar ro'yxati, hajm, 2.6-band. Ustav, guvohnoma, birinchi buyurtma shartnomasi va smetasini bitta papkaga yig'ing | **5-yanvargacha:** birinchi buyurtmaning to'rtinchi chorak va yil hisoboti. Yakuniysining sanasi shartnomada: uni hoziroq qarang, ikkalasini 3-yanvargacha tayyorlang. Markazga kelganlarni sanash ([varaq](../../tashkilot/namunalar/04-kovorking-natijalari.md)) | birinchi buyurtma smetasi va jihoz ro'yxatini [05-fayl](05-byudjet.md) bilan satrma-satr solishtiring | talablar ro'yxati, ustavdagi mos band, natija varag'i |
 | **Fevral** | yuristdan besh savolga javob ([01-fayl](01-talablar.md)). Birinchi buyurtma yopilganini qaysi hujjat tasdiqlashini fonddan so'rab, o'sha hujjatni oling | **1-fevralgacha:** adliya organiga yillik faoliyat hisoboti. **15-fevralgacha:** ish haqi soliqlari bo'yicha yillik hisobot | markazga kirishni o'lchang: pog'ona, eshik, hojatxona. Jihoz kafolati qachon tugashini yozib oling | yurist javobi, o'lchov varag'i |
-| **Mart** | **1-martgacha:** birinchi buyurtma yopilgani haqida hujjat. Shtat jadvali: koordinator — 1, buxgalter — 0,5. OneID, elektron imzo, [kabinet](../../tashkilot/royxatdan-otish/01-ngo-gov-uz.md). Joy xati, 2028-yil oxirigacha | **1-martgacha:** foyda solig'i hisoboti, daromad bo'lgan bo'lsa. 2026-yil balansi va asosiy vositalar ro'yxati | jihoz va e'longa uchtadan yozma taklif so'rang; yurist, trener, tarjimon va tekshiruvchidan haqini «hamma soliqlar bilan» so'rang | yopilish hujjati, shtat jadvali, balans, joy xati |
+| **Mart** | **1-martgacha:** birinchi buyurtma yopilgani haqida hujjat. Shtat jadvali: koordinator — 1, buxgalter — 0,5. OneID, elektron imzo, [kabinet](../../tashkilot/royxatdan-otish/01-ngo-gov-uz.md). Joy xati, 2028-yil oxirigacha. Viloyatdagi 15 NNTga telefonda beshta savol: buxgalter bormi, yurist bormi, yillik hisobotni kim tayyorlaydi, oxirgi marta qaysi tanlovga ariza bergan, qaysi yordam kerak | **1-martgacha:** foyda solig'i hisoboti, daromad bo'lgan bo'lsa. 2026-yil balansi va asosiy vositalar ro'yxati | jihoz va e'longa uchtadan yozma taklif so'rang; yurist, trener, tarjimon va tekshiruvchidan haqini «hamma soliqlar bilan» so'rang | yopilish hujjati, shtat jadvali, balans, joy xati |
 | **Aprel** | **1-aprelgacha:** ish dasturi va smeta loyihasi. **15-aprelgacha:** fondga savollar ([10-fayl](10-kuzatuv-xati.md), 2-xat); platformada buyurtma oynasi ochilganini haftada bir ko'ring. **23-aprelgacha:** boshqaruv organi qarori. **30-aprelgacha:** soliq qarzi yo'qligi haqida ma'lumotnoma | birinchi chorak hisobotlari: soliq organiga; hokimlik bilan shartnoma bo'lsa, unga ham | smetani takliflar va fond javobi bilan yangilang; hokimlik shartnomasi va davlat granti qaysi oyda tugashini tekshiring | to'liq to'plam qoralamasi |
 | **May** | **3–6-may:** shakl to'ldiriladi, boshqa odam sonlarni solishtiradi. **7-may, juma: topshirish.** 10–14-may — zaxira | — | yakuniy summa uch joyda bir xil: shakl, smeta, xat | topshirilgani tasdig'i: raqami va sanasi |
 
@@ -24,12 +24,12 @@ A qism — ichki reja, fondga berilmaydi. B qism — nizom so'ragan yillik ish d
 
 | Qachon | Nima qilinadi |
 |---|---|
-| 2027-yil iyun–noyabr | fond savoliga javob beriladi. Hokimlik shartnomasi, davlat granti yoki yangi buyurtma bo'yicha har qarordan keyin 05-faylning 5-bo'limi qayta ko'riladi |
+| 2027-yil iyun–noyabr | fond savoliga javob beriladi. Hokimlik shartnomasi, davlat granti, Yevropa Ittifoqi arizasi yoki yangi buyurtma bo'yicha har qarordan keyin 05-faylning 5-bo'limi qayta ko'riladi |
 | 2027-yil dekabr – 2028-yil mart (taxmin) | Davlat byudjeti tasdiqlangach, komissiya hajmni belgilaydi. Smeta ajratilgan summaga moslanadi, koordinator va buxgalter ochiq e'lon bilan tanlanadi, shartnoma imzolanadi |
 
 ## B. 2028-yil ish dasturi (1-ilova)
 
-> **LOYIHA — TOPSHIRILMAGAN.** Sonlar — TAXMINIY reja. Dasturga faqat subsidiya hisobidan qilinadigan ish yozilgan. Fond tashkilotning hamma ishini so'rasa, boshqa ishlar manbasi bilan alohida satr qilib qo'shiladi.
+> **LOYIHA — TOPSHIRILMAGAN.** Sonlar — TAXMINIY reja. Jadvalga faqat subsidiya hisobidan qilinadigan ish yozilgan, boshqa doimiy ishlar — jadval ostida. Fond tashkilotning hamma ishini so'rasa, ular manbasi bilan to'ldiriladi.
 
 **Joy:** Nurafshon shahri, «NNT va do'stlik uyi». **Davr:** 2028-yil 3-aprel – 29-dekabr, 195 ish kuni (bayramlar chiqarilmagan). Yanvar–mart — tayyorgarlik, subsidiya puli sarflanmaydi.
 
@@ -47,6 +47,8 @@ A qism — ichki reja, fondga berilmaydi. B qism — nizom so'ragan yillik ish d
 | 9 | Mustaqil tekshiruv, 2 kundan | | | | ■ | | | ■ | | | ■ | mustaqil tekshiruvchi |
 | 9 | Hisobot: chorakdan keyingi oyning 5-kunigacha | | | | | ■ | | | ■ | | | buxgalter, koordinator |
 | — | 2029-yil uchun buyurtma (15-maygacha), keyingi yil qarori | | | ■ | | | | ■ | | | | boshqaruv organi |
+
+**Assotsiatsiyaning 2028-yildagi boshqa doimiy ishlari (subsidiyadan pul olinmaydi):** adliya organiga yillik faoliyat hisoboti — yanvarda; boshqaruv organi yig'ilishlari — [EGASI TO'LDIRADI: ustav bo'yicha yiliga necha marta]; [EGASI TO'LDIRADI: ustavdagi yana 2–3 ish, oyi va manbasi].
 
 Yillik hisobot 2029-yil 5-yanvargacha topshiriladi. Fond boshqa muddat bersa, o'sha amal qiladi.
 

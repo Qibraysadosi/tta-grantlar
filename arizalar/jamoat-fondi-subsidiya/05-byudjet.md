@@ -2,7 +2,7 @@
 
 > Buyurtmaga 2-ilova. **TAXMINIY.** Hamma raqam — rejalash uchun taxmin, topshirishdan oldin narx takliflari bilan tasdiqlanadi. Fondga 1–3-bo'limlar beriladi, 4–6-bo'limlar — ichki hisob.
 
-Valyuta: so'm, kurs ishlatilmagan. NNT — nodavlat notijorat tashkiloti. Ish raqamlari — buyurtmaning 5-bo'limidan. N kodlari — [ichki narx jadvali](../../shablonlar/narxlar.md); fondga beriladigan nusxada kod o'rniga narx taklifi yoziladi.
+Narxlar 2026-yil dekabr holatida, 2028-yilgacha o'sish qo'shilmagan: shartnomadan oldin yangilanadi. Valyuta: so'm, kurs ishlatilmagan. NNT — nodavlat notijorat tashkiloti. Ish raqamlari — buyurtmaning 5-bo'limidan. N kodlari — [ichki narx jadvali](../../shablonlar/narxlar.md); fondga beriladigan nusxada kod o'rniga narx taklifi yoziladi.
 
 **Hisobga olingan qoidalar** ([subsidiya nizomi][sub], ko'rilgan qismi): smetada tadbirlar, ish haqi va ijtimoiy soliq alohida satr; oylikning 30 foizigacha qo'shimcha haq mumkin, lekin so'ralmaydi; ishlatilmagan pul 10 kunda qaytariladi. Eng ko'p summa va o'z hissa ko'rinmadi [TEKSHIRILSIN].
 
@@ -13,9 +13,9 @@ Valyuta: so'm, kurs ishlatilmagan. NNT — nodavlat notijorat tashkiloti. Ish ra
 | A1 | Koordinator, to'liq stavka: ish haqi | oy | 9 | 6 250 000 | 56 250 000 | N02 dan ijtimoiy soliq ajratilgan: 7 000 000 ÷ 1,12; 1-, 4–9-ishlar | TAXMINIY |
 | A2 | Buxgalter, yarim stavka: ish haqi | oy | 9 | 3 570 000 | 32 130 000 | N03 dan ajratilgan: 4 000 000 ÷ 1,12, yaxlitlangan; oyiga 4 kun NNT qabuli, 7 kun hisob; 2- va 9-ishlar | TAXMINIY |
 | A3 | Ijtimoiy soliq, A1 va A2 dan 12 foiz | foiz | 12 | 883 800 | 10 605 600 | 88 380 000 so'mning 1 foizi × 12 | TAXMINIY |
-| A4 | Aloqa, kommunal, tozalash (20 ish o'rni) | oy | 9 | 3 000 000 | 27 000 000 | N26; 1-ish | TAXMINIY |
-| A5 | Bank xizmati va ofis telefoni | oy | 9 | 400 000 | 3 600 000 | N42; 9-ish | TAXMINIY |
-| B1 | Ko'chma pandus va olinadigan tutqich | to'plam | 1 | 5 000 000 | 5 000 000 | taxmin; kirish o'lchangach aniqlanadi; 7-ish | TAXMINIY |
+| A4 | Aloqa, kommunal, tozalash (20 ish o'rni) | oy | 9 | 3 000 000 | 27 000 000 | N26; oyiga internet — [EGASI TO'LDIRADI: summa]; elektr, suv va isitish — [EGASI TO'LDIRADI: summa]; tozalash — [EGASI TO'LDIRADI: summa]; 2026-yilgi hisobvaraq-fakturalar bo'yicha; 1-ish | TAXMINIY |
+| A5 | Bank xizmati va ofis telefoni (internet A4 da) | oy | 9 | 400 000 | 3 600 000 | N42; 9-ish | TAXMINIY |
+| B1 | Ko'chma pandus va olinadigan tutqich | to'plam | 1 | 5 000 000 | 5 000 000 | taxmin; kirish o'lchangach bitta narx qoladi; shu eshikka boshqa ariza puliga pandus olinsa, satr chiqadi; 7-ish | TAXMINIY |
 | B2 | Balandligi o'zgaradigan stol | dona | 1 | 4 500 000 | 4 500 000 | taxmin; 7-ish | TAXMINIY |
 | B3 | Yordamchi vositalar: yirik tugmali klaviatura, quloqchin, lupa | to'plam | 2 | 500 000 | 1 000 000 | N29; 7-ish | TAXMINIY |
 | B4 | Kirishni sinab ko'rish: aravachada yuradigan ikki kishi | kishi | 2 | 100 000 | 200 000 | N43; 7-ish | TAXMINIY |
@@ -26,7 +26,7 @@ Valyuta: so'm, kurs ishlatilmagan. NNT — nodavlat notijorat tashkiloti. Ish ra
 | C3 | Ariza klinikasi: choy va yengil ovqat | kishi/kun | 80 | 35 000 | 2 800 000 | N16; 2 klinika × 2 kun × 20 kishi; 4-ish | TAXMINIY |
 | C4 | Uchrashuv: choy va yengil ovqat | kishi/kun | 75 | 35 000 | 2 625 000 | N16; 3 uchrashuv × 25 kishi; 5-ish | TAXMINIY |
 | C5 | Imo-ishora tili tarjimoni | soat | 38 | 150 000 | 5 700 000 | N08; 2 klinika × 16 soat + 3 uchrashuv × 2 soat; 4- va 5-ishlar | TAXMINIY |
-| C6 | E'lon va targ'ibot | oy | 2 | 3 000 000 | 6 000 000 | N21; ikki klinika oyida; 4-ish | TAXMINIY |
+| C6 | E'lon va targ'ibot | oy | 2 | 3 000 000 | 6 000 000 | N21; ikki klinika oyida; dizayn, chop etish va pullik e'longa taklif — [EGASI TO'LDIRADI: summa]; hokimlik va uy kanali bepul (taxmin); 4-ish | TAXMINIY |
 | C7 | Mustaqil tekshiruvchi | kun | 6 | 900 000 | 5 400 000 | N04; 3 chorak × 2 kun; 9-ish | TAXMINIY |
 | | **Jami** | | | | **179 510 600** | | TAXMINIY |
 
@@ -70,7 +70,7 @@ II chorakda moslashtirish xaridi, III chorakda ikkala klinika bor. Birinchi chor
 
 ## 4. Bitta xarajat — bitta manba
 
-[Hokimlikka taklif](../tashabbusli-loyiha-davlat-organi-k04/05-byudjet.md) va [davlat granti arizasi](../jamoat-fondi-davlat-granti/05-byudjet.md) bilan solishtirildi. Ikkalasi ham hali yuborilmagan. Oylar ustma-ust tushmasligi uchun chegara — **2028-yil 1-aprel**.
+[Hokimlikka taklif](../tashabbusli-loyiha-davlat-organi-k04/05-byudjet.md) va [davlat granti arizasi](../jamoat-fondi-davlat-granti/05-byudjet.md) bilan solishtirildi. Ikkalasi ham hali yuborilmagan. Yevropa Ittifoqi arizasi bilan takrorlanish — 5-bo'limda va buyurtmaning 7-bo'limida. Oylar ustma-ust tushmasligi uchun chegara — **2028-yil 1-aprel**.
 
 | | Birinchi buyurtma | Hokimlikka taklif | Davlat granti: sun'iy intellekt | Subsidiya |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ II chorakda moslashtirish xaridi, III chorakda ikkala klinika bor. Birinchi chor
 | Hokimlik shartnomasi aprelga yoki undan keyinga cho'zildi | har ustma-ust oy uchun A1–A4 va C1 ning bir oyi chiqadi: 14 898 400 so'm |
 | Hokimlik bilan shartnoma yo'q, markaz 2028-yil yanvar–martda baribir ishlab turibdi | xohlasangiz, A1–A5 va C1 ga 3 oy qo'shiladi: + 45 895 200, jami 225 405 800 so'm. Qaror buyurtmadan oldin, aprelda |
 | Davlat granti keyingi turda yutilib, 2028-yil aprelidan o'tdi | hisobchining 0,1 va subsidiyadagi 0,5 stavkasi alohida tabel bilan yuritiladi; subsidiya puli grantdagi o'z hissa deb ko'rsatilmaydi |
-| [Yevropa Ittifoqi loyihasi](../yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md) (sherik sifatida) yutdi | koordinator, buxgalter, yurist, klinika va markaz xarajatini u to'laydi: A1–A4 va C1–C5 chiqadi |
+| [Yevropa Ittifoqi loyihasi](../yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md) (sherik sifatida) yutdi | koordinator, buxgalter, yurist, klinika va markaz xarajatini u to'laydi: A1–A4 va C1–C5 chiqadi: 148 410 600 so'm (9 oy to'liq ustma-ust tushsa); fondga 5 ish kunida yoziladi |
 | Markaz uchun yangi ijtimoiy buyurtma chiqdi | u to'laydigan satrlar buyurtma boshlangan kundan to'xtaydi |
 
 **Komissiya kam ajratsa:**
@@ -97,11 +97,12 @@ II chorakda moslashtirish xaridi, III chorakda ikkala klinika bor. Birinchi chor
 |---|---|---|---|
 | To'liq | 179 510 600 | hammasi | 30 NNT yordam olgan, 8 ariza, bandlik 35 foiz |
 | Qisqa | 151 085 600 | A guruhi, B1–B4, yurist, tekshiruvchi 3 kun; klinika, uchrashuv, tarjimon, e'lon va ta'mir chiqadi | 25 NNT, yakka maslahat bilan 3 ariza, bandlik 30 foiz |
+| O'rta | 119 585 600 | haftada 3 kun: yarim stavkali koordinator, buxgalter, yurist, aloqa-kommunal, bank; B1–B4; tekshiruvchi 3 kun | 25 NNT yordam olgan |
 | Eng kam | 69 200 000 | haftada 3 kun: yarim stavkali koordinator va aloqa-kommunal (oyiga 6,5 mln so'm), B1–B4; qabul yo'q | faqat ish joyi: doimiy 10 NNT va 15 yakka odam |
 
 ## 6. Izohlar
 
-1. **Narx takliflari.** Hozir bironta narx hujjat bilan tasdiqlanmagan. Mart–aprelda jihoz va e'longa uchtadan yozma taklif, mutaxassislardan «hamma soliqlar bilan» haq so'raladi. Holati: [EGASI TO'LDIRADI: qaysi satrga nechta taklif olindi]. B1, B2, B5 va B6 narx jadvalida yo'q, alohida taxmin.
+1. **Narx takliflari.** Hozir bironta narx hujjat bilan tasdiqlanmagan. Mart–aprelda jihoz va e'longa uchtadan yozma taklif, mutaxassislardan «hamma soliqlar bilan» haq so'raladi. Holati: [EGASI TO'LDIRADI: qaysi satrga nechta taklif olindi]. B1, B2, B5 va B6 narx jadvalida yo'q, alohida taxmin. C6 ga taklif topilmasa, u bir oyga tushiriladi: jami 176 510 600 so'm; bu son 00, 01, 02, 03, 05 (md, csv), 06 va 10 da birga o'zgaradi.
 2. **Narx o'sishi.** Smeta 2026-yil dekabrdagi ishchi narxlarda, pul esa 2028-yilda ishlatiladi. O'sish foizi taxmin qilinmadi, aprelda takliflar bo'yicha yangilanadi. Narxlar 10 foiz oshsa, 17 951 060 so'm qo'shiladi (faqat hisob).
 3. **Soliq.** Ish haqiga oid 50 foizlik chegirma [PF-124, 5-bandda][pf124] grant va ijtimoiy buyurtma uchun aytilgan va 2027-yil 1-oktabrda tugaydi: bu yerda hisobga olinmadi. Subsidiya [Soliq kodeksining][sk] 48-moddasida maqsadli mablag' turi sifatida aytilgan, foyda solig'i olinmasligi uchun alohida hisob va maqsadli sarf shart (304- va 318-moddalar). Ijtimoiy soliq 2026-yil stavkasida, 12 foiz (405-modda); 2028-yil stavkasini buxgalter shartnomadan oldin tekshiradi.
 4. **Kommunal (A4).** Nizomning ko'rilgan qismida kommunal ham, ijara ham aytilmagan [TEKSHIRILSIN]. Fond qabul qilmasa yoki uni «NNT va do'stlik uyi» to'lab tursa, 27 000 000 so'm smetadan chiqadi.

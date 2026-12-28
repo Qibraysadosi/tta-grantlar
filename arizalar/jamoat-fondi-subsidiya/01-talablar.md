@@ -54,7 +54,7 @@ Kimga berilgani haqida ko'ringani: 2025-yil uchun 42 tashkilot ariza bergan; fon
 
 | Qoida | Bizda |
 |---|---|
-| Eng kam va eng ko'p summa ko'rinmadi [TEKSHIRILSIN] | 179 510 600 so'm (TAXMINIY); kam ajratilsa, uch daraja — 05, 5-bo'lim |
+| Eng kam va eng ko'p summa ko'rinmadi [TEKSHIRILSIN] | 179 510 600 so'm (TAXMINIY); kam ajratilsa, kamaytirilgan uch daraja — 05, 5-bo'lim |
 | Uch maqsad: ustav ishi, moddiy baza, ijtimoiy foydali ish | smetaning uch guruhi shu nomlar bilan |
 | Xodimga qo'shimcha haq oyligining 30 foizigacha | so'ralmaydi |
 | Smeta moddasi ruxsatsiz 5 foizgacha o'zgaradi, ish haqi bundan mustasno | 08, 6-qator |
@@ -73,7 +73,7 @@ Kimga berilgani haqida ko'ringani: 2025-yil uchun 42 tashkilot ariza bergan; fon
 
 ## Shakl ko'rinmagan joylar
 
-Shakl ochilganda solishtiring: maydonlar va belgi chegaralari; ish dasturi va smeta alohida fayl sifatida yuklanadimi; dasturga tashkilotning hamma ishi yoziladimi; ilova hujjatlar ro'yxati. Fondga beriladigan savollar — 10-faylda. Topshirishda 03 boshidagi izoh, 05 ning 4–6-bo'limlari va 06 ning A qismi olib tashlanadi.
+Shakl ochilganda solishtiring: maydonlar va belgi chegaralari; ish dasturi va smeta alohida fayl sifatida yuklanadimi; dasturga tashkilotning hamma ishi yoziladimi; ilova hujjatlar ro'yxati. Fondga beriladigan savollar — 10-faylda. Topshirishdan oldin olib tashlanadi: 03 boshidagi izoh va «Manbalar» ostidagi birinchi xatboshi; 05 boshidagi izoh, N kodlari, «Belgi» ustuni va 4–6-bo'limlar; 06 ning A qismi va B boshidagi izoh. TAXMINIY belgisi narxlar tasdiqlangach olinadi. Oxirida qidiruv bilan tekshiring: [EGASI TO'LDIRADI] ham, [TEKSHIRILSIN] ham qolmasin.
 
 [sub]: https://api-ngo.gov.uz/uploads/262778a8-5316-c87c-bf87-f82b65e0dc81_pages_lang_42.pdf
 [sahifa]: https://ngo.gov.uz/contests/subsidy

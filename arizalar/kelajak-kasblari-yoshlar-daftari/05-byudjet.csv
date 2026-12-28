@@ -1,0 +1,18 @@
+kod,guruh,satr,birlik,miqdor,birlik_narxi,jami,valyuta,asos,belgi
+T1,T,Davlat to'lovi: 15 yosh × 3 oy,yosh-oy,45,1100000,49500000,UZS,1-izoh,TAXMINIY
+A1,A,Mobilografiya o'qituvchisi,akademik soat,84,60000,5040000,UZS,N05,TAXMINIY
+A2,A,"Narx, mijoz va kelishuv mashg'ulotlari treneri",akademik soat,24,100000,2400000,UZS,N06,TAXMINIY
+A3,A,Yakuniy ishni baholaydigan tashqi mutaxassis,kun,1,700000,700000,UZS,N23,TAXMINIY
+A4,A,Kursdan keyingi ochiq ustaxona: 8 hafta × 2 soat,akademik soat,16,60000,960000,UZS,N05,TAXMINIY
+B1,B,Jihozli xona: vaqtining uchdan biri,oy,3,2000000,6000000,UZS,N10 ÷ 3 guruh,TAXMINIY
+B2,B,"Umumiy asbob to'plami (mikrofon, chiroq, shtativ): shu guruh ulushi",ulush,1,1250000,1250000,UZS,N40 ÷ 4 guruh,TAXMINIY
+B3,B,Vaqtincha beriladigan telefon: shu guruh ulushi,dona,3,375000,1125000,UZS,N36 ÷ 4 guruh,TAXMINIY
+B4,B,O'quv materiali va sarf,yosh,15,250000,3750000,UZS,N14,TAXMINIY
+B5,B,Nogironligi bor yoshga yordamchi vosita,o'rin,2,500000,1000000,UZS,N29,TAXMINIY
+C1,C,"Koordinator, chorak stavka",oy,3,1750000,5250000,UZS,"N02 × 0,25",TAXMINIY
+C2,C,"Hisobchi, sakkizdan bir stavka",oy,3,1000000,3000000,UZS,"N03 × 0,25",TAXMINIY
+C3,C,Aloqa va bank,oy,3,400000,1200000,UZS,N42,TAXMINIY
+C4,C,Mahalla uchrashuvlari: 5 × 20 kishi,kishi,100,5000,500000,UZS,N48,TAXMINIY
+D1,D,Ma'muriy xarajat: A–C jamining 7 foizi,foiz,7,321750,2252250,UZS,narxlar.md qoidasi,TAXMINIY
+S1,S,Jami xarajat (A–D),guruh,1,34427250,34427250,UZS,hisob,TAXMINIY
+S2,S,"Farqi: T1 − S1, soliqdan oldin",guruh,1,15072750,15072750,UZS,hisob,TAXMINIY

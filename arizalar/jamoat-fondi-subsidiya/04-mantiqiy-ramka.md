@@ -1,18 +1,16 @@
-# Ko'rsatkichlar jadvali
+# Ko'rsatkichlar
 
-Subsidiya mantiqiy ramka so'ramaydi. Jadval 03, 06 va 07-fayllardagi sonlar bir xil turishi uchun. Maqsadlar TAXMINIY. NNT — nodavlat notijorat tashkiloti.
+Ichki ro'yxat, sonlar TAXMINIY. **Asosiy maqsad:** viloyatdagi NNTlar (nodavlat notijorat tashkilotlari) hujjatini tartibda yuritadi va mablag' so'ray oladi.
 
-**Asosiy maqsad:** Toshkent viloyatidagi NNTlar hujjatini tartibda yuritadi va o'z ishiga mablag' so'ray oladi.
+1. **Doimiy foydalanuvchi** (chorakda kamida 3 kun): 20 NNT, 30 yakka odam, IV chorak. Boshlang'ich: birinchi buyurtma soni yoki II chorak. Dalil: imzo varag'i.
+2. **Ish o'rinlari bandligi:** 35 foiz, IV chorak. Dalil: imzo varag'i.
+3. **Yordam olgan:** 30 NNT, 8 yoshlar guruhi; boshlang'ich 0. Dalil: qabul jurnali.
+4. **Ichki hujjat tasdiqlagan NNT:** 8; boshlang'ich 0. Dalil: bayonnoma.
+5. **Klinikadan keyingi ariza:** 8; boshlang'ich 0. Dalil: topshirish xati.
+6. **30 kunda yozma javob:** 50 foiz savolga; boshlang'ich 0. Dalil: javob xatlari.
+7. **Aravachada yordamsiz kirib, ish joyida o'tirish sinovi:** o'tgan, 2028-yil iyun; boshlang'ich: 03, 9-bo'lim. Dalil: sinov varag'i.
+8. **Yillik hisobotni 1-fevralgacha topshirgan:** 30 NNTdan 27 tasi, 2029-yil mart; boshlang'ich birinchi qabulda so'raladi. Dalil: topshirish tasdig'i.
 
-| № | Natija | Ko'rsatkich | Boshlang'ich qiymat | Maqsad | Qachon | Dalil; kim o'lchaydi |
-|---|---|---|---|---|---|---|
-| 1 | Markazdan doimiy foydalaniladi | chorakda kamida 3 kun ishlaganlar | birinchi buyurtma davridagi son (03, 2-bo'lim); bo'lmasa, II chorakda o'lchanadi | 20 NNT va 30 yakka odam | 2028-yil IV chorak | kunlik imzo varag'i; koordinator |
-| 2 | | ish o'rinlari bandligi | o'sha hisobdan | 35 foiz | 2028-yil IV chorak | kunlik imzo varag'i; koordinator |
-| 3 | NNTlar va yoshlar yordam oladi | yordam olgan NNT; yoshlar tashabbus guruhi, takrorsiz | 0: sanoq apreldan boshlanadi | 30; 8 | 2028-yil dekabr | qabul jurnali; buxgalter, yurist |
-| 4 | | ichki tartib hujjatini tasdiqlagan NNT | 0 | 8 | 2028-yil dekabr | bayonnoma ko'riladi; yurist |
-| 5 | NNTlar mablag' so'raydi | klinikadan keyin topshirilgan ariza | 0 | 8: 20 o'rinning 40 foizi | 2028-yil dekabr | topshirish xati; koordinator |
-| 6 | Davlat organlari javob beradi | 30 kunda yozma javob olingan savollar | 0 | 50 foiz | har uchrashuvdan keyin | bayonnoma, javob xatlari; koordinator |
-| 7 | Markaz hammaga ochiq | aravachada yordamsiz kirish va ishlash sinovi | hozirgi holat (03, 9-bo'lim) | o'tgan | 2028-yil iyun | sinov varag'i; mustaqil tekshiruvchi |
-| 8 | NNTlar hisobotini o'z vaqtida beradi | yordam olgan NNTlardan yillik hisobotini 1-fevralgacha topshirganlari | birinchi qabulda so'raladi: o'tgan hisobot muddatida topshirilganmi | 30 tadan 27 tasi | 2029-yil mart | qo'ng'iroq, topshirish tasdig'i; assotsiatsiya, o'z hisobidan |
+**O'lchaydi:** koordinator, buxgalter, yurist; sinovni mustaqil tekshiruvchi.
 
-**Shartlar:** joy 2028-yil oxirigacha bepul qoladi; pul aprelda keladi; grant tanlovlari 2028-yilda ham o'tadi. Oldingi son rejadan yuqori chiqsa, maqsad o'sha songa ko'tariladi. Hajm kam ajratilsa, maqsadlar 05-faylning 5-bo'limidagi darajaga tushadi.
+**Shartlar:** joy bepul qoladi, pul aprelda keladi, grant tanlovlari o'tadi. Kam mablag'da maqsadlar 05, 5-bo'lim bo'yicha tushadi.

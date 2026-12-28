@@ -1,0 +1,124 @@
+{
+  "ball": 66,
+  "hukm": "otmadi",
+  "mezonlar": {
+    "moslik": 14,
+    "muammo": 6,
+    "yondashuv": 14,
+    "salohiyat": 7,
+    "tasir": 10,
+    "byudjet": 7,
+    "monitoring": 4,
+    "shakl": 4
+  },
+  "majburiy": {
+    "faktlar": true,
+    "statistika": true,
+    "byudjet_belgisi": true,
+    "shakl": true
+  },
+  "kuchli_tomonlar": [
+    "Smeta fond ta'rifidagi uch maqsad bo'yicha guruhlangan (ustav ishi 72,2, moddiy baza 9,0, ijtimoiy foydali ish 18,8 foiz). Nega grant emas, subsidiya kerakligi davlat grantidagi 30 foizlik chegara bilan ko'rsatilgan.",
+    "Arifmetika bexato: 18 satr, uch guruh, uch chorak, xarajat turi jadvali va uch daraja skript bilan tekshirildi. md va csv so'zma-so'z bir xil, 179 510 600 so'm hamma faylda bir xil.",
+    "Summa shishirilmagan ko'rinadi: 1,5 stavka, koordinatorga oyiga 6,25 mln so'm; ijara, yangi kompyuter, raisga haq va u bilan bog'liq markazlarga to'lov so'ralmaydi, qo'shimcha haq ham yo'q.",
+    "Reja sig'imi hisoblangan: 45 qabul kunida 270 tagacha maslahat, rejada yarmi; klinika sanasi grant tanlovlari taqvimiga, bandlik (25, 30, 35 foiz) 195 ish kuniga bog'langan.",
+    "Ochiqlik: nizom to'liq o'qilmagani, shakl ko'rilmagani, rais bilan bog'liqlik, markaz natijasi yo'qligi aytilgan; yutgan arizalar soni va'da qilinmagan.",
+    "So'ralmagan fayllar qisqa (04, 07, 08 — 250–320 so'zdan), 00-xulosa 277 so'z."
+  ],
+  "zaif_tomonlar": [
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "7-bo'lim, «Boshqa mablag'» (95-qator); 00-xulosa-uz.md, «Farqi» (17-qator)",
+      "muammo": "Fondga «grant tanlovlariga boshqa mavzuda ariza berishi mumkin» deyilgan. Lekin Yevropa Ittifoqi arizasi (187607, sherik sifatida, muddati 29-yanvar) aynan shu Nurafshon markazi uchun: koordinator, yarim stavkali buxgalter, oyiga 1 kun yurist, klinika, tarjimon va markaz xarajati, 22 oyga. Yutsa, 2028-yil aprel–dekabrga to'g'ri kelishi mumkin, smetaning 148 410 600 so'mi (82,7 foizi: A1–A4, C1–C5) takror bo'ladi. Buni faqat ichki qismlar aytadi (05, 5-bo'lim; 08, 2-qator). 00 dagi «bitta xarajat ikki joyda yo'q» ham shu arizani hisobga olmaydi. Hozir bu — chala ma'lumot; ariza 29-yanvarda topshirilib, gap o'zgarmasa, fondga noto'g'ri ma'lumot berilgan bo'ladi va «faktlar» tekshiruvi o'tmaydi. Ball: yondashuv +1.",
+      "tavsiya": "95-qator o'rniga: «- **Boshqa mablag'.** Assotsiatsiya 2027-yilda boshqa mavzudagi grant tanloviga ham ariza berishi mumkin. Shu markaz uchun Yevropa Ittifoqi tanloviga sherik sifatida ariza: [EGASI TO'LDIRADI: topshirilgan sana va natijasi; topshirilmagan bo'lsa, shu va keyingi gap o'chiriladi]. U qo'llab-quvvatlansa, koordinator, buxgalter, yurist, klinika, uchrashuv, tarjimon va markaz xarajati takror bo'lishi mumkin: 148 410 600 so'm (TAXMINIY). Har qanday yangi mablag' haqida fondga 5 ish kunida yoziladi, takror satr o'sha loyiha boshlangan oydan smetadan chiqariladi. Subsidiya puli grantdagi o'z hissa deb ko'rsatilmaydi.» (5 ish kuni — taklif.) 00, 17-qatorda «— bitta xarajat ikki joyda yo'q» o'rniga: «. Istisno: Yevropa Ittifoqi arizasi yutsa, 148 mln so'mlik satr chiqadi (05, 5)»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "1-bo'lim (20- va 22-qatorlar); 7-bo'lim, «Viloyat hokimligiga taklif» (94-qator)",
+      "muammo": "Birinchi buyurtma 2026-yil dekabrda tugagan (hisobda 19-dekabr), subsidiya 2028-yil 1-apreldan: orada 15 oy. Markaz shu paytda ishlaydimi va xarajatini kim to'laydi — matnda yo'q, hokimlik bilan shartnoma bo'lmasa nima bo'lishi ham aytilmagan. Fondning birinchi savoli shu bo'ladi: yopiq markazni qayta ochish doimiy ishdan ko'ra yangi loyihaga o'xshaydi. «Uzluksiz yordam» degan so'z ham shuning uchun asossiz. 94-qatordagi «2027-yilda 12 oy» noaniq: taklif 2027-yil mart – 2028-yil fevralga yozilgan. Ball: yondashuv +1.",
+      "tavsiya": "20-qatorda «2028-yilda uzluksiz yordam berishga» → «2028-yil aprel–dekabrda doimiy yordam berishga». 22-qatordan keyin yangi xatboshi: «**2028-yil aprelgacha.** Markazning hozirgi holati: [EGASI TO'LDIRADI: birinchi buyurtma tugagandan beri haftasiga necha kun ochiq, kim yuritadi, xarajatini kim to'laydi]. Aprelgacha yopiq tursa, aprel qayta ochish oyi bo'ladi: buxgalter va yurist 3-apreldan onlayn qabul qiladi, ish o'rinlari jihoz tekshirilgan kundan ochiladi.» 94-qatorda «2027-yilda 12 oy yuritish uchun» → «2027-yil martdan 12 oy yuritish uchun»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "1-bo'lim (20-qator oldidan); 06-ish-rejasi.md, B qism (32-qator va 49-qatordagi jadval oxiri)",
+      "muammo": "Fond yozuvi bo'yicha subsidiya aniq loyihaga emas, tashkilotning o'ziga beriladi va buyurtmaga yillik ish dasturi qo'shiladi. Bizda dastur — bitta markazning 9 oylik ishi, assotsiatsiyaning boshqa ishi faqat «fond so'rasa» qo'shiladi. Fond mutaxassisi buni ijtimoiy buyurtmaning davomi, ya'ni loyiha deb o'qishi mumkin; ustav bandi bo'sh turgani shu taassurotni kuchaytiradi. Ball: moslik +1.",
+      "tavsiya": "03, 20-qatordan oldin: «Subsidiya alohida loyihaga emas, assotsiatsiyaning doimiy vazifasiga so'raladi: [EGASI TO'LDIRADI: ustav bandi raqami va matni]. Nurafshondagi markaz — shu vazifa har ish kuni bajariladigan joy.» 06 B, jadvaldan keyin: «**Assotsiatsiyaning 2028-yildagi boshqa doimiy ishlari (subsidiyadan pul olinmaydi):** adliya organiga yillik faoliyat hisoboti — yanvarda; boshqaruv organi yig'ilishlari — [EGASI TO'LDIRADI: ustav bo'yicha yiliga necha marta]; [EGASI TO'LDIRADI: ustavdagi yana 2–3 ish, oyi va manbasi].»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "4-bo'lim, jadvaldan keyin (52-qatordan oldin)",
+      "muammo": "Nega aynan 179,5 mln so'm kerakligi faqat ichki izohda (05, 6-bo'lim, 7-izoh), u fondga berilmaydi. Hajmni komissiya belgilaydi, demak asos unga ko'rinib turishi kerak. Buxgalter vaqtining 7/11 qismi (taxminan 22,9 mln so'm) NNT qabuliga emas, o'z hisobimizga ketishi ham tushuntirilmagan. Ball: byudjet +1 (5- va 6-band bilan birga).",
+      "tavsiya": "«**Hajm asosi (TAXMINIY).** Oyiga o'rtacha 19,9 mln so'm. Shundan 10 mln so'm markazni ochiq ushlaydi: koordinator haqi soliq bilan 7 mln, aloqa, kommunal va tozalash 3 mln. Shu xarajat 9 oyda rejalangan 1 170 kelishga bo'linsa, bittasi 76,9 ming so'm. Hamma xarajat 30 NNTga bo'linsa, bittasiga 6 mln so'm to'g'ri keladi; 8 yoshlar guruhi va yakka odamlar bu hisobga kirmagan. Buxgalterning qabuldan tashqari 7 kuni birlamchi hujjat, ish haqi, soliq va fond hisobotiga ketadi.»"
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "1-bo'lim, A4 va A5 satrlari (16- va 17-qatorlar), csv dagi shu satrlar; 03-toliq-ariza.md, «Joy» (72-qator)",
+      "muammo": "A4 — 27 mln so'm, smetaning 15 foizi: aloqa, kommunal va tozalash bitta taxminiy summada, bo'linmagan. Kommunalni «NNT va do'stlik uyi» o'zi to'layotgan bo'lsa, davlat bitta xarajatni ikki marta to'laydi. Shart faqat ichki 4-izohda, fond ko'radigan matnda yo'q. A4 dagi «aloqa» bilan A5 dagi telefon chegarasi ham aytilmagan.",
+      "tavsiya": "03, 72-qator oxiriga: «Uy internet, kommunal yoki tozalashni o'z hisobidan to'lasa, smetaning shu qismi so'ralmaydi.» 05 (md va csv), A4 asosi: «N26; oyiga internet — [EGASI TO'LDIRADI]; elektr va suv va isitish — [EGASI TO'LDIRADI]; tozalash — [EGASI TO'LDIRADI]; 2026-yilgi hisobvaraq-fakturalar bo'yicha; 1-ish». A5 nomi: «Bank xizmati va ofis telefoni (internet A4 da)»."
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "3-qator; 1-bo'lim, B1, B2, B5, B6 va C6 satrlari; csv dagi shu satrlar",
+      "muammo": "Birorta narx hujjat bilan tasdiqlanmagan, B1, B2, B5 va B6 (14,9 mln so'm) ichki narx jadvalida ham yo'q. B1 pandus — 5 mln so'm, «Yoshlar daftari» va «Daftar jamg'armalari» arizalarida esa «ko'chma rampa va tutqich» 1 mln. «Yoshlar daftari» arizasida xonaga birinchi nomzod — aynan «Hamkorlik maydoni»: bitta eshikka ikki marta pandus so'ralishi mumkin. C6: 20 NNTni ikki klinikaga yig'ish uchun e'longa 6 mln so'm, bittasiga 300 ming — komissiya birinchi shu satrni so'raydi. Narxlar 2026-yil dekabrniki ekani fondga beriladigan qismda aytilmagan.",
+      "tavsiya": "3-qator oxiriga: «Narxlar 2026-yil dekabr holatida, 2028-yilgacha o'sish qo'shilmagan: shartnomadan oldin yangilanadi.» B1 asosi: «taxmin; kirish o'lchangach bitta narx qoladi; shu eshikka boshqa ariza puliga pandus olinsa satr chiqadi; 7-ish». C6 asosi: «N21; ikki klinika oyida; dizayn va chop etish va pullik e'longa taklif — [EGASI TO'LDIRADI]; hokimlik va uy kanali bepul (taxmin); 4-ish». C6 ga taklif topilmasa, u bir oyga tushiriladi: jami 176 510 600 so'm; bu son 00, 01, 02, 03, 05 (md, csv), 06 va 10 da birga o'zgaradi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "3-bo'lim (37- va 41-qatorlar); 06-ish-rejasi.md, A qism, mart",
+      "muammo": "Viloyat bo'yicha birorta dalil yo'q: ikkala joy ham bo'sh. «360 arizadan 32 tasi yutgan» degan son arizalar sifati past bo'lganini isbotlamaydi, chunki pul ham cheklangan: klinika nega yordam berishi ko'rinmaydi. Buyurtmagacha NNTlarning o'zidan so'rash rejada yo'q.",
+      "tavsiya": "37-qator oxiriga: «Rad etish sabablari bo'yicha son e'lon qilinmagan. Nizomda shaklning to'liqligi, mavzu va ustavga moslik, 30 foizlik chegara tekshirilishi aytilgan ([nizom][nizom], 6.3- va 7.6-bandlar): klinika shu uch joydan boshlanadi.» 06 A, mart, «Hujjatlar» ustuniga: «Viloyatdagi 15 NNTga telefonda beshta savol: buxgalter bormi, yurist bormi, yillik hisobotni kim tayyorlaydi, oxirgi marta qaysi tanlovga ariza bergan, qaysi yordam kerak». 03, 41-qator oxiriga: «So'rov natijasi: [EGASI TO'LDIRADI: sanasi; 15 NNTdan nechtasida buxgalter yo'q, nechtasiga ariza yozishda yordam kerak].»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "8-bo'lim, «Shtat jadvali» (109-qator)",
+      "muammo": "Koordinator va buxgalter komissiya qaroridan keyin tanlanadi (06, A qism), demak buyurtma paytida o'rinlar bo'sh bo'lishi mumkin. Nizomning 2.6-bandi aynan to'lmagan o'rinlar haqida, fond matnida esa bo'sh o'rin bilan nima qilinishi yozilmagan.",
+      "tavsiya": "109-qator oxiriga: «Buyurtma paytida bo'sh o'rin bo'lsa, shu yerda ochiq yoziladi. Unga xodim hajm belgilangandan keyin ochiq e'lon bilan olinadi, haq faqat ishlagan oyi uchun to'lanadi, sarflanmagan ish haqi fondga qaytariladi.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "10-bo'lim (123- va 124-qatorlar); 05-byudjet.md, 5-bo'limdagi darajalar jadvali",
+      "muammo": "69,2 mln so'mlik darajada buxgalter, bank xizmati va tekshiruvchi yo'q, lekin 7- va 11-bo'limlar alohida hisob va chorak hisobotini va'da qiladi: kim qilishi aytilmagan, bu darajaning natijasi ham yozilmagan. 151 va 69 mln orasidagi farq katta, oraliq daraja yo'q.",
+      "tavsiya": "123- va 124-qatorlar orasiga: «- **119 585 600 so'm:** markaz haftasiga 3 kun ochiq (yarim stavkali koordinator), buxgalter va yurist qabuli to'liq qoladi, kirish moslashtiriladi, 3 kunlik tekshiruv bor. 25 NNT yordam oladi.» (Hisob: 9 × (3 500 000 + 3 998 400 + 3 000 000 + 400 000 + 900 000) + B1–B4 10 700 000 + tekshiruvchi 2 700 000; 05 dagi jadvalga ham qo'shiladi.) 124-qator oxiriga: «IV chorakda 10 NNT va 15 yakka odam doimiy ishlaydi. Subsidiya hisobini va chorak hisobotini assotsiatsiya o'z hisobidan yuritadi: [EGASI TO'LDIRADI: kim].»"
+    },
+    {
+      "fayl": "01-talablar.md",
+      "joy": "«Shakl ko'rinmagan joylar» (76-qator); 03-toliq-ariza.md, «Manbalar» (135-qator)",
+      "muammo": "Topshirishdan oldin olib tashlanadigan joylar ro'yxati to'liq emas. 03 dagi «Manbalar» ostida «Subsidiya nizomi to'liq o'qilmagan» degan ichki gap turibdi, ro'yxatda esa u yo'q: fondga ketib qolishi mumkin. 05 va 06 B boshidagi izohlar ham aytilmagan. Ball: shakl +1.",
+      "tavsiya": "76-qatordagi oxirgi gap o'rniga: «Topshirishdan oldin olib tashlanadi: 03 boshidagi izoh va «Manbalar» ostidagi birinchi xatboshi; 05 boshidagi izoh, N kodlari, «Belgi» ustuni va 4–6-bo'limlar; 06 ning A qismi va B boshidagi izoh. TAXMINIY belgisi narxlar tasdiqlangach olinadi. Oxirida qidiruv bilan tekshiring: [EGASI TO'LDIRADI] ham, [TEKSHIRILSIN] ham qolmasin.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "5-bo'lim, jadvaldan keyingi gap (68-qator)",
+      "muammo": "135 maslahat faqat 30 NNTga bo'lingan («o'rtacha 4–5 ta»), lekin yurist 8 yoshlar guruhini ham qabul qiladi (jadval, 3-satr). To'g'ri hisob: 135 ÷ 38 = 3,6.",
+      "tavsiya": "«Buxgalter va yurist bir kunda 6 tagacha maslahat beradi: 45 kunda 270 tagacha, rejada — yarmi, 135 ta: 30 NNT va 8 yoshlar guruhiga o'rtacha 3–4 tadan.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "6-bo'lim, 7-natija (84-qator)",
+      "muammo": "«Aravachada yordamsiz kirib ishlasa bo'ladi» degan natija sinovdan keng: sinov bir soatlik, hojatxona esa smetada yo'q va holati noma'lum (9-bo'lim). Hojatxona mos bo'lmasa, odam u yerda kun bo'yi ishlay olmaydi.",
+      "tavsiya": "«7. iyundan boshlab markazga aravachada yordamsiz kirib, ish joyida o'tirsa bo'ladi; hojatxonaning holati hisobotda alohida yoziladi;»"
+    }
+  ],
+  "egasidan_kerak": [
+    "Ustavdagi mos band, raqami va matni (03, 27-qator): moslik +2. Bo'lmasa, buyurtma topshirilmaydi.",
+    "«Hamkorlik maydoni» natijasi: kelgan NNTlar va odamlar, o'tgan seminarlar, qaysi sanagacha (03, 30-qator): salohiyat +2, tasir +1. Eng kuchli dalil.",
+    "Buyurtma yopilgani: shartnoma tugagan sana, hisobot qabul qilingan sana va hujjati, fonddan qarz yo'qligi (03, 31-qator): salohiyat +1. Topshirish sharti.",
+    "A'zolar soni, oxirgi ikki yillik byudjet, oldingi davlat granti va subsidiya (03, 28-qator): salohiyat +1.",
+    "Shtat jadvali: o'rinlar soni, nechtasi band, koordinator va buxgalter tajribasi (03, 109-qator): salohiyat +1. 2.6-band shunga bog'liq.",
+    "Viloyatda ro'yxatdan o'tgan NNTlar soni, adliya organidan (03, 41-qator): muammo +1.",
+    "O'nga yaqin taklif kimdan va nima haqida, imkon bo'lsa 15 NNT so'rovi (03, 41-qator): muammo +1.",
+    "Joy xati: 2028-yil 31-dekabrgacha bepul, internet, kommunal va tozalashni kim to'laydi (03, 72-qator): yondashuv +1.",
+    "Hokimlik shartnomasi bor yoki yo'q, qaysi oyda tugaydi; markaz hozir ochiqmi va kim to'laydi (03, 94-qator va tavsiya qilingan yangi joy): yondashuv +1.",
+    "Narx takliflari: jihoz va e'longa uchtadan, mutaxassislar so'ragan haq, A4 uchun hisobvaraq-fakturalar (05, 104-qator): byudjet +2.",
+    "Birinchi buyurtma smetasi bilan satrma-satr solishtirilgan sana, jihoz kimning balansida (03, 93-qator): ball qo'shmaydi, ikki marta to'lash xavfini yopadi.",
+    "Bo'linma alohida yuridik shaxsmi (03, 110-qator); boshqaruv organi a'zolari soni, nechtasi bog'liq emas (03, 111-qator): ball qo'shmaydi, huquqiy aniqlik uchun shart.",
+    "Kirish o'lchovi: pog'ona, eshik, qavat, hojatxona (03, 115-qator): ball qo'shmaydi, B1 satri (5 mln so'm) qolish-qolmasligini hal qiladi.",
+    "2029-yil yanvar–mart uchun 19,5 mln so'm manbasi (03, 130-qator): ball qo'shmaydi, bo'lmasa «markaz yopiq turadi» degan gap qoladi.",
+    "Yevropa Ittifoqi arizasi 29-yanvargacha topshirildimi (matnda belgisi yo'q, 1-kamchilik): ball qo'shmaydi, lekin topshirilgan bo'lsa, fondga ochiq yozilishi shart.",
+    "Nizomning to'liq matni va yurist javobi: yopilmagan buyurtma to'sadimi, 2.6-band, hujjatlar ro'yxati, eng ko'p hajm (01, «Yuristga savollar»): ball qo'shmaydi, topshirish sharti.",
+    "Xat sanasi va raqami, imzo va aloqa (10, 7- va 31-qatorlar): ball qo'shmaydi, faqat yuboriladigan nusxaga yoziladi, repoga emas.",
+    "Umumiy hisob: hozir 66 → faqat matn tuzatilsa 71 → faqat egasi ma'lumoti to'ldirilsa 80 → ikkalasi 83. Matn: moslik +1, yondashuv +2, byudjet +1, shakl +1. Egasi: salohiyat +5, moslik +2, muammo +2, yondashuv +2, byudjet +2, tasir +1. Yondashuv va byudjetda bittadan ball ustma-ust tushadi, shuning uchun ikkalasi 85 emas, 83. Faqat matn bilan 75 ga yetmaydi: avval ustav bandi, markaz natijasi va buyurtma yopilgani kerak. Fond mezonlari e'lon qilinmagan, baho umumiy sakkiz mezonda."
+  ],
+  "tekshirilgan": "2026-12-29",
+  "urinish": 1
+}

@@ -135,3 +135,8 @@ Tayyor shakllar bor: kovorking natijalari, jamoa ma'lumoti, markaz xati, bayonno
 - Nega kerak: WSIS mukofoti (12-mart) sertifikatni loyiha egasiga beradi, portal esa markazniki ([xulosa](arizalar/wsis-mukofotlari/00-xulosa-uz.md)).
 - Hozirgi taxmin: markazning o'zi topshiradi, assotsiatsiya hamkor deb yoziladi.
 - Javob:
+
+### 24. «Kelajak kasblari» dasturiga qaysi hamkor markaz ariza beradi?
+- Nega kerak: agentlik markazlarni hamkorlikka chaqirgan, davlat yoshning kursiga oyiga 1,76 mln so'mgacha to'laydi ([to'plam](arizalar/kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md)). Avval 1093 raqamidan bugungi talablarni so'rash kerak.
+- Hozirgi taxmin: rais bilan bog'liq markazlardan biri; markaz nomini bu yerga yozmang, «birinchi markaz» yoki «ikkinchi markaz» deyish yetadi.
+- Javob (1093 nima dedi):
