@@ -4,7 +4,7 @@
 
 ## 1. Bir qarashda
 
-Summa — uch variant: kichik / o'rta / katta, mln so'm (TAXMINIY). 100 mln so'm ≈ 8 300 AQSh dollari.
+Summa — uch variant: kichik / o'rta / katta, mln so'm (TAXMINIY). 100 mln so'm ≈ 8 300 AQSh dollari. Har konsepsiyaga 12 tagacha mos fond, muddati va bali bilan — [alohida jadvallarda](../hisobot/MOS-FONDLAR.md).
 
 | Konsepsiya | Kim uchun | Summa | Pul uchun birinchi eshik |
 |---|---|---|---|
