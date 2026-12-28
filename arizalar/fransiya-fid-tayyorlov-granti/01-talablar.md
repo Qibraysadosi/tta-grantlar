@@ -123,3 +123,15 @@ Bir qismi 2026-yil 29-dekabrda qilindi ([ko'rik](../../konsepsiyalar/dalillar/on
 [O]: https://www.oecd.org/en/topics/sub-issues/oda-eligibility-and-conditions/dac-list-of-oda-recipients.html
 [R]: https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/oda-eligibility-and-conditions/DAC-List-of-ODA-Recipients-for-reporting-2027-flows.pdf
 [N]: https://lex.uz/acts/-6627539
+
+## Ichki eslatmalar
+
+- 02, 03, 04, 10 boshidagi DRAFT sarlavhasi: yuborishdan oldin olinadi.
+- 02, 03 sarlavhasi: tayyorlov bosqichi hozir yopiq, FID ariza platformasida «Reopening in 2027» (aniq sanasiz); bu faqat qidiruv natijasida ko'rilgan — sahifaning o'zidan tekshiriladi. Ariza shakli (Word) va byudjet shabloni (Excel) ochilmagan. 04 bizning shablonimizda, faoliyat raqamlari 03, 05, 06 bilan bir xil.
+- 10: faqat tashkilot rahbari ko'rib, imzolab yuboradi; bosqich yopiq ekan yuborib bo'lmaydi; ariza FID onlayn shakli orqali topshiriladi, xat faqat shakl ilovaga ruxsat bersa yoki FID so'rasa kerak; aloqa ma'lumoti faqat yuboriladigan nusxaga yoziladi.
+- 02 2-bo'lim, 03 4-bo'lim: kurslar ko'rigi tugamagan — 3 ta ko'rilgan, kamida yana 12 tasi arizadan oldin ko'riladi.
+- 03 7-bo'lim: CC BY 4.0 litsenziyasining O'zbekiston qonunchiligiga mosligini yurist tasdiqlamagan.
+- 03 7-bo'lim: e-kasb.uz bo'yicha kim qaror qilishi noma'lum, platforma roziligi so'ralmagan.
+- 03 7-bo'lim: onlayn kurs va sertifikatlar haqidagi davlat qoidalari modelga to'sqinlik qiladimi — yurist tekshirmagan.
+- 03 1-bo'lim (ATB raqamlari) va 5-bo'lim (masofadan o'qish tadqiqotlari) dagi [TEKSHIRILSIN] belgilari ATAYLAB QOLDIRILDI: asl hujjat va to'liq matnlardan tekshirilmaguncha ariza topshirilmaydi. ATB matnidan iqtibos konsepsiyalar/dalillar/konsepsiya-raqamlari-k08-k12.md (K08-1) da, «mustaqil tekshirilmagan» deb.
+- 03 manbalar: olib tashlangan ichki hujjatlar — konsepsiyalar/K08 (shu model), konsepsiyalar/K01 (markaz kursi), konsepsiyalar/dalillar/onlayn-kurslar-korigi.md.

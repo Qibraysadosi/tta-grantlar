@@ -110,3 +110,12 @@ Shakl va 30 ballik yakuniy o'lchov (3-ilova, 07-faylda) ko'rildi. Hokimlikdan so
 5. Ustav va joy kelishuvi doimiy o'rin uchun badal olishga yo'l qo'yadimi?
 
 [n135]: https://lex.uz/uz/docs/-3568990
+
+## Ichki eslatmalar (topshirilmaydi)
+
+Quyidagi fayllardan 2026-12-29 da ko'chirildi. Birinchi qatordagi «LOYIHA / DRAFT, yuborilmagan» sarlavhasi (02, 03, 04, 10) fayllarda qoldi: **yuborishdan oldin olinadi.**
+
+- 03, boshi: kvadrat qavsdagi joylarni ariza beruvchi to'ldiradi.
+- 10, boshi: faqat assotsiatsiya raisi o'zi imzolab topshiradi; ism va aloqa ma'lumoti faylga emas, faqat qog'oz nusxaga.
+- 10, boshi: topshirishdan oldin hokimlikdan mablag' bor-yo'qligi og'zaki so'raladi (00-fayl).
+- 10, boshi: birinchi buyurtma hisoboti qabul qilinmaguncha xat topshirilmaydi.

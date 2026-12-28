@@ -98,3 +98,14 @@ Bularni yozuvchi tanladi, egasi tasdiqlashi kerak:
 
 [E]: https://mzv.gov.cz/tashkent/ru/novosti/mlp_3.html
 [Y]: https://mzv.gov.cz/tashkent/ru/novosti/index.html
+
+## Ichki eslatmalar (topshirilmaydi)
+
+Quyidagi fayllardan 2026-12-29 da ko'chirildi. Birinchi qatordagi «LOYIHA / DRAFT, yuborilmagan» sarlavhasi (02, 03, 04, 10) fayllarda qoldi: **yuborishdan oldin olinadi.**
+
+- 02, 03, boshi: 2026-12-22 da ochiq tanlov ko'rinmadi, keyingisi 2027-yilda kutiladi; matn 2026-yilgi bosqich shartlari bo'yicha. Elchixona sahifasidan tekshiriladi.
+- 03, boshi: elchixonaning Excel shakli ko'rilmagan, bo'limlar e'lon qilingan shartlar va kichik grant takliflarining odatdagi tartibiga qarab qo'yilgan. Kvadrat qavsdagi joylarni ariza beruvchi to'ldiradi.
+- 02; 03, 3-bo'lim: vaucher bola qarovi, yo'lkira va asbobga to'lamasligi tasdiqlanmagan. Da'vo olib tashlandi. Bandlik bo'limidan shu uch modda so'raladi.
+- 03, 1.1; 04, Output 1.1: qisqa muddatli bolalar xonasiga ruxsat va sanitariya qoidasi (yosh chegarasi) tasdiqlanmagan. Yurist va sanitariya organidan.
+- 10, boshi: yuborishdan oldin yangi tanlov sanasi, summasi va shakli tekshiriladi, kurs qayta hisoblanadi; summalar TAXMINIY.
+- 10, boshi: aloqa ma'lumoti faqat yuboriladigan nusxaga, ochiq faylga emas.

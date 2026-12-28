@@ -1,22 +1,14 @@
 # Application answers: In Our Hands
 
-> Status: DRAFT, not submitted. This repository is public: names, contact details and personal stories are typed only into the online form. EGASI TO'LDIRADI (Uzbek for "owner to complete") marks what is still open.
->
-> - **The online form has not been seen.** The five questions below come from our [note on the chapter's published terms](../../fondlar/awesome-foundation.md). Compare them with the real form before pasting anything.
-> - **No deaf person has read this text yet.** "We" is a deaf-led team and its organisation, which still have to be found. The lead goes through every answer first, in written Uzbek or on a signed video, and UZTIRA translates. Without a deaf lead, the application is not sent.
-> - **Open question for the lead, not part of the form:** "What is hardest for you when you work or look for work, and how do you deal with it now?" We do not suggest an answer. What the lead says goes into answer 1 in their own words. If letters are not the problem, lesson 2 changes.
-> - **Name of the language.** The lead tells us what their community calls it and whether young people in Tashkent use another sign language as well [TEKSHIRILSIN]. The title, file 02 and the letter follow the lead's words.
-> - **Trial paragraph (answer 1).** Not done yet ([file 06](06-ish-rejasi.md)). It stays only if the trial has been done and its real numbers are in, good or bad. If the app got fewer than seven sentences right, the paragraph says so and names the new topic.
-> - **Search paragraph (answer 1).** Not done yet either. It stays only if the search has been done and its real result is in. It does not depend on the trial.
-> - **Last sentence of answer 4.** If the lead changed nothing in the draft, it is left out. Nobody is asked to change something for the form's sake.
+> Status: DRAFT, not submitted. The name of the sign language is still to be confirmed with the deaf lead [TEKSHIRILSIN].
 
-| Field | Text to paste | Note for us |
-|---|---|---|
-| Title | In Our Hands: first steps with AI and online work, in Uzbek Sign Language | working title; the lead decides |
-| One sentence | Four short videos in which deaf people in Uzbekistan teach other deaf people their first steps with AI and online work. | |
-| Applicant | [EGASI TO'LDIRADI: partner organisation run by deaf or disabled people: official name and town] | if the lead applies in their own name, see the section near the end |
-| Place and time | Tashkent city and region, Uzbekistan; 12 weeks from the day the money arrives | |
-| Amount | US$1,000 | the split in answer 5 is an ESTIMATE (TAXMINIY) |
+| Field | Text to paste |
+|---|---|
+| Title | In Our Hands: first steps with AI and online work, in Uzbek Sign Language |
+| One sentence | Four short videos in which deaf people in Uzbekistan teach other deaf people their first steps with AI and online work. |
+| Applicant | [EGASI TO'LDIRADI: partner organisation run by deaf or disabled people: official name and town] |
+| Place and time | Tashkent city and region, Uzbekistan; 12 weeks from the day the money arrives |
+| Amount | US$1,000; the split in answer 5 is an ESTIMATE (TAXMINIY) |
 
 ## 1. What do you want to do, and why?
 
@@ -95,7 +87,7 @@ One practical point. If you choose us, please write before you send the money. W
 
 ## Lengths, and short versions for small boxes
 
-Limits are unknown. Lengths are in characters, without the bracketed fields.
+Lengths are in characters, without the bracketed fields.
 
 | Question | Full answer | Short answer (up to 280 characters) |
 |---|---|---|
@@ -107,7 +99,7 @@ Limits are unknown. Lengths are in characters, without the bracketed fields.
 
 ## If the deaf lead applies in their own name
 
-Only if the lead wants this, for example because no organisation has decided in time. First the lead is told, with an interpreter, that the paperwork and the tax, possibly up to $120 on the grant itself ([file 05](05-byudjet.md), Notes), would then be in their own name. The applicant is the lead; the name is typed only into the form. Answers 3 and 4 are replaced as a whole:
+Answers 3 and 4 are replaced as a whole:
 
 **Answer 3**
 
@@ -154,16 +146,8 @@ Only if the lead wants this, for example because no organisation has decided in 
 
 ## If UZTIRA has to apply itself
 
-Only if the deaf lead and the partner ask for it in writing, for example because the partner cannot receive money from abroad. Then UZTIRA is the applicant, and the paragraph about our organisation in answer 3 becomes:
+If UZTIRA is the applicant, the paragraph about our organisation in answer 3 becomes:
 
 > UZTIRA is an education association, not an organisation of disabled people. In 2026 its Tashkent region branch won a state order to set up a coworking space for NGOs and young people. We suggested the idea for this project, and we sign the contracts, make the payments and write the reports. We are not the right people to lead it, so we do not. The deaf lead and the two deaf presenters make every decision listed in the next answer, and the video channel is theirs. We have no vote and cannot publish a video. We take nothing from the grant, and neither do the training centres linked to our chair.
 
 In answer 5, "which our organisation and UZTIRA do unpaid" becomes "which UZTIRA does unpaid". The other answers stay the same.
-
-## Where the figures come from
-
-Taken from our checked statistics file on 22 December 2026; not part of the form.
-
-- 1,063,100 people with a disability on the official register in 2025: National Statistics Committee, [Social protection press release](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf), 2026. The pages we read give no breakdown by type of disability. We will ask the organisation of deaf people whether an official count exists.
-- Notice before foreign money arrives: Cabinet of Ministers [Resolution No. 527 of 2023](https://lex.uz/acts/-6627539), paragraph 10; our [summary](../../huquqiy/xorijiy-mablag-tartibi.md).
-- Prices: [file 05](05-byudjet.md).

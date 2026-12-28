@@ -1,6 +1,6 @@
 # Toshkent viloyati hokimligiga xat
 
-> **LOYIHA — YUBORILMAGAN.** Faqat assotsiatsiya raisi o'zi imzolab topshiradi. Ism va aloqa ma'lumoti bu faylga yozilmaydi, faqat qog'oz nusxaga. Topshirishdan oldin hokimlikdan mablag' bor-yo'qligi og'zaki so'raladi (00-fayl). Birinchi buyurtma hisoboti qabul qilinmaguncha xat topshirilmaydi.
+> **LOYIHA — YUBORILMAGAN.**
 
 [EGASI TO'LDIRADI: sana va chiquvchi raqam]
 

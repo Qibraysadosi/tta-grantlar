@@ -15,7 +15,7 @@ Qoidalar ikki marta o'qildi (nusxasi 21-dekabrda saqlangan). Chaqiruv xati — 2
 | Sertifikat | markazga | baribir markazga |
 | UZTIRA keyin nima deya oladi | «hamkor bo'lganmiz, natijani biz e'lon qilganmiz» | «arizani biz topshirganmiz» |
 | Mehnat (TAXMINIY) | markaz 14,5 kun va yarim kun yurist, UZTIRA 1 kun | markaz 7,5 kun, UZTIRA 9 kun va yarim kun yurist |
-| Matn | 03 va 10 shu yo'lga yozilgan | 03 ning 12-bo'limi va 10 ning oxiridagi qatorlar almashtiriladi |
+| Matn | 03 va 10 shu yo'lga yozilgan | 03 ning 12-bo'limi va shu fayl oxiridagi 10 xati qatorlari almashtiriladi |
 
 ## Kim ariza bera oladi va biz mosmizmi
 
@@ -93,3 +93,40 @@ Yanvarda ko'chirilgan savollardan shular aniqlanadi:
 - harakat yo'nalishi, barqaror rivojlanish maqsadlari va Global raqamli kelishuvning platformadagi matni: 03 ning 3-bo'limi shu bilan solishtiriladi.
 
 Xatda so'raladi (10): muddat soati va vaqt mintaqasi; ishga tushgan sayt «tugagan katta bosqich» hisoblanadimi; nomzod ovoz so'rashi mumkinmi.
+
+## Ichki eslatmalar
+
+- 02, 03, 10 boshidagi DRAFT sarlavhasi: yuborishdan oldin olinadi.
+- 03 (boshi): savolnoma faqat tizimga kirgach ochiladi va ko'rilmagan; 03 bo'limlari qoidalar va savol-javobdagi maydon nomlari bo'yicha — qo'yishdan oldin jonli shakl bilan solishtiring. Matn markaz topshiradigan yo'lga yozilgan; UZTIRA topshirsa, 03 12-bo'limidagi qatorlar almashtiriladi.
+- 03: ichida EGASI TO'LDIRADI, [TEKSHIRILSIN] yoki kod (R1–R7, P1–P3) qolgan javob tizimga qo'yilmaydi. Har narsa bir marta so'raladi.
+- 03 kodlari: R1–R7 — 4-bo'lim jadvalidagi sonlar; P1 — portal nomi, P2 — raisning markazdagi o'rni (qisqa maydonlar), P3 — 2-bo'limdagi funksiya. 22.12.2026 holatiga faqat R1 ma'lum. 06 dagi biror qadam bajarilmasa, unga oid gap o'chiriladi.
+- 03: faqat qisqa tavsifda e'lon qilingan chegara bor (150–200 so'z); boshqa maydon kichik bo'lsa birinchi xatboshi, bo'lmasa hammasi qo'yiladi. «plan», «will» li gaplar — bizning takliflarimiz: markaz tasdiqlamaganini o'chiring.
+- 03: ism, e-mail, telefon faqat jonli shaklga kiritiladi — repo ochiq, tashkilotchilar nomzod arizalarni e'lon qilishi mumkin. Qisqa maydonlarda kategoriya nomi platformadagi ro'yxatdan aniq olinadi.
+- 03 1-bo'lim: 168 so'z (kodlar bilan), to'ldirilganda ko'pi bilan 189. 5-bo'limdagi misol tayyor bo'lsa, u haqida bir gap (25 so'zgacha) ishsizlik gapi o'rniga qo'yilishi mumkin — matn 199 so'z ichida qoladi.
+- 03 2–9-bo'limlar, so'z chegarasi (birinchi xatboshi / butun javob, to'ldirilganda ko'pi bilan): 2 — 71/242 (bitta gap olib tashlangach qayta sanalgan; oldin 82/253); 4 — 84/174; 5 — 76/132; 6 — 93/255; 7 — 67/152; 8 — 71/136; 9 — 53/105.
+- 03 6-bo'lim: ish beruvchi iqtibosga rozi bo'lmasa, oxirgi gap o'chiriladi.
+- 03 3-bo'lim: harakat yo'nalishlari, BRM vazifalari va Global raqamli kelishuv matni umumiy bilimdan olingan, manbasi ochilmagan — platformadagi ro'yxat bilan solishtiring, keyin belgini o'chiring (8.5, 10.2, 2-maqsad; 11-bo'limda 17.17 va 4.4). «WSIS qadriyatlari»ni qoidalar ta'riflamaydi, shuning uchun javobda tekshirsa bo'ladigan ikki narsa aytilgan.
+- 03 3-bo'lim, C7 qatori: «WSIS Harakat rejasida elektron bandlik ayollar va nogironligi bor odamlar ishi haqida ham» degan tasdiqlanmagan da'vo olib tashlandi — ITU harakat yo'nalishlari sahifasidan tekshirilsa, qaytarish mumkin. 2-bo'limdan «vazirlik sayti mamlakatdagi har bir ish izlovchiga xizmat qiladi» da'vosi ham olib tashlandi — vazirlik saytidan tekshiriladi.
+- 03 4-bo'lim: topshirish uchun R7 kamida 5 (har biri ikkinchi qo'ng'iroqda tasdiqlangan; bizning chegara, TAXMINIY). Qolgan sonlar qanday chiqsa shunday yoziladi; maqsadlarimiz R2 — 50 dan 40, R3 — 500 foydalanuvchi, R5 — 30 javob (TAXMINIY, 06). 5 kishidan kam guruh «5 dan kam» deb yoziladi; R7a–c faqat guruhda 5 va undan ko'p odam bo'lsa, aks holda shu kesim R5 uchun.
+- R1 qanday olinadi: hamma filtrlar o'chiq ro'yxat sahifasidagi jami; topshirish kuni qayta sanab, sanali skrinshot oling; 15 000 dan kam bo'lsa, 1- va 2-bo'limni ham tuzating.
+- R2: 22-fevralda tasodifiy 50 vakansiyaning hammasi vazirlik bazasidan qidiriladi. R2a: 26-fevralda UZTIRA 10 ish beruvchiga qo'ng'iroq qiladi.
+- R3: Google Analytics 4 «Total users», Yandex Metrica «Users», boshqasida noyob tashrif; faqat O'zbekistondan, xodimlarsiz. R4: telefon yoki havola ko'rsatiladigan tugmaga hodisa (Google) yoki maqsad (Yandex); bo'lmasa, 10-yanvargacha o'rnatiladi.
+- R5–R7: 09 dagi 2-shakl (qo'ng'iroq varag'i): R5a — 1-savol, R6 — 2-savol, R7 — 3-savol; keyin UZTIRA ishga kirganini aytgan har bir kishiga qo'ng'iroq qiladi.
+- 03 8-bo'lim: narxlar ro'yxatimizda hosting oyiga 500 000 so'm, yiliga 6 mln so'm (TAXMINIY) — haqiqiy summani yozing.
+- 03 11-bo'lim (muqobil ariza): faqat kovorkingning o'z raqamli xizmati bo'lsa ishlatiladi (qoidalar AKT loyihasini so'raydi, internetli stol yetmaydi). Toifa: raqamli ko'nikma seminarlari bo'lsa C4, asosiysi onlayn xizmat bo'lsa C3 — rostini qoldiring. UZTIRA nomidan, portal arizasi bilan birga topshirsa bo'ladi. Sonlar tashkilot/namunalar/04-kovorking-natijalari.md hisob varag'idan.
+- 03 11-bo'lim: viloyat bo'linmasi alohida yuridik shaxsmi — aniqlanmagan (SAVOLLAR.md, 2-savol); rais bilan bog'liq o'quv markazi biror tarzda qatnashgan bo'lsa, «Submitted by» qatorida ayting. BRM vazifalarini platforma ro'yxati bilan solishtiring.
+- 03 12-bo'lim: UZTIRA topshirsa yana ikki hujjat kerak — egasining xati va boshqaruv organining raissiz qarori (06). Sertifikat baribir markazga.
+- 10: shaklda kuzatuv xati uchun joy borligi ma'lum emas; xat arizani tanishtiradi va ochiq savollarni so'raydi. 15.01.2027 gacha FAQ dagi manzilga yuboriladi; faqat egasi o'zi yuboradi. Hamkorlik varag'i (09, 4-shakl) imzolanmagan bo'lsa, UZTIRA haqidagi xatboshi olib tashlanadi. P2 — 03 qisqa maydonlarida tanlangan so'z.
+- 10: 1-savolga javob «yo'q» bo'lsa, portal topshirilmaydi. 20-fevralgacha javob bo'lmasa, davom etamiz (FAQ xususiy sektorni qabul qiladi); arizada markaz qanday tashkilot ekani, sayt haqini kim to'lashi va reklama bor-yo'qligi ochiq yoziladi (03: qisqa maydonlar, 2- va 8-bo'lim).
+
+### 10 xati: UZTIRA topshirsa, almashtiriladigan joylar
+
+Uch narsa o'zgaradi:
+
+- The first two paragraphs become: "The Uzbekistan Education and Innovation Development Association (UZTIRA), a non-profit NGO, plans to enter a partner's portal for WSIS Prizes 2027. It shows graduates of free vocational courses more than 15,000 vacancies in Tashkent, based on the database of Uzbekistan's employment ministry. The portal belongs to a training centre. UZTIRA's chair P2 the centre, and we would submit at the centre's written request."
+- One question is added at the top: "May UZTIRA submit the entry while the centre is named as project owner and award recipient? Where in the form is the recipient named?" If the answer is no, the centre submits. If there is no answer by 20 February, follow the FAQ: it accepts an entry for a partner when the contacts of both the submitter and the project's focal point are given.
+- Signature: Shohrux Yerjanov, Chair, Uzbekistan Education and Innovation Development Association (UZTIRA).
+
+### Qolgan eslatma
+
+- 03 12-bo'lim: xat sanasi joyidagi «form 1 in 09» — 09 dagi 1-shaklga ishora; to'ldirilganda matnda qolmaydi.

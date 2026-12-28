@@ -1,6 +1,6 @@
 # Cover Letter
 
-> **DRAFT — NOT SENT.** Only the head of the association may review, sign and send this letter. The application goes through the online form; the letter is needed only if the form or DataCamp asks for one. Write contact details in the copy you send, not in this public file. The number of seats and the dollar value are estimates (TAXMINIY).
+> **DRAFT — NOT SENT.** The number of seats and the dollar value are estimates (TAXMINIY).
 
 [EGASI TO'LDIRADI: date]
 

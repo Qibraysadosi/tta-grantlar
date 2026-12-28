@@ -172,3 +172,17 @@ Yo'lkira va bola qarovi qoplanishi matnda aniqlanmagan: shu sababli 05 dagi B1 v
 [n203]: https://lex.uz/docs/-5972535
 [buyurtmalar]: https://ngo.gov.uz/contests/social-orders
 [jpal]: https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes
+
+## Ichki eslatmalar
+
+- 02, 03, 04, 10 boshidagi LOYIHA / YUBORILMAGAN sarlavhasi: yuborishdan oldin olinadi.
+- 02: shaklda bunday bet so'ralmagan — u vazirlik bilan birinchi suhbat uchun.
+- 10: ikkala xat loyiha, faqat tashkilot rahbari o'zi yuboradi. 1-xat (so'rov) birinchi yuboriladi, 2-xat faqat mablag' tasdiqlangach. Aloqa ma'lumoti faqat qog'oz nusxada, taklif shaklining 8-maydonidagidek yoziladi.
+- 03: kvadrat qavsdagi joylarni ariza beruvchi to'ldiradi; A qismda shakl maydonlarining asl nomlari topshirishda qo'yiladi.
+- 03 1.3-band jadvali: «kasb tanlash va ish topishda odatdagi yordam — bo'limniki» tasdiqlanmagan (matnda «taxmin» deb yozildi) — bandlik qonunchiligidagi bandi topiladi.
+- 03 1.3-band: davlat beradigan yordamchi vositalar va markazning majburiyati tekshirilmagan.
+- 03 1.3-band va 05 1-izoh: yo'lkira va bola qarovi vaucher narxiga kiradimi — vazirlikdan yozma so'raladi; javobga qarab matn va byudjet yangilanadi.
+- 03 2.2-band: hamshiralik va elektromontyorlikda qisqa kursdan keyin ishlash ruxsati — yurist aniqlamagan.
+- 03 5.6-band: ish beruvchidagi sinov qaysi hujjat bilan rasmiylashtiriladi va haq to'lanadimi — yurist xulosasi yo'q.
+- 03 1.4-bandi («Pul manbasi»): jamg'armaning lex.uz tasnifida «Budjetdan tashqari jamg'armalar» bo'limida turishi haqidagi gap va 117-son qaror (16-manba) olib tashlandi: faqat qidiruvda ko'rilgan. To'liq matn o'qilsa (https://lex.uz/acts/-2935534), qaytarish mumkin — bu 30⁵-band uchun muhim dalil.
+- 03 3.4- va 5.4-bandlar: bog'liq markazlar ulushi uchdan birdan oshganda to'xtatib turish tartibi — taklif, uni egasi tasdiqlashi kerak (matnda «assotsiatsiya tasdiqlagach»).

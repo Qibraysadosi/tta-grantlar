@@ -77,7 +77,7 @@ The published terms do not say whether a project manager counts as administratio
 
 None of this is confirmed, so we do not show it as co-funding: [EGASI TO'LDIRADI: who provides each item and which document proves it].
 
-**Total value of the project.** UZS 358.0 million from the grant and UZS 49.2 million expected from others make UZS 407.2 million. From UZS 440 million (1,000 base calculation units) the justice authority names a state body to assist the project ([foreign-funding resolution][R527], paragraph 22). Our sum prices teaching and classrooms at UZS 26.4 million. If the lawyer says that voucher payments to the host count instead [TEKSHIRILSIN], the threshold is passed at about UZS 2.1 million per woman. We do not know the voucher price yet. At the only price we have seen, about UZS 5.3 million per person in a 2026 state order, 28 vouchers would come to UZS 149 million and the whole project, with the children's room, to about UZS 530 million.
+**Total value of the project.** UZS 358.0 million from the grant and UZS 49.2 million expected from others make UZS 407.2 million. From UZS 440 million (1,000 base calculation units) the justice authority names a state body to assist the project ([foreign-funding resolution][R527], paragraph 22). Our sum prices teaching and classrooms at UZS 26.4 million. If the lawyer says that voucher payments to the host count instead, the threshold is passed at about UZS 2.1 million per woman. We do not know the voucher price yet. At the only price we have seen, about UZS 5.3 million per person in a 2026 state order, 28 vouchers would come to UZS 149 million and the whole project, with the children's room, to about UZS 530 million.
 
 We therefore plan for passing it: our request to the justice authority will propose a state body to assist. As we read the resolution, the body is named in the same reply and no separate permit from it is needed. A Canadian dollar more than 9% stronger would have the same effect.
 
@@ -95,7 +95,7 @@ UZTIRA will have to advance the pay and purchases that fall due before the grant
 | Evaluator's first three days (F1) | — | 2.7 |
 | **Total** | **20.6 (CAD 2,455)** | **38.4 (CAD 4,587)** |
 
-Carers' contracts will start on 1 September and are paid after the transfer in both cases. Amount and source: [EGASI TO'LDIRADI: how much UZTIRA can advance, and from what source]. If it cannot advance the first sum, we will apply only with the lawyer's written answer that these contracts may set payment after the transfer [TEKSHIRILSIN]. If it cannot advance the second, a transfer between 23 August and 10 September will move the start of the courses to 20 September at the latest; [file 06](06-ish-rejasi.md) covers later transfers.
+Carers' contracts will start on 1 September and are paid after the transfer in both cases. Amount and source: [EGASI TO'LDIRADI: how much UZTIRA can advance, and from what source]. If it cannot advance the first sum, we will apply only with the lawyer's written answer that these contracts may set payment after the transfer. If it cannot advance the second, a transfer between 23 August and 10 September will move the start of the courses to 20 September at the latest; [file 06](06-ish-rejasi.md) covers later transfers.
 
 ## Notes
 

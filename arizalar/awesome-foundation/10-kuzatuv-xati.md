@@ -1,14 +1,8 @@
 # Hamkor tashkilotga taklif (offer to a partner organisation)
 
-> LOYIHA, YUBORILMAGAN (DRAFT, NOT SENT). Faqat o'zingiz yuborasiz.
->
-> **Kimga.** Bir kunda ikki tashkilotga: birinchisi — eshitmaydiganlar tashkiloti, ikkinchisi — nogironligi bor tadbirkor ayollarning Toshkent viloyati assotsiatsiyasi. Rasmiy nomi va aloqasini avval aniqlang [TEKSHIRILSIN]: ikkinchisining nomi [manbada](../../fondlar/shveytsariya-fuqarolik-jamiyati-loyihasi.md) faqat inglizcha.
->
-> **Yuborishdan oldin ikki qaror sizdan:** (1) UZTIRA necha soat haqsiz yordam beradi, hisobimizcha 30 soatcha kerak; (2) eshitmaydigan rahbarning arizaga ketadigan 4 soatiga 400 ming so'm to'laysizmi. Xat yana bitta xarajatni va'da qiladi: birinchi uchrashuvga tarjimon haqi, 300 ming so'mcha (TAXMINIY). Rozi bo'lmasangiz, o'sha gapni o'chiring.
->
-> Fondga kuzatuv xati kerak emas: u faqat onlayn shaklni qabul qiladi. Inglizcha matn faqat ma'lumot uchun.
+> LOYIHA, YUBORILMAGAN (DRAFT, NOT SENT).
 
-## Qisqa xabar (xat shunga ilova qilinadi)
+## Qisqa xabar
 
 Assalomu alaykum! Men Shohrux Yerjanov, UZTIRA raisiman. Eshitmaydigan odamlar o'zi boshqaradigan kichik loyiha uchun 1 000 dollarlik grantga birga ariza berishni taklif qilamiz: imo-ishora tilida to'rtta qisqa video dars, qabul 1–10-fevral. Siz boshqarasiz, biz hujjat ishida haqsiz yordam beramiz. Batafsil xat ilovada. Qiziq bo'lsa, qisqa javob yozing yoki imo-ishora tilida video yuboring: tarjimon bilan uchrashamiz.
 
@@ -41,7 +35,7 @@ Hurmat bilan,
 Shohrux Yerjanov, UZTIRA raisi
 [EGASI TO'LDIRADI: sana; yozma xabar va video qabul qiladigan aloqa. Xatning o'ziga yoziladi, repoga emas]
 
-## English text (for reference)
+## English text
 
 **Subject:** Four video lessons made by deaf young people: shall we apply together?
 
@@ -55,13 +49,13 @@ I am writing on behalf of UZTIRA, the Uzbekistan Education and Innovation Develo
 
 **What you decide.** You submit the application and choose the project lead together with your deaf members; the lead is deaf. If they prefer, the lead can also apply in their own name. The lead chooses the two deaf presenters. These three people vote on topics and signs, who is hired, changes to the budget and when a lesson is ready. The video channel is theirs too. You may change any part of the application.
 
-**What we do.** We have drafted the application in English. We help with paperwork, files and reports, unpaid [hours: the owner decides; about 30 are needed by our estimate]. No grant money goes to UZTIRA, its chair or training centres linked to the chair. Of the $1,000, $473 is pay for eleven deaf people (estimate, before income tax).
+**What we do.** We have drafted the application in English. We help with paperwork, files and reports, unpaid [hours to be confirmed; about 30 are needed by our estimate]. No grant money goes to UZTIRA, its chair or training centres linked to the chair. Of the $1,000, $473 is pay for eleven deaf people (estimate, before income tax).
 
 **What you should know first.**
 
 - The competition is strong: by May 2026, 113 of more than 13,500 applications had received a grant, about one in 120.
 - There is no separate fee for your organisation: US$1,000 only just covers people's pay, the interpreter and filming. You may change this too. There is paperwork: 14 contracts, tax, a notice to the justice authority, reports.
-- Work on the application takes about 4 hours of the lead's time, and the grant does not pay for it. [The owner decides before sending whether UZTIRA pays.]
+- Work on the application takes about 4 hours of the lead's time, and the grant does not pay for it. [Whether UZTIRA pays is to be confirmed.]
 - We do not know how the fund can send money to Uzbekistan. The organisation whose account receives it must notify the justice authority at least 3 working days before.
 
 **Our request.** If this interests you, a short message is enough: we will meet, and we will find and pay the sign-language interpreter. There is no need to hurry: if we agree by 25 January, we will apply between 1 and 10 February. We have sent the same offer to one more organisation: [its name]. If you both agree, we will all meet, and the deaf people at the meeting will decide who applies. If nobody in your organisation is deaf, we would be grateful if you could suggest a deaf person who could lead the project. You can answer in writing or with a signed video.

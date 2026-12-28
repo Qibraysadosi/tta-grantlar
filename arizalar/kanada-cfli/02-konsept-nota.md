@@ -2,7 +2,7 @@
 
 **Tools on loan, clients, mentoring and childcare for women on low incomes**
 
-> DRAFT, not submitted. The last call closed on 30 April 2026 and the next has not been announced; this note is prepared in advance for 2027 on the [2026 terms][CALL].
+> DRAFT, not submitted.
 
 | | |
 |---|---|
@@ -16,7 +16,7 @@
 
 In 2022, 93% of men and 37% of women aged 25 to 34 in Uzbekistan were in work. Asked why, about 75% of the working-age women without a job named housework and care ([World Bank, 2024][WB]; 2022 survey). This decides who shares in growth: poverty fell from 17.0% in 2021 to 5.8% in 2025, and jobs and higher wages account for 9 percentage points of that ([employment ministry on a World Bank report, 2026][POV]).
 
-Since 2025 state vouchers have paid for short courses for unemployed people ([ETF, 2026][ETF]). The rules let an employer promise six months of work, but we found nothing in them on childcare, tools or help for a woman who starts on her own [TEKSHIRILSIN]. The project will fill that gap. It is not an education project: the course is the entry step, to be paid for by vouchers or by the host, not by the grant.
+Since 2025 state vouchers have paid for short courses for unemployed people ([ETF, 2026][ETF]). The rules name the course fee and let an employer promise six months of work. The project addresses childcare, tools and help for a woman who starts on her own. It is not an education project: the course is the entry step, to be paid for by vouchers or by the host, not by the grant.
 
 ## 2. Who we will work with
 
@@ -50,11 +50,11 @@ UZTIRA is an NGO, a non-profit association registered in 2021 and again in 2022.
 
 **Safety.** Earning can bring violence at home. A paid safeguarding lead will talk with each woman in private, handle complaints and arrange help with her consent.
 
-**Conditions.** We will apply only when five are met ([file 08](08-xavflar.md)): the host's signed letter, a partner organization for women facing violence, a lawyer's answers, approved policies, and cover for pay before the first transfer.
+**Conditions.** We will apply only when five are met: the host's signed letter, a partner organization for women facing violence, a lawyer's answers, approved policies, and cover for pay before the first transfer.
 
 ## 6. Budget at a glance
 
-ESTIMATE (TAXMINIY); full table in [file 05](05-byudjet.md).
+ESTIMATE (TAXMINIY); the full table is in the budget.
 
 | Cost group | CAD | Share |
 |---|---|---|

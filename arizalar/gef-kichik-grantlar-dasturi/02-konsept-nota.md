@@ -1,6 +1,6 @@
 # Concept Note: Community Energy Team: Measured Energy Savings in a Community Building and Energy Checks in 36 Homes
 
-> DRAFT, 22 December 2026. No open call had been confirmed on that date. EGASI TO'LDIRADI is Uzbek for "owner to complete", TEKSHIRILSIN for "to be verified".
+> DRAFT, 22 December 2026. No open call had been confirmed on that date. EGASI TO'LDIRADI is Uzbek for "owner to complete".
 
 | | |
 |---|---|
@@ -43,7 +43,7 @@ A 2024 World Bank report, which does not state the data year, puts the share of 
 | Homes that carry out one more measure | 18 of 36 |
 | Serious injuries; unauthorised connections | 0; 0 |
 
-The measures on the audit list must save at least 10% of the energy the building uses in a year, solar output not counted. This floor is our own proposal, and the technical partner must confirm it. The targets will be written in kWh in month 5. We give no kWh or CO2 figure today, because the building is not confirmed and two official values are missing: [TEKSHIRILSIN: solar yield for the site; emission factors for Uzbekistan]. CO2 avoided = metered kWh × emission factor.
+The measures on the audit list must save at least 10% of the energy the building uses in a year, solar output not counted. This floor is our own proposal, and the technical partner must confirm it. The targets will be written in kWh in month 5. We give no kWh or CO2 figure today, because the building is not confirmed and two official values are still to be obtained: the solar yield for the site and the emission factors for Uzbekistan. CO2 avoided = metered kWh × emission factor.
 
 ## 5. Who will deliver it
 

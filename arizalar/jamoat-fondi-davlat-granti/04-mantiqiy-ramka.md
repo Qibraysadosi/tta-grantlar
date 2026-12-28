@@ -1,6 +1,6 @@
 # Mantiqiy ramka: «Sun'iy intellekt savodxonligi»
 
-Arizachi nomi ataylab yozilmagan. Raqamlar 03, 05, 06 va 07-fayl bilan bir xil. Hamma maqsad — reja. SI — sun'iy intellekt, NNT — nodavlat notijorat tashkiloti.
+Arizachi nomi ataylab yozilmagan. Hamma maqsad — reja. SI — sun'iy intellekt, NNT — nodavlat notijorat tashkiloti.
 
 | Daraja | Tavsif | Ko'rsatkich | Boshlang'ich | Maqsad | Tekshirish manbasi | Taxminlar |
 |---|---|---|---|---|---|---|

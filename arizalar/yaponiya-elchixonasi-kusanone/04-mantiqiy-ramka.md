@@ -1,6 +1,6 @@
 # Logical Framework: An Accessible Digital Learning Room for Young People with Disabilities
 
-> DRAFT. Numbers match files 02, 03, 05, 06 and 07. Targets are planning assumptions, not past results. Amount requested: USD 26,587 — ESTIMATE (TAXMINIY).
+> DRAFT. Targets are planning assumptions, not past results. Amount requested: USD 26,587 — ESTIMATE (TAXMINIY).
 
 | Level | Description | Indicator | Baseline | Target | Means of verification | Assumptions |
 |---|---|---|---|---|---|---|
@@ -27,5 +27,5 @@ Notes
 - Years 1, 2 and 5 are counted from the day the room opens. By the end of the project itself (month 12) we will report that the room is open and that at least 8 people have come three times or more, for open practice or a course.
 - The seven critical points: entrance, doors, ground floor, desks and aisles, toilet, a screen reader that reads Uzbek, a tested step-free way out with a named helper.
 - The 75 items are the sets and pieces in budget groups A to E.
-- Every indicator that counts people is broken down by sex, age group (18–24, 25–30) and kind of support needed. Nobody will be asked for a diagnosis. If open practice is opened to older adults (proposed in file 03, section 4), users aged 31 and over will be counted on a separate line.
+- Every indicator that counts people is broken down by sex, age group (18–24, 25–30) and kind of support needed. Nobody will be asked for a diagnosis. If open practice is opened to older adults (proposed in the full proposal, section 4), users aged 31 and over will be counted on a separate line.
 - The number of people who finish a course will be recorded as the training provider's result. It is not a target of this project, and no target is set for jobs.

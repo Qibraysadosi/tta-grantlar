@@ -1,6 +1,6 @@
 # Partner Section: Practical AI and Digital Skills for Small Businesses in Tashkent Region
 
-> Status: DRAFT, not submitted. Written on 22 December 2026 and revised on 29 December 2026 for a Latvian applicant that has still to be found. The 2027 call has not been announced: conditions quoted here are those of 2026 [1], and every 2027 date is an assumption. The Ministry's regulations, questions and answers and application forms have not been read, so points marked "to be verified" depend on them. UZTIRA must complete the fields marked EGASI TO'LDIRADI (Uzbek for "owner to complete").
+> Status: DRAFT, not submitted. Written on 22 December 2026 and revised on 29 December 2026 for a Latvian applicant that has still to be found. The 2027 call has not been announced: conditions quoted here are those of 2026 [1], and every 2027 date is an assumption. The Ministry's regulations, questions and answers and application forms have not been read, so points marked "to be verified" depend on them.
 
 | | |
 |---|---|
@@ -74,7 +74,7 @@ Four figures show why we start with small businesses, and how each one shapes th
 - **Few are run by women.** A woman was the top manager in 12.3% of the firms surveyed; the regional average was 17.3% [3]. So women get at least half of the places, and childcare is in the budget.
 - **Most people are already online.** In 2024, 90% of the population used the internet [4]. That does not measure skill. So the course will not teach how to get online; it will teach how to check and use what comes back.
 
-**Limits of this evidence.** The World Bank survey covered 1,008 registered private firms with at least five employees and left out farming, finance, education and health. The smallest businesses, which we also want to reach, are not in it. It shows that small firms seldom train, not that their owners would come. We have no figure for active small businesses in Tashkent region. Before the application UZTIRA will ask ten owners the five questions listed in the Monitoring Plan (file 07): [EGASI TO'LDIRADI: main answers of the ten owners and the date].
+**Limits of this evidence.** The World Bank survey covered 1,008 registered private firms with at least five employees and left out farming, finance, education and health. The smallest businesses, which we also want to reach, are not in it. It shows that small firms seldom train, not that their owners would come. We have no figure for active small businesses in Tashkent region. Before the application UZTIRA will ask ten owners the five questions listed in the Monitoring Plan: [EGASI TO'LDIRADI: main answers of the ten owners and the date].
 
 ### 4.2 What already exists, and the gap
 
@@ -245,11 +245,11 @@ Justice authority that registered UZTIRA: [EGASI TO'LDIRADI: name]. Bank account
 - **An owner types customer data into AI.** Lesson 1 will start with this, and a test in which it happens will lose points.
 - **The chair's link to training centres raises doubt.** No role, no money, open disclosure, the lead on the panel.
 
-The full register is in the Risk Register (file 08).
+The full register is in the enclosed Risk Register.
 
 ## 14. Monitoring
 
-The entry and final tests take one hour: the owner prepares a document for the business with an AI tool and finds five mistakes planted in a text. Each of four criteria is worth 25 points: fit to the task, mistakes found, sources shown, personal data protected. After each round the independent expert will mark again, in mixed order and with names and dates hidden, the entry and final tests of everyone who took both; only these marks count for R2 and R3. At the entry test versions A and B will be handed out in turn, and each owner will take the other version at the end, so the version does not show which test is which. In December the coordinator will phone the 60 owners of rounds 1 and 2 (R6a counts the graduates among them); in April 2028 UZTIRA will phone all graduates, and those who do not answer will count as "not using". Everything will be broken down by sex, age group, disability and place. Definitions and decision rules are in the Monitoring Plan (file 07).
+The entry and final tests take one hour: the owner prepares a document for the business with an AI tool and finds five mistakes planted in a text. Each of four criteria is worth 25 points: fit to the task, mistakes found, sources shown, personal data protected. After each round the independent expert will mark again, in mixed order and with names and dates hidden, the entry and final tests of everyone who took both; only these marks count for R2 and R3. At the entry test versions A and B will be handed out in turn, and each owner will take the other version at the end, so the version does not show which test is which. In December the coordinator will phone the 60 owners of rounds 1 and 2 (R6a counts the graduates among them); in April 2028 UZTIRA will phone all graduates, and those who do not answer will count as "not using". Everything will be broken down by sex, age group, disability and place. Definitions and decision rules are in the Monitoring Plan.
 
 ## 15. After the project
 
@@ -278,7 +278,7 @@ ESTIMATE (TAXMINIY). EUR 1 = UZS 12,923.36 (Central Bank of Uzbekistan, 22 Decem
 - **Size.** One group of 15 more or fewer changes our part by €1,301. If the whole project is close to €40,000, six groups would leave the lead about €19,200. Four groups would cut our part to €18,199, but one business would then cost about €667 over the whole project.
 - **Not included:** an audit of our part, the lead's own costs and the survey of April 2028.
 
-Every line, its price and the split by payment route are in the budget (file 05).
+Every line, its price and the split by payment route are in the enclosed budget.
 
 ## 17. What we need from the lead, and when
 
@@ -311,7 +311,7 @@ Written so that the lead can paste them into the Ministry's form and shorten the
 
 ## Sources
 
-Opened on 22 December 2026, when our project database was compiled.
+Opened on 22 December 2026.
 
 1. Ministry of Foreign Affairs of Latvia, 2026 grant call. https://www.mfa.gov.lv/en/article/foreign-ministry-announces-grant-project-competition-support-development-cooperation-recipient-countries-selected-republic-latvia-2026
 2. Results of the 2026 call. https://lvportals.lv/dienaskartiba/390084-arlietu-ministrija-granta-projektu-konkursa-pieskir-finansejumu-attistibas-sadarbibas-projektiem-2026-gada-2026

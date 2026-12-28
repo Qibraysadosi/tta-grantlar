@@ -1,6 +1,6 @@
 # Cover Letter
 
-> **DRAFT — NOT SENT.** Yuborilmagan loyiha: faqat tashkilot rahbari o'zi yuboradi. No open call was visible on 22 December 2026. Before sending, check the new call's dates, amount and form, and recalculate the exchange rate. The amounts are ESTIMATES (TAXMINIY). Put contact details only in the copy you send, not in this public file.
+> **DRAFT — NOT SENT.**
 
 [EGASI TO'LDIRADI: date]
 

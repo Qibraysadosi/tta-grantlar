@@ -1,8 +1,8 @@
 # Xatlar: avval so'rov, keyin taklif
 
-> **YUBORILMAGAN.** Ikkalasi ham loyiha, faqat tashkilot rahbari o'zi yuboradi. Sana va chiquvchi raqam ikkala xatda: [EGASI TO'LDIRADI: sana va raqam, yuborish kuni]. Aloqa ma'lumoti faqat qog'oz nusxada, taklif shaklining 8-maydonidagidek yoziladi.
+> **YUBORILMAGAN.** Sana va chiquvchi raqam ikkala xatda: [EGASI TO'LDIRADI: sana va raqam, yuborish kuni].
 
-## 1-xat. Mablag' haqida so'rov (birinchi yuboriladi)
+## 1-xat. Mablag' haqida so'rov
 
 **Kimga:** Kambag'allikni qisqartirish va bandlik vazirligi
 **Mavzu:** tashabbusli loyiha uchun byudjetdan tashqari mablag' haqida
@@ -23,7 +23,7 @@ Assotsiatsiya raisi vaucher bilan o'qitadigan bir nechta o'quv markazi bilan bog
 Hurmat bilan,
 Shohrux Yerjanov, assotsiatsiya raisi
 
-## 2-xat. Kuzatuv xati (mablag' tasdiqlangach)
+## 2-xat. Kuzatuv xati
 
 **Kimga:** Kambag'allikni qisqartirish va bandlik vazirligi, jamoatchilik kengashi uchun
 **Mavzu:** «Vaucherdan ish joyigacha» tashabbusli loyihasi taklifi

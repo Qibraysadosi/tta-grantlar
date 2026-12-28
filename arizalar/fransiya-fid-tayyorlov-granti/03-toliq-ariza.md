@@ -2,7 +2,7 @@
 
 Preparing a pilot of vocational courses for remote districts of Uzbekistan
 
-> Status: DRAFT, not submitted. The preparation stage is closed at present: FID's [application platform](https://fundinnovation.wiin.io/en/applications/application) says "Reopening in 2027" [TEKSHIRILSIN: seen in search results only]. The application form (Word) and budget template (Excel) have not been opened; sections 4–9 follow the six equally weighted criteria in FID's [guidelines](https://back.fundinnovation.dev/uploads/FID_CALL_FOR_PROPOSAL_EN_maj_juillet_25_a101b574d9.pdf). All figures about the project are planning estimates (TAXMINIY). `EGASI TO'LDIRADI` means "owner to complete", `TEKSHIRILSIN` "to be checked".
+> Status: DRAFT, not submitted. Sections 4–9 follow the six equally weighted criteria in FID's [guidelines](https://back.fundinnovation.dev/uploads/FID_CALL_FOR_PROPOSAL_EN_maj_juillet_25_a101b574d9.pdf). All figures about the project are planning estimates (TAXMINIY). `EGASI TO'LDIRADI` means "owner to complete".
 
 | | |
 |---|---|
@@ -63,7 +63,7 @@ This is not a request to run courses. The test takes 7.5% of the budget in direc
 
 Online lessons are not new, and each other part is known on its own. What we want to try is the support that we did not see around the free lessons on e-kasb.uz: someone to ask, a practice day within reach, and proof of skill from outside the course. Video alone reaches many (90% of people used the internet in 2024: [World Bank, 2026](https://data.worldbank.org/country/uzbekistan)), but few seem to get to the end. A trainer sent to the district is paid for every hour again in each district.
 
-**What exists.** So far we have only taken a first look. Among what we saw, practical trades are taught mainly on e-kasb.uz, with one or two short courses in each. Four other platforms in Uzbek ([Uzbekcoders](https://www.it-park.uz/uz/itpark/news/yangi-onlayn-kurslar-platformasi), [Mohirdev](https://mohirdev.uz/), [Ochiq Kurs](https://ochiqkurs.uz/) and [Oson Studio](https://osonstudio.uz/buxgalteriya-kurs)) mostly teach information technology; the last has a free accounting course with exercises and a test. Whether they offer a mentor or practice has not been checked, so we do not claim to be first. Before applying we will bring the review to at least 15 courses [TEKSHIRILSIN: 12 more]. The research partner will check and sign it, because centres linked to our chair are developing a platform of their own (section 10). Where good open lessons exist, we would rather use them than film others (section 7).
+**What exists.** So far we have only taken a first look. Among what we saw, practical trades are taught mainly on e-kasb.uz, with one or two short courses in each. Four other platforms in Uzbek ([Uzbekcoders](https://www.it-park.uz/uz/itpark/news/yangi-onlayn-kurslar-platformasi), [Mohirdev](https://mohirdev.uz/), [Ochiq Kurs](https://ochiqkurs.uz/) and [Oson Studio](https://osonstudio.uz/buxgalteriya-kurs)) mostly teach information technology; the last has a free accounting course with exercises and a test. Whether they offer a mentor or practice has not been checked, so we do not claim to be first. Before applying we will bring the review to at least 15 courses. The research partner will check and sign it, because centres linked to our chair are developing a platform of their own (section 10). Where good open lessons exist, we would rather use them than film others (section 7).
 
 **What others could learn.** How much do a mentor and one practice day a week add to lessons that are already free? What does an hour of such a lesson cost in Uzbekistan once staff time is counted? Do small employers trust a mark given by an outsider? The answers will be published even if we stop.
 
@@ -97,11 +97,11 @@ The first four are about professionals and students, not unemployed adults, and 
 
 **Study design for the pilot.** What do a mentor and a weekly practice day add to the same free lessons? The main result would be the share of everyone drawn by lot who passes the test, also counting people who never start; use of the skill and paid work would come second. Our first calculation (two-sided 5% test, 80% power): if 25% pass with lessons alone and 50% with practice, 58 people in each group are enough, or about 113 with our own allowance for learners who share a group (groups of 20, correlation 0.05, both assumptions). But showing a rise in paid work from 5% to 10%, the level in our plan, takes 435 in each group, or 544 if one in five cannot be reached again. A pilot of about 300 learners therefore cannot prove an effect on jobs. That question belongs to FID's next stage.
 
-**Independence.** The research partner will be chosen by open call, will have no link to our chair or a training centre, and will be free to publish whatever it finds. Twelve indicators, with definitions and sources, are in `07`.
+**Independence.** The research partner will be chosen by open call, will have no link to our chair or a training centre, and will be free to publish whatever it finds. Twelve indicators, with definitions and sources, are in the monitoring plan.
 
 ## 6. Cost-effectiveness
 
-This is the weakest part of our case, so we show the figures as they are: our own planning estimates (TAXMINIY) in euros, with millions of soums in brackets. The calculation is in `05`.
+This is the weakest part of our case, so we show the figures as they are: our own planning estimates (TAXMINIY) in euros, with millions of soums in brackets. The calculation is in the budget.
 
 | Route, medium size; childcare and the yearly update of lessons included | Per starter | Per person who finishes | Per person in work after 6 months |
 |---|---|---|---|
@@ -116,13 +116,13 @@ The methodologist is not in these figures: at one day for each lesson, the first
 - For people who cannot reach a centre, the real alternative is the third row: the same hours taught nearby. Against it, our first round costs 19% more and a later round 14% less; our average cost falls below it in the third round of 300 learners. The margin is thin in two ways. Without a mentor the district course would cost EUR 208 per starter, and our later round would be only 9.9% cheaper. And the table lets half of the starters finish on both district routes, although people may finish more often when every hour is taught in person: our centre plan assumes 75%. Per person who finishes, our model stays cheaper only while fewer than about 55 in 100 starters would finish the district course without a mentor (58 with one). At 75 it would cost about a third more.
 - Against the full centre course, a person in work costs 33% more in the first round and only 4% less in a later one.
 - Everything rests on rates nobody has measured. We assume that half of our starters finish and one finisher in five is in work after six months; the centre plan assumes three in four and two in five. The courses differ too (50 hours against 240), and the centre plan was made for Tashkent, without long journeys.
-- **Jobs that would have come anyway.** The table counts everyone in work, also people who would have found work without a course. If that is 5% of starters on both routes, one additional person in work costs about EUR 3,750 in a later round of our model and EUR 2,340 in a centre; the centre is cheaper as soon as the share is above 0.6%. So we do not claim a cheap way to create jobs. Our claim is smaller: if about as many people finish, this may be the cheaper way to teach those whom no centre can reach, because the comparison with the district course does not change. The survey will replace the 5% with a measured figure (`07`).
+- **Jobs that would have come anyway.** The table counts everyone in work, also people who would have found work without a course. If that is 5% of starters on both routes, one additional person in work costs about EUR 3,750 in a later round of our model and EUR 2,340 in a centre; the centre is cheaper as soon as the share is above 0.6%. So we do not claim a cheap way to create jobs. Our claim is smaller: if about as many people finish, this may be the cheaper way to teach those whom no centre can reach, because the comparison with the district course does not change. The survey will replace the 5% with a measured figure (monitoring plan).
 
 **What we will measure:**
 
 - the real cost of an hour of finished lesson (our estimate, about EUR 222, leaves out the methodologist);
 - staff time per learner; the cost of a practice session, a test and childcare;
-- the job rate after centre courses: the research partner's team will call at least 60 people who finished one six or more months ago, at two centres, one linked to our chair and one not. The partner, not the centres, will draw the names (`07`).
+- the job rate after centre courses: the research partner's team will call at least 60 people who finished one six or more months ago, at two centres, one linked to our chair and one not. The partner, not the centres, will draw the names (monitoring plan).
 
 Our own job rate will still be an estimate: 24 people followed for eight weeks give only a first sign. The 60 calls will show the rate after centre courses to about 12 points either way, or about EUR 1,490 to 2,830 per person in work. That is too wide for a limit of 10%, so the cost rule uses no job rate; the comparison with the centre course will be published with its range.
 
@@ -145,15 +145,15 @@ The cost rule counts starters, because 24 people show a pass rate only roughly. 
 
 ## 7. Scale and financial sustainability
 
-**What gets cheaper.** Lessons will be made once and published under an open licence (CC BY 4.0) [TEKSHIRILSIN: lawyer, Uzbek law]. Any school, NGO or training centre could then open a group. With the lessons ready, one more group of 20 would cost about EUR 1,370 (UZS 17.7 million) before management costs and childcare.
+**What gets cheaper.** Lessons will be made once and published under an open licence (CC BY 4.0), once a lawyer has checked that Uzbek law allows it. Any school, NGO or training centre could then open a group. With the lessons ready, one more group of 20 would cost about EUR 1,370 (UZS 17.7 million) before management costs and childcare.
 
 **What does not.** Rooms, instructors and tests have to be paid for in every district, every time. Keeping one course up to date would cost about EUR 450 (UZS 5.8 million) a year. We will ask possible payers (the state voucher scheme, district administrations, employers, larger NGOs) whether, how much and on what terms they would pay for practice and tests. Nobody has agreed to anything so far. The survey report will turn the share of people who need such a course into a number for each of the three districts, using official population figures. A possible payer can then see how many learners it would pay for in a year, and at what price.
 
 **The path.** Today's concept of the pilot is 300 learners, five courses and five districts in 12 months, for about EUR 77,700 (UZS 1,004.0 million). A lessons-alone group of 150, with its tests, calls and research time, adds about EUR 6,200. A methodologist is not in our concept yet; at one day for each of 200 lessons, as in this budget, that is about EUR 11,600 more. The whole pilot would cost about EUR 95,500, within the EUR 200,000 ceiling — ESTIMATE (TAXMINIY).
 
-**Lessons and learners that already exist.** The shortest way to grow may be to add our support to courses people have already joined. e-kasb.uz, for example, has 12 videos on accounting. Each course we need not film would take about EUR 4,760 (UZS 61.5 million) off the first round, before the cost of adapting its lessons: videos on the three courses last about 17 minutes on average, and ours should take no more than six. This is a possibility, not an agreement: platform consent not yet sought, and we do not know who decides about the platform [TEKSHIRILSIN]. The budget still pays for 20 new lessons; how many must be filmed will be settled in month 3, and money left from filming will be used only as FID agrees.
+**Lessons and learners that already exist.** The shortest way to grow may be to add our support to courses people have already joined. e-kasb.uz, for example, has 12 videos on accounting. Each course we need not film would take about EUR 4,760 (UZS 61.5 million) off the first round, before the cost of adapting its lessons: videos on the three courses last about 17 minutes on average, and ours should take no more than six. This is a possibility, not an agreement: platform consent not yet sought, and we do not know who decides about the platform. The budget still pays for 20 new lessons; how many must be filmed will be settled in month 3, and money left from filming will be used only as FID agrees.
 
-Practice can grow in places that already have rooms and instructors, first the state vocational centres and mahalla training points named in section 1. On the district visits (months 2–5) we will list every such point in the three districts: does it work, who teaches there, what stands idle, who pays. If they can host a weekly group, the model can grow inside an existing state network, and the voucher scheme is the first payer to ask. If they already teach these subjects well, our model is not needed there. State rules on online courses and certificates could also block it [TEKSHIRILSIN: lawyer].
+Practice can grow in places that already have rooms and instructors, first the state vocational centres and mahalla training points named in section 1. On the district visits (months 2–5) we will list every such point in the three districts: does it work, who teaches there, what stands idle, who pays. If they can host a weekly group, the model can grow inside an existing state network, and the voucher scheme is the first payer to ask. If they already teach these subjects well, our model is not needed there. We have not yet checked with a lawyer whether state rules on online courses and certificates would block it.
 
 ## 8. Implementation
 
@@ -161,11 +161,11 @@ Practice can grow in places that already have rooms and instructors, first the s
 2. **Needs survey and review of existing courses** (months 1–3): at least 300 adults, from 10 mahallas in each district drawn by lot, about 10 adults in each, one from a household chosen by a fixed step, refusals counted; 30 workshops and small employers; report; subject of the module chosen.
 3. **Prototype** (months 3–8): one five-week module of 20 lessons, corrected after the test.
 4. **Test** (months 5–9): 24 people with the lessons, a mentor and practice, 24 with the same lessons alone.
-5. **Team training** (months 1–6): 8 days, 10 people; topics in `06`.
+5. **Team training** (months 1–6): 8 days, 10 people; topics in the implementation plan.
 6. **Measurement plan and cost model** (months 1–9): both reviewed from outside.
 7. **Decision and pilot application** (months 8–10).
 
-The subject will be chosen by demand in the survey and a practice place nearby. If good open lessons on it exist, we will ask to use them (section 7). The budget assumes that they do not, and that the subject is smartphone photography and video for small local businesses. Budget lines are in `05`, risks in `08`. No co-funding exists.
+The subject will be chosen by demand in the survey and a practice place nearby. If good open lessons on it exist, we will ask to use them (section 7). The budget assumes that they do not, and that the subject is smartphone photography and video for small local businesses. Budget lines are in the budget, risks in the risk register. No co-funding exists.
 
 **Start.** Under Cabinet of Ministers [Resolution No. 527](https://lex.uz/acts/-6627539) (2023), foreign funding above UZS 44 million (about EUR 3,400) a year from one source must, as a rule, be agreed with the justice authority before it arrives. We plan at least 45 days for this and will hold the open calls for the research partner and the methodologist then. Below UZS 440 million a state partner is not compulsory, but we will invite the regional employment office to discuss the survey report in month 3.
 
@@ -204,4 +204,4 @@ Only adults will take part, with written consent, and they may stop at any time.
 
 ## Sources
 
-Linked pages were opened on 22 December 2026, except the OECD list and the course platforms, checked on 29 December 2026 (course 12 only in search results), and the application platform and the five studies of distance learning, seen only in search results. UZTIRA documents, in Uzbek: [this model](../../konsepsiyalar/K08-ozbekcha-ochiq-onlayn-kasb-kurslari.md), [centre course](../../konsepsiyalar/K01-bepul-kasb-va-ishga-joylashtirish.md), [first look at online courses](../../konsepsiyalar/dalillar/onlayn-kurslar-korigi.md).
+Linked pages were opened on 22 December 2026, except the OECD list and the course platforms, checked on 29 December 2026 (course 12 only in search results), and the application platform and the five studies of distance learning, seen only in search results.

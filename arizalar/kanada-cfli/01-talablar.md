@@ -148,3 +148,21 @@ Quyidagilar — yozuvchining tanlovi. Egasi ularni tasdiqlaydi yoki o'zgartiradi
 [N]: https://lex.uz/acts/-6627539
 [T]: https://lex.uz/mact/-3775212
 [V]: https://lex.uz/docs/-7694451
+
+## Ichki eslatmalar (topshirilmaydi)
+
+Quyidagi fayllardan 2026-12-29 da ko'chirildi. Birinchi qatordagi «LOYIHA / DRAFT, yuborilmagan» sarlavhasi (02, 03, 04, 10) fayllarda qoldi: **yuborishdan oldin olinadi.**
+
+- 02, 03, 10, boshi: oxirgi qabul 2026-yil 30-aprelda yopilgan, keyingisi e'lon qilinmagan; matn 2026-yil shartlari bo'yicha 2027-yilga yozilgan. CFLI e'loni sahifasidan tekshiriladi.
+- 02, 03, boshi: ariza shakli va byudjet fayli portal ichida, ko'rilmagan.
+- 03, boshi: kvadrat qavsdagi EGASI TO'LDIRADI joylari yuborishdan oldin to'ldiriladi.
+- 02 (1-bo'lim), 03 (1- va 3-bo'lim), 10: vaucher qarorida bola qarovi, yo'lkira, asbob va mijoz haqida hech narsa topilmagan edi, bu tasdiqlanmagan. Matndan bu da'vo olib tashlandi. Bandlik bo'limidan va qaror matnidan tekshiriladi.
+- 03, 3-bo'lim: 341-son subsidiyasi asbob-uskunani kimga to'lashi aniqlanmagan, matndan «equipment» olib tashlandi. 341-son qaror matnidan tekshiriladi.
+- 03, 1.2; 04, Output 1.2: bolalar xonasiga ruxsat, sanitariya qoidasi va yosh chegarasi tasdiqlanmagan. Yuristdan yozma javob (09, 12-qator).
+- 03, 2.3: uch tomonlama vaucher shartnomasi shu qatnashchilarga qo'llanishi noma'lum. Markaz va bandlik bo'limidan so'raladi.
+- 03, 3.2; 04, Outcome 3: ro'yxatdan o'tishning amaldagi tartibi, solig'i va oila nafaqasiga ta'siri tekshirilmagan. Yurist va hisobchidan.
+- 05, «Total value of the project»: vaucher puli 440 mln so'mlik chegaraga kirishi noma'lum. Yuristdan.
+- 05, «Money needed before the first transfer»: bolaga qarovchi (carer) shartnomasida haqni o'tkazmadan keyin to'lash mumkinligi tasdiqlanmagan. Yuristdan.
+- 10, boshi: xat faqat 08-fayldagi besh shart bajarilganda yuboriladi (oxirgi xatboshi shunga bog'liq).
+- 10, boshi: yangi e'lon chiqqach mavzu, sana, summa va shakl solishtiriladi, kurs yangilanadi; hamma summa TAXMINIY.
+- 10, boshi: fayl ochiq, aloqa ma'lumoti faqat yuboriladigan nusxaga yoziladi.

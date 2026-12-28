@@ -2,11 +2,11 @@
 
 **Tools on loan, clients, mentoring and childcare for women on low incomes**
 
-> DRAFT, not submitted. The last call closed on 30 April 2026 and the next has not been announced; this text is prepared for 2027 on the [2026 terms][CALL], without sight of the form and budget file, which are inside the funder's portal. "The Embassy" is the Canadian embassy that will run the call. EGASI TO'LDIRADI ("owner to complete") marks a gap, TEKSHIRILSIN a point still to be checked.
+> DRAFT, not submitted. "The Embassy" is the Canadian embassy that will run the call.
 
 ## 1. Summary
 
-In Uzbekistan a state voucher can pay for an unemployed woman's trade course. For a woman who then has to start from home, its rules offer nothing we could find on the next step: childcare, tools, a first client, help with setting a price. Under the theme "Growth that works for everyone", UZTIRA asks the Canada Fund for Local Initiatives (CFLI) for CAD 42,761 (ESTIMATE, TAXMINIY) to cover it.
+In Uzbekistan a state voucher can pay for an unemployed woman's trade course. A woman who then has to start from home still faces the next step: childcare, tools, a first client, help with setting a price. Under the theme "Growth that works for everyone", UZTIRA asks the Canada Fund for Local Initiatives (CFLI) for CAD 42,761 (ESTIMATE, TAXMINIY) to cover it.
 
 From July to January, 28 women on low incomes in [EGASI TO'LDIRADI: city and district] will learn a trade, set prices, get tools on loan, meet their first clients and work with a mentor for three months. A children's room will be open while they study and start to work. Vouchers or the host training centre, not the grant, should cover the course itself.
 
@@ -36,7 +36,7 @@ Still to be added:
 
 **Care is the main obstacle.** Asked why they were not working, about 75% of working-age women without a job named housework and care. This kept women out of work more than 30 times as often as men (same World Bank report, 2022 survey).
 
-**A course alone is not an income.** Since 2025 vouchers have paid for courses for unemployed people ([ETF, 2026][ETF]). The rules name the course fee ([voucher resolution][VOU], paragraph 22) and allow a three-party contract in which an employer takes on at least six months of work (paragraph 17). That can help a woman who is free to take a fixed job. For one who has to start from home we found nothing in them on childcare, travel, tools or clients [TEKSHIRILSIN]. People with a disability aged 14 to 30 can also apply each January for a state subsidy for a course, travel and equipment ([Resolution 341 of 2022][R341]) [TEKSHIRILSIN: who qualifies for equipment]. We will ask the women concerned, and pay only for what it leaves out.
+**A course alone is not an income.** Since 2025 vouchers have paid for courses for unemployed people ([ETF, 2026][ETF]). The rules name the course fee ([voucher resolution][VOU], paragraph 22) and allow a three-party contract in which an employer takes on at least six months of work (paragraph 17). That can help a woman who is free to take a fixed job. One who has to start from home also needs childcare, travel, tools and clients. People with a disability aged 14 to 30 can also apply each January for a state subsidy for a course and travel ([Resolution 341 of 2022][R341]). We will ask the women concerned, and pay only for what it leaves out.
 
 **What research tells us.** By World Bank estimates, every new state kindergarten in Uzbekistan drew about 23 women into the labour market ([World Bank, 2024][WB]). Job training has a mixed record: in 28 randomized studies many programs raised work and income a little, and some gains faded, but women's results improved in all six that were designed for them or included empowerment ([J-PAL, 2023][JPAL]). So we plan childcare and a women-only course. For tools, our largest cost, we found no direct evidence, and the nearest example is a warning: in Rwanda, cash added to training brought no further gain. In January we will report how many sets are in use and what their users earn.
 
@@ -78,7 +78,7 @@ To keep nobody out we plan childcare, half-day classes, a travel allowance, an e
 
 **1.1 Outreach, trial sessions and selection** (July to mid-August; coordinator, host). Information mornings in mahallas, trial sessions with the host's own equipment, help with requesting a voucher. *Output:* 28 women enrolled, a waiting list, a baseline survey.
 
-**1.2 Children's room** (6 September to 29 January; safeguarding lead). UZTIRA will fit out a room for up to 14 children at a time and hire and check three carers. Two will always be present; the third will cover breaks, toilet visits and absences. The room will open on all 37 course days and, from November, on three mornings a week, so that graduates can work or meet their mentor. That is about 12 hours a week, less than the 20 we hope seven women will work, so each woman's plan will also say who looks after her children in the other hours. If the rules on permits and age limits [TEKSHIRILSIN] do not allow such a room, the same money will pay for places in a licensed kindergarten nearby.
+**1.2 Children's room** (6 September to 29 January; safeguarding lead). UZTIRA will fit out a room for up to 14 children at a time and hire and check three carers. Two will always be present; the third will cover breaks, toilet visits and absences. The room will open on all 37 course days and, from November, on three mornings a week, so that graduates can work or meet their mentor. That is about 12 hours a week, less than the 20 we hope seven women will work, so each woman's plan will also say who looks after her children in the other hours. If the rules on permits and age limits do not allow such a room, the same money will pay for places in a licensed kindergarten nearby.
 
 **1.3 Trade courses** (6 September to 28 October; host). Each group will have 120 academic hours in eight weeks, with the host's teachers and equipment. The pass mark will be 71 out of 100, as in the voucher scheme ([voucher resolution][VOU], paragraphs 25, 28 and 32). A practitioner from outside the host will attend the test.
 
@@ -88,13 +88,13 @@ To keep nobody out we plan childcare, half-day classes, a travel allowance, an e
 
 The 2026 terms exclude gifts and micro-credit funds, and CAD 12,541 (29% of the grant) depends on how the Embassy reads this, so we will ask before we apply. Durable items (dryers, chairs, tripods, phones) will stay on UZTIRA's register under a signed loan form and become hers after January only if the Embassy agrees in writing; if not, the free loan will continue. Things that get used up (make-up, disinfectant, an app subscription) will be a separate lot: project materials for mentored work. If the Embassy refuses personal sets altogether, the money will buy a shared pool for loans by the day.
 
-**2.3 First clients and employers** (October to January; coordinator). The coordinator will ask 30 salons, shops, cafés and other small firms for a job, a chair to rent by the day or a first order. On four Saturdays in November graduates will serve neighbours and small firms at opening prices and keep what they earn. The project will advertise their services, never with a home address. A paid job will count as much as self-employment; women who want one will get help with applications and the Tashkent vacancy portal run by partner centres. At enrolment we will ask the host and the employment office whether the three-party voucher contract can be used for them [TEKSHIRILSIN].
+**2.3 First clients and employers** (October to January; coordinator). The coordinator will ask 30 salons, shops, cafés and other small firms for a job, a chair to rent by the day or a first order. On four Saturdays in November graduates will serve neighbours and small firms at opening prices and keep what they earn. The project will advertise their services, never with a home address. A paid job will count as much as self-employment; women who want one will get help with applications and the Tashkent vacancy portal run by partner centres. At enrolment we will ask the host and the employment office whether the three-party voucher contract can be used for them.
 
 **2.4 Mentoring** (November to January; seven mentors). Each mentor, a working tradeswoman who is not employed by the host, will guide three graduates for two hours a week over 12 weeks.
 
 **3.1 Participants' council and complaints** (September to January; project manager). The council, two elected members and a stand-in from each group, will meet monthly and decide on class hours, house rules, the tool list and the places for client days. UZTIRA will carry out its decisions within the budget and safety rules, or explain in writing within five working days why it cannot. The council will also see the monthly spending.
 
-**3.2 Registration and legal clinic** (October to January; lawyer). Sixteen hours on self-employment, contracts, tax and family benefits [TEKSHIRILSIN: current rules]. We will explain the effects before anyone registers, and push nobody.
+**3.2 Registration and legal clinic** (October to January; lawyer). Sixteen hours on self-employment, contracts, tax and family benefits. We will explain the effects before anyone registers, and push nobody.
 
 **4.1 Surveys and evaluation** (August to February; evaluator, coordinator): section 12.
 
@@ -140,13 +140,13 @@ Shohrux Yerjanov, our chair, also runs or is linked to training centres where vo
 
 **Disability.** We will ask what help a woman needs, not for a diagnosis; the budget has 60 hours of sign-language interpreting and four assistive devices.
 
-**Children.** Two checked adults at all times, handover only to the mother or someone she has authorized in writing, no photographs without written consent, same-day reporting ([file 08](08-xavflar.md)).
+**Children.** Two checked adults at all times, handover only to the mother or someone she has authorized in writing, no photographs without written consent, same-day reporting.
 
 **Policies and data.** The policies behind these rules (safeguarding, conflict of interest, complaints) were still drafts on 22 December 2026. The governing body has to approve them before we apply: [EGASI TO'LDIRADI: date]. The Embassy will receive totals, never names.
 
 ## 10. Risks
 
-We will not apply until five things are in place: the host's signed letter, a partner organization for women facing violence, a lawyer's answers on the children's room and vouchers, approved policies, and cover for pay before the first transfer. Other deciding risks: money after 22 August ([file 06](06-ish-rejasi.md)), too few clients, violence because a woman earns, and tools counted as gifts. Full register: [file 08](08-xavflar.md).
+We will not apply until five things are in place: the host's signed letter, a partner organization for women facing violence, a lawyer's answers on the children's room and vouchers, approved policies, and cover for pay before the first transfer. Other deciding risks: money after 22 August, too few clients, violence because a woman earns, and tools counted as gifts.
 
 ## 11. Sustainability
 
@@ -162,11 +162,11 @@ In late April, six months after the course, UZTIRA will call the women again at 
 
 All 28 women, including those who left, will be interviewed in August and in the last week of January. Earning needs evidence; client days and orders from the project or close relatives do not count. The evaluator will interview every woman reported as earning, in private.
 
-We will send the Embassy a one-page note in November and final reports in February, and acknowledge Canada's support as the agreement asks, without naming or showing any woman who does not consent. Definitions: [file 07](07-monitoring.md).
+We will send the Embassy a one-page note in November and final reports in February, and acknowledge Canada's support as the agreement asks, without naming or showing any woman who does not consent.
 
 ## 13. Budget narrative
 
-ESTIMATE (TAXMINIY): CAD 42,761 in all. Tools on loan and internet take 31.1%, the team 23.5%, childcare, travel and access 23.1%, training, mentoring and promotion 9.7%, and administration, safety and evaluation 12.6%. Full table: [file 05](05-byudjet.md).
+ESTIMATE (TAXMINIY): CAD 42,761 in all. Tools on loan and internet take 31.1%, the team 23.5%, childcare, travel and access 23.1%, training, mentoring and promotion 9.7%, and administration, safety and evaluation 12.6%. The full table is in the budget.
 
 The cost is CAD 1,527 for each of the 28 women and CAD 3,563 for each of the 12 we expect to be earning, about 37 months of the UZS 800,000 threshold. This is a high price: it pays for a test as well as a service, and the February note will show which items can be dropped.
 

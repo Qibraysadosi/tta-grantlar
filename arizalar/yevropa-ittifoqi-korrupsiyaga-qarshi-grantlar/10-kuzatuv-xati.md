@@ -1,6 +1,6 @@
 # Kuzatuv xati
 
-> **LOYIHA — YUBORILMAGAN.** Nizom kuzatuv xatini so'ramaydi: bu — ikki shakl ilova qilinadigan e-pochta xatining matni. Xatni faqat tashkilot rahbari yuboradi. Manzil yangi e'londan olinadi (2026-yilgi nizom va e'londa manzillar farq qilgan). Xatda tashkilot nomi bor: uni loyiha fayliga qo'shmang. Summa TAXMINIY.
+> **LOYIHA — YUBORILMAGAN.** Summa TAXMINIY.
 
 **Kimga:** korrupsiyaga qarshi kichik grantlar tanlovi kotibiyatiga
 
@@ -25,5 +25,3 @@ Hurmat bilan,
 
 Shohrux Yerjanov, rais
 O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA)
-
-Telefon va e-pochta faqat yuboriladigan nusxaga yoziladi.

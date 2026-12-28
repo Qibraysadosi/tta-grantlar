@@ -1,6 +1,6 @@
 # Letter to a Possible Lead Applicant
 
-> DRAFT — NOT SENT. Yuborilmagan loyiha: faqat tashkilot rahbari o'zi yuboradi. Yuborishdan oldin xatdagi, 02 va 05 dagi bo'sh joylarni to'ldiring, «TAXMINIY» so'zini oling («ESTIMATE» qoladi) va shu izohni o'chiring.
+> DRAFT — NOT SENT.
 
 [EGASI TO'LDIRADI: date]
 

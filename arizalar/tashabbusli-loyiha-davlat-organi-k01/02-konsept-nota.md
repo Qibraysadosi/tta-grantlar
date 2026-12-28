@@ -1,6 +1,6 @@
 # «Vaucherdan ish joyigacha»: bir betlik qisqa taklif
 
-> **LOYIHA — TOPSHIRILMAGAN.** Shaklda bunday bet so'ralmagan, u vazirlik bilan birinchi suhbat uchun. Summa va maqsadlar — TAXMINIY.
+> **LOYIHA — TOPSHIRILMAGAN.** Summa va maqsadlar — TAXMINIY.
 
 | | |
 |---|---|

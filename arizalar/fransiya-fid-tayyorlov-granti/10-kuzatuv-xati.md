@@ -1,6 +1,6 @@
 # Cover Letter
 
-> **DRAFT — NOT SENT.** Only the head of the association may review, sign and send this letter. It cannot be sent yet: the preparation stage is closed, and FID's application platform says it will reopen in 2027. The application goes through FID's online form; the letter is needed only if the form allows an attachment or FID asks for one. Write contact details in the copy you send, not in this public file. All amounts and dates are estimates (TAXMINIY).
+> **DRAFT — NOT SENT.** All amounts and dates are estimates (TAXMINIY).
 
 [EGASI TO'LDIRADI: date]
 

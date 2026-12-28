@@ -1,6 +1,6 @@
 # Concept Note: An Accessible Digital Learning Room for Young People with Disabilities
 
-> DRAFT for a first consultation with the Embassy. Not sent. No call has been announced.
+> DRAFT for a first consultation with the Embassy. Not sent.
 
 | | |
 |---|---|

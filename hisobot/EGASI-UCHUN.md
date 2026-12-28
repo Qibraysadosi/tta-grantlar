@@ -143,7 +143,7 @@ Xatda o'rinlar, xona, trener vaqti va zinasiz kirish yoziladi ([namuna](../tashk
 - **Vaqt:** xatga 1 soat, uchrashuvga 2 soat.
 - **Nima ochadi:** Yaponiya elchixonasi va Bandlik vazirligi arizalariga kerakli hamkorni.
 
-Ikkitasidan boshlang: eshitmaydiganlar tashkiloti va nogironligi bor tadbirkor ayollarning viloyat assotsiatsiyasi. Aniq nomi va aloqasini Nurafshondagi «NNT va do'stlik uyi»dan so'rang. [Tayyor xatni](../arizalar/awesome-foundation/10-kuzatuv-xati.md) ikkalasiga bir kunda yuboring. Oldin xatdagi sanalarni yangilang va uning boshida yozilgan ikki savolga qaror qiling.
+Ikkitasidan boshlang: eshitmaydiganlar tashkiloti va nogironligi bor tadbirkor ayollarning viloyat assotsiatsiyasi. Aniq nomi va aloqasini Nurafshondagi «NNT va do'stlik uyi»dan so'rang. [Tayyor xatni](../arizalar/awesome-foundation/10-kuzatuv-xati.md) ikkalasiga bir kunda yuboring. Oldin ikki narsani hal qiling: necha soat haqsiz yordam berasiz (hisobimizcha 30 soatcha) va eshitmaydigan rahbarning arizaga ketadigan 4 soatiga haq to'laysizmi (400 ming so'mcha, TAXMINIY).
 
 Birga qilinadigan birinchi ish — [1 000 dollarlik ariza](../arizalar/awesome-foundation/00-xulosa-uz.md), 1–10-fevral. 120 tadan bittasi yutadi: asosiy foydasi pul emas, tanishuv.
 

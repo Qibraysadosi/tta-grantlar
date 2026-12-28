@@ -133,6 +133,7 @@ Tayyor shakllar bor: kovorking natijalari, jamoa ma'lumoti, markaz xati, bayonno
 - Javob (tashkilot ham bera oladimi):
 - Javob (ayol o'zi bersa, uch kishiga kiradimi):
 - Javob (shakl va ish hujjati):
+- Javob (qaysi kuni so'raldi va bo'limning qaysi lavozimidagi xodim aytdi; ism yozilmaydi):
 - Javob (qaysi mahalla):
 
 ### 23. Vakansiyalar portalini xalqaro mukofotga kim topshiradi: markazmi yoki assotsiatsiya?

@@ -105,3 +105,19 @@ Sanalar — bizning taklif. Keyingi tanlov ham may oyida e'lon qilinadi degani t
 
 [elon]: https://www.undp.org/uzbekistan/news/gef-small-grants-programme-sgp-uzbekistan
 [iz]: https://www.undp.org/node/609711
+
+## Ichki eslatmalar
+
+- 02, 03, 04, 10 boshidagi DRAFT sarlavhasi: yuborishdan oldin olinadi.
+- 03 sarlavhasi: matn 22.12.2026 da yozilgan, o'shanda ochiq tanlov tasdiqlanmagan va dasturning o'z shakli ko'rilmagan — e'lon chiqqach shakl bilan solishtiring.
+- 10 xati: faqat tashkilot rahbari o'zi yuboradi; faqat tanlov ochiq bo'lganda va xatda ilova qilinadi deb nomlangan har bir hujjat mavjud bo'lganda.
+- 02 4-bo'lim, 03 5-bo'lim, 04: joy uchun quyosh unumi (Y) va O'zbekiston emissiya koeffitsientlari (k1, k2) tasdiqlanmagan — rasmiy manbadan olinadi; 03 5-bo'limga kWh raqami topshirishdan oldin qo'shiladi.
+- 04 formulalar jadvali: isitish gradus-kunlari (h) uchun rasmiy ob-havo ma'lumoti manbasi tanlanmagan.
+- 03 5-bo'lim: eski lyuminestsent lampalarni qabul qiluvchi vakolatli tashkilot aniqlanmagan.
+- 03 6.2-bo'lim: o'qitishdagi kuchlanish chegarasi qiymati aniqlanmagan — milliy elektr xavfsizligi qoidalaridan.
+- 03 6.2-bo'lim: balandlikda ishlash uchun ruxsatnoma va tibbiy ko'rik talablari tasdiqlanmagan — rasmiy qoidalardan.
+- 03 7-bo'lim: bu toifadagi foydalanuvchi uchun rasmiy elektr tarifi tekshirilmagan.
+- 03 7-bo'lim: «Solar Home» dasturi (kWh uchun 1 000 so'm) hozir ishlayaptimi va jamoat binosini qabul qiladimi — rasmiy manbadan tekshiriladi.
+- 03 10-bo'lim: SGP grantini to'laydigan tashkilot Adliya vazirligining rasmiy ro'yxatida bormi — tekshirilmagan. Natura hissasi qanday hisoblanishini yurist tasdiqlaydi.
+- 05 «Not included»: tarmoqqa ulanish haqi va uni kim to'lashi tasdiqlanmagan — tarmoq korxonasidan.
+- 05 «Not included»: balandlikda ishlash tibbiy ko'rigi va ruxsatnomalari majburiymi — tasdiqlanmagan; majburiy bo'lsa, xarajat topshirishdan OLDIN byudjetga qo'shiladi.

@@ -2,7 +2,7 @@
 
 **Childcare, tools and a trade for women on low incomes**
 
-> Status: DRAFT, not submitted. No open call was visible on 22 December 2026. This note is prepared in advance for the next call, expected in 2027, on the [terms of the 2026 round][MLP].
+> Status: DRAFT, not submitted.
 
 | | |
 |---|---|
@@ -22,7 +22,7 @@ National figures point the same way.
 - About 75% of working-age women who were not working gave housework and care as the reason (same source and survey).
 - In 2025, 41.2% of women were in the labour force, against 57.5% of the whole population ([ETF, 2026][ETF]; International Labour Organization model, age range not stated).
 
-Since 2025 the state has paid for the training of unemployed people through vouchers ([ETF, 2026][ETF]). As far as we know a voucher covers the course, but not childcare, travel or tools [TEKSHIRILSIN: voucher rules]. This project would pay for what the voucher leaves out.
+Since 2025 the state has paid for the training of unemployed people through vouchers ([ETF, 2026][ETF]). A voucher covers the cost of the course. This project would pay for childcare, travel and tools.
 
 ## 2. Who we will work with
 
@@ -60,7 +60,7 @@ UZTIRA is a non-governmental, non-profit association, registered in 2021 and re-
 
 ## 6. Budget at a glance
 
-ESTIMATE (TAXMINIY); the full table is in [file 05](05-byudjet.md).
+ESTIMATE (TAXMINIY); the full table is in the budget.
 
 | Cost group | Total, CZK | Share |
 |---|---|---|

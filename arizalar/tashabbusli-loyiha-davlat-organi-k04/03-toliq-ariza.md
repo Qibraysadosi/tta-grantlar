@@ -1,6 +1,6 @@
 # «Hamkorlik maydoni»ni 12 oy ushlab turish va nodavlat notijorat tashkilotlariga maslahat xizmati
 
-> **LOYIHA — TOPSHIRILMAGAN.** Tashabbusli loyiha taklifi. Kvadrat qavsdagi joylarni ariza beruvchi to'ldiradi. Hamma summa va maqsad — TAXMINIY reja.
+> **LOYIHA — TOPSHIRILMAGAN.** Tashabbusli loyiha taklifi. Hamma summa va maqsad — TAXMINIY reja.
 
 Taklif «Ijtimoiy sheriklik to'g'risida»gi Qonunning [21-moddasi][qonun] va Vazirlar Mahkamasining [135-son nizomi][n135] (keyingi o'rinlarda — nizom), 30²–30⁵-bandlar asosida beriladi. Matn ikki qismdan iborat:
 

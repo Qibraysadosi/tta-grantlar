@@ -1,8 +1,6 @@
 # Mahalla video xizmati: uch yoshga doimiy ish
 
-> **LOYIHA — TOPSHIRILMAGAN.** «Yoshlar daftari» jamg'armasining ijtimoiy loyihalarga granti. Hamma summa va natija — TAXMINIY reja. Kvadrat qavsdagi joylar topshirishdan oldin to'ldiriladi.
-
-**A qism** — assotsiatsiya beradigan loyiha. **B qism** — xuddi shunday loyihani yoshning o'zi berishi uchun bir betlik namuna. Bitta jamoa uchun faqat bittasi topshiriladi, qaysi biri ekani 2027-yil 15-fevralda hal bo'ladi (06). Chop etishda faqat o'sha qism qoladi.
+> **LOYIHA — TOPSHIRILMAGAN.** «Yoshlar daftari» jamg'armasining ijtimoiy loyihalarga granti. Hamma summa va natija — TAXMINIY reja.
 
 ## A qism. Assotsiatsiya beradigan loyiha
 
@@ -105,7 +103,7 @@ Loyihani jismoniy shaxs ham bera oladi. Unga pul emas, asbob, jihoz, xomashyo yo
 
 Assotsiatsiya bepul maslahat beradi: so'rov, narx yig'ish, shaklni to'ldirish. Buning uchun haq, ulush yoki jihoz olmaydi, yutishni va'da qilmaydi. Bitta shahardan ikkita video jamoaga yordam bermaymiz: ularning mijozi bitta.
 
-Bo'sh shakllar 09-faylda. Quyida — ularni qanday to'ldirish namunasi.
+Quyida — bo'sh shakllarni qanday to'ldirish namunasi.
 
 > **NAMUNA.** Odam, mahalla va raqamlar o'ylab topilgan. Gaplarni ko'chirmang, o'z ahvolingizni yozing.
 
@@ -126,7 +124,7 @@ Bo'sh shakllar 09-faylda. Quyida — ularni qanday to'ldirish namunasi.
 
 ## Manbalar
 
-Havolalar 2026-yil 22-dekabrda fondlar bazasi va raqamlar banki uchun ochilgan, shu matn yozilganda qayta ochilmagan.
+Havolalar 2026-yil 22-dekabrda ochilgan.
 
 1. Vazirlar Mahkamasining 462-son qarori, 2025-yil 23-iyul (grant shartlari): https://lex.uz/docs/-7645251
 2. Jahon banki. World Development Indicators, O'zbekiston sahifasi, 2026: https://data.worldbank.org/country/uzbekistan

@@ -1,6 +1,6 @@
 # Full Proposal: An Accessible Digital Learning Room for Young People with Disabilities
 
-> Status: DRAFT, not submitted. No call has been announced; the first step is a consultation with the Embassy. The official form has not been seen; the usual order of a small-grant proposal is followed. EGASI TO'LDIRADI ("owner to complete") marks a field for the applicant, TEKSHIRILSIN ("to be checked") an open point. All amounts are ESTIMATES (TAXMINIY).
+> Status: DRAFT, not submitted. EGASI TO'LDIRADI ("owner to complete") marks a field for the applicant. All amounts are ESTIMATES (TAXMINIY).
 
 ## 1. Summary
 
@@ -32,7 +32,7 @@ To be added:
 
 **What exists.** Under Cabinet of Ministers Resolution No. 341 of 21 June 2022 the state pays for courses in IT, languages and trades for 500 young people with disabilities a year nationwide. Each chooses a private training provider entitled to teach the course. Applications open on 10 January and are met in the order received until the 500 places are taken ([text][R341]). Training centres run by or linked to our chair teach IT (artificial intelligence) and English to people aged 18 to 30 under this resolution. That is their work, not UZTIRA's.
 
-**What is missing.** As far as we have read, the payment covers tuition, travel and accommodation. The same resolution has a second subsidy, for one person's tools and equipment, but nobody can receive both [TEKSHIRILSIN: what it may buy]. Neither adapts a building or equips a shared room.
+**What is missing.** As far as we have read, the payment covers tuition, travel and accommodation. The same resolution has a second subsidy, for one person's tools and equipment, but nobody can receive both; we have not checked what it may buy. As far as we have read, neither adapts a building or equips a shared room.
 
 Access works as a chain: a ramp, a wide door, a desk at the right height and an adapted toilet for a wheelchair user; a screen reader for a blind learner; captions and a visible alarm for a deaf one. If one link is missing, even a free course is out of reach.
 
@@ -42,7 +42,7 @@ Access works as a chain: a ramp, a wide door, a desk at the right height and an 
 2. talk to at least ten young people with disabilities: [EGASI TO'LDIRADI: number, main obstacles, how many would come];
 3. ask the district social services how many registered people with disabilities aged 18 to 30 live there: [EGASI TO'LDIRADI: number, source, date]. The state pays for one course per person, so five years will need about 152 different learners (19 groups × 8). If there are too few, we will choose a larger district or invite neighbouring ones.
 
-**Why this programme.** It has met similar needs in Uzbekistan: equipment for a boarding school for visually impaired children in Qarshi (2018) and an association of visually impaired people (2023) ([list][LIST]). We understand human security as the safety, dignity and independence of each person [TEKSHIRILSIN: the Embassy's own wording]. Here it means that people can enter, use the toilet and leave in an emergency without being carried, can study without someone else reading the screen to them, and have a real say: testers with disabilities can refuse to let the room open.
+**Why this programme.** It has met similar needs in Uzbekistan: equipment for a boarding school for visually impaired children in Qarshi (2018) and an association of visually impaired people (2023) ([list][LIST]). We understand human security as the safety, dignity and independence of each person. Here it means that people can enter, use the toilet and leave in an emergency without being carried, can study without someone else reading the screen to them, and have a real say: testers with disabilities can refuse to let the room open.
 
 ## 4. Target groups and selection
 
@@ -57,7 +57,7 @@ We assume a three-month course of 40 class days. The room could take 60 learners
 
 Open practice could also be open to every adult with a disability, with priority for those aged 18 to 30: proposed, to be confirmed by [EGASI TO'LDIRADI: the governing body, yes or no]. Users over 30 and people who join online are not in the table.
 
-**Rules.** Announcements will describe the building and ask what each person needs to take part, never for a diagnosis. If too many people qualify, course places will be drawn by lot. Open practice will be free, with no certificate needed. As far as we have read, the state does not pay for people registered with psychiatric or drug-treatment services ([text][R341]) [TEKSHIRILSIN: compare with the original]. They will be able to use open practice like everyone else, and we will not ask about such registration.
+**Rules.** Announcements will describe the building and ask what each person needs to take part, never for a diagnosis. If too many people qualify, course places will be drawn by lot. Open practice will be free, with no certificate needed. As far as we have read, the state does not pay for people registered with psychiatric or drug-treatment services ([text][R341]). They will be able to use open practice like everyone else, and we will not ask about such registration.
 
 ## 5. Goal, objectives and results
 
@@ -67,7 +67,7 @@ Open practice could also be open to every adult with a disability, with priority
 
 **Outcome 2 (years 1 to 5).** People with disabilities will use the room (targets in section 12).
 
-Outputs by activity: [file 04](04-mantiqiy-ramka.md).
+Outputs by activity are in the Logical Framework.
 
 **No promise of jobs.** Finding work also depends on the course, the employer and the person. People who finish a course will be reported as the training provider's result, not ours.
 
@@ -81,11 +81,11 @@ As a rule, foreign funding above 100 base calculation units a year from one sour
 
 **1.3 Equipment and power (months 2–8).** Each of the ten learner places will have a laptop with a free screen reader, a 24-inch monitor, keyboard, mouse and headset; four desks will be electric and height-adjustable, six fixed with knee space. The trainer will have an electric desk, a laptop and a large screen for captions. Shared devices: two licences for advanced screen-reader and magnifier software, an electronic magnifier, three large-key keyboards, a portable hearing system, three sets of alternative mice, switches and key guards, and a camera and speaker set for people joining from home. A battery will give about four hours of power.
 
-**1.4 Accessibility check (months 8–9).** The testers will travel from the bus stop to the desk, work for an hour, use the toilet and leave when the fire alarm sounds. Of the 15 points in our draft checklist, seven are critical for this room: entrance, doors, ground floor, desks and aisles, toilet, a screen reader that reads Uzbek, and a tested step-free way out with a named helper. Before the open call the engineer will add measurements: door width, ramp slope, turning space [TEKSHIRILSIN: building code].
+**1.4 Accessibility check (months 8–9).** The testers will travel from the bus stop to the desk, work for an hour, use the toilet and leave when the fire alarm sounds. Of the 15 points in our draft checklist, seven are critical for this room: entrance, doors, ground floor, desks and aisles, toilet, a screen reader that reads Uzbek, and a tested step-free way out with a named helper. Before the open call the engineer will check the building code and add measurements: door width, ramp slope, turning space.
 
 **2.1 Place, use agreement and opening (months 2 and 10).** The place will be chosen before the application, through an open call of at least 14 days on uztira.uz, through the district administration and organisations of people with disabilities. If only linked centres reply, the Embassy will be told before a choice is made. The place must offer:
 
-- a ground-floor room of about 45 m² (own estimate), a toilet on the same floor that can be adapted, an entrance door that a wheelchair can pass, and a step-free way out that needs no lift, because lifts stop in a fire or a power cut. The grant will buy one ramp, so if the building code asks for a second exit [TEKSHIRILSIN], it must already be step-free;
+- a ground-floor room of about 45 m² (own estimate), a toilet on the same floor that can be adapted, an entrance door that a wheelchair can pass, and a step-free way out that needs no lift, because lifts stop in a fire or a power cut. The grant will buy one ramp, so if the building code asks for a second exit, it must already be step-free;
 - free use for five years from the opening, and the building owner's written consent to the works;
 - electricity, internet, cleaning, repairs, and a room assistant for twelve hours a week (section 11);
 - a list of the equipment it already has and who paid for it.
@@ -133,7 +133,7 @@ Proposed, to be confirmed by [EGASI TO'LDIRADI: the chair and the centre, in wri
 
 ## 10. Risks
 
-Main risks ([full register](08-xavflar.md)):
+Main risks (the full list is in the Risk Register):
 
 1. **Experience and audited accounts are required** (section 2).
 2. **The project is seen as a gift to the chair's centre** (section 8).
@@ -171,11 +171,11 @@ A linked host will pay its part from its own income; in an independent place the
 
 Each time at least half of the users should be women, 7 of 7 critical points and at least 13 of 15 in all should be met, and at least 80% of users should manage on their own or with the help they choose.
 
-A governing-body member other than the chair and the partner's inspector will check the room each year. The Embassy will receive an interim note in month 6, a final report in month 12, and one-page notes after years 1, 2 and 5. By month 12 we expect to report the opening and at least 8 people who have come three times or more, for open practice or a course; a state-paid group may start later ([file 06](06-ish-rejasi.md)). The donor plate will follow the Embassy's form. Definitions: [file 07](07-monitoring.md).
+A governing-body member other than the chair and the partner's inspector will check the room each year. The Embassy will receive an interim note in month 6, a final report in month 12, and one-page notes after years 1, 2 and 5. By month 12 we expect to report the opening and at least 8 people who have come three times or more, for open practice or a course; a state-paid group may start later (see the Work Plan). The donor plate will follow the Embassy's form. Definitions are in the Monitoring Plan.
 
 ## 13. Budget narrative
 
-ESTIMATE (TAXMINIY). No supplier has been asked for a price yet. Twenty of the 23 prices, 72.4% of the request, are our own estimates; the other three come from our internal list of estimates. Two independent quotes for each line will replace them before the application. Full table: [file 05](05-byudjet.md).
+ESTIMATE (TAXMINIY). No supplier has been asked for a price yet. Twenty of the 23 prices, 72.4% of the request, are our own estimates; the other three come from our internal list of estimates. Two independent quotes for each line will replace them before the application. The full table is in the Budget.
 
 The request: computers and network USD 11,326 (42.6%), assistive devices and software 3,818 (14.4%), accessible furniture 3,698 (13.9%), access works 4,474 (16.8%), backup power and wiring 2,319 (8.7%), installation and marking 952 (3.6%).
 

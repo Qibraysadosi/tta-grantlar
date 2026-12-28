@@ -1,6 +1,6 @@
 # Short description: In Our Hands
 
-> DRAFT, not submitted. As far as we know, the form does not ask for a concept note. This is a 150-word version for a summary box, or for a partner who wants to see the idea first. The lead confirms the name of the sign language.
+> DRAFT, not submitted. The lead confirms the name of the sign language.
 
 **First steps with AI and online work, in Uzbek Sign Language**
 

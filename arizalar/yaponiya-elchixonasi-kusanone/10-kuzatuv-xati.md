@@ -1,8 +1,8 @@
 # Cover Letter
 
-> **DRAFT — NOT SENT.** Yuborilmagan loyiha: faqat tashkilot rahbari o'zi yuboradi. No call for applications has been announced, so letter 1 asks for a consultation. Letter 2 is for the application itself, if the Embassy agrees to receive one. The Embassy may prefer Russian; the language is still to be confirmed. All amounts are ESTIMATES (TAXMINIY). Put contact details only in the copy you send, not in this public file.
+> **DRAFT — NOT SENT.** All amounts are ESTIMATES (TAXMINIY).
 
-## Letter 1. Request for a consultation (first step)
+## Letter 1. Request for a consultation
 
 [EGASI TO'LDIRADI: date]
 
@@ -36,7 +36,7 @@ Uzbekistan Education and Innovation Development Association (UZTIRA)
 
 ---
 
-## Letter 2. Cover letter for the application (only after the consultation)
+## Letter 2. Cover letter for the application
 
 [EGASI TO'LDIRADI: date]
 

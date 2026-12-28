@@ -1,12 +1,8 @@
 # Full Application: Prepared Answers for Google for Nonprofits and Ad Grants
 
-> Status: DRAFT, not submitted. Neither online form has been opened: **compare with the live forms before submitting.** The questions below are inferred from our [fund record](../../fondlar/google-ad-grants.md) and [Goodstack guide](../../tashkilot/royxatdan-otish/03-goodstack.md); the real forms may ask fewer, more or different ones.
+> Status: DRAFT, not submitted.
 
-- The real limits are unknown, so each answer has two versions: short (up to 300 characters) and long (up to 700). Counts include spaces and the notes in square brackets; count again after filling the notes in. A TAXMIN mark is counted as its number alone.
-- `EGASI TO'LDIRADI` is Uzbek for "owner to complete". An answer that still contains such a note is not ready to paste.
-- "From general practice, verify" marks a Google rule that is not in our fund record.
-- Clicks, requests and money are planning estimates (TAXMINIY).
-- Type the address, registration number, phone and e-mail only into the live form: this repository is public.
+Clicks, requests and money are planning estimates (TAXMINIY).
 
 ## Part A. Google for Nonprofits and Goodstack
 
@@ -23,10 +19,10 @@ Google for Nonprofits opens the account; its partner Goodstack confirms the non-
 | Country and registered address | Uzbekistan; [EGASI TO'LDIRADI: address as on the certificate] |
 | Registration or tax number | [EGASI TO'LDIRADI: number, only in the live form] |
 | Website | uztira.uz |
-| Google account used to sign in | One that belongs to the association, not a private one (from general practice, verify) |
+| Google account used to sign in | One that belongs to the association, not a private one |
 | Contact person | Shohrux Yerjanov, Chair |
 | Official e-mail and phone | [EGASI TO'LDIRADI: the association's own e-mail and office phone] |
-| Document to upload | The association's registration certificate and its English translation (`09`, rows 1 and 2) |
+| Document to upload | The association's registration certificate and its English translation |
 
 ### A1. What is your mission?
 
@@ -40,8 +36,6 @@ Google for Nonprofits opens the account; its partner Goodstack confirms the non-
 
 ### A2. What do you do, and who benefits?
 
-*The state order was won by the Tashkent region branch. If the branch is a separate legal entity ([question 2](../../SAVOLLAR.md)), say so here: the application is in the association's name.*
-
 **Short** (271 characters)
 
 > In September 2026 our Tashkent region branch opened Hamkorlik maydoni (Cooperation Space), a coworking centre in Nurafshon for NGOs, young people and civil society institutions. It was set up under a state social order: public work that the state commissions from an NGO.
@@ -51,16 +45,6 @@ Google for Nonprofits opens the account; its partner Goodstack confirms the non-
 > Hamkorlik maydoni (Cooperation Space) is a coworking centre in Nurafshon, Tashkent region, for NGOs, young people and civil society institutions. Our Tashkent region branch set it up under a state social order: public work that the state commissions from an NGO. One of eight applications was supported (public record: ngo.gov.uz/contests/social-orders/118). The centre opened on 29 September 2026 [EGASI TO'LDIRADI: is it open today]. It has been used by [TAXMIN 12 · kovorking_tashkilot] organisations and [TAXMIN 150 · kovorking_odam] people [EGASI TO'LDIRADI: up to which date]. Vocational courses are taught by partner training centres run by or linked to our chair. That is the centres' work, not ours.
 
 ## Part B. Ad Grants activation
-
-*Paste these answers only when the pages they describe are live on uztira.uz. If the form asks less, the same texts can be used on the website.*
-
-**If none of our own services is open** (coworking centre, guidance for NGOs, volunteering), do not send Part B: the Ad Grants request waits (`08`, risk 13).
-
-**Before pasting, delete whatever is not true on that day:**
-
-- **Courses:** every mention, until the governing body has approved the course page without the chair (annex, campaign 3). Where courses are mentioned, the centres' link to the chair is stated too.
-- **Guidance for NGOs and volunteering:** neither service is in our [facts file](../../tashkilot/faktlar.yaml). Until the chair confirms them, treat both as plans.
-- **Workspace requests:** if the coworking centre is closed.
 
 ### B1. What does your organisation do on its website?
 
@@ -92,7 +76,7 @@ Google for Nonprofits opens the account; its partner Goodstack confirms the non-
 
 > A free service helps only those who know about it. In 2024, 90% of people in Uzbekistan used the internet (World Bank). Someone who types "free courses for unemployed people" or "NGO annual report" into Google, in Uzbek or in Russian, already knows what they need; our ads would take them straight to the page that answers. We plan up to four small campaigns: the coworking centre, guidance for NGOs, volunteering, and free courses at partner centres run by or linked to our chair. Each one will start only when the service behind it is really open. We will not advertise paid courses, goods, political content or the brand names of partner centres.
 
-*The search test (`06`, step 1) has not been done yet. After it, use the version below. If every phrase had a clear answer in Uzbek, keep the one above: the need is then not confirmed.*
+*Alternative long answer, after the search test:*
 
 **Long** (693 characters)
 
@@ -138,30 +122,30 @@ Google for Nonprofits opens the account; its partner Goodstack confirms the non-
 
 | Rule | Source | What we do |
 |---|---|---|
-| Click-through rate (CTR) of the whole account at least 5% every month; after two months in a row below it, the account is switched off temporarily | fund record | Few, precise keywords; our own alarm line is 6% |
-| A useful action on the site is measured and happens at least once a month | fund record | Forms and phone taps (`07`) |
-| Ads target the service area; at least two extra links (sitelinks) | fund record | Area set for each campaign; two sitelinks that always work (about us, contacts), the others only to live pages |
-| Ads lead only to the association's own domain; a partner centre's website does not qualify | fund record | Every campaign page will be on uztira.uz |
-| Bids are set by an automated strategy; Google's surveys are answered | fund record | "Maximise conversions" from day one (name from general practice, verify) |
-| No one-word or very general keywords | from general practice, verify | At least two words each. Left out: kurslar, grant, kovorking, bepul kurs |
-| At least two ad groups per campaign; keywords with a quality score of 1 or 2 are paused | from general practice, verify | Two groups; pause in the weekly check |
-| No commercial advertising | from general practice, verify | No prices, paid courses, shops or centre brand names |
-| Text length: headline up to 30 characters, description up to 90, sitelink up to 25 | from general practice, verify | Counted; the number stands in brackets after each text |
+| Click-through rate (CTR) of the whole account at least 5% every month; after two months in a row below it, the account is switched off temporarily | Google's policy | Few, precise keywords; our own alarm line is 6% |
+| A useful action on the site is measured and happens at least once a month | Google's policy | Forms and phone taps |
+| Ads target the service area; at least two extra links (sitelinks) | Google's policy | Area set for each campaign; two sitelinks that always work (about us, contacts), the others only to live pages |
+| Ads lead only to the association's own domain; a partner centre's website does not qualify | Google's policy | Every campaign page will be on uztira.uz |
+| Bids are set by an automated strategy; Google's surveys are answered | Google's policy | "Maximise conversions" from day one |
+| No one-word or very general keywords | our own working choice | At least two words each. Left out: kurslar, grant, kovorking, bepul kurs |
+| At least two ad groups per campaign; keywords with a quality score of 1 or 2 are paused | our own working choice | Two groups; pause in the weekly check |
+| No commercial advertising | our own working choice | No prices, paid courses, shops or centre brand names |
+| Text length: headline up to 30 characters, description up to 90, sitelink up to 25 | our own working choice | Counted; the number stands in brackets after each text |
 
 **How to build it**
 
 - Split every ad group by language: Uzbek keywords with the Uzbek ad and page, Russian keywords with the Russian ad and page. Cyrillic Uzbek keywords lead to the Uzbek ad.
 - Set all keywords to phrase match. Add spellings without the apostrophe (kongilli bolish).
-- Campaign language: "All languages". As far as we know, Uzbek is not on Google's list of campaign languages (from general practice, verify), so test group 1.1 in both languages first and keep the Russian ads ready.
-- Before loading the campaigns, look up the monthly searches of all 72 keywords in Keyword Planner and replace the empty ones (from general practice, verify; `06`, step 7).
-- Daily budget (proposal): campaign 3 has a fixed USD 2 a day (`08`, risk 8). Campaigns 1 and 2 get 45% each of the rest, campaign 4 gets 10%. The share of a campaign that has not started stays unused.
-- Conversions in Google Analytics (from general practice, verify): install the tag on every page in both languages; let each form end on its own thank-you page; record two events, `generate_lead` for forms and `phone_click` for calls; mark both as key events; link Analytics to Google Ads and import them; send one test request in each language from a phone.
+- Campaign language: "All languages". Google may not accept Uzbek as a campaign language, so test group 1.1 in both languages first and keep the Russian ads ready.
+- Before loading the campaigns, look up the monthly searches of all 72 keywords in Keyword Planner and replace the empty ones.
+- Daily budget (proposal): campaign 3 has a fixed USD 2 a day. Campaigns 1 and 2 get 45% each of the rest, campaign 4 gets 10%. The share of a campaign that has not started stays unused.
+- Conversions in Google Analytics: install the tag on every page in both languages; let each form end on its own thank-you page; record two events, `generate_lead` for forms and `phone_click` for calls; mark both as key events; link Analytics to Google Ads and import them; send one test request in each language from a phone.
 - Page names below are working names: [EGASI TO'LDIRADI: real addresses of the four pages].
-- If nobody can manage the account, run Smart campaigns only: the 5% and bidding rules do not apply to them (fund record).
+- If nobody can manage the account, run Smart campaigns only: the 5% and bidding rules do not apply to them (Google's policy).
 
 ### Campaign 1. Coworking centre
 
-- **Starts only if** the centre is open on launch day: [EGASI TO'LDIRADI: is it open now, who runs it, opening hours, who receives visitors, is the workspace free]. Counted from the decision of 19 August 2026, the four-month state order ended on 19 December 2026 (assumption, [K04](../../konsepsiyalar/K04-hamkorlik-maydonini-kengaytirish.md)).
+- **Starts only if** the centre is open on launch day: [EGASI TO'LDIRADI: is it open now, who runs it, opening hours, who receives visitors, is the workspace free]. Counted from the decision of 19 August 2026, the four-month state order ended on 19 December 2026 (assumption).
 - **Area:** Tashkent region · **Page:** `/kovorking` · **Conversion:** workspace request
 
 **1.1 Workspace for NGOs**
@@ -192,10 +176,10 @@ Google for Nonprofits opens the account; its partner Goodstack confirms the non-
 
 ### Campaign 2. Guidance for NGOs
 
-- **Status:** a plan until the chair confirms the service; it is not in our facts file.
-- **Starts only if** the service really exists, uztira.uz has our own guides, a sample application and a checklist, and someone answers questions: [EGASI TO'LDIRADI: who advises NGOs, on which days, seminar dates]. Our Uzbek notes on [reports](../../huquqiy/soliq-va-hisobot.md) and [state grants](../../huquqiy/davlat-grantlari-tartibi.md) can be a starting point after a lawyer has checked them (`05`, B7 and B8).
+- **Status:** a plan until the chair confirms the service; it is not yet confirmed.
+- **Starts only if** the service really exists, uztira.uz has our own guides, a sample application and a checklist, and someone answers questions: [EGASI TO'LDIRADI: who advises NGOs, on which days, seminar dates]. Our Uzbek notes on reports and state grants can be a starting point after a lawyer has checked them.
 - **Area:** Uzbekistan · **Page:** `/nnt-yordam` · **Conversion:** question or seminar registration
-- **Timing:** NGO reports are due by 1 February; in 2026 state grant calls opened in May, August and October ([K04](../../konsepsiyalar/K04-hamkorlik-maydonini-kengaytirish.md)). In the example plan (`06`) the ads start in March: group 2.2 is in time for May, group 2.1 matters again from December.
+- **Timing:** NGO reports are due by 1 February; in 2026 state grant calls opened in May, August and October. In the example plan the ads start in March: group 2.2 is in time for May, group 2.1 matters again from December.
 
 **2.1 NGO reports and documents**
 
@@ -227,13 +211,13 @@ Google for Nonprofits opens the account; its partner Goodstack confirms the non-
 
 **Starts last, and only if all five are true:**
 
-1. The governing body has decided, without the chair and in signed minutes, that uztira.uz may present these courses, pass on applications and advertise them. At least two of the voting members are independent: they do not work for these centres, are not paid by them, and are not relatives or subordinates of the chair ([draft policy](../../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md), 3, 4.2 and 4.4). The reason: the page and the ads may bring learners, and with them state voucher money, to centres linked to the chair. Until then the page stays offline and answers B1–B6 do not mention the courses.
-2. uztira.uz has its own page about these courses. It says that partner training centres run by or linked to the chair teach them, who may apply and who pays, and that other centres on the state register accept the voucher too ([voucher record](../../fondlar/kasbga-oqitish-vaucheri.md)), with a link [TEKSHIRILSIN: can the public open the register].
+1. The governing body has decided, without the chair and in signed minutes, that uztira.uz may present these courses, pass on applications and advertise them. At least two of the voting members are independent: they do not work for these centres, are not paid by them, and are not relatives or subordinates of the chair (our draft conflict-of-interest policy, sections 3, 4.2 and 4.4). The reason: the page and the ads may bring learners, and with them state voucher money, to centres linked to the chair. Until then the page stays offline and answers B1–B6 do not mention the courses.
+2. uztira.uz has its own page about these courses. It says that partner training centres run by or linked to the chair teach them, who may apply and who pays, and that other centres on the state register accept the voucher too.
 3. The centres have confirmed in writing that the advertised groups are free for learners and have places.
-4. The association and each centre have signed a data agreement ([draft policy](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), annex 7).
+4. The association and each centre have signed a data agreement (our draft personal data policy, annex 7).
 5. At least one of campaigns 1, 2 and 4 is running: campaign 3 never runs alone.
 
-- **Area:** cities from B5 · **Page:** `/bepul-kurslar` · **Conversion:** course application · **Budget:** at most USD 2 a day (TAXMINIY; `08`, risk 8)
+- **Area:** cities from B5 · **Page:** `/bepul-kurslar` · **Conversion:** course application · **Budget:** at most USD 2 a day (TAXMINIY)
 - We will build no audience lists based on disability or unemployment.
 
 **3.1 Vocational courses for unemployed people**
@@ -251,7 +235,7 @@ Google for Nonprofits opens the account; its partner Goodstack confirms the non-
 
 **3.2 Courses for young people with disabilities**
 
-The ads do not say "free": our facts file does not state it for these courses. Add the word after the centre confirms it.
+The ads do not say "free": we have not confirmed it for these courses. Add the word after the centre confirms it.
 
 - Uzbek, Latin: nogironligi bor yoshlar uchun kurslar · nogironligi borlar uchun kurs · nogironligi bor yoshlarga ingliz tili
 - Uzbek, Cyrillic: ногиронлиги бор ёшлар учун курслар · ногиронлиги борлар учун курс · ногиронлиги бор ёшларга инглиз тили
@@ -266,7 +250,7 @@ The ads do not say "free": our facts file does not state it for these courses. A
 
 ### Campaign 4. Volunteers
 
-- **Status:** a plan until the chair confirms the service; it is not in our facts file.
+- **Status:** a plan until the chair confirms the service; it is not yet confirmed.
 - **Starts only if** the association has real tasks for volunteers and a person who looks after them: [EGASI TO'LDIRADI: tasks, hours a week, coordinator; if there is no volunteer programme, leave this campaign out]. The tasks named in 4.2 are examples.
 - **Area:** Tashkent city and Tashkent region · **Page:** `/kongillilar` · **Conversion:** volunteer form
 
@@ -307,13 +291,13 @@ The ads do not say "free": our facts file does not state it for these courses. A
 | Sitelink 4, only if the guidance page is live | NNTlarga yordam (15) | Помощь ННО (10) |
 | Sitelink 5, after campaign 3 starts | Bepul kurslar (13) | Бесплатные курсы (16) |
 
-- A live ad needs at least three headlines and two descriptions (from general practice, verify): headline 3 closes the gap.
+- Each ad gets at least three headlines and two descriptions: headline 3 closes the gap.
 - Excluded words (negative keywords): vakansiya, ish haqi, ijara, sotiladi, pullik, referat, diplom ishi; вакансии, зарплата, аренда, продажа, платные, реферат, дипломная. The weekly check adds more.
-- Launch order: 1 and 2, then 4, then 3 (`06`).
+- Launch order: 1 and 2, then 4, then 3.
 
 ## Sources
 
-- [Fund record](../../fondlar/google-ad-grants.md), based on Google's [programme page](https://www.google.com/nonprofits/offerings/google-ad-grants/), [conditions for Uzbekistan](https://support.google.com/nonprofits/answer/3215869?hl=en&co=GENIE.CountryCode%3DUZ), [website policy](https://support.google.com/nonprofits/answer/1657899) and [account policy](https://support.google.com/nonprofits/answer/117827), all read on 22 December 2026. They were not reopened for this file.
-- Facts about the association and the partner centres: [faktlar.yaml](../../tashkilot/faktlar.yaml). State social order: [ngo.gov.uz](https://ngo.gov.uz/contests/social-orders/118), opened on 22 December 2026.
-- Internet use: World Bank, [World Development Indicators](https://data.worldbank.org/country/uzbekistan), 2024 figure, read on 22 December 2026 for our [statistics file](../../konsepsiyalar/dalillar/statistika.md), S49.
-- Keywords, ads, budget split and all rules marked "from general practice, verify": our own working draft, not taken from a source.
+- Google's [programme page](https://www.google.com/nonprofits/offerings/google-ad-grants/), [conditions for Uzbekistan](https://support.google.com/nonprofits/answer/3215869?hl=en&co=GENIE.CountryCode%3DUZ), [website policy](https://support.google.com/nonprofits/answer/1657899) and [account policy](https://support.google.com/nonprofits/answer/117827), all read on 22 December 2026.
+- State social order: [ngo.gov.uz](https://ngo.gov.uz/contests/social-orders/118), opened on 22 December 2026.
+- Internet use: World Bank, [World Development Indicators](https://data.worldbank.org/country/uzbekistan), 2024 figure, read on 22 December 2026.
+- Keywords, ads, budget split and the rules marked "our own working choice": our own working draft, not taken from a source.

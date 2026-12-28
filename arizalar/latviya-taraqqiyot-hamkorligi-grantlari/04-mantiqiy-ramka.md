@@ -1,6 +1,6 @@
 # Logical Framework: Our Part of "Practical AI and Digital Skills for Small Businesses in Tashkent Region"
 
-The Ministry's own table, if it has one, has not been seen; this is a standard form. Result codes R1–R8 (with R6a) and activity numbers 1–7 are the same as in the partner section (03), budget (05), work plan (06) and monitoring plan (07). All targets are assumptions, tested in round 1.
+The Ministry's own table, if it has one, has not been seen; this is a standard form. Result codes R1–R8 (with R6a) and activity numbers 1–7 are the same as in the partner section, budget, work plan and monitoring plan. All targets are assumptions, tested in round 1.
 
 | Level | Description | Indicator | Baseline | Target | Means of verification | Assumptions |
 |---|---|---|---|---|---|---|
@@ -14,7 +14,7 @@ The Ministry's own table, if it has one, has not been seen; this is a standard f
 | Output 2.1 | Ten advisers from local NGOs trained; 270 hours of help given | R7. Advisers who finish the training and all their meetings | 0 | 8 of 10 | training record, checklists, hour sheets | their organisations keep to the written consent |
 | Output 2.2 | Open course package in Uzbek | R8. Package online: six lessons, tests, six captioned videos | 0 | 1, by 17 December 2027 | page on uztira.uz with the licence, checked by the lead | trainers' contracts include the open licence |
 
-| Activity | Leads to | Responsible | Budget lines (05) | Assumption |
+| Activity | Leads to | Responsible | Budget lines | Assumption |
 |---|---|---|---|---|
 | 1. Agreements, approval, set-up | all | UZTIRA's management | none | the justice authority answers within 25 days |
 | 2. Course and tests | R3, R8 | trainers; the lead's expert | B2, B11, D4 | at least two tools of each type work on a free plan in Uzbekistan |

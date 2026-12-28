@@ -11,7 +11,7 @@ Exchange rate: USD 1 = UZS 12,071 (Central Bank of Uzbekistan, 22 December 2026)
 | A1 | Microsoft 365 Business Basic, donated licence, no cash | user-month | 120 | 5.50 | **660** | 10 users × 12 months; stand-in price, see below | TAXMINIY |
 | A2 | Azure credit: not requested now, not added to A1 | year | 1 | 2,000 | 2,000 | [programme page](https://www.microsoft.com/en-us/nonprofits/offers-for-nonprofits): USD 2,000 a year | TAXMINIY |
 
-**Stand-in price.** The ordinary price of Business Basic is not in our fund record [TEKSHIRILSIN: price on Microsoft's public price page]. The only price we have a source for is USD 5.50 a user a month: the nonprofit price of a larger plan, Business Premium ([programme page](https://www.microsoft.com/en-us/nonprofits/offers-for-nonprofits)). The real value of A1 may be higher or lower. The conclusion on the UZS 44 million limit (see the notes) does not depend much on the exact price: for 10 users the limit is reached only at about USD 30 a user a month without Azure, and at about USD 13.7 with the Azure credit (TAXMINIY).
+**Stand-in price.** The ordinary price of Business Basic has not been checked. The only price we have a source for is USD 5.50 a user a month: the nonprofit price of a larger plan, Business Premium ([programme page](https://www.microsoft.com/en-us/nonprofits/offers-for-nonprofits)). The real value of A1 may be higher or lower. The conclusion on the UZS 44 million limit (see the notes) does not depend much on the exact price: for 10 users the limit is reached only at about USD 30 a user a month without Azure, and at about USD 13.7 with the Azure credit (TAXMINIY).
 
 ## B. Our own time and costs
 

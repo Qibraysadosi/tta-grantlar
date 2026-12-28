@@ -98,3 +98,20 @@ Shakllarning birortasi ochilmagan: 03-fayl fond yozuvi va Goodstack yo'riqnomasi
 [S]: https://support.google.com/nonprofits/answer/1657899
 [A]: https://support.google.com/nonprofits/answer/117827
 [G]: https://help.goodstack.org/what-documents-does-percent-require-to-verify-my-organizations-nonprofit-status
+
+## Ichki eslatmalar (topshirilmaydi)
+
+Quyidagi fayllardan 2026-12-29 da ko'chirildi. Birinchi qatordagi «LOYIHA / DRAFT, yuborilmagan» sarlavhasi (02, 03, 04, 10) fayllarda qoldi: **yuborishdan oldin olinadi.**
+
+- 02, 04, boshi: fond yozuviga ko'ra Google konsept-nota va mantiqiy ramka so'ramaydi; 04 dagi sonlar 03, 05, 06, 07 bilan bir xil turishi kerak.
+- 02: qidiruv sinovi va oylik so'rovlar soni ishga tushirishdan oldin tekshiriladi (06, 1- va 7-qadam).
+- 03, boshi: ikkala onlayn shakl ochilmagan; savollar fond yozuvi va Goodstack yo'riqnomasidan olingan, jonli shakl bilan solishtiriladi.
+- 03, boshi: javoblarning qisqa (300 belgigacha) va uzun (700 gacha) nusxasi bor, haqiqiy chegara noma'lum; to'ldirgach qayta sanaladi. EGASI TO'LDIRADI qolgan javob ko'chirishga tayyor emas. Manzil, raqam, telefon va email faqat jonli shaklga.
+- 03, A2: davlat buyurtmasini viloyat bo'linmasi yutgan; u alohida yuridik shaxs bo'lsa, shaklda aytiladi (SAVOLLAR.md, 2-savol).
+- 03, B qism: javoblar faqat ular tasvirlagan sahifalar uztira.uz da ishlaganda qo'yiladi. O'z xizmatlarimizdan birortasi ochiq bo'lmasa, B qism yuborilmaydi (08, 13-xavf).
+- 03, B qism, qo'yishdan oldin o'chiriladi: boshqaruv organi raissiz tasdiqlamaguncha kurslar haqidagi hamma gap (tasdiqlansa, rais bilan bog'liqlik ham aytiladi); tasdiqlanmagan bo'lsa, NNT maslahati va ko'ngillilik faqat reja; markaz yopiq bo'lsa, ish joyi so'rovi.
+- 03, B3: muqobil uzun javob faqat qidiruv sinovidan (06, 1-qadam) keyin; har iborada o'zbekcha aniq javob chiqsa, birinchisi qoladi.
+- 03, A jadvali va ilova: «umumiy amaliyotdan, tekshirilsin» deb belgilangan, fond yozuvida yo'q Google qoidalari tasdiqlanmagan: tashkilot Google hisobi; «Maximise conversions» nomi; umumiy kalit so'z taqiqi; kampaniyada kamida ikki guruh va sifat bali; tijorat reklamasi taqiqi; matn uzunligi 30/90/25; o'zbek tili kampaniya tillari ro'yxatida yo'qligi; Keyword Planner; Analytics sozlamasi; e'londa kamida uch sarlavha va ikki tavsif. Jadvalda «our own working choice» deb qoldirildi; Google Ads yordam sahifalaridan tekshiriladi.
+- 03, 3-kampaniya: davlat reyestrini omma ocha olishi tasdiqlanmagan, «havola bilan» va'dasi olib tashlandi. ecosys.mehnat.uz dan tekshiriladi.
+- 03, manbalar: fond yozuvidagi Google sahifalari 2026-12-22 da o'qilgan, bu fayl uchun qayta ochilmagan.
+- 10, boshi: xabarni faqat rahbar ko'rib yuboradi: Yordam markazi hisobsiz savol qabul qilsa 1-haftada, bo'lmasa a'zolik hisobi ochilgach (umumiy amaliyot, tekshirilsin). Aloqa ma'lumoti faqat yuboriladigan nusxaga.

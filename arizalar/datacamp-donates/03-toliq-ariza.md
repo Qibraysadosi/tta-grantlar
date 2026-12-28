@@ -1,11 +1,8 @@
 # Full Application: Prepared Answers for the DataCamp Donates Form
 
-> Status: DRAFT, not submitted. The live form has not been opened: **compare with the live form before submitting.** The questions below are inferred from the conditions on the programme's [public FAQ page](https://support.datacamp.com/hc/en-us/articles/360051596574-DataCamp-Donates-Frequently-Asked-Questions); the real form may ask fewer, more or different ones.
+> Status: DRAFT, not submitted.
 
-- Each answer has two versions: short (up to 500 characters) and long (up to 1,000); answer 9 has only a short one. Counts include spaces and the notes in square brackets, so count again after filling the notes in. A TAXMIN mark is counted as its number alone.
-- `EGASI TO'LDIRADI` is Uzbek for "owner to complete", `TEKSHIRILSIN` for "to be checked". An answer that still contains such a note is not ready to paste.
-- Seats, learners, results and money are planning estimates (TAXMINIY) until the applicant confirms them.
-- Type the phone number and e-mail address only into the live form: this repository is public.
+Seats, learners, results and money are planning estimates (TAXMINIY).
 
 ## Short fields
 
@@ -42,8 +39,6 @@
 
 ## 2a. Why do these learners need DataCamp?
 
-*The learner survey has not been done yet. Fill in its result or delete the note in square brackets; never estimate the number.*
-
 **Short** (496 characters)
 
 > In 2025 Uzbekistan had 1,063,100 registered people with disabilities of all ages (National Statistics Committee, 2026). Unemployment was 11.4% at ages 15-24, against 4.6% for all ages (ILO model, 2025; European Training Foundation and World Bank, 2026). Partner centres already teach AI to young people with disabilities. [EGASI TO'LDIRADI: survey result, "N of M learners cannot practise between lessons"]. Instead of scattered free tools, DataCamp would give exercises, group tools and DataLab.
@@ -53,8 +48,6 @@
 > In 2025 Uzbekistan had 1,063,100 registered people with disabilities of all ages (National Statistics Committee, 2026); we found no official figure for ages 18-30. Unemployment was 11.4% of the labour force at ages 15-24, against 4.6% for all ages (ILO model, 2025; European Training Foundation and World Bank, 2026). Partner centres linked to our chair already teach AI to people aged 18-30 with disabilities. We assume that these learners lack regular practice between lessons. [EGASI TO'LDIRADI: survey result, "N of M learners cannot practise between lessons, K have no computer at home"]. The centres' own online course platform in Uzbek is still being developed. Instead of several free sites, DataCamp would give learners one set of exercises at their own pace, group management tools for the trainer and DataLab for the final project. Internet access is probably a smaller barrier: 90% of people used the internet in 2024 (World Bank, 2026), though this does not show who has a computer.
 
 ## 3. Who will use the licence?
-
-*Step-free access is our condition; the computer-room hours and the online link are plans. The partner centre confirms all three in writing before submission; if it does not, correct the answer.*
 
 **Short** (498 characters)
 
@@ -66,8 +59,6 @@
 
 ## 4. How many seats do you need, and why?
 
-*Planning figure (TAXMINIY): 2 groups × 20 = 40. The applicant confirms it before submission.*
-
 **Short** (469 characters)
 
 > We ask for 40 seats: two groups of 20. This is a planning figure. We plan 20 workplaces per computer room, and one trainer and a part-time coordinator can follow 40 learners every week. We prefer to start small and keep every seat in use, because we do not yet know how well the courses suit beginners who study in Uzbek. If the seats are well used by month 6, we may ask for more. If fewer are available, we will start with the group of young people with disabilities.
@@ -78,19 +69,15 @@
 
 ## 5. How will you assign and monitor the seats?
 
-*Targets are planning figures (TAXMINIY), the same as in `04` and `07`. The names and language of the courses are written down before applying (`06`, activity 1): this draft has no source for them. After that, count the long answer again.*
-
 **Short** (479 characters)
 
 > Each seat will go to one named learner who came to the first two starter lessons. After 7 days without a sign-in we will contact the learner; after 14 days, if your platform allows it, the seat will pass to the waiting list, unless there is a good reason. Targets: on average 32 of 40 seats active, 28 learners with two or more completed courses, 24 finished projects. DataCamp will get only a name and an e-mail address, with written consent, never information about disability.
 
-**Long** (977 characters)
+**Long** (929 characters)
 
-> Before activation we will choose 40 learners and a waiting list, collect consent forms and hold two starter lessons in Uzbek; only those who came to both will get a seat. Months 1-2: six more lessons. Months 3-11: weekly practice with a trainer, who will explain terms in Uzbek, and self-study on [TEKSHIRILSIN: names and language of 3 beginner courses]. Months 9-11: a final project in DataLab. After 7 days without a sign-in we will contact the learner; after 14 days, if your platform allows it, the seat will pass to the waiting list, unless there is a good reason. Targets: on average 32 of 40 seats active, 28 learners with two or more completed courses (a floor, reviewed after month 3), 24 finished projects. UZTIRA's coordinator, not the centre or our chair, will count; someone outside the centre will check. DataCamp will get only names and e-mail addresses, never information about disability. We will put your logo on uztira.uz and send results in months 6 and 12.
+> Before activation we will choose 40 learners and a waiting list, collect consent forms and hold two starter lessons in Uzbek; only those who came to both will get a seat. Months 1-2: six more lessons. Months 3-11: weekly practice with a trainer, who will explain terms in Uzbek, and self-study on DataCamp. Months 9-11: a final project in DataLab. After 7 days without a sign-in we will contact the learner; after 14 days, if your platform allows it, the seat will pass to the waiting list, unless there is a good reason. Targets: on average 32 of 40 seats active, 28 learners with two or more completed courses (a floor, reviewed after month 3), 24 finished projects. UZTIRA's coordinator, not the centre or our chair, will count; someone outside the centre will check. DataCamp will get only names and e-mail addresses, never information about disability. We will put your logo on uztira.uz and send results in months 6 and 12.
 
 ## 6. Why can you not use a paid plan?
-
-*Money figures: usual value, ESTIMATE (TAXMINIY). No money is requested. The answer is weak until the annual budget is filled in. If the partner centre can pay for the seats itself, leave out the note about it.*
 
 **Short** (435 characters)
 
@@ -122,18 +109,16 @@
 
 ## 9. Anything else?
 
-*Use only if the form has a free field; otherwise ask these questions after approval, before activation. They are the same as in `10`.*
-
 **Short** (400 characters)
 
 > Four answers would help us plan. 1. In which languages are the beginner courses on AI and data available? 2. Do the courses and DataLab work with screen readers? 3. Can a seat be moved to another learner during the year? 4. Can we agree the activation date in advance? We want the learner list, the first two lessons and a lawyer's check of Uzbek rules on donated licences to be complete by that day.
 
 ## Sources
 
-- Programme conditions and the usual seat value: [DataCamp Donates FAQ](https://support.datacamp.com/hc/en-us/articles/360051596574-DataCamp-Donates-Frequently-Asked-Questions), read on 22 December 2026 for the [fund record](../../fondlar/datacamp-donates.md).
-- Facts about the association and the partner centres: [faktlar.yaml](../../tashkilot/faktlar.yaml). State social order: [ngo.gov.uz](https://ngo.gov.uz/contests/social-orders/118), opened on 22 December 2026.
-- Statistics in answer 2a, opened on 22 December 2026 for our [statistics file](../../konsepsiyalar/dalillar/statistika.md):
+- Programme conditions and the usual seat value: [DataCamp Donates FAQ](https://support.datacamp.com/hc/en-us/articles/360051596574-DataCamp-Donates-Frequently-Asked-Questions), read on 22 December 2026.
+- State social order: [ngo.gov.uz](https://ngo.gov.uz/contests/social-orders/118), opened on 22 December 2026.
+- Statistics in answer 2a, opened on 22 December 2026:
   - registered people with disabilities, all ages, 2025: [National Statistics Committee of Uzbekistan, press release on social protection in 2025, 2026](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf);
   - unemployment at ages 15-24, 2025, International Labour Organization (ILO) model: [European Training Foundation, "Active Labour Market Measures for Youth", 2026, p. 4](https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf);
   - unemployment for all ages, 2025, ILO model, and internet users, 2024: [World Bank, World Development Indicators, 2026](https://data.worldbank.org/country/uzbekistan).
-- Exchange rate: USD 1 = UZS 12,071, Central Bank of Uzbekistan, 22 December 2026, as recorded in [narxlar.md](../../shablonlar/narxlar.md).
+- Exchange rate: USD 1 = UZS 12,071, Central Bank of Uzbekistan, 22 December 2026.

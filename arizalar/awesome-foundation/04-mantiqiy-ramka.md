@@ -1,6 +1,6 @@
 # Logical framework: In Our Hands
 
-As far as we know, the form does not ask for this table. It is our own check: what we promise and how we will know.
+What we promise and how we will know.
 
 | Level | Description | Indicator | Baseline | Target | Means of verification | Assumptions |
 |---|---|---|---|---|---|---|
@@ -11,6 +11,6 @@ As far as we know, the form does not ask for this table. It is our own check: wh
 | Output 3 | Deaf people decide | Lessons with a written yes from the deaf team before publication | 0 | 4 of 4, week 12 | decision sheet | hearing helpers keep to the rule |
 | Output 4 | The lessons reach people | Views, all lessons together | 0 | 300, three months after publication | channel statistics | — |
 | Output 4 | | Schools, clubs and organisations that share the lessons | 0 | 3, three months after publication | links, screenshots | at least three get the signed invitation and agree |
-| Activities | Choose the team; plan; write and check; film and edit; test and correct; publish, send the signed invitation and follow up | — | — | — | [file 06](06-ish-rejasi.md) | — |
+| Activities | Choose the team; plan; write and check; film and edit; test and correct; publish, send the signed invitation and follow up | — | — | — | work plan | — |
 
 The targets are careful guesses, not past results. Women and men are counted separately.

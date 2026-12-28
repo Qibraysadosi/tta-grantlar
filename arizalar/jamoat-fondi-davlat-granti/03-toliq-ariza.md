@@ -1,8 +1,6 @@
 # To'liq ariza: «Sun'iy intellekt savodxonligi: yoshlar, o'qituvchilar va NNT xodimlari uchun amaliy kurs»
 
-> Holat: LOYIHA, yuborilmagan. Hozir ochiq tanlov yo'q, matn 2027-yil may–iyunda kutilayotgan qabul uchun oldindan yozildi (taxmin). Belgilangan joylar yuborishdan oldin to'ldiriladi.
->
-> Fond arizani tashkilot nomini yashirib baholaydi. Shuning uchun bu matnda arizachi nomi, rahbar ismi, sayt va oldingi loyiha nomi yo'q: ular [09-faylning](09-ilovalar-royxati.md) «Tashkilot ma'lumotlari» qismida.
+> Holat: LOYIHA, yuborilmagan.
 
 1–5-bo'limlar fondning besh baholash guruhi tartibida. Hamma son — reja, summalar — TAXMINIY.
 
@@ -107,7 +105,7 @@ Jadval — reja: kelishuvlar hali yozma tasdiqlanmagan, har tashkilotdan xat so'
 | Nogironligi bor shaxslar tashkiloti | xonani oldindan ko'rish, nomzodlarni yo'naltirish |
 | Viloyatdagi kamida 8 NNT | xodimini yuborish, SI qoidasini muhokama va qabul qilish; e'lon avval oldingi loyihaga taklif bergan NNTlarga boradi |
 
-Qo'llab-quvvatlash xatlari: [EGASI TO'LDIRADI: kimdan olindi, sanasi va raqami]. Xati yo'q tashkilot yuborishdan oldin jadvaldan olib tashlanadi.
+Qo'llab-quvvatlash xatlari: [EGASI TO'LDIRADI: kimdan olindi, sanasi va raqami].
 
 Loyiha tugagach, to'plam, video va yo'riqnoma shu idoralarga bepul topshiriladi. Yakuniy uchrashuvda 60 kishi — idoralar, maktablar va NNTlar vakillari — natijani, jumladan nima chiqmaganini eshitadi.
 
@@ -130,11 +128,11 @@ Loyiha jihoz sotib olmaydi: kompyuter va internet xona ijarasi ichida. Arizachin
 | Mustaqil tekshiruv | B10 | 9 000 000 | 5,4 |
 | **Jami grant** | | **167 060 000** | **100** |
 
-Foizlar yaxlitlangan. Har satrning narxi va asosi [05-faylda](05-byudjet.md). To'liq qiymat (grant va o'z hissa) — 193 360 000 so'm, bir qatnashchiga — 1 757 818 so'm, shundan grantdan 1 518 727 so'm (÷ 110; hamkasblar qo'shilmagan).
+Foizlar yaxlitlangan. Har satrning narxi va asosi byudjetda. To'liq qiymat (grant va o'z hissa) — 193 360 000 so'm, bir qatnashchiga — 1 757 818 so'm, shundan grantdan 1 518 727 so'm (÷ 110; hamkasblar qo'shilmagan).
 
 ### 4.3. 30/70 nisbat
 
-Loyiha rahbari, hisobchi, bank va aloqa grantdan so'ralmaydi; jihoz va safar xarajati yo'q. Grantdagi odam mehnatiga to'lanadigan hamma pul ehtiyot uchun cheklangan guruhga qo'shildi: trener, dastur muallifi va o'qituvchi haqi, hatto tashqi tekshiruv va imo-ishora tarjimasi ham, garchi fond ularni xizmat deb olishi mumkin [TEKSHIRILSIN]. Shu eng qattiq hisobda:
+Loyiha rahbari, hisobchi, bank va aloqa grantdan so'ralmaydi; jihoz va safar xarajati yo'q. Grantdagi odam mehnatiga to'lanadigan hamma pul ehtiyot uchun cheklangan guruhga qo'shildi: trener, dastur muallifi va o'qituvchi haqi, hatto tashqi tekshiruv va imo-ishora tarjimasi ham. Shu eng qattiq hisobda:
 
 - 30 foizlik guruh — 45 560 000 so'm, so'ralgan summaning **27,27 foizi**;
 - bevosita faoliyatga — 121 500 000 so'm, **72,73 foiz**;
@@ -146,11 +144,11 @@ Foiz to'liq qiymatdan (o'z hissa bilan) olinsa, tekshiruv va tarjima xizmat hiso
 
 Arizachi 26 300 000 so'm qo'shadi, bu so'ralgan summaning 15,74 foizi: loyiha rahbari haqi 16 800 000, hisobchi haqi 6 400 000, bank va aloqa 1 000 000, yakuniy uchrashuv 2 100 000 so'm. Manbai: [EGASI TO'LDIRADI: pul yoki mehnat, qaysi hisobdan, tasdiqlovchi hujjat].
 
-Arizachining hududiy bo'linmasi bitta ijtimoiy buyurtma yutgan. Nizomda yutmaganlarga 5, ikki marta yutganlarga kamida 10 foiz yozilgan, bir marta yutganlar haqida gap yo'q [TEKSHIRILSIN]. Shuning uchun hissa 10 foizdan yuqori olindi.
+Arizachining hududiy bo'linmasi bitta ijtimoiy buyurtma yutgan. Nizomda yutmaganlarga 5, ikki marta yutganlarga kamida 10 foiz yozilgan, bir marta yutganlar haqida gap yo'q. Shuning uchun hissa 10 foizdan yuqori olindi.
 
 ### 4.5. Xarid va nazorat
 
-Xona, chop etish, video, e'lon, moslashtirish va tekshiruv davlat xaridlari qonuni bo'yicha olinadi (reja — [06-fayl](06-ish-rejasi.md)). Har oylik hujjatlar keyingi oyning 5-ish kunigacha yopiladi, chunki yakuniy hisobotga 15 kun beriladi.
+Xona, chop etish, video, e'lon, moslashtirish va tekshiruv davlat xaridlari qonuni bo'yicha olinadi (reja ish rejasida). Har oylik hujjatlar keyingi oyning 5-ish kunigacha yopiladi, chunki yakuniy hisobotga 15 kun beriladi.
 
 ## 5. Ahamiyat: dolzarblik, hudud, mexanizm, jamoa
 
@@ -228,8 +226,6 @@ Har tumanda 20 yosh o'qiydi, xona bir oy davomida mashq uchun ham ochiq, 200 nus
 | Xarid cho'ziladi | hujjatlar oldindan tayyorlanadi; guruhlar ikki to'lqinda, tumanlar o'rin almasha oladi |
 | SI vositasi pullik bo'ladi yoki o'zbekchada ko'p adashadi | har turdan ikki vosita tayyor turadi |
 | Hisobot 15 kunda ulgurmaydi | to'lovlar 8-oyning o'rtasida tugaydi, qoralama 8-oy oxirida tayyor |
-
-To'liq jadval — [08-fayl](08-xavflar.md).
 
 ## 6. Manfaatlar to'qnashuvi
 

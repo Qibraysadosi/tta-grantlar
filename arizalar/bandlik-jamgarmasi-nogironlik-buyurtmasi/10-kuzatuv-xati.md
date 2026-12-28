@@ -1,10 +1,10 @@
 # Xatlar: avval so'rov, keyin taklif
 
-> **YUBORILMAGAN.** Ikkalasi ham loyiha, faqat tashkilot rahbari o'zi yuboradi. Sana va chiquvchi raqam ikkala xatda: [EGASI TO'LDIRADI: sana va raqam, yuborish kuni]. Aloqa ma'lumoti faqat topshiriladigan nusxada yoziladi.
+> **YUBORILMAGAN.** Ikkalasi ham loyiha.
 
-**Egasi uchun:** vazirlikka bitta so'rov xati yetadi. Shu 1-xat yuborilsa, [vaucher loyihasi to'plamidagi](../tashabbusli-loyiha-davlat-organi-k01/10-kuzatuv-xati.md) so'rov xati alohida yuborilmaydi: 6-savol uning ham pul savolini so'raydi. Javobga qarab ikki taklifdan bittasi topshiriladi. Xatdagi «yo'llanma ham bermaydi» degan gap sizning qaroringizga bog'liq (00, «Sizdan kerak», 6-band): rozi bo'lmasangiz, yuborishdan oldin o'zgartiring.
+[EGASI TO'LDIRADI: sana va raqam, yuborish kuni]
 
-## 1-xat. Buyurtma va mablag' haqida so'rov (birinchi yuboriladi)
+## 1-xat. Buyurtma va mablag' haqida so'rov
 
 **Kimga:** Kambag'allikni qisqartirish va bandlik vazirligi
 **Mavzu:** 203-son qarorning 3-bandidagi ijtimoiy buyurtma haqida
@@ -25,7 +25,7 @@ Assotsiatsiya raisi nogironligi bor yoshlarni ham o'qitadigan bir nechta o'quv m
 Hurmat bilan,
 Shohrux Yerjanov, assotsiatsiya raisi
 
-## 2-xat. Kuzatuv xati (mablag' tasdiqlangach)
+## 2-xat. Kuzatuv xati
 
 **Kimga:** Kambag'allikni qisqartirish va bandlik vazirligi, jamoatchilik kengashi uchun
 **Mavzu:** «O'zim tanlagan kasb» tashabbusli loyihasi taklifi

@@ -73,7 +73,7 @@ Har mezonga 5 ballik tizimda baho qo'yiladi. Guruhlar og'irligi va o'tish bali n
 | Vaqt | Ish |
 |---|---|
 | **2027-yil 5-yanvargacha** | «Hamkorlik maydoni»ning to'rtinchi chorak va yil hisoboti ([buyurtma nizomi, 6.1-band](../../huquqiy/davlat-grantlari-tartibi.md)). Yakuniy hisobot sanasi shartnomada; grantdagi 15 kunlik qoida bo'yicha 3-yanvar bo'lardi, shuning uchun ikkalasi shu kungacha tayyor tursin |
-| fevral–mart | buyurtma yakunlangani haqida hujjat, yurist javoblari, OneID va ERI; **fondga besh savol** (matni [10-faylda](10-kuzatuv-xati.md)): egasi o'zi so'raydi, javob yozma olinadi. Mavzusi: ish haqi o'z hissaga kirishi; bitta buyurtma yutganlar uchun foiz; 30 foizlik chegara nimadan olinishi; trener, tekshiruvchi va tarjimon haqining moddasi; ijara ichidagi internet, kommunal va kompyuter |
+| fevral–mart | buyurtma yakunlangani haqida hujjat, yurist javoblari, OneID va ERI; **fondga besh savol** (matni shu fayl oxirida, «Ichki eslatmalar»): egasi o'zi so'raydi, javob yozma olinadi. Mavzusi: ish haqi o'z hissaga kirishi; bitta buyurtma yutganlar uchun foiz; 30 foizlik chegara nimadan olinishi; trener, tekshiruvchi va tarjimon haqining moddasi; ijara ichidagi internet, kommunal va kompyuter |
 | aprel | hamkor xatlari, balans, narx takliflari, boshqaruv organining raissiz qarori (bog'liq tashkilotlar bo'yicha); to'rt tumanda 100 kishilik qisqa so'rov (uyda kompyuter, sun'iy intellektdan foydalanish, javobni tekshirish, firibgar xabar), natijasi 03, 5.1 ga yoziladi; statistika va davlat dasturlari nomini yangilash |
 | 15-maygacha | xohlasangiz, keyingi yil uchun «sun'iy intellekt savodxonligi» yo'nalishini fondga taklif qilish (nizom, 2.2–2.5-bandlar) |
 | may–iyun | e'lonni shu fayl bilan solishtirish, shaklni to'ldirish |
@@ -83,7 +83,7 @@ Har mezonga 5 ballik tizimda baho qo'yiladi. Guruhlar og'irligi va o'tish bali n
 Kabinetdagi maydonlar ko'rilmagan: matn nizomning baholash guruhlari bo'yicha yozilgan. Kabinet ochilganda solishtiring:
 
 1. belgi chegaralari va byudjet jadvalining ustunlari;
-2. fondning besh savolga javobi (10-fayl) shakldagi moddalarga mos kelishi;
+2. fondning besh savolga javobi (shu fayl oxirida) shakldagi moddalarga mos kelishi;
 3. loyihaning eng uzun muddati (bizda 8 oy) va oraliq hisobot.
 
 [nizom]: https://ngo.gov.uz/assets/contest_files/bcb56cd9-925f-96eb-7409-c746e18579c4_data_lang_.pdf
@@ -91,3 +91,22 @@ Kabinetdagi maydonlar ko'rilmagan: matn nizomning baholash guruhlari bo'yicha yo
 [tanlov3]: https://ngo.gov.uz/contests/grants/144
 [t118]: https://ngo.gov.uz/contests/social-orders/118
 [pf124]: https://lex.uz/uz/docs/-7083841
+
+## Ichki eslatmalar (topshirilmaydi)
+
+Quyidagi fayllardan 2026-12-29 da ko'chirildi. Birinchi qatordagi «LOYIHA / DRAFT, yuborilmagan» sarlavhasi (02, 03, 04, 10) fayllarda qoldi: **yuborishdan oldin olinadi.**
+
+- 03, boshi: ochiq tanlov yo'q, qabul 2027-yil may–iyunda kutiladi (taxmin). Belgilangan joylar yuborishdan oldin to'ldiriladi.
+- 02, 03, 04: fond nomni yashirib baholaydi, matnda arizachi nomi, rahbar ismi, sayt va oldingi loyiha nomi yo'q; ular 09-faylning «Tashkilot ma'lumotlari» qismida. Shaklga ko'chirganda ham qo'shilmaydi.
+- 03, 3-bo'lim: qo'llab-quvvatlash xati yo'q tashkilot yuborishdan oldin jadvaldan olib tashlanadi.
+- 03, 4.3; 05, 3-bo'lim: trener, o'qituvchi, tekshiruvchi va tarjimon haqi «ish haqi»mi yoki «xizmat»mi; foiz grantdan yoki to'liq qiymatdan olinishi tasdiqlanmagan. Fonddan so'raladi.
+- 03, 4.4; 05, 4-bo'lim: bir marta yutgan tashkilotning o'z hissasi foizi nizomda yozilmagan, ijtimoiy buyurtma yutug'i hisobga kirishi noaniq. Fonddan so'raladi.
+- 05, 4-bo'lim: fond o'z hissada faqat pulni hisoblaydimi, tasdiqlanmagan. Fonddan so'raladi.
+- 05, 5-bo'lim: fond ijara ichidagi kompyuter, internet va kommunalni ajratishni so'rashi noma'lum. Fonddan so'raladi.
+- 10, boshi: xatni faqat rahbar ko'rib chiqadi, imzolaydi va yuboradi. Ariza ngo.gov.uz shakli orqali topshiriladi, hujjatlar ro'yxatida kuzatuv xati yo'q: faqat so'ralsa kerak bo'ladi. Xatda tashkilot nomi bor, loyiha matniga qo'shilmaydi. Summalar TAXMINIY.
+- 10 dan ko'chirildi — **fondga besh savol** (LOYIHA — YUBORILMAGAN). Egasi fevral–martda o'zi so'raydi va javobni yozma oladi; javob byudjetni o'zgartirishi mumkin (05, 3- va 4-bo'lim), qabul esa 30 kun davom etadi: e'lonni kutmang.
+  1. Loyiha rahbari va hisobchining ish haqi o'z hissa hisoblanadimi, qaysi hujjat bilan tasdiqlanadi?
+  2. Bitta ijtimoiy buyurtma yutgan tashkilotdan necha foiz o'z hissa talab qilinadi?
+  3. 30 foizlik chegara grantdan yoki loyihaning to'liq qiymatidan olinadimi?
+  4. Trener, tashqi tekshiruvchi va tarjimon haqi qaysi moddaga yoziladi: ish haqimi yoki xizmatmi?
+  5. Xona ijarasi ichidagi internet, kommunal va kompyuter alohida ajratiladimi?

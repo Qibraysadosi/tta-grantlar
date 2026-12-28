@@ -79,3 +79,22 @@ Shakl ochilganda solishtiring: maydonlar va belgi chegaralari; ish dasturi va sm
 [sahifa]: https://ngo.gov.uz/contests/subsidy
 [hisobot]: https://ngo.gov.uz/media/legacy?path=1c1d7e25-96b8-ae4a-d515-7dbfa4fb872a_data_lang_401.pdf
 [buxoro]: https://gov.uz/oz/buxoro/sections/view/97921
+
+## Ichki eslatmalar
+
+- Yuborishdan oldin 02, 03 va 10 ning birinchi qatoridagi «LOYIHA» sarlavhasi olinadi (egasi tekshirgach).
+- 02: subsidiya konsept-nota so'ramaydi; matn platformadagi qisqa maydon va fonddagi bir daqiqalik suhbat uchun. Og'zaki 5-band: Yevropa Ittifoqi arizasi topshirilmagan bo'lsa, u haqidagi gap aytilmaydi.
+- 03: platformadagi buyurtmanoma shakli ko'rilmagan; matn subsidiya nizomining ko'rilgan qismi va [subsidiya sahifasi](https://ngo.gov.uz/contests/subsidy) bo'yicha yozilgan, shakl ochilganda maydonlariga ko'chiriladi. Kvadrat qavsdagi joylarni assotsiatsiya to'ldiradi.
+- 03, «Manbalar»: sahifalar bazadagi yozuvlar uchun ochilgan, bu matn uchun qayta ochilmagan. Subsidiya nizomi to'liq o'qilmagan; davlat granti nizomidagi band raqami topshirishdan oldin asl matn bilan solishtiriladi.
+- 05: eng ko'p summa, o'z hissa, kommunal va ijara qoidalari nizomning o'qilmagan qismida tekshiriladi — [subsidiya nizomi](https://api-ngo.gov.uz/uploads/262778a8-5316-c87c-bf87-f82b65e0dc81_pages_lang_42.pdf).
+- 10: ikkala xatni ham faqat assotsiatsiya raisi o'zi yuboradi; telefon, manzil va imzo faqat yuboriladigan nusxaga yoziladi. 2-xatdan oldin nizomni to'liq o'qing: javobi u yerda bo'lgan savol o'chiriladi; javob yozma olinadi.
+
+### 2-xatga javobga qarab nima o'zgaradi (10-fayldan ko'chirildi)
+
+| Javob | Nima qilinadi |
+|---|---|
+| 1: hujjat ro'yxati uzunroq | 09-fayl yangilanadi, topshirish 14-maydan kechikmaydi |
+| 2: hajm chegarasi bor yoki o'z hissa kerak | smeta 05-faylning 5-bo'limidagi darajaga tushadi; o'z hissaga boshqaruv organi qarori kerak |
+| 4: yopilmagan buyurtma to'sadi | buyurtma yopilguncha topshirilmaydi; 14-maygacha yopilmasa, keyingi yil mayda |
+| 6: kommunalga ruxsat yo'q | A4 satri (27 000 000 so'm) chiqadi, «NNT va do'stlik uyi»dan so'raladi |
+| 7: birinchi to'lov apreldan kech | dastur shu oydan boshlanadi, o'tgan oylar smetadan chiqadi |

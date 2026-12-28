@@ -123,6 +123,20 @@ Olti savol 10-fayldagi 1-xatda. Shartnoma oldidan yana: imzo va muhr tartibi; ol
 
 **Narx takliflari:** tarjimon, yurist, zal, video va mustaqil mutaxassis bo'yicha kamida uchtadan; kelgach, 05 dagi har satr asosiga [EGASI TO'LDIRADI: kimdan, sana, narx] yoziladi.
 
+Quyidagi fayllardan 2026-12-29 da ko'chirildi. Birinchi qatordagi «LOYIHA / DRAFT, yuborilmagan» sarlavhasi (02, 03, 04, 10) fayllarda qoldi: **yuborishdan oldin olinadi.**
+
+- 02, boshi: shaklda bir betlik taklif so'ralmagan, u vazirlik va hamkor tashkilot bilan birinchi suhbat uchun.
+- 03, boshi: kvadrat qavsdagi joylarni ariza beruvchi to'ldiradi.
+- 03, 1.1: PQ-57 12-bandining faqat 2024-yil 1-yanvar holati o'qilgan, amaldagisi tekshirilmagan [TEKSHIRILSIN]. lex.uz dan yurist solishtiradi.
+- 03, 2.1: 405-son qaror to'lovi Toshkent shahrida berilishi va rasmiy daromadning nafaqaga ta'siri tasdiqlanmagan. Vazirlik va yuristdan.
+- 03, 2.2: vasiysi bor yosh uchun rozilikni kim imzolashi aniqlanmagan. Yuristdan.
+- 05, 1-izoh: vaucher narxiga yo'lkira kirishi va yo'lkira, hamroh xarajati buyurtmaga to'g'ri kelishi tasdiqlanmagan. Vazirlikdan.
+- 05, 5-izoh: hamroh va yo'lkira pulidan daromad solig'i ushlanishi tasdiqlanmagan. Buxgalter va soliq organidan.
+- 10, boshi: faqat tashkilot rahbari o'zi yuboradi; aloqa ma'lumoti faqat topshiriladigan nusxaga.
+- 10, egasi uchun: vazirlikka bitta so'rov xati yetadi. 1-xat yuborilsa, tashabbusli-loyiha-davlat-organi-k01 to'plamidagi so'rov xati alohida yuborilmaydi (6-savol uning pul savolini ham so'raydi). Javobga qarab ikki taklifdan bittasi topshiriladi.
+- 10, egasi uchun: xatdagi «yo'llanma ham bermaydi» degan gap sizning qaroringizga bog'liq (00, «Sizdan kerak», 6-band); rozi bo'lmasangiz, yuborishdan oldin o'zgartiring.
+- 10: 1-xat birinchi yuboriladi, 2-xat faqat mablag' tasdiqlangach.
+
 ## Yozuvchining taxminlari
 
 - **Hudud — Toshkent shahri:** vaucher shu yerda sinalgan, viloyatda ishlayotgani o'qilgan matnda ko'rinmadi. Hamkor tashkilot viloyatda bo'lsa, 2.1- va 2.2-bandlar o'zgaradi.

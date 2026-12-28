@@ -69,3 +69,24 @@ Shakl sahifasi ochilmadi. Noma'lum: savollarning aniq matni, belgi chegarasi, ma
 [B]: https://www.awesomefoundation.org/en/chapters/disability
 [S]: https://www.awesomefoundation.org/en/faq
 [F]: https://www.awesomefoundation.org/en/submissions/new?chapter=disability
+
+## Ichki eslatmalar
+
+- Yuborishdan oldin 02, 03 va 10 ning birinchi qatoridagi «DRAFT / LOYIHA» sarlavhasi olinadi (egasi tekshirgach).
+- 02: bizning bilishimizcha shakl konsepsiya qog'ozini so'ramaydi; bu 150 so'zlik nusxa qisqa bayon maydoni yoki g'oyani oldin ko'rmoqchi bo'lgan sherik uchun.
+- 03: repo ochiq — ism, aloqa va shaxsiy hikoyalar faqat onlayn shaklga yoziladi.
+- 03: onlayn shakl ko'rilmagan; besh savol [bo'lim shartlari yozuvi](../../fondlar/awesome-foundation.md)dan. Joylashtirishdan oldin haqiqiy shakl bilan solishtiring; belgi chegaralari noma'lum.
+- 03: matnni hali birorta eshitmaydigan odam o'qimagan. «We» — eshitmaydigan rahbarli jamoa va uning tashkiloti, ikkalasi hali topilishi kerak. Rahbar har javobni avval o'zi (yozma o'zbekcha yoki videoda) ko'radi, UZTIRA tarjima qiladi. Eshitmaydigan rahbarsiz ariza yuborilmaydi.
+- 03, rahbarga ochiq savol (shaklga kirmaydi): «What is hardest for you when you work or look for work, and how do you deal with it now?» Javob taklif qilinmaydi, rahbar so'zi 1-javobga kiradi; xat muammo bo'lmasa, 2-dars o'zgaradi.
+- 03, til nomi: rahbar jamoasi uni qanday atashini va Toshkentda yoshlar boshqa imo-ishora tilini ham ishlatadimi aytadi; sarlavha, 02 va xat rahbar so'ziga moslanadi. Belgi 03 ning tepasida qoldi — tasdiqlangach o'sha gap bilan olinadi.
+- 03, 1-javob: sinov xatboshisi (06) hali qilinmagan — faqat haqiqiy sonlar bilan qoladi (yaxshi yoki yomon); ilova o'ndan yettitadan kam gapni to'g'ri yozsa, shu aytiladi va yangi mavzu yoziladi. Qidiruv xatboshisi ham hali qilinmagan — faqat haqiqiy natija bilan qoladi.
+- 03, 4-javob: rahbar matnda hech narsa o'zgartirmasa, oxirgi gap olib tashlanadi.
+- 03, jadval: sarlavha — ishchi nom, rahbar hal qiladi; rahbar o'z nomidan bersa, oxiridagi bo'lim ishlatiladi.
+- 03, «deaf lead applies»: faqat rahbar xohlasa (masalan, tashkilot vaqtida qaror qilmasa). Avval tarjimon bilan tushuntiriladi: hujjat va soliq (grantning o'ziga 120 dollargacha, 05, Notes) uning nomida bo'ladi; ismi faqat shaklga yoziladi.
+- 03, «UZTIRA has to apply»: faqat eshitmaydigan rahbar va sherik yozma so'rasa (masalan, sherik chet eldan pul ololmasa).
+- 03, sonlar manbasi (shaklga kirmaydi, 2026-12-22): 2025 yilda nogironlik reestrida 1 063 100 kishi — Statistika qo'mitasi [press-relizi](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf); nogironlik turi bo'yicha taqsimot yo'q, eshitmaydiganlar tashkilotidan rasmiy son so'raladi. Xorijiy pul xabarnomasi: [VM 527-son](https://lex.uz/acts/-6627539), 10-band; [xulosa](../../huquqiy/xorijiy-mablag-tartibi.md). Narxlar: 05.
+- 04: bizning bilishimizcha shakl bu jadvalni so'ramaydi; ichki tekshiruv uchun.
+- 05: 12% stavkalar 2026-yil holati; 2027 stavkalari tekshirilmagan — yanvarda [soliq xulosasi](../../huquqiy/soliq-va-hisobot.md), 2-bo'lim va Soliq kodeksidan.
+- 05, B yo'li: uch savol (grant solig'i, boshqalar haqidan soliqni kim to'laydi, nogironligi bor odamga daromad solig'i imtiyozi) javobsiz — yuristdan, pul kelishidan oldin.
+- 10: xatni faqat o'zingiz yuborasiz; bir kunda ikki tashkilotga: eshitmaydiganlar tashkiloti va nogironligi bor tadbirkor ayollarning Toshkent viloyati assotsiatsiyasi. Rasmiy nomi va aloqasi aniqlanmagan (ikkinchisining nomi [manbada](../../fondlar/shveytsariya-fuqarolik-jamiyati-loyihasi.md) faqat inglizcha). Qisqa xabarga xat ilova qilinadi; inglizcha matn faqat ma'lumot uchun; fondga kuzatuv xati kerak emas (faqat onlayn shakl).
+- 10, yuborishdan oldin ikki qaror: (1) UZTIRA necha soat haqsiz yordam beradi (hisobimizcha ~30); (2) eshitmaydigan rahbarning 4 soatiga 400 ming so'm to'lanadimi. Xat birinchi uchrashuvdagi tarjimon haqini ham va'da qiladi (~300 ming so'm, TAXMINIY): rozi bo'lmasangiz, o'sha gapni o'chiring.

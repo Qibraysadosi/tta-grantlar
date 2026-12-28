@@ -1,6 +1,6 @@
 # Qisqa bayon: «Halol tashkilot»
 
-> Tanlov konsepsiya qog'ozini so'ramaydi: ikki shakl topshiriladi (03 va 09-fayl). Bu bet idora va mutaxassislar bilan gaplashish uchun. **LOYIHA, hech kimga yuborilmagan.** Ariza beruvchining nomi ataylab yozilmagan, sanalar TAXMINIY.
+> **LOYIHA, hech kimga yuborilmagan.** Sanalar TAXMINIY.
 
 | | |
 |---|---|

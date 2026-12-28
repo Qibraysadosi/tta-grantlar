@@ -77,3 +77,20 @@ Savol xatiga manzil topilmasa yoki Microsoft javob bermasa nima qilinishi — 06
 [E]: https://www.microsoft.com/en-us/nonprofits/eligibility
 [L]: https://learn.microsoft.com/en-us/industry/nonprofit/microsoft-for-nonprofits/eligibility
 [Y]: ../../fondlar/microsoft-nonprofits.md
+
+## Ichki eslatmalar
+
+- Yuborishdan oldin 02, 03 va 10 ning birinchi qatoridagi «DRAFT» sarlavhasi olinadi (egasi tekshirgach).
+- 02, «Need»: pochta va hujjatlar qayerda ekani, bu haqiqatan muammo ekani tekshirilmagan. Matn faqat 06 dagi 1-qadam (oxirgi 20 xat sanog'i)dan keyin ishlatiladi. Hammasi tartibda bo'lsa, ariza berishga asos zaif; 20 xatning hammasi uztira.uz dan ketgan va hujjatlar bitta himoyalangan joyda bo'lsa, ariza berilmaydi.
+- 02: Microsoft konsepsiya qog'ozini so'ramaydi; bet ariza beruvchi uchun qisqa xulosa. Business Basic narxi tekshirilmagan: 05.
+- 03: jonli shakl ochilmagan, **topshirishdan oldin solishtiring**. Savollar [fond yozuvi](../../fondlar/microsoft-nonprofits.md)dan chiqarilgan; haqiqiy shakl kam, ko'p yoki boshqa savol berishi mumkin.
+- 03: belgi chegaralari noma'lum, har javob 300 va 1 000 belgigacha ikki variantda (bo'shliq va kvadrat qavsdagi izohlar bilan sanalgan; TAXMIN belgisi faqat son sifatida). To'ldirilgach qayta sanang; «EGASI TO'LDIRADI» qolgan javob joylashtirilmaydi.
+- 03: 10 litsenziya — faqat hisob uchun taxmin, javoblarda son ochiq. Haqiqiy son ma'lum bo'lgach 00, 01, 02, 04, 05, 07, 08 tuzatiladi (05 dagi jadvalda 3, 5, 7, 10, 15 kishi). Manzil, ro'yxat raqami, telefon va e-pochta faqat jonli shaklga yoziladi: repo ochiq.
+- 03, 2-savol: davlat buyurtmasini Toshkent viloyati bo'limi yutgan. Bo'lim alohida yuridik shaxs bo'lsa ([SAVOLLAR.md](../../SAVOLLAR.md), 2-savol), javobda shu aytiladi: ariza assotsiatsiya nomidan.
+- 03, 3-savol: ustav va a'zolar ro'yxati ko'rilmagan. «We believe not» faqat ular tasdiqlasa qoladi; ustavda kasb, soha yoki a'zolar biznesi manfaati birinchi o'rinda bo'lsa, javob yuborilmaydi (Microsoft bunday assotsiatsiyani qabul qilmaydi). A'zolar orasida kompaniya yoki raisga bog'liq o'quv markazi bo'lsa, javobda ayting.
+- 03, 4-savol: 10 soni xodimlar ro'yxatidan olinmagan. Markazlarga bog'liq bo'lmagan kengash a'zosi bo'lmasa, uzun javobning oxirgi gapi almashtiriladi: «Every quarter a staff member who does not work for any of the centres will compare the list of users with contracts and minutes.»
+- 03, 6-savol: kunlar taxminiy (06, 07 bilan bir xil); ikkinchi son 05 jadvalidan (9/10, 6/7, 5/5). 6 va undan kam litsenziyada bittasi ham bo'sh turmasin (5/6 = 83%).
+- 03, 7-savol: shakl kamsitmaslik siyosatini so'rashi fond yozuvida yo'q. «Amalda» degan katak bo'lsa, boshqaruv organi [loyiha](../../tashkilot/siyosatlar/07-gender-tengligi-va-inklyuziya.md)ni tasdiqlamaguncha belgilanmaydi; shakldagi guruhlarni loyiha bilan solishtiring.
+- 03, manbalar (arizadan olindi): Microsoft [takliflar][O], [savol-javoblar][F], [talablar][E], [qo'llanma][L] (2026-12-22; savol-javoblar va talablar 2026-10-27 nusxasida); [faktlar.yaml](../../tashkilot/faktlar.yaml); [ngo.gov.uz](https://ngo.gov.uz/contests/social-orders/118); tasdiqlanmagan loyihalar: [shaxsiy ma'lumot](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), [tenglik](../../tashkilot/siyosatlar/07-gender-tengligi-va-inklyuziya.md).
+- 05, «Stand-in price»: Business Basic oddiy narxi tekshirilmagan (fond yozuvida yo'q) — Microsoftning ochiq narx sahifasidan tekshiriladi.
+- 10: xatni faqat assotsiatsiya rahbari ko'rib yuboradi, ro'yxatdan o'tishdan oldin; u ilova xati o'rnida (portal xat so'ramaydi). Manzil (yordam shakli yoki chat) hali topilmagan — dasturning o'z sahifalaridan qidiriladi; hisobsiz javob berishlari noma'lum. 5 ish kunida manzil topilmasa, xat o'tkazib yuboriladi; 10 ish kunida javob bo'lmasa, yana bir marta yoziladi; ikkala holda keyin 06 bo'yicha. Aloqa ma'lumoti faqat yuboriladigan nusxaga yoziladi.

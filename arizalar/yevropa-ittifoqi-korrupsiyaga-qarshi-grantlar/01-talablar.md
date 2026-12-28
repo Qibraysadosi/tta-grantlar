@@ -132,3 +132,17 @@ E'londan ariza muddatigacha uch hafta bo'lgan. Shuning uchun quyidagilar oldin q
 [n]: https://www.undp.org/sites/g/files/zskgke326/files/2026-04/ru_regulations_lv_grants_ac-26_approved.pdf
 [e]: https://www.eeas.europa.eu/delegations/uzbekistan/small-grants-competition-anti-corruption-initiatives-among-civil-society-institutions_en
 [n527]: https://lex.uz/acts/-6627539
+
+## Ichki eslatmalar
+
+- Yuborishdan oldin 02, 03 va 10 ning birinchi qatoridagi «LOYIHA» sarlavhasi olinadi (egasi tekshirgach).
+- 02: tanlov konsepsiya qog'ozini so'ramaydi (ikki shakl topshiriladi: 03 va 09). Bet idora va mutaxassislar bilan gaplashish uchun; ariza beruvchining nomi ataylab yozilmagan.
+- 03: 2026-yilgi qabul yopilgan; matn 2026-yilgi nizomning 1-ilovasidagi shakl bo'yicha keyingi tanlovga oldindan yozilgan.
+- 03, ko'chirish tartibi: shaklga 1–11-bo'limlar shu tartibda ko'chiriladi. Havolalar Word'da ochiladigan qoladi; «Manbalar»dagi to'rt qator 2-bo'lim oxiriga ixcham ko'chiriladi (150 so'zlik chegara faqat 2.1-bandga). Ariza beruvchini tanitadigan ma'lumot 03 da bo'lmaydi: u ma'muriy shaklda (09, B qism). Shakl jadval ostiga matn yozdirmasa, 5-bo'limdagi izohlar 7-bo'limga o'tadi.
+- 03, 1-bo'lim: 70 780 000 so'm ≈ 5 864 AQSh dollari (kurs 12 071 so'm, 2026-12-22); 2026-yilgi e'londagi chegara — 6 000 dollar.
+- 03, 2.1: shakldagi chegara — 150 so'z; so'rov varag'i 07 da.
+- 03, 5-bo'lim, 2-band: siyosatlar tasdiqlangach, «**2. Qoidalar.**» xatboshisining birinchi ikki gapi o'rniga «Ariza beruvchida ichki tartib bo'yicha to'qqizta siyosat yozilgan, shu loyihaga asos bo'ladigan to'rttasini boshqaruv organi tasdiqlagan: korrupsiyaga qarshi, manfaatlar to'qnashuvi, xarid, murojaatlar» yoziladi; «shartnomagacha o'zida tasdiqlaydi» degan gap va 9-bo'limdagi shu haqdagi qator o'chiriladi. Bayonnoma sanasi va raqami faqat 09 da.
+- 03, 11-bo'lim: 17 satrlik hisob va narx asoslari 05 da.
+- 03, «Manbalar»: havolalar 2026-12-22 da baza yozuvlari uchun ochilgan, bu ariza uchun qayta ochilmagan; yuborishdan oldin raqamlar asl matn bilan solishtiriladi.
+- 04: tanlov bu jadvalni so'ramaydi; u 03 ning 3- va 6-bo'limidagi sonlarni bitta joyda ushlaydi. Raqamlar 03, 05, 06, 07 bilan bir xil.
+- 10: nizom kuzatuv xatini so'ramaydi — bu ikki shakl ilova qilinadigan e-pochta matni. Xatni faqat tashkilot rahbari yuboradi. Manzil yangi e'londan olinadi (2026-yilgi nizom va e'londa manzillar farq qilgan). Xatda tashkilot nomi bor: uni loyiha fayliga qo'shmang. Telefon va e-pochta faqat yuboriladigan nusxaga yoziladi.

@@ -1,6 +1,6 @@
 # Component Proposal: Practical Support for Small NGOs and Youth Groups in Tashkent Region
 
-> Status: DRAFT, not submitted. Written on 22 December 2026 for a lead applicant that has still to be found. UZTIRA must complete the fields marked EGASI TO'LDIRADI (Uzbek for "owner to complete"). The call guidelines have not been read: points marked "to be verified" depend on them.
+> Status: DRAFT, not submitted. Written on 22 December 2026 for a lead applicant that has still to be found. The call guidelines have not been read: points marked "to be verified" depend on them.
 
 | | |
 |---|---|
@@ -238,13 +238,13 @@ Points for a lawyer: which justice authority is competent ([EGASI TO'LDIRADI: bo
 - **State and EU money are mixed.** A separate project code, and spending only after the state order has closed.
 - **NGOs hesitate because a public body commissioned the centre.** Consultation records will stay closed to public bodies, clinic criteria will be published, and advice will also be available online and by phone.
 
-The full register is in the Risk Register (file 08).
+The full register is in the enclosed Risk Register.
 
 ## 15. Sustainability
 
 **What would stay without more money.** The model documents, the reporting calendar, the published questions and answers, and the policies that NGOs have adopted.
 
-**What would need money.** A reduced service with a coordinator, a half-time accountant, one lawyer day a month, running costs and one paid training a month would cost about €1,278 a month. Membership fees from 15 NGOs, room hire and the training might bring in about €453; we have not tested this. The gap, about €825 a month, would have to come from a new state social order or another project and has no confirmed source yet. The calculation is in the budget (file 05). Do the charter and the venue agreement allow fees: [EGASI TO'LDIRADI: yes or no]. Clients will pay nothing during the project.
+**What would need money.** A reduced service with a coordinator, a half-time accountant, one lawyer day a month, running costs and one paid training a month would cost about €1,278 a month. Membership fees from 15 NGOs, room hire and the training might bring in about €453; we have not tested this. The gap, about €825 a month, would have to come from a new state social order or another project and has no confirmed source yet. The calculation is in the enclosed budget. Do the charter and the venue agreement allow fees: [EGASI TO'LDIRADI: yes or no]. Clients will pay nothing during the project.
 
 **Decision point.** Before the grant contract we will ask the regional administration in writing whether it would consider a new social order from month 25. The month 12 review will give it the number of organisations served and the cost of one consultation, so that the decision can rest on data. By month 18 the regional administration, the lead and UZTIRA's governing body should settle in writing who pays from month 25. If nobody does, the advice point will close at the end of month 24, clients will be told three months ahead, and the materials will stay online.
 
@@ -252,7 +252,7 @@ The full register is in the Risk Register (file 08).
 
 ## 16. Monitoring and evaluation
 
-The month 3 survey will show needs and obstacles. For indicators G and 1a the baseline will be taken at each organisation's first booking, so that the same organisations are compared later. The coordinator will record bookings, attendance and submissions. Every six months the independent expert will check 10% of the records, at least five, against signatures, notes and submission confirmations. People will be counted once and broken down by sex, age group, disability and place. Missed targets will be reported with reasons. Each quarter we will review the figures with the lead and decide what to change. The Monitoring and Evaluation Plan (file 07) gives definitions and decision rules.
+The month 3 survey will show needs and obstacles. For indicators G and 1a the baseline will be taken at each organisation's first booking, so that the same organisations are compared later. The coordinator will record bookings, attendance and submissions. Every six months the independent expert will check 10% of the records, at least five, against signatures, notes and submission confirmations. People will be counted once and broken down by sex, age group, disability and place. Missed targets will be reported with reasons. Each quarter we will review the figures with the lead and decide what to change. The Monitoring and Evaluation Plan gives definitions and decision rules.
 
 ## 17. Budget narrative
 
@@ -267,14 +267,14 @@ ESTIMATE (TAXMINIY). EUR 1 = UZS 12,923.36 (Central Bank of Uzbekistan, 22 Decem
 | E. Administrative costs, 7% | 2,266 | 5,243 |
 | **Total** | **34,638** | **80,143** |
 
-- **Personnel** takes 58% of the core and 61% of the full package, because the component delivers advice time. A full-time coordinator costs about €542 a month, taxes included. That is below the average wage, so the budget (file 05) also shows the price of a higher rate.
+- **Personnel** takes 58% of the core and 61% of the full package, because the component delivers advice time. A full-time coordinator costs about €542 a month, taxes included. That is below the average wage, so the enclosed budget also shows the price of a higher rate.
 - **Activity costs are low** because rooms are assumed to be free and trips are short. A clinic for 20 people costs about €431 and a district cycle about €325, administration included.
 - **Participation work.** Meetings and district sessions take about €2,260 of direct event costs in the core package and €4,080 in the full one; the main input is staff time, shown under personnel.
 - **Equipment.** Nothing is bought for the Nurafshon centre except assistive aids and, in the full package, a children's corner. The two laptops in the full package are for advice days in districts.
 - **Monitoring** by an independent expert takes 3.9% of direct costs in the core package and 3.2% in the full. The full package includes two audits of our component accounts, which can be dropped if the lead's own verification covers them.
 - **Prices** come from our planning list, not from quotes. Quotes will be collected before the figures go into the lead's budget form.
 
-The full tables, the calculation behind each line and prices for resizing our share are in the budget (file 05).
+The full tables, the calculation behind each line and prices for resizing our share are in the enclosed budget.
 
 ## 18. What we need from the lead
 

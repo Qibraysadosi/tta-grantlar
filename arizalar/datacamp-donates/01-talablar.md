@@ -65,3 +65,20 @@ Arizadan oldin DataCamp saytining ochiq sahifalaridan kamida 3 ta boshlang'ich k
 DataCamp'dan so'raladi (10-fayl; shaklda bo'sh maydon bo'lsa — 03, 9-savol): kurslar tili; ekran o'quvchi (matnni ovozda o'qiydigan dastur) bilan ishlashi; o'rinni yil ichida boshqa odamga o'tkazish (08-fayl, 9-qator); yoqish sanasini kelishish. Guruh hisobotida kirish sanasi ko'rinadimi — litsenziya yoqilgach ko'riladi.
 
 [S]: https://support.datacamp.com/hc/en-us/articles/360051596574-DataCamp-Donates-Frequently-Asked-Questions
+
+## Ichki eslatmalar (topshirilmaydi)
+
+Quyidagi fayllardan 2026-12-29 da ko'chirildi. Birinchi qatordagi «LOYIHA / DRAFT, yuborilmagan» sarlavhasi (02, 03, 04, 10) fayllarda qoldi: **yuborishdan oldin olinadi.**
+
+- 02, 04, boshi: DataCamp konsept-nota ham, mantiqiy ramka ham so'ramaydi; bu betlar ariza beruvchi va hamkorlar uchun. 04 dagi sonlar 03, 05, 06, 07 bilan bir xil turishi kerak.
+- 02: o'quvchilar so'rovi (besh savol) arizadan oldin o'tkaziladi (03, 2a-javob).
+- 03, boshi: onlayn shakl ochilmagan, savollar ochiq FAQ shartlaridan tuzilgan; yuborishdan oldin jonli shakl bilan solishtiriladi.
+- 03, boshi: har javobning qisqa (500 belgigacha) va uzun (1 000 gacha) nusxasi bor, 9-javobda faqat qisqasi. Sanoqda bo'sh joy va kvadrat qavsli izoh kiradi, TAXMIN belgisi faqat sonidek sanaladi; to'ldirgach qayta sanaladi.
+- 03, boshi: EGASI TO'LDIRADI yozuvi qolgan javob ko'chirishga tayyor emas. Telefon va email faqat jonli shaklga yoziladi (repo ochiq). O'rin, natija va pul sonlari tasdiqlanguncha TAXMINIY.
+- 03, 2a: o'quvchilar so'rovi o'tkazilmagan; natijasi yoziladi yoki qavsdagi izoh o'chiriladi, son taxmin qilinmaydi.
+- 03, 3: zinasiz kirish — shartimiz, kompyuter xonasi soatlari va onlayn havola — reja. Markaz uchalasini yozma tasdiqlaydi, bo'lmasa javob tuzatiladi.
+- 03, 4: 2 guruh × 20 = 40 — rejalash soni (TAXMINIY), ariza beruvchi tasdiqlaydi.
+- 03, 5: maqsadlar 04 va 07 bilan bir xil (TAXMINIY). 3 ta boshlang'ich kursning nomi va tili tasdiqlanmagan, uzun javobdan olib tashlandi; DataCamp ochiq sahifalaridan yozib olinadi (06, 1-faoliyat), javobga qo'shilsa belgilar qayta sanaladi.
+- 03, 6: summa — odatdagi qiymat (TAXMINIY), pul so'ralmaydi. Yillik byudjet to'ldirilmaguncha javob kuchsiz. Hamkor markaz o'rinlarni o'zi to'lay olsa, shu haqdagi izoh olib tashlanadi.
+- 03, 9: faqat shaklda bo'sh maydon bo'lsa; aks holda savollar ma'qullangandan keyin, yoqishdan oldin beriladi (10-fayldagi savollar).
+- 10, boshi: faqat rahbar ko'rib, imzolab yuboradi; ariza onlayn shaklda, xat faqat shakl yoki DataCamp so'rasa kerak. Aloqa ma'lumoti faqat yuboriladigan nusxaga.

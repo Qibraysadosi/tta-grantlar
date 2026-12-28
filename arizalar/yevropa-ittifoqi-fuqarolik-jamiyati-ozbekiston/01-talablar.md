@@ -59,6 +59,7 @@ Qisqa e'londa yo'q. Solishtirish uchun, **O'zbekiston sharti emas**: Ugandada ko
 - **Ma'muriy xarajat:** 7 foiz — bizning taxmin.
 - **Ruxsat etilmagan xarajatlar:** noma'lum. Ugandada qarz foizi, kurs zarari va natura shaklidagi hissa qabul qilinmagan; ehtiyot uchun ular byudjetga qo'yilmadi.
 - **Valyuta:** yevro; 1 yevro = 12 923,36 so'm (Markaziy bank, 2026-12-22).
+- **Davlat subsidiyasi bilan ustma-ustlik:** [2028-yil subsidiyasi](../jamoat-fondi-subsidiya/05-byudjet.md) (1-aprel – 31-dekabr, hali topshirilmagan) smetasida o'xshash satrlar bor: koordinator (bizda A1 — subsidiyada A1, A3), buxgalter (A2 — A2, A3), yurist (A3 — C1), klinika va uchrashuv (B1, B3 — C2–C4), tarjimon (B5 — C5), markaz xarajati (B6 — A4), yordamchi vositalar (C1 — B3), tekshiruvchi (D1 — C7), e'lon (D2 — C6). Loyiha yutsa, ustma-ust tushgan oylar uchun A1–A4, B3 va C1–C7 subsidiyadan chiqariladi: bitta xarajat — bitta manba.
 
 ## Shakl ko'rinmagan joylar
 
@@ -67,3 +68,10 @@ Portal sahifasi bizda ochilmadi. Konsept-nota va to'liq ariza shakli, belgi cheg
 [elon]: https://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launched-support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_en
 [portal]: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN
 [uganda]: https://www.eeas.europa.eu/sites/default/files/documents/2024/CSO%20CfP%20180807%20Guidelines%20for%20CfP.pdf
+
+## Ichki eslatmalar
+
+- Yuborishdan oldin 02, 03 va 10 ning birinchi qatoridagi «DRAFT» sarlavhasi olinadi (egasi tekshirgach).
+- 03: UZTIRA yuborishdan oldin EGASI TO'LDIRADI («owner to complete») deb belgilangan hamma joyni to'ldiradi.
+- 03, «file 05/07/08» havolalari «enclosed budget / plan / register» deb yozildi: yuboriladigan to'plamga shu hujjatlar ilova qilinsin.
+- 10: xatni faqat tashkilot rahbari o'zi yuboradi. Yuborishdan oldin xatdagi, 02 va 05 dagi bo'sh joylar to'ldiriladi va «TAXMINIY» so'zi olinadi («ESTIMATE» qoladi).

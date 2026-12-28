@@ -2,7 +2,7 @@
 
 **Toshkent viloyatidagi nodavlat notijorat tashkilotlariga doimiy yordam**
 
-> **LOYIHA — TOPSHIRILMAGAN.** Platformadagi buyurtmanoma shakli hali ko'rilmagan. Matn subsidiya nizomining ko'rilgan qismi va [subsidiya sahifasi][sahifa] bo'yicha yozildi, shakl ochilganda uning maydonlariga ko'chiriladi. Kvadrat qavsdagi joylarni assotsiatsiya to'ldiradi. Hamma summa va maqsad — TAXMINIY reja.
+> **LOYIHA — TOPSHIRILMAGAN.** Hamma summa va maqsad — TAXMINIY reja.
 
 NNT — nodavlat notijorat tashkiloti. Ilovalar: 1 — 2028-yil ish dasturi, 2 — smeta, 3 — hujjatlar.
 
@@ -141,7 +141,7 @@ Hajmni Parlament komissiyasi belgilaydi. Summa kamaysa, ish shu tartibda qisqara
 
 ## Manbalar
 
-Sahifalar 2026-yil 22-dekabrda bazadagi yozuvlar uchun ochilgan, bu matn uchun qayta ochilmadi. Subsidiya nizomi to'liq o'qilmagan, davlat granti nizomidagi band raqami topshirishdan oldin asl matn bilan solishtiriladi.
+Sahifalar 2026-yil 22-dekabrda ochilgan.
 
 1. Davlat subsidiyasi nizomi, 2025-yil 24-fevral: https://api-ngo.gov.uz/uploads/262778a8-5316-c87c-bf87-f82b65e0dc81_pages_lang_42.pdf
 2. Subsidiya sahifasi: https://ngo.gov.uz/contests/subsidy

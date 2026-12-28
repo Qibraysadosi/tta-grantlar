@@ -103,3 +103,29 @@ Javoblar: [EGASI TO'LDIRADI: yurist javobi, sanasi]; [EGASI TO'LDIRADI: buxgalte
 - Elektron platforma maydonlari va belgi chegarasi. 2026-yilda ayollar tanlovida platformaga loyihani mahalla faoli o'zi kiritgan, yoshlarda qandayligi noma'lum.
 - Bitta tashkilot bir yilda ikki jamg'armadan (ayollar va yoshlar) grant ola oladimi, bir nechta mahallada qatnasha oladimi — topilmadi.
 - 60 BHM bitta loyihagami, 2026-yil g'oliblari orasida NNT bormi — topilmadi.
+
+## Ichki eslatmalar
+
+- Yuborishdan oldin 03 va 10 ning birinchi qatoridagi «LOYIHA» sarlavhasi olinadi (egasi tekshirgach).
+- 02: tanlov konsept so'ramaydi; matnlar platformaga kiritish va komissiyaga bir daqiqada aytish uchun. Chiziqli joylar tanlov va so'rovdan keyin, aprelda to'ldiriladi. Og'zaki 1-bandda ismini aytmasdan, har biri haqida uch-to'rt so'z aytiladi.
+- 03: A qism — assotsiatsiya loyihasi, B qism — yoshning o'zi uchun namuna. Bitta jamoa uchun faqat bittasi topshiriladi, qaysi biri ekani 2027-yil 15-fevralda hal bo'ladi (06); chop etishda faqat o'sha qism qoladi. Kvadrat qavsdagi joylar topshirishdan oldin to'ldiriladi.
+- 03, B qism: bo'sh shakllar 09 da.
+- 03, «Manbalar»: havolalar fondlar bazasi va raqamlar banki uchun ochilgan, matn yozilganda qayta ochilmagan — yuborishdan oldin asl sahifadan tekshiriladi.
+- 04: tanlov bunday jadval so'ramaydi; raqamlar 07 dagi bilan bir xil.
+- 05: ruxsat, malaka guruhi, soliq va eng kam ish haqi bo'yicha aniqlanmagan joylar — soliq idorasi, energetika nazorati idorasi, buxgalter va [PF-115](https://lex.uz/docs/-8283656) dan tekshiriladi.
+- 10: xatni ham, savolni ham faqat egasi yoki u belgilagan mas'ul beradi; chiziqli joylar 03 dan ko'chiriladi. Og'zaki savollar 2027-yil 11–15-yanvarda Nurafshon shahar yoshlar ishlari bo'limiga; javob bo'lmasa — Yoshlar ishlari agentligining 1093 raqami, undan keyin 2-bo'limdagi yozma so'rov (yozma so'rov og'zaki javob aniq bo'lmasa yuboriladi). 3-xat — A yo'l uchun.
+
+### Og'zaki javobga qarab nima qilamiz (10-fayldan ko'chirildi)
+
+| Javob | Nima qilamiz |
+|---|---|
+| 1. «Pul yo'q» yoki «tanlov bo'lmaydi» | to'xtaymiz |
+| 2. «Tashkilot bera oladi» | A; yozma javob ham so'raladi |
+| 2. «Faqat yoshning o'zi» | B |
+| 2. «Bilmayman» | yozma so'rov (2-bo'lim) va yurist fikri |
+| 3. «Yana uch yosh kerak» | B da jamoa to'rt kishi bo'ladi, jihoz o'zgarmaydi; bir yoshga 6-oydan taxminan 1,51 mln so'm qoladi, 1-shaklga to'rtinchi imzo qo'shiladi |
+| 4. «Shakli bor» | shaklni so'rab olamiz, matn unga ko'chiriladi |
+| 4. «Faqat mehnat shartnomasi» | A topshirilmaydi; B da uch yoshning o'zini o'zi band qilishi tan olinmasa — to'xtaymiz (06) |
+| 5. «Ikkalasiga mumkin emas» | yoshlar loyihasini yoshning o'zi beradi (B) |
+
+Javoblar va aytgan odamning lavozimi (ismi emas) SAVOLLAR.md dagi 22-savolga, keyin 01 ga yoziladi.

@@ -1,6 +1,6 @@
 # Logical Framework: Community Energy Team: Measured Energy Savings in a Community Building and Energy Checks in 36 Homes
 
-> DRAFT. Targets are planning figures, not results. EGASI TO'LDIRADI means "owner to complete", TEKSHIRILSIN means "to be verified".
+> DRAFT. Targets are planning figures, not results. EGASI TO'LDIRADI means "owner to complete".
 
 | Level | Description | Indicator | Baseline | Target | Means of verification | Assumptions |
 |---|---|---|---|---|---|---|
@@ -46,10 +46,10 @@ All quantities are in kWh, except the last.
 | d | opening days now ÷ opening days then | building's register |
 | G, X | electricity taken from the grid; electricity sent to it (0 if export is not allowed) | billing meter |
 | F, A | heating energy before the work; heating energy now | bills, meter |
-| h | heating degree days now ÷ heating degree days then (a standard measure of how cold a period was) | [TEKSHIRILSIN: official weather data] |
-| k1, k2 | kg of CO2 per kWh of grid electricity; per kWh of heating fuel | [TEKSHIRILSIN: official emission factors for Uzbekistan] |
+| h | heating degree days now ÷ heating degree days then (a standard measure of how cold a period was) | official weather data (not yet obtained) |
+| k1, k2 | kg of CO2 per kWh of grid electricity; per kWh of heating fuel | official emission factors for Uzbekistan (not yet confirmed) |
 
-**Design output** = 5 kW × Y, where Y is the solar yield in kWh per kW for the months measured, at the roof's angle and with its shade: [TEKSHIRILSIN: official solar yield data for the site]. If a smaller system is installed, its actual capacity will replace 5 kW.
+**Design output** = 5 kW × Y, where Y is the solar yield in kWh per kW for the months measured, at the roof's angle and with its shade. Y will come from official solar yield data for the site, which we have not yet obtained. If a smaller system is installed, its actual capacity will replace 5 kW.
 
 Neither Y nor the emission factors are in our records, so this framework gives no figure in kWh or tonnes. The kWh targets will be fixed in the target sheet in month 5, before the work starts, and will not be lowered afterwards.
 

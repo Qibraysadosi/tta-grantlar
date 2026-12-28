@@ -1,6 +1,6 @@
 # Cover Letter: Question to Google for Nonprofits Support
 
-> **DRAFT — NOT SENT.** Only the head of the association may review and send this message. Send it in week 1 if the Google for Nonprofits Help Centre takes questions without an account; if not, right after the member account opens (from general practice, verify). Contact details go into the copy you send, not into this public file.
+> **DRAFT — NOT SENT.**
 
 [EGASI TO'LDIRADI: date]
 

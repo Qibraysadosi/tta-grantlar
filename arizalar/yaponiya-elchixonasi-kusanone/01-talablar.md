@@ -123,3 +123,15 @@ Bularni yozuvchi tanladi, egasi tasdiqlashi kerak:
 [Z]: https://www.mofa.go.jp/files/100334465.pdf
 [N]: https://lex.uz/acts/-6627539
 [Q]: https://lex.uz/docs/6076304
+
+## Ichki eslatmalar
+
+- 02, 03, 04, 10 boshidagi DRAFT sarlavhasi: yuborishdan oldin olinadi.
+- 02, 03 sarlavhasi: tanlov e'lon qilinmagan, birinchi qadam — elchixona bilan maslahat. Rasmiy shakl ko'rilmagan, 03 kichik grant takliflarining odatdagi tartibida yozilgan.
+- 10: faqat tashkilot rahbari o'zi yuboradi. Tanlov e'lon qilinmagani uchun 1-xat maslahat so'raydi; 2-xat faqat elchixona ariza qabul qilishga rozi bo'lsa. Elchixona rus tilini afzal ko'rishi mumkin — til tasdiqlanmagan. Aloqa ma'lumoti faqat yuboriladigan nusxaga, ochiq repoga emas.
+- 10, 2-xat: ilova deb sanalgan narsalar (ikkitadan narx taklifi, egasining roziligi, xatlar) hali yo'q — hammasi tayyor bo'lmaguncha yuborilmaydi.
+- 03 3-bo'lim: 341-son qarordagi asbob-uskuna subsidiyasiga nima olish mumkinligi tekshirilmagan — qarorning asl matnidan (lex.uz/docs/6076304).
+- 03 3-bo'lim: «human security» ta'rifi elchixonaning o'z iborasi bilan solishtirilmagan — elchixona sahifasidan.
+- 03 4-bo'lim: ruhiy yoki narkologik hisobda turganlarga davlat to'lamasligi — fondlar/vm-341-nogironligi-bor-yoshlar.md dagi tekshirilgan yozuvdan; shartnomadan oldin yurist asl matn bilan solishtiradi.
+- 03 6-bo'lim: rampa, eshik va hojatxona o'lchamlari hamda ikkinchi chiqish talabi qurilish me'yoridan tekshirilmagan — muhandis va yurist.
+- 05 «Size of the whole project»: 440 mln so'm chegarasiga qaysi xarajatlar kirishini yurist tasdiqlamagan.

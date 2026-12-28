@@ -1,6 +1,6 @@
 # Cover Letter
 
-> DRAFT — NOT SENT. Yuborilmagan loyiha: faqat tashkilot rahbari o'zi yuboradi. To be sent only when a call is open and every document named below exists.
+> DRAFT — NOT SENT.
 
 [EGASI TO'LDIRADI: date]
 

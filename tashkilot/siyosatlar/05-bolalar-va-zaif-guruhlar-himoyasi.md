@@ -6,7 +6,7 @@
 | | |
 |---|---|
 | Tashkilot | O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) |
-| Versiya | 0.1 (loyiha), 2026-12-22 |
+| Versiya | 0.2 (loyiha), 2026-12-29 |
 | Mas'ul | Himoya mas'uli — [EGASI TO'LDIRADI: kim] |
 | Qayta ko'rib chiqish | yiliga kamida bir marta |
 
@@ -79,6 +79,8 @@ Xodim, ko'ngilli va hamkor o'qituvchi ish boshlashdan oldin bir xil bosqichlarda
 Loyiha rahbari 4-ilovani har yangi kurs, to'garak, tadbir va safardan oldin to'ldiradi, doimiy to'garakka yiliga bir marta yetadi (taklif). Yuqori xavf kamaytirilmaguncha ish boshlanmaydi.
 
 - Bolalar mashg'uloti paytida binoda kamida ikki katta odam bo'ladi; safarda — har 10 bolaga bittadan, jami kamida ikki kishi (taklif).
+- Bolalar to'garagi va kattalar kursi alohida xonada, imkoni bo'lmasa — alohida vaqtda o'tadi; hojatxona va dahlizdan foydalanish tartibi 4-ilovada yoziladi (taklif).
+- Kattalar kursining amaliyotida (sartaroshlik, vizaj, massaj, hamshiralik va shu kabi) bola «model» yoki mashq qilinadigan odam bo'lmaydi. Bunday amaliyotga faqat 18 yoshga to'lgan va yozma rozi bo'lgan odam olinadi.
 - Nogironligi bor qatnashchidan tashxis emas, kerakli sharoit so'raladi (`07-gender-tengligi-va-inklyuziya.md`).
 
 ### 4.5. Onlayn darslar

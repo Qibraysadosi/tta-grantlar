@@ -1,6 +1,6 @@
 # Fondga ikki xat: buyurtma va undan oldingi savollar
 
-> **LOYIHA — YUBORILMAGAN.** Ikkala xatni ham faqat assotsiatsiya raisi o'zi yuboradi. Telefon, manzil va imzo bu faylga yozilmaydi, faqat yuboriladigan nusxaga.
+> **LOYIHA — YUBORILMAGAN.**
 
 ## 1-xat. Buyurtma bilan birga (2027-yil 7-may)
 
@@ -32,8 +32,6 @@ Shohrux Yerjanov, assotsiatsiya raisi
 
 ## 2-xat. Savollar (2027-yil 15-aprelgacha)
 
-Avval nizomni to'liq o'qing: javobi u yerda bo'lgan savol o'chiriladi. Javobni yozma oling.
-
 Hurmatli fond mutaxassislari!
 
 Assotsiatsiyamiz 2028-yil uchun davlat subsidiyasiga buyurtma tayyorlayapti. Quyidagi savollarga yozma javob berishingizni so'raymiz:
@@ -45,13 +43,3 @@ Assotsiatsiyamiz 2028-yil uchun davlat subsidiyasiga buyurtma tayyorlayapti. Quy
 5. Shtat jadvalidagi o'rin buyurtma paytida bo'sh bo'lsa, nizomning 2.6-bandi qanday qo'llanadi?
 6. Aloqa, kommunal, tozalash, jihoz ta'miri va binoga kirishni moslashtirish xarajatiga ruxsat bormi?
 7. Shartnoma va birinchi to'lov odatda qaysi oyda bo'ladi, hisobot qaysi muddatda topshiriladi?
-
-**Javobga qarab nima o'zgaradi**
-
-| Javob | Nima qilinadi |
-|---|---|
-| 1: hujjat ro'yxati uzunroq | 09-fayl yangilanadi, topshirish 14-maydan kechikmaydi |
-| 2: hajm chegarasi bor yoki o'z hissa kerak | smeta 05-faylning 5-bo'limidagi darajaga tushadi; o'z hissaga boshqaruv organi qarori kerak |
-| 4: yopilmagan buyurtma to'sadi | buyurtma yopilguncha topshirilmaydi; 14-maygacha yopilmasa, keyingi yil mayda |
-| 6: kommunalga ruxsat yo'q | A4 satri (27 000 000 so'm) chiqadi, «NNT va do'stlik uyi»dan so'raladi |
-| 7: birinchi to'lov apreldan kech | dastur shu oydan boshlanadi, o'tgan oylar smetadan chiqadi |

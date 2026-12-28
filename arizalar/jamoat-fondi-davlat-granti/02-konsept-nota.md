@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Arizachi | nodavlat notijorat tashkiloti (NNT). Nomi baholashda yashiriladi, shuning uchun faqat [09-faylda](09-ilovalar-royxati.md) |
+| Arizachi | nodavlat notijorat tashkiloti (NNT). Nomi baholashda yashiriladi, shuning uchun faqat tashkilot ma'lumotlarida beriladi |
 | Fond va tanlov | Jamoat fondi, davlat granti. Tanlov hali e'lon qilinmagan, qabul 2027-yil may–iyunda kutiladi (taxmin) |
 | Joyi va muddati | Toshkent viloyati: to'rt tuman va viloyat markazi; 8 oy |
 | So'raladigan summa | 167 060 000 so'm; o'z hissa 26 300 000 so'm — TAXMINIY |

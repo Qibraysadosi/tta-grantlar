@@ -2,7 +2,7 @@
 
 Preparing a pilot of vocational courses for remote districts of Uzbekistan
 
-> DRAFT, not submitted. The preparation stage is closed at present; FID's [application platform](https://fundinnovation.wiin.io/en/applications/application) says "Reopening in 2027", without a date [TEKSHIRILSIN]. The application form has not been opened. All targets, dates and amounts are planning estimates (TAXMINIY).
+> DRAFT, not submitted. All targets, dates and amounts are planning estimates (TAXMINIY).
 
 | | |
 |---|---|
@@ -23,7 +23,7 @@ We have found no figure for remote districts: neither unemployment nor the dista
 
 ## 2. The idea
 
-We want to pilot vocational courses in Uzbek that join three parts: short lessons on the phone that open without internet; a mentor and weekly practice in a workshop, school or community room nearby; and a practical test marked by someone from outside the course. The lessons are not the new part; the support around them is. Where good open lessons exist, we would rather use them than film new ones (platform consent not yet sought). We do not claim to be first: so far we have looked at three courses and four other platforms, and at least 15 courses will be reviewed before we apply [TEKSHIRILSIN: 12 more].
+We want to pilot vocational courses in Uzbek that join three parts: short lessons on the phone that open without internet; a mentor and weekly practice in a workshop, school or community room nearby; and a practical test marked by someone from outside the course. The lessons are not the new part; the support around them is. Where good open lessons exist, we would rather use them than film new ones (platform consent not yet sought). We do not claim to be first: so far we have looked at three courses and four other platforms, and at least 15 courses will be reviewed before we apply.
 
 So far the model exists only on paper. So we ask for a preparation grant, not for a pilot.
 
@@ -75,4 +75,4 @@ If the decision is "go", the pilot planned today would reach 300 learners in fiv
 
 ## Sources
 
-The pages linked above were opened on 22 December 2026, except e-kasb.uz (29 December 2026) and the application platform, which was only seen in search results. Calculations: [full application](03-toliq-ariza.md), section 6, and [budget](05-byudjet.md).
+The pages linked above were opened on 22 December 2026, except e-kasb.uz (29 December 2026) and the application platform, which was only seen in search results. Calculations: full application, section 6, and budget.

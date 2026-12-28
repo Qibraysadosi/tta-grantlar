@@ -127,3 +127,31 @@ Ikki holatda kerak bo'ladi: 5-fevralgacha hech kim yozma rozilik bermasa yoki as
 [x]: ../../huquqiy/xorijiy-mablag-tartibi.md
 [g]: https://www.mfa.gov.lv/en/article/ministry-foreign-affairs-awards-funding-development-cooperation-projects-2026-through-grant-competition
 [s]: https://www.mfa.gov.lv/en/article/foreign-ministry-launches-grant-competition-pre-assessment-development-cooperation-projects-0
+
+## Ichki eslatmalar
+
+- Yuborishdan oldin 02, 03 va 10 ning birinchi qatoridagi «DRAFT» sarlavhasi olinadi (egasi tekshirgach).
+- 03: UZTIRA yuborishdan oldin EGASI TO'LDIRADI («owner to complete») deb belgilangan hamma joyni to'ldiradi.
+- 03 va 04, «file 05/07/08» va 03/05/06/07 raqamlari hujjat nomi bilan almashtirildi: to'plamga shu hujjatlar ilova qilinsin.
+- 10, «The sentence that changes»: Each one says only what our record of the 2026 results contains; the exact project titles are still to be added from the results page. The first candidate already has a project in Uzbekistan. We do not know whether the other three plan to work there.
+
+### Xatni yuborish tartibi (10-fayldan ko'chirildi)
+
+- Har nomzodga alohida xat. «[SENTENCE FOR THIS RECIPIENT…]» qatori o'rniga pastdagi jadvaldan bitta gap qo'yiladi, qolgani o'zgarmaydi. Yuborishdan oldin xatda kvadrat qavs qolmaganini tekshiring.
+- Elektron manzil tashkilotning o'z rasmiy saytidan olinadi va bu faylga yozilmaydi: repo ochiq.
+- Ilova: [taklif](02-konsept-nota.md), PDF. Taklifning PDF nusxasini 4-yanvargacha ishchi tayyorlaydi; unda telefon va pochta bo'lmaydi, ular faqat xatda turadi. PDF da «DRAFT, not sent…» xatboshisi o'rniga «Offer from UZTIRA, January 2027. The 2027 call has not been announced; every condition quoted here is from 2026 [1].» yoziladi, «ESTIMATE (TAXMINIY)» o'rniga «ESTIMATE». Siz javob bermagan joy «to be confirmed» deb ochiq qoladi; aloqa uchun odam esa shart.
+- Byudjet (05) va ish rejasi (06) — so'ralsa. Rais bilan bog'liqlik va 44 mln so'm chegarasi taklifning 7-bo'limida yozilgan.
+- Xatdagi summa TAXMINIY, yaxlitlangan (byudjetda 20 801 yevro).
+- Yuborish kuni — 11-yanvar, eslatma — 20-yanvar. Vaqt kam, shuning uchun to'rttasiga bir kunda yoziladi. Bir nechta nomzod rozi bo'lsa, pastdagi tartib bo'yicha bittasi tanlanadi, qolganlariga shu haftada javob yoziladi.
+
+### Nega shu to'rttasi va qaysi tartibda
+
+Bular faqat nomzodlar: hech biriga hali yozilmagan, hech biri bilan kelishuv yo'q.
+
+1. **Baltic Education and Development Centre — birinchi nomzod.** O'zbekistonda ishlayapti: 2026-yilda shu tanlovda qishloq xo'jaligi ta'limini raqamlashtirish loyihasiga [qisman pul olgan](https://www.mfa.gov.lv/en/article/ministry-foreign-affairs-awards-funding-development-cooperation-projects-2026-through-grant-competition), kuzda O'zbekistondan 16 kasb-hunar o'qituvchisi va o'quvchisi Latviyaga borishi [rejalashtirilgan](https://lvportals.lv/dienaskartiba/394549-istenos-projektu-par-lauksaimniecibas-izglitibas-digitalizaciju-un-ilgtspejigas-saimniekosanas-attistibu-uzbekistana-2026). Noma'lum: kichik biznes bo'yicha tajribasi, 2027-yilgi rejasi, O'zbekistonda boshqa sherigi bor-yo'qligi.
+2. **Axborot texnologiyalari klasteri.** 2026-yilda Tojikistonda kichik va o'rta biznesni raqamlashtirish loyihasiga pul olgan: mavzu ham, mintaqa ham yaqin.
+3. **«Laiks Jauniešiem».** Yoshlar va raqamli o'qitish (Gruziya); kichik biznes tajribasi bizga noma'lum.
+4. **«Centrs MARTA».** Ayollar va bolalar bilan ishlaydi (Ukraina); raqamli yoki biznes eksperti borligi noma'lum.
+5. **2025-yil g'oliblari — 4-yanvargacha tekshiriladi.** O'sha yili shu tanlovda O'zbekistonga oid ikki loyiha pul olgan: oziq-ovqat xavfsizligi va sog'liqni saqlash ([natijalar](https://www.mfa.gov.lv/en/article/foreign-ministry-awards-grants-development-cooperation-projects-2025-2026)). Tashkilotlar nomi shu sahifadan olinadi. O'zbekistonda ishlagani — ustunlik, mavzusi boshqa bo'lgani — kamchilik: kattalarni o'qitish yoki kichik biznes bo'yicha eksperti ko'rinsa, unga ham xat yoziladi va u ikkinchi o'ringa qo'yiladi.
+
+To'rttasi ham 2026-yilda shu tanlovda pul olgan: tartibni biladi, lekin «yangi arizachi» qo'shimcha balini olmasligi mumkin (ta'rifi nizomdan tekshiriladi). 2026-yilning qolgan g'oliblari hali solishtirilmagan; buni ham ishchi 4-yanvargacha [natijalar sahifasidan](https://lvportals.lv/dienaskartiba/390084-arlietu-ministrija-granta-projektu-konkursa-pieskir-finansejumu-attistibas-sadarbibas-projektiem-2026-gada-2026) ko'rishi kerak.

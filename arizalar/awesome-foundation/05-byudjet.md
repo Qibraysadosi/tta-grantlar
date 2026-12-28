@@ -43,12 +43,12 @@ The deaf team decides how long a lesson is. If they want longer lessons, we make
 
 ## Notes
 
-- **Tax.** 12% income tax is withheld from each fee and 12% social tax is added on top ([summary](../../huquqiy/soliq-va-hisobot.md), section 2). Our price list counts the social tax inside the rate; here it is a separate line, because people are told a clear hourly rate. They will hear the amount after tax before they sign. The 2027 rates are to be checked in January [TEKSHIRILSIN]. The videographer's quote must include any tax.
+- **Tax.** At the 2026 rates, 12% income tax is withheld from each fee and 12% social tax is added on top ([summary](../../huquqiy/soliq-va-hisobot.md), section 2). Our price list counts the social tax inside the rate; here it is a separate line, because people are told a clear hourly rate. They will hear the amount after tax before they sign. The 2027 rates have not been checked yet; they will be checked in January. The videographer's quote must include any tax.
 - **Interpreter's rate.** It is higher than the deaf team's because this is the price we expect to be asked. If the quote is lower, the difference goes to the deaf team's pay (file 03, answer 5). Paying the lead the same $12.4 would add about $87 with tax; it fits only with three lessons. The deaf team can choose that.
 - **Who is not paid.** UZTIRA, its chair, the partner's own staff, and any training centre or firm linked to the chair. Course places paid by the state are not part of this project.
 - **The room** has to be lent free of charge (file 03, answer 5).
 - **Other access needs** are asked about before contracts are signed. If they cost money, the deaf team decides which line pays.
-- **If the lead applies alone (way B in file 01).** Before any money moves, a lawyer tells us three things [TEKSHIRILSIN]: whether income tax is due on the grant itself (up to $120, 12% of $1,000, if the authorised body gives no conclusion; [summary](../../huquqiy/soliq-va-hisobot.md), section 2); who pays the tax on the other people's fees (line D2); whether people with a registered disability pay less income tax. If the $120 is due, we make three lessons, which frees about $121.
+- **If the lead applies alone (way B in file 01).** Before any money moves, a lawyer has to answer three open questions: whether income tax is due on the grant itself (up to $120, 12% of $1,000, if the authorised body gives no conclusion; [summary](../../huquqiy/soliq-va-hisobot.md), section 2); who pays the tax on the other people's fees (line D2); whether people with a registered disability pay less income tax. If the $120 is due, we make three lessons, which frees about $121.
 
 **For the owner to decide; not a promise in any text yet:**
 

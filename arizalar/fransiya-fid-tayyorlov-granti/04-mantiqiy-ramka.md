@@ -1,6 +1,6 @@
 # Logical Framework: Preparing a Pilot of Vocational Courses for Remote Districts
 
-> All targets are planning estimates (TAXMINIY). FID's form has not been opened, so this framework follows our own template. Activities have the same numbers as in `03`, `05` and `06`.
+> All targets are planning estimates (TAXMINIY).
 
 | Level | Description | Indicator | Baseline | Target | Means of verification | Assumptions |
 |---|---|---|---|---|---|---|
@@ -22,10 +22,10 @@
 | Output 5 | Impact and cost can be measured | Measurement plan with a comparison group, reviewed by the outside adviser | a list of indicators only | 1, month 9 | Review letter | An adviser is found by month 6 |
 | | | People called after a centre course, at two centres | 0 | at least 60, month 6 | Call log | Both centres ask their graduates for consent |
 | | | Cost model based on logged time and invoices | estimates only | 1, month 9 | Log checked by an outside person | Staff fill in time sheets every week |
-| Activities 1–7 | Partners and rules; survey and review; prototype; test; team training; measurement plan and cost model; decision and application | see `06` | — | — | Documents listed in `06` | Foreign funding is agreed before month 1 |
+| Activities 1–7 | Partners and rules; survey and review; prototype; test; team training; measurement plan and cost model; decision and application | see the implementation plan | — | — | Documents listed in the implementation plan | Foreign funding is agreed before month 1 |
 
 ## Notes
 
 - "Finish the module and pass the test" means: at least 16 of 20 tasks done, at least 4 of 5 practice sessions attended, and at least 60 of 100 points in the independent test.
-- The targets for people who pass (15) and for practice places, payers and calls are our proposals. The reasons for 15 and for 90, and the limits for "redesign" and "stop", are in `03`, section 6.
+- The targets for people who pass (15) and for practice places, payers and calls are our proposals. The reasons for 15 and for 90, and the limits for "redesign" and "stop", are in the full application, section 6.
 - Figures about people will be reported by sex, age group and disability. A group smaller than five will be shown as "fewer than 5".

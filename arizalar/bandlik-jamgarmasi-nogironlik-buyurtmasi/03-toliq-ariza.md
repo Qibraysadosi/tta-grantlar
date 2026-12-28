@@ -1,6 +1,6 @@
 # «O'zim tanlagan kasb»: nogironligi bor yoshlarga kasb, daromad va huquq yo'lida yordam
 
-> **LOYIHA — TOPSHIRILMAGAN.** Tashabbusli loyiha taklifi. Kvadrat qavsdagi joylarni ariza beruvchi to'ldiradi. Hamma summa va maqsad — TAXMINIY reja.
+> **LOYIHA — TOPSHIRILMAGAN.** Tashabbusli loyiha taklifi. Hamma summa va maqsad — TAXMINIY reja.
 
 **Asosi:** Vazirlar Mahkamasining 2022-yil 20-apreldagi [203-son qarori][n203], 3-band: nogironligi bor odamlarning ijtimoiy faolligini oshiradigan nodavlat notijorat tashkilotlariga (NNT) ijtimoiy buyurtma. **Tartibi:** «Ijtimoiy sheriklik to'g'risida»gi [Qonun][qonun], 21-modda; Vazirlar Mahkamasining [135-son nizomi][n135] (keyingi o'rinlarda — nizom), 30²–30⁵-bandlar.
 
@@ -93,7 +93,7 @@ Assotsiatsiyadan — umumiy javobgarning vaqti, uztira.uz sahifasi, yakundan 3 o
 | 2. Tadbirkorlik va o'zini o'zi band qilishga jalb etish | mentor; yollanib ishlamoqchi bo'lganga ish beruvchi bilan uchrashuv | 8 kishi hujjatli daromad boshlaydi |
 | 3. Ijtimoiy ta'minot bo'yicha maslahat va huquqiy bilim | yurist qabuli va yozma javob, huquq kunlari, videolar; ish beruvchiga 405-son qaror to'lovini tushuntirish | 24 yozma javob, 10 ish beruvchi |
 
-Dars, jihoz, ta'mir va mikrogrant yo'q. Ish beruvchiga imtiyozlardan foydalanishda yordam Prezidentning [PQ-57-son qarorida][pq57] shu buyurtma ichida aytilgan (12-band) [TEKSHIRILSIN].
+Dars, jihoz, ta'mir va mikrogrant yo'q. Ish beruvchiga imtiyozlardan foydalanishda yordam Prezidentning [PQ-57-son qarorida][pq57] shu buyurtma ichida aytilgan (12-band, 2024-yil 1-yanvar holati).
 
 **Hajmi ham qarorda bor:** 200 bazaviy hisoblash miqdori, hozir 88 mln so'm. 3-band bekor qilinmagan, 2025-yil noyabrda 709-son qaror bilan tahrirlangan.
 
@@ -149,7 +149,7 @@ Me'yorga ko'ra bitta eshitmaydigan yoshni olgan korxona tarjimon pulini ololmasl
 
 **Kimdan so'radik:** [EGASI TO'LDIRADI: nogironligi bor 5–10 yosh bilan qisqa suhbat sanasi; nechtasi yo'l, tarjimon, markaz tanlash yoki nafaqani to'siq deb aytgani; kamida yarmi hamkor tashkilot orqali topiladi, birortasi rais bilan bog'liq markaz tinglovchisi emas; ism va tashxis yozilmaydi].
 
-**Hali bilmaymiz:** nafaqa oladigan yosh vaucher oladimi (olmasa, 3.4-banddagi B-reja); 405-son qaror to'lovi Toshkent shahrida beriladimi (1-bandida hududlar alohida sanalgan) [TEKSHIRILSIN]; rasmiy daromad nafaqaga qanday ta'sir qiladi (yurist 1-oyda yozma javob tayyorlaydi) [TEKSHIRILSIN].
+**Hali bilmaymiz:** nafaqa oladigan yosh vaucher oladimi (olmasa, 3.4-banddagi B-reja); 405-son qaror to'lovi Toshkent shahrida beriladimi (1-bandida hududlar alohida sanalgan); rasmiy daromad nafaqaga qanday ta'sir qiladi (yurist 1-oyda yozma javob tayyorlaydi).
 
 ### 2.2. Kimga xizmat qilinadi
 
@@ -162,7 +162,7 @@ Me'yorga ko'ra bitta eshitmaydigan yoshni olgan korxona tarjimon pulini ololmasl
 | Aravachada yuradigan yoki uzoq yura olmaydigan yosh | suhbat uyda yoki videoda; zinasiz kiriladigan markaz va zal; hamroh yoki taksi |
 | Eshitmaydigan yosh | suhbat, reja va yurist qabulida tarjimon. **Kursning o'ziga tarjimon puli yo'q** (120 soat — taxminan 18 mln so'm), shuning uchun kurs yo'li eshitmaydigan yoshga hozircha boshqalardagidek ochiq emas. Taglavhasi (subtitr) va yozma topshirig'i bor markaz 1-oyda, qabuldan oldin qidiriladi. Topilmasa, bu yoshga suhbatning o'zida aytiladi: kurssiz yo'lni yoki keyingi buyurtmani kutishni o'zi tanlaydi, holat vazirlikka yoziladi |
 | Ko'rmaydigan yosh | ovozli va ekran o'qiydigan dasturga mos varaqlar, hamroh |
-| Intellektual nogironligi bor yosh | sodda til, ikki qisqa suhbat; javobni o'zi aytadi; vasiysi bo'lsa, rozilikni kim imzolashini yurist aytadi [TEKSHIRILSIN] |
+| Intellektual nogironligi bor yosh | sodda til, ikki qisqa suhbat; javobni o'zi aytadi; vasiysi bo'lsa, rozilikni kim imzolashini yurist aytadi |
 | Ruhiy yoki narkologik hisobda turgan yosh | 341-son subsidiyasi berilmaydi, vaucher va kurssiz yo'l ochiq; hisobda turishi so'ralmaydi |
 | Kichik bolasi bor yosh ona | uyga yaqin yoki onlayn kurs; uchrashuvga bola bilan kelsa bo'ladi |
 

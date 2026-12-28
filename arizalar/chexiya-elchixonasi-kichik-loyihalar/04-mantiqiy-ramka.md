@@ -1,12 +1,12 @@
 # Logical Framework: Room to Learn
 
-> DRAFT. Numbers match files 02, 03, 05, 06 and 07. Targets are planning assumptions, not past results.
+> DRAFT. Targets are planning assumptions, not past results.
 
 | Level | Description | Indicator | Baseline | Target | Means of verification | Assumptions |
 |---|---|---|---|---|---|---|
 | **Goal** | Women on low incomes in the chosen district learn a trade and start to earn, with their children safely looked after while they learn | graduates working at least 20 hours a week six months after the course | 0 | 6 of 18, measured in early March, after the grant | telephone survey; evidence of work seen | demand for both services holds |
 | **Outcome 1** | Women finish a trade course | women who attend at least 29 of the 36 class days and score at least 71 of 100 points, the pass mark of the state voucher scheme, in the practical test | 0 | 18 of 24 | sign-in sheets; marked tests; reviewer's sample | the host or vouchers pay for the teaching |
-| Output 1.1 | A safe children's room works on all class days | days open with two checked adults present; women who use it; serious incidents | 0; 0; 0 | 72 days; at least 10 women; 0 incidents | daily register; incident log; unannounced visit | permit and sanitary rules can be met [TEKSHIRILSIN] |
+| Output 1.1 | A safe children's room works on all class days | days open with two checked adults present; women who use it; serious incidents | 0; 0; 0 | 72 days; at least 10 women; 0 incidents | daily register; incident log; unannounced visit | permit and sanitary rules can be met |
 | Output 1.2 | Training places for two trades are equipped | items delivered, labelled and working | 0 | 6 hairdressing workstations, 2 hair-washing units, 12 training heads, 2 sterilisers, 6 photo and video sets, 4 phones, 1 ramp, 4 assistive devices | delivery notes; asset register; reviewer's check | our list has been compared with the host's own equipment before the application; grant arrives by mid-May |
 | Output 1.3 | Women are selected by open rules and start | women who start; courses taught | 0; 0 | 24 women, 12 in each trade; 2 courses of 120 academic hours | applications; record of the draw by number; sign-in sheets | enough women apply for both trades |
 | Activity 1.1 | Fit out, check and run the children's room | — | — | — | purchase and check records | two suitable carers and a stand-in are found |

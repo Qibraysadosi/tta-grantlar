@@ -1,6 +1,6 @@
 # Kuzatuv xati
 
-> **LOYIHA — YUBORILMAGAN.** Xatni faqat tashkilot rahbari ko'rib chiqadi, imzolaydi va yuboradi. Ariza ngo.gov.uz platformasidagi elektron shakl orqali topshiriladi, hujjatlar ro'yxatida kuzatuv xati yo'q: u faqat so'ralsa kerak bo'ladi. Xatda tashkilot nomi bor, shuning uchun uni loyiha matniga qo'shmang. Hozir ochiq tanlov yo'q; summalar TAXMINIY.
+> **LOYIHA — YUBORILMAGAN.**
 
 [EGASI TO'LDIRADI: sana va chiqish raqami]
 
@@ -23,15 +23,3 @@ Hurmat bilan,
 Shohrux Yerjanov, rais
 O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA)
 [EGASI TO'LDIRADI: aloqa ma'lumoti, faqat yuboriladigan nusxada]
-
----
-
-## Fondga besh savol (xatga kirmaydi)
-
-> **LOYIHA — YUBORILMAGAN.** Egasi fevral–martda fonddan o'zi so'raydi va javobni yozma oladi. Javob byudjetni o'zgartirishi mumkin (05, 3- va 4-bo'lim), qabul esa 30 kun davom etadi: e'lonni kutmang.
-
-1. Loyiha rahbari va hisobchining ish haqi o'z hissa hisoblanadimi, qaysi hujjat bilan tasdiqlanadi?
-2. Bitta ijtimoiy buyurtma yutgan tashkilotdan necha foiz o'z hissa talab qilinadi?
-3. 30 foizlik chegara grantdan yoki loyihaning to'liq qiymatidan olinadimi?
-4. Trener, tashqi tekshiruvchi va tarjimon haqi qaysi moddaga yoziladi: ish haqimi yoki xizmatmi?
-5. Xona ijarasi ichidagi internet, kommunal va kompyuter alohida ajratiladimi?

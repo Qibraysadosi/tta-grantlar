@@ -1,6 +1,6 @@
 # Full Proposal: Community Energy Team: Measured Energy Savings in a Community Building and Energy Checks in 36 Homes
 
-> Status: DRAFT, not submitted. Written on 22 December 2026, when no open call had been confirmed. UZTIRA must complete the fields marked EGASI TO'LDIRADI (Uzbek for "owner to complete"); TEKSHIRILSIN means "to be verified". We have not seen the programme's own form. The text follows the assessment criteria named in the 2026 announcement [1], in the same order (sections 2–7).
+> Status: DRAFT, not submitted. UZTIRA must complete the fields marked EGASI TO'LDIRADI (Uzbek for "owner to complete"). The text follows the assessment criteria named in the 2026 announcement [1], in the same order (sections 2–7).
 
 | | |
 |---|---|
@@ -26,7 +26,7 @@ We request USD 29,525 and plan to contribute USD 5,558 in kind. Both are estimat
 
 ## 2. Fit with the programme's priorities
 
-**Themes.** The 2026 announcement named renewable energy and energy saving, climate, and environmental knowledge and capacity among its themes [1]. Indicator codes below are from the Logical Framework (file 04).
+**Themes.** The 2026 announcement named renewable energy and energy saving, climate, and environmental knowledge and capacity among its themes [1]. Indicator codes below are from the Logical Framework.
 
 | Theme | What the project will add | Where it will be measured |
 |---|---|---|
@@ -49,7 +49,7 @@ The announcement also gave special attention to projects in which women and youn
 - The readings will be published every month, good or bad.
 - The owner will agree in advance how maintenance is paid for, using part of the money saved where the rules allow.
 
-We have not found a public list of the energy projects that SGP has already supported in Uzbekistan. Before we apply we will ask the programme for one and say here what this project repeats and what it adds: [EGASI TO'LDIRADI: earlier energy projects named by SGP].
+We have not found a public list of the energy projects that SGP has already supported in Uzbekistan. Before we apply we will ask the programme for one, so that we can say what this project repeats and what it adds: [EGASI TO'LDIRADI: earlier energy projects named by SGP].
 
 **Limits.** The project will include no commercial, political or religious activity, no finished work and no ordinary construction. An association will run it; if the building belongs to a state body, we will say so and ask SGP in advance whether that is acceptable. The state plans to train 10,000 specialists a year in "green" technical schools [3]. We will not repeat that: we will teach a short practical skill to local adults.
 
@@ -111,7 +111,7 @@ The call will be open for three weeks on the mahalla's notice board, in local Te
 
 **Why places will be held.** According to a 2024 World Bank report, which does not state the data year, 42% of women and 8.8% of men aged 15–25 were not in work, education or training [6]. Women held 28.6% of permanent full-time jobs in private firms with five or more employees in 2024; the survey left out farming, finance, education and health care [7]. We found no figure for women in electrical trades.
 
-**What will help people attend.** A woman specialist will lead the first open session. Class times will be set with each group, within nursery and school hours if people ask. Travel will be paid for up to 12 people, and gloves and harnesses will be bought in small sizes too. A sign-language interpreter is budgeted for 72 hours, for community meetings and classes. If a deaf trainee joins, the interpreter will also be present on the practice days, up to 60 hours more (USD 746, found within the same grant: see file 05). A hand signal for "stop" will be agreed with each group. Access to the building: [EGASI TO'LDIRADI: step-free entrance and accessible toilet, yes or no].
+**What will help people attend.** A woman specialist will lead the first open session. Class times will be set with each group, within nursery and school hours if people ask. Travel will be paid for up to 12 people, and gloves and harnesses will be bought in small sizes too. A sign-language interpreter is budgeted for 72 hours, for community meetings and classes. If a deaf trainee joins, the interpreter will also be present on the practice days, up to 60 hours more (USD 746, found within the same grant: see the Budget). A hand signal for "stop" will be agreed with each group. Access to the building: [EGASI TO'LDIRADI: step-free entrance and accessible toilet, yes or no].
 
 **Homes.** Families in the same mahalla will apply for a check themselves; those on the Social Registry will have priority. The check and a starter kit will be free.
 
@@ -133,9 +133,9 @@ The call will be open for three weeks on the mahalla's notice board, in local Te
 - H = F × h − A
 - CO2 avoided, in tonnes = (N × k1 + H × k2) ÷ 1,000
 
-B is the electricity used in the same months before the work, as an average of two years; G is electricity taken from the grid and X electricity sent to it. F and A are heating energy before and after the work. The factor d corrects for opening days and h for the weather. The emission factors k1 (grid electricity) and k2 (heating fuel), in kg of CO2 per kWh, will come from an official source: [TEKSHIRILSIN: official emission factors for Uzbekistan].
+B is the electricity used in the same months before the work, as an average of two years; G is electricity taken from the grid and X electricity sent to it. F and A are heating energy before and after the work. The factor d corrects for opening days and h for the weather. The emission factors k1 (grid electricity) and k2 (heating fuel), in kg of CO2 per kWh, will come from an official source; we have not yet confirmed them.
 
-**Why there is no kWh figure today.** The building has not been confirmed, we have not seen its bills, and we have no official solar yield for the site. A number given now would be a guess. The design output is 5 kW (or the capacity actually installed) × Y, the yield in kWh per kW for the months measured. The technical partner will calculate it once the building is known, and the figure will be added here before we apply: [TEKSHIRILSIN: official solar yield data for the site].
+**Why there is no kWh figure today.** The building has not been confirmed, we have not seen its bills, and we have no official solar yield for the site. A number given now would be a guess. The design output is 5 kW (or the capacity actually installed) × Y, the yield in kWh per kW for the months measured. The technical partner will calculate it from official solar yield data for the site once the building is known.
 
 **Target sheet.** In month 5 the targets for solar output and savings will be written down in kWh. The verifier will first check the audit estimate, so that a low estimate cannot make the target easy. The committee, the technical partner and the verifier will sign the sheet, and SGP will receive it before the work starts. The targets will not be lowered afterwards. If we miss them, we will publish the result and the reason.
 
@@ -149,7 +149,7 @@ B is the electricity used in the same months before the work, as an average of t
 
 **Scale.** One building and 36 homes use little energy compared with the country. The wider value will be a method that other communities can repeat, with figures they can check.
 
-**Other effects on the environment.** Old fluorescent lamps may contain mercury. They will be collected separately and handed to an authorised collector: [TEKSHIRILSIN: authorised organisation]. The agreement with the owner will say who removes the solar panels at the end of their life.
+**Other effects on the environment.** Old fluorescent lamps may contain mercury. They will be collected separately and handed to an authorised collector, which we have still to identify. The agreement with the owner will say who removes the solar panels at the end of their life.
 
 ## 6. Practicality
 
@@ -181,12 +181,12 @@ The visit will be advice, not an official energy audit. Two months later the coo
 
 ### 6.2 Safety
 
-The full rules are in the Risk Register (file 08). These come first:
+The full rules are in the Risk Register. These come first:
 
 - Nobody will handle tools, the frame or the panels before passing the safety test without a mistake. A person who fails may take it once more after extra study.
 - A licensed electrician will supervise all electrical work in the building. Trainees will never work on a live circuit or open a distribution board.
-- Solar panels produce voltage whenever light falls on them, so they will be covered during assembly. For measuring and fault-finding the trainer will uncover one panel at a time. Panels will not be joined in a string, and only the trainer will connect and disconnect them. Voltage limit for training: [TEKSHIRILSIN: national electrical safety rules].
-- Only the licensed company will install the panels on the roof and connect them. At most four trainees at a time may assist on the roof, in harness, under a height-safety supervisor who has no other task. If the legal conditions for work at height are not met, they will stay on the ground: [TEKSHIRILSIN: official rules on permits and medical checks].
+- Solar panels produce voltage whenever light falls on them, so they will be covered during assembly. For measuring and fault-finding the trainer will uncover one panel at a time. Panels will not be joined in a string, and only the trainer will connect and disconnect them. A voltage limit for training will be set under the national electrical safety rules before the first practical class.
+- Only the licensed company will install the panels on the roof and connect them. At most four trainees at a time may assist on the roof, in harness, under a height-safety supervisor who has no other task. If the legal conditions for work at height are not met, they will stay on the ground.
 - Carbon monoxide can build up in a sealed room. In the building no room with a gas or solid-fuel heater will be sealed until its ventilation has been checked. In homes such rooms will not be sealed at all.
 - Accident insurance for all 24 trainees will start before the first practical class.
 
@@ -205,7 +205,7 @@ The full rules are in the Risk Register (file 08). These come first:
 
 ### 6.4 Main risks
 
-The main risks are injury or carbon monoxide poisoning, late connection, too few women or drop-out, a result that cannot be proved, and our own lack of experience. The building must have its own meter and 24 months of bills. Sections 3, 4, 5, 6.2 and 6.3 say what we will do about each risk; all 17 risks are in file 08.
+The main risks are injury or carbon monoxide poisoning, late connection, too few women or drop-out, a result that cannot be proved, and our own lack of experience. The building must have its own meter and 24 months of bills. Sections 3, 4, 5, 6.2 and 6.3 say what we will do about each risk; all 17 risks are in the Risk Register.
 
 ### 6.5 Budget
 
@@ -220,15 +220,15 @@ ESTIMATE (TAXMINIY). USD 1 = UZS 12,071.14 (Central Bank of Uzbekistan, 22 Decem
 | E. Administrative costs | 1,932 | 7% |
 | **Requested from SGP** | **29,525** | **100%** |
 
-Prices come from our planning list, not from quotes; quotes will be collected before we apply. After month 12 we will publish the cost of equipment and materials per kWh saved or generated in a year, so that others can compare (method in file 07). The full table is in the budget (file 05).
+Prices come from our planning list, not from quotes; quotes will be collected before we apply. After month 12 we will publish the cost of equipment and materials per kWh saved or generated in a year, so that others can compare (method in the Monitoring and Evaluation Plan). The full table is in the Budget.
 
 ## 7. Sustainability and use elsewhere
 
-**What will stay.** The solar system, the materials and the meters will pass to the building's owner. The measuring instruments will stay with UZTIRA, which will lend them free of charge, against signature, to mahallas and NGOs that want to do their own checks; the clamp meter will go only to a licensed electrician. The fall-protection sets will not be lent (file 08, rule 5). If SGP has other rules on equipment, those will apply.
+**What will stay.** The solar system, the materials and the meters will pass to the building's owner. The measuring instruments will stay with UZTIRA, which will lend them free of charge, against signature, to mahallas and NGOs that want to do their own checks; the clamp meter will go only to a licensed electrician. The fall-protection sets will not be lent (Risk Register, rule 5). If SGP has other rules on equipment, those will apply.
 
-**Who will pay for maintenance.** Before anything is bought, the owner will sign an agreement for at least five years: one check a year by a licensed electrician, cleaning of the panels, replacement of lamps. We estimate the cost at about USD 125–199 a year (TAXMINIY): one or two specialist days, USD 75–149, and up to USD 50 for lamps and small parts. The owner will set aside at least 20% of the money saved. This will be enough only if the yearly saving is worth at least USD 625–995 (USD 125–199 ÷ 0.20). The technical partner will check that before the agreement is signed: [TEKSHIRILSIN: official tariff for this type of user]. If the saving is worth less, or if the owner is a state-funded institution that cannot keep a reserve, the owner will pay the full cost from its yearly budget. The agreement will also say who pays for a new inverter once the warranty ends. The first check paid for by the owner is due by month 12.
+**Who will pay for maintenance.** Before anything is bought, the owner will sign an agreement for at least five years: one check a year by a licensed electrician, cleaning of the panels, replacement of lamps. We estimate the cost at about USD 125–199 a year (TAXMINIY): one or two specialist days, USD 75–149, and up to USD 50 for lamps and small parts. The owner will set aside at least 20% of the money saved. This will be enough only if the yearly saving is worth at least USD 625–995 (USD 125–199 ÷ 0.20). The technical partner will check that against the official tariff for this type of user before the agreement is signed. If the saving is worth less, or if the owner is a state-funded institution that cannot keep a reserve, the owner will pay the full cost from its yearly budget. The agreement will also say who pays for a new inverter once the warranty ends. The first check paid for by the owner is due by month 12.
 
-**Possible income, not counted.** A UNDP-led report of December 2025 describes a "Solar Home" programme with a subsidy of UZS 1,000 for each kWh [9]. Whether it still runs and would accept a community building: [TEKSHIRILSIN: official source]. Our plan does not depend on it.
+**Possible income, not counted.** A UNDP-led report of December 2025 describes a "Solar Home" programme with a subsidy of UZS 1,000 for each kWh [9]. We have not confirmed whether it still runs or would accept a community building. Our plan does not depend on it.
 
 **Who will keep measuring.** The two meter readers and the caretaker will go on after month 12; this should take about an hour a month. We propose that UZTIRA publish the readings for another 12 months at its own cost: [EGASI TO'LDIRADI: confirm].
 
@@ -255,14 +255,14 @@ The total project value is USD 35,083, about UZS 423.5 million.
 
 ## 9. Monitoring and reporting
 
-The bills and the first meter readings will give the baseline. The verifier will work 12 days: on the baseline and the target sheet (month 5), at commissioning (month 7), at mid-term (month 9) and on the final report (month 12). People will be counted once and broken down by sex, age group and disability; the question about disability will be voluntary. SGP will receive the target sheet in month 5, an interim report in month 7 and the final report in month 12, unless the call sets other dates. We will follow SGP's rules on visibility. Definitions, meters and decision rules are in the Monitoring and Evaluation Plan (file 07).
+The bills and the first meter readings will give the baseline. The verifier will work 12 days: on the baseline and the target sheet (month 5), at commissioning (month 7), at mid-term (month 9) and on the final report (month 12). People will be counted once and broken down by sex, age group and disability; the question about disability will be voluntary. SGP will receive the target sheet in month 5, an interim report in month 7 and the final report in month 12, unless the call sets other dates. We will follow SGP's rules on visibility. Definitions, meters and decision rules are in the Monitoring and Evaluation Plan.
 
 ## 10. Compliance in Uzbekistan
 
 Under Uzbekistan's Cabinet of Ministers Resolution No. 527 (2023), foreign funding above 100 base calculation units in a calendar year (as a rule, counted separately for each foreign source) must be agreed with the justice authority before receipt, unless an exemption applies [11]. The threshold is now UZS 44 million, about USD 3,645, so this grant exceeds it. We plan at least 45 days between signing and the first transfer.
 
-- **Possible exemption.** Money given directly by an international organisation needs only a notice, at least three working days ahead, if Uzbekistan is a member and the organisation is on the official list [11]. Whether this covers the body that pays SGP grants: [TEKSHIRILSIN: official list of the Ministry of Justice]. Our timetable assumes the longer route.
-- **State body.** The total project value is UZS 16.5 million below UZS 440 million, the level at which the justice authority names a state body to assist [11]. The connection fee and any permits are not in the budget yet, so we will recalculate on the day we apply. A lawyer should confirm how contributions in kind are counted.
+- **Possible exemption.** Money given directly by an international organisation needs only a notice, at least three working days ahead, if Uzbekistan is a member and the organisation is on the official list [11]. We have not confirmed whether this covers the body that pays SGP grants. Our timetable assumes the longer route.
+- **State body.** The total project value is UZS 16.5 million below UZS 440 million, the level at which the justice authority names a state body to assist [11]. The connection fee and any permits are not in the budget yet, so we will recalculate on the day we apply. We will ask a lawyer to confirm how contributions in kind are counted.
 - **Changes of plan.** If the project moves to the reserve building or to the reserve list, the justice authority will be told within two working days [11].
 - **Reports and events.** Spending will be published every quarter and results within a month of the end [11]. The authority will be told of events at least 10 days ahead, or 20 days if foreign nationals take part [12].
 - **Competent authority:** [EGASI TO'LDIRADI: body that registered UZTIRA].

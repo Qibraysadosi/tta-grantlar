@@ -1,6 +1,6 @@
 # Logical Framework: From Course to Job
 
-> The prize does not ask for a logical framework. This table shows what is counted and what we aim for. The codes are the same as in `03`, section 4; the steps are in `06`.
+> The prize does not ask for a logical framework. This table shows what is counted and what we aim for.
 
 | Level | Description | Indicator | Baseline, 22 December 2026 | Target (TAXMINIY); only R7 decides whether we submit | Means of verification | Assumptions |
 |---|---|---|---|---|---|---|
@@ -13,5 +13,5 @@
 | | | R2: still in the ministry's database, of 50; R2a: still open, of ten employers phoned | not measured | R2: 40; R2a: none | check sheet; UZTIRA's calls | employers answer the phone |
 | Output 3 | Graduates are asked what happened | R5: answered the call; R5a: had used the portal | nobody asked yet | R5: 30; R5a: none | call sheet | the centre has working phone numbers |
 
-- A missed target is written down and explained; it does not stop the entry. Reasons and the rule for R7: `06`, "Decision on 26 February".
+- A missed target is written down and explained; it does not stop the entry.
 - The number of people trained is not an indicator: the training centres teach them and state vouchers pay.

@@ -19,6 +19,8 @@
 | 13 | A safeguarding or data incident | low | high | complaint, missing file, unsupervised child | signed code of conduct; report within 24 hours to a contact other than the chair; two adults in the children's corner; minimum data, stored apart from disability answers | safeguarding contact |
 | 14 | Nobody pays for the service after month 24 | high | medium | no written answer by month 18 | written question to the regional administration before the grant contract; figures from the month 12 review; if there is no funding, an orderly closure with three months' notice to clients | UZTIRA's management, lead |
 
+**State subsidy for 2028.** UZTIRA also plans to request a state subsidy for April–December 2028 with similar lines: coordinator, accountant, lawyer, clinics and meetings, interpreter, running costs of the centre, assistive aids, monitoring and announcements. If this component is funded, those lines will be taken out of the subsidy budget for the months that overlap, so that each cost has one source.
+
 ## The four that need a decision before submission
 
 1. **Conditions of the call (3).** Read the guidelines and correct the budget and duration.

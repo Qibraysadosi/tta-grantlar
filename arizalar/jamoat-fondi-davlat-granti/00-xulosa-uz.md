@@ -29,7 +29,7 @@ Raqamli ko'nikmalar yo'nalishi bor edi. Hududiy tanlovda raqobat kamroq: 2026-yi
 7. Bog'liq markazlar nomi, ularga pul to'lanmasligiga rozilik (09).
 
 ## Yuborish qadamlari
-1. Yanvar–mart: yakun tasdig'i, yurist javobi, OneID, elektron imzo (01). Fevral–martda fondga besh savolni o'zingiz berasiz (10).
+1. Yanvar–mart: yakun tasdig'i, yurist javobi, OneID, elektron imzo (01). Fevral–martda fondga besh savolni o'zingiz berasiz (01, «Ichki eslatmalar»).
 2. E'lonni 01 bilan solishtiring. Hech narsa yuborilmagan.
 
 ## Zaif joylari

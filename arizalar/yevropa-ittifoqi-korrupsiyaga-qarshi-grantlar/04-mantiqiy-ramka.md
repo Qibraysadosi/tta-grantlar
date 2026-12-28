@@ -1,6 +1,6 @@
 # Mantiqiy ramka: «Halol tashkilot»
 
-Tanlov bu jadvalni so'ramaydi. U 03-faylning 3- va 6-bo'limlaridagi sonlarni bitta joyda ushlab turadi. NNT — nodavlat notijorat tashkilot. Raqamlar 03, 05, 06 va 07 bilan bir xil.
+NNT — nodavlat notijorat tashkilot.
 
 | Daraja | Bayon | Ko'rsatkich | Boshida | Maqsad | Isboti | Nimaga bog'liq |
 |---|---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Tanlov bu jadvalni so'ramaydi. U 03-faylning 3- va 6-bo'limlaridagi sonlarni bit
 
 ## Ishlar
 
-| Natija | Ishlar (06-fayl) | Byudjet satrlari (05-fayl) |
+| Natija | Ishlar (ish rejasi bo'yicha) | Byudjet satrlari |
 |---|---|---|
 | 1-natija | 1.1–1.5, 2.1–2.5 | A1, A2, A3, A5, B1, B2, C2, D1, D2, E1 |
 | 2-natija | 3.1–3.3 | A1, B3, C3, C4, D2 |
@@ -30,7 +30,7 @@ Tanlov bu jadvalni so'ramaydi. U 03-faylning 3- va 6-bo'limlaridagi sonlarni bit
 
 ## Izohlar
 
-- Amaldagi besh band — varaqning 3-, 5-, 6-, 8- va 10-savollari (07-fayl, 2-bo'lim). 8- va 10-savolni loyiha bergan shakl, sahifa va taxta yopadi, shuning uchun o'sish talabi 3-, 5- va 6-savolga qo'yilgan.
+- Amaldagi besh band — varaqning 3-, 5-, 6-, 8- va 10-savollari (halollik varag'i). 8- va 10-savolni loyiha bergan shakl, sahifa va taxta yopadi, shuning uchun o'sish talabi 3-, 5- va 6-savolga qo'yilgan.
 - Boshlang'ich qiymati «0» bo'lgan joyda sanash loyiha bilan boshlanadi. 1- va 5-ko'rsatkichning boshlang'ich qiymati hozir noma'lum: birinchisi iyulda, ikkinchisi har uchrashuvga kirishda o'lchanadi.
 - 30 qatnashchi jins, yosh (18–30, 31 va katta) va o'zi aytgan nogironlik bo'yicha ajratiladi. Aholi uchun savol kartasida jins va yosh guruhi ixtiyoriy so'raladi. 5 kishidan kichik guruh «5 dan kam» deb yoziladi.
 - Loyiha korrupsiya holatlari sonini o'lchamaydi va shunday natijani va'da qilmaydi.

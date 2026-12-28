@@ -1,8 +1,6 @@
 # To'liq ariza: «Halol tashkilot»
 
-> **Holati: LOYIHA, topshirilmagan.** 2026-yilgi qabul yopilgan. Matn 2026-yilgi nizomning 1-ilovasidagi shakl bo'yicha keyingi tanlovga oldindan yozildi. Sanalar va summalar TAXMINIY, yangi e'lon chiqqach aniqlanadi.
->
-> Shaklga 1–11-bo'limlar shu tartibda ko'chiriladi. «Izoh» bilan boshlangan qatorlar ko'chirilmaydi. Matndagi havolalar Word'da ham ochiladigan bo'lib qoladi, «Manbalar»dagi to'rt qator esa 2-bo'lim oxiriga ixcham ko'chiriladi: 150 so'zlik chegara faqat 2.1-bandga tegishli. Bu faylda ariza beruvchini tanitadigan ma'lumot yo'q: u alohida topshiriladigan ma'muriy shaklda (09-fayl, B qism). Shakl jadval ostiga matn yozishga yo'l qo'ymasa, 5-bo'limdagi izohlar 7-bo'limga o'tkaziladi.
+> **Holati: LOYIHA, topshirilmagan.** Sanalar va summalar TAXMINIY, yangi e'lon chiqqach aniqlanadi.
 
 ## 1. Loyiha haqida umumiy ma'lumot
 
@@ -14,8 +12,6 @@
 | Amalga oshirish davri | 5,5 oy: 2027-yil 15-iyun – 30-noyabr |
 | So'ralayotgan summa | 70 780 000 so'm (TAXMINIY) |
 
-Izoh: bu taxminan 5 864 AQSh dollari (kurs 12 071 so'm, 2026-12-22). 2026-yilgi e'londagi chegara — 6 000 dollar.
-
 ## 2. Muammo tavsifi
 
 ### 2.1. Qisqa tavsif
@@ -25,8 +21,6 @@ Kichik nodavlat notijorat tashkilotda (NNT) odam kam: pul topish, sotuvchini tan
 Talab esa oshyapti. 2026-yildan NNT xorijiy mablag' sarfini har chorakda e'lon qilishi shart ([527-son nizom][n527]). Davlat grantida hujjati yo'q xarajat puli qaytarib olinadi ([grant nizomi][dg]). Davlat ham, donor ham yozma iz so'raydi, kichik NNTda esa uni yuritadigan alohida odam bo'lmasligi mumkin.
 
 Viloyatda ro'yxatdan o'tgan NNTlar soni: [EGASI TO'LDIRADI: soni va sanasi, viloyat adliya boshqarmasidan]. Ariza oldidan 10 ta NNT bilan so'rov (tanlangan guruh, butun viloyat emas): [EGASI TO'LDIRADI: … tasida tasdiqlangan xarid qoidasi, … tasida rahbarga yaqin firma bilan shartnomani kim hal qilishi, … tasida murojaat tartibi yozilgan; … tasi mashg'ulotga ikki kishi yuborishga tayyor].
-
-Izoh: shakldagi chegara — 150 so'z. So'rov varag'i 07-faylda.
 
 ### 2.2. Korrupsiya xavflari
 
@@ -100,8 +94,6 @@ O'rinlarning kamida 5 tasi rahbari ayol bo'lgan, kamida 2 tasi nogironligi bor o
 **1. Tanlov va o'lchov.** E'lon mahallalar, ijtimoiy tarmoqlar va ariza beruvchining sayti orqali tarqatiladi. Tanlangan NNT bir betlik kelishuv imzolaydi: loyiha nima beradi, NNT nima qiladi, qachon chiqib ketishi mumkin. Koordinator NNT bilan birga halollik varag'ini to'ldiradi. Unda 10 ta savol bor, har bir «ha» javobiga hujjat ko'rsatiladi.
 
 **2. Qoidalar.** Ariza beruvchida ichki tartib bo'yicha to'qqizta siyosat loyihasi yozilgan, ular hali tasdiqlanmagan. To'rttasi shu loyihaga asos bo'ladi: korrupsiyaga qarshi, manfaatlar to'qnashuvi, xarid, murojaatlar. Yordam yoki bepul xizmat oluvchini tanlash mezoni korrupsiyaga qarshi qoidaning majburiy bandi bo'ladi: kimga va qaysi tartibda beriladi, qarindosh yoki tanish so'rasa, kim qaror qiladi. Har biri 3–4 ming so'z, kichik tashkilotga og'irlik qiladi. Ekspert va yurist ularni ikki betgacha qisqartiradi va ikkita NNTda sinab ko'radi. Ariza beruvchi shu to'rt siyosatni shartnomagacha o'zida tasdiqlaydi; tasdiqlanmasa, grant puli sarflanmaydi. Ochiqlik sahifasini ham birinchi bo'lib o'zi ochadi (12 ta NNT qatoriga qo'shilmaydi).
-
-Izoh: siyosatlar tasdiqlangach, shu xatboshining birinchi ikki gapi o'rniga «Ariza beruvchida ichki tartib bo'yicha to'qqizta siyosat yozilgan, shu loyihaga asos bo'ladigan to'rttasini boshqaruv organi tasdiqlagan: korrupsiyaga qarshi, manfaatlar to'qnashuvi, xarid, murojaatlar» deb yoziladi; «shartnomagacha o'zida tasdiqlaydi» degan gap va 9-bo'limdagi shu haqdagi qator o'chiriladi. Bayonnoma sanasi va raqami faqat 09 da.
 
 Mashg'ulotni ekspert va yurist o'tadi. Joyi — viloyatda, jamoat transportiga yaqin va zinasiz kiriladigan zal.
 
@@ -212,11 +204,7 @@ Ekspert, yurist va kuzatuvchi ochiq e'lon bilan, sotuvchilar kamida ikkita narxn
 
 Bitta yakunlagan NNTga 5 898 000 so'm to'g'ri keladi: to'rt qoida, ikki kunlik mashg'ulot, 5 soat yakka yordam, sahifa, taxta va uchrashuv bilan. Pulning 57,2 foizi mutaxassis mehnatiga ketadi, chunki asosiy ish — har tashkilot bilan alohida ishlash. Narxlar soliqlar bilan. Ma'muriy foiz so'ralmaydi. Rahbarga va u bilan bog'liq tashkilotlarga to'lov yo'q.
 
-Izoh: 17 satrlik hisob va narx asoslari 05-faylda.
-
 ## Manbalar
-
-Havolalar 2026-12-22 da baza yozuvlari uchun ochilgan, bu ariza uchun qayta ochilmadi. Yuborishdan oldin raqamlar asl matn bilan solishtiriladi.
 
 1. Vazirlar Mahkamasi, 527-son qaror, 2023: [tashqi manbalardan mablag' olish nizomi][n527], 31-1-band (har chorakdagi e'lon, 2026-yilda qo'shilgan).
 2. Vazirlar Mahkamasi, 57-son qaror, 2014: [NNTlarni ro'yxatdan o'tkazish nizomi][vm57], 47-band (yillik hisobot).

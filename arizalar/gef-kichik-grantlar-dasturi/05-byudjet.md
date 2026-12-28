@@ -102,8 +102,8 @@ By our plan about 78% of the grant will be needed by the end of month 6, because
 ## Not included
 
 - Rent for a classroom. If no free room is confirmed, classes will be held in the building itself.
-- The grid company's connection fee: [TEKSHIRILSIN: official fee and who pays it]. We will ask the owner to cover it.
-- Medical checks and permits for work at height. If the law requires them, their cost must be added before submission: [TEKSHIRILSIN: official rules].
+- The grid company's connection fee. Its amount and who pays it are not yet confirmed. We will ask the owner to cover it.
+- Medical checks and permits for work at height. We have not yet confirmed whether the law requires them; if it does, their cost must be added to the budget.
 - Childcare. A children's room beside a work site would not be safe, so class times will follow nursery and school hours.
 - Pay for UZTIRA's chair, a separate financial audit, and a reserve for inflation or exchange-rate losses.
 

@@ -62,7 +62,7 @@ Foizlar yaxlitlangan. Loyiha rahbari, hisobchi, bank va aloqa grantdan so'ralmay
 
 ## 3. 30/70 nisbat
 
-Ikki narsa noma'lum [TEKSHIRILSIN]: trener va o'qituvchi haqi «ish haqi»mi yoki «xizmat»mi; foiz grantdan yoki to'liq qiymatdan olinadimi. Shuning uchun asosiy variant eng qattiq hisobga chidaydigan qilib tuzildi: rahbar va hisobchi haqi, bank va aloqa o'z hissada, grantdagi qolgan hamma mehnat 30 foizlik guruhda sanaladi.
+Ikki narsa noma'lum: trener va o'qituvchi haqi «ish haqi»mi yoki «xizmat»mi; foiz grantdan yoki to'liq qiymatdan olinadimi. Shuning uchun asosiy variant eng qattiq hisobga chidaydigan qilib tuzildi: rahbar va hisobchi haqi, bank va aloqa o'z hissada, grantdagi qolgan hamma mehnat 30 foizlik guruhda sanaladi.
 
 | Hisob | 30 foizlik guruh, so'm | Nimadan, so'm | Ulush, foiz | Chegara |
 |---|---|---|---|---|
@@ -78,7 +78,7 @@ Eng qattiq hisobda bevosita faoliyat: 121 500 000 so'm, **72,73 foiz**.
 
 ## 4. O'z hissa: toifalar
 
-Qoida (nizom, 5.6-band): oldin yutmaganlar — so'ralgan summaning 5 foizi, ikki marta yutganlar — kamida 10, uch va undan ko'p marta yutganlar — kamida 20 foizi. Bir marta yutganlar uchun foiz yozilmagan, ijtimoiy buyurtma yutug'i hisobga kirishi ham aniq emas [TEKSHIRILSIN]. Arizachining toifasi: [EGASI TO'LDIRADI: oldin yutilgan davlat granti va ijtimoiy buyurtmalar soni].
+Qoida (nizom, 5.6-band): oldin yutmaganlar — so'ralgan summaning 5 foizi, ikki marta yutganlar — kamida 10, uch va undan ko'p marta yutganlar — kamida 20 foizi. Bir marta yutganlar uchun foiz yozilmagan, ijtimoiy buyurtma yutug'i hisobga kirishi ham aniq emas. Arizachining toifasi: [EGASI TO'LDIRADI: oldin yutilgan davlat granti va ijtimoiy buyurtmalar soni].
 
 **Nega asosiy variant — 10 foizlik toifa.** Hududiy bo'linma bitta ijtimoiy buyurtma yutgan. Fond buni yutuq deb hisoblasa, 5 foizlik ariza talabga to'g'ri kelmasligi mumkin; 10 foizdan yuqorisi ikkala holatga ham yaraydi.
 
@@ -94,7 +94,7 @@ To'liq qiymat hamma variantda bir xil (193 360 000 so'm): o'z hissa oshsa, so'ra
 | 20 foizlik toifa | 161 060 000 | 32 212 000 | 32 300 000 | 20,05 | A1, B4, O1–O4 | 28,29 |
 
 - **Manbai.** Eng ishonchli yo'l: rahbar va hisobchi haqi tashkilot hisobidan ish haqi qilib to'lanadi, har oy to'lov hujjati bo'ladi. Manba va hujjat 03, 4.4 da yoziladi.
-- **Fond faqat pulni hisoblasa.** Mehnat haqisiz 3 100 000 so'm (1,86 foiz) qoladi: 10 foiz uchun yana 13 606 000, 5 foiz uchun yana 5 253 000 so'm pul kerak. Qoida — [TEKSHIRILSIN].
+- **Fond faqat pulni hisoblasa.** Mehnat haqisiz 3 100 000 so'm (1,86 foiz) qoladi: 10 foiz uchun yana 13 606 000, 5 foiz uchun yana 5 253 000 so'm pul kerak. Qaysi hisob qo'llanishi hali aniqlanmagan.
 - **Xona bepul berilsa.** 12 mln so'mlik xona (B2 yoki ikki tuman xonasi) yozma kelishuv bilan bepul bo'lsa, so'raladi 155 060 000 so'm, o'z va hamkor ulushi 24,70 foiz, eng qattiq hisob 29,38 foiz: 20 foizlik baholash mezoni ham bajariladi. 18 mln so'mlik xona bepul bo'lsa, eng qattiq hisob 30,56 foizga chiqadi, ya'ni oshadi.
 
 ## 5. Eslatmalar
@@ -104,7 +104,7 @@ To'liq qiymat hamma variantda bir xil (193 360 000 so'm): o'z hissa oshsa, so'ra
 - **Rahbar haqi** (A1) N02 (koordinator) narxida: loyiha kichik, rahbar koordinator ishini ham qiladi. N01 narxida o'z hissa 9,6 mln so'mga oshadi, grant ichidagi nisbat o'zgarmaydi.
 - **Hamkasblar darsi** (A5): haq faqat maktabdagi ish vaqtidan tashqari darsga to'lanadi, bir soatga ikki marta pul to'lanmaydi.
 - **Narx jadvalida yo'q** (taxmin, takliflar bilan tekshiriladi): B4, B6, B9, O2, O3.
-- **Jihoz** olinmaydi. Kompyuter, internet va kommunal xona ijarasi ichida. Fond ularni ajratishni so'rasa, ijaraning ko'pi bilan 4 558 000 so'mi (12,7 foizi) cheklangan guruhga sig'adi, undan ko'pi chegarani buzadi [TEKSHIRILSIN].
+- **Jihoz** olinmaydi. Kompyuter, internet va kommunal xona ijarasi ichida. Fond ularni ajratishni so'rasa, ijaraning ko'pi bilan 4 558 000 so'mi (12,7 foizi) cheklangan guruhga sig'adi, undan ko'pi chegarani buzadi.
 - **Yo'l xarajati** byudjetda yo'q, chunki safar 30 foizlik guruhga kiradi. Trenerning tumanga borishi soatlik haq ichida deb olindi (taxmin); o'qituvchi va NNT xodimlari viloyat markaziga o'zi yoki tashkiloti hisobidan keladi.
 - **Soliqlar** A satrlar va O1 ichida deb olindi, buxgalter tasdiqlaydi. 2027-yil 1-oktabrgacha amal qiladigan chegirma qo'shilmagan.
 - **Bir qatnashchiga:** 193 360 000 ÷ 110 = 1 757 818 so'm, shundan grantdan 1 518 727 so'm.
