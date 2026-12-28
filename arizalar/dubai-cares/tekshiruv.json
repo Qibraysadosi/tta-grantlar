@@ -1,0 +1,115 @@
+{
+  "ball": 56,
+  "hukm": "otmadi",
+  "mezonlar": {
+    "moslik": 11,
+    "muammo": 6,
+    "yondashuv": 13,
+    "salohiyat": 5,
+    "tasir": 8,
+    "byudjet": 6,
+    "monitoring": 3,
+    "shakl": 4
+  },
+  "majburiy": {
+    "faktlar": true,
+    "statistika": true,
+    "byudjet_belgisi": true,
+    "shakl": true
+  },
+  "kuchli_tomonlar": [
+    "Muammo halol yozilgan: milliy raqamlar manbali, mahalliy raqam yo'qligi va taxminlar ochiq aytilgan",
+    "Kurs haqini takror to'lamaydi; birinchi mijoz, mentor va asbob zanjiri aniq",
+    "Qizlar uchun to'siqlar byudjetda hisoblangan, himoya choralari aniq",
+    "Bog'liq markazlar va tajriba yo'qligi ochiq aytilgan",
+    "27 satr: md va csv bir xil, arifmetika to'g'ri, 76 950 dollar, 18 oy, 135 yosh matnlarda mos",
+    "02 da ichki izoh yo'q, ingliz tili tabiiy; fond shakllari ko'rilmagani 01 va 03 da aytilgan"
+  ],
+  "zaif_tomonlar": [
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "3-bo'lim 1-band; 2-bo'lim; 05-byudjet (md, csv); 03 4- va 10-bo'lim; 04; 08 2-xavf",
+      "muammo": "Kirish davlat to'lagan kursga bog'langan. Vaucher ishsizlarga, Yoshlar daftari mablag'i kam ta'minlanganlarga: ro'yxatda turmagan uy bekasi yoki o'rta daromadli oilaning ishlamayotgan qizi — aynan 42% lik guruh — chetda qolishi mumkin. 08 da xavf yuqori/yuqori deb tan olingan, yechim esa yo'q. Qur'ada o'tgan odam to'lov topilmasa o'rnini yo'qotadi.",
+      "tavsiya": "3-bo'lim 1-bandida 'The grant pays no tuition. Those who cannot...' o'rniga: \"No one loses a place only because the state will not pay. Up to 27 of the 135 places (nine per intake), offered first to young women, are reserved for applicants who have a written refusal or are not eligible for any state scheme. For them the grant pays the course at an independent centre, not linked to our chair, chosen after three written quotes, up to USD 92 per person (ESTIMATE).\" Byudjetga satr: B11,B,\"Course fee for applicants not eligible for state payment\",participant,27,92,2484,USD,\"estimate: cap, to be confirmed by three quotes\",TAXMINIY. C1: qty 24→18, total 9936→7452, toolkits 'six per intake'. Jami 76 950 va F1 o'zgarmaydi; B=28 967 (37.6%), C=12 589 (16.4%). 92 dollar bozor narxi emas: taklif olinmaguncha tasdiqlanmagan. 'pays no tuition' degan hamma joy (02 1- va 5-bo'lim, 03 1- va 8-bo'lim, 05, 10) moslanadi."
+    },
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "sarlavha jadvali, 6-bo'lim; 03, 05, 06, 10",
+      "muammo": "So'rov (≈929 mln so'm, 18 oy) tashkilotning buyurtmadan tashqari taxminiy yillik tushumidan ≈10 baravar, yillik hisobda ≈7 baravar katta (tushum raqamlari TAXMIN). Donor buni moliyaviy sig'im xavfi deb ko'radi va odatda rad etadi yoki kichik sinov so'raydi.",
+      "tavsiya": "Faqat 1-bosqichni so'rang: 1 oqim, 45 yosh, 12 oy, USD 37,338 (ESTIMATE; ≈450.7 mln so'm). Hisob: A 15,454; B 8,862; C 5,881; D 908; E 3,790; ma'muriy 7% 2,443. Miqdorlar: A1 12, A2 10, A3 9, A4 12 oy; B1 36, B2 72, B3 320, B4 45, B5 32, B6 2000, B7 200, B8 340, B9 56, B10 60; C1 8 (bridge qabul qilinsa 6 va B11 9x92=828), C2 2, C3 4, C4 5; D1 40, D2 4, D3 2; E1 2, E2 3, E3 8, E4 1, E5 12. Natija: 45 boshlaydi, 32 tugatadi, 24 birinchi haq, 12 ikkinchi mijoz, 12 daromadli. 6-bo'lim matni: \"We request USD 37,338 (ESTIMATE) for Phase 1: one intake of 45 over 12 months (USD 830 per young person who starts). A second phase for 90 more young people would be a separate decision, proposed only if at least 30 of the 45 complete the course, at least half of the teams are paid and the audit raises no serious finding.\" Bir kishiga xarajat oshishini ochiq ayting. 440 mln so'mdan baribir yuqori."
+    },
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "1-bo'limdan keyin yangi kichik bo'lim; 4-bo'lim jadvali; 04, 07",
+      "muammo": "Ta'lim fondiga bog'lanish zaif: grant kursni to'lamaydi, o'z o'qitishi 24 soat; o'rganish natijasi (nima bilim/ko'nikma oshdi) umuman o'lchanmaydi. 'Youth and skills' faqat jadvalda turibdi, fondning asosiy urg'usi esa maktabda.",
+      "tavsiya": "\"Why this is a skills programme. A trade certificate shows that a course was attended, not that a young person can do a paid job. The project teaches and tests that missing part: pricing, agreeing terms, keeping records and delivering work to a client, through a 24-hour module and four weeks of supervised practice.\" Jadvalga qator: \"Pass a practical task (quote, written agreement, simple record, finished sample) scored on the same rubric before and after | at least 75% of completers | month 11\". 07 ga shu ko'rsatkich (I7) va rubrikani qo'shing."
+    },
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "4-bo'lim; 04 (I6); 07 ko'rsatkichlar va Follow-up",
+      "muammo": "Solishtirish guruhi yo'q; asosiy natija faqat tugatganlarga nisbatan (36/96=38%, boshlaganlarga 27%); daromad miqdori va 3 oylik ko'rsatkich yo'q; 02 va 04 dagi ta'rifda 'o'tgan oyda daromad' sharti yo'q, 07 da bor.",
+      "tavsiya": "Jadval qatori: \"Earning six months after the course: own work of at least 20 hours in the past week with income in the past month, or a paid job | 36 of 96 completers (38%); 36 of 135 starters (27%) | month 16\". Matn: \"We record work status and income of the past month at entry, three months and six months. Where the public draw leaves applicants without a place, we will ask them, with consent and a small thank-you for their time, the same questions at the same points. This is a comparison, not proof of impact: the groups are small and some may find courses elsewhere.\" 07 ga I0: \"Median income in the past month at 3 and 6 months, participants and comparison group\". 'Small thank-you' uchun byudjet satri kerak yoki iborani olib tashlang."
+    },
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "3-bo'lim 5-band; 08 13-xavf; 05 Notes; 03 2-bo'lim",
+      "muammo": "Kovorking loyiha oylarida (M7–M15) ochiq bo'lishi tasdiqlanmagan (buyurtma 4 oylik), 02 esa shartsiz 'may use' deydi va C4 shunga pul so'raydi. 05 da 'months 6–14', 06 va 08 da 7–15.",
+      "tavsiya": "02: \"The coworking centre was funded by a four-month state social order. Whether it stays open during the project is still to be confirmed [EGASI TO'LDIRADI: tasdiq va hujjat]; if it does not, mentoring will take place in another accessible room, and we will ask for your written consent before moving any money.\" 05 Notes: 'months 6–14' → 'months 7–15'."
+    },
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "3-bo'lim 3-band",
+      "muammo": "Butun natija bizneslar haq to'lashiga bog'liq, lekin birorta rozilik yo'q; qabul sharti (12 rozilik) faqat 03 da. 18–24 yoshlar shu uch xizmat uchun o'zini o'zi band sifatida haq ola olishi tekshirilmagan.",
+      "tavsiya": "\"An intake opens only when at least 12 local businesses have agreed in writing to take a team and pay for its work. Before the first intake we will confirm which of the three services young people may legally be paid for as self-employed persons; registration comes before any fee. Each agreement states the fee and how the three team members share it.\""
+    },
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "5-bo'lim",
+      "muammo": "Kichik tashkilot grant pulini qanday boshqarishi 02 da aytilmagan (faqat 03 da qisman); tajriba yo'qligi aytilgan, lekin qoplash chorasi yo'q.",
+      "tavsiya": "\"Managing the grant. The project has its own accounts and a part-time accountant; purchases above a set amount need three written offers; the governing body, without the chair where a linked party is involved, reviews spending every quarter; the grant is audited externally. We would welcome payment in instalments against verified results. [EGASI TO'LDIRADI: bu tartiblar tasdiqlangan sana va xarid chegarasi]. We are looking for an organisation experienced in youth employment to advise us [EGASI TO'LDIRADI: nomi va yozma roziligi; bo'lmasa bu gap o'chiriladi].\""
+    },
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "5-bo'lim, Related-party disclosure; 03 8-bo'lim",
+      "muammo": "Bog'liqlik ochiq, lekin markazlar soni va nomi yo'q; bog'liq markaz orqali davlat puli kelishi chegaralanmagan — faqat hisobot beriladi.",
+      "tavsiya": "Oxiriga: \"The linked centres are [EGASI TO'LDIRADI: nomlari va Raisning har biridagi roli]. No more than one third of participants in any intake may take their state-funded course at a linked centre, unless no other eligible centre in the two districts teaches that trade; any such exception is approved by the governing body without the chair and reported to Dubai Cares.\" Amalda boshqa markaz yo'q bo'lsa, chegara ishlamaydi: avval tekshirilsin."
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "Basis ustuni (md va csv), kirish matni, B7, C2, D3",
+      "muammo": "Donor hujjatida ichki kodlar va o'zbekcha 'narxlar N..'; B7 va D3 narxlar jadvalida yo'q; C2 da noutbukli to'plam 5 mln so'm, jadvalda bitta noutbukning o'zi 6,5 mln (N11) — past baholangan. Barcha narxlar 'taxmin', bitta ham bozor taklifi yo'q. A1 va A4 17 oy, loyiha 18 oy (18-oyda hisobot va audit).",
+      "tavsiya": "'narxlar N01, half: UZS 5.5 million' → 'planning estimate: UZS 5.5 million per month' (hamma satrda shunday). Kirish: \"Unit prices are the applicant's planning estimates, not market quotes.\" C2: 'laptop share' ni chiqaring yoki alohida noutbuk satri (USD 538, N11) qo'shib jamini qayta hisoblang. B7 (30 000 so'm) va D3 (1,5 mln) ni narxlar.md ga qo'shish uchun boshqaruvchiga bering va transport/pandus taklifi bilan tasdiqlang. A1, A4 ni 18 oyga chiqaring yoki 18-oy ishini kim qilishini yozing."
+    },
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "7-bo'lim",
+      "muammo": "Barqarorlik: grant tugasa mentor, maslahatchi va yo'l yordami to'xtaydi; model nima meros qoldirishi va kim davom ettirishi ko'rsatilmagan.",
+      "tavsiya": "\"In the last quarter we will present the results, including what did not work, to the district employment and youth affairs offices and to the training centres, with the module, agreement templates and costs per participant, so that they can decide whether to add a first-client stage to state-funded courses. None of them has committed to this.\""
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "2-bo'lim oxirgi xatboshi; 00-xulosa-uz.md 'Zaif joylari' 1-band",
+      "muammo": "'Ancha katta' / 'o'n baravar' xulosasi o'ylab topilgan TAXMIN tushumga tayangan, belgisiz yozilgan.",
+      "tavsiya": "03: \"[TAXMIN: tushum tasdiqlangach tekshiriladi] This request is large compared with the association's yearly income [EGASI TO'LDIRADI: 2025 and 2026 income from the accounts]. The funds would be kept and reported separately, audited and checked by an independent specialist.\" 00: \"Summa yillik tushumdan taxminan o'n baravar katta [TAXMIN 90 · byudjet_2025 asosida, haqiqiy raqam bilan qayta hisoblansin].\""
+    },
+    {
+      "fayl": "06-ish-rejasi.md",
+      "joy": "A bo'limi; 02 hajmi",
+      "muammo": "Fondga ketadigan faylda o'zbekcha ichki reja turibdi. 02 hozir A4 da taxminan 4 bet (11 pt sinov) — yuqoridagi qo'shimchalar chegaradan oshiradi.",
+      "tavsiya": "06 dagi 'A. Ichki tayyorgarlik' ni 00-xulosa-uz.md ga ko'chiring, 06 'Month 1 is...' bilan boshlansin. 02 ga qo'shishda qisqartiring: 6-bo'lim jadvalini bitta gapga ('Staff about 40%, ...' — bosqich tanlanganiga qarab), 'Sources' ro'yxatini matndagi havolalar bilan almashtiring; fond shakliga ko'chirgach betni qayta sanang."
+    }
+  ],
+  "egasidan_kerak": [
+    "10 yosh va 10 biznes suhbati natijasi, 12 biznes roziligi (muammo +2, yondashuv +1: jami ≈+3)",
+    "Ikki tumanda uch yo'nalishni davlat hisobidan o'qitadigan markazlar va o'rinlar soni; vaucher shu kasblarni qoplaydimi (≈+1)",
+    "Haqiqiy yillik tushum, moliyaviy hisobot, audit, xodimlar, boshqaruv organi (≈+2)",
+    "Yoshlar yoki ayollar bilan ishlagan tajriba, oldingi grantlar, buyurtma yakuniy hisoboti qabul qilinganmi (≈+2)",
+    "Rahbar va koordinator kimligi, yozma hamkorlar, siyosatlar tasdiqlangan sana (≈+1)",
+    "Kovorking loyiha davrida ishlashi haqida hujjat; bog'liq markazlar nomi va rol (≈+1)",
+    "Fonddan O'zbekiston ko'riladimi degan javob va ochilgan konsept-nota/byudjet shakli (≈+1; salbiy javob bo'lsa topshirilmaydi)",
+    "Guvohnoma (inglizcha tarjima), ustavning mos bandi",
+    "Umumiy hisob: hozir 56 → faqat matn ≈70 → faqat egasi ma'lumoti ≈66 → ikkalasi ≈79 (taxminiy baho; salohiyat ko'rsatilgan dalilsiz o'smaydi)"
+  ],
+  "tekshirilgan": "2026-12-29",
+  "urinish": 1
+}

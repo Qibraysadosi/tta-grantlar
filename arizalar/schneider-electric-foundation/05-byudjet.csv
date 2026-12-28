@@ -1,0 +1,29 @@
+code,group,line,unit,qty,unit_cost,total,currency,basis,mark
+A1,A,Project manager (half-time),month,36,425.59,15321.24,EUR,"internal planning price: UZS 11,000,000 a month x 0.5",TAXMINIY
+A2,A,Accountant (quarter-time),month,36,154.76,5571.36,EUR,"internal planning price: UZS 4,000,000 half-time x 0.5",TAXMINIY
+A3,A,"Job placement adviser (half-time, 24 paid months spread over months 9-36)",month,24,251.48,6035.52,EUR,"internal planning price: UZS 6,500,000 a month x 0.5",TAXMINIY
+B1,B,"Trainer: solar, home energy, work at height (120 hours a group)",hour,960,7.74,7430.40,EUR,internal planning price,TAXMINIY
+B2,B,"Centre instructor: electrical safety 8 h, second instructor at the rig 24 h",academic hour,256,4.64,1187.84,EUR,internal planning price; related party possible,TAXMINIY
+B3,B,Classroom with furniture and internet,month,8,464.28,3714.24,EUR,internal planning price; related party possible,TAXMINIY
+B4,B,Company mentors (60 hours a group),hour,480,4.64,2227.20,EUR,internal planning price,TAXMINIY
+B5,B,Training materials and consumables,trainee,96,19.34,1856.64,EUR,internal planning price,TAXMINIY
+B6,B,"Travel to class and practice for trainees who need it (8 per group, 30 days)",person-day,1920,1.16,2227.20,EUR,internal planning price,TAXMINIY
+B7,B,Independent practical assessment,trainee,96,34.82,3342.72,EUR,internal planning price,TAXMINIY
+B8,B,Accident insurance during training and practice,trainee,96,7.74,743.04,EUR,internal planning price,TAXMINIY
+B9,B,Preparing two local instructors to teach the module,hour,60,7.74,464.40,EUR,internal planning price; 60 hours is an estimate,TAXMINIY
+B10,B,"Medical check, electrical safety group and work-at-height permit for trainees, as far as required",trainee,96,38.69,3714.24,EUR,estimate; quote to be obtained from a licensed provider,TAXMINIY
+C1,C,Training rig with low practice roof,set,1,3482.07,3482.07,EUR,internal planning price,TAXMINIY
+C2,C,Fall protection and personal protective kit,kit,12,116.07,1392.84,EUR,internal planning price,TAXMINIY
+C3,C,Energy and electrical measuring instruments,set,1,773.79,773.79,EUR,internal planning price,TAXMINIY
+C4,C,Replacement of protective kit before phase 2,kit,12,116.07,1392.84,EUR,internal planning price,TAXMINIY
+C5,C,Start-up set for a team of four (tools and protective kit),set,4,835.70,3342.80,EUR,internal planning price: 4 x (tools and protective kit),TAXMINIY
+C6,C,"5 kW solar system on a social building, installed",system,1,3868.96,3868.96,EUR,internal planning price,TAXMINIY
+C7,C,Assistive devices and adjustments for trainees with disabilities,trainee,16,38.69,619.04,EUR,internal planning price,TAXMINIY
+C8,C,Portable ramp,piece,1,232.14,232.14,EUR,estimate,TAXMINIY
+D1,D,"Technical expert: permits, curriculum, assessment sheets",day,20,54.17,1083.40,EUR,internal planning price,TAXMINIY
+D2,D,"Lawyer: permits, agreements, foreign funding",day,12,69.64,835.68,EUR,internal planning price,TAXMINIY
+D3,D,Recruitment notices and open lessons (one month per group),month,8,232.14,1857.12,EUR,internal planning price,TAXMINIY
+D4,D,"Independent monitoring specialist, including final evaluation",day,40,69.64,2785.60,EUR,internal planning price,TAXMINIY
+D5,D,External audit,audit,2,1934.48,3868.96,EUR,internal planning price,TAXMINIY
+D6,D,"Sign language interpreter, if needed",hour,200,11.61,2322.00,EUR,internal planning price,TAXMINIY
+E1,E,"Administrative costs (7% of direct costs): communication, bank, office",lump sum,1,5718.53,5718.53,EUR,7% of lines A-D (planning rule),TAXMINIY
