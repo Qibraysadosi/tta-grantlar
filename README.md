@@ -14,24 +14,24 @@ Bu yerdagi hamma ariza — **loyiha**: hech biri hech qayerga yuborilmagan. Byud
 
 <!-- RAQAMLAR:BOSHI -->
 
-- Fond yozuvlari: **207** (mos-emas: 46, tekshirildi: 103, yangi: 48, yopiq: 10)
-- Ochiq tanlovlar (oldinda): **9**
+- Fond yozuvlari: **270** (mos-emas: 52, tekshirildi: 103, yangi: 101, yopiq: 14)
+- Ochiq tanlovlar (oldinda): **11**
 - Konsepsiyalar: **12** / 12
 - Ariza loyihalari: **29** (75 balldan o'tgan: 0)
 - Tekshiruv: 0 xato, 0 ogohlantirish
 
 | Toifa | Nomi | Yozuvlar |
 |---|---|---|
-| F01 | O'zbekiston ichki manbalari | 25 |
-| F02 | Elchixonalar va hukumat agentliklari | 21 |
-| F03 | BMT va xalqaro moliya institutlari | 14 |
-| F04 | Yevropa | 15 |
+| F01 | O'zbekiston ichki manbalari | 29 |
+| F02 | Elchixonalar va hukumat agentliklari | 30 |
+| F03 | BMT va xalqaro moliya institutlari | 30 |
+| F04 | Yevropa | 16 |
 | F05 | Osiyo | 20 |
 | F06 | Islom va arab dunyosi | 15 |
-| F07 | Xususiy fondlar | 20 |
+| F07 | Xususiy fondlar | 25 |
 | F08 | Korporativ va texnologik | 27 |
 | F09 | Ixtisoslashgan fondlar | 19 |
-| F10 | Mukofot va tanlovlar | 23 |
-| F11 | Konsorsiumlar | 8 |
+| F10 | Mukofot va tanlovlar | 25 |
+| F11 | Konsorsiumlar | 34 |
 
 <!-- RAQAMLAR:OXIRI -->
