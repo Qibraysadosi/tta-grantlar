@@ -1,7 +1,7 @@
 # UNESCO-UNEVOC mukofoti 2027: egasi uchun xulosa
 
 **Uch to'siq. Bittasi chiqmasa, bu yil topshirmaymiz:**
-1. Kursning birinchi guruhi 2027-yil 28-fevralgacha kamida bir yil oldin boshlangani hujjat bilan tasdiqlansin.
+1. Sun'iy intellekt darslari bo'lgan birinchi guruh 2026-yil 28-fevraldan kech boshlanmagani hujjat bilan tasdiqlansin.
 2. Ijrochi jamoada ayol va erkak muvozanati (kamida 50 foiz).
 3. Shu kursning natijalari sanalgan bo'lsin.
 
@@ -11,29 +11,31 @@
 | Summa | pul yo'q; tayyorlash xarajati 7.1 mln so'm (TAXMINIY) |
 | Muddat | 28-fevral; topshirish 26-fevral |
 | Yutish ehtimoli | past: yo'nalishda bitta g'olib |
-| Baho | birinchi baho: 53 ball; matn tuzatildi. Baholovchining ≈ 81 hisobi eski tashabbusga tegishli; yangisi baholanmagan |
+| Baho | ikkinchi baho 54 ball, o'tmadi. Matn shundan keyin tuzatildi: taxminan 63; sizdagi ma'lumot bilan 80 gacha |
 
-**Taxminiy son** o'ylab topilgan: [jadvaldagi](../../tashkilot/aniq-malumotlar.md) 22-raqam yuborishdan oldin **faqat arizachi markaz** soniga almashtiriladi.
+Bu to'plamda taxminiy son yo'q: hay'at sanalgan natijani so'raydi, uni faqat markaz bera oladi.
 
 ## Nega shu fond
 Bepul; markazga xalqaro tanilish beradi.
 
 ## Loyiha
-Nogironligi bor 18–30 yoshlilar sun'iy intellekt va ingliz tilini o'rganadi, haqini davlat to'laydi (341-son qaror). Vakansiyalar portali qo'shimcha qism.
+Nogironligi bor 18–30 yoshli yoshlar sun'iy intellekt va ingliz tilini o'rganadi, haqini davlat to'laydi (341-son qaror). Vakansiyalar portali — qo'shimcha qism.
 
 ## Sizdan kerak ([03](03-toliq-ariza.md))
-1. Birinchi guruh oyi va hujjati (2-bo'lim).
-2. Dars tili, soati, topshiriqlar; AI va ingliz tili qanday to'lanadi (2).
-3. Tugatganlar, qatnashish, ayollar, ish yoki o'qish (3).
-4. Bor va yo'q moslashuvlar (6).
-5. Nogironligi borlar ishtiroki (5).
-6. Jamoada ayol va erkaklar (7).
-7. Markaz nomi va bog'liqligingiz (bosh qism, 5).
-8. Portal egasi, filtri, xarajati (5, 6).
+1. Sun'iy intellekt darslari bo'lgan birinchi guruh oyi va hujjati (2-bo'lim).
+2. Dars tili, soati, bitta haqiqiy topshiriq, oddiy IT darsdan farqi (2).
+3. O'qiganlar, tugatganlar, qatnashish, ayollar, ish yoki o'qishdagilar (3).
+4. Yurist javobi: bir odam ikkala fanni o'qisa, davlat qanday to'laydi (4).
+5. Nogironligi bor tinglovchilar kursni shakllantirishda qatnashganmi (5).
+6. Bor va yo'q moslashuvlar (6).
+7. Jamoada ayol va erkaklar soni (7).
+8. Markaz nomi va u bilan bog'liqligingiz (bosh qism, 5).
+9. Portal egasi, ishga tushgan oyi, xarajati (5, 6).
 
 ## Yuborish qadamlari
 8-yanvar markaz va bir yil sharti; 15-yanvar [savol xati](10-kuzatuv-xati.md); 5-fevral sonlar; 12-fevral qaror; 26-fevral topshirish ([reja](06-ish-rejasi.md)).
 
 ## Zaif joylari
 - Yangilik kamtar, boshqa markazlar bilan solishtirilmagan.
-- Davlat bir odamga bitta o'qish subsidiyasi beradi: ikki kurs qanday o'tilishi noaniq.
+- Davlat bir odamga bitta o'qish subsidiyasi beradi: ikki fan qanday o'tilishi noaniq.
+- Moslashuv va natija dalillari hali yo'q.

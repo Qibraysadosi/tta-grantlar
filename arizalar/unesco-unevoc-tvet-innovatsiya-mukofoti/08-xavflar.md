@@ -4,7 +4,7 @@
 
 | No. | Risk | Likelihood | Impact | Early sign | Mitigation | Owner |
 |---|---|---|---|---|---|---|
-| 1 | The course has run for less than a year on 28 Feb 2027 | medium | high | first dated document is after 28 Feb 2026 | check in week 1; do not apply | manager |
+| 1 | Lessons with AI tools for this group have run for less than a year on 28 Feb 2027 (the course itself may be older) | medium | high | first dated document is after 28 Feb 2026 | check in week 1; do not apply | manager |
 | 2 | Team gender balance not met | medium | high | one sex dominates the list of roles | count real roles only; stop | manager |
 | 3 | Results cannot be counted | high | high | gaps in registers, no answers | publish only documented figures; stop if core figures are missing | coordinator |
 | 4 | Novelty seen as weak | high | medium | lessons turn out to be a general computer course | describe real tasks and adaptations; claim nothing more | manager |

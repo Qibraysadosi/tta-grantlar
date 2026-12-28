@@ -8,7 +8,7 @@ Subject: CLARIFICATION: Global Awards for Innovation in TVET 2027, eligibility o
 
 Dear Awards team,
 
-We are a non-governmental training centre in Uzbekistan. We are preparing an entry in the category Inclusive excellence in TVET about courses in artificial intelligence tools and English for young people with disabilities. The state pays the course fees. A non-profit association, whose chair is connected to our centre, is our partner.
+We are a non-governmental training centre in Uzbekistan. We are preparing an entry in the category Inclusive excellence in TVET about courses in artificial intelligence tools and English for young people with disabilities. The state pays a course fee for eligible learners, once per person. A non-profit association, whose chair is connected to our centre, is our partner.
 
 We have read the FAQ published for the 2026 round and would be grateful for answers to these questions:
 

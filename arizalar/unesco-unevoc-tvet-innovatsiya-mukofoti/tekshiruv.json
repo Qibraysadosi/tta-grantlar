@@ -1,12 +1,12 @@
 {
-  "ball": 53,
+  "ball": 54,
   "hukm": "otmadi",
   "mezonlar": {
-    "moslik": 13,
-    "muammo": 5,
-    "yondashuv": 10,
-    "salohiyat": 4,
-    "tasir": 5,
+    "moslik": 14,
+    "muammo": 6,
+    "yondashuv": 11,
+    "salohiyat": 3,
+    "tasir": 4,
     "byudjet": 8,
     "monitoring": 4,
     "shakl": 4
@@ -18,99 +18,99 @@
     "shakl": true
   },
   "kuchli_tomonlar": [
-    "Halol: kurs yangi emasligi, sabab-natija isbotlanmagani, portal orqali ishga kirish sanalmagani ochiq aytilgan.",
-    "Rais bilan bog'liqlik ochiq; UZTIRA tekshiruvi mustaqil audit emasligi yozilgan; davlat vaucheri to'lashi yashirilmagan.",
-    "07: «ishda» ta'rifi qat'iy, 30 kishilik namuna ekstrapolyatsiya qilinmaydi, kichik guruhlar yashiriladi.",
-    "Byudjet arifmetikasi to'g'ri (7 961 000; A 6 511 000 + B 1 450 000), csv va md bir xil, TAXMINIY belgisi bor; ish rejasida davom etish/to'xtatish qarori bor.",
-    "Onlayn shakl ko'rilmagani va shartlar 2026-yilgi tur uchunligi ochiq aytilgan."
+    "«Inclusive excellence» yo'nalishiga mavzu bevosita mos; til hurmatli: hamma joyda «young people/learners with disabilities», tashxis, achintiruvchi yoki kamsituvchi ibora yo'q.",
+    "Yangilik da'vosi kamtar va halol: davlat to'lovi, ingliz tili kursi va portal yangi emasligi aytilgan, «birinchi» yoki «yagona» deyilmagan.",
+    "Milliy raqamlar (1 063,1 ming; 170,4 ming; 45,3 %) statistika.md S21–S23 bilan, 341-son qaror shartlari fond yozuvi bilan mos.",
+    "Byudjet: arifmetika skript bilan tekshirildi (7 112 000; A 5 512 000 + B 1 600 000), csv va md bir xil, TAXMINIY belgisi bor, pul so'ralmaydi; 1 300 so'zlik ichki chegara ichida; onlayn shakl ko'rilmagani ochiq aytilgan.",
+    "Oldingi (53 ball) kamchiliklardan yopilgani: boshqaruv qarori da'vosi belgiga olindi; kuzatuv kelajak zamonda; vaucher davri va inklyuziyaning ikki yo'li tashabbus almashgani uchun tushdi; nogironlik raqami qo'shildi; savol xatiga gender va bir yil savollari kirdi; 02 da arizachi shakli da'vosi olib tashlandi; «documented» gapi va byudjet izohlari tuzatildi.",
+    "Qisman yopilgani: markaz_* soni (bittagina markaz_nogironligi_bor qoldi, egasi hali aniqlanmagan); bir yil sharti (kurs so'ralgan, AI darslari va portal yoshi 03 da so'ralmagan); yangilik va moslashuvlar hali bo'sh."
   ],
   "zaif_tomonlar": [
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "5-bo'lim «Related party» (faktlar: bajarilmadi)",
-      "muammo": "«Its governing body decided on this support without the chair» — qaror hali yo'q (06: 2-hafta; 09, 8-qator: «yo'q»). Belgi faqat sanani qoplaydi.",
-      "tavsiya": "UZTIRA's check is therefore not an independent audit. [EGASI TO'LDIRADI: only after the governing body has met: \"On (date) UZTIRA's governing body decided on this support without the chair.\" If it has not met, delete this line.] No money passes between UZTIRA and the centre for this entry."
+      "joy": "6-bo'lim «Adaptations» oxirgi gapi; 04-mantiqiy-ramka 2-qator (faktlar: bajarilmadi)",
+      "muammo": "«Learners are not asked for a diagnosis; the question is what support they need» va «Support is adapted to each learner» amaldagi tartibdek yozilgan. faktlar.yaml da yo'q, 04 o'zi so'rovlar qayd etilmaganini va 2027-yildan yozilishini aytadi. 341-son subsidiyasi uchun nogironlik holati baribir kerak bo'ladi.",
+      "tavsiya": "03: \"For this entry we will not collect diagnoses. From 2027 we plan to ask each learner what support they need and to record whether it was provided.\"\n04, Activity: \"Plan from 2027: ask each learner what support they need\"."
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "5-bo'lim «Training centre», «UZTIRA»; 7-bo'lim birinchi gap (faktlar: bajarilmadi)",
-      "muammo": "«follows up graduates», «checks the figures... shares the method» hozir ishlayotgandek yozilgan; 7-bo'limdagi koordinator va portal xodimi faktlar.yaml da yo'q. 8-bo'lim kuzatuvni faqat 2027-yilga rejalaydi: ziddiyat.",
-      "tavsiya": "- **Training centre:** teaches the courses; follow-up of graduates is planned from 2027.\n- **UZTIRA:** a non-governmental, non-profit association registered in 2021 and re-registered in 2022; before submission it plans to have the figures checked.\n\nSection 7: \"Delivery team: [EGASI TO'LDIRADI: the roles that exist today, with the number of women and men in each, and in leading roles].\""
+      "joy": "6-bo'lim «From course to work» 1-gap (faktlar: bajarilmadi)",
+      "muammo": "«A graduate can search the portal for remote work or for a job with adjusted conditions» — faktlarda bunday filtr yo'q, keyingi qavsning o'zi buni so'raydi.",
+      "tavsiya": "\"A graduate can search the portal for vacancies. This is a search tool, not a job placement. [EGASI TO'LDIRADI: whether the portal can filter remote or adapted jobs, and what help a graduate gets]\""
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "3-bo'lim jadvali va 4-bo'lim «Teaching capacity» (markaz_* kalitlari); 02 «Evidence so far»",
-      "muammo": "markaz_* jadvalda HAMMA hamkor markazlar uchun (aniq-malumotlar, 18–27-qatorlar), ariza esa bitta markazniki. Matnda bu aytilmagan; aniqlash.py --almashtir umumiy sonni bitta markazga yozib qo'yadi. 00 dagi izoh donorga ko'rinmaydi.",
-      "tavsiya": "markaz_* belgilarini ariza papkasidan olib tashlang: \"[EGASI TO'LDIRADI: counted number, this applicant centre only]\". Jadval oldiga: \"All figures in this entry refer to the applicant centre only. Figures of other partner centres are not included.\""
+      "joy": "1 va 4-bo'lim; 02 «What we do»",
+      "muammo": "341-son qaror o'qish subsidiyasini bir odamga bir marta (12 oygacha) beradi, matn esa «AI and English» ning ikkalasini davlat to'laydigandek o'qiladi. 4-bo'limda cheklov bor, lekin ikki fanga bog'lanmagan.",
+      "tavsiya": "1-bo'lim va 02: \"The state study subsidy under Resolution No. 341 is given once per person. It should not be read as paying for two separate courses for one learner.\"\n4-bo'lim: \"[EGASI TO'LDIRADI, after a lawyer has checked the contracts: either 'AI and English are one course under one contract' or 'each learner takes one of the two'; if one is paid in another way, who pays]\". Javob «bittasi» bo'lsa, sarlavha: \"AI or English Courses for Young People with Disabilities\"."
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "2-bo'lim (vaucher 2025-yildan) bilan 3-bo'lim («since 2023») ",
-      "muammo": "Vaucher tizimi 2025-yilda joriy etilgan, natija davri esa 2023-yildan: 600 bitirgan va 240 ishdagining hammasi vaucher zanjiridan emasligi ko'rinmaydi. Boshqa yo'l bilan o'qiganlar va davlat puli natijasi aralashadi.",
-      "tavsiya": "Jadval ustiga: \"The table counts only voucher holders who started a course at this centre on or after [EGASI TO'LDIRADI: month and year of the first voucher contract]. Learners under Resolution No. 341 are shown separately. Other learners are not counted.\" Period ustuni: \"since first voucher contract\"."
+      "joy": "3-bo'lim jadvali 1-qatori; 02 «Evidence so far»",
+      "muammo": "[TAXMIN 20 · markaz_nogironligi_bor] aniq-malumotlar 22-qatorida BARCHA hamkor markazlar soni, matnda esa bitta arizachi markazniki va shu kursniki. aniqlash.py --almashtir umumiy sonni bitta markazga yozadi. 00 dagi eslatma bunga to'siq emas.",
+      "tavsiya": "Ikkala joyda belgi o'rniga: \"[EGASI TO'LDIRADI: learners on this course at the applicant centre only, counted from contracts, since the first group]\"."
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "2-bo'lim oxiri: bir yil sharti",
-      "muammo": "Faqat vaucher boshlangan oy so'ralgan. Portal qachon ishga tushgani, bitiruvchilar uni qachondan ishlatgani va 341-son kurslari qachondan borligi yo'q: eng asosiy shartni hay'at tekshira olmaydi.",
-      "tavsiya": "**How long each part has run**\n\n| Part | Running since | Evidence |\n|---|---|---|\n| Voucher courses at this centre | [EGASI TO'LDIRADI: month, year] | first voucher contract |\n| Courses under Resolution No. 341 | [EGASI TO'LDIRADI: month, year] | first enrolment order |\n| Vacancy portal | [EGASI TO'LDIRADI: month, year] | dated launch record |\n| Graduates of this centre directed to the portal | [EGASI TO'LDIRADI: month, year] | dated record |"
+      "joy": "2-bo'lim «How long it has run»; 06 1-hafta; 08 1-xavf",
+      "muammo": "Yangilik AI darslarida, ammo faqat kursning birinchi guruhi so'ralgan. Kurs bir yildan beri o'tib, AI keyin qo'shilgan bo'lsa, taqdim etilayotgan yangilik bir yil shartiga javob bermaydi.",
+      "tavsiya": "\"**How long it has run:** the first group of young people with disabilities whose lessons included AI tools began in [EGASI TO'LDIRADI: month, year, dated document]. Groups since then: [EGASI TO'LDIRADI: number and months].\"\n06 1-hafta va 08: «AI darslari bo'lgan birinchi guruh hujjati 2026-02-28 dan kech bo'lsa — topshirilmaydi»."
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "2-bo'lim «What we do differently...»; sarlavha «Open Vacancy»",
-      "muammo": "Yangilik zaif: «bog'lanish» — bitiruvchi portalda qidira oladi, xolos; 8-bo'lim yozuvlar ulanmaganini tan oladi. «open», «public vacancy data source» faktlarda yo'q.",
-      "tavsiya": "Short vocational courses, vouchers and vacancy websites each exist already. Our claim is modest: the same partner network that runs the courses also runs a vacancy portal for its graduates, so a learner can move from a publicly funded course to a job search. Today this is an offer to graduates, not an automatic placement: course records and portal use are not yet connected. [EGASI TO'LDIRADI: what a graduate is actually helped to do with the portal, if anything]\n\nHamma joyda: \"open vacancy database\" → \"vacancy portal\"; \"a public vacancy data source\" → \"vacancy data of the employment ministry\"."
+      "joy": "2-bo'lim: yangilik mazmuni",
+      "muammo": "Butun da'vo bitta gap; nima boshqacha o'qitilishi, qaysi ish topshirig'i va moslashuv borligi bo'sh. Hozircha oddiy kompyuter kursidan farqi ko'rinmaydi.",
+      "tavsiya": "\"A typical lesson: [EGASI TO'LDIRADI: one real work task, the AI tool used, what the learner produces]. How it differs from our general IT lessons: [EGASI TO'LDIRADI: one or two concrete changes, or 'no difference yet'].\""
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "1 va 6-bo'lim: inklyuziya (tanlangan yo'nalish)",
-      "muammo": "Kim chetda qolayotgani va nima qilinayotgani ko'rsatilmagan: faqat bepullik va moslashuvlar uchun bo'sh joy. 341-son kurslari vaucher→kasb→portal yo'liga qanday ulanishi yozilmagan.",
-      "tavsiya": "Inclusion in this initiative has two routes. Unemployed people and people on the Social Registry take occupational courses paid by voucher. Young people with disabilities aged 18–30 take separate courses in artificial intelligence and English. [EGASI TO'LDIRADI: whether the second group can also take occupational courses and uses the portal; how many did]"
+      "joy": "2-bo'lim: ingliz tili va AI bog'liqligi",
+      "muammo": "Ikki fan yonma-yon turibdi, nega birga ekanini va o'qituvchi buni qanday ishlatishini hech narsa ko'rsatmaydi.",
+      "tavsiya": "\"[EGASI TO'LDIRADI: whether English is practised inside AI tasks, with one example. If the two are taught separately, write: 'AI and English are separate courses.']\""
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "3-bo'lim: milliy statistika",
-      "muammo": "Nogironlik bo'yicha raqam yo'q; 42 % uchun ma'lumot yili aytilmagani va usuli tushib qolgan (statistika.md, S11 talabi).",
-      "tavsiya": "A World Bank gender assessment (2024; data year not stated in the sentence, staff estimate from the household budget survey) reports that 42% of women and 8.8% of men aged 15–25 are not in employment, education or training. The National Statistics Committee counted 1,063.1 thousand people with disabilities in 2025 ([press release, 2026](https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf)).\n\n(Havola matnda qoladi.)"
-    },
-    {
-      "fayl": "10-kuzatuv-xati.md",
-      "joy": "Savol xati: savollar ro'yxati",
-      "muammo": "Ikki hal qiluvchi shart so'ralmagan: 50 foiz gender qanday hisoblanadi va bir yil har bir bo'g'ingami. «privately owned» — egasi tasdiqlamagan.",
-      "tavsiya": "4. How is the 50 per cent gender balance counted: for the whole delivery team or also for its leadership?\n5. Must every part of a combined initiative have run for at least one year, and counted up to which date?\n\nVa: \"We are a [EGASI TO'LDIRADI: legal form and ownership] training centre in Uzbekistan.\""
-    },
-    {
-      "fayl": "02-konsept-nota.md",
-      "joy": "Jadval: «Applicant»",
-      "muammo": "«A private partner training centre» — markaz hali tanlanmagan, shakli faktlarda yo'q.",
-      "tavsiya": "| Applicant | [EGASI TO'LDIRADI: name and legal form of the partner training centre] |"
+      "joy": "5-bo'lim «Learners with disabilities»",
+      "muammo": "Inklyuziya yo'nalishida nogironligi bor odamlarning ovozi ko'rinmaydi; 05 (A5) va 06 dagi haq to'lanadigan sinovchi arizada aytilmagan.",
+      "tavsiya": "\"- **Learners with disabilities:** [EGASI TO'LDIRADI: how learners or a disability organisation have shaped the course so far, or 'not yet']. Before submission we plan to pay a tester with a disability to review access to the course; the findings, including gaps, will be stated here.\""
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "3-bo'lim: «We report only people whose status we could document»",
-      "muammo": "Hali hech narsa sanalmagan, gap esa bajarilgan tartibdek.",
-      "tavsiya": "\"In work\" is not the same as \"employed because of the course\". Before submission we will report only people whose status we can document; those we cannot reach will not be counted as employed."
+      "joy": "6-bo'lim: kimga yetib bormaydi",
+      "muammo": "Sxemaning chegaralari ochilmagan: hamma ham subsidiya ololmaydi, yil bo'yicha o'rin cheklangan. Hay'at «inklyuziv» da'voni shu bilan tekshiradi.",
+      "tavsiya": "\"The scheme does not reach everyone: it has eligibility exclusions, a subsidy is given once, and places are limited to 500 a year nationally. [EGASI TO'LDIRADI: what the centre does for a person who is not eligible, or 'nothing yet']\""
     },
     {
-      "fayl": "05-byudjet.md",
-      "joy": "A guruhi va izohlar",
-      "muammo": "UZTIRAning 06 dagi ishlari (tariflar kelishish, tekshirish, tahrir, qaror) vaqti hisoblanmagan; xarajatni markaz ko'tarishi kelishilgandek yozilgan.",
-      "tavsiya": "- A1–A3 and B1–B3 are planned to be borne by the applicant centre and A4 by UZTIRA, to be agreed with the centre. No money is to pass between them.\n- UZTIRA's own unpaid time is not costed."
+      "fayl": "03-toliq-ariza.md",
+      "joy": "5-bo'lim «Vacancy portal»; 1-bo'lim",
+      "muammo": "Portal bir yil ishlaganini 03 so'ramaydi, 08 (7-xavf) va 10-xat esa bu muhimligini aytadi.",
+      "tavsiya": "5-bo'limga: \"Running since [EGASI TO'LDIRADI: month, year, dated record].\" Bir yilga to'lmasa, portal gaplari 1, 5, 6-bo'limdan olinadi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "4-bo'lim: subsidiya chegaralari",
+      "muammo": "So'mdagi chegaralar bazaviy hisoblash miqdoriga bog'liq va o'zgaradi.",
+      "tavsiya": "\"... monthly ceilings of 5 base calculation amounts for IT and 3 for foreign languages (UZS 2.2 million and 1.32 million at the current rate) ...\""
+    },
+    {
+      "fayl": "00-xulosa-uz.md",
+      "joy": "«Baho» qatori va «Sizdan kerak» 5-band",
+      "muammo": "«yangisi baholanmagan» endi eskirdi; «Nogironligi borlar» qisqartmasi odamni belgisi bilan ataydi.",
+      "tavsiya": "| Baho | 2-baho: 54 ball, o'tmadi (faktlar: ikki gap; natija va moslashuv dalili yo'q) |\n5. Nogironligi bor tinglovchilarning kursni shakllantirishdagi ishtiroki (5)."
     }
   ],
   "egasidan_kerak": [
-    "Arizachi markaz nomi, huquqiy shakli, mulkchiligi, fanlari, raisning aniq roli va ulushi (01, 02, 03, 10): taxminan +2 ball.",
-    "Har bo'g'in boshlangan oy va sanali hujjat (vaucher, 341-son kurslari, portal, bitiruvchilarni portalga yo'naltirish): +4 ball; bu tanlov sharti, isbotlanmasa topshirilmaydi.",
-    "Faqat shu markazning sanalgan natijalari (bitirgan, ayollar, ishda, ishdagi ayollar, nogironligi borlar, 12 oy, 30 kishilik namuna, tashriflar, quvvat): +6 ball.",
-    "Jamoada ayol va erkaklar soni, rahbar lavozimlar bilan: +1 ball; 50 foiz bajarilmasa topshirilmaydi.",
-    "Portal egasi, vazirlik ma'lumotidan foydalanish asosi, yillik xarajati: +2 ball.",
-    "Nogironligi bor tinglovchilar uchun bor moslashuvlar va yo'qlari: +1 ball.",
-    "Rozilik bilan bitta bitiruvchi voqeasi: +1 ball.",
-    "Bitta real qiyinchilik va nima o'zgartirilgani: +1 ball.",
-    "Ish beruvchi bilan tasdiqlangan hamkorlik (bo'lmasa «none yet»): +1 ball.",
-    "Sizsiz qabul qilingan boshqaruv qarori va sanasi (qaror bo'lgandan keyin): ball qo'shmaydi, lekin 5-bo'limdagi da'vo uchun shart.",
-    "Umumiy hisob: hozir 53 → faqat matn tuzatilsa 65 → faqat egasi ma'lumoti to'ldirilsa 72 → ikkalasi 81. Egasi ma'lumoti bo'yicha baho sonlar va shartlar yaxshi chiqadi degan farazga tayanadi."
+    "AI darslari bo'lgan birinchi guruh oyi va sanali hujjat: taxminan +3 ball; tanlov sharti, isbotlanmasa topshirilmaydi.",
+    "Dars tili, soati, AI vositalari, ish topshiriqlari, AI va ingliz tili bog'liqligi va to'lovi: +4 ball.",
+    "Faqat arizachi markaz, shu kurs natijalari (o'qigan, qatnashish, tugatgan, ayollar, ishda/o'qishda, nechtasiga bog'lanildi): +5 ball.",
+    "Bor va yo'q moslashuvlar: +2 ball.",
+    "Nogironligi bor tinglovchilar yoki tashkilotning ishtiroki: +2 ball.",
+    "Markaz nomi, shakli, o'qitish huquqi, raisning roli va ulushi: +1 ball.",
+    "Jamoada ayol va erkaklar (rahbar lavozimlar bilan): +1 ball; 50 foiz bo'lmasa topshirilmaydi.",
+    "Portal egasi, ishga tushgan oyi, ma'lumot asosi, filtri, xarajati; ish beruvchi hamkorligi; bitta qiyinchilik va rozilikli voqea: jami +1 ball.",
+    "Yurist javobi: bir odamga AI va ingliz tili 341-son bo'yicha qanday to'lanadi (ball yuqoridagi qatorda; noto'g'ri yozilsa ariza ishonchi yo'qoladi).",
+    "Umumiy hisob: hozir 54 → faqat matn tuzatilsa 63 → faqat egasi ma'lumoti to'ldirilsa 73 → ikkalasi 80. Egasi ma'lumoti bo'yicha hisob shartlar bajariladi va natijalar yaxshi chiqadi degan farazga tayanadi."
   ],
   "tekshirilgan": "2026-12-29",
-  "urinish": 1
+  "urinish": 2
 }

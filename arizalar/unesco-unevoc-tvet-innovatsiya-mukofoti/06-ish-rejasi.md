@@ -6,7 +6,7 @@ To our knowledge no public non-working day falls in this period [TEKSHIRILSIN: o
 
 | Week | Dates | Centre | UZTIRA | Owner's time | Done when |
 |---|---|---|---|---|---|
-| 1 | 4–8 Jan | choose the applicant centre; find the dated document of the first group | list the conditions | 1 hour | one-year condition checked; stop if not met |
+| 1 | 4–8 Jan | choose the applicant centre; find the dated document of the first group whose lessons included AI tools | list the conditions | 1 hour | one-year condition checked; if the document is later than 28 February 2026, stop |
 | 2 | 11–15 Jan | count women and men in the team; send the question letter | governing body meets without the chair | 30 minutes | decision recorded, letter sent |
 | 3 | 18–22 Jan | one list of learners; describe lessons and adaptations | agree definitions | none | clean list |
 | 4 | 25–29 Jan | ask consent; call all graduates | plan the check | none | calls started |
@@ -18,7 +18,7 @@ To our knowledge no public non-working day falls in this period [TEKSHIRILSIN: o
 ## Milestones
 | Milestone | Date | Evidence |
 |---|---|---|
-| One-year condition shown | 8 Jan | dated document of the first group |
+| One-year condition shown | 8 Jan | dated document of the first group with AI lessons |
 | Figures checked | 5 Feb | results sheet |
 | Go or no-go | 12 Feb | signed note |
 | Submission | 26 Feb | form confirmation |

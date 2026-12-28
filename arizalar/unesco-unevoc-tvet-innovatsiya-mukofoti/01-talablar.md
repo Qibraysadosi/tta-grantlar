@@ -14,7 +14,7 @@ Ariza shakli: onlayn, savollari ko'rilmagan.
 | 2 | Jamg'arma, donor, jismoniy shaxs qatnashmaydi | savol-javob | bajarilgan | UZTIRA faqat hamkor |
 | 3 | Nodavlat markaz | savol-javob | noaniq | alohida gap yo'q; [xat loyihasi](10-kuzatuv-xati.md) |
 | 4 | Qo'shma ariza faqat o'quv yoki ilmiy muassasalar orasida | savol-javob | bajarilgan | qo'shma ariza emas |
-| 5 | Tashabbus kamida bir yil ishlagan | savol-javob | egasidan kerak | kursning birinchi guruhi; portal bir yilga to'lmasa, arizadan olinadi |
+| 5 | Tashabbus kamida bir yil ishlagan | savol-javob | egasidan kerak | sun'iy intellekt darslari bo'lgan birinchi guruh; portal bir yilga to'lmasa, arizadan olinadi |
 | 6 | Ijrochi jamoada ayol va erkaklar muvozanati, kamida 50 foiz | savol-javob | egasidan kerak | hisoblash usuli yozilmagan; xatda so'raladi |
 | 7 | Har yo'nalishga bitta tashabbus, bir ish ikki yo'nalishga bo'linmaydi | savol-javob | bajarilgan | bitta ariza |
 | 8 | Til: ingliz, fransuz yoki ispan | savol-javob | bajarilgan | ingliz |

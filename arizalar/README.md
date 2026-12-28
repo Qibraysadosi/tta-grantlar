@@ -2,9 +2,11 @@
 
 Bu jadvalni skript yaratadi (`python3 tools/arizalar.py`), qo'lda tahrirlamang: manbasi — `royxat.csv`.
 
-Jami **29** to'plam. Hech biri yuborilmagan. Har birida o'zbekcha bir betlik xulosa bor: jadvaldagi nomni bosing.
+Jami **30** to'plam. Hech biri yuborilmagan. Har birida o'zbekcha bir betlik xulosa bor: jadvaldagi nomni bosing.
 
 **Ball** — mustaqil o'quvchi qo'ygan baho, 100 dan. Ichki chegaramiz 75. Hozircha hech biri undan o'tmagan: qolgan ball asosan sizdagi ma'lumotga bog'liq ([aniq sonlar jadvali](../tashkilot/aniq-malumotlar.md), [savollar](../SAVOLLAR.md)). Summalar TAXMINIY.
+
+Inglizcha xatlarning o'zbekcha matni: [XATLAR-OZBEKCHA.md](XATLAR-OZBEKCHA.md). Imzo qo'yishdan oldin shuni o'qing.
 
 ## Yanvarda harakat kerak
 
@@ -27,6 +29,7 @@ Sanasi ma'lum yoki o'tgan yilga qarab taxmin qilingan.
 | Qachon | To'plam | Qancha | Ball | Birinchi ish |
 |---|---|---|---|---|
 | 1–10-fevral | [Awesome Foundation, nogironlik bo'limi: imo-ishora tilida to'rt dars](awesome-foundation/00-xulosa-uz.md) | 1 000 dollar | 72 | 8-yanvargacha eshitmaydiganlar tashkilotiga xat |
+| 26-fevral, juma | [UNESCO-UNEVOC mukofoti: nogironligi bor yoshlar uchun sun'iy intellekt va ingliz tili](unesco-unevoc-tvet-innovatsiya-mukofoti/00-xulosa-uz.md) | pul yo'q, xalqaro e'tirof | 54 | 8-yanvargacha: sun'iy intellekt darslari bo'lgan birinchi guruh hujjati |
 | fevral–mart (taxmin) | [Latviya tanlovi, latviyalik yetakchi bilan](latviya-taraqqiyot-hamkorligi-grantlari/00-xulosa-uz.md) | 20,8 ming yevro | 67 | yetakchi tashkilotga xat |
 | 12-mart | [WSIS mukofoti: vakansiyalar portali](wsis-mukofotlari/00-xulosa-uz.md) | pul yo'q, sertifikat | 64 | kim topshiradi: markazmi, assotsiatsiyami |
 | mavzu xati mart–15-aprel; ariza iyun–iyul (taxmin) | [Davlat ijtimoiy buyurtmasi 2027: kasbga o'qitish](jamoat-fondi-ijtimoiy-buyurtma/00-xulosa-uz.md) | 770,3 mln so'm | 74 | tuman bandlik bo'limidan to'rt sonni oling |

@@ -50,6 +50,8 @@ def main() -> int:
         "**Ball** — mustaqil o'quvchi qo'ygan baho, 100 dan. Ichki chegaramiz 75. Hozircha hech biri undan o'tmagan: qolgan ball asosan sizdagi ma'lumotga bog'liq "
         "([aniq sonlar jadvali](../tashkilot/aniq-malumotlar.md), [savollar](../SAVOLLAR.md)). Summalar TAXMINIY.",
         "",
+        "Inglizcha xatlarning o'zbekcha matni: [XATLAR-OZBEKCHA.md](XATLAR-OZBEKCHA.md). Imzo qo'yishdan oldin shuni o'qing.",
+        "",
     ]
     for b, (nom, izoh) in BOLIMLAR.items():
         q = sorted((x for x in qatorlar if x["bolim"] == b), key=lambda x: (len(x["tartib"]), x["tartib"]))

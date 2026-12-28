@@ -91,7 +91,7 @@ Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
 - [!] G6-27 — ariza to'plami: Dubai Cares, konsept-nota (K12; 64 ball; matn tayyor, O'zbekiston kirishi va egasi ma'lumoti kerak)
 - [!] G6-28 — to'plam: bir xil hujjatlar bilan oltita bepul yoki arzon raqamli dastur (OpenAI, Anthropic, Zoom, Slack, Canva, GitHub; K06; 73 ball; matn tayyor, egasi ma'lumoti kerak)
 - [!] G6-29 — ariza to'plami: Schneider Electric jamg'armasi, quyosh va energiya kasblari (K11; 61 ball; matn tayyor, O'zbekistondagi vakil va hamkorlar kerak)
-- [ ] G6-30 — ariza to'plami: yangi yozuvlar orasidan eng mos imkoniyatga
+- [!] G6-30 — ariza to'plami: yangi yozuvlar orasidan eng mos imkoniyatga: UNESCO-UNEVOC mukofoti, nogironligi bor yoshlar kursi (K02; 54 ball; bir yil sharti, natija va jamoa tarkibi tasdiqlanmasa, topshirilmaydi)
 
 ## G7 — strategiya
 - [ ] G7-01 — hisobot/TOP-20.md

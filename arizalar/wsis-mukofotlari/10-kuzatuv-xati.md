@@ -10,7 +10,7 @@ Dear WSIS Prizes team,
 
 Our training centre runs a portal that shows graduates of free vocational courses more than 15,000 vacancies in Tashkent. It is based on the database of Uzbekistan's employment ministry. We plan to enter it for WSIS Prizes 2027.
 
-Our partner is the Uzbekistan Education and Innovation Development Association (UZTIRA), a non-profit NGO. Its chair P2 our centre, and the entry will say so.
+Our partner is the Uzbekistan Education and Innovation Development Association (UZTIRA), a non-profit NGO. Its chair [EGASI TO'LDIRADI: "heads", "founded" or "is linked to", whichever is exact] our centre, and the entry will say so.
 
 We have read the rules and the FAQ. Four points are still open:
 
