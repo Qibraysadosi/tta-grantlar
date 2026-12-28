@@ -67,3 +67,10 @@ E'lon qilinmagan. Kengash nutqi oltita tabiiy savolga javob beradi (taxmin): kim
 - Saytdagi ariza shakli, shartnoma namunasi, elektron kabinet: uchalasi ham ko'rilmagan, sayt elektron imzo bilan ochiladi.
 - [PQ-148](https://lex.uz/docs/-8154679) dasturni yangilash muddatini 2026-yil 1-oktabr deb belgilagan. Yangi tartib chiqqani ko'rinmadi: chiqqan bo'lsa, 11–16-qatorlar qayta tekshiriladi.
 - 6-yanvarda markaz rahbari saytga kirib, shaklni faqat ko'radi va maydonlarni yozib oladi. Matn shundan keyin moslanadi ([06](06-ish-rejasi.md)).
+
+## Matndan oldin tekshiriladi
+
+- [TEKSHIRILSIN: birinchi haftada ketgan yoshni zaxiradagisi bilan almashtirish uchun Vasiylik kengashining yangi qarori kerakmi] (03, A, 4-bo'lim, 5-band).
+- [TEKSHIRILSIN: uch kursdagi xizmatlar o'zini o'zi band qilganlarning ruxsat etilgan faoliyatlari ro'yxatida bormi] (03, C, yakuniy modul).
+- Dasturning elektron davomat tizimi qanday ishlashi ma'lum emas: shartnomadagi qoida 03, D dagi tartibdan ustun.
+- Saytdagi shakl ko'rilmagan: matn 462-son qaror, sentabrdagi e'lon va oldingi mavsum talablari asosida yozildi.

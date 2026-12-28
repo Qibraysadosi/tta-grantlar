@@ -10,7 +10,8 @@
 
 | Kod | Guruh | Satr | Birlik | Miqdor | Birlik narxi, so'm | Jami, so'm | Asos | Belgi |
 |---|---|---|---|---|---|---|---|---|
-| T1 | T | **Davlat to'lovi: 15 yosh × 3 oy** | yosh-oy | 45 | 1 100 000 | **49 500 000** | 1-izoh | TAXMINIY |
+| T1 | T | **Davlat to'lovi, reja: 15 yosh × 3 oy × 80 foiz davomat** | yosh-oy | 36 | 1 100 000 | **39 600 000** | 1-izoh | TAXMINIY |
+| T2 | T | Eng yaxshi holat: hamma har kuni kelsa (100 foiz) | yosh-oy | 45 | 1 100 000 | 49 500 000 | 1-izoh | TAXMINIY |
 | A1 | A | Mobilografiya o'qituvchisi | akademik soat | 84 | 60 000 | 5 040 000 | N05 | TAXMINIY |
 | A2 | A | Narx, mijoz va kelishuv mashg'ulotlari treneri | akademik soat | 24 | 100 000 | 2 400 000 | N06 | TAXMINIY |
 | A3 | A | Yakuniy ishni baholaydigan tashqi mutaxassis | kun | 1 | 700 000 | 700 000 | N23 | TAXMINIY |
@@ -26,7 +27,8 @@
 | C4 | C | Mahalla uchrashuvlari: 5 × 20 kishi | kishi | 100 | 5 000 | 500 000 | N48 | TAXMINIY |
 | D1 | D | Ma'muriy xarajat: A–C jamining 7 foizi | foiz | 7 | 321 750 | 2 252 250 | narxlar.md qoidasi | TAXMINIY |
 | S1 | S | **Jami xarajat (A–D)** | guruh | 1 | 34 427 250 | **34 427 250** | hisob | TAXMINIY |
-| S2 | S | **Farqi: T1 − S1, soliqdan oldin** | guruh | 1 | 15 072 750 | **15 072 750** | hisob | TAXMINIY |
+| S2 | S | **Farqi, reja: T1 − S1, soliqdan oldin** | guruh | 1 | 5 172 750 | **5 172 750** | hisob | TAXMINIY |
+| S3 | S | Farqi, eng yaxshi holat: T2 − S1, soliqdan oldin | guruh | 1 | 15 072 750 | 15 072 750 | hisob | TAXMINIY |
 
 | Guruh | Jami, so'm (TAXMINIY) | Ulushi, foiz |
 |---|---|---|
@@ -36,19 +38,19 @@
 | D. Ma'muriy | 2 252 250 | 7 |
 | **Jami xarajat** | **34 427 250** | **100** |
 
-**Bir yoshga xarajat:** 34 427 250 ÷ 15 = 2 295 150 so'm. Solishtirish uchun: dasturda bir yoshga o'rtacha 2,3 mln so'm sarflangan (56,7 mlrd so'm ÷ 25 ming yosh, ikki yilda, [dastur sahifasi](https://gov.uz/oz/yoshlar/sections/view/36296), 2025-yil marti).
+**Bir yoshga xarajat:** 34 427 250 ÷ 15 = 2 295 150 so'm. Solishtirish uchun: dasturda bir yoshga o'rtacha 2,3 mln so'm sarflangan (56,7 mlrd so'm ÷ 25 ming yosh, ikki yilda, [dastur sahifasi](https://gov.uz/oz/yoshlar/sections/view/36296), 2025-yil marti). So'raladigan narx (3 300 000 so'm) shu o'rtachadan 1 mln so'mcha yuqori; 80 foiz davomatda amalda 2 640 000 so'm to'lanadi.
 
 ## Nechta yosh uchun to'lansa, qancha qoladi
 
 | To'langan yosh | Tushum, so'm | Xarajat, so'm | Farqi, soliqdan oldin (TAXMINIY) |
 |---|---|---|---|
-| 15, hammasi | 49 500 000 | 34 427 250 | 15 072 750 |
+| 15, hamma har kuni kelsa (yuqori chegara) | 49 500 000 | 34 427 250 | 15 072 750 |
 | 13 | 42 900 000 | 34 427 250 | 8 472 750 |
-| **12, ehtiyotkor reja** | **39 600 000** | **34 427 250** | **5 172 750** |
+| **Reja: 12 yosh yoki 80 foiz davomat** | **39 600 000** | **34 427 250** | **5 172 750** |
 | 11 | 36 300 000 | 34 427 250 | 1 872 750 |
 | 10 | 33 000 000 | 34 427 250 | −1 427 250 |
 
-Yosh ketsa ham xarajat kamaymaydi deb olindi: xona va o'qituvchi haqi baribir to'lanadi. «12» qatori ikki holatga to'g'ri keladi: uch yosh kursni boshlamay qolsa yoki 15 yosh o'rtacha 80 foiz kunga kelib, to'lov kelgan kunga qarab hisoblansa.
+Yosh ketsa ham xarajat kamaymaydi deb olindi: xona va o'qituvchi haqi baribir to'lanadi. «12» qatori ikki holatga to'g'ri keladi: uch yosh kursni boshlamay qolsa yoki 15 yosh o'rtacha 80 foiz kunga kelib, to'lov kelgan kunga qarab hisoblansa. O'rtacha davomat 70 foizdan tushsa, guruh zarar qiladi.
 
 **Farq nimaga ketadi.** Avval soliqqa, keyin kechikkan to'lov va bo'sh qolgan o'rin zaxirasiga. Qolgani — markaz foydasi. Markaz assotsiatsiya raisi bilan bog'liq, shuning uchun bu summa ochiq yozildi.
 
@@ -70,7 +72,7 @@ Hisob: boshida jihoz 9 500 000, material, yordamchi vosita va uchrashuvlar 5 250
 | Kurs | Yuqoridagi jadvaldan farqi | Jami xarajat, so'm (TAXMINIY) | Bir yoshga, so'm |
 |---|---|---|---|
 | Mobilografiya | — | 34 427 250 | 2 295 150 |
-| Kompyuter va sun'iy intellekt | A1 o'rniga 48 soat × 60 000 (N05) va 36 soat × 100 000 (N06); B2 va B3 o'rniga pullik obuna, 3 oy × 250 000 (N24) | 34 229 300 | 2 281 953 |
+| Ofis yordamchisi: hujjat, jadval va sun'iy intellekt | A1 o'rniga 48 soat × 60 000 (N05) va 36 soat × 100 000 (N06); B2 va B3 o'rniga pullik obuna, 3 oy × 250 000 (N24) | 34 229 300 | 2 281 953 |
 | Ijtimoiy tarmoqlarda marketing | B2 va B3 o'rniga mashq reklamasi, 5 jamoa × 300 000 (taxmin) | 33 491 000 | 2 232 733 |
 
 Xarajatlar bir-biridan 3 foizdan kam farq qiladi, ma'muriy 7 foiz har birida qayta hisoblangan.
@@ -79,7 +81,7 @@ Xarajatlar bir-biridan 3 foizdan kam farq qiladi, ma'muriy 7 foiz har birida qay
 
 1. **Narx qoidasi.** 15 o'rindan 12 tasiga to'lansa ham xarajat qoplansin va soliq bilan kechikish uchun 10 foiz qolsin: 34 427 250 ÷ 12 ÷ 3 ÷ 0,9 = 1 062 569, yuqoriga yaxlitlab 1 100 000 so'm.
 2. **Oddiy narxdan ko'p so'ralmaydi.** [EGASI TO'LDIRADI: shu kurslarning pullik guruhdagi oylik narxi; pullik guruh bo'lmasa, mustaqil ikki markaz narxi]. U 1 100 000 so'mdan past bo'lsa, davlatdan ham o'sha past narx so'raladi va guruh 20 kishilik qilinadi (4-izoh); 850 000 dan ham past bo'lsa, guruh ochishdan oldin hisob qaytadan qilinadi.
-3. **Xona eng nozik taxmin.** B1 da xonada uch guruh navbat bilan o'qiydi deb olindi. Xonani faqat shu guruh ishlatsa, jami xarajat 47 267 250 so'mga chiqadi, 15 yosh to'liq to'langanda ham 2 232 750 so'm qoladi. Boshlashdan oldin xona jadvali tekshiriladi.
+3. **Xona eng nozik taxmin.** B1 da xonada uch guruh navbat bilan o'qiydi deb olindi. Xonani faqat shu guruh ishlatsa, jami xarajat 47 267 250 so'mga chiqadi, rejadagi 80 foiz davomatda 7 667 250 so'm zarar chiqadi, 15 yosh to'liq to'langanda ham atigi 2 232 750 so'm qoladi. Boshlashdan oldin xona jadvali tekshiriladi.
 4. **Agentlik arzonroq so'rasa.** 20 kishilik guruhda jami xarajat 36 166 000 so'm (material 20 yoshga, telefon to'rtta). 16 yoshga to'lansa ham qoplanadigan narx — oyiga 837 176, yaxlitlab 850 000 so'm; bir yoshga uch oyda 2 550 000 so'm. Mashq uchun vaqt kamayadi, shuning uchun bu — ikkinchi taklif.
 5. **Soliq hisobga kirmagan** [TEKSHIRILSIN: hisobchidan — markaz qaysi soliq tartibida ishlaydi, bu to'lovdan qancha soliq chiqadi]. Ehtiyojmand yoshlarni bepul o'qitadigan markazlarga 2026-yil fevralda aytilgan yengillik ham qo'shilmagan: hujjati topilmagan ([yozuv](../../fondlar/bepul-oqitadigan-markazlarga-yengilliklar.md)).
 6. **Odam haqi** (A1–A4, C1, C2) — markaz uchun to'liq xarajat, ijtimoiy soliq ichida. C1 ga qabul va kursdan keyingi qo'ng'iroqlar ham kiradi.

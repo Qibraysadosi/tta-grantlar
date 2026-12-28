@@ -59,7 +59,7 @@ Mahallalar: [EGASI TO'LDIRADI: markazga piyoda yoki bitta avtobusda borsa bo'lad
 | Kun | Nima tayyor bo'lishi kerak | Bo'lmasa |
 |---|---|---|
 | 26-fevral, juma | shartnoma yoki uning aniq sanasi | guruh boshlanishi ham shuncha suriladi |
-| 19-mart, juma | sinov kuni o'tgan, 15 yosh va 3 zaxira hujjat bergan | yana ikki mahallada uchrashuv |
+| 19-mart, juma | sinov kuniga kamida 40 yosh kelgan, 15 yosh va 3 zaxira hujjat bergan | yana ikki mahallada uchrashuv |
 | **2-aprel, juma** | kamida 12 yosh bo'yicha Vasiylik kengashi qarori, o'qituvchi, ishlaydigan davomat tizimi | guruh keyingi dushanbaga suriladi, 12 hafta qisqarmaydi |
 | 5-aprel, dushanba | birinchi dars | — |
 | 14-may, juma | davomat, oraliq ball, birinchi to'lov kelgan-kelmagani | [07](07-monitoring.md) va [08](08-xavflar.md) dagi choralar |
@@ -74,3 +74,11 @@ Dars kunlari: dushanba, chorshanba, juma; 12 hafta — 36 kun. Bayramga to'g'ri 
 - Iyul oxiri: birinchi haq so'rovi.
 - Sentabr va dekabr oxiri: uch va olti oylik qo'ng'iroq.
 - Ikkinchi guruh: faqat birinchi to'lovlar kelgan va 9 yoki undan ko'p yosh kursni tugatgan bo'lsa.
+
+## 6. Matnni yuborishga tayyorlash (ichki eslatma)
+
+**02 va 03.** «Biz» — rais bilan bog'liq hamkor o'quv markazi; arizani u beradi, assotsiatsiya emas. «M1» … «M12» — 02 dagi jadval qatorlari: jadval to'ldirilgach, kod o'rniga javob qo'yiladi, «Kod» ustuni va LOYIHA belgisi olinadi. Markaz ishi haqidagi gaplar hamkor markazlar [faktlaridan](../../tashkilot/faktlar.yaml): ariza beradigan markaz shu ishni qilmasa, gap o'chiriladi. Narx va natijalar — TAXMINIY reja. 02 ning birinchi xatboshida faqat shu markaz qiladigan ishlar qoladi.
+
+**03 qismlari.** A — saytdagi ariza, B — jamoatchilik kengashi oldidagi nutq, C — kurs pasportlari, D — davomat va sifat tartibi (markaz rahbari tasdiqlaydi). 500 belgilik javoblarda kodlar o'rniga javob qo'yilgach, belgilar qayta sanaladi. Davomatdan haq hisoblash qoidasini (A, 8-bo'lim) rahbar tasdiqlaydi; boshqa qoida tanlansa, 2,64 mln va 39,6 mln qayta hisoblanadi.
+
+**Nutq (B).** Bu talab oldingi mavsumda bo'lgan, kerakligi 1093 dan so'raladi. Nutq — 8 slayd. Sonlar so'z bilan aytilganda 900 so'z atrofida (skript bilan: 902, kodlarsiz), kodlar o'rniga javob qo'yilgach 960 atrofida: daqiqasiga 100 so'zda 9 yarim daqiqa. Kengashdan oldin soat bilan ikki marta ovoz chiqarib aytiladi. Slaydda faqat qisqa matn turadi; odam tushgan surat yozma rozilik bilan qo'yiladi. 1-slayddagi vaucher va nogironligi bor yoshlar haqidagi gap faqat M10 tasdiqlasa qoladi.

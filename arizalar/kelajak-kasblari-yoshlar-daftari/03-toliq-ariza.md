@@ -1,20 +1,6 @@
 # Asosiy matnlar: «Kelajak kasblari» dasturida hamkor o'quv markazi
 
-> LOYIHA — topshirilmagan. Saytdagi shakl ko'rilmagan: u elektron imzo bilan kirgandan keyin ochiladi. Matn 462-son qaror, sentabrdagi e'lon va oldingi mavsumda so'ralgan narsalar asosida yozildi ([01](01-talablar.md)). Shakl ochilganda solishtiring.
-
-**Qanday o'qiladi**
-
-- «Biz» — rais bilan bog'liq hamkor o'quv markazi. Arizani u beradi, assotsiatsiya emas.
-- «M1» … «M12» — [02-fayldagi](02-konsept-nota.md) jadval qatorlari. Jadval to'ldirilgach, kod o'rniga javob qo'yiladi.
-- Markaz ishi haqidagi gaplar hamkor markazlar haqidagi [faktlardan](../../tashkilot/faktlar.yaml). Ariza beradigan markaz shu ishni qilmasa, gap o'chiriladi.
-- Narx va natijalar — TAXMINIY reja.
-
-| Qism | Nima uchun |
-|---|---|
-| A | saytdagi ariza va unga ilova |
-| B | jamoatchilik kengashi oldidagi nutq, 8 slayd |
-| C | uch kurs pasporti |
-| D | davomat va sifat nazorati tartibi |
+> LOYIHA — topshirilmagan.
 
 # A. Hamkorlik arizasi
 
@@ -29,7 +15,7 @@ Markazimizni dasturning hamkor o'quv markazlari qatoriga qo'shishingizni so'raym
 | kambag'al oiladagi 14–30 yoshli yosh | «Yoshlar daftari»ga kiritilgan 18–30 yoshli ishsiz yoshlar, 14–17 yosh keyin alohida guruhda |
 | zamonaviy kasb | uchta raqamli kasb: sun'iy intellekt va kompyuter, mobilografiya, marketing |
 | oyiga 1 760 000 so'mgacha, ko'pi bilan 6 oy | oyiga 1 100 000 so'm, 3 oy |
-| pul markazga, davomat elektron | har oy uch yozuv solishtirilgach hisob yuboriladi (D qism) |
+| pul markaz hisobiga tushadi; elektron davomat oldingi mavsumda so'ralgan | har oy uch yozuv solishtirilgach hisob yuboriladi (D qism) |
 
 ## 2. Biz kimmiz
 
@@ -55,10 +41,10 @@ Aynan 18–30 yosh bo'yicha rasmiy raqam topilmadi, eng yaqin yosh oralig'i olin
 18–30 yoshli, kambag'al oiladan, «Yoshlar daftari»ga kiritilgan, ishsiz 15 yosh va 3 zaxira. Kamida 8 o'rin qizlarga, 2 o'rin nogironligi bor yoshlarga; shunday yosh topilmasa, joy navbatdagiga o'tadi. Yoshlar markazga yaqin beshta mahalladan olinadi: yo'l puli to'lanmaydi.
 
 1. Yoshni mahalladagi yoshlar yetakchisi hisobga oladi. Biz ro'yxatga odam qo'shmaymiz, yetakchiga haq yoki sovg'a bermaymiz.
-2. Sinov kuni yosh uch kursning har birida bir soatdan ishlab ko'radi va bittasini tanlaydi.
-3. Istovchi 15 tadan ko'p bo'lsa, yoshlar va yetakchi oldida qur'a tashlanadi.
+2. Sinov kuniga kamida 40 yosh chaqiriladi, har mahalladan 8 tadan (TAXMINIY). Yosh uch kursning har birida bir soatdan ishlab ko'radi, birinchi va ikkinchi tanlovini yozadi.
+3. Eng ko'p tanlangan kurs ochiladi. Joy qolsa, ikkinchi tanlovi shu kurs bo'lganlar olinadi, istovchi ko'p bo'lsa, yoshlar va yetakchi oldida qur'a tashlanadi. Boshqa kursni tanlaganlar navbat ro'yxatida qoladi, ularga vaucher yo'li ham aytiladi.
 4. Tuman Vasiylik kengashi qaror chiqargach, yosh guruhga yoziladi.
-5. Birinchi haftada kelmay qo'ygan yosh o'rniga zaxiradagi yosh olinadi [TEKSHIRILSIN: almashtirish uchun yangi qaror kerakmi].
+5. Birinchi haftada kelmay qo'ygan yosh o'rniga zaxiradagi yosh olinadi.
 
 **Nega 18 yoshdan.** Dastur 14 yoshdan ruxsat beradi. Voyaga yetmaganlar uchun ota-ona roziligi va alohida himoya tartibi kerak (D, 6-bo'lim), maktab o'quvchisi esa 365-son qaror bo'yicha to'garakka yozilgan bo'lishi mumkin. 14–17 yoshlilar uchun alohida guruh shu ikki masala yopilgach ochiladi.
 
@@ -66,17 +52,17 @@ Aynan 18–30 yosh bo'yicha rasmiy raqam topilmadi, eng yaqin yosh oralig'i olin
 
 | Kurs | Hajmi | Yakuniy ish | Narxi (TAXMINIY) |
 |---|---|---|---|
-| Kompyuter savodxonligi va sun'iy intellekt | 12 hafta, 108 soat | kichik tashkilot uchun uchta hujjat | oyiga 1 100 000 so'm |
+| Ofis yordamchisi: hujjat, jadval va sun'iy intellekt | 12 hafta, 108 soat | kichik tashkilot uchun uchta hujjat | oyiga 1 100 000 so'm |
 | Mobilografiya | 12 hafta, 108 soat | haqiqiy do'kon uchun uchta video | oyiga 1 100 000 so'm |
 | Ijtimoiy tarmoqlarda marketing | 12 hafta, 108 soat | kichik biznes uchun bir oylik reja va reklama sinovi | oyiga 1 100 000 so'm |
 
-15 yosh yig'ilgan kurs birinchi ochiladi. Zaxira yo'nalish — buxgalteriya: tuman shuni so'rasa, pasporti alohida yoziladi.
+Eng ko'p tanlangan kurs birinchi ochiladi. Zaxira yo'nalish — buxgalteriya: tuman shuni so'rasa, pasporti alohida yoziladi.
 
-**Narx qanday chiqdi.** Bitta guruh markazga taxminan 34,4 mln so'mga tushadi. 15 o'rindan 12 tasiga to'lansa ham xarajat qoplanadigan, soliq va kechikish uchun 10 foiz qoladigan narx olindi. Hammasi to'lansa, markazda soliqdan oldin 15,1 mln so'm qoladi ([hisob](05-byudjet.md)). Shu kursning oddiy pullik narxidan ko'p so'ralmaydi.
+**Narx qanday chiqdi.** Bitta guruh markazga taxminan 34,4 mln so'mga tushadi. 15 o'rindan 12 tasiga to'lansa ham xarajat qoplanadigan, soliq va kechikish uchun 10 foiz qoladigan narx olindi. Rejadagi 80 foiz davomatda tushum 39,6 mln, markazda soliqdan oldin 5,2 mln so'm qoladi; hamma har kuni kelsa (eng yaxshi holat) — 15,1 mln ([hisob](05-byudjet.md)). Shu kursning oddiy pullik narxidan ko'p so'ralmaydi. Dasturda bir yoshga o'rtacha 2,3 mln so'm sarflangan (56,7 mlrd so'm ÷ 25 ming yosh, 2025-yil marti holati; kurslar necha oylik bo'lgani bizga ma'lum emas). Bizda bir yoshga xarajat ham 2,3 mln so'm, narx esa 3,3 mln: oradagi 1 mln — qoldirilgan darslar, soliq, kechikkan to'lov zaxirasi va markaz foydasi. Haq faqat kelgan kunga yozilgani uchun rejadagi 80 foiz davomatda bir yoshga amalda 2,64 mln so'm chiqadi (TAXMINIY).
 
 ## 6. Sharoit va o'qituvchilar
 
-- **Xona:** «M8». Dars zinasiz kiriladigan xonada o'tadi; bunday xona bo'lmasa, ko'chma rampa qo'yiladi.
+- **Xona:** «M8». Dars zinasiz kiriladigan xonada yoki ko'chma rampa bilan o'tadi (reja).
 - **Jihoz:** «M9». Telefoni mos kelmagan yoshga mashg'ulot vaqtida telefon beriladi (uchta).
 - **O'qituvchilar:** «M7». Talabimiz: o'z kasbida kamida ikki yil haq olib ishlagan, uchta ishini ko'rsata oladi, kursdan oldin ochiq sinov darsi o'tadi. Har kursga o'rnini bosadigan ikkinchi o'qituvchi kelishiladi.
 - **Vaqt:** haftasiga uch kun, 14:00–16:25 (taklif): 3 akademik soat va 10 daqiqa tanaffus. Yakuniy vaqt yozilgan yoshlar bilan kelishiladi, chunki bola qarovi yo'q.
@@ -92,7 +78,7 @@ Ish va'da qilinmaydi. Sertifikatni markaz beradi, u diplom yoki davlat malaka hu
 
 ## 8. Davomat, to'lov va ikki marta to'lamaslik
 
-To'lov faqat o'tilgan dars va kelgan yosh uchun so'raladi. Davomat uch yozuv bilan solishtiriladi: elektron tizim, yoshning imzosi, kutilmagan sanoq (D qism).
+To'lov faqat o'tilgan dars va kelgan yosh uchun so'raladi. Bir yoshning oylik haqi = 1 100 000 so'm × kelgan kunlari ÷ shu oyda o'tilgan dars kunlari (TAXMINIY). Qoldirilgan kun, sababli bo'lsa ham, hisobga yozilmaydi. Shartnomada boshqa qoida bo'lsa, o'sha ustun. Davomat uch yozuv bilan solishtiriladi: elektron tizim, yoshning imzosi, kutilmagan sanoq (D qism).
 
 Bitta yosh — bitta kurs — bitta to'lovchi. Yosh yozilishda shu kurs haqini boshqa dastur to'lamasligini yozma tasdiqlaydi, markaz uni o'z ro'yxatlari bilan solishtiradi. Nogironligi bor yoshga yozilishdan oldin 341-son qaror tushuntiriladi: «Yoshlar daftari»dan kurs puli olgan yoshga u subsidiya berilmaydi (5-band), uning chegarasi esa yuqoriroq: kasb kursiga oyiga 2 200 000 so'mgacha. Qarorni yoshning o'zi qiladi.
 
@@ -109,7 +95,7 @@ Markazimiz O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi
 | Bir oy ichida birinchi haqini olganlar | 12 dan 5 | iyul oxiri |
 | Olti oydan keyin haftasiga kamida 20 soat haq olib ishlayotganlar | 12 dan 4 | dekabr oxiri |
 
-Bu maqsadlar ehtiyotkor olindi: shu dasturda o'z natijamiz hali yo'q. Agentlikka 30-iyungacha bir betlik hisobot beramiz, iyul, sentabr va dekabr so'rovlari natijasini ham yuboramiz. Yaxshi chiqmagan joyi ham yoziladi.
+Bu sonlar — reja, ular markazning 2025–2026-yillardagi natijasi («M5», «M6») bilan solishtiriladi. Agentlikka 30-iyungacha bir betlik hisobot beramiz, iyul, sentabr va dekabr so'rovlari natijasini ham yuboramiz. Yaxshi chiqmagan joyi ham yoziladi.
 
 ## 11. Keyin nima bo'ladi
 
@@ -117,18 +103,14 @@ Asbob, telefon va dars materiallari markazda qoladi, keyingi guruhlarda ishlatil
 
 ## Maydon kichik bo'lsa: 500 belgigacha javoblar
 
-Kodlar o'rniga javob qo'yilgach, belgilar qayta sanaladi.
-
 | Maydon | Javob |
 |---|---|
 | Markaz haqida | «M2»da «M4»dan beri ishlaydigan nodavlat o'quv markazi. Asos: «M3». 2025–2026-yillarda o'qiganlar: «M5», ishga joylashganlar: «M6». Davlat vaucheri hisobidan kasb kurslari, nogironligi bor yoshlarga sun'iy intellekt va ingliz tili kurslari o'tiladi. Markaz O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi raisi bilan bog'liq; assotsiatsiya dastur pulidan olmaydi. |
-| Kurslar | Uch kasb kursi: kompyuter savodxonligi va sun'iy intellekt; mobilografiya; ijtimoiy tarmoqlarda marketing. Har biri 12 hafta, 108 akademik soat, haftasiga uch kun, guruhda 15 yosh. 84 soat kasb, 24 soat narx, mijoz va ish topish. Har yosh haqiqiy buyurtmachi uchun yakuniy ish topshiradi. Narxi bir yoshga oyiga 1 100 000 so'm. |
-| Sharoit va o'qituvchilar | Xona: «M8», zinasiz kirish bilan. Jihoz: «M9». O'qituvchilar: «M7». Har o'qituvchi o'z kasbida kamida ikki yil haq olib ishlagan bo'lishi, uchta ishini ko'rsatishi va sinov darsi o'tishi kerak. Har kursga o'rnini bosadigan ikkinchi o'qituvchi kelishiladi. |
+| Kurslar | Uch kasb kursi: ofis yordamchisi (hujjat, jadval va sun'iy intellekt); mobilografiya; ijtimoiy tarmoqlarda marketing. Har biri 12 hafta, 108 akademik soat, haftasiga uch kun, guruhda 15 yosh. 84 soat kasb, 24 soat narx, mijoz va ish topish. Har yosh haqiqiy buyurtmachi uchun yakuniy ish topshiradi. Narxi bir yoshga oyiga 1 100 000 so'm. |
+| Sharoit va o'qituvchilar | Xona: «M8». Dars zinasiz kiriladigan xonada yoki ko'chma rampa bilan o'tadi (reja). Jihoz: «M9». O'qituvchilar: «M7». Har o'qituvchi o'z kasbida kamida ikki yil haq olib ishlagan bo'lishi, uchta ishini ko'rsatishi va sinov darsi o'tishi kerak. Har kursga o'rnini bosadigan ikkinchi o'qituvchi kelishiladi. |
 | Davomat va natija | Davomat har dars kuni elektron tizimda va imzo bilan belgilanadi, oyiga ikki marta kutilmaganda sanaladi. O'tilmagan dars va ketgan yosh uchun hisob yozilmaydi. Reja: 15 yoshdan 12 nafari tugatadi, 5 nafari bir oyda birinchi haqini oladi, 4 nafari olti oydan keyin ishlaydi. Yakuniy ishni markazda ishlamaydigan mutaxassis baholaydi. |
 
 # B. Jamoatchilik kengashi oldidagi taqdimot
-
-Bu talab oldingi mavsumda bo'lgan, bugun kerakligi 1093 dan so'raladi. Nutq — 8 slayd, 880 so'z atrofida: daqiqasiga 100 so'z tezlikda taxminan 9 daqiqa. Kengashdan oldin soat bilan ikki marta ovoz chiqarib aytib ko'riladi. Slaydda faqat ko'rsatilgan qisqa matn turadi; odam tushgan surat uning yozma roziligi bilan qo'yiladi. 1-slayddagi vaucher va nogironligi bor yoshlar haqidagi gap faqat M10 tasdiqlasa qoladi.
 
 ### 1-slayd. Bitta guruhdan boshlaymiz
 
@@ -140,25 +122,25 @@ Assalomu alaykum, hurmatli kengash a'zolari. Men «M2»dagi «M1» o'quv markazi
 
 *Slaydda:* ishsizlik, 2025-yil: 15–24 yosh — 11,4 foiz, hammasi — 4,6 foiz (Xalqaro mehnat tashkiloti modeli) · tumanda «M12» · 8 o'rin qizlarga
 
-Nega aynan yoshlar? 2025-yilda ishsizlik 15–24 yoshlilar orasida 11,4 foiz, butun ishchi kuchida 4,6 foiz edi. Bu — Xalqaro mehnat tashkiloti modeli bo'yicha hisob. Qizlarga yana qiyinroq: Jahon bankining 2024-yilgi hisobotiga ko'ra, 15–25 yoshli ayollarning 42 foizi ishlamaydi, o'qimaydi, kasb ham o'rganmaydi. Erkaklarda bu 8,8 foiz. Shuning uchun 15 o'rindan kamida 8 tasi qizlarga, dars esa kunduzi. Ish beruvchi ham yoshni o'zi o'rgatishga shoshilmaydi: 2024-yilgi so'rovda kamida besh xodimi bor xususiy korxonalarning 19,3 foizi xodimini rasman o'qitishini aytgan. Demak, yosh eshikka tayyor ish namunasi bilan borishi kerak. Kursning maqsadi — shu namunani uning qo'liga berish. Tumanimizda «Yoshlar daftari»da «M12» nafar ishsiz yosh bor. Yoshni biz tanlab olmaymiz: uni mahalladagi yoshlar yetakchisi hisobga oladi, qarorni tuman Vasiylik kengashi chiqaradi. Biz sinov kunida uch kursni ko'rsatamiz, yosh o'ziga mosini tanlaydi. Istovchi ko'p bo'lsa, hammaning oldida qur'a tashlaymiz.
+Nega aynan yoshlar? 2025-yilda ishsizlik 15–24 yoshlilar orasida 11,4 foiz, butun ishchi kuchida 4,6 foiz edi. Bu — Xalqaro mehnat tashkiloti modeli bo'yicha hisob. Qizlarga yana qiyinroq: Jahon bankining 2024-yilgi hisobotiga ko'ra, 15–25 yoshli ayollarning 42 foizi ishlamaydi, o'qimaydi, kasb ham o'rganmaydi. Erkaklarda bu 8,8 foiz. Shuning uchun 15 o'rindan kamida 8 tasi qizlarga, dars esa kunduzi. Yosh ish beruvchi oldiga tayyor ish namunasi bilan borsin: kursning maqsadi shu. Tumanimizda «Yoshlar daftari»da «M12» nafar ishsiz yosh bor. Yoshni biz tanlab olmaymiz: uni mahalladagi yoshlar yetakchisi hisobga oladi, qarorni tuman Vasiylik kengashi chiqaradi. Biz sinov kunida uch kursni ko'rsatamiz, yosh o'ziga mosini tanlaydi.
 
 ### 3-slayd. Nimani o'rgatamiz
 
-*Slaydda:* kompyuter va sun'iy intellekt · mobilografiya · ijtimoiy tarmoqlarda marketing · 84 soat kasb + 24 soat ish topish
+*Slaydda:* ofis yordamchisi · mobilografiya · ijtimoiy tarmoqlarda marketing · 84 soat kasb + 24 soat ish topish
 
-Uchala kurs bir xil tuzilgan: haftada uch kun, uch soatdan. 84 soat — kasbning o'zi, 24 soat — ish topish: narx aytish, mijoz bilan gaplashish, kelishuv yozish. Birinchi kursda yosh hujjat va jadval tuzadi, sun'iy intellekt bilan ishlaydi va uning xatosini topishni o'rganadi. Ikkinchisi — telefonda suratga olish va montaj. Uchinchisi — do'kon yoki usta uchun sahifa yuritish va kichik reklama berish. Bularni boshlash uchun qimmat dastgoh kerak emas, bir qismini uydan ham qilsa bo'ladi: kichik bolasi bor yoki qishloqda yashaydigan yosh uchun bu muhim. Oxirida test emas, ish topshiriladi: haqiqiy do'kon uchun video, haqiqiy tashkilot uchun hujjat. Qaysi kurs birinchi ochilishini yoshlar hal qiladi: qaysiga 15 kishi yig'ilsa, o'sha.
+Uchala kurs bir xil tuzilgan: haftada uch kun, uch soatdan. 84 soat — kasbning o'zi, 24 soat — ish topish: narx aytish, mijoz bilan gaplashish, kelishuv yozish. Birinchi kursda yosh hujjat va jadval tuzadi, sun'iy intellekt bilan ishlaydi va uning xatosini topishni o'rganadi. Ikkinchisi — telefonda suratga olish va montaj. Uchinchisi — do'kon yoki usta uchun sahifa yuritish va kichik reklama berish. Oxirida test emas, ish topshiriladi: haqiqiy do'kon uchun video, haqiqiy tashkilot uchun hujjat. Qaysi kurs birinchi ochilishini yoshlar hal qiladi: qaysini ko'proq tanlasa, o'sha.
 
 ### 4-slayd. Kim o'qitadi, qayerda
 
-*Slaydda:* o'qituvchilar «M7» · xona «M8» · jihoz «M9» · zinasiz kirish
+*Slaydda:* o'qituvchilar «M7» · xona «M8» · jihoz «M9»
 
-Darsni shu kasbda pul topayotgan odam o'tadi. Har o'qituvchidan uch narsa talab qilinadi: kamida ikki yillik ish tajribasi, uchta tayyor ishi va ochiq sinov darsi. Bizning o'qituvchilar: «M7». Xonalarimiz: «M8». Jihozimiz: «M9». Guruhda 15 kishidan ko'p bo'lmaydi: o'qituvchi har darsda har bir yoshning ishini ko'rib, xatosini aytib ulguradi. Telefoni mos kelmagan yoshga mashg'ulot vaqtida telefon beramiz. Ikki o'rin nogironligi bor yoshlarga ajratilgan: xonaga zinasiz kiriladi, kerakli yordamchi vosita uchun hisobda pul bor. O'qituvchi kasal bo'lsa, dars qolib ketmaydi: har kursga o'rnini bosadigan ikkinchi o'qituvchi oldindan kelishiladi. Kengash a'zolari istagan dars kuni, ogohlantirmasdan kelib ko'rishi mumkin.
+Darsni shu kasbda pul topayotgan odam o'tadi. Har o'qituvchidan uch narsa talab qilinadi: kamida ikki yillik ish tajribasi, uchta tayyor ishi va ochiq sinov darsi. Bizning o'qituvchilar: «M7». Xonalarimiz: «M8». Jihozimiz: «M9». Guruhda 15 kishidan ko'p bo'lmaydi: o'qituvchi har darsda har bir yoshning ishini ko'rib, xatosini aytib ulguradi. Telefoni mos kelmagan yoshga mashg'ulot vaqtida telefon beramiz. Ikki o'rin nogironligi bor yoshlarga ajratilgan: dars zinasiz kiriladigan xonada yoki ko'chma rampa bilan o'tadi, yordamchi vositaga hisobda pul ajratilgan. O'qituvchi kasal bo'lsa, dars qolib ketmaydi: har kursga o'rnini bosadigan ikkinchi o'qituvchi oldindan kelishiladi. Kengash a'zolari istagan dars kuni, ogohlantirmasdan kelib ko'rishi mumkin.
 
 ### 5-slayd. Kursdan keyin
 
 *Slaydda:* 5 ta kichik biznes · 8 haftalik ustaxona · vakansiyalar portali · 3 va 6 oydan keyin qo'ng'iroq
 
-Kursni tugatish — ishning yarmi. Shuning uchun kurs boshlanmasidan beshta kichik biznesdan yozma rozilik olamiz: yoshlar yakuniy ishni shular uchun qiladi. Kursdan keyin sakkiz hafta davomida haftada bir marta ochiq ustaxona bo'ladi. Yosh birinchi buyurtmasi bilan keladi, o'qituvchi yonida turib yordam beradi. Yollanib ishlamoqchi bo'lganlar uchun vakansiyalar portali bor: Toshkent bo'yicha 15 mingdan ortiq vakansiya, Bandlik vazirligi bazasi asosida. Hammasi ish topadi, deb va'da bermaymiz. Rejamiz ehtiyotkor: 12 bitiruvchidan 5 nafari bir oy ichida birinchi haqini oladi, 4 nafari olti oydan keyin ham ishlab turadi. Buni uch va olti oydan keyin har biriga qo'ng'iroq qilib tekshiramiz va natijani sizga beramiz.
+Kursni tugatish — ishning yarmi. Shuning uchun kurs boshlanmasidan beshta kichik biznesdan yozma rozilik olamiz: yoshlar yakuniy ishni shular uchun qiladi. Kursdan keyin sakkiz hafta davomida haftada bir marta ochiq ustaxona bo'ladi. Yosh birinchi buyurtmasi bilan keladi, o'qituvchi yonida turib yordam beradi. Yollanib ishlamoqchi bo'lganlar uchun vakansiyalar portali bor: Toshkent bo'yicha 15 mingdan ortiq vakansiya, Bandlik vazirligi bazasi asosida. Oldingi bitiruvchilarimizdan ishga joylashganlar: «M6». Hammasi ish topadi, deb va'da bermaymiz, rejamizni xulosada aytaman. Uch va olti oydan keyin har biriga qo'ng'iroq qilib tekshiramiz. Olti oydan keyin uchdan biridan kami ishlayotgan bo'lsa, dasturini o'zgartirmaguncha shu kursga yangi guruh so'ramaymiz.
 
 ### 6-slayd. Davomat va halollik
 
@@ -168,9 +150,9 @@ Bu yerda gap davlat puli haqida, shuning uchun davomatni alohida aytaman. Har da
 
 ### 7-slayd. Narx
 
-*Slaydda:* chegara 1 760 000 · biz so'raymiz 1 100 000 · guruh xarajati 34,4 mln so'm (TAXMINIY)
+*Slaydda:* chegara 1 760 000 · biz so'raymiz 1 100 000 · haq faqat kelgan kunga · guruh xarajati 34,4 mln so'm (TAXMINIY)
 
-Endi narx. Qaror bir yoshga oyiga 1 million 760 ming so'mgacha ruxsat beradi. Biz 1 million 100 ming so'rayapmiz, uch oyga 3 million 300 ming. Bitta guruh markazga 34 million 400 ming so'm atrofida tushadi. Shuning o'ndan to'rt qismi — xona, jihoz va material, choragidan ko'prog'i — o'qitish, qolgani — davomat nazorati, hisob-kitob va ma'muriy xarajat. 15 yoshning hammasi oxirigacha o'qisa, markazda soliqdan oldin 15 million so'm qoladi. 10 yoshga to'lansa, guruh zarar qiladi. Narxni shu ikki holatning o'rtasidan, 12 yoshga hisoblab qo'ydik. Shu kursni pullik o'qiydigan odamdan olinadigan narxdan ko'p so'ramaymiz. Arzonroq kerak bo'lsa, yo'li bor: guruhni 20 kishilik qilsak, narx oyiga 850 ming so'mga tushadi, lekin har yoshga mashq vaqti kamayadi.
+Endi narx. Qaror bir yoshga oyiga 1 million 760 ming so'mgacha ruxsat beradi. Biz 1 million 100 ming so'rayapmiz, uch oyga 3 million 300 ming. Lekin haq faqat yosh kelgan kunga yoziladi: rejadagi 80 foiz davomatda bir yoshga 2 million 640 ming so'm chiqadi. Dasturda 2025-yil martigacha o'rtacha 2 million 300 ming ketgan. Bizda bir yoshga xarajat ham shuncha, ustidagisi soliq, kechikkan to'lov zaxirasi va markaz foydasi. Guruh markazga 34 million 400 ming so'm atrofida tushadi, reja bo'yicha soliqdan oldin 5 million qoladi. Hamma har kuni kelsa, 15 million qoladi, davomat 70 foizdan tushsa, zarar qilamiz. Shu kursni pullik o'qiydigan odamdan olinadigan narxdan ko'p so'ramaymiz. Arzonroq kerak bo'lsa, guruhni 20 kishilik qilamiz: narx oyiga 850 mingga tushadi, lekin har yoshga mashq vaqti kamayadi.
 
 ### 8-slayd. Natija va so'rovimiz
 
@@ -183,7 +165,7 @@ Xulosa qilaman. 15 yosh boshlaydi, 12 nafari tugatadi, 5 nafari bir oyda birinch
 | Savol | Javob |
 |---|---|
 | Nega aynan sizning markazingiz? | Davlat to'laydigan kurslarni o'tganmiz («M10»), nogironligi bor yoshlar bilan ishlaymiz, vakansiyalar portali tayyor. Natijamiz: «M5», «M6». |
-| Dasturda bir yoshga o'rtacha 2,3 mln so'm ketgan, sizda nega 3,3 mln? | Kurs 108 soat, guruh 15 kishilik, tashqi baholovchi va sakkiz haftalik ustaxona ham shu narxda. 20 kishilik guruhda 2,55 mln so'm bo'ladi. |
+| Dasturda bir yoshga o'rtacha 2,3 mln so'm ketgan, sizda nega 3,3 mln? | 3,3 mln — yosh hamma darsga kelsa. Haq kelgan kunga yoziladi: 80 foiz davomatda 2,64 mln so'm chiqadi. Xarajatimiz 2,3 mln, qolgani soliq, kechikish zaxirasi va markaz foydasi. 20 kishilik guruhda eng ko'pi 2,55 mln so'm. |
 | Yosh yarmida ketsa-chi? | Birinchi haftada zaxiradagi yosh olinadi. Keyin ketsa, keyingi oydan hisob yozilmaydi. |
 | Bitiruvchi ish topmasa-chi? | Ustaxona va vakansiyalar portali qoladi. Olti oydan keyin bitiruvchilarning uchdan biridan kami ishlayotgan bo'lsa, dasturi o'zgarmaguncha shu kursga yangi guruh so'ramaymiz. |
 | Vaucheringiz bor, yana nega davlat puli? | Vaucher ishsiz odamga, bu dastur kambag'al oiladagi yoshga. Bitta yoshga ikkalasidan bitta kurs uchun olinmaydi. |
@@ -198,15 +180,15 @@ Uchala kursda umumiy narsalar:
 - **Kimga:** 18–30 yosh; maktab ma'lumoti yetadi, tajriba so'ralmaydi. Dars tili — o'zbek.
 - **Tugatish sharti:** kamida 29 kun qatnashish va yakuniy ishdan 100 balldan 71 ball.
 - **Narxi (TAXMINIY):** oyiga 1 100 000 so'm, uch oyga 3 300 000 so'm. Asosi — [05](05-byudjet.md).
-- **Yakuniy modul, 24 soat:** narx hisoblash, mijoz yoki ish beruvchi bilan suhbat, yozma kelishuv, kirim-chiqim daftari, o'zini o'zi band qilgan sifatida ro'yxatdan o'tish [TEKSHIRILSIN: uch xizmat ruxsat etilgan faoliyatlar ro'yxatida bormi], rezyume.
+- **Yakuniy modul, 24 soat:** narx hisoblash, mijoz yoki ish beruvchi bilan suhbat, yozma kelishuv, kirim-chiqim daftari, o'zini o'zi band qilgan sifatida ro'yxatdan o'tish, rezyume.
 
 Ingliz tili kursi hozircha taklif qilinmaydi: uch oyda uni ishga aylantirish qiyin (taxmin), til kurslariga alohida dastur ham bor ([«2+6»](../../fondlar/ikki-plus-olti-til-subsidiyasi.md)).
 
-## 1-pasport. Kompyuter savodxonligi va sun'iy intellekt
+## 1-pasport. Ofis yordamchisi: hujjat, jadval va sun'iy intellekt
 
 | | |
 |----------|--------------------------------|
-| Kimga mos | kompyuterda kam ishlagan yosh; uyida kompyuteri bo'lishi shart emas, mashq sinfda |
+| Kimga mos | kompyuterda kam ishlagan yosh; uyida kompyuteri bo'lishi shart emas, mashq sinfda; kurs kompyuter savodxonligidan boshlanadi, oldindan bilim so'ralmaydi |
 | Dastur, soat | fayl, internetda qidirish, elektron pochta — 12; rasmiy hujjat, xat, rezyume — 12; jadval va oddiy hisob-kitob — 18; parol, firibgar xabar, shaxsiy ma'lumot — 6; sun'iy intellektga topshiriq berish, tarjima, jadval tahlili — 18; javobini ikki manbadan tekshirish, uydirmani topish — 12; rasm va taqdimot — 6; yakuniy modul — 24 |
 | Yakuniy ish | kichik tashkilot uchun jadval-hisob, rasmiy xat va besh slaydli taqdimot; berilgan matndagi beshta xatoni topish |
 | Kurs oxirida | hujjat va jadvalni mustaqil tuzadi; sun'iy intellekt javobini tekshirmasdan ishlatmaydi, unga birovning shaxsiy ma'lumotini kiritmaydi |
@@ -244,7 +226,7 @@ Reklama biznes egasining roziligi bilan va uning sahifasidan beriladi. Yoshning 
 
 # D. Davomat va sifat nazorati tartibi
 
-> LOYIHA — markaz rahbari tasdiqlaydi. Dasturning elektron davomat tizimi qanday ishlashi hali ma'lum emas: shartnomadagi qoida shu tartibdan ustun.
+> LOYIHA.
 
 ## 1. Kim nima qiladi
 
@@ -280,8 +262,14 @@ Shanbadagi qo'shimcha dars o'zlashtirish uchun: u to'lov hisobiga kirmaydi.
 2. Farq bo'lsa, kichik son olinadi, sababi yoziladi.
 3. Ro'yxat markazning vaucher, 341-son qaror va to'garak ro'yxatlari bilan solishtiriladi: bitta yosh shu kurs uchun ikki joyda turmasin.
 4. Rahbar imzolagach, hisob-faktura yuboriladi.
-5. Yosh oy o'rtasida ketsa, o'sha oy uchun faqat kelgan kunlari hisoblanadi, keyingi oydan hisob yozilmaydi (shartnomada boshqacha bo'lmasa).
+5. Har yosh uchun faqat kelgan kunlari hisoblanadi (A, 8-bo'lim). Yosh oy o'rtasida ketsa, o'sha oy uchun faqat kelgan kunlari hisoblanadi, keyingi oydan hisob yozilmaydi (shartnomada boshqacha bo'lmasa).
 6. Keyin xato topilsa, 5 ish kunida tuzatilgan hisob beriladi va ortiqcha pul qaytariladi.
+
+### Yoshning tasdig'i
+
+Men [kurs nomi] kursi uchun vaucher, 341-son qaror subsidiyasi, 365-son qaror to'garagi yoki boshqa davlat puli olmaganman, kurs tugaguncha olmayman ham. Maktab o'quvchisi emasman. Menga tushuntirildi: «Yoshlar daftari»dan kurs puli olsam, 341-son qaror subsidiyasini ololmayman. Boshqa to'lov chiqib qolsa, markazga shu kuni aytaman. Shaxsiy ma'lumotim shu kursni hisobga olish va to'lovni tekshirish uchun ishlatilishiga roziman.
+
+Sana, imzo.
 
 ## 5. Sifat
 

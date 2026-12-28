@@ -46,7 +46,7 @@ Ariza shakli: **ko'rilmagan.** E'lonlarda shakl, hujjatlar ro'yxati va ariza til
 
 1. **Asosiy:** hamkorlar oldindan topiladi, shu ariza to'liq topshiriladi.
 2. **Zaxira:** respublika miqyosidagi tajribali tashkilot yetakchi bo'ladi. UZTIRA hamkor sifatida kasb va ish maslahatchisini, «Qonuniy yo'l» varag'ini, videolarni va Toshkentdagi tadbirlarni oladi.
-3. **Yangi e'lon qisman arizaga ruxsat bersa:** faqat Toshkent hududi, taxminan 83,5 mln so'm (hisobi 05-fayl, «Asosiy sonlar»).
+3. **Yangi e'lon qisman arizaga ruxsat bersa:** faqat Toshkent hududi, taxminan 83,5 mln so'm (hisobi quyida, «Ichki eslatmalar»).
 
 ## 3. Ariza bo'limlari va chegaralar
 
@@ -106,6 +106,38 @@ Ariza shakli, tili, hujjatlar ro'yxati, shartnoma matni, 2026-yilgi summa va nat
 - tajribali hamkorning yozma roziligi bo'lmasa;
 - qisman ariza taqiqlangan, lekin bitta hududda ham hamkor yetishmasa;
 - mavzu 2024-yildagidek ayollarga kasb-hunar ta'limi yoki jabrlanganlarga xizmat bo'lsa: bu to'plam unga yaramaydi, yangi reja kerak ([K07](../../konsepsiyalar/K07-qaytgan-migrantlarni-qayta-kasbga-oqitish.md), [K03](../../konsepsiyalar/K03-ayollar-kasb-va-ozini-ozi-band-qilish.md)).
+
+## 8. Ichki eslatmalar (topshirilmaydi)
+
+03 va 05 — topshiriladigan matn, shuning uchun quyidagilar u yerdan shu yerga ko'chirildi.
+
+**Holat.** 03 loyiha, hech qayerga topshirilmagan. Yuborishdan oldin EGASI TO'LDIRADI joylari to'ldiriladi. Tajribali hamkor — topshirish sharti: u yozma rozi bo'lmaguncha ariza topshirilmaydi; hamkor topilmasa, UZTIRA tajribali tashkilotga hamkor bo'lib kiradi. UZTIRA yolg'iz ko'pi bilan Toshkent hududini qila oladi (2-bo'lim).
+
+**Tekshiriladiganlar**
+
+- IOM O'zbekiston a'zo bo'lgan, mablag'i uchun xabarnoma yetadigan xalqaro tashkilotlar ro'yxatida bormi ([nizom][N], 10-band) [TEKSHIRILSIN].
+- Vaucher tizimi Samarqand viloyati va Toshkent shahridan boshqa hududlarda ishlayaptimi [TEKSHIRILSIN].
+- A3 va A5 to'lovi xizmat haqimi yoki grantning bir qismini berishmi, soliq oqibati qanday — yurist aniqlaydi [TEKSHIRILSIN].
+
+**Byudjet hisoblari (TAXMINIY)**
+
+- Chegaragacha 3 096 100 so'm (1,4 foiz) qoladi. 1 dollar 11 899 so'mdan arzon bo'lsa, summa 18 000 dollardan oshib ketadi.
+- Ma'muriy xarajatning 7 foizi — umumiy ichki qoidamiz. Monitoring (E guruhi) to'g'ridan-to'g'ri xarajatning 4,6 foizi, moslashtirish (D guruhi) 3,3 foizi: ichki qoidadagi 3–7 va 3–5 foiz oralig'ida.
+- Tajribali hamkorga 31 500 000 so'm (A3), beshta hududiy hamkorga 21 500 000 so'm (A5 dan 5 × 3 500 000 va G1 dan 5 × 800 000). Rais bilan bog'liq markazlarga — 0.
+- Boshqaruvga (A1, A2, F1 va G1 ning hamkorlarga beriladigan qismidan qolgani) 45 561 900 so'm, 21,3 foiz.
+- Bitta yuzma-yuz qatnashuv 59 297 so'm ≈ 4,9 dollar; 2025-yilgi talabda 5 dollar: 18 000 ÷ (600 + 3 000).
+- Bitta viloyat 21 390 000 so'm, ma'muriy xarajat bilan 22 887 300 so'm (mln so'm: mutaxassis 3,6; maslahatchi 3,25; koordinator 3,5; zal 2,7; material va yo'lkira 1,62; uchrashuvlar 1,53; qaytgan odam haqi 0,3; safar 3,9; moslashtirish 0,99). Yettinchi hudud 18 000 dollarga sig'maydi.
+- Faqat Toshkent hududi (hamkorsiz variant) 78 020 000 so'm, ma'muriy xarajat bilan 83 481 400 so'm ≈ 6 916 dollar (mln so'm: rahbar va buxgalter 3 oy 22,5; mutaxassis 15 kun 13,5; maslahatchi 1,5 oy 9,75; koordinator 3,5; tadbirlar 6,63; video va internet 16,5; moslashtirish 1,74; tekshiruv 3 kun 2,7; aloqa 1,2).
+- Tashqi audit (N20, 25 000 000 so'm) rejada yo'q; IOM talab qilsa, chegaraga sig'maydi va hajm qisqaradi.
+- Arizadan oldin uchta chipta va mehmonxona narxi olinadi. O'z ulush tasdiqlansa, 05 ga alohida «o'z ulush» ustuni qo'shiladi.
+
+**Summa kamaysa, nima qisqaradi**
+
+1. Bepul zallar yozma tasdiqlanadi: 16 200 000 so'mgacha.
+2. Farg'ona va Andijon bitta safarda o'tadi: 1 000 000 so'm (2 chipta).
+3. Pullik tarqatish faqat ketish eng ko'p hududlarga beriladi: 3 000 000 so'mgacha, lekin 100 000 kishi maqsadi ham qayta hisoblanadi.
+
+Moslashtirish, mustaqil tekshiruv va himoya xarajati qisqartirilmaydi.
 
 [E67]: https://www.e-ngo.uz/front/grand/application/view/67
 [E61]: https://e-ngo.uz/front/grand/application/view/61

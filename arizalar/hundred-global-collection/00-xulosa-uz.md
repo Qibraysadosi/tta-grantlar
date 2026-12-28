@@ -10,20 +10,19 @@
 | Summa | pul yo'q; o'z xarajatimiz 10,6 mln so'm — TAXMINIY (05) |
 | Muddat | 2027-yil 1-may; 30-aprelgacha topshiring |
 | Yutish ehtimoli | past — 100 o'rin |
-| Tayyorlik | qoralama; 20 ma'lumot va shakl savollari yo'q |
-| Baho | birinchi baho: 50 ball; matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 72 ball (baholovchi hisobi) |
+| Tayyorlik | qoralama; 21 ma'lumot va shakl savollari yo'q |
+| Baho | ikkinchi baho: 53 ball (75 kerak); to'rt shart o'tib, natija o'lchansa ≈ 76 (baholovchi hisobi) |
 
 ## Loyiha bir xatboshida
-**Haqiqiy yangilik hozircha topilmadi:** to'garak — odatdagi dars. Taklif: bola to'garakda ekan, ota-onasi shu binoda vaucher bilan kasb o'rganadi. Bitta oilaga birga taklif qilinganmi — noma'lum.
+**Haqiqiy yangilik hozircha topilmadi:** to'garak — odatdagi dars. Taklif: bola to'garakda ekan, ota-onasi shu binoda vaucher bilan kasb o'rganadi. Bitta oilaga birga taklif qilinganmi — noma'lum. Davlat IT va til to'garagi haqining 80 foizini faqat 15–18 yoshdagi reyestr o'quvchisiga to'laydi.
 
-## Sizdan kerak (03, 2-bo'lim jadvali)
+## Sizdan kerak (`03`, 2-bo'lim jadvali)
 1. CHILDREN, START, AGES: uch shart.
 2. LINK, FAMILIES: qo'shma jadval qachondan, nechta oila.
-3. RESULT, FINISHED, SURVEY: o'lchangan natija.
-4. STATE, FEE, CLASS: davlat ro'yxati va amaliyot.
-5. CHANGE, SPREAD, GROWTH: o'zgarish va o'sish.
-6. SUBMITTER, CENTRE, CHAIR: kim topshiradi, ulushingiz.
-7. RULES: himoya qoidalari sanasi.
+3. RESULT, FINISHED, SURVEY, BARRIER: natija va so'rov.
+4. STATE, FEE, CLASS, CHANGE, SPREAD, GROWTH: hujjat bilan.
+5. SUBMITTER, CENTRE, CITY, CHAIR: kim topshiradi, ulushingiz.
+6. RULES, ACCESS: himoya qoidalari va bino.
 
 ## Yuborish qadamlari
 1. 15-yanvargacha shaklni oching, savol xatini yuboring (10).
@@ -33,5 +32,5 @@
 Hech narsa yuborilmagan.
 
 ## Zaif joylari
-- O'lchangan natija yo'q; shakl ko'rilmagan.
+- O'lchangan natija yo'q (76 ball — natija ijobiy chiqsa); shakl ko'rilmagan.
 - Markaz sizga bog'liq: ariza reklamadek ko'rinishi mumkin.

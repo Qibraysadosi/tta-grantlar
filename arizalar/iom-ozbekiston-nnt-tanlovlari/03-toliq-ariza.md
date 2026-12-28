@@ -2,8 +2,6 @@
 
 **Olti hududdagi 18–30 yoshlilar uchun: noqonuniy yo'lning xavfi va shu yerdagi qonuniy tanlov**
 
-> **LOYIHA, hech qayerga topshirilmagan.** 2026-yil 29-dekabrda ochiq tanlov yo'q. Matn [2025-yil kuz][E61] va [2026-yil yoz][E67] tanlovlari shartlari asosida oldindan yozildi, yangisi chiqsa moslashtiriladi. Fondning ariza shakli e'lonlarda yo'q, shuning uchun bo'limlar umumiy tartibda. EGASI TO'LDIRADI deb belgilangan joyni arizachi to'ldiradi; TEKSHIRILSIN — hali tasdiqlanmagan ma'lumot.
-
 ## Tanlov mezonlariga qisqa javob
 
 2026-yilda 100 ball uch guruhga bo'lingan (60, 20 va 20), guruhlar tarkibi sahifada aniq ajratilmagan. Qaralgan jihatlar ([e'lon][E67]):
@@ -24,7 +22,7 @@ O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) o
 
 Olti oyda 18 ta mashg'ulotda 612 kishi, 30 ta uchrashuvda 3 000 yosh qatnashadi, 5 ta qisqa videoni internetda 100 000 kishi ko'radi. 180 kishi shaxsiy reja tuzadi, shundan kamida 36 nafari — chet eldan qaytganlar yoki migrantlarning oila a'zolari. Uch oydan keyin kamida 54 kishi qonuniy yo'lda birinchi qadamni qo'yadi degan maqsad qo'yilgan.
 
-Migratsiya — UZTIRA uchun yangi yo'nalish. Shuning uchun mazmunga migratsiya bo'yicha tajribali hamkor javob beradi, beshta hududda joydagi tashkilotlar ishlaydi. Ular yozma rozi bo'lmaguncha ariza topshirilmaydi.
+Migratsiya — UZTIRA uchun yangi yo'nalish. Shuning uchun mazmunga migratsiya bo'yicha tajribali hamkor javob beradi, beshta hududda joydagi tashkilotlar ishlaydi. Hamkorlik ularning yozma roziligi asosida tuziladi.
 
 So'raladigan summa — 214 181 900 so'm, taxminan 17 744 AQSh dollari (TAXMINIY). Kasb kursining haqi byudjetda yo'q: uni davlat vaucheri to'laydi. UZTIRA raisi bilan bog'liq o'quv markazlariga grantdan pul o'tmaydi.
 
@@ -36,7 +34,7 @@ UZTIRA — nodavlat notijorat tashkilot. 2021-yilda ro'yxatdan o'tgan, 2022-yild
 
 **Migratsiya bo'yicha ish.** Yangi yo'nalish, tajribali hamkor kerak. Unga qo'yiladigan talablar 7-bo'limda.
 
-Topshirishdan oldin qo'shiladi:
+Tashkilot haqida qo'shimcha ma'lumot:
 
 - maqom va qamrov: [EGASI TO'LDIRADI: guvohnomadagi maqom — respublika yoki hududiy; bo'linma qaysi viloyatlarda bor];
 - hajm: haq oladigan xodimlar — [TAXMIN 3 · xodimlar_soni]; byudjet: 2025-yilda [TAXMIN 90 · byudjet_2025] mln so'm, 2026-yilda [TAXMIN 430 · byudjet_2026] mln so'm; [EGASI TO'LDIRADI: oldingi grantlar];
@@ -55,9 +53,9 @@ Topshirishdan oldin qo'shiladi:
 | 2025-yilda xorijdan kelgan pul yalpi ichki mahsulotning 14,4 foiziga teng ([Jahon banki, 2026][WB]) | Ko'p oila chet eldagi daromadga tayanadi: mahalla uchrashuviga ota-onalar ham chaqiriladi |
 | 2025-yilda ayollar ishsizligi 6,6 foiz, jami 4,6 foiz (Xalqaro mehnat tashkiloti modeli; [Yevropa ta'lim jamg'armasi, 2026][ETF]). 15–25 yoshda ishlamaydigan, o'qimaydigan va kasb o'rganmaydiganlar ayollarda 42 foiz, erkaklarda 8,8 foiz (Jahon bankining uy xo'jaliklari so'rovi bo'yicha hisobi, [Jahon banki, 2024][CGA]; ma'lumot yili aytilmagan) | Ayolga shu yerdagi yo'l va qulay vaqt kerak: joylarning yarmi ayollarga |
 
-**Nimani bilmaymiz.** Shvetsiya va Yevropa Ittifoqiga rasmiy ruxsatsiz ketgan yoshlar soni, ularning mahallasi va chet eldan qaytganlar soni biz ko'rgan manbalarda yo'q. Birinchi oyda buni Xalqaro migratsiya tashkiloti (IOM) va Migratsiya agentligidan so'raymiz, mahallalar shunga qarab tanlanadi.
+**Shvetsiya va Yevropa Ittifoqi yo'nalishi.** 2025-yil kuzdagi tanlov aynan shu xavfni mavzu qilib belgilagan ([e'lon][E61]). Uning ko'lami bo'yicha rasmiy son biz ko'rgan manbalarda yo'q, shuning uchun sonni o'ylab topmaymiz. Ketganlarning mahallasi va chet eldan qaytganlar soni ham yo'q. Birinchi oyda Xalqaro migratsiya tashkiloti (IOM) va Migratsiya agentligidan yo'nalish, ko'p uchraydigan va'da turlari va mahallalar ro'yxatini so'raymiz, sinov hududidagi testda esa Yevropadan ish taklifi olgan yoki tanishi olganlar ulushini ismsiz o'lchaymiz.
 
-**Yoshlarning o'zi nima deydi.** Topshirishdan oldin suhbat o'tkaziladi: [EGASI TO'LDIRADI: kamida 10 nafar yosh va qaytgan odam bilan suhbat sanasi; nechtasi chet eldan taklif olgan, nechtasi uni qayerda tekshirishni bilgan, nechtasi vaucher haqida eshitgan].
+**Yoshlarning o'zi nima deydi.** [EGASI TO'LDIRADI: kamida 10 nafar yosh va qaytgan odam bilan suhbat sanasi; nechtasi chet eldan taklif olgan, nechtasi uni qayerda tekshirishni bilgan, nechtasi vaucher haqida eshitgan].
 
 **Mavjud xizmat nega yetmaydi.** Qonuniy yo'llar bor. Davlat 2025-yildan ishsizlarni kasbga o'qitish uchun vaucher beradi, bandlik bo'limi bo'sh ish taklif qiladi. Lekin vaucher hammaga emas: bir marta, mos ish taklif qilingandan va avtomatik tekshiruvdan keyin beriladi, uch oyda faollashtirilishi kerak ([vaucher qarori][VOU], 10-, 11- va 14-bandlar). Bizning ish taxminimiz: yosh odam bu shartlarni bilmaydi, xavf haqidagi gapni esa amaliy muqobilsiz eshitadi. Shuning uchun loyiha ikkalasini bitta mashg'ulotda beradi. Taxmin to'g'rimi — boshlang'ich testda ko'rinadi.
 
@@ -101,9 +99,9 @@ Bir odam uchrashuvga ham, mashg'ulotga ham kelishi mumkin, shuning uchun sonlarn
 |---|---|---|---|---|---|
 | 1 | Mashg'ulotda qatnashganlar | 0 | 612, shundan ayollar kamida 306 | 5-oy oxiri | hudud koordinatori |
 | 2 | Uchrashuvga kelgan 18–30 yoshlilar | 0 | 3 000 | 5-oy oxiri | hudud koordinatori |
-| 3 | Uchrashuvdan chiqishda taklif tekshiriladigan rasmiy joyni to'g'ri yozganlar | 0 | 1 800 (60 foiz) | 5-oy oxiri | kasb va ish maslahatchisi |
-| 4 | Videoni internetda ko'rganlar, takrorsiz | 0 | 100 000 | 5-oy oxiri | loyiha rahbari |
-| 5 | Mashg'ulot oxirida testning 10 savolidan kamida 7 tasiga to'g'ri javob berganlar | mashg'ulot boshida shu test bilan o'lchanadi | 428 (70 foiz) | 5-oy oxiri | migratsiya mutaxassisi |
+| 3 | Uchrashuvdan chiqishda taklif tekshiriladigan rasmiy joyni to'g'ri yozganlar | sinov hududida kirishdagi javob bilan o'lchanadi | 1 800 (60 foiz) | 5-oy oxiri | kasb va ish maslahatchisi |
+| 4 | Videoni internetda ko'rganlar, takrorsiz | 0 | 100 000, shundan kamida 15 000 akkaunt videoni oxirigacha ko'radi (TAXMINIY; birinchi haftalik sinovdan keyin aniqlanadi) | 5-oy oxiri | loyiha rahbari |
+| 5 | Mashg'ulot oxirida testning 10 savolidan kamida 7 tasiga to'g'ri javob berganlar | mashg'ulot boshida shu test bilan o'lchanadi | 428 (70 foiz); 7+ ball olganlar ulushi mashg'ulot boshidagidan kamida 20 foiz punkt yuqori (TAXMINIY); Shvetsiya va Yevropa Ittifoqi bo'yicha 4 savol natijasi alohida hisoblanadi | 5-oy oxiri | migratsiya mutaxassisi |
 | 6 | Shaxsiy reja tuzganlar | 0 | 180, shundan 36 nafari qaytganlar yoki migrantlarning oila a'zolari | 5-oy oxiri | kasb va ish maslahatchisi |
 | 7 | Uch oydan keyin qonuniy yo'lda kamida bitta qadam qo'yganlar | 0 | 54 (rejalarning 30 foizi), shundan 18 nafari kurs boshlagan yoki ishga kirgan | 8-oy oxiri | hudud koordinatori, 7–8-oyda UZTIRA |
 | 8 | Mashg'ulotni o'zi o'tkaza oladigan hudud koordinatorlari | 0 | 6 | 5-oy oxiri | migratsiya mutaxassisi |
@@ -113,7 +111,7 @@ Hamma son — reja, erishilgan natija emas. Ularni mustaqil tekshiruvchi tanlab 
 **Nega shu sonlar.**
 
 - **Hajm** 2025-yilgi talabdan olindi va teskari hisoblab ko'rildi. Ikki kishilik jamoa va koordinator bitta hududda to'rt kunda 3 ta mashg'ulot va 5 ta uchrashuv o'tkaza oladi, olti hudud — 24 ish kuni. Uchrashuv zallari bepul berilsa, vaqt ham, pul ham yetadi. Yetmaydigani — migratsiya tajribasi va beshta hududdagi hamkor (7-bo'lim).
-- **70 va 60 foiz** — taxmin. Test mashg'ulot boshida ham beriladi, shuning uchun o'zgarish ko'rinadi.
+- **70 va 60 foiz, 20 foiz punkt** — taxmin. Test mashg'ulot boshida ham beriladi, shuning uchun o'zgarish ko'rinadi.
 - **30 foiz** — ataylab past chiziq. Bitta qadam sanaladi: bandlik bo'limida ro'yxatdan o'tish yoki vaucher so'rash, kurs boshlash, shu yerda ishga kirish yoki chet elga ishga rasmiy tartibda ariza berish.
 
 **Nimani va'da qilmaymiz.** Noqonuniy ketish kamayishini, har kimga vaucher yoki ish topilishini, chet eldan ish topib berishni.
@@ -122,7 +120,7 @@ Hamma son — reja, erishilgan natija emas. Ularni mustaqil tekshiruvchi tanlab 
 
 ### 1. Tayyorgarlik (1–2-oy)
 
-**1.1 Ruxsat va shartnomalar.** Bitta chet el manbasidan yiliga 44 mln so'mdan ortiq mablag' oldindan adliya organi bilan kelishiladi ([nizom][N], 3- va 8-bandlar). O'zbekiston a'zo bo'lgan xalqaro tashkilot pulni to'g'ridan-to'g'ri bersa, xabarnoma yetadi (10-band); IOM shu ro'yxatda bormi — [TEKSHIRILSIN]. Ehtiyot uchun shartnomadan birinchi to'lovgacha 45 kun rejalandi, bu davrda grant puli kerak bo'ladigan ish yo'q. Shu vaqtda alohida hisobvaraq ochiladi va oltita hamkorlik shartnomasi imzolanadi.
+**1.1 Ruxsat va shartnomalar.** Bitta chet el manbasidan yiliga 44 mln so'mdan ortiq mablag' oldindan adliya organi bilan kelishiladi ([nizom][N], 3- va 8-bandlar). IOM mablag'ni to'g'ridan-to'g'ri bersa va ro'yxatdagi xalqaro tashkilot bo'lsa, xabarnoma yuboriladi (10-band), aks holda kelishuv olinadi; ikkala holga shartnomadan birinchi to'lovgacha 45 kun rejalandi, bu davrda grant puli kerak bo'ladigan ish yo'q. Shu vaqtda alohida hisobvaraq ochiladi va oltita hamkorlik shartnomasi imzolanadi.
 *Mas'ul:* loyiha rahbari, buxgalter.
 
 **1.2 Mahalla va mazmun.** 18 mahalla tanlanadi: ro'yxatni IOM bersa — o'sha, bermasa — IOM, Migratsiya agentligi va hokimlik ma'lumoti bo'yicha. Mashg'ulot ssenariysi, test va bir betlik «Qonuniy yo'l» varag'i yoziladi. Oldingi ikki kampaniyaning materiallari IOM'dan so'raladi, yaroqlisi qayta ishlatiladi. Huquqiy ma'lumot faqat rasmiy manbadan olinadi, IOM ko'rmagan matn ishlatilmaydi. Qoralamani birinchi 45 kunda loyiha rahbari tayyorlaydi, mutaxassis va maslahatchi pul kelgach, 2-oy o'rtasidan ishlaydi. Matn 10 nafar yosh bilan sinab ko'riladi.
@@ -157,8 +155,8 @@ Har mashg'ulot va uchrashuvda Shvetsiya va Yevropa Ittifoqi yo'nalishi alohida k
 
 **To'rtinchi soatda ko'rsatiladigan uchta yo'l:**
 
-- **Kasb.** Vaucher kimga beriladi, uni bandlik bo'limi, hokim yordamchisi yoki ecosys.mehnat.uz orqali qanday so'rash, nega rad javobi bo'lishi mumkin. Kurs haqini davlat to'laydi, grant to'lamaydi. Tizim 2025-yilda Samarqand viloyati va Toshkent shahrida sinalgan ([vaucher qarori][VOU], 1-band); qolgan hududlarda ishlayaptimi — [TEKSHIRILSIN].
-- **Vakansiya.** Hududiy bandlik bo'limidagi bo'sh ishlar. Toshkentda Rais bilan bog'liq markazlar bitiruvchilar uchun yuritadigan vakansiyalar portali ham bor (15 mingdan ortiq vakansiya); u loyiha qatnashchilariga ham ochiq bo'lsa, ko'rsatiladi. Haq ochiq aytiladi, chet eldagidan past bo'lsa ham.
+- **Kasb.** Vaucher kimga beriladi, uni bandlik bo'limi, hokim yordamchisi yoki ecosys.mehnat.uz orqali qanday so'rash, nega rad javobi bo'lishi mumkin. Kurs haqini davlat to'laydi, grant to'lamaydi. Tizim 2025-yilda Samarqand viloyati va Toshkent shahrida sinalgan ([vaucher qarori][VOU], 1-band); qolgan hududlardagi holat har hududda ishdan bir hafta oldin bandlik bo'limidan aniqlanadi.
+- **Vakansiya.** Davlat bandlik xizmati va ochiq vakansiya saytlaridagi bo'sh ishlar. Haq ochiq aytiladi, chet eldagidan past bo'lsa ham.
 - **Chet elga rasmiy yo'l.** Ketishga qaror qilgan odamga Migratsiya agentligining amaldagi tartibi va shartnomani tekshirish ko'rsatiladi. Xususiy vositachi tavsiya qilinmaydi.
 
 *Mas'ul:* migratsiya mutaxassisi, kasb va ish maslahatchisi. *Natija:* 612 qatnashchi.
@@ -175,7 +173,7 @@ Sinov hududida kartochka kirishda ham to'ldiriladi va ikki javob solishtiriladi:
 **3.1 Beshta video, 60–90 soniyadan:** taklifni 10 daqiqada tekshirish; barbod bo'lgan safarning qarzi; hujjat va haq olib qo'yilsa, nima qilish; chet elga rasmiy yo'l; shu yerdagi kasb, vaucher va vakansiya. Kamida 2 tasi Shvetsiya va Yevropa Ittifoqi yo'nalishiga bag'ishlanadi. Hammasida subtitr va imo-ishora tili tarjimoni bo'ladi. IOM tasdiqlamagan video chiqarilmaydi, uning nomi va belgisi o'z qoidasi bo'yicha qo'yiladi.
 
 **3.2 Tarqatish.** Olti hududdagi 18–30 yoshlilarga pullik ko'rsatiladi. Birinchi video bir hafta sinaladi: 1 000 kishiga narxi 90 000 so'mdan qimmat chiqsa, matn va auditoriya almashtiriladi. Izohdagi savollarga maslahatchi ikki ish kunida javob beradi. Sahifalar: [EGASI TO'LDIRADI: UZTIRA ijtimoiy tarmoq sahifalari va kuzatuvchilari soni].
-*Mas'ul:* loyiha rahbari. *Natija:* 5 video, 100 000 kishi.
+*Mas'ul:* loyiha rahbari. *Natija:* 5 video, 100 000 kishi, shundan kamida 15 000 akkaunt videoni oxirigacha ko'radi (TAXMINIY).
 
 ### 4. Kuzatuv va hisobot (3–8-oy)
 
@@ -199,15 +197,17 @@ Sinov hududida kartochka kirishda ham to'ldiriladi va ikki javob solishtiriladi:
 
 Mutaxassis va maslahatchidan kamida bittasi ayol bo'ladi. Loyiha rahbari: [EGASI TO'LDIRADI: kim, shunga o'xshash loyihalari]; loyiha yuritish tajribasi — [TAXMIN 4 · rahbar_tajriba] yil.
 
-**UZTIRA nima qo'shadi.** Kasb, vaucher va vakansiya tomonini: ogohlantirishdan keyin odamga aniq keyingi qadam beriladi. Yana Toshkent viloyatidagi bo'linma va davlat buyurtmasini olib borish tajribasi bor. Tajribali tashkilot yetakchi bo'lishni istasa, UZTIRA shu qismni hamkor sifatida bajaradi.
+**UZTIRA nima qo'shadi.** Kasb, vaucher va vakansiya tomonini: ogohlantirishdan keyin odamga aniq keyingi qadam beriladi. Yana Toshkent viloyatidagi bo'linma va davlat buyurtmasini olib borish tajribasi bor.
 
-**Tajribali hamkor — topshirish sharti.** Talablar uztira.uz da e'lon qilinadi: migrantlar yoki odam savdosidan jabrlanganlar bilan kamida ikki yil ishlagani hujjat bilan; 35 ish kuni ajrata oladigan mutaxassis; himoya qoidalariga yozma rozilik. Tanlangan tashkilot: [EGASI TO'LDIRADI: nomi, migratsiya bo'yicha ishlari yili va natijasi bilan, rozilik xati sanasi].
+### Tajribali hamkorga talablar
+
+Talablar uztira.uz da e'lon qilinadi: migrantlar yoki odam savdosidan jabrlanganlar bilan kamida ikki yil ishlagani hujjat bilan; 35 ish kuni ajrata oladigan mutaxassis; himoya qoidalariga yozma rozilik. Tanlangan tashkilot: [EGASI TO'LDIRADI: nomi, migratsiya bo'yicha ishlari yili va natijasi bilan, rozilik xati sanasi].
 
 **Beshta hududdagi hamkorlar.** Samarqand, Farg'ona, Andijon, Qashqadaryo va Surxondaryoda nodavlat tashkilot kerak: mahalla va ta'lim muassasalari bilan ishlaydigan, koordinator bera oladigan. Kelishilganlar: [EGASI TO'LDIRADI: har viloyat uchun tashkilot nomi va rozilik xati sanasi].
 
 Har hududiy hamkorga koordinator haqidan tashqari ma'muriy ulushdan 800 000 so'm (5 hamkorga 4 000 000, TAXMINIY) beriladi; jami summaga qo'shilmaydi. Hamkorlik shartnomasida vazifa, bajariladigan tadbir soni, to'lov, himoya qoidalari va shaxsiy ma'lumotni saqlash hamda loyiha tugagach yo'q qilish tartibi yoziladi.
 
-Hozir bu hamkorlarning birortasi ham tasdiqlanmagan. **UZTIRA yolg'iz ko'pi bilan Toshkent hududini qila oladi:** 3 ta mashg'ulot (102 kishi), 5 ta uchrashuv (500 yosh) va internet qismi. Bu 2025-yilgi yuzma-yuz talabning oltidan biri, xolos.
+Hozir bu hamkorlarning birortasi ham tasdiqlanmagan.
 
 ## 8. Manfaatlar to'qnashuvi
 
@@ -239,7 +239,7 @@ Himoya, manfaatlar to'qnashuvi, xarid, moliya va shaxsiy ma'lumot siyosatlari ho
 
 To'liq jadval — [08-fayl](08-xavflar.md). Loyihani uchta narsa hal qiladi:
 
-- **hamkor topilmaydi** — ariza topshirilmaydi, UZTIRA tajribali tashkilotga hamkor bo'lib kiradi;
+- **hamkor tanlash** — migratsiya bo'yicha hamkor kamida ikki yillik tajriba talabi bilan tanlanadi;
 - **pul kechikadi** — hududlar orasidagi tanaffus haftalari qisqaradi ([06-fayl](06-ish-rejasi.md));
 - **yoshlar «ro'yxatga tushaman» deb kelmaydi** — uchrashuvda ism yozilmaydi, niyat hech qayerda so'ralmaydi.
 

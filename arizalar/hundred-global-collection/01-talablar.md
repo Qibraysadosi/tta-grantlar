@@ -57,11 +57,11 @@ To'garaklar rais bilan bog'liq hamkor markazlarniki, assotsiatsiyaniki emas.
 | Nima | Yangilikmi | Sababi |
 |---|---|---|
 | IT va xorijiy til to'garagi | yo'q | odatdagi qo'shimcha dars |
-| Haqning 80 foizini davlat to'lashi | yo'q, bizniki emas | bu — [365-son qaror](../../fondlar/vm-365-togaraklar.md); markaz unga ulanganmi, hali noma'lum |
+| Haqning 80 foizini davlat to'lashi (IT va til to'garagiga faqat 15–18 yoshda) | yo'q, bizniki emas | bu — [365-son qaror](../../fondlar/vm-365-togaraklar.md); markaz unga ulanganmi, hali noma'lum |
 | Yo'lkira, ovqat, uyga noutbuk ([K09](../../konsepsiyalar/K09-bolalar-uchun-it-va-til-togaraklari.md)) | hozircha yo'q | faqat reja; bir bolaga yiliga ≈ 8 mln so'm (TAXMINIY), puli topilmagan |
 | Bola to'garakda ekan, ota-onasi shu binoda, shu soatda [vaucher](../../fondlar/kasbga-oqitish-vaucheri.md) bilan kasb o'rganadi | bo'lishi mumkin — **taklifimiz shu** | ikkala qism hamkor markazlarda bor, yangi dars puli kerak emas. Lekin bitta oilaga birga taklif qilinganmi — noma'lum |
 
-Taklif nega yangi bo'lishi mumkin: ikki davlat dasturi bitta oilaga tegishli, ammo ikki qaror, ikki vazirlik va ikki ariza tizimi orqali yuradi: oila ularni o'zi topadi, vaqtini ham o'zi moslaydi. Markaz ikkalasini bitta dars jadvaliga birlashtiradi. Ishchi nomi — «Bir oila — ikki kurs» (`03` da «One Family, Two Courses»). Boshqa markaz shunday qilayotgani tekshirilmagan [TEKSHIRILSIN], shuning uchun matnda «birinchi» va «yagona» so'zlari yo'q.
+Taklif nega yangi bo'lishi mumkin: farzandi 15–18 yoshda bo'lgan reyestrdagi oilaga ikki davlat dasturi tegishli bo'lishi mumkin, ammo ikki qaror, ikki vazirlik va ikki ariza tizimi orqali yuradi: oila ularni o'zi topadi, vaqtini ham o'zi moslaydi. Markaz ikkalasini bitta dars jadvaliga birlashtiradi. Ishchi nomi — «Bir oila — ikki kurs» (`03` da «One Family, Two Courses»). Boshqa markaz shunday qilayotgani tekshirilmagan [TEKSHIRILSIN], shuning uchun matnda «birinchi» va «yagona» so'zlari yo'q.
 
 **Markazda boshqa farq bormi?** Masalan: nogironligi bor bola yordamchi bilan oddiy guruhda o'qiydi; dars maktabning o'zida, oxirgi qo'ng'iroqdan keyin o'tadi; bola o'z ishini begona odamga tushuntirib topshiradi. Shulardan biri bir yildan beri bo'lsa, ayting: `03` dagi **Link** xatboshilari shunga moslab qayta yoziladi.
 
@@ -84,7 +84,7 @@ Ikkita, ballari e'lon qilinmagan ([tanlov sahifasi](https://hundred.org/en/colle
 | Mezon | Hozirgi holatimiz |
 |---|---|
 | **Ta'sir** — o'z sharoitida foydali yaxshilanish | eng zaif joy: o'lchangan natija yo'q. 15-martgacha davomat va 60 oila so'rovi, fevral va apreldagi amaliy topshiriq bilan qisman yopiladi |
-| **Kengayish** — o'sib boryapti yoki boshqa joyga oson ko'chadi | o'rtacha: ikkala davlat dasturi bor, yangi dars kerak emas. Lekin boshqa joyda sinalmagan |
+| **Kengayish** — o'sib boryapti yoki boshqa joyga oson ko'chadi | o'rtacha: ikkala davlat dasturi bor (IT va til to'garagiga faqat 15–18 yoshda), yangi dars kerak emas. Lekin boshqa joyda sinalmagan |
 
 ## Byudjet qoidalari
 

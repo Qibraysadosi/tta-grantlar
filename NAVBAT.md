@@ -85,9 +85,9 @@ Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
 - [ ] G6-21 — to'plam: nogironligi bor yoshlar subsidiyasi (341-son qaror), 10-yanvarga tayyorgarlik (K02)
 - [ ] G6-22 — to'plam: «Kelajak kasblari» dasturiga hamkor markazning qo'shilishi (K12, K06)
 - [ ] G6-23 — ariza to'plami: BMT Taraqqiyot dasturining kichik grantlari (K03)
-- [ ] G6-24 — ariza to'plami: Xalqaro migratsiya tashkiloti tanlovi (K07)
+- [!] G6-24 — ariza to'plami: Xalqaro migratsiya tashkiloti tanlovi (K07; 65 ball; matn tayyor, migratsiya bo'yicha hamkor va egasi ma'lumoti kerak)
 - [ ] G6-25 — ariza to'plami: Jamoat fondining davlat ijtimoiy buyurtmasi 2027, kasbga o'qitish (K01, K03)
-- [ ] G6-26 — ariza to'plami: HundrED Global Collection, 1-maygacha (K09)
+- [!] G6-26 — ariza to'plami: HundrED Global Collection, 1-maygacha (K09; 53 ball; 1000 bola va bir yillik ish tasdiqlanmasa, topshirilmaydi)
 - [ ] G6-27 — ariza to'plami
 - [ ] G6-28 — to'plam: bitta tekshiruv bilan olti bepul raqamli dastur (OpenAI, Anthropic, Zoom, Slack, Canva, GitHub)
 - [ ] G6-29 — ariza to'plami

@@ -1,5 +1,6 @@
 kod,guruh,satr,birlik,miqdor,birlik_narxi,jami,valyuta,asos,belgi
-T1,T,Davlat to'lovi: 15 yosh × 3 oy,yosh-oy,45,1100000,49500000,UZS,1-izoh,TAXMINIY
+T1,T,"Davlat to'lovi, reja: 15 yosh × 3 oy × 80 foiz davomat",yosh-oy,36,1100000,39600000,UZS,1-izoh,TAXMINIY
+T2,T,Eng yaxshi holat: hamma har kuni kelsa (100 foiz),yosh-oy,45,1100000,49500000,UZS,1-izoh,TAXMINIY
 A1,A,Mobilografiya o'qituvchisi,akademik soat,84,60000,5040000,UZS,N05,TAXMINIY
 A2,A,"Narx, mijoz va kelishuv mashg'ulotlari treneri",akademik soat,24,100000,2400000,UZS,N06,TAXMINIY
 A3,A,Yakuniy ishni baholaydigan tashqi mutaxassis,kun,1,700000,700000,UZS,N23,TAXMINIY
@@ -15,4 +16,5 @@ C3,C,Aloqa va bank,oy,3,400000,1200000,UZS,N42,TAXMINIY
 C4,C,Mahalla uchrashuvlari: 5 × 20 kishi,kishi,100,5000,500000,UZS,N48,TAXMINIY
 D1,D,Ma'muriy xarajat: A–C jamining 7 foizi,foiz,7,321750,2252250,UZS,narxlar.md qoidasi,TAXMINIY
 S1,S,Jami xarajat (A–D),guruh,1,34427250,34427250,UZS,hisob,TAXMINIY
-S2,S,"Farqi: T1 − S1, soliqdan oldin",guruh,1,15072750,15072750,UZS,hisob,TAXMINIY
+S2,S,"Farqi, reja: T1 − S1, soliqdan oldin",guruh,1,5172750,5172750,UZS,hisob,TAXMINIY
+S3,S,"Farqi, eng yaxshi holat: T2 − S1, soliqdan oldin",guruh,1,15072750,15072750,UZS,hisob,TAXMINIY

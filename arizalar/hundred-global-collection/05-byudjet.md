@@ -18,5 +18,5 @@
 | **B** | **Path B: trial with 24 families, only if chosen** (≈ USD 1,153) | | | | **13,920,000** | sum of B1–B4 | TAXMINIY |
 
 - **If we stop on 31 January 2027**, the cost is A1 only: UZS 1,665,000 (TAXMINIY). The count is useful anyway: other funders ask for the same numbers ([question 6](../../SAVOLLAR.md)).
-- **Not in the table:** the lessons, because the state (Resolutions No. 365 and 527) and parents pay the centre for them, so they are never charged to a grant; travel to the summit, because nobody has promised to pay for it; a submission or selection fee, because it is unknown [TEKSHIRILSIN].
+- **Not in the table:** the lessons, because the state (Resolutions No. 365 and 527) and parents pay the centre for them (state help for IT and language clubs is only for ages 15–18), so they are never charged to a grant; travel to the summit, because nobody has promised to pay for it; a submission or selection fee, because it is unknown [TEKSHIRILSIN].
 - **Who pays is not confirmed.** Most of it is working time; the owner decides before step 2 (path A) and step 8 (path B). UZTIRA pays the centre UZS 0: A1 is the centre's own staff time, and the assistant in B2 is hired directly. If the centre has no step-free room, path B waits until a ramp is priced.

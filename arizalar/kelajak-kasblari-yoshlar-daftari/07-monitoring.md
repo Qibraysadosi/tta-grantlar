@@ -26,6 +26,7 @@ Uch xil kunda uch martagacha qo'ng'iroq qilinadi. To'rt savol: ishlayapsizmi, ha
 | uchinchi haftada davomat 70 foizdan past | dars vaqti va sababi yoshlardan so'raladi, bir haftada o'zgartiriladi |
 | tugatganlar 9 tadan kam | shu kursga yangi guruh so'ralmaydi, dasturi qayta yoziladi |
 | izohsiz farq topildi | hisob-faktura to'xtaydi, sababi topilguncha yuborilmaydi |
+| olti oydan keyin bitiruvchilarning uchdan biridan kami ishlayapti | dasturi o'zgartirilmaguncha shu kursga yangi guruh so'ralmaydi |
 | iyul oxirida birinchi haq olganlar 3 tadan kam | ustaxona yana to'rt hafta davom etadi (480 000 so'm, TAXMINIY, markaz hisobidan), yangi buyurtmachi izlanadi |
 
 Tekshiruvchi — dars o'tmaydigan xodim, tashqi mutaxassis markazda ishlamaydi. Agentlikka ismsiz sonlar beriladi: 30-iyungacha birinchi hisobot, keyin iyul, sentabr va dekabr so'rovlari natijasi. Shartnoma boshqa shakl yoki muddat bersa, o'sha ustun.

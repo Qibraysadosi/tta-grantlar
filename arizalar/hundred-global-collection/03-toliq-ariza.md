@@ -38,8 +38,9 @@ None of the four is confirmed today. If gate 1, 2 or 3 fails, we do not submit. 
 | CLASS | [EGASI TO'LDIRADI: languages taught; children in a group, classes a week, minutes] | 90 | timetable |
 | FAMILIES | [EGASI TO'LDIRADI: number of families in which a parent took a trade course at the centre in the same months; 0 if none] | 6 | the centre compares its own two lists and gives only the number |
 | LINK | [EGASI TO'LDIRADI: month and year when the centre first offered both courses to one family on purpose, or "never"] | 14 | timetables, the centre's orders |
+| BARRIER | [EGASI TO'LDIRADI: the most common reason parents gave; how many said it] | 60 | the checker's note, step 4 of `06` |
 | FINISHED | [EGASI TO'LDIRADI: 2025/26: how many of all children came to at least 80% of classes; the same for children whose parent studied at the centre] | 130 | registers |
-| RESULT | [EGASI TO'LDIRADI: one measured result: which test, how many children, start and end score; or "not measured yet"] | 110 | practical task, steps 3b and 4a of `06` |
+| RESULT | [EGASI TO'LDIRADI: one measured result: which test, how many children took it twice, both average scores; or "not measured yet"] | 110 | practical task, steps 3b and 4a of `06` |
 | SURVEY | [EGASI TO'LDIRADI: how many of the 60 families answered; the most common answer of the children and of the parents] | 200 | the checker's note, step 4 of `06` |
 | GROWTH | [EGASI TO'LDIRADI: different children in 2024/25, 2025/26, 2026/27] | 60 | attendance registers |
 | SPREAD | [EGASI TO'LDIRADI: places in the first year and now, in the form "one place and now run in three"] | 45 | timetables, leases |
@@ -59,7 +60,7 @@ None of the four is confirmed today. If gate 1, 2 or 3 fails, we do not submit. 
 | Country and place | Uzbekistan, **[CITY]** |
 | In practice since | Clubs: **[START]**. Joint timetable: **[LINK]** |
 | Children reached | **[CHILDREN]** in the clubs; **[FAMILIES]** families have used the joint timetable |
-| Who it is for | School pupils (**[AGES]**); parents take part so that the child can stay |
+| Who it is for | School pupils (**[AGES]**). *Only if LINK has a date, add:* a parent may learn a trade at the same hours |
 | Countries | 1 |
 | Website | the submitter's own; for UZTIRA, uztira.uz |
 | Contact person | only in the live form |
@@ -71,9 +72,11 @@ If gate 4 fails, the name, the one-line text and all **Link** paragraphs are dro
 
 **Do not paste any Link paragraph until LINK has a date that the timetables and the centre's orders confirm. If LINK is "never", delete them all.**
 
+*If STATE is 0 (it must be 0 if every child is under 15): in answer 1 replace "The state can help with both; for clubs, only at 15–18." with "Public money can pay for the parent's course; club families pay for the lessons." In answer 2 delete the first two paragraphs and write: "**Base.** Club families pay for the lessons and the travel: **[FEE]**." If FEE says that families pay nothing, write who pays for the lessons instead.*
+
 ### 1. What is it?
 
-> **Link.** Since **[LINK]**, **[CENTRE]** in **[CITY]** has offered families one timetable: while a child is at an after-school IT or language club, a parent can learn a trade free of charge in the same centre. The state helps fund both, separately.
+> **Link.** Since **[LINK]**, **[CENTRE]** in **[CITY]** has offered families one timetable: while a child is at an IT or language club, a parent can learn a trade free in the same centre. The state can help with both; for clubs, only at 15–18.
 
 > **Base.** The clubs have run since **[START]**. **[CHILDREN]** different children have each come to at least eight classes. They are school pupils: **[AGES]**.
 
@@ -81,17 +84,19 @@ If gate 4 fails, the name, the one-line text and all **Link** paragraphs are dro
 
 ### 2. Why was it created?
 
-> **Base.** For a state-school pupil whose family is on Uzbekistan's Social Registry of households in need, the state pays 80% of a club fee. The family pays the rest, up to UZS 352,000 (about USD 29) a month for an IT club, and the travel. For IT and languages this help starts only at age 15.
+> **Base.** For a state-school pupil aged 15–18 on Uzbekistan's Social Registry of households in need, the state pays 80% of an IT or language club fee. The family pays the rest (up to UZS 352,000, about USD 29, a month for IT) and travel. Under 15, these clubs are not covered.
 
-> **Link.** An unemployed adult in such a family can also apply for one free trade course on a state voucher. So one household may use two programmes, but they come from two resolutions, two ministries and two application systems. The family has to find both and fit two timetables together.
+> **Link.** An unemployed adult in such a family can apply for one free trade course on a state voucher. The two programmes have separate resolutions, ministries and applications, and the family must fit two timetables together.
 
-> **Base.** Poverty in Uzbekistan is falling: 8.9% of people were below the national line in 2024 and 5.8% in 2025 (World Bank).
+> **Base.** We have not yet measured how many children stop coming, or why. Calls to families will ask what helps or stops them.
 
-> **Link.** The joint timetable does not lower the fee. It is meant to help with the trip: one journey serves the child and the parent, and the parent gets a free trade course. Whether this keeps children in the clubs is not yet measured.
+> **After step 4.** Parents most often said this stops their child: **[BARRIER]**.
+
+> **Link.** The joint timetable does not lower the fee. One trip serves child and parent, and the parent gets a free course. Whether this keeps children coming is not measured.
 
 ### 3. What does it look like in practice?
 
-> **Base.** Children choose IT or a foreign language: **[CLASS]**. The state paid 80% of the fee for **[STATE]** of the children. Other families: **[FEE]**.
+> **Base.** Children choose IT or a foreign language: **[CLASS]**. The state paid 80% of the fee for **[STATE]** of them, aged 15–18. Other families: **[FEE]**.
 
 > **Link.** Since **[LINK]**, at enrolment the centre has asked one question: is an adult at home looking for work or a trade? If so, staff show the courses that run at the child's hours, such as accounting, computer skills, hairdressing or electrical work. The parent chooses the trade and applies for the voucher; the state system, not the centre, decides who gets it. On club days both classes start together, in separate rooms. The child's place never depends on the parent's course.
 
@@ -105,7 +110,9 @@ If gate 4 fails, the name, the one-line text and all **Link** paragraphs are dro
 
 > **After steps 3a and 4.** A person who does not work for the centre compared 50 names from the registers with contracts and payment lists, and called 60 families, drawn by lot from those who agreed to a call. With the parent on the line, the child was asked: what can you do now that you could not do before? **[SURVEY]**.
 
-> **Base.** These are counts, not proof of cause: families that take both courses may have been more motivated from the start. We do not use certificates or competition prizes as results, because they show only the strongest children.
+> **Base.** These are counts, not proof of cause. We do not use certificates or competition prizes as results, because they show only the strongest children.
+
+> **Link.** Families that take both courses may have been more motivated from the start.
 
 > **After steps 3b and 4a.** The same practical task was given in February and April 2027 and marked by an outsider: **[RESULT]**. This shows change, not its cause.
 
@@ -113,13 +120,13 @@ If gate 4 fails, the name, the one-line text and all **Link** paragraphs are dro
 
 ### 5. How is it spreading, and can others copy it?
 
-> **Base.** The clubs started in **[SPREAD]**. The state programme that helps to pay for them is national: it is set by a government resolution, not by our centre. Different children in the clubs by school year: **[GROWTH]**.
+> **Base.** The clubs started in **[SPREAD]**. A national state programme, set by a government resolution, helps to pay for some pupils aged 15–18. Different children in the clubs by school year: **[GROWTH]**.
 
 > **Link.** Since **[LINK]**, one centre has offered this timetable. We think it can work in any centre that is on two state lists: one for school-age clubs, one for adult training. It needs two rooms free at the same hours and about two working days of a coordinator for each pair of groups. No extra lessons are taught. The voucher programme began in Samarkand region and Tashkent city in 2025 and is meant to reach all regions.
 
-> **Link.** The subject, the trade and the hours can change. Three things must stay: free choice for the family, separate rooms for children and adults, and child protection rules. Abroad, it may fit places where public money supports both. It is not tested there.
+> **Link.** The subject, the trade and the hours can change. Three things must stay: free choice for the family, separate rooms for children and adults, and child protection rules. We aim for two centres not linked to our chair to try it by April 2028; none has agreed yet.
 
-*If STATE is 0, delete the second sentence. "Two working days" is our planning estimate (TAXMINIY). Before pasting, check in which regions vouchers are issued today [TEKSHIRILSIN].*
+*If STATE is 0, delete the second sentence. "Two working days" is our planning estimate (TAXMINIY). Keep the sentence about two centres only if the governing body agrees to this plan. Before pasting, check in which regions vouchers are issued today [TEKSHIRILSIN].*
 
 ### 6. How has it been changed or improved?
 
@@ -133,7 +140,7 @@ If gate 4 fails, the name, the one-line text and all **Link** paragraphs are dro
 
 ### 7. What should someone do to try it?
 
-> **Link.** Start small: one club group, one trade course at the same hours, up to 12 families, one term. If public money already pays for both courses, you need no new money for teaching.
+> **Link.** Start small: one club group, one trade course at the same hours, up to 12 families, one term. Teaching needs no new money only if the state or the families already pay for both courses.
 
 > **Link.** Steps: 1. Adopt child protection rules; plan separate rooms and a staff member at the entrance. 2. Check that your centre is on both state lists. 3. Ask every club family whether an adult wants to learn a trade. Do not press anyone: a voucher can be used only once. 4. Let the parent choose the trade first and the hours second. 5. If the parent's class ends later, keep a supervised computer room open for the child. 6. After one term, compare attendance with the rest of the group and ask the families what to change.
 
@@ -169,5 +176,4 @@ If gate 4 fails, the name, the one-line text and all **Link** paragraphs are dro
 - Conditions and criteria: [HundrED, Global Collection 2028](https://hundred.org/en/collections/hundred-global-collection-2028), read on 22 December 2026 for our [fund record](../../fondlar/hundred-global-collection.md).
 - Club fees: Cabinet of Ministers of Uzbekistan, [Resolution No. 365](https://lex.uz/docs/-7574489), 14 June 2025, amended January 2026; ages, price ceilings and the 80/20 split as in our [record](../../fondlar/vm-365-togaraklar.md) of 22 December 2026. UZS 352,000 is 20% of the UZS 1,760,000 ceiling; USD 1 = UZS 12,071 (Central Bank, 22 December 2026).
 - Vouchers: Cabinet of Ministers of Uzbekistan, [Resolution No. 527](https://lex.uz/docs/-7694451), 20 August 2025; our [record](../../fondlar/kasbga-oqitish-vaucheri.md) of 22 December 2026.
-- Poverty: World Bank, [Macro Poverty Outlook: Uzbekistan](https://thedocs.worldbank.org/en/doc/d5f32ef28464d01f195827b7e020a3e8-0500022021/related/mpo-uzb.pdf), April 2026, opened 22 December 2026. Look for the October 2026 edition before submitting.
 - The association, the centres and the job portal: [faktlar.yaml](../../tashkilot/faktlar.yaml). Children's clubs: concept [K09](../../konsepsiyalar/K09-bolalar-uchun-it-va-til-togaraklari.md).

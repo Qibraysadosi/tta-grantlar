@@ -10,7 +10,7 @@ Rasmiy ro'yxat ko'rilmagan. «Talab» ustunidagi belgilar: **E** — e'londa, **
 | 2 | Davlat ro'yxatidan o'tganlik guvohnomasi | T | noma'lum | markazda |
 | 3 | Ta'lim faoliyati litsenziyasi yoki xabarnomasi | T | noma'lum | markazda |
 | 4 | Bino hujjati: kadastr yoki ijara shartnomasi | T | noma'lum | markazda yoki bino egasida |
-| 5 | Sinf suratlari, o'rinlar soni, zinasiz kirish surati (odamsiz) | O, T | noma'lum | mas'ul suratga oladi |
+| 5 | Sinf suratlari, o'rinlar soni, zinasiz kirish surati, bo'lsa (odamsiz) | O, T | noma'lum | mas'ul suratga oladi |
 | 6 | Jihoz ro'yxati: nomi, soni, holati | O | noma'lum | markaz hisobchisida |
 | 7 | O'qituvchilar: diplom, ish namunasi, shartnoma | O, T | noma'lum | o'qituvchilarning o'zida |
 | 8 | Uch kurs pasporti | T | matni tayyor, o'qituvchi tasdiqlamagan | [03, C](03-toliq-ariza.md) |
@@ -22,6 +22,7 @@ Rasmiy ro'yxat ko'rilmagan. «Talab» ustunidagi belgilar: **E** — e'londa, **
 | 14 | Bank hisobvarag'i, amalda | Q: pul markazga tushadi | noma'lum | bank; raqami repoga yozilmaydi |
 | 15 | Shu kurslarning oddiy narxi: narxlar varag'i yoki shartnoma namunasi | T | noma'lum | markazda |
 | 16 | Agentlik bilan shartnoma | O | yo'q, keyingi bosqich | agentlik beradi |
+| 17 | Yoshning takror to'lov yo'qligi haqidagi tasdig'i va shaxsiy ma'lumotga roziligi | T | matni tayyor, [03, D](03-toliq-ariza.md) | yosh yozilish kuni imzolaydi |
 
 **So'ralsa, ikki kunda tayyor bo'ladigan narsa:** 5, 6, 8, 9, 15 (taxmin). **Eng uzoq ketadigani:** 3, 4 va 7 — bugun boshlangani ma'qul.
 

@@ -9,7 +9,7 @@
 | Muddat | noma'lum; qabul odatda 2–3 hafta |
 | Yutish ehtimoli | past; tajribali hamkor bilan o'rta |
 | Tayyorlik | matn tayyor; 21 joy sizdan; hamkor xatlari yo'q |
-| Baho | birinchi baho: 61 ball; matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 81 ball (baholovchi hisobi) |
+| Baho | ikkinchi baho: 65 ball (75 kerak); matn tuzatildi; hamkorlar va egasi ma'lumoti bilan ≈ 85 (baholovchi hisobi) |
 
 **Taxminiy sonlar:** matnda 7 ta `TAXMIN` belgili son bor, o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
 
@@ -42,3 +42,4 @@ Yolg'iz talabning oltidan birini qila olamiz; 2025-yilda qisman ariza ko'rilmaga
 - Hamkorlar, zallar, narxlar tasdiqlanmagan.
 - Chegaragacha zaxira atigi 1,4 foiz.
 - Rais markazlarga bog'liq.
+- Shvetsiya/YeI ketishining ko'lami raqamsiz.

@@ -29,14 +29,14 @@ Ketish ko'p uchraydigan 18 mahalladagi 18–30 yoshlilar bilan, har hududda ucht
 2. **18 ta mashg'ulot, 612 kishi.** Soxta taklifni topish, barbod bo'lgan safarning narxi, shartnoma va vizani tekshirish, Shvetsiya va Yevropa Ittifoqi yo'nalishi bo'yicha viza va ishlash huquqi, uchta qonuniy yo'l: davlat vaucheri bilan kasb kursi, vakansiya, chet elga rasmiy mehnat migratsiyasi.
 3. **30 ta uchrashuv, 3 000 yosh.** 18 tasi texnikum va universitetlarda, 12 tasi mahallalarda.
 4. **180 ta shaxsiy reja,** kamida 36 tasi qaytganlar yoki migrantlarning oila a'zolari bilan. Bir oydan keyin eslatma, uch oydan keyin so'rov.
-5. **5 ta qisqa video, 100 000 kishi** ijtimoiy tarmoqlarda.
+5. **5 ta qisqa video, 100 000 kishi** ijtimoiy tarmoqlarda, kamida 15 000 akkaunt oxirigacha ko'radi (TAXMINIY).
 6. **Tekshiruv.** Mustaqil mutaxassis uch hududga ogohlantirmay boradi.
 
 Kasb kursining haqini davlat to'laydi, u grantga kirmaydi. Loyiha chet eldan ish topib bermaydi.
 
 ## 4. Nima o'zgaradi
 
-- 428 kishi (70 foiz) mashg'ulotdan keyin 10 savolli testning kamida 7 tasiga to'g'ri javob beradi;
+- 428 kishi (70 foiz) mashg'ulotdan keyin 10 savolli testning kamida 7 tasiga to'g'ri javob beradi; bunday natija ulushi mashg'ulot boshidagidan kamida 20 foiz punkt yuqori bo'ladi (TAXMINIY);
 - uchrashuvga kelganlardan 1 800 nafari (60 foiz) taklif tekshiriladigan rasmiy joyni to'g'ri yozadi;
 - uch oydan keyin reja tuzganlardan 54 nafari (30 foiz) kamida bitta qonuniy qadam qo'yadi, shundan 18 nafari kurs boshlagan yoki ishga kirgan bo'ladi;
 - oltita koordinator mashg'ulotni o'zi o'tkaza oladi.
@@ -84,14 +84,14 @@ People aged 18 to 30 in 18 mahallas (neighbourhoods) with high out-migration, th
 2. **Hold 18 training sessions for 612 people.** Participants learn to spot a fake job offer, count the cost of a failed journey, and check a contract and a visa, including whether a visa for Sweden or the European Union gives a right to work. They then compare three legal routes: a trade course paid for by a state voucher, a local vacancy, and official labour migration.
 3. **Hold 30 meetings for 3,000 young people:** 18 at colleges and universities, 12 in mahallas.
 4. **Write 180 personal plans,** at least 36 of them with returned migrants or members of migrants' families, with a reminder after one month and a survey after three.
-5. **Release 5 short videos that reach 100,000 people** on social media.
+5. **Release 5 short videos that reach 100,000 people** on social media, with at least 15,000 accounts watching to the end (INDICATIVE).
 6. **Verify.** An independent reviewer will visit three regions without notice.
 
 The state pays for the trade courses; the grant does not. The project does not find jobs abroad for anyone.
 
 ## 4. What will change
 
-- 428 people (70%) will answer at least 7 of 10 test questions correctly after the training;
+- 428 people (70%) will answer at least 7 of 10 test questions correctly after the training, and that share will be at least 20 percentage points higher than at the start (INDICATIVE);
 - 1,800 people (60%) leaving a meeting will correctly name an official place where a job offer can be checked;
 - three months later, 54 people (30% of those with a plan) will have taken at least one legal step, and 18 of them will have started a course or a job;
 - six coordinators will be able to run the session on their own.

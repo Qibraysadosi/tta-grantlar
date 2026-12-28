@@ -4,7 +4,7 @@ HundrED does not ask for a logical framework. Indicator numbers are those of `07
 
 | Level | Description | Indicator | Baseline | Target | Means of verification | Assumptions |
 |---|---|---|---|---|---|---|
-| Goal | Children from families in need come to an IT or language club and finish it | 4 | 2025/26 share, to be counted | 16 of 24 children | registers | the state goes on paying for clubs and vouchers |
+| Goal | Children from families in need come to an IT or language club and finish it | 4 | 2025/26 share, to be counted | 16 of 24 children | registers | the state goes on paying for clubs (IT and languages: ages 15–18 only) and vouchers |
 | Outcome 1 | HundrED receives only what documents confirm | 1, 2 | not known | more than 1,000 children; at least 12 months | registers, state payment list, check of 50 names | the centre kept its registers |
 | Outcome 2 | A child and a parent learn at the same time in one centre | 3, 5, 6 | to be counted; 0; not measured | 24 families; 16 of 24 children; 8 of the first 12 children | two timetables, checker's notes, calls | enough parents qualify for a voucher |
 | Output 1 | Checked numbers, survey of 60 families, completed answers | 1, 2 | 0 | one set by 15 April 2027 | file kept at the centre, totals only for UZTIRA | families agree to a call |

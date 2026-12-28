@@ -55,7 +55,7 @@ E'londagi «Toshkent» — shaharmi yoki viloyatmi, yangi e'londan aniqlanadi [T
 | Sinov hududi tugadi, tuzatish qarori | 3-oy, 3-hafta | bir betlik bayon |
 | Nazorat nuqtasi, uch hudud: 306 qatnashchi, 1 500 yosh, 90 reja | 4-oy o'rtasi | ro'yxat va kartochkalar |
 | Oraliq hisobot, to'rt hudud: 408 qatnashchi, 2 000 yosh, 120 reja | 4-oy oxiri | hisobot |
-| Olti hudud: 612 qatnashchi, 3 000 yosh, 180 reja; 5 video, 100 000 kishi | 5-oy oxiri | ro'yxatlar, kartochkalar, reklama kabineti |
+| Olti hudud: 612 qatnashchi, 3 000 yosh, 180 reja; 5 video, 100 000 kishi, shundan 15 000 akkaunt oxirigacha (TAXMINIY) | 5-oy oxiri | ro'yxatlar, kartochkalar, reklama kabineti |
 | Yakuniy hisobot, ehtiyoj xulosasi, ochiq materiallar | 6-oy oxiri | hisobot, sahifa havolasi |
 | Uch oylik so'rov natijasi: 180 reja bo'yicha | 8-oy oxiri | IOM'ga xat |
 
