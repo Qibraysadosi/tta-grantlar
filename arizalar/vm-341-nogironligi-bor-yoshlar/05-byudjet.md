@@ -54,7 +54,9 @@ Qatorda oy ko'rsatilmagan bo'lsa, kurs 3 oylik. 6 oylik hisobda material ham ikk
 
 ## Bundan nima chiqadi
 
-1. **Eng kichik guruh.** Oyiga 2,2 mln so'mda IT kursi tarjimonsiz 8, tarjimon bilan 11 kishidan o'zini qoplaydi. Oyiga 1,6 mln so'mda tarjimonsiz guruh 11 kishidan o'zini qoplaydi, 8 kishida −8,7 mln so'm. Ingliz tili — tarjimonsiz 12 kishidan. Shuning uchun asosiy reja — aralash guruh.
+1. **Eng kichik guruh.** Oyiga 2,2 mln so'mda IT kursi tarjimonsiz 8, tarjimon bilan 11 kishidan o'zini qoplaydi. Oyiga 1,6 mln so'mda tarjimonsiz guruh 11 kishidan o'zini qoplaydi, 8 kishida −8,7 mln so'm. Ingliz tili — tarjimonsiz 12 kishidan. Shuning uchun asosiy reja — aralash guruh. Aralash guruhdagi oddiy tinglovchilar soni hali noma'lum [EGASI TO'LDIRADI: nechta].
+   - **4-yanvar.** Markaz yozma aytadi: aralash guruhga nechta oddiy (pullik) tinglovchi bor, ular oyiga qancha to'laydi, subsidiyali narx yuqori bo'lsa, nega yuqori.
+   - **6-yanvar.** Boshqaruv organi raissiz qaror qiladi: pullik tinglovchi yetmasa, markaz zararni ko'tarishini yozma tasdiqlaydi; tasdiqlamasa, shu markaz bilan shartnoma imzolanmaydi va yoshga boshqa markaz ko'rsatiladi.
 2. **Narx avtomatik 2,2 mln emas.** Bir kishining bir oyi tarjimon bilan 1,92 mln, tarjimonsiz 1,39 mln so'mga tushadi. Tarjimon kerak bo'lmasa, 1,6 mln so'm atrofidagi narx taklif qilinadi. Pul davlatniki, markaz esa rais bilan bog'liq: narx hisobini boshqaruv organi raissiz ko'radi.
 3. **Subsidiya qoplamaydigan moslashtirish — 24,4 mln so'm**, bir kishiga ≈ 2,03 mln. O'qish subsidiyasida tarjimon va yordamchi vosita uchun alohida to'lov ko'rinmadi; qarordagi asbob-uskuna subsidiyasini esa o'qish puli bilan birga olib bo'lmaydi (1-ilova, 16-band). Shuning uchun bu xarajat kurs narxi ichida (chegaradan oshmasa) yoki boshqa grantdan qoplanadi, ikkalasidan birga emas.
 4. **Xarajat rad etishga sabab bo'lmaydi.** Tarjimon kerak bo'lgan yosh ham navbati bilan olinadi. Ingliz tilida tarjimon haqi chegara narxiga sig'maydi: markaz yechimini (aralash guruh yoki boshqa grant) imzodan oldin yozma aytadi.

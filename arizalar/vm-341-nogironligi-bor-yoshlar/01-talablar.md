@@ -56,6 +56,15 @@ BHM — bazaviy hisoblash miqdori, 2026-yil 1-sentabrdan 440 000 so'm ([hisob](.
 
 Qarorda nodavlat notijorat tashkilot tilga olinmagan. Assotsiatsiya ariza bermaydi, pul olmaydi, markaz nomidan ish ko'rmaydi: yoshlarni topadi, shartlarni tushuntiradi, ariza kuni yordam beradi. Kursni rais bilan bog'liq hamkor o'quv markazi yoki yosh tanlagan boshqa markaz o'tadi.
 
+## Ichki eslatmalar
+
+Boshqa fayllardan ko'chirilgan ochiq savollar; javob kelgach o'sha joy tuzatiladi.
+
+- Telefon suhbatidagi og'zaki rozilik yetarlimi (03, C) — yuristdan (09, 9-savol).
+- Nogironlikni qaysi hujjat tasdiqlaydi (09, 2-hujjat) — bo'limdan (10, 2-savol).
+- Yo'l va ijara arizasiga qaysi hujjat kerak (09, 8-hujjat) — ariza shakli ko'rilmagan.
+- 18-banddagi shartnoma kimlar o'rtasida (09, 16-hujjat) — 10, 5-savol.
+
 ## Shakl ko'rinmagan joylar
 
 Portaldagi shakl yosh o'z hisobiga kirgach ochiladi. Shuning uchun maydonlar, ilovalar turi va hajmi, shaklning ekran o'qigichga (yozuvni ovoz chiqarib o'qiydigan dastur) mosligi noma'lum. 9-yanvardagi sinovda shakl ko'rinsa, uni 09-fayldagi ro'yxat bilan solishtiring.

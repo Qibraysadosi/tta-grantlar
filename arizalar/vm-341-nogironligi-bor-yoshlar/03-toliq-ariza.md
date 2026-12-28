@@ -81,11 +81,13 @@ Chegara narxida solishtirish (mln so'm, TAXMINIY):
 | Kurs | 3 oy | 6 oy | 10 oy |
 |---|---|---|---|
 | IT, kasb (oyiga 2,2): davlat to'laydi | 6,6 | 13,2 | 22,0 |
-| shunda yo'l va ijaraga qoladi | 15,4 | 8,8 | 0 |
+| 22 mln so'mlik chegaradan ishlatilmaydi yoki yo'l va ijaraga joy | 15,4 | 8,8 | 0 |
 | Til, maktab fani (oyiga 1,32): davlat to'laydi | 3,96 | 7,92 | 13,2 |
-| shunda yo'l va ijaraga qoladi | 18,04 | 14,08 | 8,8 |
+| 22 mln so'mlik chegaradan ishlatilmaydi yoki yo'l va ijaraga joy | 18,04 | 14,08 | 8,8 |
 
-Bir yoshga kurs, yo'l va ijara puli birga 22 mln so'mdan oshmaydi. Uzun kursda bir martalik imkon to'liqroq ishlatiladi. Qatnov qiyin bo'lsa yoki yo'l va ijara puli ko'p kerak bo'lsa, qisqaroq kurs to'g'riroq bo'lishi mumkin.
+Bu qo'lga tegadigan pul emas. Yo'l va ijara puli faqat haqiqiy qatnov va ijara uchun, alohida ariza bilan beriladi. Masalan, ijara kuniga 44 000 so'mgacha: 3 oyda (90 kun) ko'pi bilan ≈ 4 mln so'm. Hisoblash tartibini yurist tasdiqlaydi.
+
+Bir yoshga kurs, yo'l va ijara puli birga 22 mln so'mdan oshmaydi. Uzun kursda bir martalik imkon to'liqroq ishlatiladi. Qatnov qiyin bo'lsa yoki uzun kurs narxidan keyin yo'l va ijaraga joy qolmasa, qisqaroq kurs to'g'riroq bo'lishi mumkin.
 
 ### A5. Yosh solishtirishi uchun varaq
 
@@ -144,7 +146,7 @@ Boshqa markazlar: [EGASI TO'LDIRADI: shu shaharda IT yoki til o'qitadigan kamida
 
 3.3. Tinglovchi kurs, material va kelishilgan qulay sharoit uchun Markazga pul to'lamaydi. Garov, oldindan to'lov yoki keyin qaytariladigan pul olinmaydi.
 
-3.4. Davlat to'lovi kechiksa, Markaz darsni kamida ikki oy to'xtatmaydi, keyin tomonlar birga tuman yoshlar ishlari bo'limiga murojaat qiladi. Hech qanday holatda Tinglovchidan pul so'ralmaydi. *(yurist tasdig'iga)*
+3.4. Davlat to'lovi kechiksa, Markaz darsni kamida ikki oy to'xtatmaydi, keyin tomonlar birga tuman yoshlar ishlari bo'limiga murojaat qiladi. Hech qanday holatda Tinglovchidan pul so'ralmaydi. Shundan keyin Markaz darsni to'xtatsa, 7.5-band qo'llanadi. Tinglovchida qarz qolmaydi. *(yurist tasdig'iga)*
 
 **4. Kuchga kirish va bekor bo'lish**
 
@@ -198,7 +200,7 @@ Boshqa markazlar: [EGASI TO'LDIRADI: shu shaharda IT yoki til o'qitadigan kamida
 
 **9. Shikoyat va nizo**
 
-9.1. Shikoyat Markazga yozma yoki og'zaki beriladi, unga ____ kunda javob qaytariladi. Tinglovchi assotsiatsiya koordinatoriga yoki tuman yoshlar ishlari bo'limiga ham murojaat qilishi mumkin. *(yurist tasdig'iga)*
+9.1. Shikoyat Markazga yozma yoki og'zaki beriladi, unga 5 ish kunida javob qaytariladi. Tinglovchi assotsiatsiya koordinatoriga yoki tuman yoshlar ishlari bo'limiga ham murojaat qilishi mumkin. *(yurist tasdig'iga)*
 
 9.2. Kelisha olmasalar, nizo qonunchilikda belgilangan tartibda hal qilinadi.
 
@@ -225,7 +227,7 @@ Boshqa markazlar: [EGASI TO'LDIRADI: shu shaharda IT yoki til o'qitadigan kamida
 
 **Nomzodlar qayerdan.** Markazga kurs so'rab murojaat qilganlar (ularga markazning o'zi qo'ng'iroq qiladi, ro'yxatni ularning roziligisiz bermaydi), mahalla yoshlar yetakchilari, nogironligi bor shaxslar tashkilotlari, sahifalardagi e'lon. Yetakchi va tashkilotlardan ro'yxat so'ralmaydi va olinmaydi: ular e'lonni yetkazadi, yosh o'zi yozadi. Qisqa e'lonni egasi 30-dekabrda joylaydi:
 
-> Nogironligi bor 14–30 yoshli yoshlarga: kurs pulini davlat to'lashi mumkin. Kompyuter, kasb, chet tili yoki maktab fani. Arizalar 10-yanvardan olinadi, butun mamlakatga 500 ta o'rin bor. Shartlarni tushuntiramiz, ariza topshirishda bepul yordam beramiz. Eng kechi 6-yanvargacha shaxsiy xabar yozing: [EGASI TO'LDIRADI: aloqa]. Sog'lig'ingiz haqida yozmang.
+> Nogironligi bor 14–30 yoshli yoshlarga: kurs pulini davlat to'lashi mumkin. Kompyuter, kasb, chet tili yoki maktab fani. Arizalar 10-yanvardan olinadi, butun mamlakatga 500 ta o'rin bor. Shartlarni tushuntiramiz, ariza topshirishda bepul yordam beramiz. Eng kechi 6-yanvargacha shaxsiy xabar yozing: [EGASI TO'LDIRADI: aloqa]. Sog'lig'ingiz haqida yozmang. Kechiksangiz ham yozing: o'rin qolgan bo'lsa, 10-yanvardan keyin ham ariza beriladi.
 
  Suhbatni markaz xodimi emas, koordinator o'tkazadi.
 
@@ -236,8 +238,10 @@ Boshqa markazlar: [EGASI TO'LDIRADI: shu shaharda IT yoki til o'qitadigan kamida
 - To'ldirilgan ro'yxat repoga, Telegram guruhiga, havolasi ochiq jadvalga va sun'iy intellekt xizmatiga qo'yilmaydi: hammasi nogironligi bor odamlar, ro'yxatning o'zi ham nozik ma'lumot.
 - Ruhiy yoki narkologik hisob haqida savol ham, ustun ham yo'q. Shart 02-varaqada: yosh uni o'zi o'qiydi yoki unga o'qib beriladi, qarorni o'zi qiladi.
 - Ariza rad etilsa, sababi faqat yosh o'zi aytsa yoziladi. Sog'liqqa oid sabab yozilmaydi.
-- Rozilik varag'i (1- yoki 2-ilova) imzo kuni to'ldiriladi. Suhbat telefonda bo'lsa, rozilik avval og'zaki so'raladi; shu yetarlimi — [TEKSHIRILSIN].
-- Hujjat ko'riladi, nusxa olinmaydi. Qog'oz oxirgi qo'ng'iroqdan keyin, 2027-yil 30-noyabrgacha yo'q qilinadi. Qo'ng'iroqqa rozi bo'lmaganlarning ismi va telefoni 15-fevralda o'chiriladi (taklif).
+- Rozilik varag'i (1- yoki 2-ilova) imzo kuni to'ldiriladi. Suhbat telefonda bo'lsa, rozilik avval og'zaki so'raladi va imzo kuni yozma varaq bilan tasdiqlanadi; rozi bo'lmaganning ismi va telefoni yozilmaydi.
+- Hujjat ko'riladi, nusxa olinmaydi. Qog'oz oxirgi qo'ng'iroqdan keyin yo'q qilinadi: 3 oylik kursda 2027-yil 30-noyabrgacha, 6 oylikda 2028-yil 29-fevralgacha. Uzunroq kurs tanlansa, rozilik varag'idagi muddat ham shunga mos yoziladi. Qo'ng'iroqqa rozi bo'lmaganlarning ismi va telefoni 15-fevralda o'chiriladi (taklif).
+
+Har suhbat boshida hammaga aytiladi: istalgan savolga javob bermasangiz yoki suhbatni to'xtatsangiz, sababi so'ralmaydi. To'xtagan odamning qatoriga «mos emas» yozilmaydi: qator, ism va telefon bilan birga, o'chiriladi.
 
 **Suhbat: har nomzodga bir xil yetti savol.** 1–4-savol javobi «mos», «mos emas» yoki «aniqlanadi» deb belgilanadi.
 

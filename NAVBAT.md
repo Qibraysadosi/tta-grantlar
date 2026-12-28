@@ -82,7 +82,7 @@ Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
 - [!] G6-18 — ariza to'plami: Bandlik vazirligiga nogironligi bor yoshlar loyihasi, 203-son qaror asosida (K02; 68 ball; matn tayyor, hamkor tashkilot va egasi ma'lumoti kerak)
 - [!] G6-19 — ariza to'plami: davlat subsidiyasi, 15-maygacha (K04; 68 ball; matn tayyor, buyurtma yopilishi va egasi ma'lumoti kerak)
 - [!] G6-20 — ariza to'plami: «Yoshlar daftari» jamg'armasi granti, 30-aprelgacha (K12; 71 ball; matn tayyor, uch yosh va tadbirkorlar so'rovi kerak)
-- [ ] G6-21 — to'plam: nogironligi bor yoshlar subsidiyasi (341-son qaror), 10-yanvarga tayyorgarlik (K02)
+- [!] G6-21 — to'plam: nogironligi bor yoshlar subsidiyasi (341-son qaror), 10-yanvar kuni ariza berish rejasi (K02; 70 ball; matn tayyor, koordinator va markaz ma'lumoti kerak)
 - [!] G6-22 — to'plam: «Kelajak kasblari» dasturiga hamkor markazning qo'shilishi (K12, K06; 72 ball; matn tayyor, bitta markaz ma'lumoti kerak)
 - [!] G6-23 — ariza to'plami: BMT Taraqqiyot dasturining kichik grantlari (K03; 67 ball; matn tayyor, besh yillik tajriba dalili va egasi ma'lumoti kerak)
 - [!] G6-24 — ariza to'plami: Xalqaro migratsiya tashkiloti tanlovi (K07; 65 ball; matn tayyor, migratsiya bo'yicha hamkor va egasi ma'lumoti kerak)

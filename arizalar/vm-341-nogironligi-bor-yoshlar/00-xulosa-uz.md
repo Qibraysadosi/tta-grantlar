@@ -7,7 +7,7 @@
 | Asos | [341-son qaror](https://lex.uz/docs/6076304) |
 | Chegara, TAXMINIY | IT, kasb: oyiga 2,2 mln so'm; til: 1,32; jami 22 mln |
 | Muddat | 2027-yil 10-yanvardan; 500 o'rin, kelgan tartibda |
-| Baho | birinchi baho: 63 ball; matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 83 ball (baholovchi hisobi) |
+| Baho | ikkinchi baho: 70 ball (75 kerak); qolgan ball markaz ma'lumotiga bog'liq (to'ldirilsa ≈ 86) |
 
 **Reja (taxmin):** 15 ariza, 12 tasdiq, aralash IT guruhi, darslar 8-fevraldan.
 
@@ -24,14 +24,16 @@
 
 ## Sizdan kerak
 
-1. O'qitish huquqi hujjati: 01, 12-qator; 03, B, 1.2.
-2. Markazning shu qaror bo'yicha natijalari: 03, «Kim nimaga qodir».
-3. Koordinator va o'rinbosar: 03, D1.
+Eng ko'p ball qo'shadiganidan:
+
+1. Markazning shu qaror bo'yicha natijalari va ismsiz hujjatlari: 03, «Kim nimaga qodir».
+2. O'qitish huquqi hujjati (6-yanvargacha): 01, 12-qator; 03, B, 1.2.
+3. Koordinator va o'rinbosar (30-dekabr): 03, D1.
 4. Xona, jihoz, kirish sharoiti: 03, D–D3.
-5. Narx hisobi (3 va 6 oy): 03, A1; 05.
+5. Narx hisobi va pullik tinglovchilar soni (4-yanvar): 03, A1; 05, 1-xulosa.
 6. Nomzodlar soni: 04, 1-qator.
 7. Zaxira va raisning markazdagi vazifasi: 05, 5-xulosa; 09, 19–20.
-8. 30-dekabrda e'lon uchun aloqa: 03, C; 02, «Murojaat».
+8. Aloqa (30-dekabr): 03, C; 02, «Murojaat».
 
 ## Zaif joylari
 
