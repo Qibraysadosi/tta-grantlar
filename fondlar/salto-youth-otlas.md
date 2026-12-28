@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 59
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K12]
 ---
 
@@ -37,13 +38,13 @@ Tashkilotlar va norasmiy guruhlar ro'yxatdan o'ta oladi. O'zbekiston yoki Markaz
 Mablag' bermaydi. Foydasi: sherik tashkilot qidirish, loyihalarni ko'rish, ro'yxatdan o'tgach o'z loyiha g'oyasini joylab sherik so'rash. Foydalanish haqi sahifada ko'rsatilmagan.
 
 ## Qanday ariza beriladi
-Sahifadagi tashkilotni ro'yxatdan o'tkazish havolasi orqali qo'shiladi. Keyin tashkilot qidirish yoki loyihalar sahifasidagi filtrlardan foydalaniladi. Yordam bo'limi bor. Qabul muddati belgilanmagan. Hisobi borlarga o'zgarishlar haqida elektron pochtaga qarash tavsiya etilgan.
+Sahifadagi tashkilotni ro'yxatdan o'tkazish havolasi orqali qo'shiladi. Keyin tashkilot qidirish yoki loyihalar sahifasidagi filtrlardan foydalaniladi. Qabul muddati belgilanmagan. Hisobi borlarga o'zgarishlar haqida elektron pochtaga qarash tavsiya etilgan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 Ko'rilgan sahifada O'zbekiston yoki Markaziy Osiyodan a'zo yoki oluvchi haqida ma'lumot topilmadi.
 
 ## UZTIRA uchun
-K12 (yoshlar bandligi va tadbirkorligi) bo'yicha Erasmus+ yoshlar loyihalariga sherik bo'lish uchun ishlatish mumkin. Vosita yopilishidan oldin uning o'rnini nima egallashini kuzatish kerak; ro'yxatdan o'tish qarori egasida.
+K12 (yoshlar bandligi va tadbirkorligi) bo'yicha xalqaro yoshlar loyihalariga sherik bo'lish uchun ishlatish mumkin. Vosita yopilishidan oldin uning o'rnini nima egallashini kuzatish kerak; ro'yxatdan o'tish qarori egasida.
 
 | Mezon | Ball | Dalil |
 |---|---|---|

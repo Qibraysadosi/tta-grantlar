@@ -21,9 +21,10 @@ manbalar:
   - "https://world-habitat.org/world-habitat-awards/how-to-enter/"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 33
+moslik_bali: 36
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -41,7 +42,7 @@ Bu grant emas, bajarilgan ish uchun mukofot. G'oliblarga oltin, kumush yoki bron
 
 ## Qanday ariza beriladi
 
-Onlayn shakl ingliz, ispan yoki fransuz tilida to'ldiriladi. Arizalar odatda yanvar-mart oylarida qabul qilinadi. Mustaqil mutaxassislar 8–12 finalistni tanlaydi, to'rttagacha loyihaga joyida baholash guruhi boradi, keyin tashqi hakamlar qaror qiladi.
+Onlayn shakl ingliz, ispan yoki fransuz tilida to'ldiriladi. Arizalar har yili yanvar-mart oylarida qabul qilinadi. Mustaqil mutaxassislar 8–12 finalistni tanlaydi, to'rttagacha loyihaga joyida baholash guruhi boradi, keyin tashqi hakamlar qaror qiladi.
 
 Ochilgan sahifa (saqlangan nusxa) 2026-yil mukofotlari haqida. 2027-yilda ochiladigan qabul sanasi rasmiy manbada topilmadi.
 
@@ -59,10 +60,10 @@ Mos konsepsiya yo'q: assotsiatsiyaning uy-joy loyihasi ma'lum emas. Faqat shunda
 | Ariza beruvchi mosligi (20) | 7 | Shart sahifada yozilmagan |
 | Geografiya (15) | 9 | Mamlakat ro'yxati yo'q |
 | Grant hajmi (10) | 5 | Summa sahifada yo'q |
-| Muddat qulayligi (10) | 4 | Keyingi sana aniq emas |
+| Muddat qulayligi (10) | 7 | Har yili yanvar-martda qabul; 2027-yil sanasi kutilmoqda |
 | Yutish ehtimoli (10) | 1 | Xalqaro tanlov, uy-joy tajribasi kerak |
 | Ariza mehnati (5) | 2 | Loyiha natijalarini batafsil bayon qilish kerak |
-| **Jami** | **33** | |
+| **Jami** | **36** | |
 
 ## Xavf va cheklovlar
 

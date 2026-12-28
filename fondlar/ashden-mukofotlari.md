@@ -21,9 +21,10 @@ manbalar:
   - "https://ashden.org/awards/"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 36
+moslik_bali: 43
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K11]
 ---
 
@@ -59,10 +60,10 @@ K11 faqat 2027-yilgi toifalarda ko'nikmalar yo'nalishi bo'lsa mos keladi. 28-yan
 | Ariza beruvchi mosligi (20) | 7 | Shartlar hali e'lon qilinmagan |
 | Geografiya (15) | 6 | Mamlakatlar noma'lum |
 | Grant hajmi (10) | 9 | 25 000 funtgacha (eski ma'lumot) |
-| Muddat qulayligi (10) | 0 | Yopilish sanasi yo'q |
+| Muddat qulayligi (10) | 7 | Har yilgi mukofot; qabul 28-yanvarda ochiladi |
 | Yutish ehtimoli (10) | 1 | Xalqaro raqobat, natija talab qilinishi mumkin |
 | Ariza mehnati (5) | 1 | Portal arizasi (taxminiy) |
-| **Jami** | **36** | |
+| **Jami** | **43** | |
 
 ## Xavf va cheklovlar
 

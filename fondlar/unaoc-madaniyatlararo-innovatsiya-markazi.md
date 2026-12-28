@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 45
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K02, K03]
 ---
 
@@ -33,7 +34,7 @@ BMT Sivilizatsiyalar alyansi (UNAOC) va BMW Group madaniyatlararo muloqot hamda 
 
 ## Kim ariza bera oladi
 
-Ro'yxatdan o'tgan notijorat tashkilotlar, jumladan nodavlat tashkilotlar va kasbiy uyushmalar. 2026-yilgi shart: 2026-yil martigacha kamida 2 yil ishlagan va 2024-yil martigacha notijorat sifatida ro'yxatdan o'tganini tasdiqlagan bo'lishi kerak. Ilgari alyansdan yordam olgan tashkilotlar kira olmaydi.
+Ro'yxatdan o'tgan notijorat tashkilotlar, jumladan nodavlat tashkilotlar va kasbiy uyushmalar. 2026-yilgi shart: 2026-yil martigacha kamida 2 yil ishlagan va 2024-yil martigacha notijorat sifatida ro'yxatdan o'tganini tasdiqlagan bo'lishi kerak. Ilgari alyansdan grant olgan yoki BMW Group'ning madaniyatlararo mukofotini olgan tashkilotlar kira olmaydi.
 
 **Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: bera oladi**, mamlakatlar ro'yxati tekshirilishi kerak.
 

@@ -14,7 +14,7 @@ valyuta: null
 hamkor_moliya: null
 muddat_turi: noaniq
 keyingi_muddat: null
-ariza_tili: [en]
+ariza_tili: [noaniq]
 ariza_usuli: null
 royxatdan_otish: null
 manbalar:
@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 57
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K07, K12]
 ---
 
@@ -39,13 +40,13 @@ Tashkilot biznes uyushmalari, palatalar va institutlar bilan ishlaydi; 2018–20
 Summa yozilmagan. Bizga yaqin qism — CAMEP migratsiya dasturi (2024-yil noyabr): O'zbekiston, Qirg'iziston va Tojikistonda jami 300 nafar, har davlatda 100 nafar qaytgan migrantga murabbiylik qilish ko'zda tutilgan. Paxta klasterlarida shaffoflik va mehnat huquqlari bo'yicha ish ham bor.
 
 ## Qanday ariza beriladi
-Ochiq tanlov va muddat ko'rinmadi. Grant arizasi sahifasini alohida qidirib o'qish kerak.
+Ochiq tanlov va muddat ko'rinmadi. Grant arizasi alohida sahifada, u o'qilmadi.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 O'zbekistonda Amerika savdo palatasi bilan manfaatlarni himoya qilish bo'yicha ishlagan. Paxta yo'nalishida AQSh Mehnat vazirligi dasturida Solidarity Center sherigi. Savdo bo'yicha loyiha AQSh Xalqaro taraqqiyot agentligi (USAID) mablag'iga tayangan; uning hozir davom etishi tasdiqlanmadi.
 
 ## UZTIRA uchun
-K07 va K12 (yoshlar tadbirkorligi) mos: UZTIRA qaytgan migrantlarni topish, o'qitish va murabbiy bilan bog'lashda yordam taklif qilishi mumkin.
+K07 va K12 (yoshlar bandligi va tadbirkorligi) mos: UZTIRA qaytgan migrantlarni topish, o'qitish va murabbiy bilan bog'lashda yordam taklif qilishi mumkin.
 
 | Mezon | Ball | Dalil |
 |---|---|---|

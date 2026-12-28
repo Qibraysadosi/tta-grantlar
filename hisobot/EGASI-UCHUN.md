@@ -26,7 +26,7 @@
 - **Vaqt:** shartnomani ko'rish — 30 daqiqa, hisobotning o'zi — hisobchi bilan 1–2 kun.
 - **Nima ochadi:** davlat granti, davlat subsidiyasi va tashabbusli loyiha yo'lini. Hisobot qabul qilinmasa, uchalasi ham to'silishi mumkin.
 
-To'rtinchi chorak va yil hisoboti Jamoat fondi platformasiga kiritiladi ([nizom bo'yicha](../huquqiy/davlat-grantlari-tartibi.md)). Bugun shartnomadan uch sanani qarang: loyiha tugashi, yakuniy hisobot, ortgan pulni qaytarish. Yakuniy hisobotga 4-banddagi sonlar ham kerak.
+To'rtinchi chorak va yil hisoboti Jamoat fondi platformasiga kiritiladi ([nizom bo'yicha](../huquqiy/davlat-grantlari-tartibi.md)). **[Tayyor qoralama](../tashkilot/namunalar/07-buyurtma-hisoboti.md)** bor: matn va jadvallar yozilgan, sonlarni qo'yasiz. Muddatni uzaytirish murojaati ham shu yerda. Bugun shartnomadan uch sanani qarang: loyiha tugashi, yakuniy hisobot, ortgan pulni qaytarish. Yakuniy hisobotga 4-banddagi sonlar ham kerak.
 
 Loyiha 19-dekabrda tugagan bo'lishi mumkin. Davlat granti qoidasi bilan hisoblasak, yakuniy hisobot 3-yanvarga, ortgan pul 4-yanvarga to'g'ri keladi (taxmin). Ish tugamagan bo'lsa, muddatni uzaytirishni shu hafta platforma orqali so'rang.
 
@@ -79,6 +79,8 @@ Elektron imzo bilan topshirsa bo'ladi. Shu imzo davlat granti platformasiga ham 
 **Nogironligi bor yoshlar (341-son qaror).** Qabul 10-yanvarda, yakshanba kuni ochiladi. Butun mamlakatga yiliga 500 o'rin, kelgan tartibda. Arizani yoshning o'zi topshiradi, unga markaz bilan shartnoma kerak. **30-dekabrda** markazda ishlamaydigan ikki odamni mas'ul qiling va qisqa e'lonni joylang. [Kunma-kun reja, e'lon, varaqa va shartnoma tayyor](../arizalar/vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md)
 
 **«Kelajak kasblari».** Davlat kambag'al oiladagi yoshning kursiga oyiga 1,76 mln so'mgacha to'laydi. Yoshlar ishlari agentligi 2026-yil sentabrda markazlarni hamkorlikka chaqirgan, tugash sanasi yozilmagan. Arizani markaz elektron imzo bilan beradi. Avval bitta markazni tanlang. [Matni tayyor](../arizalar/kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md)
+
+**Yangi: PQ-418-son qaror (2026-yil 10-dekabr).** Reyestrga kirgan nodavlat o'quv markaziga davlat xarajatining bir qismini qaytaradi. Malakani baholash vositalarining 30 foizi, har yo'nalishga 88 mln so'mgacha; xorijiy trener ish haqining 50 foizi. Reyestr tartibi hali ko'rinmadi, taxminan fevral o'rtasida kutiladi. Tartib chiqmaguncha subsidiyaga suyanib jihoz olmang. Markaz hozir uch dalilni tayyorlaydi: o'quv dasturi, baza, o'qituvchilar malakasi. [Batafsil](../fondlar/pq-418-nodavlat-oquv-markazlari.md)
 
 ## 7. «Ayollar daftari» granti: avval bitta qo'ng'iroq
 
@@ -188,6 +190,7 @@ Sanalgan son bo'lmasa, mukofotga topshirmaymiz.
 
 **Fevraldan maygacha:**
 
+- 15-fevral, dushanba — lex.uz va Bandlik vazirligi sahifasi: PQ-418 bo'yicha o'quv markazlari reyestri tartibi chiqdimi ([yozuv](../fondlar/pq-418-nodavlat-oquv-markazlari.md)).
 - 15-fevral, dushanba — [«Yoshlar daftari» granti](../imkoniyatlar/2027-04-30-yoshlar-daftari-loyiha-granti.md) bo'yicha mahalla yoshlar yetakchisidan so'rash. Topshirish — 28-aprel, chorshanba (muddat 30-aprel).
 - Mart — hokimlik va vazirlikka 2028-yilgi ijtimoiy buyurtma uchun mavzu taklifi. Ular buyurtmani 15-maygacha yuboradi.
 - Mart — guvohnoma va ustavning inglizcha tarjimasi.

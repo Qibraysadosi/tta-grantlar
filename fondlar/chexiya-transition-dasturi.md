@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 47
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-Bu Chexiya Tashqi ishlar vazirligining inson huquqlari va demokratiya yo'nalishidagi dasturi. Uning sahifasida joriy tanlovlar ro'yxatiga ishora bor, demak dastur ishlayotgan ko'rinadi. Ustuvor hudud sifatida Sharqiy Yevropa va G'arbiy Bolqon aytilgan; O'zbekiston nomi uchramaydi. Bu dastur elchixonaning [kichik mahalliy loyihalar](chexiya-elchixonasi-kichik-loyihalar.md) yozuvidan alohida.
+Bu Chexiya Tashqi ishlar vazirligining inson huquqlari va demokratiya yo'nalishidagi dasturi. Uning sahifasida joriy tanlovlar ro'yxatiga ishora bor, demak dastur ishlayotgan ko'rinadi. Sahifa oxirgi marta 2025-yil iyulida yangilangan. Ustuvor hudud sifatida Sharqiy Yevropa va G'arbiy Bolqon aytilgan; O'zbekiston nomi uchramaydi. Bu dastur elchixonaning [kichik mahalliy loyihalar](chexiya-elchixonasi-kichik-loyihalar.md) yozuvidan alohida.
 
 ## Kim ariza bera oladi
 

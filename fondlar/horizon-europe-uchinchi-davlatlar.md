@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 41
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -39,7 +40,7 @@ Ro'yxat faqat mamlakat bo'yicha javob beradi. O'zbekiston assotsiatsiyalangan (d
 Summa, o'z hissa va mavzular bu hujjatda yo'q.
 
 ## Qanday ariza beriladi
-Aniq tanlovni Yevropa Komissiyasining moliyalash portalidan tanlash, so'ng Yevropalik yetakchi tashkilot topish kerak. Hozircha muddat belgilanmagan.
+Aniq tanlovni Yevropa Komissiyasining moliyalash portalidan tanlash, so'ng Yevropalik yetakchi tashkilot topish kerak. Bu hujjatda muddat yo'q.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 Hujjatda grant oluvchilar ko'rsatilmaydi.

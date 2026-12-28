@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 36
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01]
 ---
 
@@ -61,7 +62,7 @@ K01 (kasbga o'qitish va ishga joylashtirish) muhtoj oilalar daromadi uchun takli
 | Grant hajmi (10) | 5 | Hajm e'lon qilinmagan |
 | Muddat qulayligi (10) | 3 | Muddat noaniq |
 | Yutish ehtimoli (10) | 2 | Jahon miqyosidagi tashkilot, ochiq tanlov ko'rinmaydi |
-| Ariza mehnati (5) | 3 | Taxminan qisqa konsept yetadi |
+| Ariza mehnati (5) | 3 | Qisqa konsept yetadi (taxmin) |
 | **Jami** | **36** | |
 
 ## Xavf va cheklovlar

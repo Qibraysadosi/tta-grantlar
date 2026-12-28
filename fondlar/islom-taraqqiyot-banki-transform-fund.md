@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 38
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -33,7 +34,7 @@ Transform jamg'armasi — bankning innovatsiya jamg'armasi: yangi g'oya muallifi
 
 ## Kim ariza bera oladi
 
-Platforma foydalanuvchilari orasida innovatorlar, kichik va o'rta korxonalar, xususiy sektor, nodavlat notijorat tashkilotlari (NNT), kompaniyalar va hukumatlar sanalgan. 2020-yilgi tanlov faqat bankka a'zo davlatlar uchun edi. Jamg'arma grantiga NNT alohida ariza bera olishi yozilmagan. **Mahalliy NNT uchun xulosa: noaniq.**
+Platforma foydalanuvchilari orasida innovatorlar, kichik va o'rta korxonalar, xususiy sektor, nodavlat notijorat tashkilotlari (NNT), kompaniyalar va hukumatlar sanalgan. 2020-yilgi tanlov bankka a'zo davlatlarni pandemiyaga tayyorlashga qaratilgan edi. Jamg'arma grantiga NNT alohida ariza bera olishi yozilmagan. **Mahalliy NNT uchun xulosa: noaniq.**
 
 ## Nimani moliyalashtiradi va qancha
 
@@ -55,7 +56,7 @@ Assotsiatsiyaning kasbga o'qitish loyihalari bu dasturga faqat yangi texnologik 
 |---|---|---|
 | Mavzu mosligi (30) | 10 | Faqat keng ma'noda: innovatsiya |
 | Ariza beruvchi mosligi (20) | 7 | NNT foydalanuvchilar orasida; grant sharti noaniq |
-| Geografiya (15) | 9 | 2020-yilgi tanlov a'zo davlatlar uchun; joriy shart yo'q |
+| Geografiya (15) | 9 | 2020-yilgi tanlov a'zo davlatlarga qaratilgan; joriy shart yo'q |
 | Grant hajmi (10) | 5 | E'lon qilinmagan |
 | Muddat qulayligi (10) | 2 | Oxirgi ko'ringan tanlov yopilgan |
 | Yutish ehtimoli (10) | 2 | Ko'p davlatli raqobat |

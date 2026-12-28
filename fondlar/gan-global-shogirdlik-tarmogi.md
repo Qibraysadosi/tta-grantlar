@@ -21,9 +21,10 @@ manbalar:
   - "https://www.gan-global.org/"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 50
+moslik_bali: 52
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K12]
 ---
 
@@ -34,7 +35,7 @@ GAN Global shogirdlik va ish joyida o'qitishni rivojlantiruvchi xalqaro tarmoq. 
 Nodavlat notijorat tashkilot (NNT) yoki o'quv markazi a'zo bo'la olishi alohida aytilmagan. Osiyo bo'limida milliy tarmoq sifatida faqat Armaniston va Turkiya ko'rinadi; O'zbekiston yoki Markaziy Osiyo tarmog'i yo'q. Xulosa: noaniq.
 
 ## Nimani moliyalashtiradi va qancha
-Grant ko'rsatilmagan, a'zolik haqi yozilmagan. A'zolik beradigan narsalar: tengdoshlardan o'rganish, tanilish, shogirdlik kun tartibiga ta'sir, ilg'or tajriba almashish hamda Xalqaro mehnat tashkiloti, Xalqaro ish beruvchilar tashkiloti va Iqtisodiy hamkorlik va taraqqiyot tashkiloti kabi siyosat maydonlarida qatnashish. Muddatli ochiq tanlov yo'q.
+Grant ko'rsatilmagan, a'zolik haqi yozilmagan. A'zolik beradigan narsalar: tengdoshlardan o'rganish, shogirdlik kun tartibiga ta'sir, ilg'or tajriba almashish hamda Xalqaro mehnat tashkiloti, Xalqaro ish beruvchilar tashkiloti va Iqtisodiy hamkorlik va taraqqiyot tashkiloti kabi siyosat maydonlarida qatnashish. Muddatli ochiq tanlov yo'q.
 
 ## Qanday ariza beriladi
 Saytda qo'shilish sahifasiga havola bor, lekin qadamlar bosh sahifada tasvirlanmagan. Ariza shakli, hujjatlar, til va muddat noma'lum. Egasi a'zolik sahifasini o'qib shartlarni aniqlashi mumkin.
@@ -47,16 +48,16 @@ K01 (kasbga o'qitish va ishga joylashtirish) hamda K12 (yoshlar bandligi) mavzul
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 24 | Kasbiy ta'lim va yoshlar bandligiga bevosita mos |
+| Mavzu mosligi (30) | 26 | Kasbiy ta'lim va yoshlar bandligiga bevosita mos |
 | Ariza beruvchi mosligi (20) | 6 | Ish beruvchi va muassasalarga mo'ljallangan, NNT aytilmagan |
 | Geografiya (15) | 5 | Markaziy Osiyo tarmog'i yo'q |
 | Grant hajmi (10) | 5 | Pul beradigan dastur sifatida ko'rilmadi |
 | Muddat qulayligi (10) | 4 | Muddat noaniq |
-| Yutish ehtimoli (10) | 3 | Asosan ish beruvchilarga mo'ljallangan |
+| Yutish ehtimoli (10) | 3 | Ish beruvchilar va muassasalarga mo'ljallangan |
 | Ariza mehnati (5) | 3 | Ariza hajmi noma'lum |
-| **Jami** | **50** | |
+| **Jami** | **52** | |
 
 ## Xavf va cheklovlar
-A'zolik yirik kompaniyalarga mo'ljallangan va haqi yuqori bo'lishi mumkin. Milliy tarmoq ochish alohida hamkorlar va ish beruvchilarni talab qilishi ehtimol.
+A'zolik haqi yuqori bo'lishi mumkin (taxmin). Milliy tarmoq ochish uchun ish beruvchi hamkorlar kerak bo'lishi mumkin (taxmin).
 
 Aniqlash kerak: NNT a'zo bo'la oladimi, a'zolik haqi, O'zbekistonda milliy tarmoq ochish tartibi.

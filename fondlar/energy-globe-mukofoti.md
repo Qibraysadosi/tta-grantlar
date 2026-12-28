@@ -21,9 +21,10 @@ manbalar:
   - "https://www.energyglobe.info/participate"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 51
+moslik_bali: 55
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K11]
 ---
 
@@ -62,10 +63,10 @@ K11 (yashil ko'nikmalar) mos, lekin faqat loyiha amalda bajarilib, natija ko'rsa
 | Ariza beruvchi mosligi (20) | 18 | Nodavlat tashkilotlar aniq aytilgan |
 | Geografiya (15) | 12 | Istalgan mamlakat |
 | Grant hajmi (10) | 5 | Pul bermaydi |
-| Muddat qulayligi (10) | 0 | Muddat ko'rinmadi |
+| Muddat qulayligi (10) | 4 | Muddat noaniq |
 | Yutish ehtimoli (10) | 0 | Jahon miqyosi, bizda ekologik loyiha natijasi ma'lum emas |
 | Ariza mehnati (5) | 4 | Bitta onlayn shakl |
-| **Jami** | **51** | |
+| **Jami** | **55** | |
 
 ## Xavf va cheklovlar
 

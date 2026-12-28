@@ -23,17 +23,18 @@ tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 45
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-AFD Fransiyaning davlat taraqqiyot agentligi. Uning O'zbekiston saytida fuqarolik jamiyati loyihalarini moliyalashtirish tartibi berilgan. Yiliga ikki tanlov e'lon qilinadi: biri Fransiya tashkilotlari, biri hamkor mamlakatlarning mahalliy tashkilotlari uchun.
+AFD Fransiyaning davlat taraqqiyot agentligi. Uning O'zbekiston saytida fuqarolik jamiyati loyihalarini moliyalashtirish tartibi berilgan. Yiliga bir marta ikkita tanlov e'lon qilinadi: biri Fransiya tashkilotlari, biri hamkor mamlakatlarning mahalliy tashkilotlari uchun.
 
 ## Kim ariza bera oladi
 
-Fransiya assotsiatsiyalari, kasaba uyushmalari va jamg'armalari ariza beradi. Mahalliy tashkilot rasmiy taraqqiyot yordami oluvchi mamlakatda bo'lishi kerak. U AFD guruhi moliyalashtirgan va tugagan loyihada kamida bir marta, bevosita yoki fransuz tashkiloti orqali, qatnashgan bo'lishi ham shart.
+Fransiyaning kamida 3 yillik assotsiatsiyalari, kasaba uyushmalari va jamg'armalari ariza beradi. Mahalliy tashkilot rasmiy taraqqiyot yordami oluvchi mamlakatda bo'lishi kerak. U AFD guruhi moliyalashtirgan va tugagan loyihada kamida bir marta, bevosita yoki fransuz tashkiloti orqali, qatnashgan bo'lishi ham shart.
 
 **Mahalliy NNT uchun xulosa: sherik bilan.** UZTIRAda bunday tajriba borligi haqida ma'lumot yo'q, shuning uchun bevosita ariza hozir berolmaydi deb hisoblanadi.
 
@@ -57,7 +58,7 @@ Eng yaqin yo'l: AFD bilan ishlagan fransuz tashkilotining loyihasida kichik sher
 |---|---|---|
 | Mavzu mosligi (30) | 19 | Fuqarolik jamiyati salohiyati bevosita; kasb va bandlik aytilmagan |
 | Ariza beruvchi mosligi (20) | 5 | Faqat sherik orqali |
-| Geografiya (15) | 12 | AFDning O'zbekiston sahifasida berilgan; mamlakat ro'yxati alohida ko'rilmadi |
+| Geografiya (15) | 12 | Rasmiy taraqqiyot yordami oluvchi mamlakatlar; O'zbekiston nomma-nom aytilmagan, sahifa AFDning O'zbekiston saytida |
 | Grant hajmi (10) | 1 | Loyiha qiymati kamida 300 000–500 000 yevro |
 | Muddat qulayligi (10) | 6 | Har yili takrorlanadi, keyingi tur kutilmoqda |
 | Yutish ehtimoli (10) | 1 | Katta byudjet va oldingi tajriba talabi |

@@ -23,15 +23,16 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 49
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K05]
 ---
 
 ## Qisqacha
-WFCP kasb va amaliy ta'lim muassasalari rahbarlarining xalqaro tarmog'i. Sayti ishlayapti; 2026-yilgi «Excellence» mukofotiga nomzod qabul qilish yopilgan. Bu pul beradigan fond emas, a'zolik tarmog'i.
+WFCP kollejlar, politexnikumlar va assotsiatsiyalarning xalqaro tarmog'i. Sayti ishlayapti; 2026-yilgi «Excellence» mukofotiga nomzod qabul qilish yopilgan. Bu pul beradigan fond emas, a'zolik tarmog'i.
 
 ## Kim ariza bera oladi
-Bosh sahifada a'zolik sharti yozilmagan, u alohida «A'zo bo'lish» sahifasiga qoldirilgan va ochilmadi. Nodavlat notijorat tashkilot (NNT) yoki kichik o'quv markazi qabul qilinishi noma'lum. Federatsiya nomida kollej va politexnikumlar turibdi, shuning uchun NNT assotsiatsiyasi uchun xulosa: noaniq.
+Bosh sahifada a'zolik sharti yozilmagan. Nodavlat notijorat tashkilot (NNT) yoki kichik o'quv markazi qabul qilinishi noma'lum. Tarmoqda assotsiatsiyalar ham borligi aytilgan, lekin qaysilari qabul qilinishi yozilmagan. NNT assotsiatsiyasi uchun xulosa: noaniq.
 
 ## Nimani moliyalashtiradi va qancha
 Grant ko'rsatilmagan, a'zolik haqi ham yozilmagan. A'zolikka quyidagilar kirishi aytilgan: ta'lim rahbarlarining jahon tarmog'i, mavzuli ishchi guruhlarda qatnashish, ilg'or tajriba almashish, o'z dasturlarini xalqaro miqyosda ko'rsatish va boshqa a'zolarning bilimidan foydalanish. Sanali ochiq tanlov ko'rinmadi.
@@ -43,7 +44,7 @@ Ariza shakli, tili, hujjatlari va ko'rib chiqish muddati bosh sahifada yo'q. Ega
 Ko'rilgan sahifada O'zbekiston yoki Markaziy Osiyodan a'zo yoki oluvchi haqida ma'lumot topilmadi.
 
 ## UZTIRA uchun
-K01 (kasbga o'qitish) va K05 (malakani tan olish) mavzulari federatsiya faoliyatiga yaqin. Shartlar va haq ma'lum bo'lmaguncha kuzatuvda turishi yetarli; xalqaro sherik topish uchun arzonroq tarmoqlar oldinroq ko'rilsin.
+K01 (kasbga o'qitish) va K05 (malakani tan olish) mavzulari federatsiya faoliyatiga yaqin. Shartlar va haq ma'lum bo'lmaguncha kuzatuvda turishi yetarli.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
@@ -57,6 +58,6 @@ K01 (kasbga o'qitish) va K05 (malakani tan olish) mavzulari federatsiya faoliyat
 | **Jami** | **49** | |
 
 ## Xavf va cheklovlar
-A'zolik haqi yuqori bo'lishi yoki faqat ta'lim muassasalariga berilishi mumkin, buni tekshirmasdan reja qilib bo'lmaydi.
+A'zolik haqi yoki shartlari bizga to'g'ri kelmasligi mumkin, buni tekshirmasdan reja qilib bo'lmaydi.
 
 Aniqlash kerak: kim a'zo bo'la oladi, a'zolik haqi, ariza tartibi, O'zbekistondan a'zo bormi.

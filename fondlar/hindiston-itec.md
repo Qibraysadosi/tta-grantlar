@@ -21,9 +21,10 @@ manbalar:
   - "https://www.eoiminsk.gov.in/page/itec/"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 52
+moslik_bali: 51
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K06]
 ---
 
@@ -41,7 +42,7 @@ Dasturda 161 mamlakat qatnashadi, lekin ro'yxat sahifada yo'q. O'zbekiston kiris
 Hindiston hukumati to'laydi: o'qish, yashash nafaqasi (12 haftagacha kurslarda kuniga 1 500 rupiy, uzunroqlarida 1 200; ovqat ushlanadi), kitob puli, o'quv safarlari, turar joy, borib-kelish aviachiptasi, bepul viza va shoshilinch tibbiy yordam. Surunkali kasalliklar va shaxsiy xizmatlar qoplanmaydi.
 
 ## Qanday ariza beriladi
-itecgoi.in portalida kurs tanlab onlayn ariza beriladi. Bosma ariza mamlakatdagi mas'ul idora tasdig'i bilan Hindiston elchixonasiga boradi. Qat'iy sana yo'q: kurs boshlanishidan 3 oy oldin topshirish ma'qul.
+itecgoi.in portalida, ish beruvchi tashkilot tavsiya qilgan kursga onlayn ariza beriladi. Bosma ariza mamlakatdagi mas'ul idora tasdig'i bilan Hindiston elchixonasiga boradi. Qat'iy sana yo'q: kurs boshlanishidan 3 oy oldin topshirish ma'qul.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 Topilmadi.
@@ -55,10 +56,10 @@ K06 (sun'iy intellekt savodxonligi): o'qituvchilar raqamli mavzudagi kursda mala
 | Ariza beruvchi mosligi (20) | 6 | NNT aytilmagan |
 | Geografiya (15) | 7 | Mamlakatlar ro'yxati ko'rinmadi |
 | Grant hajmi (10) | 9 | Pulsiz resurs: to'liq qoplangan o'qish |
-| Muddat qulayligi (10) | 6 | Kursdan 3 oy oldin; kurslar jadvali noma'lum |
+| Muddat qulayligi (10) | 5 | Qat'iy sana yo'q, kursdan 3 oy oldin topshirish ma'qul; jadval noma'lum |
 | Yutish ehtimoli (10) | 4 | Nomzod tanlanishi kerak |
 | Ariza mehnati (5) | 3 | Onlayn ariza, tasdiq hujjatlari |
-| **Jami** | **52** | |
+| **Jami** | **51** | |
 
 ## Xavf va cheklovlar
 Yosh va tajriba talabi ko'p nomzodni chetlatadi. Stipendiya shaxsga beriladi, tashkilotga emas.

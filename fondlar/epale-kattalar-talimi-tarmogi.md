@@ -21,7 +21,7 @@ manbalar:
   - "https://epale.ec.europa.eu/en"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 39
+moslik_bali: 37
 mehnat_hajmi: past
 holat: yangi
 konsepsiyalar: []
@@ -29,7 +29,7 @@ konsepsiyalar: []
 
 ## Qisqacha
 
-EPALE — Yevropada kattalar ta'limi mutaxassislarining elektron tarmog'i. Grant beradigan dastur sifatida emas, sherik qidirish vositasi sifatida ko'rilyapti. Ochilgan bosh sahifada faqat 2024-yilgi yangiliklar e'loni chiqdi ([EPALE](https://epale.ec.europa.eu/en)), ya'ni sahifaning eski nusxasi bo'lishi mumkin.
+EPALE — nomiga ko'ra, Yevropada kattalar ta'limi uchun elektron platforma. Grant beradigan dastur sifatida emas, sherik qidirish vositasi sifatida ko'rilyapti. Ochilgan bosh sahifada faqat bitta yangiliklar ko'rsatuvi e'loni (2024-yilgi 6-son) chiqdi ([EPALE](https://epale.ec.europa.eu/en)), ya'ni sahifaning eski nusxasi bo'lishi mumkin.
 
 ## Kim ariza bera oladi
 
@@ -60,12 +60,12 @@ Alohida konsepsiya mos emas. Tarmoq ochiq bo'lsa, Erasmus+ kasbiy ta'lim loyihas
 | Geografiya (15) | 5 | Yevropadan tashqaridagilar uchun noaniq |
 | Grant hajmi (10) | 5 | Pul hajmi e'lon qilinmagan |
 | Muddat qulayligi (10) | 5 | Muddat noaniq |
-| Yutish ehtimoli (10) | 5 | Ro'yxatdan o'tish shartlari noma'lum |
-| Ariza mehnati (5) | 4 | Onlayn ro'yxatdan o'tish bo'lishi kutiladi |
-| **Jami** | **39** | |
+| Yutish ehtimoli (10) | 3 | Tanlov ko'rinmadi, shartlar noma'lum |
+| Ariza mehnati (5) | 4 | Onlayn ro'yxatdan o'tish bo'lishi kutiladi (taxmin) |
+| **Jami** | **37** | |
 
 ## Xavf va cheklovlar
 
-Ball asosan dalilsiz.
+Ball asosan dalilsiz, taxminiy.
 
 Aniqlash kerak: a'zolik shartlari; O'zbekiston ishtiroki; sherik qidirish bo'limi; tillar.

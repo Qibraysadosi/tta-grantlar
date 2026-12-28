@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 57
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K04]
 ---
 
@@ -33,7 +34,7 @@ Zoho — mijozlar bazasi, pochta, hisobot kabi onlayn ish dasturlari to'plami. N
 
 ## Kim ariza bera oladi
 
-Ro'yxatdan o'tgan notijorat tashkilotlar. Hindiston, Avstraliya, Yangi Zelandiya, Buyuk Britaniya, AQSh va Kanadadagilar mahalliy hujjat bilan to'g'ridan-to'g'ri ariza beradi. Qolgan davlatlardan TechSoup (notijorat tashkilotlarni tekshiruvchi xalqaro xizmat) tasdiq kodi kerak; TechSoup hamkori yo'q joyda buning imkoni bo'lmasligi mumkin. Boshqa Zoho dasturidan kredit olgan tashkilot qatnasha olmaydi.
+Ro'yxatdan o'tgan notijorat tashkilotlar. Hindiston, Avstraliya, Yangi Zelandiya, Buyuk Britaniya, AQSh va Kanadadagilar mahalliy hujjat bilan to'g'ridan-to'g'ri ariza beradi. Qolgan davlatlardan TechSoup (notijorat tashkilotlarni tekshiruvchi xalqaro xizmat) tasdiq kodi kerak; TechSoup hamkori yo'q joyda buning imkoni bo'lmasligi mumkin. Bu kreditni boshqa Zoho dasturidan olingan kredit bilan qo'shib ishlatib bo'lmaydi.
 
 **Mahalliy NNT uchun xulosa: noaniq** — O'zbekiston uchun TechSoup tasdig'i mavjudligi tekshirilmadi.
 

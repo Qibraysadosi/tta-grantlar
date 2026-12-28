@@ -21,9 +21,10 @@ manbalar:
   - "https://academy.oracle.com/en/oa-web-overview.html"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 58
+moslik_bali: 64
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K08]
 ---
 
@@ -58,14 +59,14 @@ Hamkor o'quv markazi ariza beradi: K01 va K08 kurslariga Java va ma'lumotlar baz
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 20 | Raqamli ko'nikma va ta'limga mos |
+| Mavzu mosligi (30) | 26 | Ikki yo'nalishga bevosita mos: raqamli ko'nikma va ta'lim resurslari |
 | Ariza beruvchi mosligi (20) | 7 | Faqat muassasa va o'qituvchilar; NNT noaniq |
 | Geografiya (15) | 8 | Mamlakatlar ko'rsatilmagan |
 | Grant hajmi (10) | 9 | Pulsiz resurs |
 | Muddat qulayligi (10) | 5 | Muddat haqida yozuv yo'q |
 | Yutish ehtimoli (10) | 6 | Tanlov haqida yozuv yo'q |
 | Ariza mehnati (5) | 3 | A'zolik arizasi va o'qituvchi tayyorlash |
-| **Jami** | **58** | |
+| **Jami** | **64** | |
 
 ## Xavf va cheklovlar
 

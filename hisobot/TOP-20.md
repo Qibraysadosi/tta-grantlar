@@ -92,6 +92,8 @@ Bu pul assotsiatsiyaga emas, o'quv markaziga yoki ish beruvchiga mo'ljallangan. 
 
 **Yangi nomzod, hali raqamsiz: «Kelajak kasblari» (moslik 76 ball).** Davlat kambag'al oiladagi 14–30 yoshli yoshning kasb yoki til kursiga oyiga 1,76 mln so'mgacha, ko'pi bilan 6 oy to'laydi. Pul o'quv markaziga tushadi. Yoshlar ishlari agentligi 2026-yil sentabrda markazlarni hamkorlikka chaqirgan, tugash sanasi yozilmagan. Birinchi qadam — markaz yoshlar.gov.uz ga elektron imzo bilan kirib, ariza beradi. To'siq: markazga talablar e'londa yo'q. 12-raqam ro'yxatdan chiqsa, o'rniga shu kiradi. [Yozuv](../fondlar/kelajak-kasblari-yoshlar-daftari.md)
 
+**Yana bir yangi yo'l: PQ-418-son qaror (moslik 74 ball).** 2026-yil 10-dekabrda chiqqan. Reyestrga kirgan nodavlat o'quv markazi malakani baholash vositalari xarajatining 30 foizini (har yo'nalishga 88 mln so'mgacha), xorijiy trener ish haqining 50 foizini, dastur litsenziyasining 30 foizini qaytarib oladi; o'xshashi bizda ishlab chiqarilmaydigan uskuna bojxona bojidan ozod. Pulni assotsiatsiya emas, markaz oladi. To'siq: reyestr tartibi hali ko'rinmadi, taxminan fevral o'rtasida kutiladi; yangi markaz 18 oyda talabni bajarmasa, imtiyozni qaytaradi. [Yozuv](../fondlar/pq-418-nodavlat-oquv-markazlari.md)
+
 ## C. Bepul resurslar (18–20-raqamlar)
 
 Bepul — faqat litsenziya va reklama. Ishlatish esa pul va vaqt talab qiladi (taxmin):

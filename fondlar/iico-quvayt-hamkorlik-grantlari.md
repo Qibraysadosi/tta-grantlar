@@ -22,9 +22,10 @@ manbalar:
   - "https://www.iico.org/en/news-ar/the-iico-grants-system.-regulating-partnerships-with-field-organizations-in-line-with-the-highest-international-standards.html"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 38
+moslik_bali: 44
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -40,7 +41,7 @@ Hamkor bo'lish uchun Quvayt Tashqi ishlar vazirligining gumanitar ish platformas
 
 ## Nimani moliyalashtiradi va qancha
 
-Grant yo'nalishlari: ta'lim, madaniyat, taraqqiyot, salohiyatni oshirish va ijtimoiy soha. Summa, o'z hissa va mamlakatlar ro'yxati e'lon qilinmagan.
+Grant yo'nalishlari: ta'lim (mehnat bozoriga tayyorlash ham kiradi), madaniyat, taraqqiyot, salohiyatni oshirish va ijtimoiy soha. Summa, o'z hissa va mamlakatlar ro'yxati e'lon qilinmagan.
 
 ## Qanday ariza beriladi
 
@@ -60,14 +61,14 @@ Hozircha mos konsepsiya tanlanmaydi. Avval akkreditatsiyani xorijiy tashkilot ol
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 14 | Ta'lim va salohiyat — keng ma'noda |
+| Mavzu mosligi (30) | 20 | Ta'lim granti odamlarni mehnat bozoriga tayyorlaydi |
 | Ariza beruvchi mosligi (20) | 6 | Quvayt akkreditatsiyasi sharti, tartibi noaniq |
 | Geografiya (15) | 6 | Mamlakatlar ro'yxati yo'q |
 | Grant hajmi (10) | 5 | E'lon qilinmagan |
 | Muddat qulayligi (10) | 4 | Muddat noaniq |
 | Yutish ehtimoli (10) | 2 | Akkreditatsiya va hisobot talabi |
 | Ariza mehnati (5) | 1 | Akkreditatsiya, keyin to'liq ariza |
-| **Jami** | **38** | |
+| **Jami** | **44** | |
 
 ## Xavf va cheklovlar
 

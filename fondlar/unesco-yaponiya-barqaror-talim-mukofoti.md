@@ -21,9 +21,10 @@ manbalar:
   - "https://www.unesco.org/en/prizes/education-sustainable-development"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 45
+moslik_bali: 51
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K11]
 ---
 
@@ -59,10 +60,10 @@ Eng yaqini — K11 (yashil ko'nikmalar): kasbga o'qitishni barqaror rivojlanish 
 | Ariza beruvchi mosligi (20) | 7 | Shart sahifada ko'rinmadi |
 | Geografiya (15) | 7 | Mamlakat cheklovi haqida ma'lumot yo'q |
 | Grant hajmi (10) | 9 | 50 000 dollar |
-| Muddat qulayligi (10) | 0 | Joriy tur sanasi ko'rinmadi |
+| Muddat qulayligi (10) | 6 | Har yili beriladi; keyingi tur sanasi ko'rinmadi |
 | Yutish ehtimoli (10) | 1 | Butun dunyodan uch g'olib |
 | Ariza mehnati (5) | 1 | Mukofot darajasidagi ariza, natija dalillari kerak bo'ladi (taxminiy baho) |
-| **Jami** | **45** | |
+| **Jami** | **51** | |
 
 ## Xavf va cheklovlar
 

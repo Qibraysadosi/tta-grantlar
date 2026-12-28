@@ -23,12 +23,13 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 45
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01]
 ---
 
 ## Qisqacha
-Misereor Germaniyadagi katolik cherkoviga mansub rivojlantirish tashkiloti sifatida tanilgan. Rasmiy sahifasida hamkorlar uchun ariza va hisobot qo'llanmalari turibdi.
+Misereor — Germaniya katolik yepiskoplarining rivojlanish hamkorligi tashkiloti. Rasmiy sahifasida hamkorlar uchun ariza va hisobot qo'llanmalari turibdi.
 
 ## Kim ariza bera oladi
 Sahifa «hamkor tashkilotlar»ga qaratilgan va yangi hamkor bo'lishni taklif qiladi, lekin shartlarni aytmaydi. Afrika, Osiyo, Okeaniya va Lotin Amerikasi tilga olinadi; O'zbekiston va Markaziy Osiyo ko'rinmaydi.
@@ -36,7 +37,7 @@ Sahifa «hamkor tashkilotlar»ga qaratilgan va yangi hamkor bo'lishni taklif qil
 **Mahalliy NNT uchun xulosa: noaniq.**
 
 ## Nimani moliyalashtiradi va qancha
-Hujjatlar orasida kasbiy ta'lim, suv, qurilish va OIV bo'yicha materiallar bor. Grant summasi va o'z hissa talabi ko'rilmadi.
+Hujjatlar orasida kasbiy ta'lim, suv, qurilish va OIV (odam immunitet tanqisligi virusi) bo'yicha materiallar bor; kasbiy ta'limning moliyalashtirish ustuvorliklari hujjati Afrikaga tegishli. Grant summasi va o'z hissa talabi ko'rilmadi.
 
 ## Qanday ariza beriladi
 Mablag' so'rovi bo'yicha qo'llanmaga ko'ra ariza, xarajat va moliyalashtirish rejasi hamda yuridik shaxs ma'lumotlari shakli tayyorlanadi. Sayt ingliz, ispan, portugal, fransuz va nemis tillarida; sanab o'tilgan hujjatlar inglizcha. Muddat ko'rsatilmagan.

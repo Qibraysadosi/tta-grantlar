@@ -23,17 +23,18 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 37
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-Bu Vengriya hukumatining xorijga yordam dasturi. Bosh sahifada to'rt yo'nalish ko'rsatilgan: taraqqiyot, shoshilinch yordam, barqarorlashtirish va tinchlik qurish hamda stipendiya. Sayt loyihalar haqida ma'lumot beradi, ya'ni dastur ishlayotgan ko'rinadi. Quvg'in qilingan nasroniylar va Sahel mintaqasi alohida bo'lim qilingan.
+Bu Vengriya hukumatining xorijga yordam dasturi. Bosh sahifada to'rt yo'nalish ko'rsatilgan: taraqqiyot, shoshilinch yordam, barqarorlashtirish va tinchlik qurish hamda stipendiya. Sahifada 2026-yilgi yangiliklar bor, ya'ni dastur ishlayotgan ko'rinadi. Quvg'in qilingan nasroniylar va Sahel mintaqasi alohida bo'lim qilingan.
 
 ## Kim ariza bera oladi
 
-Kim ariza bera olishi ochilgan sahifada yozilmagan. Arizalar bo'limiga ishora bor, lekin shartlari ko'rilmadi. Mamlakatlar xaritasi matn sifatida o'qilmadi, shuning uchun O'zbekiston bor-yo'qligi bilinmaydi.
+Kim ariza bera olishi ochilgan sahifada yozilmagan. Menyudagi «Applications» havolasi nashrlar sahifasiga olib boradi, ariza shartlari ko'rinmadi. Sahifada O'zbekiston va Markaziy Osiyo tilga olinmagan; mamlakatlarning to'liq ro'yxati ko'rinmadi.
 
 **Mahalliy NNT uchun xulosa: noaniq.** Stipendiya yo'nalishi jismoniy shaxslar uchun, u assotsiatsiyaga tegishli emas.
 

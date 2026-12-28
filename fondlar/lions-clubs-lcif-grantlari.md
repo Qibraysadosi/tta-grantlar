@@ -23,17 +23,18 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 31
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-Lions Clubs tashkilotining jamg'armasi (LCIF) va uyushmasi (LCI) bir nechta grant dasturini yuritadi. Ochilgan [grant turlari sahifasida](https://www.lionsclubs.org/en/start-our-approach/grant-types) grantlar Lions a'zolariga o'z jamoasiga xizmat qilishda yordam berishi aytilgan va klub yoki okrug tilga olingan.
+Lions Clubs tashkilotining jamg'armasi (LCIF) va uyushmasi (LCI) bir nechta grant dasturini yuritadi. Ochilgan [grant turlari sahifasida](https://www.lionsclubs.org/en/start-our-approach/grant-types) grant dasturlari nomlari sanalgan, shartlari esa yo'q.
 
 ## Kim ariza bera oladi
 
-Sahifa Lions klublari va okruglariga qaratilgan. Klubga a'zo bo'lmagan nodavlat notijorat tashkiloti (NNT) ariza bera oladimi yoki yo'qmi, aniq yozilmagan. Taxminan yo'l faqat mahalliy Lions klubi bilan sheriklik orqali ochiladi, lekin bu tasdiqlanmagan. O'zbekistonda Lions klubi borligi tekshirilmadi.
+Sahifada kim ariza bera olishi yozilmagan; grant nomlarida klub va okrug tilga olingan. Klubga a'zo bo'lmagan nodavlat notijorat tashkiloti (NNT) ariza bera oladimi, noma'lum. Yo'l faqat mahalliy Lions klubi bilan sheriklik orqali ochilishi mumkin (taxmin). O'zbekistonda Lions klubi borligi tekshirilmadi.
 
 **Mahalliy NNT uchun xulosa: noaniq.**
 
@@ -58,7 +59,7 @@ Asosiy mavzularimiz (kasbiy ta'lim, bandlik, raqamli ko'nikmalar) grant nomlari 
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 8 | Faqat yoshlar dasturi bilvosita mos |
-| Ariza beruvchi mosligi (20) | 5 | Grantlar Lions klublariga qaratilgan, tashqi NNT uchun shart noaniq |
+| Ariza beruvchi mosligi (20) | 5 | Grant nomlarida klub va okrug bor, tashqi NNT uchun shart noaniq |
 | Geografiya (15) | 6 | Mamlakatlar ko'rsatilmagan |
 | Grant hajmi (10) | 5 | Hajm e'lon qilinmagan |
 | Muddat qulayligi (10) | 4 | Muddat noaniq |
@@ -68,6 +69,6 @@ Asosiy mavzularimiz (kasbiy ta'lim, bandlik, raqamli ko'nikmalar) grant nomlari 
 
 ## Xavf va cheklovlar
 
-Klub sherigisiz ariza qabul qilinmasligi ehtimoli katta. Sherik qidirish vaqt oladi.
+Klub sherigisiz ariza qabul qilinmasligi mumkin (taxmin). Sherik qidirish vaqt oladi.
 
 Aniqlash kerak: tashqi NNT uchun shartlar; O'zbekistonda Lions klubi bormi; grant summalari va muddatlari.

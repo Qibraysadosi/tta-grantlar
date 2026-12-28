@@ -25,6 +25,7 @@ Maqsad: hujjatlar tayyor, bepul vositalar ishlayapti. Hokimlik yoki vazirlikda p
 | [UNESCO-UNEVOC mukofoti](../arizalar/unesco-unevoc-tvet-innovatsiya-mukofoti/00-xulosa-uz.md), 28-fevralgacha, hamkor markaz nomidan | xalqaro tanilish, pul yo'q | 8-yanvarda bir yil sharti, 12-fevralda sonlar bo'yicha qaror; bo'lmasa o'tkazib yuboriladi |
 | Raqamli loyihalar uchun xalqaro [WSIS mukofoti](../arizalar/wsis-mukofotlari/00-xulosa-uz.md), 12-martgacha | xalqaro tanilish, pul yo'q | 26-fevralda sanalgan natija bo'lsa topshiriladi, bo'lmasa o'tkazib yuboriladi |
 | Markazlar orqali: [341-son qaror](../fondlar/vm-341-nogironligi-bor-yoshlar.md), qabul 10-yanvardan; [«Kelajak kasblari»](../fondlar/kelajak-kasblari-yoshlar-daftari.md), chaqiruvda tugash sanasi yo'q | markazda o'qish haqini davlat to'laydi | shartnomalar soni |
+| Markazlar uchun yangi: [PQ-418-son qaror](../fondlar/pq-418-nodavlat-oquv-markazlari.md), 2026-yil 10-dekabr | reyestrga kirgan markazga jihoz, trener va baholash vositasi xarajatining 30–50 foizi, soliq va boj yengilligi | reyestr tartibi chiqqach (fevral o'rtasi, taxmin) markaz ariza beradi |
 
 **Latviya bo'yicha tartib:** arizani Latviya tashkiloti beradi, O'zbekistondan sherik bo'lishi shart. O'tgani 2026-yil 12-fevral – 15-martda bo'lgan. Xatlar 11-yanvarda ketadi, birinchisi O'zbekistondagi loyihaga pul olgan Baltic Education and Development Centre uyushmasiga. To'plam bahosi 67 ball.
 

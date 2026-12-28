@@ -23,12 +23,13 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 54
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K07]
 ---
 
 ## Qisqacha
-Winrock International — AQShning notijorat tashkiloti. O'zbekiston sahifasida bitta loyiha nomi bor: Markaziy Osiyoda xavfsiz migratsiya (Safe Migration in Central Asia). Uning boshlangan va tugagan sanasi yozilmagan, shuning uchun bugun ishlayotgani ham, yakunlangani ham tasdiqlanmadi.
+Winrock International — AQShning notijorat tashkiloti. O'zbekiston sahifasida bitta loyiha nomi bor: Markaziy Osiyoda xavfsiz migratsiya (Safe Migration in Central Asia). Sahifada u faol deb ko'rsatilgan, lekin boshlangan va tugash sanasi yo'q, sahifa esa oxirgi marta 2024-yil mayda o'zgartirilgan. Shuning uchun bugun ishlayotgani tasdiqlanmadi.
 
 ## Kim ariza bera oladi
 Mahalliy NNTlar uchun ariza sharti, subgrant (kichik ichki grant) yoki hamkor tanlovi sahifada yo'q. Loyihaning mahalliy hamkorlari ham nomma-nom aytilmagan.
@@ -59,6 +60,6 @@ K07 (qaytgan migrantlar) mavzusi yaqin: loyiha davom etayotgan bo'lsa, UZTIRA qa
 | **Jami** | **54** | |
 
 ## Xavf va cheklovlar
-Loyiha yakunlangan bo'lishi mumkin, sanasi ko'rinmadi.
+Loyiha yakunlangan bo'lishi mumkin, sahifa eskirgan.
 
 Aniqlash kerak: loyiha muddati va donori; mahalliy hamkorlari; O'zbekistonda hozir faol idorasi.

@@ -11,7 +11,7 @@ ariza_beruvchi_mos: sherik-bilan
 grant_min: 200000
 grant_max: 1000000
 valyuta: EUR
-hamkor_moliya: null
+hamkor_moliya: "Yevropa Ittifoqi 90 foizini moliyalashtiradi"
 muddat_turi: yillik
 keyingi_muddat: 2027-02-09
 ariza_tili: [noaniq]
@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 44
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -38,7 +39,7 @@ Qatnashuvchi oliy ta'lim muassasasi yoki mehnat bozori, ta'lim, o'qitish va yosh
 Konsorsium tarkibi ([qo'llanma](https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-higher-education)):
 
 - bir mamlakat loyihasi: Yevropa Ittifoqi yoki dasturga qo'shilgan kamida 2 mamlakatdan universitetlar va O'zbekistondan kamida 2 universitet;
-- ko'p mamlakat loyihasi: kamida 2 qo'shilmagan mamlakat, har biridan 2 universitet;
+- ko'p mamlakat loyihasi: Yevropa tomonidan shu shart, qo'shilmagan kamida 2 mamlakat va har biridan 2 universitet;
 - qo'shilmagan mamlakatlar tashkilotlari soni Yevropa tomonidan kam bo'lmasligi kerak;
 - uchinchi yo'nalishda ta'lim vazirligi ham qatnashadi.
 
@@ -46,7 +47,7 @@ Konsorsium tarkibi ([qo'llanma](https://erasmus-plus.ec.europa.eu/programme-guid
 
 ## Nimani moliyalashtiradi va qancha
 
-Loyiha hajmi yo'nalishga qarab: yangi va kichik universitetlarni jalb qilish — 200–400 ming yevro; sheriklik orqali o'zgarish — 400–800 ming; tizimli islohot — 600 ming – 1 million. Davomiyligi odatda 24–36 oy, islohot loyihasida 36–48 oy. Mablag' qat'iy umumiy summa tartibida beriladi. Uskuna grantning 35 foizidan, chetga buyurtma 10 foizidan oshmaydi. Sherikka tegadigan ulush konsorsiumda kelishiladi.
+Loyiha hajmi yo'nalishga qarab: yangi va kichik universitetlarni jalb qilish — 200–400 ming yevro; sheriklik orqali o'zgarish — 400–800 ming; tizimli islohot — 600 ming – 1 million. Davomiyligi odatda 24–36 oy, islohot loyihasida 36–48 oy. Mablag' qat'iy umumiy summa tartibida beriladi, moliyalash ulushi 90 foiz. Markaziy Osiyo ustuvorliklari: yashil kelishuv, raqamlashtirish va ish o'rinlari. 6-mintaqadagi tizimli islohot loyihasi Yevropa Ittifoqining «Global Gateway» (xalqaro sarmoya strategiyasi) ustuvorliklariga mos bo'lishi shart. Uskuna grantning 35 foizidan, chetga buyurtma 10 foizidan oshmaydi. Sherikka tegadigan ulush konsorsiumda kelishiladi.
 
 ## Qanday ariza beriladi
 
@@ -79,4 +80,4 @@ Tayyor konsepsiyalardan birortasi universitet loyihasi uchun yozilmagan. UZTIRA 
 
 Kichik tashkilot uchun eng qiyin qismi — universitet sheriklarni qisqa vaqtda topish.
 
-Aniqlash kerak: ariza tili; o'z hissa talabi (ko'rilgan bayonda moliyalash foizi ziddiyatli chiqdi); tashkilot kodi olish tartibi; ustuvor mavzular; dastur ustuvorliklaridagi O'zbekistonga oid cheklovlar.
+Aniqlash kerak: ariza tili; qolgan 10 foizni konsorsiumda kim qoplashi; tashkilot kodi olish tartibi; 6-mintaqa mamlakatlari ro'yxati.

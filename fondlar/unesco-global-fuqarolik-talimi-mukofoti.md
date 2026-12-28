@@ -21,9 +21,10 @@ manbalar:
   - "https://www.unesco.org/en/prizes/global-citizenship-education"
 tekshirilgan: 2026-12-29
 ishonch: orta
-moslik_bali: 47
+moslik_bali: 55
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K04]
 ---
 
@@ -62,13 +63,13 @@ K04 («Hamkorlik maydoni») yoshlar va fuqarolik tashabbuslari bilan ishlaydi, l
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 12 | Fuqarolik ta'limi keng ma'noda; kasb va bandlik yo'q |
-| Ariza beruvchi mosligi (20) | 11 | NNT mumkin, lekin tavsiya va bir yillik ish kerak |
+| Ariza beruvchi mosligi (20) | 11 | NNT mumkin, lekin tavsiya kerak; bir yillik shart hozircha bajarilmaydi |
 | Geografiya (15) | 12 | Cheklov yo'q, O'zbekistonda Milliy komissiya bor |
 | Grant hajmi (10) | 9 | 50 000 dollar |
-| Muddat qulayligi (10) | 1 | Bir yillik shart 2027-yil martgacha bajarilmaydi |
+| Muddat qulayligi (10) | 9 | 23-martgacha 45 kundan ko'p bor |
 | Yutish ehtimoli (10) | 1 | 154 nomzoddan ikkitasi |
 | Ariza mehnati (5) | 1 | Tavsiya, ikki bosqich, natija dalili |
-| **Jami** | **47** | |
+| **Jami** | **55** | |
 
 ## Xavf va cheklovlar
 

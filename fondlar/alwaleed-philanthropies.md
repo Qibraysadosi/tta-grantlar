@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 30
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-Saudiya Arabistonidagi xayriya jamg'armasi. O'zini dunyo bo'ylab loyihalarni boshlaydigan, qo'llab-quvvatlaydigan va hamkorlik qiladigan tashkilot deb ta'riflaydi. «apply-grant» nomli [sahifa](https://alwaleedphilanthropies.org/apply-grant) 2022-yilgi uy-joy kampaniyasi haqidagi maqola bo'lib chiqdi: unda ariza shartlari yo'q.
+Saudiya Arabistonidagi xayriya jamg'armasi. O'zini dunyo bo'ylab loyihalarni boshlaydigan, qo'llab-quvvatlaydigan va hamkorlik qiladigan tashkilot deb ta'riflaydi. «apply-grant» nomli [sahifa](https://alwaleedphilanthropies.org/apply-grant) 2022-yilgi uy-joy va transport kampaniyasi (Saudiya hududlari uchun) haqidagi e'lon bo'lib chiqdi: unda ariza shartlari yo'q.
 
 ## Kim ariza bera oladi
 
@@ -39,7 +40,7 @@ Tashqi tashkilotlar uchun shart topilmadi. Saudiya Arabistonidan tashqaridagi NN
 
 ## Nimani moliyalashtiradi va qancha
 
-Ko'rilgan sahifadagi dastur uy-joyga tegishli va bizning mavzularga kirmaydi. Tashkilotlar uchun summa, o'z hissa va ruxsat etilmagan xarajatlar e'lon qilinganini topmadim.
+Ko'rilgan sahifadagi dastur uy-joy va transportga tegishli va bizning mavzularga kirmaydi. Tashkilotlar uchun summa, o'z hissa va ruxsat etilmagan xarajatlar e'lon qilinganini topmadim.
 
 ## Qanday ariza beriladi
 
@@ -61,7 +62,7 @@ Hozircha mos konsepsiya belgilanmadi: tashqi arizachi uchun yo'l va yo'nalish ko
 | Grant hajmi (10) | 5 | Hajm e'lon qilinmagan |
 | Muddat qulayligi (10) | 0 | Qabul yoki uning takrorlanishi ko'rinmadi |
 | Yutish ehtimoli (10) | 1 | Ochiq tanlov ko'rinmaydi, raqobat jahon miqyosida |
-| Ariza mehnati (5) | 3 | Taxminan qisqa taklif yetadi |
+| Ariza mehnati (5) | 3 | Qisqa taklif yetadi (taxmin) |
 | **Jami** | **30** | |
 
 ## Xavf va cheklovlar

@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 29
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-ADA Avstriya taraqqiyot hamkorligini amalga oshiruvchi agentlik. Saytida tanlovlar va moliyalashtirish yo'llari bo'limlari bor. Ish hududlari ro'yxatida Armaniston, Gruziya, Moldova, Ukraina, G'arbiy Bolqon, Kosovo, Efiopiya, Burkina-Faso, Mozambik, Uganda va Falastin hududlari ko'rsatilgan. O'zbekiston va Markaziy Osiyo bu ro'yxatda yo'q.
+ADA Avstriya taraqqiyot hamkorligini amalga oshiruvchi agentlik. Saytida tanlovlar va moliyalashtirish yo'llari bo'limlari bor. Ish hududlari ro'yxatida Armaniston, Gruziya, Moldova, Ukraina, G'arbiy Bolqon, Kosovo, Efiopiya, Burkina-Faso, Mozambik, Uganda va Falastin hududlari ko'rsatilgan. O'zbekiston va Markaziy Osiyo bu ro'yxatda yo'q, garchi sahifaning umumiy tavsifida Osiyo ham tilga olingan.
 
 ## Kim ariza bera oladi
 
@@ -39,7 +40,7 @@ Mahalliy NNT ariza bera olishi haqidagi shart ochilgan sahifada ko'rinmadi.
 
 ## Nimani moliyalashtiradi va qancha
 
-Grant summasi, mavzulari, muddati, o'z hissa va taqiqlangan xarajatlar bosh sahifada yo'q. Kichik grant chaqirig'i haqida ma'lumot topilmadi. Fuqarolik jamiyati yo'nalishi shartli belgilangan.
+Grant summasi, mavzulari, muddati, o'z hissa va taqiqlangan xarajatlar bosh sahifada yo'q. Kichik grant chaqirig'i haqida ma'lumot topilmadi. Moliyalashtirish bo'limida fuqarolik jamiyati yo'nalishi Avstriya tashkilotlarining xalqaro ishi sifatida nomlangan.
 
 ## Qanday ariza beriladi
 

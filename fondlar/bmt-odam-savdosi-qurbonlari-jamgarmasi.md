@@ -43,7 +43,7 @@ O'tgan (2021-yilgi) turda grant 5 000–20 000 AQSh dollari bo'lgan va tashkilot
 
 ## Qanday ariza beriladi
 
-Asosiy hujjatlar ingliz yoki fransuz tilida; ro'yxatdan o'tish guvohnomasi va moliyaviy hisobotlar asl tilda topshirilishi mumkin. Joriy muddat va shakl noma'lum.
+Asosiy hujjatlar ingliz yoki fransuz tilida; ro'yxatdan o'tish guvohnomasi va moliyaviy hisobotlar asl tilda topshirilishi mumkin. O'tgan turda oxirgi moliya yilining audit qilingan hisoboti so'ralgan; u bo'lmasa, yillik daromadni ko'rsatadigan imzolangan boshqa rasmiy hujjat qabul qilingan. Joriy muddat va shakl noma'lum.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 

@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 45
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-Yevropa tiklanish va taraqqiyot banki (EBRD) fuqarolik jamiyati tashkilotlariga grantga asoslangan dastur yuritadi; unda o'qitish va murabbiylik ham bor. Sahifada yaqin 20 davlatda ishlagani aytiladi. Ochiq tanlov ko'rinmadi.
+Yevropa tiklanish va taraqqiyot banki (EBRD) fuqarolik jamiyati tashkilotlari uchun grantga asoslangan dastur yuritgan; unda o'qitish, murabbiylik va kichik grantlar bor. Sahifada 2013–2018-yillarda yaqin 20 davlatda ishlagani aytiladi. Ma'lumot eski: eng so'nggi loyiha 2017-yil dekabrda tugagan, dastur hozir ishlayotgani tasdiqlanmadi. Ochiq tanlov ko'rinmadi.
 
 ## Kim ariza bera oladi
 
@@ -39,7 +40,7 @@ Aniq shartlar yozilmagan: bank ishlaydigan davlatlardagi turli fuqarolik jamiyat
 
 ## Nimani moliyalashtiradi va qancha
 
-Grant, o'qitish va murabbiylik. Ochiq tanlov summasi e'lon qilinmagan. O'tgan loyihalar byudjeti:
+Grant (jumladan kichik grantlar), o'qitish va murabbiylik. Ochiq tanlov summasi e'lon qilinmagan. O'tgan loyihalar byudjeti:
 
 - Qirg'iziston, uy-joyda energiya tejash: 60 000 va 75 000 yevro (ikki bosqich);
 - Misr, suv va oqova: 210 000 yevro;
@@ -51,7 +52,7 @@ Ariza tartibi, shakl, til va muddat sahifada yo'q. Bankning O'zbekistondagi ofis
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Qirg'izistonda energiya tejash bo'yicha loyiha qo'llangan (yili sahifadan aniqlanmadi).
+Qirg'izistonda energiya tejash bo'yicha loyiha qo'llangan (2013–2015-yillar).
 
 ## UZTIRA uchun
 
@@ -65,12 +66,12 @@ Mos konsepsiya hozircha yo'q: misollar bank sohalari (energiya, suv, boshqaruv) 
 | Grant hajmi (10) | 5 | Ochiq hajm e'lon qilinmagan |
 | Muddat qulayligi (10) | 3 | Muddat noaniq |
 | Yutish ehtimoli (10) | 3 | Mintaqaviy, tanlov tartibi noma'lum |
-| Ariza mehnati (5) | 2 | Tartib noma'lum, to'liq ariza kutiladi |
+| Ariza mehnati (5) | 2 | Tartib noma'lum, to'liq ariza kutiladi (taxmin) |
 | **Jami** | **45** | |
 
 ## Xavf va cheklovlar
 
 - Dastur yo'nalishlari bank loyihalariga bog'liq ko'rinadi.
-- Sahifa saqlangan nusxadan o'qildi, sanasi noma'lum.
+- Sahifa saqlangan nusxadan o'qildi; chop etilgan sanasi yo'q, ma'lumot 2018-yil birinchi choragigacha.
 
 Aniqlash kerak: O'zbekiston kiradimi; ariza tartibi; joriy tanlov bormi; dastur hali davom etyaptimi.

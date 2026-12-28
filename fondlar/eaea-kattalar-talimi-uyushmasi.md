@@ -28,7 +28,7 @@ konsepsiyalar: [K01, K08]
 ---
 
 ## Qisqacha
-EAEA kattalar ta'limi bilan shug'ullanadigan tashkilotlarning Yevropa uyushmasi. Sayti ishlayapti, taqvim bo'limi 2026-yil dekabrni ko'rsatmoqda, lekin unda sanali tadbir yozilmagan. Bu grant beruvchi fond emas, a'zolik tarmog'i sifatida ko'rib chiqildi.
+EAEA kattalar ta'limi bilan shug'ullanadigan tashkilotlarning Yevropa uyushmasi. Sayti ishlayapti: eng so'nggi yangiliklar 2026-yil dekabriga tegishli. Bu grant beruvchi fond emas, a'zolik tarmog'i sifatida ko'rib chiqildi.
 
 ## Kim ariza bera oladi
 Bosh sahifada a'zo bo'lish shartlari yozilmagan. «Nega qo'shilish kerak» va «Qanday qo'shilish mumkin» bo'limlari borligi ko'rindi, ammo ularning matni ochilmadi. Yevropadan tashqaridagi, jumladan Markaziy Osiyodagi tashkilot a'zo bo'la olishi noma'lum. O'zbekistondagi nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.
@@ -37,7 +37,7 @@ Bosh sahifada a'zo bo'lish shartlari yozilmagan. «Nega qo'shilish kerak» va «
 Bosh sahifada grant, mablag' yoki a'zolik haqi miqdori ko'rsatilmagan. A'zolik nima berishi ham sanab o'tilmagan. Sherik topish xizmati yoki sanali ochiq tanlov ko'rinmadi. Shu sababli undan pul kutib bo'lmaydi; foydasi bor bo'lsa, u tajriba almashish va tanilish bo'lishi mumkin, lekin buni alohida tasdiqlash kerak.
 
 ## Qanday ariza beriladi
-Bosh sahifadagi «Qo'shiling» havolalari a'zolik shartlariga emas, kampaniya va sun'iy intellekt markazi sahifalariga olib boradi. A'zolik arizasining shakli, tili, hujjatlari va muddati noma'lum. Egasi keyinroq uyushmaning a'zolik bo'limini o'qib, shartlarni aniqlashi mumkin.
+Bosh sahifada a'zolik qadamlari tasvirlanmagan. A'zolik arizasining shakli, tili, hujjatlari va muddati noma'lum. Egasi keyinroq uyushmaning a'zolik bo'limini o'qib, shartlarni aniqlashi mumkin.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 Ko'rilgan sahifada O'zbekiston yoki Markaziy Osiyodan a'zo yoki oluvchi haqida ma'lumot topilmadi.

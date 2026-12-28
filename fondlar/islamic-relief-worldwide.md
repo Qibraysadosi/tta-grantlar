@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 32
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-Xalqaro musulmon xayriya tashkiloti, favqulodda yordam va taraqqiyot ishlarini olib boradi. 2024-yil bo'yicha [ta'sir hisoboti](https://islamic-relief.org/wp-content/uploads/2025/07/Global-Reach-Impact-and-Learning-Report-2024.pdf) faoliyat davom etayotganini ko'rsatadi. Hisobotda O'zbekiston va Markaziy Osiyo tilga olinmagan.
+Xalqaro musulmon xayriya tashkiloti, favqulodda yordam va taraqqiyot ishlarini olib boradi; sohalari orasida ta'lim hamda oziq-ovqat va tirikchilik ham bor. 2024-yil bo'yicha [ta'sir hisoboti](https://islamic-relief.org/wp-content/uploads/2025/07/Global-Reach-Impact-and-Learning-Report-2024.pdf) faoliyat davom etayotganini ko'rsatadi. Hisobotda O'zbekiston va Markaziy Osiyo tilga olinmagan.
 
 ## Kim ariza bera oladi
 
@@ -55,7 +56,7 @@ Hozircha mos konsepsiya yo'q. Ariza tayyorlash shart emas; O'zbekistonda ish bos
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 8 | Asosan favqulodda yordam va taraqqiyot |
+| Mavzu mosligi (30) | 8 | Asosan yordam ishlari; ta'lim va tirikchilik ham bor |
 | Ariza beruvchi mosligi (20) | 6 | Sheriklik sharti yozilmagan |
 | Geografiya (15) | 5 | 2024-yil hisobotida O'zbekiston yo'q |
 | Grant hajmi (10) | 5 | E'lon qilinmagan |

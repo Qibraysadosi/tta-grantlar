@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 26
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-Yunus Emre instituti inglizcha saytida turk tili imtihoni va madaniy tadbirlar haqida xabar beradi. Tashkilotlar uchun grant yoki tanlov ko'rinmadi, O'zbekistondagi faoliyat ham bosh sahifada tilga olinmagan. Tadbirlar Turkiya, Ozarbayjon va Bruneyda ko'rsatilgan.
+Yunus Emre instituti inglizcha saytida turk tili imtihoni va madaniy tadbirlar haqida xabar beradi. Tashkilotlar uchun grant yoki tanlov ko'rinmadi, O'zbekistondagi faoliyat ham bosh sahifada tilga olinmagan. Tadbirlar Turkiya, Ozarbayjon, Bruney va Yaponiyada ko'rsatilgan.
 
 ## Kim ariza bera oladi
 

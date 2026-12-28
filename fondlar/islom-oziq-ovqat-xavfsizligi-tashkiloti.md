@@ -24,13 +24,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 39
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-Islom hamkorlik tashkiloti (OIC) tizimidagi, oziq-ovqat xavfsizligi bilan shug'ullanadigan davlatlararo tashkilot, qarorgohi Ostonada. O'zbekiston a'zo davlatlar ro'yxatida bor ([rasmiy sayt](https://iofs.org/)). NNTlar uchun grant tanlovi e'lon qilinmagan.
+Islom hamkorlik tashkiloti (OIC) tizimidagi, oziq-ovqat xavfsizligi bilan shug'ullanadigan davlatlararo tashkilot, qarorgohi Ostonada. O'zbekiston a'zo davlatlar ro'yxatida bor (2026-yildan) ([rasmiy sayt](https://iofs.org/)). NNTlar uchun grant tanlovi e'lon qilinmagan.
 
 ## Kim ariza bera oladi
 

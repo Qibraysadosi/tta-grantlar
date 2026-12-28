@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 43
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -33,7 +34,7 @@ GPE davlatlarning ta'lim tizimini moliyalashtiradigan xalqaro hamkorlik; O'zbeki
 
 ## Kim ariza bera oladi
 
-Grantlar tayinlangan grant agentlari orqali boradi: amaldagi ikki grantda bu Islom taraqqiyot banki va Jahon banki. Muvofiqlashtiruvchi — BMT Bolalar jamg'armasi (UNICEF). NNT to'g'ridan-to'g'ri ariza bera olishi haqida ma'lumot yo'q. Mahalliy ta'lim guruhi va fuqarolik jamiyati ishtiroki ham sahifada tilga olinmagan.
+Grantlar tayinlangan grant agentlari orqali boradi: amaldagi ikki grantda bu Islom taraqqiyot banki va Jahon banki. Muvofiqlashtiruvchi — BMT Bolalar jamg'armasi (UNICEF). NNT to'g'ridan-to'g'ri ariza bera olishi haqida ma'lumot yo'q. Mahalliy ta'lim guruhi va O'zbekiston fuqarolik jamiyati ishtiroki ham sahifada tilga olinmagan.
 
 **Mahalliy NNT uchun xulosa: noaniq.**
 

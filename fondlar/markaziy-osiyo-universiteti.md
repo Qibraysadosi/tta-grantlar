@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 36
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -47,7 +48,7 @@ Ko'rilgan sahifada ariza shakli, tili, hujjatlar va muddat yo'q. Ochiq tanlov ko
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Sahifadan: Afg'oniston ayollari uchun bepul onlayn kasbiy kurslar (yili ko'rsatilmagan).
+Sahifadan: Afg'oniston ayollari uchun bepul onlayn kasbiy kurslar (sahifada 2026-yil oktabr tadbirlari qatorida).
 
 ## UZTIRA uchun
 

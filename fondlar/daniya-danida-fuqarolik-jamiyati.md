@@ -21,9 +21,10 @@ manbalar:
   - "https://um.dk/en/danida"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 31
+moslik_bali: 29
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -39,7 +40,7 @@ Fuqarolik jamiyati tashkilotlaridan kim ariza bera olishi ko'rinmadi. Mahalliy x
 
 ## Nimani moliyalashtiradi va qancha
 
-Mavzular, summa, loyiha muddati, o'z hissa va taqiqlangan xarajatlar topilmadi. Kichik grant chaqirig'i ham ko'rinmadi. Fuqarolik jamiyati yo'nalishi nomzod nomidan olingan, sahifa uni tafsilotlamaydi.
+Mavzular, summa, loyiha muddati, o'z hissa va taqiqlangan xarajatlar topilmadi. Kichik grant chaqirig'i ham ko'rinmadi. Fuqarolik jamiyatini qo'llab-quvvatlash haqida ham sahifada so'z yo'q.
 
 ## Qanday ariza beriladi
 
@@ -55,14 +56,14 @@ Hozircha mos konsepsiya belgilanmaydi. Keyingi tekshiruvda tanlovlar va mamlakat
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 10 | Fuqarolik jamiyati keng ma'noda |
+| Mavzu mosligi (30) | 8 | Faqat keng «taraqqiyot» mavzusi ko'rindi |
 | Ariza beruvchi mosligi (20) | 5 | Shart noaniq |
 | Geografiya (15) | 4 | O'zbekiston ko'rinmadi |
 | Grant hajmi (10) | 5 | Hajm ko'rinmadi |
 | Muddat qulayligi (10) | 3 | Muddat noaniq |
 | Yutish ehtimoli (10) | 2 | Jahon miqyosida raqobat (taxmin) |
 | Ariza mehnati (5) | 2 | Shakl ko'rinmadi; davlat agentligi uchun ko'p hujjat deb taxmin qilindi |
-| **Jami** | **31** | |
+| **Jami** | **29** | |
 
 ## Xavf va cheklovlar
 

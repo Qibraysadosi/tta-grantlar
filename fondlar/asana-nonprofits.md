@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 54
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K04]
 ---
 
@@ -33,7 +34,7 @@ Asana — vazifa va loyihalarni jamoada kuzatib boradigan onlayn dastur. Notijor
 
 ## Kim ariza bera oladi
 
-AQShdagi 501(c)(3) maqomli (soliqdan ozod xayriya) tashkilotlar, notijorat maqomli jamoat kutubxonalari va «teng xalqaro maqom»ga ega tashkilotlar. Mamlakatlar ro'yxati yo'q. Shifoxonalar hamda tekshiruvchi tomonning kamsitmaslik qoidalariga to'g'ri kelmaydiganlar chiqarib tashlanadi.
+AQShdagi 501(c)(3) maqomli (soliqdan ozod xayriya) tashkilotlar, notijorat maqomli jamoat kutubxonalari va «teng xalqaro maqom»ga ega tashkilotlar. Mamlakatlar ro'yxati yo'q. Shifoxonalar chiqarib tashlanadi; tekshiruvchi tomonning kamsitmaslik qoidalariga to'g'ri kelmaydiganlar ham o'tmasligi mumkin.
 
 **Mahalliy NNT uchun xulosa: noaniq.** O'zbekistondagi ro'yxatdan o'tish «teng maqom» hisoblanishi yozilmagan.
 

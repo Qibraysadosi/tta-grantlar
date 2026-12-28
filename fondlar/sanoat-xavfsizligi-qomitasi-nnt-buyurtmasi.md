@@ -20,11 +20,12 @@ royxatdan_otish: null
 manbalar:
   - "https://gov.uz/oz/cirns/pages/e-lonlar-va-tenderlar"
   - "https://gov.uz/oz/cirns/pages/about"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 54
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K05]
 ---
 
@@ -37,7 +38,7 @@ Vazirlar Mahkamasi huzuridagi bu qo'mita xavfli ishlab chiqarish, liftlar va att
 | 2025-yil dekabr – 2026-yil yanvar | 30 mln so'm | 2025-yil 20-dekabr – 2026-yil 20-yanvar |
 | 2026-yil yanvar–dekabr | 33 mln so'm | 2026-yil 20-yanvar – 20-dekabr |
 
-**Ikkalasi ham yopilgan** (oxirgisi ikki kun oldin). Yangi e'lon yanvarda chiqishi mumkin (taxmin). Sahifaning faqat qidiruvda chiqqan parchalari ko'rildi: buyurtma mavzusi ko'rinmadi.
+**Ikkalasi ham yopilgan** (oxirgisi 2026-yil 20-dekabrda). Yangi e'lon 20-yanvar atrofida chiqishi mumkin (taxmin, oldingi yilga qarab). Sahifaning faqat qidiruvda chiqqan parchasi ko'rildi: buyurtma mavzusi ko'rinmadi, arizani qo'mitaning jamoatchilik kengashi ko'rib chiqadi.
 
 ## Kim ariza bera oladi
 

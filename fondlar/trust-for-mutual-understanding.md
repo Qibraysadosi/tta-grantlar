@@ -13,7 +13,7 @@ grant_max: null
 valyuta: null
 hamkor_moliya: null
 muddat_turi: yillik
-keyingi_muddat: 2027-05-01
+keyingi_muddat: 2027-05-03
 ariza_tili: [noaniq]
 ariza_usuli: "onlayn portalda qiziqish xati, taklif kelsa to'liq ariza"
 royxatdan_otish: null
@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 43
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -51,7 +52,7 @@ Muddatlar (har yili):
 - xat 1-maygacha, ariza 1-avgustgacha (loyiha yanvardan);
 - xat 1-noyabrgacha, ariza 1-fevralgacha (loyiha iyuldan).
 
-Kun dam olishga to'g'ri kelsa, keyingi ish kuni AQSh sharqiy vaqti bilan 17:00 gacha. Navbatdagi xat muddati — 2027-yil may boshi. Ariza tili yozilmagan.
+Kun dam olish yoki AQSh bayramiga to'g'ri kelsa, keyingi ish kuni AQSh sharqiy vaqti bilan 17:00 gacha. Navbatdagi xat muddati — 2027-yil 3-may (1-may shanba). Ariza tili yozilmagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -74,7 +75,7 @@ Konsepsiya mos emas. Faqat yashil mavzuda AQSh hamkori bilan almashinuv rejasi p
 
 ## Xavf va cheklovlar
 
-- O'zbekiston kirmasa, dastur yopiq.
+- O'zbekiston kirmasa, dastur biz uchun yopiq.
 - Sahifa saqlangan nusxadan o'qildi (2026-yil 28-dekabr).
 
 Aniqlash kerak: O'zbekiston ro'yxatda bormi; kim ariza beradi; grant hajmi; til.

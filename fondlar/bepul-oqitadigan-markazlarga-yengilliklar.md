@@ -31,7 +31,7 @@ konsepsiyalar: [K01, K12]
 
 Bu grant emas, xarajatni kamaytirish yo'li. 2026-yil fevralda ehtiyojmand oilalardagi yoshlarni bepul o'qitadigan markazlarga yengillik beriladigan bo'ldi: yer va mol-mulk solig'idan ozod qilish, kommunal xarajatning yarmini qoplash ([Prezident matbuot xizmati](https://president.uz/oz/lists/view/8967)).
 
-**Qonuniy hujjat topilmadi.** 2026-yil 22-dekabrda bitta qidiruvda tegishli farmon yoki qaror bandi ko'rinmadi, shuning uchun yengillik amalda ishlayotgani tasdiqlanmagan.
+**Qonuniy hujjat topilmadi.** 2026-yil 22-dekabrda bitta qidiruvda tegishli farmon yoki qaror bandi ko'rinmadi, shuning uchun yengillik amalda ishlayotgani tasdiqlanmagan. Keyin chiqqan [PQ-418 yozuvida](pq-418-nodavlat-oquv-markazlari.md) va'dalardan faqat ijtimoiy soliq 1 foiz (olis hudud uchun emas, xorijiy mutaxassis ish haqiga) ko'rindi, yer va mol-mulk solig'idan ozodlik, kommunal xarajatning yarmi, daromad solig'i 7,5 foiz va bino ijaraga beruvchiga yengillik ko'rinmadi.
 
 ## Kim ariza bera oladi
 

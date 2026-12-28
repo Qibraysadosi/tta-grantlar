@@ -23,9 +23,10 @@ manbalar:
   - "https://jobs.unops.org/pages/viewvacancy/VADetails.aspx?id=30343"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 73
+moslik_bali: 74
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K06, K04, K03]
 ---
 
@@ -65,14 +66,14 @@ Hajmi kichik tashkilotga juda mos, O'zbekiston nomma-nom yozilgan. K06 (sun'iy i
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 24 | Raqamlashtirish, ayollar va yoshlar bevosita; lekin siyosat muloqoti, kurs emas |
+| Mavzu mosligi (30) | 26 | Raqamlashtirish, ayollar va yoshlar bevosita; lekin siyosat muloqoti, kurs emas |
 | Ariza beruvchi mosligi (20) | 15 | Ro'yxatdan o'tgan tashkilot; qo'shimcha shartlar ko'rilmagan |
 | Geografiya (15) | 15 | O'zbekiston nomma-nom |
 | Grant hajmi (10) | 9 | 15 000 dollargacha |
-| Muddat qulayligi (10) | 3 | Ikki qabul yopilgan, uchinchisi bo'lishi noaniq |
+| Muddat qulayligi (10) | 2 | Ikki qabul yopilgan, uchinchisi bo'lishi noaniq |
 | Yutish ehtimoli (10) | 4 | Besh davlatga har qabulda taxminan 15 ta grant |
 | Ariza mehnati (5) | 3 | Portal va byudjet; hujjatlar ro'yxati ko'rilmagan |
-| **Jami** | **73** | |
+| **Jami** | **74** | |
 
 ## Xavf va cheklovlar
 

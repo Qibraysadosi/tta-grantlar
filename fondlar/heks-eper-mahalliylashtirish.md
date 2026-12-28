@@ -5,7 +5,7 @@ toifa: F11
 turi: sheriklik
 mamlakat: "Shveytsariya"
 sayt: "https://en.heks.ch/localisation"
-yonalishlar: [fuqarolik-jamiyati, migrantlar, ishsizlar]
+yonalishlar: [fuqarolik-jamiyati, migrantlar]
 geografiya_mos: noaniq
 ariza_beruvchi_mos: noaniq
 grant_min: null
@@ -21,9 +21,10 @@ manbalar:
   - "https://en.heks.ch/localisation"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 42
+moslik_bali: 38
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -36,27 +37,27 @@ Tashkilot asosan mahalliy va milliy tuzilmalar, jumladan NNTlar va jamoa tashkil
 **Mahalliy NNT uchun xulosa: noaniq** (hamkor bo'lish tartibi yozilmagan).
 
 ## Nimani moliyalashtiradi va qancha
-Summa, muddat va o'z hissa talabi ko'rsatilmagan. Bizga yaqin mavzular: "Flight and Migration" (qochqinlar va migratsiya), "Age and Migration" (keksalik va migratsiya), "Work and occupation" (mehnat va bandlik) hamda fuqarolik makonini himoya qilish. Ularning tafsiloti sahifada yo'q.
+Summa, muddat va o'z hissa talabi ko'rsatilmagan. Sahifadagi mavzular: iqlim adolati, yer va oziq-ovqat huquqi, qochqinlik va migratsiya, inklyuziya. Ularning tafsiloti sahifada yo'q.
 
 ## Qanday ariza beriladi
-Ariza shakli ham, tanlov ham yo'q. Sahifada aloqa uchun info@heks.ch manzili va mahalliylashtirish bo'yicha mas'ul Manuel Gysler ko'rsatilgan. Egasi ruxsatisiz hech kimga yozilmaydi.
+Ariza shakli ham, tanlov ham yo'q. Sahifada aloqa uchun mahalliylashtirish bo'yicha aloqa uchun Manuel Gysler (manuel.gysler@eper.ch) ko'rsatilgan. Egasi ruxsatisiz hech kimga yozilmaydi.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
-Topilmadi. Faqat Ukrainada 2022-yildan mahalliylashtirish yondashuvi qo'llanayotgani aytilgan.
+Topilmadi. Faqat Ukrainada 2022-yildan jamoalar o'zi boshqaradigan favqulodda yordam usuli qo'llanayotgani tilga olingan.
 
 ## UZTIRA uchun
 Hozircha mos konsepsiya tanlanmadi: avval tashkilot mintaqada ishlash-ishlamasligini aniqlash kerak. O'zbekistonda dasturi topilsa, qaytgan migrantlarni kasbga o'qitish g'oyasini taklif qilish mumkin.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 18 | Migratsiya, mehnat va fuqarolik makoni mavzulari tilga olingan |
+| Mavzu mosligi (30) | 14 | Migratsiya va inklyuziya faqat keng ma'noda mos |
 | Ariza beruvchi mosligi (20) | 7 | Mahalliy NNTlar bilan ishlaydi, tanlash sharti yo'q |
 | Geografiya (15) | 4 | O'zbekiston ham, Markaziy Osiyo ham aytilmagan |
 | Grant hajmi (10) | 5 | Summa e'lon qilinmagan |
 | Muddat qulayligi (10) | 3 | Qabul muddati yo'q |
 | Yutish ehtimoli (10) | 2 | Xalqaro tashkilot o'zi hamkor tanlaydi |
 | Ariza mehnati (5) | 3 | Aloqa xati va qisqa taqdimot (taxmin) |
-| **Jami** | **42** | |
+| **Jami** | **38** | |
 
 ## Xavf va cheklovlar
 O'zbekistonda vakolatxona yoki loyiha borligi tasdiqlanmadi; hamkorlik umuman bo'lmasligi mumkin.

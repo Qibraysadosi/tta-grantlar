@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 53
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K12]
 ---
 
@@ -33,7 +34,7 @@ Birlashgan Millatlar Tashkiloti (BMT) Sivilizatsiyalar alyansi yoshlar boshqarad
 
 ## Kim ariza bera oladi
 
-11-tur shartlari: ro'yxatdan o'tgan, notijorat, yoshlar boshqaradigan va ruxsat etilgan mamlakatda kamida 2 yil ishlagan tashkilot. Rahbarlik va qaror qabul qiluvchi lavozimlarning ko'pchiligi 18–35 yoshlilarda bo'lishi, loyiha koordinatori ham shu yoshda bo'lishi shart. Milliy yoshlar kengashlari qatnashmaydi. O'zbekiston ro'yxatda bor.
+11-tur shartlari: ro'yxatdan o'tgan, notijorat, yoshlar boshqaradigan va ruxsat etilgan mamlakatda kamida 2 yil ishlagan tashkilot. Rahbarlik va qaror qabul qiluvchi lavozimlarning ko'pchiligi 18–35 yoshlilarda bo'lishi, loyiha koordinatori ham shu yoshda bo'lishi shart. Jamg'armadan oldingi turlarda pul olgan tashkilot qatnasha olmaydi. O'zbekiston ro'yxatda bor.
 
 **Mahalliy NNT uchun xulosa: faqat yoshlar boshqaradigan bo'lsa.**
 
@@ -41,7 +42,7 @@ Birlashgan Millatlar Tashkiloti (BMT) Sivilizatsiyalar alyansi yoshlar boshqarad
 
 Grant 25 000 AQSh dollarigacha (10-turda o'rtacha 15 000). Loyiha 12 oy ichida bajariladi. Xarajatning qariyb 90 foizi bevosita faoliyatga, ko'pi bilan 10 foizi koordinator haqiga. Ofis ijarasi, kommunal to'lov va texnik jihozga berilmaydi.
 
-Mavzular: madaniyat va dinlararo muloqot, yoshlar, tinchlik va xavfsizlik, ayollar, tinchlik va xavfsizlik, zo'ravon ekstremizm va nafrat tilining oldini olish.
+Mavzular: madaniyat va dinlararo muloqot, yoshlar va ayollarning tinchlik hamda xavfsizlikdagi o'rni, zo'ravon ekstremizm va nafrat tilining oldini olish.
 
 ## Qanday ariza beriladi
 

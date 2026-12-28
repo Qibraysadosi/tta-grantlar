@@ -24,7 +24,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 40
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -34,13 +35,13 @@ Jamg'arma raqamli loyihalar tanlovini o'tkazadi. [2025-yilgi g'oliblar xabarida]
 
 ## Kim ariza bera oladi
 
-Rasmiy shart ko'rilmagan. Xabarda a'zo davlatlar sifatida Armaniston, Belarus, Qozog'iston, Qirg'iziston, Rossiya va Tojikiston sanalgan; O'zbekiston yo'q. Keyin holat o'zgargan bo'lishi mumkin: qidiruvda O'zbekiston bilan hamkorlikni kengaytirish haqidagi xabar chiqdi, u ochilmadi.
+Rasmiy shart ko'rilmagan. Xabarda a'zo davlatlar sifatida Armaniston, Belarus, Qozog'iston, Qirg'iziston, Rossiya va Tojikiston sanalgan; O'zbekiston yo'q. Bu 2025-yil iyunidagi ma'lumot; keyingi o'zgarishlar tekshirilmagan.
 
 **Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.**
 
 ## Nimani moliyalashtiradi va qancha
 
-Summa, grant yoki qarz ekani va o'z hissa xabarda yozilmagan. Bankning bosh sahifasi xususiy sektor investitsiya loyihalariga urg'u beradi.
+Summa, grant yoki qarz ekani va o'z hissa xabarda yozilmagan. G'oliblarga bankning loyiha siklida qatnashish imkoni berilishi aytilgan. Bankning bosh sahifasi xususiy sektor investitsiya loyihalariga urg'u beradi.
 
 ## Qanday ariza beriladi
 

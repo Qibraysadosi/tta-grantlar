@@ -126,3 +126,11 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Birinchi tekshiruv: 19 yozuv tasdiqlandi. Navbatda 147 ta.
 - Dars: olti tekshiruvchi yana ruxsat kutib to'xtadi. Sabab topildi: 22-dekabrda yozilgan yozuvlarning havolasi (21 ta). Ular endi qidiruv orqali tekshiriladi, 29-dekabrdagilari sinovda muammosiz ochildi.
 - Veb-so'rovlar: ko'pi bilan 99 (to'xtagan oltitasi to'liq hisoblandi).
+
+## 2026-12-28 21:51–22:00 UTC · asosiy (15-sikl)
+- Birinchi tekshiruv: 91 yozuv mustaqil ochib ko'rildi, 83 tasi tasdiqlandi, 7 tasi chala, 1 tasi (OTB loyihasi) sababi rasmiy sahifada ko'rinmagani uchun qoldirildi. Navbatda 63 ta. Tekshiruvchilar dalilsiz gaplarni olib tashladi, 17 yozuvda ball o'zgardi.
+- Eng muhim topilma: Prezidentning PQ-418-son qarori (2026-yil 10-dekabr) — nodavlat o'quv markazlariga subsidiya va imtiyozlar. Yozuv ochildi (74 ball), hisobotlarga kiritildi. Eski «yengilliklar» yozuvini tekshirayotganda chiqdi.
+- Yangi: «Hamkorlik maydoni» hisobotining tayyor qoralamasi (`tashkilot/namunalar/07-buyurtma-hisoboti.md`), muddati 5-yanvar.
+- «Ijodga investitsiya» jamg'armasi mos emas deb belgilandi: rasmiy platformada u sarmoya, grant emas (TZ 3.4).
+- Ikkinchi tekshiruv (G3-01) uchun alohida topshiriq yozildi.
+- Veb-so'rovlar: 99.

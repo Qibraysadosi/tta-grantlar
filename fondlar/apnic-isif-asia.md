@@ -21,9 +21,10 @@ manbalar:
   - "https://apnic.foundation/isif-asia/apply-for-funding/"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 50
+moslik_bali: 49
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K06, K02]
 ---
 
@@ -65,10 +66,10 @@ K06 (sun'iy intellekt savodxonligi) va K02 bilan qisman bog'lanadi, lekin dastur
 | Ariza beruvchi mosligi (20) | 8 | Mintaqa sharti noaniq |
 | Geografiya (15) | 5 | Iqtisodiyotlar ro'yxati ko'rinmadi |
 | Grant hajmi (10) | 9 | Eng kichigi 30 000 dollar |
-| Muddat qulayligi (10) | 3 | Keyingi tur noma'lum |
+| Muddat qulayligi (10) | 2 | 2025-yilgi tur yopilgan, keyingisi noma'lum |
 | Yutish ehtimoli (10) | 3 | Mintaqaviy raqobat |
 | Ariza mehnati (5) | 2 | To'liq ariza |
-| **Jami** | **50** | |
+| **Jami** | **49** | |
 
 ## Xavf va cheklovlar
 

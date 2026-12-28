@@ -1,21 +1,22 @@
 # HOLAT — UZTIRA grant va donorlar
-Yangilandi: 2026-12-29 02:48 (Toshkent) · Ishchi: asosiy
+Yangilandi: 2026-12-29 02:56 (Toshkent) · Ishchi: asosiy
 
 ## Bir qarashda
 - Bajarildi: 31 / 78 band (40%); yana 30 tasining matni tayyor, sizdagi ma'lumot kutilyapti (jami 78%)
 - Oxirgi 12 soatda: 0 band va 17 ta ariza to'plami (matni tayyor)
-- Hozir: fondlar bazasi 307 yozuv; har biri mustaqil tekshirilyapti, 147 tasi navbatda
+- Hozir: fondlar bazasi 308 yozuv, 245 tasi mustaqil tekshirilgan; keyin eng yaxshi 100 tasi ikkinchi marta ko'riladi
 
 ## Ko'rishga tayyor
 - **[Ariza to'plamlari jadvali](arizalar/README.md)** — 30 ta, sanasi bo'yicha: qancha, qaysi kun, sizning birinchi ishingiz. Har biri mustaqil baholangan. Inglizcha xatlarning [o'zbekcha matni](arizalar/XATLAR-OZBEKCHA.md) ham bor
 - **[Nogironligi bor yoshlar subsidiyasi, 10-yanvar](arizalar/vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md)** — kunma-kun reja, e'lon, varaqa va shartnoma qolipi; ish 30-dekabrdan boshlanadi
 - **[Siz uchun 15 harakat](hisobot/EGASI-UCHUN.md)** — muhimlik tartibida, sanalari bilan
 - **[TOP-20](hisobot/TOP-20.md)** va **[12 oylik strategiya](hisobot/STRATEGIYA.md)** — nima beradi, qachon, nima to'sadi
-- [Fondlar bazasi](fondlar/_INDEKS.md) — 307 yozuv, yarmi hali mustaqil tekshirilmagan · [har loyihaga mos fondlar](hisobot/MOS-FONDLAR.md) · [kim bilan sherik bo'lish mumkin](hisobot/SHERIKLAR-XARITASI.md) · [ochiq tanlovlar taqvimi](imkoniyatlar/TAQVIM.md) · [12 loyiha konsepsiyasi](konsepsiyalar/README.md) · [tayyor shakllar](tashkilot/namunalar/README.md) · [davlat tanlovlari tartibi](huquqiy/davlat-grantlari-tartibi.md)
+- **Yangi: [PQ-418-son qaror](fondlar/pq-418-nodavlat-oquv-markazlari.md)** (2026-yil 10-dekabr) — nodavlat o'quv markaziga davlat xarajatning 30–50 foizini qaytaradi; reyestr tartibi fevralda kutiladi (taxmin)
+- [Fondlar bazasi](fondlar/_INDEKS.md) — 308 yozuv, 245 tasi mustaqil tekshirilgan · [har loyihaga mos fondlar](hisobot/MOS-FONDLAR.md) · [kim bilan sherik bo'lish mumkin](hisobot/SHERIKLAR-XARITASI.md) · [ochiq tanlovlar taqvimi](imkoniyatlar/TAQVIM.md) · [12 loyiha konsepsiyasi](konsepsiyalar/README.md) · [tayyor shakllar](tashkilot/namunalar/README.md) · [davlat tanlovlari tartibi](huquqiy/davlat-grantlari-tartibi.md)
 
 ## Sizdan kerak
 1. **30-dekabr, chorshanba, ikki ish.** (a) Nogironligi bor yoshlar subsidiyasi uchun mas'ul odam va uning o'rinbosarini tayinlang, qisqa e'lonni joylang ([reja](arizalar/vm-341-nogironligi-bor-yoshlar/06-ish-rejasi.md)). (b) Tuman xotin-qizlar bo'limiga bitta qo'ng'iroq: «Ayollar daftari» grantiga 2027-yilda pul bormi, tashkilot qatnasha oladimi ([22-savol](SAVOLLAR.md))
-2. **31-dekabrgacha tayyor, 5-yanvargacha topshirilsin:** «Hamkorlik maydoni» buyurtmasining to'rtinchi chorak va yillik hisoboti ([yo'riqnoma](huquqiy/davlat-grantlari-tartibi.md)). Shartnomadan uch sanani qarang: tugash, yakuniy hisobot, ortgan pulni qaytarish ([2-savol](SAVOLLAR.md))
+2. **31-dekabrgacha tayyor, 5-yanvargacha topshirilsin:** «Hamkorlik maydoni» buyurtmasining to'rtinchi chorak va yillik hisoboti. **[Tayyor qoralama](tashkilot/namunalar/07-buyurtma-hisoboti.md)**: sonlarni qo'yasiz ([tartibi](huquqiy/davlat-grantlari-tartibi.md)). Shartnomadan uch sanani qarang: tugash, yakuniy hisobot, ortgan pulni qaytarish ([2-savol](SAVOLLAR.md))
 3. **5-yanvargacha bitta qaror:** Yevropa Ittifoqi tanlovida (29-yanvar) sherik izlaymizmi. Vaqt boy berildi, ehtimoli past. «Yo'q» bo'lsa, matn keyingi tanlovga qoladi ([xulosa](arizalar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md))
 4. **8-yanvargacha [sakkizta javob](SAVOLLAR.md):** ko'p arizaga taxminan 4–8 ball qo'shadi. Chatga yozsangiz ham bo'ladi. Keyin [to'ldirish varag'i](tashkilot/toldirish-varagi.md): 40 ta qisqa savol, javoblar hamma arizaga birdan tarqatiladi
 5. **Ish yakunida:** taxminiy 29 ta sonning anig'i ([jadval](tashkilot/aniq-malumotlar.md)). Hozir ular o'ylab topilgan namuna, har birida `TAXMIN` belgisi bor; ariza shu holda yuborilmaydi

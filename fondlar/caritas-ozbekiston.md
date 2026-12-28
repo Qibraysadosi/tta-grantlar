@@ -23,12 +23,13 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 41
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
-Caritas O'zbekiston — Caritas Internationalis va Caritas Asia tarmog'iga mansub cherkovga bog'liq xayriya tashkiloti, 2002-yildan ishlay boshlagan. Sahifaga ko'ra, diniy tashkilotlar qattiq tartibga solingani uchun u cherkov jamoalarida kichik hajmda, ko'zga tashlanmasdan faoliyat yuritgan. Sahifada sana yo'q, shu sababli bugungi holati tasdiqlanmadi.
+Caritas O'zbekiston — Caritas Internationalis va Caritas Asia tarmog'iga mansub cherkovga bog'liq xayriya tashkiloti, 2002-yildan ishlay boshlagan. Sahifaga ko'ra, diniy tashkilotlar qattiq tartibga solingani uchun u cherkov jamoalarida kichik hajmda, ko'zga tashlanmasdan faoliyat yuritgan. Sahifa matnida mamlakat ma'lumotining sanasi yo'q, shu sababli bugungi holati tasdiqlanmadi.
 
 ## Kim ariza bera oladi
 Bu donor emas, o'zi xizmat ko'rsatuvchi tashkilot. Boshqa NNTlar uchun grant yoki sheriklik sharti yozilmagan.

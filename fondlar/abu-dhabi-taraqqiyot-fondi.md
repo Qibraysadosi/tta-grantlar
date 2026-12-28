@@ -13,9 +13,10 @@ manbalar:
 tekshirilgan: 2026-12-29
 ishonch: orta
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: null
 ---
 
 ## Qisqacha
 
-Fond rivojlanayotgan davlatlar hukumatlariga imtiyozli qarz beradi va davlat grantlarini boshqaradi, shuningdek investitsiya qiladi va Amirliklar kompaniyalari eksportini moliyalaydi ([rasmiy sayt](https://www.adfd.ae/en)). Sanab o'tilgan oluvchilar orasida nodavlat notijorat tashkiloti yo'q, shuning uchun assotsiatsiya ariza beradigan yo'l ko'rinmaydi.
+Fond rivojlanayotgan davlatlardagi infratuzilma loyihalariga imtiyozli qarz beradi, hukumat grantlarini boshqaradi, investitsiya qiladi va Amirliklar kompaniyalari eksportini moliyalaydi ([rasmiy sayt](https://www.adfd.ae/en)). Bu qarz va investitsiya dasturi, sahifada nodavlat notijorat tashkiloti ham, ariza tartibi ham tilga olinmagan.

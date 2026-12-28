@@ -22,14 +22,15 @@ manbalar:
   - "https://visegradfund.org/faq_themes/grant-schemes-and-eligibility"
 tekshirilgan: 2026-12-29
 ishonch: orta
-moslik_bali: 43
+moslik_bali: 47
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
-Jamg'arma to'rt Markaziy Yevropa davlati tashkilotlarining qo'shma loyihalarini moliyalashtiradi. Dastur ishlayapti: keyingi qabul 2027-yil 1-yanvarda ochilib, 1-fevral tush vaqtida yopiladi; natija 30-aprelda chiqadi.
+Jamg'arma to'rt Markaziy Yevropa davlati tashkilotlarining qo'shma loyihalarini moliyalashtiradi. Dastur ishlayapti: keyingi qabul 2027-yil 1-yanvarda ochilib, 1-fevral soat 12:00 da (Markaziy Yevropa vaqti) yopiladi; natija 30-aprelda chiqadi.
 
 ## Kim ariza bera oladi
 Loyihada kamida uchta Vishegrad davlatidan tashkilot bo'lishi shart (chegaraoldi loyihada ikkita qo'shni davlat yetadi). Savol-javob sahifasiga ko'ra, istalgan mamlakatdagi nodavlat yuridik shaxs sheriklik shartlari bajarilsa ariza berishi yoki sherik bo'lishi mumkin. Jismoniy shaxslar, davlat boshqaruvi idoralari va yakka tadbirkorlar qatnashmaydi. Alohida Visegrad+ yo'nalishi Sharqiy sheriklik va G'arbiy Bolqon uchun; Markaziy Osiyo u ro'yxatda yo'q.
@@ -37,7 +38,7 @@ Loyihada kamida uchta Vishegrad davlatidan tashkilot bo'lishi shart (chegaraoldi
 **Mahalliy NNT uchun xulosa: faqat sherik bilan (Vishegrad davlatlari tashkilotlari yetakchiligida).**
 
 ## Nimani moliyalashtiradi va qancha
-Xarajatning 100 foizigacha qoplanishi mumkin, shu jumladan 15 foiz ustama xarajat. Loyiha 18 oygacha. Grant summasi ochilgan sahifalarda ko'rsatilmagan.
+Xarajatning 100 foizigacha qoplanishi mumkin, shu jumladan 15 foiz ustama xarajat. Visegrad Grant loyihasi 18 oygacha, strategik grant 12–36 oy. Qat'iy yuqori chegara yo'q, o'rtacha byudjet 30 000 yevrodan oshmaydi.
 
 ## Qanday ariza beriladi
 Ariza My Visegrad portalida topshiriladi. Qabullar yiliga uch marta: 1-fevral, 1-iyun va 1-oktabrda yopiladi. Har g'oya bo'yicha muddatdan 14 kun oldingacha ikkitagacha maslahat olish mumkin.
@@ -53,13 +54,13 @@ Hozircha past ustuvorlik. Polsha, Chexiya, Slovakiya yoki Vengriyadan sheriklar 
 | Mavzu mosligi (30) | 12 | Ochilgan sahifalarda mavzular ro'yxati ko'rilmadi; faqat keng hamkorlik loyihalari |
 | Ariza beruvchi mosligi (20) | 8 | Faqat Vishegrad sheriklari bor konsorsiumda |
 | Geografiya (15) | 11 | Istalgan mamlakatdagi nodavlat tashkilot sherik bo'la oladi |
-| Grant hajmi (10) | 5 | Summa ko'rilmadi |
+| Grant hajmi (10) | 9 | O'rtacha byudjet 30 000 yevrogacha |
 | Muddat qulayligi (10) | 4 | Muddatga 34 kun |
 | Yutish ehtimoli (10) | 3 | Mintaqaviy raqobat |
 | Ariza mehnati (5) | 0 | Konsorsium tuzish kerak |
-| **Jami** | **43** | |
+| **Jami** | **47** | |
 
 ## Xavf va cheklovlar
 Uchta Vishegrad sherigi bo'lmasa ariza berib bo'lmaydi. O'zbekiston tashkiloti byudjetdan qancha olishi noma'lum.
 
-Aniqlash kerak: grant summasi; mavzular; ariza tili; Vishegrad+ dan tashqaridagi sherikning xarajat qoidasi; muddat soatining vaqt mintaqasi.
+Aniqlash kerak: mavzular; ariza tili; Vishegrad+ dan tashqaridagi sherikning xarajat qoidasi.

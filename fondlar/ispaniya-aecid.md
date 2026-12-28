@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 30
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-AECID Ispaniyaning rasmiy yordam agentligi. Bosh sahifada NNT va universitetlar sherik sifatida tilga olingan, yangiliklar, tender va ish e'lonlari bor. Ko'ringan stipendiya e'lonlari 2023-yilga tegishli.
+AECID Ispaniyaning rasmiy yordam agentligi. Bosh sahifada NNT va universitetlar sherik sifatida tilga olingan, yangiliklar, tender va ish e'lonlari bor. Yangiliklar 2026-yil dekabrigacha yangilangan, ko'ringan stipendiya e'lonlari esa 2023-yilga tegishli.
 
 ## Kim ariza bera oladi
 

@@ -21,9 +21,10 @@ manbalar:
   - "https://www.sequa.de/en/news/uzbekistan-second-phase-of-bsw-cciu-partnership-launched/"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 53
+moslik_bali: 56
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K12]
 ---
 
@@ -47,14 +48,14 @@ K01 (kasbga o'qitish) va K12 (yoshlar bandligi) bilan mavzu jihatdan yaqin: kasb
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 23 | Kasbiy ta'lim va yoshlarni kasbga yo'naltirishga mos |
+| Mavzu mosligi (30) | 26 | Kasbiy ta'lim va yoshlarni kasbga yo'naltirishga mos |
 | Ariza beruvchi mosligi (20) | 5 | Faqat ikki hamkor nomlangan, tashqi qatnashish noaniq |
 | Geografiya (15) | 15 | Loyiha aynan O'zbekistonda |
 | Grant hajmi (10) | 5 | Pul beradigan dastur sifatida ko'rilmadi |
 | Muddat qulayligi (10) | 3 | Qabul muddati yo'q |
 | Yutish ehtimoli (10) | 1 | Ochiq tanlov ko'rinmadi |
 | Ariza mehnati (5) | 1 | Alohida kelishuv va uzoq muzokara kerak bo'lishi mumkin |
-| **Jami** | **53** | |
+| **Jami** | **56** | |
 
 ## Xavf va cheklovlar
 Loyiha yopiq ikki tomonlama kelishuv bo'lib, uchinchi tashkilot uchun joy bo'lmasligi mumkin.

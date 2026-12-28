@@ -22,11 +22,12 @@ manbalar:
   - "https://aileaders.uz/courses"
   - "https://gov.uz/oz/digital/news/view/160753"
   - "https://lex.uz/uz/docs/-7963118"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 74
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K06, K02, K08]
 ---
 
@@ -39,14 +40,14 @@ Asosi — Vazirlar Mahkamasining [849-son qarori](https://lex.uz/uz/docs/-796311
 ## Kim ariza bera oladi
 
 - **Kurslar:** yoshlar mustaqil o'qiydi. Tashkilot uchun alohida shart ko'rinmadi; saytda «Hamkorlik» bo'limi bor, mazmuni ko'rilmagan.
-- **Milliy tanlov** (har yili): faol yoshlar, o'qituvchilar, maktablar va oliygohlar taqdirlanadi. Nodavlat o'quv markazi yoki nodavlat notijorat tashkilot (NNT) uchun yo'nalish ko'rinmadi.
+- **Milliy tanlov** (har yili): faol yoshlar, o'qituvchilar, ikki maktab va uch oliy ta'lim tashkiloti taqdirlanadi. Nodavlat o'quv markazi yoki nodavlat notijorat tashkilot (NNT) uchun yo'nalish yo'q.
 
 **Mahalliy NNT uchun xulosa:** kurslardan foydalansa bo'ladi, tanlovda qatnashishi tasdiqlanmagan.
 
 ## Nimani moliyalashtiradi va qancha
 
 - **Kurslar va sertifikat:** bepul.
-- **Tanlov mukofotlari:** 100 o'qituvchiga 1 000 dollardan, yoshlarga noutbuk; oliygohlarga 2026-yilda 25, 50 va 100 mln so'm berilgan ([sayt](https://aileaders.uz/home)).
+- **Tanlov mukofotlari:** 100 o'qituvchiga 1 000 dollardan, 500 yoshga sovg'a, ikki maktabga elektromobil; oliygohlarga 2026-yilda 25, 50 va 100 mln so'm berilgan ([sayt](https://aileaders.uz/home), [849-son qaror](https://lex.uz/uz/docs/-7963118)).
 
 ## Qanday ariza beriladi
 

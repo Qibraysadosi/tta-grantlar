@@ -21,9 +21,10 @@ manbalar:
   - "https://bengo.engagement-global.de/"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 56
+moslik_bali: 55
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01]
 ---
 
@@ -47,7 +48,7 @@ Taraqqiyot sohasidagi xorij loyihalari. Birinchi marta ariza berayotgan nemis ta
 2. Loyiha birga yoziladi.
 3. Nemis tomoni FöPro orqali topshiradi.
 
-Muddatlar alohida sahifada, u ochilmadi.
+Yangi loyiha arizasining muddati topilmadi.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -62,14 +63,14 @@ K01 (kasbga o'qitish va ishga joylashtirish) mos kelishi mumkin. Avval ikki nemi
 | Mavzu mosligi (30) | 14 | Umumiy taraqqiyot loyihalari; aniq mavzu ro'yxati ko'rilmadi |
 | Ariza beruvchi mosligi (20) | 9 | Faqat nemis sherik orqali |
 | Geografiya (15) | 14 | O'zbekiston bengo mamlakatlar ro'yxatida bor |
-| Grant hajmi (10) | 9 | Birinchi loyiha 50 000 yevrogacha |
+| Grant hajmi (10) | 8 | 50 000 yevrogacha, ya'ni 50 000 dollardan biroz yuqori |
 | Muddat qulayligi (10) | 5 | Muddat ko'rilmadi |
 | Yutish ehtimoli (10) | 4 | Sherik topilishiga bog'liq |
 | Ariza mehnati (5) | 1 | To'liq ariza va sherik bilan tayyorgarlik |
-| **Jami** | **56** | |
+| **Jami** | **55** | |
 
 ## Xavf va cheklovlar
 
-Nemis tashkiloti topilmasa, yo'l yopiq. Sahifaning birinchi qismi o'qildi.
+Nemis tashkiloti topilmasa, yo'l yopiq.
 
 Aniqlash kerak: sherik talablari; o'z hissa; muddatlar; Sagart va SODI yo'nalishi va aloqa tartibi; ariza tili.

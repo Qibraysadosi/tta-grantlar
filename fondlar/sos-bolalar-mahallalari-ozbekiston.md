@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 53
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K12, K01]
 ---
 
 ## Qisqacha
 
-SOS bolalar mahallalari ota-ona qaramog'isiz qolgan yoki shu xavf ostidagi bolalar, oilalar va yoshlarga yordam beradi. O'zbekistonda 1996-yildan, Xorazmda 2010-yildan ishlaydi; 2020-yil noyabrda davlatning muassasalardan voz kechish islohotida strategik sherik bo'lgan ([SOS Lyuksemburg sahifasi](https://sosve.lu/en/location/usbekistan/)). Bu grant beruvchi fond sifatida emas, o'zi xizmat ko'rsatuvchi tashkilot sifatida ko'ringan.
+SOS bolalar mahallalari ota-ona qaramog'isiz qolgan yoki shu xavf ostidagi bolalar, oilalar va yoshlarga yordam beradi. O'zbekistonda 1996-yildan, Xorazmda 2010-yildan ishlaydi; 2020-yil noyabrda davlatning 2019–2023-yillarga mo'ljallangan muassasalardan voz kechish islohotida strategik sherik maqomini olgan ([SOS Lyuksemburg sahifasi](https://sosve.lu/en/location/usbekistan/)). Bu grant beruvchi fond sifatida emas, o'zi xizmat ko'rsatuvchi tashkilot sifatida ko'ringan.
 
 ## Kim ariza bera oladi
 
