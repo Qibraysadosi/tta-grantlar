@@ -1,13 +1,13 @@
 {
-  "ball": 58,
+  "ball": 61,
   "hukm": "otmadi",
   "mezonlar": {
-    "moslik": 14,
+    "moslik": 15,
     "muammo": 5,
-    "yondashuv": 13,
+    "yondashuv": 14,
     "salohiyat": 4,
     "tasir": 8,
-    "byudjet": 6,
+    "byudjet": 7,
     "monitoring": 4,
     "shakl": 4
   },
@@ -18,88 +18,65 @@
     "shakl": true
   },
   "kuchli_tomonlar": [
-    "Elektr kasbi, kam ta'minlangan yoshlar va yashil ko'nikma fond mavzulariga mos; 36 oylik, qaror nuqtali reja",
-    "Xavfsizlik qoidalarining asosiysi aniq: xatosiz sinov, tarmoqqa ulamaslik, alohida balandlik treneri, ruxsatsiz tomga chiqmaslik",
-    "Byudjet arifmetikasi to'g'ri, md va csv bir xil, 83 438 yevro / 96 (29) / 72 / 29 barcha fayllarda mos; TAXMINIY belgisi bor",
-    "Rais bilan bog'liqlik, O'zbekiston sharti tasdiqlanmagani va quyosh tajribasi yo'qligi ochiq yozilgan; tekshirilgan statistika raqamlari bank va K11 ga mos",
-    "Portal shakli ko'rilmagani ochiq aytilgan"
+    "Oldingi 11 kamchilikning 11 tasi matnda bajarilgan (tom qoidasi, B10, DC va qutqarish, amaliy mashg'ulot, muddat asosi, ikki bandlik ko'rsatkichi, qaror qoidasi, kompaniya roli, kishi boshi narxi, mahalliy hissa, xat va barqarorlik)",
+    "Elektr kasbi, kam ta'minlangan yoshlar va yashil ko'nikma jamg'arma mavzulariga bevosita mos; 36 oylik, qaror nuqtali reja",
+    "Xavfsizlik qoidalari 02 va 03 da so'zma-so'z bir xil, K11 dagi besh qoidadan yumshoq emas va kuchaytirilgan (skript va o'qish bilan tekshirildi)",
+    "Byudjet arifmetikasi to'g'ri, md va csv bir xil, jami 87 411,81 (matnda 87 412) yevro; 4 902 yevro (5,6%), guruh ulushlari va kishi boshi narxlari mos",
+    "Kompaniyadagi haqsiz amaliy mashg'ulot, rais bilan bog'liqlik, O'zbekiston sharti va hamkorlar yo'qligi ochiq yozilgan; portal shakli ko'rilmagani aytilgan"
   ],
   "zaif_tomonlar": [
     {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "6-bo'lim, xavfsizlik qoidasi 3; 02, 3-bo'lim oxiri; 06 va 05",
-      "muammo": "K11 dan yumshagan. K11: kompaniyadagi amaliyotda ham tom qoidasi «shunday» (kamar, ob-havo, vazifasi faqat kuzatish bo'lgan balandlik treneri). Arizada faqat «ustozsiz chiqmaydi». Byudjetdagi trenerning 24 soatlik kuzatuvi o'quv tomiga hisoblangan, kompaniya tomiga mablag' yo'q.",
-      "tavsiya": "Replace the last sentence of rule 3: 'Rule 3 applies in full during company practice. By default trainees stay at ground level on company sites. A trainee goes on a company roof only when a work-at-height trainer with no other task is present from start to end, with harness, rope and helmet, suitable weather and the required permits and medical check held; the mentor does not replace this trainer. This is written into every company agreement.' Agar kompaniya tomida amaliyot rejalansa, B1 ga trener soatini qo'shib qayta hisoblang."
-    },
-    {
-      "fayl": "05-byudjet.md / 05-byudjet.csv; 03, 6-bo'lim qoida 4",
-      "joy": "byudjet satrlari",
-      "muammo": "Tibbiy ko'rik, elektr xavfsizligi guruhi va balandlik ruxsati sinovi hujjatsiz hech kim tomga chiqmaydi, lekin 96 kishi uchun bularni kim to'lashi hech qayerda yo'q.",
-      "tavsiya": "Yangi satr: 'B10 | Medical check, electrical safety group and work-at-height permit for trainees, as far as required | trainee | 96 | [price from a licensed provider] | TAXMINIY' va jamini, ulushlarni, yillik jadvalni, kurs qatorini qayta hisoblang. Add to rule 4: 'The project pays for these checks and permits (budget line B10); trainees pay nothing. A trainee who is not medically fit for height work takes the home energy track.'"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "6-bo'lim, «Safety rules»; 02, 3-bo'lim",
-      "muammo": "Elektr mutaxassisi uchun bo'shliq: stend tarmoqdan ajratilsa ham panel va DC tomonida kuchlanish bor; o'chirib qulflash, kuchlanish yo'qligini tekshirish, tomdan qutqarish rejasi yozilmagan. 02 da uy shchitini ochmaslik qoidasi tushib qolgan.",
-      "tavsiya": "Add: '6. The panels and DC side of the rig can be live even when the rig is isolated from the grid. Before any wiring the trainer isolates and locks off the source, and the absence of voltage is verified; trainees do not work on energised parts. Measurements on an energised rig are made only with insulated probes at guarded test points under the trainer's direct control. 7. Before each roof session there is a written rescue plan, a named first aider and rescue equipment on site. 8. Home checks use bills, plug-in meters and external measurements only.' In 02: 'Trainees never connect to a live grid or open a home's electrical panel.'"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "6-bo'lim, 2.1–2.2; 04; 10-kuzatuv-xati.md 2-savol",
-      "muammo": "«10 working days of supervised practice» kompaniyada o'tadi va fond rad etadigan «amaliyot» (internship) deb o'qilishi mumkin; «not a separate internship scheme» degan bitta gap yetarli emas.",
-      "tavsiya": "Call it 'supervised field practice (part of the certified module)' everywhere and replace the last sentence of 2.2: 'The ten days of supervised field practice are a compulsory, assessed part of the six-week module, partly at installer companies' sites. They are not a stand-alone internship: there is no placement after the course, no employment contract, no wage or stipend, and trainees do not replace company staff. Actual travel costs may be reimbursed. If the Foundation regards this as an excluded internship, we will discuss moving it to the training rig before any agreement.' Oxirgi gapni faqat tashkilot shunga rozi bo'lsa qoldiring."
-    },
-    {
-      "fayl": "03-toliq-ariza.md; 02-konsept-nota.md",
-      "joy": "03 da 6-bo'lim boshiga yangi kichik bo'lim",
-      "muammo": "Fond sharti — ikki yildan ortiq qo'llov kerakligi — hech qayerda tushuntirilmagan. O'qitish 36 oyning kichik qismi, 12–18-oylarda tanaffus: muddat cho'zilgandek ko'rinadi.",
-      "tavsiya": "'### Why this needs more than two years\\nThe programme cannot be a single course. Companies, permits and a training rig take about six months. The first three groups finish in month 11, and their six-month results are known only in month 17, so an honest decision on expansion cannot be taken before month 18. The five further groups run in months 19–29, the last six-month follow-up falls in month 35, and evaluation and handover close in month 36. Between months 12 and 18 the team places graduates, forms two work teams, collects company offers for group 4 and revises the module.'"
-    },
-    {
       "fayl": "03-toliq-ariza.md; 04; 07",
-      "joy": "5-bo'lim «Why these targets»; 3-ko'rsatkich",
-      "muammo": "40 foiz uchun mahalliy asos yo'q (kompaniya ehtiyoji o'lchanmagan). Ko'rsatkich har qanday haqli ishni sanaydi, maqsad esa yashil ko'nikma bilan daromad.",
-      "tavsiya": "'Why these targets. 75% completion and about 40% employment are planning assumptions. We have no local placement data for this group and have not yet measured company demand; international evidence on vocational courses is mixed. We therefore report two figures: completers in any paid work, and, separately, completers paid for work using electrical or solar and energy skills. The target of 29 refers to any paid work, including registered self-employment with income, at the time of the six-month survey. We will set a separate target for skill-related work after the company interviews.' 07 va 04 ga shu ikkinchi ko'rsatkichni qo'shing."
+      "joy": "4-bo'lim «Who»; 5-bo'lim «Why these targets»; 04 3-ko'rsatkich «Baseline»",
+      "muammo": "Qabulga beqaror ishi bor elektriklar ham kiradi, natijada esa har qanday haqli ish sanaladi: hozir ham pul topayotgan odam hech narsa o'zgarmasa ham «ishda» bo'ladi. Boshlang'ich holat o'lchanmaydi, 04 dagi «0 in stable work» ko'rsatkichga mos emas. 18-oy qarori ham shu ulushga qurilgan.",
+      "tavsiya": "Add to 03, section 5: 'At enrolment we record for each trainee whether they have any paid work, what kind, and their approximate monthly income. At six months we report separately (a) completers who had no paid work at entry and now have it, (b) completers who had casual work at entry and now have more regular work or a higher income, and (c) completers with no change. The month 18 decision counts only (a) and (b).' 04, 3-qator Baseline: 'work and income status recorded at enrolment'. 07, 3-ko'rsatkich Definition ga ham shu (a)/(b) ta'rifini qo'shing."
+    },
+    {
+      "fayl": "03-toliq-ariza.md; 05-byudjet.csv/.md (B4)",
+      "joy": "6-bo'lim 2.2; 13-bo'lim oxiri",
+      "muammo": "Amaliyot 10 kun (~80 soat), ustozga guruhga 60 soat to'lanadi, o'rinlar esa uch kompaniyada. Qolgan soatlar qanday qoplanishi aytilmagan. B (uy tekshiruvi) yo'nalishi ustozi kimligi va puli ko'rsatilmagan. Nazoratsiz amaliyot xavfi bor.",
+      "tavsiya": "'Each practice site has a named mentor for every hour that trainees are there: a company mentor for Track A and a named home-energy mentor for Track B. Both are paid from line B4.' B4: 160 hours a group, qty 1280, total EUR 5,939.20; E1 EUR 5,978.37; jami EUR 91,383.65 (TAXMINIY). Uchta joy bir vaqtda ishlasa, 240 soat hisoblang. Guruh ulushlari, yillik jadval, kishi boshi narxi, 00/02/03/10 dagi summalarni qayta hisoblang."
+    },
+    {
+      "fayl": "02-konsept-nota.md; 03-toliq-ariza.md",
+      "joy": "Safety rules, 3-qoida (ikkala faylda bir xil qilib)",
+      "muammo": "Past o'quv tomida kamar va arqon yiqilishni yerga urilishdan oldin to'xtatmasligi mumkin: ankor nuqtasi, yiqilishga yo'l qo'ymaydigan bog'lash, to'siq va tomni kim tekshirishi yozilmagan. B1 dagi trener soati darsga sarflanadi; yakuniy sinovda tomda topshiriq bo'lsa, kim kuzatishi noma'lum.",
+      "tavsiya": "Add to rule 3: 'Before first use, a competent person checks the practice roof, its guard rails and anchor points. On a low roof, fall prevention comes first: guard rails or a restraint line that stops the trainee reaching an edge; a harness alone is not accepted where there is not enough clearance to arrest a fall. The same height-safety rule applies during the practical test.' Sinovda tom topshirig'i bo'lsa, trener soatini B1 ga qo'shing."
+    },
+    {
+      "fayl": "05-byudjet.csv/.md (C3); 03, 6-bo'lim 1.2",
+      "joy": "o'lchov asboblari",
+      "muammo": "Elektr va energiya o'lchov asboblariga bitta to'plam, 773,79 yevro; tarkibi yo'q. Izolyatsiya testeri, DC klesh, PV o'lchagich, issiqlik kamerasi va rozetka o'lchagichlar 12 kishi uchun bu pulga sig'ishi shubhali; B yo'nalishi shu asboblarsiz ishlamaydi.",
+      "tavsiya": "Add to 1.2: 'The instrument set includes multimeters and voltage testers rated for the DC voltage of the array, an insulation resistance tester, a DC clamp meter, a thermal imaging camera and plug-in energy meters. Quantities and prices will be confirmed by supplier quotes before submission.' C3 ni kamida ikkita narx taklifi bo'yicha qayta hisoblang."
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "5-bo'lim, «Decision point, month 18»",
-      "muammo": "Chegara 27 bitiruvchiga qurilgan mutlaq son: tugatganlar kam bo'lsa qoida buziladi. «Davom etmaslik»da xodimlar xarajati nima bo'lishi va kim qaror qilishi aytilmagan.",
-      "tavsiya": "'The test uses the share of completers in paid work six months after the course: at least 33% (9 of 27) and at least 18 completers, phase 2 goes ahead; 22% to below 33%, or fewer than 18 completers, we revise the course and agree fewer groups with the Foundation; below 22%, no new groups open. Phase 2 also requires written company offers and no unresolved serious safety incident. The governing body decides, without the chair where a linked centre is concerned, and sends the data to the Foundation for its agreement. If no new groups open, staff are retained only for follow-up and close-out, and all other phase 2 costs are not drawn.'"
+      "joy": "5-bo'lim 3-maqsad; 6-bo'lim 2.2",
+      "muammo": "«48 of 96 households» B yo'nalishini necha kishi tanlashiga bog'liq, lekin bu taxmin yozilmagan. B bitiruvchisi qanday pul topishi (kim uy tekshiruvi uchun to'laydi) ko'rsatilmagan, holbuki u ham 29 kishilik bandlik maqsadiga kiradi.",
+      "tavsiya": "'The target of 96 home checks assumes that about a third of trainees or more choose Track B and check homes in pairs with a mentor; if fewer do, we will agree a revised household target with the Foundation. We do not yet know whether anyone will pay for home energy checks. The company interviews will ask which paid jobs can use this skill, and we report employment by track.'"
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "1 va 7-bo'lim orasida yangi bo'lim; 7-bo'lim jadvali",
-      "muammo": "Jamg'arma kompaniya obyektlariga yaqinlikni va mahalliy bo'linma kuzatuvini talab qiladi; arizada bo'linmaning roli va yaqinlik haqida aniq taklif yo'q.",
-      "tavsiya": "'### Proposed role of Schneider Electric (not yet discussed or agreed)\\nIf a local unit exists, we would ask it to name a contact who follows the project, to comment on the curriculum and electrical safety rules before the first group, and, if staff wish to volunteer, to give one technical talk per group. We will place the training host and practice sites within reach of the unit's site where this is feasible. None of this has been agreed and the budget does not depend on it.'"
+      "joy": "11-bo'lim",
+      "muammo": "Barqarorlik jihoz saqlash va «mumkin» bo'lgan pullik guruhdan iborat: kim davom ettirishi, qachon hal bo'lishi va stend taqdiri aniq emas.",
+      "tavsiya": "Add: 'By month 30 we will ask the host centre, the installer companies and the district employment office in writing whether they will fund or run a further group. By month 34 the governing body decides who keeps and maintains the rig and pays for inspecting the protective equipment, and the Foundation is asked to agree. The answers go into the final report.'"
     },
     {
-      "fayl": "05-byudjet.md; 03, 13-bo'lim",
-      "joy": "«Cost per trainee»",
-      "muammo": "Kishi boshiga 869 yevro asoslanmagan: ishga kirgan bir kishiga 2 877 yevro, xodim, jihoz va nazorat ulushi ko'rsatilmagan. Kompaniya ustoziga guruhga 60 soat: 10 kunlik (taxminan 80 soat) amaliyotda uch kompaniyaning har biriga 20 soat, nazorat kafolati shubhali.",
-      "tavsiya": "'Cost per person: EUR 869 per trainee who starts, EUR 1,159 per completer and EUR 2,877 per completer in paid work (ESTIMATE, TAXMINIY). The costs that grow with each group (lines B1–B8) are about EUR 237 per trainee; the rest pays for staff, the rig and safety equipment, the social-building system, monitoring, audit and administration. Company mentor hours in line B4 (60 per group) are the paid part of mentoring; each company agreement states that a mentor is present for all practice time and how the remaining hours are covered.' Kompaniyalar rozi bo'lmasa, B4 soatini oshiring."
-    },
-    {
-      "fayl": "05-byudjet.md",
-      "joy": "«Local contribution» jadvali",
-      "muammo": "Qiymat ustunida yalang'och «[TAXMIN]» turibdi; hissa hajmi yo'q, donorga chala va kelishilgandek uch tomondan taklifdek ko'rinadi.",
-      "tavsiya": "Value ustuniga: 'not yet valued; not yet agreed'. Jadval ostiga: 'These are requests we intend to make, not commitments. Before submission we will list only contributions confirmed in writing, with their value in UZS; if none is confirmed we will say so.'"
-    },
-    {
-      "fayl": "10-kuzatuv-xati.md; 03, 11-bo'lim; 06",
-      "joy": "xatning 1-abzasi; Sustainability; «Ichki qism»",
-      "muammo": "Xat quyosh tajribasi va hamkorlar yo'qligini aytmaydi; 11-bo'limda hali yo'q stend va materiallar hozirgi zamonda yozilgan; 06 ning o'zbekcha ichki qismi topshiriladigan fayl ichida.",
-      "tavsiya": "Xatga: 'UZTIRA has no record of solar training of its own; trainers, installer companies and a licensed connection organisation have still to be found.' 11-bo'lim: 'UZTIRA will keep the rig and protective equipment; the module and materials, once prepared, will be free to use on uztira.uz. The two local instructors, once prepared, will be able to teach the module.' Topshirishdan oldin 06 dagi «Ichki qism» va ariza boshidagi ichki izohni olib tashlang."
+      "fayl": "03-toliq-ariza.md",
+      "joy": "3-bo'lim, «Graduates of electrician courses available as candidates»; 2-bo'lim",
+      "muammo": "«All courses together have had about 600 graduates» — hamma kurslar soni elektrik nomzodlar haqida hech narsa demaydi va donorni chalg'itadi; yonidagi namuna sonlar (a'zo, xodim, daromad) bilan topshiriladigan matn chala ko'rinadi.",
+      "tavsiya": "Gapni shunday qoldiring: 'Graduates of electrician courses available as candidates: [EGASI TO'LDIRADI: number of electrician graduates per year at the partner centres].' «all courses together…» qismini olib tashlang. Topshirishdan oldin hamma TAXMIN sonlarni haqiqiysiga almashtiring."
     }
   ],
   "egasidan_kerak": [
-    "O'zbekistonda Schneider Electric bo'linmasi va jamg'arma vakili bormi — to'ldirilsa moslik +3 (javob «yo'q» bo'lsa, ariza topshirilmaydi)",
-    "Quyosh va balandlik treneri, uch o'rnatuvchi kompaniya, ulashga ruxsatli tashkilotning yozma roziligi; hovli/ustaxona; obyekt egasi — yondashuv +3, salohiyat +2",
-    "Kamida 5 kompaniya va 10 elektrikchi bilan suhbat, bitiruvchilar soni, tuman — muammo +2, tasir +1",
-    "Tashkilotning o'qitish tajribasi, oldingi grantlar, buyurtma holati, loyiha rahbari, haqiqiy a'zo/xodim/byudjet sonlari, mustaqil a'zolar — salohiyat +2",
-    "Yozma tasdiqlangan mahalliy hissa va qiymati; yetkazib beruvchi narxlari — byudjet +2",
-    "Rais roli, markaz nomi, ustav maqsad bandlari, siyosatlar tasdig'i sanasi — topshirish uchun majburiy (ballga alohida qo'shilmadi)"
+    "O'zbekistonda Schneider Electric bo'linmasi va jamg'arma vakili bormi — moslik +3 (javob «yo'q» bo'lsa, topshirilmaydi)",
+    "Quyosh va balandlik treneri, uch kompaniya, ulovchi tashkilot yozma roziligi, hovli/ustaxona, obyekt egasi — yondashuv +3, salohiyat +2",
+    "Kamida 5 kompaniya va 10 elektrikchi suhbati, elektrik bitiruvchilar soni, tuman — muammo +2, tasir +1",
+    "O'qitish tajribasi, oldingi grantlar, buyurtma holati, loyiha rahbari, haqiqiy a'zo/xodim/byudjet, mustaqil a'zolar — salohiyat +2",
+    "Yozma mahalliy hissa va qiymati, yetkazib beruvchi narxlari — byudjet +1",
+    "Rais roli, markaz nomi, ustav bandlari, siyosatlar sanasi, ro'yxatdan o'tkazgan organ — topshirish uchun shart (alohida ball yo'q)",
+    "Umumiy hisob (taxmin, javoblar ijobiy bo'lsa): hozir 61 → faqat matn 65 → faqat egasi 75 → ikkalasi 79"
   ],
   "tekshirilgan": "2026-12-29",
-  "urinish": 1
+  "urinish": 2
 }

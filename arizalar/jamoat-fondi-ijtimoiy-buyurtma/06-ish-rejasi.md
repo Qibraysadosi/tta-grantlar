@@ -9,7 +9,7 @@
 | № | Ish | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | Mas'ul |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1.1 | Talab ko'rigi va ish beruvchi kelishuvlari | ■ | ■ | ■ | | ■ | | | | | rahbar |
-| 1.2 | Markazlarni ochiq tanlash, shartnomalar | ■ | ■ | | | | | | | | tanlov hay'ati, raissiz |
+| 1.2 | Markazlarni ochiq tanlash, shartnomalar | ■ | ■ | | | | | | | | tanlov hay'ati, raissiz* |
 | 1.3 | E'lon, qabul, vaucher tekshiruvi | | ■ | ■ | ■ | ■ | | | | | maslahatchilar |
 | 1.4 | Kurs: 10 guruh × 150 soat | | | ■ | ■ | ■ | ■ | ■ | | | markazlar |
 | 1.5 | Bolalar xonasi, yo'lkira, moslashuv, sug'urta | | | ■ | ■ | ■ | ■ | ■ | ■ | | rahbar, himoya mas'uli |
@@ -20,6 +20,8 @@
 | 2.4 | Bitiruvchilarni kuzatish va ishga yo'llash | | | | | ■ | ■ | ■ | ■ | ■ | maslahatchilar |
 | 3.1 | Mustaqil tekshiruv, 20 kun | | ■ | ■ | ■ | ■ | ■ | ■ | ■ | ■ | tekshiruvchi |
 | 3.2 | Hisobot, audit, natijani topshirish | | ■ | | | ■ | | | ■ | ■ | rahbar, buxgalter |
+
+\* Raissiz tanlov va 03-faylning 8.3-bandidagi tartib — taklif, boshqaruv organi tasdiqlagach kuchga kiradi.
 
 Birinchi oylarda pul ko'p talab qilmaydigan ishlar turadi: ish beruvchilar, tanlov, qabul. Asbob tanlovi pulni kutmaydi; shartnomalar va to'lov birinchi pul kelgach boshlanadi.
 
@@ -79,8 +81,8 @@ Uch hafta tayyorgarlikka juda oz: ish beruvchi xatlari va qabul ro'yxati qarorda
 | Muddat | Ish | Kim |
 |---|---|---|
 | 5-yanvargacha | «Hamkorlik maydoni»: to'rtinchi chorak va yillik hisobot | bo'linma |
-| yanvar–fevral | buyurtma yopilganini ko'rsatadigan hujjat; tuman tanlash (markazlarga aloqasi yo'q a'zolar); bandlik bo'limidan besh son; 10 ayol bilan suhbat | rais sonlarni yig'adi; tumanni boshqaruv organining markazlarga aloqasi yo'q a'zolari tanlaydi |
-| mart | boshqaruv organida ko'rish, [xatni](10-kuzatuv-xati.md) to'ldirish va yuborish | rais |
+| yanvar–fevral | buyurtma yopilganini ko'rsatadigan hujjat; tuman bo'yicha taklif tayyorlash; bandlik bo'limidan besh son; 10 ayol bilan suhbat | rais sonlarni yig'adi |
+| mart | boshqaruv organi 8.3-tartib va tekshiruvchi tanlovini (03, 3.1) ko'radi; bungacha ular — taklif, boshqaruv organi tasdiqlagach kuchga kiradi. Tasdiqlansa, markazlarga aloqasi yo'q a'zolar tumanni tanlaydi; [xat](10-kuzatuv-xati.md) to'ldiriladi va yuboriladi | boshqaruv organi, aloqasiz a'zolar; xatni rais yuboradi |
 | 15-aprel | oxirgi kun: organga hujjat tayyorlash uchun bir oy qoladi | rais |
 | 15-maygacha (2027-yilda shanba, amalda 14-may) | buyurtmani platformaga kiritish | organ |
 | 15-iyungacha | umumlashtirish | fond |

@@ -8,11 +8,11 @@ Valyuta: so'm; boshqa valyuta va kurs ishlatilmagan. Muddat: 9 oy. Qatnashchilar
 
 ## Fond qoidalari va byudjet
 
-Buyurtma nizomining ko'rilgan bandlari bo'yicha.
+Buyurtma nizomining talablari bo'yicha.
 
 | Qoida | Loyihada |
 |---|---|
-| Summa buyurtma summasidan oshmaydi (800 000 000 so'm deb olindi) | 770 290 000 so'm |
+| Summa buyurtma summasidan oshmaydi | 770 290 000 so'm, buyurtma summasi doirasida |
 | Smetaning birinchi bo'limi umumiy summaning 40 foizigacha | uch xil hisobda 26,0, 29,3 va 36,8 foiz (2-izoh) |
 | 70 foizi ijtimoiy maqsadga yo'nalgani baholanadi | 70,7 foiz (2-izoh) |
 | O'z yoki hamkor hissasi 20 foizdan kam emasligiga qaraladi | tasdiqlangani hozircha yo'q: 0 so'm (3-izoh) |
@@ -40,11 +40,11 @@ Buyurtma nizomining ko'rilgan bandlari bo'yicha.
 | C5 | Baxtsiz hodisadan sug'urta | kishi | 150 | 100 000 | 15 000 000 | kurs va amaliyot davri; 1.5-ish | TAXMINIY |
 | C6 | Imo-ishora tili tarjimoni | soat | 150 | 150 000 | 22 500 000 | bitta guruhning hamma darsi: 135 + 15 soat; 1.5-ish | TAXMINIY |
 | C7 | Yordamchi vosita: quloqchin, klaviatura, dastur | kishi | 10 | 500 000 | 5 000 000 | 1.5-ish | TAXMINIY |
-| C8 | Ko'chma pandus va olinadigan tutqich | to'plam | 1 | 5 000 000 | 5 000 000 | taxmin, narx jadvalida yo'q; 1.5-ish | TAXMINIY |
+| C8 | Ko'chma pandus va olinadigan tutqich | to'plam | 1 | 5 000 000 | 5 000 000 | taxmin; 1.5-ish | TAXMINIY |
 | D1 | Ish beruvchilar uchrashuvi va «ish kuni»: choy, yengil ovqat | kishi/kun | 120 | 35 000 | 4 200 000 | 4 tadbir × 30 kishi; 1.1-, 2.1-ishlar | TAXMINIY |
 | D2 | E'lon va targ'ibot | oy | 3 | 3 000 000 | 9 000 000 | 2-, 3- va 4-oy; 1.3-ish | TAXMINIY |
-| D3 | Mustaqil tekshiruvchi | kun | 20 | 900 000 | 18 000 000 | 3.1-ish | TAXMINIY |
-| D4 | Tashqi audit | loyiha | 1 | 25 000 000 | 25 000 000 | 3.2-ish | TAXMINIY |
+| D3 | Mustaqil tekshiruvchi | kun | 20 | 900 000 | 18 000 000 | 3.1-ish; tanlash tartibi ham shu bandda | TAXMINIY |
+| D4 | Tashqi audit | loyiha | 1 | 25 000 000 | 25 000 000 | 3.2-ish; auditorni tanlash — arizaning 3.1-bandi | TAXMINIY |
 | E1 | Aloqa va bank | oy | 9 | 400 000 | 3 600 000 | 3.2-ish | TAXMINIY |
 | E2 | Rahbarning viloyat markaziga safari: hokimlik, bank | safar | 39 | 60 000 | 2 340 000 | haftasiga bir marta, 39 hafta; jamoa tumanda ishlaydi | TAXMINIY |
 | | **Jami** | | | | **770 290 000** | | TAXMINIY |
@@ -97,7 +97,7 @@ Pul uch bo'lakda berilsa, 31, 44 va 25 foiz yetadi: hech bir chorakda pul yetmay
    - jamoa, jihoz (C4, C8), aloqa, bank va safar (E) — 29,3 foiz. Davlat granti nizomidagi ro'yxat shunday, u yerda chegara 30 foiz. Qolgani — 70,7 foiz;
    - ikkinchi hisobga shartnoma bilan ishlaydigan trener, ekspert, tarjimon va tekshiruvchi (B5, B7, C6, D3) qo'shilsa — 36,8 foiz.
 
-   Qarovchi (C3) va amaliyot ustozi (B8) haqi bog'cha, markaz va ish beruvchi bilan xizmat shartnomasi orqali to'lanadi. Ular ham yakka shaxsga to'lansa, 44,2 foiz chiqib, chegaradan oshadi.
+   Qarovchi (C3) va amaliyot ustozi (B8) haqi bog'cha, markaz va ish beruvchi bilan xizmat shartnomasi orqali to'lanadi.
 3. **O'z yoki hamkor hissasi.** Tasdiqlangan hissa yo'q, shuning uchun jadvalda ko'rsatilmadi. Imkon bor joylar:
 
    | Satr | Kim bera oladi | Qiymati, so'm |
@@ -108,7 +108,7 @@ Pul uch bo'lakda berilsa, 31, 44 va 25 foiz yetadi: hech bir chorakda pul yetmay
    | Jami | | 162 000 000 — loyiha qiymatining 21,0 foizi |
 
    Hammasi bepul berilsa, loyiha qiymati o'zgarmaydi, so'raladigan summa 608 290 000 so'mga tushadi. Hozirgi holat: [EGASI TO'LDIRADI: yozma rozilik bergan tashkilot, nima beradi, qiymati va xat sanasi; bo'lmasa — «yo'q»].
-4. **Markazlar bilan shartnoma (B1–B3).** Har kasb — alohida lot, eng yuqori narxi 38 700 000 so'm (ikki guruh). Pulning yarmi guruh birinchi haftani to'liq o'tagach, yarmi sinov va mustaqil qabuldan keyin to'lanadi. Buyurtma puli bilan markazga xizmat haqi to'lash mumkinligini fonddan yozma aniqlashtiramiz. Mumkin bo'lmasa, o'qituvchilar bilan to'g'ridan-to'g'ri shartnoma tuziladi. Unda 2-izohdagi ikkinchi hisob 39,8 foiz, uchinchi hisob 47,4 foiz bo'ladi. Demak, bu yo'l faqat ikki shart birga bajarilsa ishlaydi: fond shartnomali o'qituvchi, trener va ekspert haqi birinchi bo'limga kirmasligini yozma tasdiqlaydi; assotsiatsiyada ta'lim faoliyati uchun ruxsat bo'ladi. Bittasi bo'lmasa, ariza berilmaydi.
+4. **Markazlar bilan shartnoma (B1–B3).** Har kasb — alohida lot, eng yuqori narxi 38 700 000 so'm (ikki guruh). Pulning yarmi guruh birinchi haftani to'liq o'tagach, yarmi sinov va mustaqil qabuldan keyin to'lanadi. Markazga xizmat haqi shartnoma va fond tartibiga muvofiq to'lanadi.
 5. **Asbob to'plami (C1)** — 108 000 000 so'm, ochiq tanlov bilan sotib olinadi, markazlar orqali emas. U avval o'quv quroli: kurs davomida har kimga tilxat bilan beriladi, kursni tugatgan odamga qoladi. Tashlab ketganning to'plami keyingi qatnashchiga o'tadi, shunga qarab ikkinchi xarid kamayadi. Tikuvchi to'plamiga tikuv mashinasi kirmaydi.
 6. **Qatnashchiga yordam (C2, C3, C6, C7).** Ayni yordamni boshqa davlat dasturidan olayotgan odamga to'lanmaydi. Yo'lkira kartaga, davomat varag'i bo'yicha o'tadi. Tarjimon yoki vosita kerak bo'lmasa, pul boshqa moslashuvga faqat fond roziligi bilan ishlatiladi, aks holda qaytariladi.
 7. **Maslahatchilar yuklamasi, soat (taxmin):** qabul va kasb suhbatlari 350, kurs davrida bog'lanish 250, rezyume va suhbat mashqi 180, ish beruvchiga birga borish 240, o'z ishini boshlaganlarga yordam 120, kuzatuv 90, yozuvlar 160 — jami 1 390. Bor vaqt: 10 stavka-oy × 150 soat = 1 500 soat, yuklama 93 foiz.

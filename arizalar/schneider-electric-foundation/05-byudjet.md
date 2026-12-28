@@ -16,7 +16,7 @@
 | B1 | Trainer: solar, home energy, work at height (120 hours a group) | hour | 960 | 7.74 | 7,430.40 | internal planning price | TAXMINIY |
 | B2 | Centre instructor: electrical safety 8 h, second instructor at the rig 24 h | academic hour | 256 | 4.64 | 1,187.84 | internal planning price; related party possible | TAXMINIY |
 | B3 | Classroom with furniture and internet | month | 8 | 464.28 | 3,714.24 | internal planning price; related party possible | TAXMINIY |
-| B4 | Company mentors (60 hours a group) | hour | 480 | 4.64 | 2,227.20 | internal planning price | TAXMINIY |
+| B4 | Named mentors: company (Track A) and home energy (Track B), 160 hours a group | hour | 1280 | 4.64 | 5,939.20 | internal planning price | TAXMINIY |
 | B5 | Training materials and consumables | trainee | 96 | 19.34 | 1,856.64 | internal planning price | TAXMINIY |
 | B6 | Travel to class and practice for trainees who need it (8 per group, 30 days) | person-day | 1920 | 1.16 | 2,227.20 | internal planning price | TAXMINIY |
 | B7 | Independent practical assessment | trainee | 96 | 34.82 | 3,342.72 | internal planning price | TAXMINIY |
@@ -37,30 +37,30 @@
 | D4 | Independent monitoring specialist, including final evaluation | day | 40 | 69.64 | 2,785.60 | internal planning price | TAXMINIY |
 | D5 | External audit | audit | 2 | 1,934.48 | 3,868.96 | internal planning price | TAXMINIY |
 | D6 | Sign language interpreter, if needed | hour | 200 | 11.61 | 2,322.00 | internal planning price | TAXMINIY |
-| E1 | Administrative costs (7% of direct costs): communication, bank, office | lump sum | 1 | 5,718.53 | 5,718.53 | 7% of lines A-D (planning rule) | TAXMINIY |
+| E1 | Administrative costs (7% of direct costs): communication, bank, office | lump sum | 1 | 5,978.37 | 5,978.37 | 7% of lines A-D (planning rule) | TAXMINIY |
 
 ## Totals by group
 
 | Cost group | Total, EUR | Share |
 |---|---|---|
-| A. Personnel | 26,928.12 | 30.8% |
-| B. Training | 26,907.92 | 30.8% |
-| C. Equipment | 15,104.48 | 17.3% |
-| D. Safety, monitoring, outreach | 12,752.76 | 14.6% |
-| E. Administration | 5,718.53 | 6.5% |
-| **Total** | **87,411.81** | **100%** |
+| A. Personnel | 26,928.12 | 29.5% |
+| B. Training | 30,619.92 | 33.5% |
+| C. Equipment | 15,104.48 | 16.5% |
+| D. Safety, monitoring, outreach | 12,752.76 | 14.0% |
+| E. Administration | 5,978.37 | 6.5% |
+| **Total** | **91,383.65** | **100%** |
 
 ## By year (including administration) — ESTIMATE, TAXMINIY
 
 | Year | Months | What it pays for | EUR | UZS million |
 |---|---|---|---|---|
-| 1 | 1–12 | preparation, equipment, groups 1–3 | 29,629.11 | 382.9 |
-| 2 | 13–24 | follow-up, decision point, solar system, groups 4–6 | 34,422.94 | 444.9 |
-| 3 | 25–36 | groups 7–8, follow-up, evaluation, handover | 23,359.76 | 301.9 |
+| 1 | 1–12 | preparation, equipment, groups 1–3 | 31,118.55 | 402.2 |
+| 2 | 13–24 | follow-up, decision point, solar system, groups 4–6 | 35,912.38 | 464.1 |
+| 3 | 25–36 | groups 7–8, follow-up, evaluation, handover | 24,352.72 | 314.7 |
 
 ## Cost per trainee
 
-Cost per person: EUR 911 per trainee who starts, EUR 1,214 per completer and EUR 3,014 per completer in paid work (ESTIMATE, TAXMINIY). The costs that grow with each group (lines B1–B8 and B10) are about EUR 275 per trainee, or UZS 42.72 million per group of 12; the rest pays for staff, the rig and safety equipment, the social-building system, monitoring, audit and administration. Company mentor hours in line B4 (60 per group) are the paid part of mentoring; each company agreement will state that a mentor is present for all practice time and how the remaining hours are covered.
+Cost per person: EUR 952 per trainee who starts, EUR 1,269 per completer and EUR 3,151 per completer with new or better paid work (ESTIMATE, TAXMINIY). The costs that grow with each group (lines B1–B8 and B10) are about EUR 314 per trainee, or UZS 48.71 million per group of 12; the rest pays for staff, the rig and safety equipment, the social-building system, monitoring, audit and administration. Each practice site has a named mentor for every hour that trainees are there: a company mentor for Track A and a named home-energy mentor for Track B. Both are paid from line B4 (160 hours a group: 80 each). This assumes that Track A practises at one company site at a time; if sites work at the same time, the extra mentor hours must be budgeted (240 hours a group for three sites) or covered in writing by the companies before the group opens.
 
 ## Local contribution (proposed, not yet confirmed)
 
@@ -77,7 +77,7 @@ These are requests we intend to make, not commitments. Before submission we will
 [EGASI TO'LDIRADI: which local contributions UZTIRA and partners will actually give, and their value in UZS]
 
 ## Notes
-- **Related party.** Lines B2 and B3 may go to a training centre linked to the chair: at most EUR 4,902.08 (UZS 63.4 million, 5.6% of the grant). Two independent price quotes are required; see section 8 of the full proposal. No other line goes to a linked organisation.
+- **Related party.** Lines B2 and B3 may go to a training centre linked to the chair: at most EUR 4,902.08 (UZS 63.4 million, 5.4% of the grant). Two independent price quotes are required; see section 8 of the full proposal. No other line goes to a linked organisation.
 - **No double payment.** State vouchers pay for basic electrician courses. Nothing for basic electrician training is in this budget; the grant pays only for the green-skills module.
 - **Phase 2 is conditional.** If the decision point in month 18 is not passed, unspent group costs are not drawn or are reprogrammed only with the Foundation's written agreement.
 - **Tax.** Fees include the 12% social tax where paid to individuals (planning assumption). Import duty and VAT on equipment are still to be confirmed by the competent authority or a lawyer.

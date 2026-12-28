@@ -4,7 +4,7 @@
 
 ## 1. Summary
 
-Uzbekistan plans to get much more of its electricity from renewable sources, while many young people are still looking for work. Over 36 months UZTIRA proposes to teach 96 low-income people aged 18–30 with basic electrical skills (at least 29 places for women) to install solar panels safely or to check where homes lose energy. The programme has a preparation phase, a first phase of three groups, a decision point, and a second phase of five groups. We expect 72 people to complete and 29 of them to be in paid work six months later. We ask for EUR 87,412 (ESTIMATE, TAXMINIY). It depends on one unconfirmed condition: that the Foundation supports projects in Uzbekistan with a local Schneider Electric representative.
+Uzbekistan plans to get much more of its electricity from renewable sources, while many young people are still looking for work. Over 36 months UZTIRA proposes to teach 96 low-income people aged 18–30 with basic electrical skills (at least 29 places for women) to install solar panels safely or to check where homes lose energy. The programme has a preparation phase, a first phase of three groups, a decision point, and a second phase of five groups. We expect 72 people to complete and 29 of them to have new or better paid work six months later. We ask for EUR 91,384 (ESTIMATE, TAXMINIY). It depends on one unconfirmed condition: that the Foundation supports projects in Uzbekistan with a local Schneider Electric representative.
 
 ## 2. Applicant
 
@@ -20,7 +20,7 @@ In August 2026 its Tashkent region branch won a state social order (a state-fund
 
 The first two figures show a growing field and young people who need work. They do not show how many installers are needed in the Tashkent area, and we do not know that. The third is why women get reserved places.
 
-We assume four gaps: solar work carries different risks from ordinary wiring; graduates lack supervised practice with solar systems; households do not know where they lose energy; and women rarely enter the trade. Before the application is submitted we will test these: [EGASI TO'LDIRADI: results of talks with at least 5 installer companies and 10 young electricians]. Graduates of electrician courses available as candidates: [EGASI TO'LDIRADI: number per year at the partner centres; all courses together have had about [TAXMIN 600 · markaz_oqitgan] graduates].
+We assume four gaps: solar work carries different risks from ordinary wiring; graduates lack supervised practice with solar systems; households do not know where they lose energy; and women rarely enter the trade. Before the application is submitted we will test these: [EGASI TO'LDIRADI: results of talks with at least 5 installer companies and 10 young electricians]. Graduates of electrician courses available as candidates: [EGASI TO'LDIRADI: number of electrician graduates per year at the partner centres].
 
 A state-funded voucher can pay for a basic electrician course. Our module adds only what that course is not expected to cover: solar systems, work at height and home energy checks.
 
@@ -45,16 +45,20 @@ A review by J-PAL of vocational courses in other countries found mixed results: 
 | Objective | Result | Target | When |
 |---|---|---|---|
 | 1. Safe training | Trainees start; complete | 96 (29 women); 72 (22 women) | month 29 |
-| 2. Work | Completers in paid work six months after the course | 29 of 72 | month 35 |
+| 2. Work | Completers with new or better paid work six months after the course | 29 of 72 | month 35 |
 | | Work teams with three paid orders within six months | 3 of 4 | month 36 |
 | 3. Local benefit | Households acting on at least one tip | 48 of 96 checked | month 30 |
 | | Solar system connected on a social building | 1 | month 24 |
 | 4. Lasting capacity and safety | Local instructors passing an external assessment | 2 | month 24 |
 | | Serious injuries or unauthorised connections | 0 | months 1–36 |
 
-**Why these targets.** 75% completion and about 40% employment are planning assumptions. We have no local placement data for this group and have not yet measured company demand; international evidence on vocational courses is mixed. We therefore report two figures: completers in any paid work, and, separately, completers paid for work using electrical or solar and energy skills. The target of 29 refers to any paid work, including registered self-employment with income, at the time of the six-month survey. We will set a separate target for skill-related work after the company interviews. A person who does not answer is counted as not working.
+**Why these targets.** 75% completion and about 40% employment are planning assumptions. We have no local placement data for this group and have not yet measured company demand; international evidence on vocational courses is mixed. We therefore report two figures: completers with new or better paid work, and, separately, completers paid for work using electrical or solar and energy skills. We will set a separate target for skill-related work after the company interviews.
 
-**Decision point, month 18.** The test uses the share of completers in paid work six months after the course (phase 1 expects 27 completers):
+**How work is counted.** At enrolment we record for each trainee whether they have any paid work, what kind, and their approximate monthly income. At six months we report separately (a) completers who had no paid work at entry and now have it, (b) completers who had casual work at entry and now have more regular work or a higher income, and (c) completers with no change. The month 18 decision counts only (a) and (b). The target of 29 also counts only (a) and (b), including registered self-employment with income. A person who does not answer is counted as not working.
+
+**Households and Track B.** The target of 96 home checks assumes that about a third of trainees or more choose Track B and check homes in pairs with a mentor; if fewer do, we will agree a revised household target with the Foundation. We do not yet know whether anyone will pay for home energy checks. The company interviews will ask which paid jobs can use this skill, and we report employment by track.
+
+**Decision point, month 18.** The test uses the share of completers in groups (a) and (b) six months after the course (phase 1 expects 27 completers):
 
 - at least 33% (9 of 27) and at least 18 completers: phase 2 goes ahead;
 - 22% to below 33%, or fewer than 18 completers with a share of 22% or more: we revise the course and agree fewer groups with the Foundation;
@@ -74,7 +78,7 @@ Month 1 is the first month after signature. Timing is in the work plan (annex).
 
 **1.1 Permits and company offers.** A lawyer and a technical expert establish who may install and connect systems and which electrical safety group, height-work permit and medical check trainees need; the competent authority or a lawyer confirms this. For each group, three companies give in writing 12 field practice places and 6 job interviews; without both, the group does not open. *Responsible:* project manager, lawyer.
 
-**1.2 Equipment, curriculum, instructors.** One training rig with a low practice roof, protective kit and measuring instruments. Two local instructors are prepared and co-teach in phase 1. *Responsible:* project manager, trainer.
+**1.2 Equipment, curriculum, instructors.** One training rig with a low practice roof, protective kit and measuring instruments. The instrument set includes multimeters and voltage testers rated for the DC voltage of the array, an insulation resistance tester, a DC clamp meter, a thermal imaging camera and plug-in energy meters. Quantities and prices will be confirmed by supplier quotes before submission. Two local instructors are prepared and co-teach in phase 1. *Responsible:* project manager, trainer.
 
 **1.3 Outreach and selection** before each group: notices through mahallas (neighbourhood committees), partner centres and uztira.uz, and an open lesson. *Responsible:* project manager, adviser.
 
@@ -92,7 +96,7 @@ Month 1 is the first month after signature. Timing is in the work plan (annex).
 
 1. Nobody is allowed on the rig or a roof without passing the safety test with no errors.
 2. Trainees never connect to a live grid and never open a home's electrical panel. The training rig is isolated from the grid, and the panels are covered and the source isolated and locked off while wiring is done. Only a licensed organisation connects a real system.
-3. Roof work is done with harness, rope and helmet. All roof work is watched from start to end by a work-at-height trainer, not by the centre's instructor; this trainer has no other task and can stop the work. No roof work in wind, rain, ice or extreme heat.
+3. Roof work is done with harness, rope and helmet. All roof work is watched from start to end by a work-at-height trainer, not by the centre's instructor; this trainer has no other task and can stop the work. No roof work in wind, rain, ice or extreme heat. Before first use, a competent person checks the practice roof, its guard rails and anchor points. On a low roof, fall prevention comes first: guard rails or a restraint line that stops the trainee reaching an edge; a harness alone is not accepted where there is not enough clearance to arrest a fall. The same height-safety rule applies during the practical test. No trainer hours for roof tasks in the test are budgeted, so the test is planned without a roof task.
    This rule applies in full during field practice at companies and is written into every company agreement. By default trainees stay at ground level on company sites. A trainee goes on a company roof only when a work-at-height trainer with no other task is present from start to end, with harness, rope and helmet, suitable weather and the required permits and medical check held; the company mentor does not replace this trainer, and a trainee never goes on a roof without the mentor. No trainer hours for company roofs are budgeted, so no company roof work is planned.
 4. The course certificate is not a work permit and says so. Which electrical safety group, work-at-height permit and medical check apply, to whom, and whether installers need a formal qualification, will be confirmed by the competent authority or a lawyer. Until this is established and the documents are held, nobody goes on a roof. The project pays for these checks and permits (budget line B10); trainees pay nothing. A trainee who is not medically fit for height work takes the home energy track.
 5. Every minor incident is recorded; whoever reports it is not punished. After a fall or electric shock, work stops until the cause is found.
@@ -100,7 +104,7 @@ Month 1 is the first month after signature. Timing is in the work plan (annex).
 7. Before each roof session there is a written rescue plan, a named first aider and rescue equipment on site.
 8. Home checks use bills, plug-in meters and external measurements only.
 
-**2.2 Supervised field practice (part of the module).** Track A works with installer companies, under a company mentor. Track B works with a mentor and, with consent, checks homes of low-income families free of charge. This is advice to a family, not a certified energy audit. The ten days of supervised field practice are a compulsory, assessed part of the six-week module, partly at installer companies' sites. They are not a stand-alone internship: there is no placement after the course, no employment contract, no wage or stipend, and trainees do not replace company staff. Actual travel costs may be reimbursed.
+**2.2 Supervised field practice (part of the module).** Each practice site has a named mentor for every hour that trainees are there: a company mentor for Track A and a named home-energy mentor for Track B. Both are paid from line B4. Track A works with installer companies. Track B works with its mentor and, with consent, checks homes of low-income families free of charge. This is advice to a family, not a certified energy audit. The ten days of supervised field practice are a compulsory, assessed part of the six-week module, partly at installer companies' sites. They are not a stand-alone internship: there is no placement after the course, no employment contract, no wage or stipend, and trainees do not replace company staff. Actual travel costs may be reimbursed.
 
 **2.3 Independent practical test.** Pass: at least 80% attendance, 60 points out of 100, and no error in the safety part. The assessor comes neither from a linked organisation nor from the equipment supplier.
 
@@ -134,7 +138,7 @@ If a local unit exists, we would ask it to name a contact who follows the projec
 
 The electrician courses are run by partner training centres, not by UZTIRA. **UZTIRA's chair is linked to such centres:** [EGASI TO'LDIRADI: centre name and the chair's role in it].
 
-- Money that could reach a linked centre: classroom and instructor hours, at most EUR 4,902 (UZS 63.4 million, 5.6% of the grant; ESTIMATE, TAXMINIY). A linked centre may also gain interest in its own courses.
+- Money that could reach a linked centre: classroom and instructor hours, at most EUR 4,902 (UZS 63.4 million, 5.4% of the grant; ESTIMATE, TAXMINIY). A linked centre may also gain interest in its own courses.
 - The host is chosen from at least two offers, including one independent centre, on published criteria that include step-free access.
 - The governing body has [TAXMIN 5 · boshqaruv_soni] members, [TAXMIN 2 · mustaqil_azolar] of them unrelated to the chair and the centres. It decides on the host and the amount without the chair; another authorised member signs.
 - A linked centre is paid only after an unrelated person accepts the service. It gives no solar or height training and does not assess trainees.
@@ -155,6 +159,7 @@ Main risks (full register in the annex): the country or local unit condition is 
 - A later group would cost about UZS 35.5 million without mentor hours and travel, about UZS 2.96 million a person, including medical checks and permits (ESTIMATE, TAXMINIY). Companies or trainees would have to pay; they have not been asked. No later group is promised.
 - The building owner keeps the solar system and pays for its servicing.
 - The adviser and free home checks stop unless new money is found.
+- By month 30 we will ask the host centre, the installer companies and the district employment office in writing whether they will fund or run a further group. By month 34 the governing body, without the chair where a linked centre is concerned, decides where the rig is kept, who maintains it and who pays for inspecting the protective equipment, and the Foundation is asked to agree. The answers go into the final report.
 
 ## 12. Monitoring and evaluation
 
@@ -162,9 +167,9 @@ Attendance, tests, incident log, signed company records, surveys at three and si
 
 ## 13. Budget narrative
 
-EUR 87,412 over 36 months (ESTIMATE, TAXMINIY): personnel 30.8%, training 30.8%, equipment 17.3%, safety, monitoring and outreach 14.6%, administration 6.5%. The full table is in the budget annex. Line B10 covers the medical check, electrical safety group and work-at-height permit for 96 trainees as far as required (quote to be obtained). Basic electrician training is paid by state vouchers and is not in this budget. Local contribution in cash or kind is proposed but not yet confirmed. Rules on approval of foreign funding are in the work plan annex.
+EUR 91,384 over 36 months (ESTIMATE, TAXMINIY): personnel 29.5%, training 33.5%, equipment 16.5%, safety, monitoring and outreach 14.0%, administration 6.5%. The full table is in the budget annex. Line B10 covers the medical check, electrical safety group and work-at-height permit for 96 trainees as far as required (quote to be obtained). Basic electrician training is paid by state vouchers and is not in this budget. Local contribution in cash or kind is proposed but not yet confirmed. Rules on approval of foreign funding are in the work plan annex.
 
-Cost per person: EUR 911 per trainee who starts, EUR 1,214 per completer and EUR 3,014 per completer in paid work (ESTIMATE, TAXMINIY). The costs that grow with each group (lines B1–B8 and B10) are about EUR 275 per trainee; the rest pays for staff, the rig and safety equipment, the social-building system, monitoring, audit and administration. Company mentor hours in line B4 (60 per group) are the paid part of mentoring; each company agreement will state that a mentor is present for all practice time and how the remaining hours are covered.
+Cost per person: EUR 952 per trainee who starts, EUR 1,269 per completer and EUR 3,151 per completer with new or better paid work (ESTIMATE, TAXMINIY). The costs that grow with each group (lines B1–B8 and B10) are about EUR 314 per trainee; the rest pays for staff, the rig and safety equipment, the social-building system, monitoring, audit and administration. Each practice site has a named mentor for every hour that trainees are there: a company mentor for Track A and a named home-energy mentor for Track B. Both are paid from line B4 (160 hours a group: 80 each). This assumes that Track A practises at one company site at a time; if sites work at the same time, the extra mentor hours must be budgeted (240 hours a group for three sites) or covered in writing by the companies before the group opens.
 
 ## Sources
 

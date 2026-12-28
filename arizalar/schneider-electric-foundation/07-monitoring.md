@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|
 | 1. Trainees starting: 96 (29 women) | attended the first week | enrolment list | each group | manager | sex, age, disability |
 | 2. Completers: 72 (22 women) | 80% attendance, 60/100, no safety error | register, test sheets | each group | assessor | sex, age, disability |
-| 3. In work after six months: 29 of 72 | paid job or registered self-employment with income | survey, document | month 6 after each group | adviser | sex, age, disability, track |
+| 3. New or better paid work after six months: 29 of 72 | (a) no paid work at entry, now paid job or registered self-employment with income; (b) casual work at entry, now more regular work or higher income; (c) no change, not counted | status at enrolment, survey, document | month 6 after each group | adviser | sex, age, disability, track |
 | 3a. Of whom paid for skill-related work: target set after company interviews | paid work using electrical or solar and energy skills | survey, document | month 6 after each group | adviser | sex, age, disability, track |
 | 4. Teams with three paid orders: 3 of 4 | three paid jobs within six months of forming | contracts, payments | quarterly | adviser | team |
 | 5. Households acting on a tip: 48 of 96 | family reports at least one action | phone call after one month | each group | adviser | district |

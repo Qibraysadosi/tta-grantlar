@@ -5,7 +5,7 @@
 | Applicant | Uzbekistan Education and Innovation Development Association (UZTIRA), Uzbekistan |
 | Funder | [Schneider Electric Foundation](https://submityourproject.foundation.se.com/en) |
 | Location and duration | Tashkent city and Tashkent region (proposed), 36 months |
-| Amount requested | EUR 87,412 — ESTIMATE (TAXMINIY) |
+| Amount requested | EUR 91,384 — ESTIMATE (TAXMINIY) |
 
 **One condition comes first.** We have not confirmed that the Foundation supports projects in Uzbekistan or that a local Schneider Electric unit can accompany this one. We will not submit until both are confirmed.
 
@@ -31,7 +31,7 @@ A young electrician does not automatically know how to work with solar panels. A
 
 1. Nobody is allowed on the rig or a roof without passing the safety test with no errors.
 2. Trainees never connect to a live grid and never open a home's electrical panel. The training rig is isolated from the grid, and the panels are covered and the source isolated and locked off while wiring is done. Only a licensed organisation connects a real system.
-3. Roof work is done with harness, rope and helmet. All roof work is watched from start to end by a work-at-height trainer, not by the centre's instructor; this trainer has no other task and can stop the work. No roof work in wind, rain, ice or extreme heat.
+3. Roof work is done with harness, rope and helmet. All roof work is watched from start to end by a work-at-height trainer, not by the centre's instructor; this trainer has no other task and can stop the work. No roof work in wind, rain, ice or extreme heat. Before first use, a competent person checks the practice roof, its guard rails and anchor points. On a low roof, fall prevention comes first: guard rails or a restraint line that stops the trainee reaching an edge; a harness alone is not accepted where there is not enough clearance to arrest a fall. The same height-safety rule applies during the practical test. No trainer hours for roof tasks in the test are budgeted, so the test is planned without a roof task.
    This rule applies in full during field practice at companies and is written into every company agreement. By default trainees stay at ground level on company sites. A trainee goes on a company roof only when a work-at-height trainer with no other task is present from start to end, with harness, rope and helmet, suitable weather and the required permits and medical check held; the company mentor does not replace this trainer, and a trainee never goes on a roof without the mentor. No trainer hours for company roofs are budgeted, so no company roof work is planned.
 4. The course certificate is not a work permit and says so. Which electrical safety group, work-at-height permit and medical check apply, to whom, and whether installers need a formal qualification, will be confirmed by the competent authority or a lawyer. Until this is established and the documents are held, nobody goes on a roof. The project pays for these checks and permits (budget line B10); trainees pay nothing. A trainee who is not medically fit for height work takes the home energy track.
 5. Every minor incident is recorded; whoever reports it is not punished. After a fall or electric shock, work stops until the cause is found.
@@ -44,28 +44,30 @@ A young electrician does not automatically know how to work with solar panels. A
 | Result (planned, not achieved) | Target |
 |---|---|
 | Trainees completing the module | 72 of 96 |
-| Completers in paid work six months later | 29 of 72 |
+| Completers with new or better paid work six months later | 29 of 72 |
 | Households that act on at least one energy-saving tip | 48 of 96 checked |
 | Serious injuries or unauthorised connections | 0 |
 
-The employment target of about 40% is a planning assumption and counts any paid work. We will report separately how many completers are paid for work using electrical or solar and energy skills. A person who does not answer the survey is counted as not working.
+The employment target of about 40% is a planning assumption. It counts completers who had no paid work at entry and now have it, or had casual work and now have more regular work or a higher income; the month 18 decision counts only these. We will report separately how many completers are paid for work using electrical or solar and energy skills. A person who does not answer the survey is counted as not working.
 
 ## 5. Who will deliver it
 
 UZTIRA is a non-governmental, non-profit association registered in 2021 and re-registered in 2022. In 2026 its Tashkent region branch won a state social order of UZS 340 million to set up a coworking centre in Nurafshon. It has no solar training record that we can show.
 
-The electrician courses belong to partner training centres, not to UZTIRA. **UZTIRA's chair is linked to such centres.** A linked centre may host classes only if it wins an open comparison decided without the chair; at most EUR 4,902 (5.6% of the grant) would go to it for a classroom and instructor hours. Solar, home-energy and height-safety trainers, installer companies and a licensed connection company are still to be found.
+The electrician courses belong to partner training centres, not to UZTIRA. **UZTIRA's chair is linked to such centres.** A linked centre may host classes only if it wins an open comparison decided without the chair; at most EUR 4,902 (5.4% of the grant) would go to it for a classroom and instructor hours. Solar, home-energy and height-safety trainers, installer companies and a licensed connection company are still to be found.
 
 ## 6. Budget at a glance
 
 | Cost group | EUR | Share |
 |---|---|---|
-| Personnel | 26,928 | 30.8% |
-| Training | 26,908 | 30.8% |
-| Equipment | 15,104 | 17.3% |
-| Safety, monitoring, outreach | 12,753 | 14.6% |
-| Administration | 5,719 | 6.5% |
-| **Total (ESTIMATE, TAXMINIY)** | **87,412** | **100%** |
+| Personnel | 26,928 | 29.5% |
+| Training | 30,620 | 33.5% |
+| Equipment | 15,104 | 16.5% |
+| Safety, monitoring, outreach | 12,753 | 14.0% |
+| Administration | 5,978 | 6.5% |
+| **Total (ESTIMATE, TAXMINIY)** | **91,384** | **100%** |
+
+Group figures are rounded, so they may not add exactly to the total.
 
 State vouchers pay for basic electrician courses; the grant pays only for the green-skills module. We propose local contributions in kind (practice yard, materials, board time); none is confirmed yet.
 

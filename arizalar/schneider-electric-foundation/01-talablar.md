@@ -20,7 +20,7 @@ Jamg'arma faqat Schneider Electric ishlaydigan mamlakatlarda, kompaniya obyektla
 
 ## Hajm: nega 87 ming yevro
 
-Jamg'arma aniq chegara yozmagan: bir necha mingdan bir necha yuz ming yevrogacha deyilgan. Biz 87 412 yevro (TAXMINIY), ya'ni yiliga o'rtacha 29 100 yevro so'raymiz. Sabab: tashkilot kichik, quyosh bo'yicha tajribasi yo'q; bitta stend va ketma-ket guruhlar bilan 96 kishini shuncha mablag'da o'qitish mumkin; ikkinchi bosqich 18-oydagi natijaga bog'langan.
+Jamg'arma aniq chegara yozmagan: bir necha mingdan bir necha yuz ming yevrogacha deyilgan. Biz 91 384 yevro (TAXMINIY), ya'ni yiliga o'rtacha 30 500 yevro so'raymiz. Sabab: tashkilot kichik, quyosh bo'yicha tajribasi yo'q; bitta stend va ketma-ket guruhlar bilan 96 kishini shuncha mablag'da o'qitish mumkin; ikkinchi bosqich 18-oydagi natijaga bog'langan.
 
 ## Ariza bo'limlari va chegaralar
 

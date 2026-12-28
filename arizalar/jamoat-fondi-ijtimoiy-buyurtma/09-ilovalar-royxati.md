@@ -26,7 +26,7 @@ Buyurtma uchun rasmiy ro'yxat ko'rilmagan [TEKSHIRILSIN]. B qism davlat granti n
 | 9 | Kamida uch ish beruvchining dastlabki xati | qo'llab-quvvatlash xati | o'zbek: nechta o'rin, qaysi kasb | so'raladi | ish beruvchilar |
 | 10 | Tavsiya xati | ixtiyoriy (taxmin) | o'zbek | so'raladi | «NNT va do'stlik uyi» yoki boshqa hamkor; buyurtmachi organdan olinmaydi: tanlovga ta'sir bo'lib ko'rinadi |
 | 11 | Natura hissasi haqida xat (xona, bolalar xonasi) | faqat hissa yozilsa | o'zbek, qiymati bilan | so'raladi | bog'cha, kasb-hunar maktabi yoki ish beruvchi |
-| 12 | Boshqaruv organi bayonnomasi: ariza, raissiz qaror tartibi, siyosatlar | biz uchun shart | o'zbek | yoziladi | [namuna](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md) |
+| 12 | Boshqaruv organi bayonnomasi: ariza, raissiz qaror tartibi, tekshiruvchi, ekspert va auditorni tanlash, siyosatlar | biz uchun shart | o'zbek | yoziladi | [namuna](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md) |
 | 13 | Jamoa ma'lumoti | shaklda so'ralishi mumkin | o'zbek, qisqa | tajriba va xodimlar soni taxminiy, aniqlanadi | [namuna](../../tashkilot/namunalar/06-jamoa-malumoti.md) |
 | 14 | Narx takliflari | smeta asosi | kamida uchtadan | yig'iladi | 05-fayl, 1-izoh |
 | 15 | Imzo vakolati va tashkilotning elektron raqamli imzosi | majburiy | elektron | noma'lum | egasida; arizani bo'linma bersa, bo'linmaniki |

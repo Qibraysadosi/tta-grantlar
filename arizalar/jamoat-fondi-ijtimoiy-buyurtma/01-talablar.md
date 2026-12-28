@@ -114,7 +114,7 @@ Nizomning to'liq matnidan yoki platformadan bir marta aniqlanadi:
 3. baholash mezonlari va ballari;
 4. smetaning birinchi bo'limiga nima kiradi;
 5. pul necha bo'lakda va qachon beriladi;
-6. **buyurtma puli bilan markazga xizmat haqi to'lash mumkinmi** (butun loyiha shunga tayanadi, 05-fayl, 4-izoh);
+6. **buyurtma puli bilan markazga xizmat haqi to'lash mumkinmi** (butun loyiha shunga tayanadi; quyida «Byudjet (05) bo'yicha»);
 7. loyiha keyingi moliya yiliga o'ta oladimi: 2026-yilgi buyurtmalardan muddati bizga ma'lum yagonasi (15/23) 4 oylik, ya'ni dekabrgacha bo'lgan;
 8. yakuniy hisobot necha kunda va qaysi shaklda;
 9. ariza nomsiz ko'riladimi: davlat grantida fond tashkilot nomini yashirib yuboradi (grant nizomi, 6.3-band). Shunday bo'lsa, 03-faylning mazmun qismidan tashkilot, rais va kovorking nomlari olinadi.
@@ -149,6 +149,12 @@ Ichki narx jadvali kodlari, hammasi ishchi taxmin: A1 — N01, A2 — N09, A3 �
 
 Aniqlanmagan: smetaning birinchi bo'limiga nima kiradi (fond); pul necha bo'lakda beriladi; markazga xizmat haqi to'lash mumkinmi (fond); tekin berilgan asbobdan soliq chiqadimi (buxgalter); vaucherning eng yuqori narxi (bandlik bo'limi).
 
+Markazlar bilan shartnoma (05, 4-izoh). Buyurtma puli bilan markazga xizmat haqi to'lash mumkinligini fonddan yozma aniqlashtiramiz. Mumkin bo'lmasa, o'qituvchilar bilan to'g'ridan-to'g'ri shartnoma tuziladi. Unda 05-faylning 2-izohidagi ikkinchi hisob 39,8 foiz, uchinchi hisob 47,4 foiz bo'ladi. Demak, bu yo'l faqat ikki shart birga bajarilsa ishlaydi: fond shartnomali o'qituvchi, trener va ekspert haqi birinchi bo'limga kirmasligini yozma tasdiqlaydi; assotsiatsiyada ta'lim faoliyati uchun ruxsat bo'ladi. Bittasi bo'lmasa, ariza berilmaydi.
+
+Birinchi bo'lim chegarasi (05, 2-izoh). Qarovchi (C3) va amaliyot ustozi (B8) haqi yakka shaxsga to'lansa, uchinchi hisob 44,2 foiz chiqib, 40 foizlik chegaradan oshadi.
+
+Summa. Buyurtma summasi hali noma'lum, hisobda 800 000 000 so'm deb olindi. Nizomning faqat ko'rilgan bandlari hisobga olingan.
+
 ### Buyurtma hajmi boshqa bo'lsa
 
 Xizmat tarkibi hamma hajmda bir xil, faqat miqdor o'zgaradi. Hisob shu narxlar bilan qilingan, TAXMINIY.
@@ -174,15 +180,15 @@ Xizmat tarkibi hamma hajmda bir xil, faqat miqdor o'zgaradi. Hisob shu narxlar b
 
 ### Xat (10) bo'yicha
 
-Faqat tashkilot rahbari o'zi yuboradi: «Hamkorlik maydoni» buyurtmasi yopilgach, mart oyida, 15-apreldan kechiktirmay. Bo'sh chiziqlarga (____) tuman nomi va sonlar 03-fayldan (bosh jadval va 3.3-band) ko'chiriladi. Sonlar hali olinmagan bo'lsa, ikkinchi xatboshining birinchi gapi o'chiriladi; olingan bo'lsa, 2-so'rov o'chiriladi. Tumanda vaucher berilmayotgan bo'lsa, ikkinchi xatboshi shunga qarab qayta yoziladi. Hisobot qabul qilinmagan bo'lsa, xat yuborilmaydi. Bu xat pul so'ramaydi: mavzu taklif qiladi.
+Faqat tashkilot rahbari o'zi yuboradi: «Hamkorlik maydoni» buyurtmasi yopilgach, mart oyida, 15-apreldan kechiktirmay. Bo'sh chiziqlarga (____) tuman nomi va sonlar 03-fayldan (bosh jadval va 3.3-band) ko'chiriladi. Sonlar hali olinmagan bo'lsa, «Muammo» xatboshisining birinchi gapi o'chiriladi; olingan bo'lsa, 2-so'rov o'chiriladi. Tumanda vaucher berilmayotgan bo'lsa, «Muammo» xatboshisi shunga qarab qayta yoziladi. Hisobot qabul qilinmagan bo'lsa, xat yuborilmaydi. Bu xat pul so'ramaydi: mavzu taklif qiladi.
 
 ### Xat vazirlikka yuborilsa
 
 | Joyi | O'zgarish |
 |---|---|
 | Kimga | Kambag'allikni qisqartirish va bandlik vazirligiga |
-| Uchinchi xatboshi | boshiga: «Vazirlik 2026-yilda qishloq ayollarini kasbga o'qitishga buyurtma bergan (15/4). Shu ishni vaucher yetmaydigan ayollar bilan davom ettirishni taklif qilamiz» |
-| To'rtinchi xatboshi | «hokimligingiz buyurtmasi bilan» o'rniga «Toshkent viloyati hokimligi buyurtmasi bilan» |
+| «Taklif» xatboshisi | boshiga: «Vazirlik 2026-yilda qishloq ayollarini kasbga o'qitishga buyurtma bergan (15/4). Shu ishni vaucher yetmaydigan ayollar bilan davom ettirishni taklif qilamiz» |
+| Kovorking haqidagi xatboshi | «hokimligingiz buyurtmasi bilan» o'rniga «Toshkent viloyati hokimligi buyurtmasi bilan» |
 | Hudud | bitta tuman yoki vazirlik tanlagan hududlar; 150 kishidan ko'p bo'lsa, summa quyidagi hajm jadvalidan |
 | Tashabbusli loyiha (K01) ham berilgan bo'lsa | bir gap qo'shiladi: u loyiha vaucher bilan o'qiydiganlarga yordam, bu mavzu vaucher yetmaydiganlarga kurs |
 

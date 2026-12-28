@@ -38,6 +38,8 @@ Roof practice needs suitable weather. Group months will be moved once the signat
 | Decision on phase 2 | 18 | survey, minutes, Foundation informed |
 | Solar system connected | 24 | acceptance act |
 | Last group completed | 29 | test records |
+| Written question on funding or running a further group | 30 | letters and replies |
+| Decision on the rig, its upkeep and equipment inspection | 34 | minutes, Foundation asked to agree |
 | Final report and audit | 36 | report |
 
 ## Foreign funding approval

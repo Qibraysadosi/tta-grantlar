@@ -60,5 +60,5 @@ Matn oldindan tayyor turadi: e'lon chiqqach, shartlar qayta solishtiriladi.
 | odatda yoz va kuz | [Xalqaro migratsiya tashkiloti tanlovi](iom-ozbekiston-nnt-tanlovlari/00-xulosa-uz.md) | 17,7 ming dollar | 65 | migratsiya bo'yicha tajribali hamkor |
 | keyingi tanlov noma'lum | [GEF kichik grantlari: quyosh va energiya tejash](gef-kichik-grantlar-dasturi/00-xulosa-uz.md) | 29,5 ming dollar | 65 | texnik hamkor xati |
 | 2027-yilda qayta ochiladi | [Fransiya innovatsiyalar jamg'armasi: onlayn kurs sinovi](fransiya-fid-tayyorlov-granti/00-xulosa-uz.md) | 30,8 ming yevro | 68 | ilmiy hamkorning dastlabki xati |
-| portal ochiq, sanasi yo'q | [Schneider Electric jamg'armasi: quyosh va energiya kasblari](schneider-electric-foundation/00-xulosa-uz.md) | 87,4 ming yevro | 61 | O'zbekiston kiradimi: xat bilan so'raladi |
+| portal ochiq, sanasi yo'q | [Schneider Electric jamg'armasi: quyosh va energiya kasblari](schneider-electric-foundation/00-xulosa-uz.md) | 91,4 ming yevro | 61 | O'zbekiston kiradimi: xat bilan so'raladi |
 | sanasi yo'q | [Dubai Cares: yoshlarga kasb va birinchi mijoz](dubai-cares/00-xulosa-uz.md) | 37,3 ming dollar | 64 | O'zbekiston kiradimi: xat bilan so'raladi |

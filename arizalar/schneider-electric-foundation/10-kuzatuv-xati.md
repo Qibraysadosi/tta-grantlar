@@ -9,7 +9,7 @@ Subject: Eligibility question — a three-year green skills programme for young 
 
 Dear Sir or Madam,
 
-The Uzbekistan Education and Innovation Development Association (UZTIRA), a non-profit association, is preparing a 36-month programme that would teach 96 low-income young people with basic electrical skills to work safely with solar panels or to check home energy use. We expect to request about EUR 87,412 (ESTIMATE, TAXMINIY). The chair of UZTIRA is linked to training centres that run electrician courses; any role for them would be decided without the chair and disclosed in full. UZTIRA has no record of solar training of its own; trainers, installer companies and a licensed connection organisation have still to be found.
+The Uzbekistan Education and Innovation Development Association (UZTIRA), a non-profit association, is preparing a 36-month programme that would teach 96 low-income young people with basic electrical skills to work safely with solar panels or to check home energy use. We expect to request about EUR 91,384 (ESTIMATE, TAXMINIY). The chair of UZTIRA is linked to training centres that run electrician courses; any role for them would be decided without the chair and disclosed in full. UZTIRA has no record of solar training of its own; trainers, installer companies and a licensed connection organisation have still to be found.
 
 Before we apply, may we ask:
 

@@ -42,7 +42,7 @@ O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) �
 
 ### 3.2. Vaucher bor, nega u yetmaydi
 
-Davlat ishsiz odamga kasb kursi uchun vaucher beradi va kurs haqini markazga to'laydi ([527-son qaror][vaucher], 2025). Tizim 2025-yil 1-fevraldan Toshkent shahri va Samarqand viloyatida sinalgan, keyin barcha hududlarga yoyish ko'zda tutilgan, sanasi yozilmagan (1-band). Shu tumanda vaucher ishlaydimi — noma'lum, bandlik bo'limidan so'raladi [EGASI TO'LDIRADI: javob — qaysi sanadan beriladi yoki hali berilmaydi]. Vaucher yetgan joyda bu loyiha kerak emas. Lekin u to'rt guruhga yetmaydi:
+Davlat ishsiz odamga kasb kursi uchun vaucher beradi va kurs haqini markazga to'laydi ([527-son qaror][vaucher], 2025). Tizim 2025-yil 1-fevraldan Toshkent shahri va Samarqand viloyatida sinalgan, keyin barcha hududlarga yoyish ko'zda tutilgan, sanasi yozilmagan (1-band). Shu tumanda vaucher ishlaydimi — noma'lum, bandlik bo'limidan so'raladi [EGASI TO'LDIRADI: javob — qaysi sanadan beriladi yoki hali berilmaydi]. Vaucherdan foydalana oladigan odamga loyiha kurs haqini to'lamaydi. Loyiha vaucher yetmaydigan yoki undan foydalana olmaydigan to'rt guruh uchun:
 
 | Kim | Qarorda nima deyilgan | Loyihada |
 |---|---|---|
@@ -125,7 +125,7 @@ Ball teng chiqsa, arizachilar oldida ochiq qur'a tashlanadi. «Ishga oson joylas
 
 ### 4.5. Bir vaqtda ikki manbadan to'lanmaydi
 
-- **Avval vaucher.** Vaucherga haqli va tumanda mos kursi bor odamga vaucher arizasini to'ldirishda yordam beriladi. Uni tanlasa, loyihadan joy olmaydi.
+- **Avval vaucher.** Vaucherga haqli va tumanda mos kursi bor odamga vaucher arizasini to'ldirishda yordam beriladi. Uni tanlasa, loyihadan joy olmaydi. Bolasi yoki yo'li sabab u kursga qatnay olmasa, loyihani tanlashi mumkin.
 - **Oldin davlat puliga o'qiganlar.** Bunday odam uch shart birga bajarilsa qabul qilinadi: oldingi kursi tugaganiga kamida 12 oy o'tgan; bandlik bo'limi ro'yxatida hozir ham ishsiz; loyihada boshqa kasbni tanlaydi. Bunday qatnashchilar 150 kishidan 30 nafardan oshmaydi, soni har hisobotda alohida satrda beriladi.
 - **Uch tekshiruv.** Ro'yxat, odamning roziligi bilan, bandlik bo'limidagi vaucher ro'yxati bilan solishtiriladi: qabuldan oldin, kursning ikkinchi haftasida va markazga yakuniy to'lovdan oldin.
 - **Markaz majburiyati.** Loyiha guruhi vaucher guruhi bilan qo'shilmaydi, bitta dars ikki hisobotga yozilmaydi. Markaz vaucher guruhlari ro'yxatini tekshiruvchiga ochib beradi.
@@ -167,7 +167,7 @@ Oy raqami — komissiya qarori kunidan.
 Dastlabki kasblar, har biri ikki guruh: sartaroshlik; vizaj; tikuvchilik; ofis dasturlari va buxgalteriya asoslari; mobilografiya va onlayn savdo. Talab ko'rigida tasdiqlanmagani almashtiriladi. Sog'liq va elektr xavfsizligiga bog'liq kasblar (hamshiralik, massaj, elektromontyorlik) qisqa kursga kiritilmadi.
 
 **1.2. Markazlarni ochiq tanlash.** Besh lot, kamida ikki markaz, tartibi — 8-bo'limda.
-*Mas'ul:* tanlov hay'ati va boshqaruv organi, raissiz. *Vaqti:* 1–2-oy.
+*Mas'ul:* tanlov hay'ati va boshqaruv organi, raissiz (taklif, boshqaruv organi tasdiqlagach; 8.3-band). *Vaqti:* 1–2-oy.
 
 **1.3. E'lon, qabul va vaucher tekshiruvi.** 4-bo'limdagi tartib bo'yicha.
 *Mas'ul:* maslahatchilar. *Vaqti:* 2–5-oy (1-oqim uchun 2-oyda, 2-oqim uchun 4–5-oyda).
@@ -203,7 +203,7 @@ Dastlabki kasblar, har biri ikki guruh: sartaroshlik; vizaj; tikuvchilik; ofis d
 
 ### 3-natija: natija tekshiriladi va buyurtmachiga qoladi
 
-**3.1. Mustaqil tekshiruv, 20 kun.** Markaz tanlovi hujjatlari — 1 kun; ro'yxatni vaucher ro'yxati bilan solishtirish — 3 kun; ogohlantirmasdan darsga va bolalar xonasiga borish — 8 kun; sinov va asbob topshirish — 2 kun; ishlayotganlarni hujjat bo'yicha tekshirish — 5 kun; yakuniy xulosa — 1 kun. Tekshiruvchi markazlarda ishlamaydi, xulosasini raisga emas, boshqaruv organi va buyurtmachiga beradi.
+**3.1. Mustaqil tekshiruv, 20 kun.** Markaz tanlovi hujjatlari — 1 kun; ro'yxatni vaucher ro'yxati bilan solishtirish — 3 kun; ogohlantirmasdan darsga va bolalar xonasiga borish — 8 kun; sinov va asbob topshirish — 2 kun; ishlayotganlarni hujjat bo'yicha tekshirish — 5 kun; yakuniy xulosa — 1 kun. Tekshiruvchi markazlarda ishlamaydi, xulosasini raisga emas, boshqaruv organi va buyurtmachiga beradi. Tanlash tartibi — taklif, boshqaruv organi tasdiqlagach: tekshiruvchi, sinov eksperti va auditorni markazlarga aloqasi yo'q a'zolar tanlaydi va shartnomasini tasdiqlaydi. Tekshiruvchi, ekspert va auditor raisning qarindoshi bo'lmaydi, bog'liq markazlarda ishlamaydi va ulardan haq olmaydi.
 *Vaqti:* 2–9-oy.
 
 **3.2. Hisobot va topshirish.** Choraklik hisobot keyingi oyning 5-kunigacha beriladi ([nizom][nizom], 6.1-band). Yakunda buyurtmachi to'rt narsani oladi: natijalar jadvali, kishi boshiga haqiqiy xarajat, markazlar tanlovi hujjatlari namunasi, ish beruvchi kelishuvi namunasi.
@@ -260,7 +260,7 @@ Har kasb — alohida lot, ikki guruh. Bitta markaz ko'pi bilan uch lot oladi, sh
 
 ### 8.3. Bog'liqlik
 
-Rais Shohrux Yerjanov o'quv markazlariga rahbarlik qiladi yoki ular bilan bog'liq: [EGASI TO'LDIRADI: qaysi markazlar, raisning vazifasi, qaysi biri shu tumanda ishlay oladi]. Ular ishsizlarni davlat vaucheri hisobidan o'qitadi, demak tanlovda qatnashishi mumkin. Shuning uchun:
+Rais Shohrux Yerjanov o'quv markazlariga rahbarlik qiladi yoki ular bilan bog'liq: [EGASI TO'LDIRADI: qaysi markazlar, raisning vazifasi, qaysi biri shu tumanda ishlay oladi]. Ular ishsizlarni davlat vaucheri hisobidan o'qitadi, demak tanlovda qatnashishi mumkin. Shuning uchun quyidagi tartib — taklif, boshqaruv organi tasdiqlagach kuchga kiradi [EGASI TO'LDIRADI: bayonnoma sanasi va raqami]. Tasdiqlanmasa, bog'liq markazlar tanlovga qo'yilmaydi. Taklif qilinayotgan tartib:
 
 1. **Loyiha ularsiz ham to'liq bajariladi.** Bog'liq markaz boshqalar bilan teng shartda taklif beradi va hammasi birga ko'pi bilan bitta lot oladi: 38 700 000 so'm, markazlar pulining 20 foizi, butun summaning 5 foizi. Shundan 16 200 000 so'm o'qituvchi haqi, 7 500 000 so'm material, 15 000 000 so'm jihozli xona uchun.
 2. **Buyurtmachi yoki fond qarshi bo'lsa,** bog'liq markazlar umuman qatnashmaydi. Reja va summa o'zgarmaydi.

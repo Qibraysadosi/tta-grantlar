@@ -13,7 +13,7 @@
 
 Ayollarning 41,2 foizi ishlaydi yoki ish izlaydi, jami aholida bu 57,5 foiz (2025, Xalqaro mehnat tashkiloti modeli, yosh oralig'i manbada aytilmagan; [Yevropa ta'lim jamg'armasi, 2026][ETF]). Mehnatga layoqatli yoshdagi, lekin ishlamayotgan ayollarning taxminan 75 foizi sabab sifatida uy ishi va parvarishni aytgan (2022-yilgi so'rov; [Jahon banki, 2024][JB]). Kasbni ish joyida o'rganish imkoni ham kam: kamida besh xodimi bor xususiy korxonalarning 19,3 foizi odamlarini rasman o'qitadi (2024; [Jahon banki, 2025][ES]).
 
-Davlat ishsizlarga kurs uchun vaucher beradi. Lekin u bir marta beriladi, faqat reyestrga kirgan markazda ishlaydi va huquqni avtomatik tekshiruv belgilaydi ([527-son qaror][vaucher]). Tizim 2025-yil 1-fevraldan Toshkent shahri va Samarqand viloyatida sinalgan; shu tumanda ishlashi noma'lum, bandlik bo'limidan so'raladi. Vaucherni ishlatib bo'lgan, tekshiruvdan o'tmagan yoki yaqinida markaz yo'q ayol chetda qoladi. Tumanda [EGASI TO'LDIRADI: son] ayol ishsiz sifatida ro'yxatda, [EGASI TO'LDIRADI: son] kishiga vaucher rad etilgan ([EGASI TO'LDIRADI: bandlik bo'limi xati, sanasi]).
+Davlat ishsizlarga kurs uchun vaucher beradi. Lekin u bir marta beriladi, faqat reyestrga kirgan markazda ishlaydi va huquqni avtomatik tekshiruv belgilaydi ([527-son qaror][vaucher]). Tizim 2025-yil 1-fevraldan Toshkent shahri va Samarqand viloyatida sinalgan; shu tumanda ishlashi noma'lum, bandlik bo'limidan so'raladi. Vaucherni ishlatib bo'lgan, tekshiruvdan o'tmagan, yaqinida markaz yo'q yoki bola va yo'l sabab qatnay olmaydigan ayol chetda qoladi. Tumanda [EGASI TO'LDIRADI: son] ayol ishsiz sifatida ro'yxatda, [EGASI TO'LDIRADI: son] kishiga vaucher rad etilgan ([EGASI TO'LDIRADI: bandlik bo'limi xati, sanasi]).
 
 ## 2. Kimlar bilan ishlaymiz
 
@@ -45,7 +45,7 @@ Vaucherga haqli odamga avval vaucher taklif qilinadi. Ro'yxat bandlik bo'limi bi
 
 UZTIRA — 2021-yilda ro'yxatdan o'tgan, 2022-yilda qayta ro'yxatdan o'tgan nodavlat notijorat tashkilot. Toshkent viloyati bo'linmasi 2026-yilda «Hamkorlik maydoni» ijtimoiy buyurtmasini yutgan va kovorking markazini ochgan (340 mln so'm; [tanlov sahifasi][t118]). Bu kasbga o'qitish tajribasi emas, shuning uchun darsni tanlovdan o'tgan markazlar o'tadi. Assotsiatsiya odamlarni tanlash, sharoit, ish beruvchilar va tekshiruv uchun javob beradi.
 
-**Ochiq aytamiz:** rais o'quv markazlariga rahbarlik qiladi yoki ular bilan bog'liq. Loyiha ularsiz ham to'liq bajariladi. Bunday markaz qatnashsa, hammasi birga ko'pi bilan bitta lot oladi: 38 700 000 so'm, butun summaning 5 foizi. Dastlabki besh kasbdan to'rttasi u markazlarda ham o'qitiladi, shuning uchun kasb va tumanni ham rais tanlamaydi. Qaror raissiz qabul qilinadi, buyurtmachi qarshi bo'lsa, ular qatnashmaydi.
+**Ochiq aytamiz:** rais o'quv markazlariga rahbarlik qiladi yoki ular bilan bog'liq. Loyiha ularsiz ham to'liq bajariladi. Dastlabki besh kasbdan to'rttasi u markazlarda ham o'qitiladi. Shuning uchun quyidagi tartib — taklif, boshqaruv organi tasdiqlagach kuchga kiradi: qaror raissiz qabul qilinadi; kasb va tumanni rais tanlamaydi; bog'liq markazlar hammasi birga ko'pi bilan bitta lot oladi (38 700 000 so'm, butun summaning 5 foizi); tekshiruvchi, sinov eksperti va auditorni markazlarga aloqasi yo'q a'zolar tanlaydi. Tartib tasdiqlanmasa yoki buyurtmachi qarshi bo'lsa, bog'liq markazlar qatnashmaydi.
 
 ## 6. Byudjet
 

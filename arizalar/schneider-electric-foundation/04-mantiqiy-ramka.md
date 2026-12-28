@@ -5,7 +5,7 @@
 | Goal | Young people from low-income households earn a living with safe green-energy skills | — | — | — | evaluation report | demand for the skills grows |
 | Outcome 1 | Trainees gain safe skills | 1. Trainees starting (women) | 0 | 96 (29) by month 28 | enrolment list | eligible people apply |
 | | | 2. Completers (women) | 0 | 72 (22) by month 29 | attendance, independent test | people can attend for six weeks |
-| Outcome 2 | Graduates earn | 3. Completers in paid work six months after the course | 0 in stable work at enrolment | 29 of 72 by month 35 | survey, work document | companies hire |
+| Outcome 2 | Graduates earn | 3. Completers with new or better paid work six months after the course: (a) none at entry, now paid; (b) casual at entry, now more regular or better paid | work and income status recorded at enrolment | 29 of 72 by month 35 | survey, work document | companies hire |
 | | | 3a. Of whom paid for work using electrical or solar and energy skills | 0 | set after company interviews | survey, work document | companies need the skills |
 | | | 4. Teams with three paid orders within six months | 0 | 3 of 4 by month 36 | contracts, payment records | a licensed company subcontracts |
 | Outcome 3 | Homes and a social building benefit | 5. Households acting on at least one tip | 0 | 48 of 96 checked, by month 30 | call after one month | families consent |

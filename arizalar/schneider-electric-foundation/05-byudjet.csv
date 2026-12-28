@@ -5,7 +5,7 @@ A3,A,"Job placement adviser (half-time, 24 paid months spread over months 9-36)"
 B1,B,"Trainer: solar, home energy, work at height (120 hours a group)",hour,960,7.74,7430.40,EUR,internal planning price,TAXMINIY
 B2,B,"Centre instructor: electrical safety 8 h, second instructor at the rig 24 h",academic hour,256,4.64,1187.84,EUR,internal planning price; related party possible,TAXMINIY
 B3,B,Classroom with furniture and internet,month,8,464.28,3714.24,EUR,internal planning price; related party possible,TAXMINIY
-B4,B,Company mentors (60 hours a group),hour,480,4.64,2227.20,EUR,internal planning price,TAXMINIY
+B4,B,"Named mentors: company (Track A) and home energy (Track B), 160 hours a group",hour,1280,4.64,5939.20,EUR,internal planning price,TAXMINIY
 B5,B,Training materials and consumables,trainee,96,19.34,1856.64,EUR,internal planning price,TAXMINIY
 B6,B,"Travel to class and practice for trainees who need it (8 per group, 30 days)",person-day,1920,1.16,2227.20,EUR,internal planning price,TAXMINIY
 B7,B,Independent practical assessment,trainee,96,34.82,3342.72,EUR,internal planning price,TAXMINIY
@@ -26,4 +26,4 @@ D3,D,Recruitment notices and open lessons (one month per group),month,8,232.14,1
 D4,D,"Independent monitoring specialist, including final evaluation",day,40,69.64,2785.60,EUR,internal planning price,TAXMINIY
 D5,D,External audit,audit,2,1934.48,3868.96,EUR,internal planning price,TAXMINIY
 D6,D,"Sign language interpreter, if needed",hour,200,11.61,2322.00,EUR,internal planning price,TAXMINIY
-E1,E,"Administrative costs (7% of direct costs): communication, bank, office",lump sum,1,5718.53,5718.53,EUR,7% of lines A-D (planning rule),TAXMINIY
+E1,E,"Administrative costs (7% of direct costs): communication, bank, office",lump sum,1,5978.37,5978.37,EUR,7% of lines A-D (planning rule),TAXMINIY
