@@ -2,7 +2,7 @@ code,group,line,unit,qty,unit_cost,total,currency,basis,mark
 A1,A,"Project lead, half-time",month,5,851.17,4255.85,EUR,"N01, UZS 11,000,000 a month, taxes included; 50% × 10 months",TAXMINIY
 A2,A,"Field coordinator, full-time",month,10,541.65,5416.50,EUR,"N02, UZS 7,000,000 a month, taxes included; 10 months",TAXMINIY
 A3,A,"Accountant, quarter-time",half-time month,5,309.52,1547.60,EUR,"N03, UZS 4,000,000 for a half-time month; quarter-time × 10 months = 5",TAXMINIY
-A4,A,Online-course methodologist,day,35,54.17,1895.95,EUR,"N23, UZS 700,000 a day; review 4, lesson design and filming 20, test 5, team training 2, cost model 1, application 3",TAXMINIY
+A4,A,Online-course methodologist,day,35,54.17,1895.95,EUR,"N23, UZS 700,000 a day; review 4, lesson design and filming 20, test 5 (tasks of both halves checked), team training 2, cost model 1, application 3",TAXMINIY
 B1,B,Independent research partner,day,75,69.64,5223.00,EUR,"N04, UZS 900,000 a day; survey 25, test 10, team training 3, measurement plan and cost model 30, application 7",TAXMINIY
 B2,B,Enumerators (survey and follow-up calls),day,58,25.54,1481.32,EUR,"UZS 330,000 a day, about N02 ÷ 21 working days; survey 6 people × 8 days, follow-up calls 6 days, calls to 60 graduates 4 days",TAXMINIY
 B3,B,Travel of enumerators,return trip,36,4.64,167.04,EUR,"N38, UZS 60,000 a trip; 6 people × 6 field days",TAXMINIY
@@ -13,7 +13,7 @@ C2,C,"Practitioner of the trade, checks the lessons",day,3,54.17,162.51,EUR,"N23
 C3,C,"Filming, editing, subtitles",10 minutes,15,116.07,1741.05,EUR,"N18, UZS 1,500,000 for 10 minutes; 20 lessons × 6 minutes = 12 units, plus 3 units (a quarter) filmed again after the test",TAXMINIY
 C4,C,Sign language in the lessons,hour,26,11.61,301.86,EUR,"N08, UZS 150,000 an hour; half of the 52 hours planned for a full course",TAXMINIY
 C5,C,Hosting of the open lessons,month,6,38.69,232.14,EUR,"N37, UZS 500,000 a month; months 5–10",TAXMINIY
-C6,C,"Phones to lend, first used to check the lessons offline",phone,4,116.07,464.28,EUR,"N36, UZS 1,500,000 each; 2 in each group",TAXMINIY
+C6,C,"Phones to lend, first used to check the lessons offline",phone,4,116.07,464.28,EUR,"N36, UZS 1,500,000 each; lent by need in both halves",TAXMINIY
 D1,D,Local instructors and mentor,academic hour,80,4.64,371.20,EUR,"N05, UZS 60,000 an hour; 2 groups × (15 hours of practice + 5 of preparation + 20 of answers and calls)",TAXMINIY
 D2,D,Practice rooms or workshops,month,0.5,464.28,232.14,EUR,"N10, UZS 6,000,000 a month; 2 places × a quarter of a month (one day a week for 5 weeks)",TAXMINIY
 D3,D,Printed texts and practice materials,full set,12,19.34,232.08,EUR,"N14, UZS 250,000 a set; 24 learners with practice × half a set",TAXMINIY

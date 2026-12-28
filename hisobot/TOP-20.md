@@ -62,7 +62,7 @@ Uchinchi shunday jamg'arma — «Saxovat va ko'mak»: uch muhtoj odamga ish, mud
 
 **5. Davlat granti.** 2025- va 2026-yillarda uch martadan tanlov o'tgan. Raqobat kuchli: 2026-yil 3-tanlovining respublika qismida 360 arizadan 32 tasi yutgan, hududiy tanlovda ariza ancha kam. Ariza tashkilot nomi yashirilgan holda baholanadi. Ish haqi va jihoz kabi xarajatlar birga 30 foizdan oshmaydi. Kerak: oldingi buyurtma yopilgani va o'z hissa, bizning hisobda 26,3 mln so'm (TAXMINIY). [Yozuv](../fondlar/jamoat-fondi-davlat-granti.md)
 
-**6. Davlat subsidiyasi.** Bitta loyihaga emas, tashkilotning o'z ishiga beriladi. Buyurtma har yili 15-maygacha platforma orqali topshiriladi, pul keyingi yilga: 2027-yil mayda berilgan buyurtma 2028-yil uchun. 15-may 2027-yilda shanba, rejamiz — 10-may. Kerak: «Hamkorlik maydoni» yopilgani va bir yillik ish dasturi. [Yozuv](../fondlar/jamoat-fondi-subsidiya.md)
+**6. Davlat subsidiyasi.** Bitta loyihaga emas, tashkilotning o'z ishiga beriladi. Buyurtma har yili 15-maygacha platforma orqali topshiriladi, pul keyingi yilga: 2027-yil mayda berilgan buyurtma 2028-yil uchun. 15-may 2027-yilda shanba, rejamiz — 7-may, juma. Kerak: «Hamkorlik maydoni» yopilgani va bir yillik ish dasturi. [Yozuv](../fondlar/jamoat-fondi-subsidiya.md)
 
 **7. Chexiya elchixonasi.** Mavzulari orasida ayollarning ahvoli va ta'lim bor. Qatnashchilarga to'lov, yo'l va yashash birga 25 foizdan oshmaydi, shuning uchun loyihamiz jihozga qurilgan. Oxirgi ko'rilgan e'lon 2025-yil sentabr oxirida chiqqan. Kerak: jihoz loyihadan keyin ham ishlashiga markazning yozma kafolati. Loyiha rahbari va hisobchi haqi (60 mln so'm, TAXMINIY) grantga kirmaydi: kim to'lashi oldin hal qilinadi. [Yozuv](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md)
 

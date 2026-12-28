@@ -1,20 +1,17 @@
-# FID, sinovga tayyorlov granti: egasi uchun xulosa
+# FID tayyorlov granti: egasi uchun xulosa
 
-> **Bu bosqichga qabul hozir yopiq:** [ariza platformasida](https://fundinnovation.wiin.io/en/applications/application) «Reopening in 2027» deyilgan, sana yo'q. Pilot bosqichiga to'g'ridan-to'g'ri ariza bermang: sinalgan namuna va o'lchash rejasi yo'q.
+> **Qabul hozir yopiq:** [platformada](https://fundinnovation.wiin.io/en/applications/application) «Reopening in 2027» deyilgan, sana yo'q. Pilotga to'g'ridan-to'g'ri ariza bermang: sinalgan namuna yo'q.
 
 | | |
 |---|---|
 | Tanlov | [FID, «Preparation for a pilot»](https://fundinnovation.dev/en/approach) |
-| Summa | 30 800 yevro ≈ 398 mln so'm — TAXMINIY |
+| Summa | 30 800 yevro (398 mln so'm), TAXMINIY |
 | Muddat | ochilgach, 2–3 haftada |
-| Yutish ehtimoli | past — butun dunyo raqobati |
-| Donor ko'zi bilan tekshiruv | 59 → 68 ball (ikki mustaqil baho, chegara 75); qolgan kamchiliklar [ro'yxatda](tekshiruv.json), tuzatilyapti; egasi ma'lumoti to'ldirilsa ≈ 83 (baholovchi hisobi) |
+| Yutish ehtimoli | past, butun dunyo raqobati |
+| Baho | ikkinchi baho: 68 ball (75 kerak); keyin dalillar qo'shildi va matn tuzatildi, qayta baholanmagan; egasi ma'lumoti to'ldirilsa ≈83 ball (baholovchi hisobi) |
 
-## Nega aynan shu fond
-Telefon kurslari (K08) sinalmagan, FID tayyorgarlikka pul beradi.
-
-## Loyiha bir xatboshida
-10 oy: uch chekka tumanda 300 kishidan so'rov, besh haftalik kurs namunasi, uni 48 kishida sinash (yarmi mashqsiz), o'lchash rejasi, xarajat hisobi, Pilot arizasi. Boshlanishi eng erta 2027-yil oktabrida.
+## Loyiha va nega shu fond
+e-kasb.uz dagi uchta bepul kursda sahifa hisoblagichiga ko'ra 5 005 kishi yozilgan, 15 tasi tugatgan (qanday sanashi noma'lum). Savol: shu darslarga mentor va tumandagi amaliy kun qo'shilsa, tugatish qancha oshadi? 10 oy, eng erta 2027-yil oktabrdan: 300 kishidan so'rov, 48 kishida sinov, Pilot arizasi. FID tayyorgarlikka pul beradi.
 
 ## Sizdan kerak (+ball)
 1. Ilmiy muassasadan dastlabki xat (03, 9-bo'lim): +3.
@@ -23,14 +20,15 @@ Telefon kurslari (K08) sinalmagan, FID tayyorgarlikka pul beradi.
 4. Onlayn tajriba yoki metodist (03, 8): +1.
 5. «Hamkorlik maydoni» natijasi (03, 8): +1.
 6. Bitta to'lovchining yozma fikri (03, 7): +1.
-7. Majburiy: bog'liq markazlar nomi, vazifangiz, daromadingiz, markazlarga aloqasiz a'zolar (03, 10); ustav maqsadi, byudjet, siyosatlar (03, 8).
+7. Majburiy: bog'liq markazlar, vazifangiz, daromadingiz, ularga aloqasiz a'zolar (03, 10); ustav maqsadi, byudjet, siyosatlar (03, 8).
 
 ## Yuborish qadamlari
 1. Yanvardan har oy platformani tekshiring.
-2. Arizadan oldin qilinadigan ish: OECD ro'yxati, 15 ta o'zbekcha kasb kursi ko'rigi (01).
+2. Arizadan oldin yana 12 kurs ko'riladi, tadqiqotlar to'liq o'qiladi (01).
 3. Ochilgach, o'zingiz topshiring. Hech narsa yuborilmagan.
 
 ## Zaif joylari
-- **Xarajat.** Ishga joylashgan odam 2 590, keyingi oqimda 1 876 yevro, markazda 1 953; kurssiz ham ish topadiganlar chiqarilsa, markaz arzonroq. Da'vomiz: markaz yetib bormaydigan odamni arzonroq o'qitish mumkin.
-- **Bog'liq markazlar.** Shu grantdan ko'pi bilan 649,60 yevro, keyingi pilotdan 72 mln so'mgacha olishi mumkin; qaror raissiz, platformasiga pul so'ralmaydi.
-- **Jamoa.** Metodist, ilmiy sherik yo'q.
+- **Dalil.** Tadqiqotlarning ko'pi ishsiz kattalar haqida emas, faqat bayoni o'qilgan.
+- **Xarajat.** Ishga joylashgan odam 2 590 yevro, markazda 1 953. Da'vomiz: markaz yetib bormaydigan odamni, shuncha kishi tugatsa, arzonroq o'qitish mumkin.
+- **Bog'liq markazlar.** Grantdan 649,60 yevrogacha, pilotdan 72 mln so'mgacha olishi mumkin; qaror raissiz.
+- **Jamoa.** Metodist, ilmiy sherik yo'q; e-kasb.uz roziligi so'ralmagan.

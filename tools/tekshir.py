@@ -106,6 +106,10 @@ SANA = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 URL = re.compile(r"^https?://\S+$")
 KONSEPSIYA = re.compile(r"^K\d{2}$")
 BOSH = {"", "null", "~", "None"}
+# Taxminiy son belgisi: [TAXMIN 600 · markaz_oqitgan]; kalitlar tashkilot/aniq-malumotlar.md jadvalida
+TAXMIN_BOSHI = re.compile(r"\[TAXMIN\b(?!IY)")
+TAXMIN = re.compile(r"\[TAXMIN ([^\]·]+?) · ([a-z0-9_]+)\]")
+TAXMIN_SATR = re.compile(r"^\|\s*\d+\s*\|[^|]+\|\s*`([a-z0-9_]+)`\s*\|\s*([^|]*?)\s*\|", re.M)
 
 
 class Hisobot:
@@ -417,10 +421,14 @@ def ariza_tekshir(papka: Path, h: Hisobot) -> dict:
     for n in ("00-xulosa-uz.md", "02-konsept-nota.md", "03-toliq-ariza.md", "05-byudjet.csv"):
         if (papka / n).exists() and "TAXMINIY" not in (papka / n).read_text(encoding="utf-8"):
             h.ogoh(papka / n, "«TAXMINIY» belgisi yo'q — ichida summa bo'lsa qo'ying (TZ.md 8-bo'lim, 14-band)")
-    toldiradi = 0
+    toldiradi = taxmin = 0
     for f in papka.glob("*.md"):
-        toldiradi += len(re.findall(r"\[EGASI TO'LDIRADI", f.read_text(encoding="utf-8")))
-    return {"nom": papka.name, "toliq": not yoq, "ball": ball, "hukm": hukm, "toldiradi": toldiradi}
+        m = f.read_text(encoding="utf-8")
+        toldiradi += len(re.findall(r"\[EGASI TO'LDIRADI", m))
+        taxmin += len(TAXMIN.findall(m))
+    if taxmin and (papka / "00-xulosa-uz.md").exists() and "aniq-malumotlar.md" not in (papka / "00-xulosa-uz.md").read_text(encoding="utf-8"):
+        h.xato(papka / "00-xulosa-uz.md", f"matnda {taxmin} ta [TAXMIN …] son bor, lekin egasi ogohlantirilmagan (tashkilot/aniq-malumotlar.md ga havola kerak)")
+    return {"nom": papka.name, "toliq": not yoq, "ball": ball, "hukm": hukm, "toldiradi": toldiradi, "taxmin": taxmin}
 
 
 def konsepsiya_tekshir(fayl: Path, h: Hisobot) -> None:
@@ -446,7 +454,9 @@ def siyosat_tekshir(fayl: Path, h: Hisobot) -> None:
 
 
 def umumiy_matn_tekshir(h: Hisobot) -> None:
-    """Hamma natija fayllari: apostrof, kirill harflari, shaxsiy ma'lumot, repo ichidagi havolalar."""
+    """Hamma natija fayllari: apostrof, kirill harflari, shaxsiy ma'lumot, taxminiy son belgisi, repo ichidagi havolalar."""
+    aj = ILDIZ / "tashkilot" / "aniq-malumotlar.md"
+    kalitlar = dict(TAXMIN_SATR.findall(aj.read_text(encoding="utf-8"))) if aj.exists() else {}
     for papka in ("fondlar", "imkoniyatlar", "huquqiy", "tashkilot", "konsepsiyalar", "arizalar", "hisobot"):
         ildiz = ILDIZ / papka
         if not ildiz.is_dir():
@@ -461,6 +471,15 @@ def umumiy_matn_tekshir(h: Hisobot) -> None:
                 h.ogoh(f, "matnda kirill harflari ko'p — natija lotin yozuvida bo'lishi kerak")
             if q := QOLDIQ.search(matn):
                 h.xato(f, f"to'ldirilmagan shablon joyi: {q.group(0)[:60]}")
+            if f != aj:
+                togri = TAXMIN.findall(matn)
+                if len(TAXMIN_BOSHI.findall(matn)) != len(togri):
+                    h.xato(f, "[TAXMIN …] belgisi noto'g'ri yozilgan — to'g'risi: [TAXMIN 600 · markaz_oqitgan]")
+                for qiymat, kalit in togri:
+                    if kalit not in kalitlar:
+                        h.xato(f, f"[TAXMIN …]: «{kalit}» kaliti tashkilot/aniq-malumotlar.md da yo'q")
+                    elif qiymat != kalitlar[kalit]:
+                        h.xato(f, f"[TAXMIN {qiymat} · {kalit}]: jadvalda {kalitlar[kalit]} — python3 tools/aniqlash.py --almashtir")
             if "[STATISTIKA" in matn:
                 h.ogoh(f, f"to'ldirilmagan statistika joyi: {matn.count('[STATISTIKA')} ta")
             havolasiz = re.sub(r"https?://[^\s)\"'>]+", " ", matn)  # maqola raqami JShShIR deb olinmasin
@@ -651,6 +670,9 @@ def main() -> int:
         f"\nXULOSA: {len(fondlar)} fond, {len(tanlovlar)} tanlov, {len(arizalar)} ariza; "
         f"{len(h.xatolar)} xato, {len(h.ogohlantirishlar)} ogohlantirish. " + ("O'TMADI" if h.xatolar else "O'TDI")
     )
+    if any(x["taxmin"] for x in arizalar):
+        print(f"Arizalarda {sum(x['taxmin'] for x in arizalar)} ta taxminiy son bor ({sum(1 for x in arizalar if x['taxmin'])} to'plamda): "
+              "yuborishdan oldin aniq songa almashtiriladi (python3 tools/aniqlash.py).")
     return 1 if h.xatolar else 0
 
 

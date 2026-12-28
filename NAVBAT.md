@@ -77,7 +77,7 @@ Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
 - [!] G6-13 — ariza to'plami: Yevropa Ittifoqi va UNDP, korrupsiyaga qarshi kichik grant (K04; 70 ball; matn tayyor, egasi ma'lumoti kerak)
 - [!] G6-14 — ariza to'plami: Awesome Foundation, nogironlik bo'limi (K02 dan bir bo'lak; qabul har oyning 1–10-kunlari; 72 ball; matn tayyor, eshitmaydigan rahbar va hamkor kerak)
 - [!] G6-15 — ariza to'plami: tashabbusli loyiha, bandlik vazirligiga (K01; 69 ball; matn tayyor, egasi ma'lumoti va tajribali hamkor kerak)
-- [ ] G6-16 — ariza to'plami: Latviya taraqqiyot hamkorligi tanlovi, sherik sifatida (K06)
+- [!] G6-16 — ariza to'plami: Latviya taraqqiyot hamkorligi tanlovi, sherik sifatida (K06; 67 ball; matn tayyor, latviyalik yetakchi va egasi ma'lumoti kerak)
 - [ ] G6-17 — ariza to'plami: «Ayollar daftari» jamg'armasi granti, uch ayolga ish o'rni (29-yanvargacha)
 - [ ] G6-18 — ariza to'plami: Bandlik vazirligiga nogironligi bor yoshlar loyihasi, 203-son qaror asosida (K02)
 - [ ] G6-19 — ariza to'plami: davlat subsidiyasi, 15-maygacha (K04)

@@ -23,7 +23,7 @@ The survey left out firms with fewer than five employees, which we also want to 
 
 ## 2. Why Uzbekistan
 
-- The 2026 call named Uzbekistan among the countries of Central Asia [1]. Nine projects were funded in full that year and a tenth in part. The tenth is in Uzbekistan, on digitalising agricultural education [9]; one of the nine is in Tajikistan, for small and medium-sized businesses [2].
+- The 2026 call named Uzbekistan among the countries of Central Asia [1]. That year 54 applications came in; nine projects were funded in full and a tenth in part. The tenth is in Uzbekistan, on digitalising agricultural education [9]; one of the nine is in Tajikistan, for small and medium-sized businesses [2].
 - Raising people's AI skills is part of the national AI strategy to 2030 [5], and the state offers a free online programme [6]. An owner without a computer or the habit of studying alone needs something else: a trainer in the room and a person who checks the result at the workplace.
 
 We see the project as **social and economic development**. The 2026 announcement asks every project to take account of democracy, gender equality, civil society, nature and climate and, where relevant, digitalisation [1]. Here digitalisation is the means; gender equality and civil society shape who takes part and who teaches.
@@ -56,7 +56,7 @@ We ask you to:
 
 - apply as the lead, sign with the Ministry, keep the overall budget and report;
 - bring one expert in digital tools for small firms or in adult learning: course review, the advisers' training, two online question sessions;
-- ask the Ministry whether a partner may receive part of the grant, because the 2026 announcement does not say. If not, you could pay the trainers, rooms and staff here directly. We have budgeted both ways; if you pay directly, tax and bank charges may change the total.
+- ask the Ministry whether a partner may receive part of the grant, because the 2026 announcement does not say. If not, you could pay the trainers, rooms and staff here directly. Our budget shows who would pay what in each case. Only the transfer to us is fully costed: if you pay directly, tax and bank charges still have to be added.
 
 **Your time, by our own count:** about 10 expert days (outline and course review 2, preparing the training 2, eight hours online 1, the visit to Nurafshon with travel 4, two question sessions and the review after round 1 together 1) and about 2 days a month for management, reports, expense checks and the seat on the selection panel. Please correct this with your own rates.
 
@@ -69,6 +69,8 @@ You would get:
 ## 6. Our part of the budget
 
 ESTIMATE (TAXMINIY): personnel €6,171; training and support €9,106; inclusion €1,796; information, open materials, monitoring and legal work €2,367; administration (7%) €1,361. **Total €20,801, or €231 for each business.** The €60,000 is only the middle of the 2026 range. Counted over the whole project, one business would then cost about €667. At the €40,000 minimum, with the same six groups, it would be about €444, and about €19,200 would be left for your team, expert, visit, audit and publicity. We suggest starting from your real costs, not from the range. One group more or fewer changes our part by about €1,300. UZTIRA has not pledged money of its own.
+
+**What the rest could pay for.** The work we counted for you is about 24 days, so a total of €60,000 needs activities of your own. Ideas, not costed, to keep or drop: your own digital check of a small firm, used at entry and at the end; four online sessions in which small-business owners from Latvia show how they keep records or sell; a one-week working visit of two advisers and a trainer to your organisation; a short report on what worked, for your other partner countries. If none of these suits you, we suggest a total nearer €40,000.
 
 ## 7. What you should know about us
 

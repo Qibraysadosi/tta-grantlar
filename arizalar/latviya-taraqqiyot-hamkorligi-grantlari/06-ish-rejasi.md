@@ -11,7 +11,7 @@
 | 2.2 | Six lessons, two tests, handbook; trial lesson with six owners | | ■ | ■ | | | | | | trainers |
 | 3.1 | Ten advisers chosen | | ■ | | | | | | | panel |
 | 3.2 | Advisers' training: 8 hours online, 16 in Nurafshon | | | ■ | | | | | | lead's expert, coordinator |
-| 4 | Call for owners, entry tests, list | | | ■ | ■ | | | | | coordinator, panel |
+| 4 | Call for owners, phone calls, list | | | ■ | ■ | | | | | coordinator, panel |
 | 5.1 | Round 1: groups 1 and 2 | | | | ■ | | | | | trainers, advisers |
 | 5.2 | Week for marking and corrections | | | | ■ | ■ | | | | trainers, independent expert |
 | 5.3 | Round 2: groups 3 and 4 | | | | | ■ | | | | trainers, advisers |
@@ -21,8 +21,9 @@
 | 7.1 | Six videos, course package online | | | | | ■ | ■ | ■ | | trainers, coordinator |
 | 7.2 | Closing meeting | | | | | | | ■ | | component manager |
 | 7.3 | Monthly tables, interim report, final data | | | ■ | ■ | ■ | ■ | ■ | | component manager, accountant |
-| 7.4 | Phone calls to the owners of rounds 1 and 2 (R6a) | | | | | | | ■ | | coordinator |
+| 7.4 | Phone calls to the owners of rounds 1 and 2 (R6a) | | | | | | | ■ | | coordinator, component manager |
 | 7.5 | Phone survey of all graduates (R6) | | | | | | | | ○ | UZTIRA's management |
+| 7.6 | Independent expert: marking after rounds 2 and 3, visits to nine businesses, report | | | | | ■ | ■ | ■ | | independent expert |
 
 ## Before the project
 
@@ -30,7 +31,7 @@ Our own dates, set on 29 December 2026. The dates of the 2027 call are assumptio
 
 | Date (2027) | What must be done | Who |
 |---|---|---|
-| 4–8 January | five questions to ten owners; the 2026 regulations and questions and answers read | UZTIRA |
+| 4–8 January | five questions to ten owners; the 2026 regulations and questions and answers read by 4 January | UZTIRA |
 | 11 January | letters to four Latvian organisations; reminder on 20 January | UZTIRA's chair |
 | 29 January; 5 February | first call; written yes | lead, UZTIRA |
 | about 12 February (assumption) | the call opens; its terms are checked within three days | lead, UZTIRA |
@@ -56,11 +57,13 @@ Our own dates, set on 29 December 2026. The dates of the 2027 call are assumptio
 | 4–22 October | round 2 | signed lists, tests |
 | 8 October | interim report to the lead, request for the second payment | report |
 | 25 October – 12 November | round 3 | signed lists, tests |
+| 22 November – 10 December | the independent expert visits nine businesses drawn by lot, six from rounds 1 and 2 and three from round 3 | visit notes |
 | 25 November | notice of the closing meeting (20 days ahead, because the lead's people may attend [2]) | notice |
 | 10 December | last meetings with owners; letters from the advisers' organisations | checklists, letters |
 | 13–17 December | phone calls to the 60 owners of rounds 1 and 2 (R6a) | results table |
 | 15 December | closing meeting, about 50 people invited | attendance list |
-| 17 December | course package online, final data to the lead | web page, results table |
+| 17 December | course package online | web page |
+| 22 December | final data to the lead, with the phone calls and the expert's report | results table |
 | 24 December | last payments | expense table |
 | 31 January 2028 | results published for the justice authority: within one month of the end [1] | published notice |
 | April 2028 | phone survey of all graduates, not charged to the grant | survey table |
@@ -75,7 +78,8 @@ Our part is worth about UZS 269 million, six times the yearly limit of UZS 44 mi
 |---|---|
 | **16 July** (day 45): our plan | three rounds, one round in reserve |
 | About 10 August (day 70): the authority refuses once and we apply again | rounds move by three weeks: 27 September – 15 October, 25 October – 12 November, 15 November – 3 December. The reserve is used up; help for the last group ends on 17 December |
-| After 4 September (day 95) | two rounds, 60 owners, our part about €18,200; or the lead pays rooms, trainers and advisers directly from August |
+| 11 August – 4 September | two rounds, 60 owners: 25 October – 12 November and 15 November – 3 December; our part about €18,200. Writing the course and training the advisers take about seven weeks, so a round on 27 September is no longer possible |
+| Not here by 4 September | the lead pays rooms, trainers and advisers directly, or the two sides agree a smaller plan with the Ministry |
 | Routes B and C: the lead pays all or most costs directly | no waiting for approval, if a lawyer confirms it. We keep the same dates, because owners are easier to gather in September than in July |
 
 **Done before the first payment without grant money:** the partner agreement, the papers for the justice authority, open calls, visits to rooms and, with the lead's expert, the outline of the course.
@@ -86,7 +90,7 @@ Our part is worth about UZS 269 million, six times the yearly limit of UZS 44 mi
 - **20 August:** fewer than 45 eligible applications: the coordinator goes to markets and mahallas, and the closing date for round 1 moves to 3 September.
 - **1 October:** fewer than 35% of those tested twice gained 20 points: the lessons are rewritten. If one week is not enough, round 2 starts on 25 October and the reserve is used.
 - **22 October:** fewer than half of the round 1 businesses use a tool: the first meeting with the adviser moves into the week after the last class.
-- **8 October and 17 December:** money left in the inclusion lines is reported; it moves to another line only if the lead agrees in writing.
+- **8 October and 22 December:** money left in the inclusion lines is reported; it moves to another line only if the lead agrees in writing.
 
 ## Sources
 

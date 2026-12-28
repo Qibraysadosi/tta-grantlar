@@ -54,4 +54,4 @@ ngo.gov.uz yagona elektron platformasi, tashkilotning elektron imzosi bilan ([yo
 | 1-mart | «Hamkorlik maydoni» yopilgan, natijasi raqam bilan yozilgan |
 | 1-aprel | 2028-yil ish dasturi va smetasi loyihasi |
 | 15-aprel | Fonddan shakl, hujjatlar va hajm chegarasi so'raladi (o'zingiz) |
-| 10-may | Platformada topshiriladi |
+| 7-may, juma | Platformada topshiriladi (15-may — shanba, 10-may dam olish kuni bo'lishi mumkin) |

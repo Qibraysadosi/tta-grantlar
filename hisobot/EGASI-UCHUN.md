@@ -188,7 +188,7 @@ Sanalgan son bo'lmasa, mukofotga topshirmaymiz.
 - Mart — hokimlik va vazirlikka 2028-yilgi ijtimoiy buyurtma uchun mavzu taklifi. Ular buyurtmani 15-maygacha yuboradi.
 - Mart — guvohnoma va ustavning inglizcha tarjimasi.
 - Mart–aprel — AQSh hukumati grantlari uchun tashkilotlar reyestri ([SAM.gov](../tashkilot/royxatdan-otish/05-sam-gov.md), 4–8 hafta), Yaponiya elchixonasi bilan maslahat.
-- 10-may, dushanba — [davlat subsidiyasiga buyurtma](../imkoniyatlar/2027-05-15-jamoat-fondi-subsidiyasi.md). Oxirgi kun — 15-may, shanba.
+- 7-may, juma — [davlat subsidiyasiga buyurtma](../imkoniyatlar/2027-05-15-jamoat-fondi-subsidiyasi.md). Oxirgi kun — 15-may, shanba.
 
 ---
 

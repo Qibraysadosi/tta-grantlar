@@ -59,6 +59,8 @@ The €60,000 is our assumption: the middle of the 2026 range, not a sum of cost
 
 Counted over the whole project, one business would cost about €667 at €60,000. At the €40,000 minimum, with the same six groups, it would be about €444, and €19,199 would be left for the lead. We suggest starting from real costs, not from the range.
 
+The lead's work that we have counted is about 24 days. A total of €60,000 is easier to defend if the lead adds activities of its own; without them a total nearer €40,000 is more realistic.
+
 **Resizing.** One group of 15 owners more or fewer changes our part by €1,301 (18 trainer hours, 18 adviser hours in class and 45 at businesses, materials, travel, two thirds of a room-month, 7%).
 
 | Groups | Owners | Our part, € | When it fits |
@@ -83,6 +85,8 @@ If the Ministry holds back a last payment until the final report, someone has to
 
 ## Notes
 
+- **Learning materials (B6).** UZS 250,000 per person is our general rate for a course and has not been checked for this one. The set holds a printed workbook with six lessons, a one-page card on customer data, the test papers and, for advisers, the handbook. If the quotes come in lower, the total goes down.
+- **Help at businesses (B4).** It is budgeted for all 90 owners, because those who miss classes are offered the two meetings too. Hours they do not use go to businesses that need a third meeting, or are not charged.
 - **Linked training centres receive nothing.** Rent will be paid only to an independent landlord: not to UZTIRA, its branch or a centre linked to the chair. The chair has no paid role.
 - **No co-funding is shown,** because none is confirmed. In 2026 an own contribution brought extra points; whether to add one is the lead's decision.
 - **No double payment.** Costs already covered by a state voucher, a state programme or another donor are not charged here.

@@ -7,7 +7,7 @@
 | № | Hujjat | Talab | Til va shakl | Holat | Qayerdan olinadi |
 |---|---|---|---|---|---|
 | 1 | Sherikning yozma tasdig'i | majburiy (2026) | vazirlikning 1.5-ilovasi, inglizcha, ruscha va ukraincha nusxasi ham bor; 03, 18-bo'lim, G band — faqat zaxira | yo'q, zaxira matni tayyor | rais imzolaydi, avval boshqaruv organi qarori |
-| 2 | Boshqaruv organi bayonnomasi: ishtirok, siyosatlar, vazirlik rad etgan xarajatni UZTIRA qaytaradimi, tanlov hay'atiga markazlarga aloqasiz a'zo | taklif | o'zbekcha, qisqa inglizcha tarjima | yo'q | [namuna 03](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md) |
+| 2 | Boshqaruv organi bayonnomasi: ishtirok, siyosatlar, vazirlik rad etgan xarajatni UZTIRA qaytaradimi, tanlov hay'atiga markazlarga aloqasiz a'zo, kurs to'plami saytda qaysi yilgacha turishi, 2028-yilgi yangilashni (€186) UZTIRA to'laydimi | taklif | o'zbekcha, qisqa inglizcha tarjima | yo'q | [namuna 03](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md) |
 | 3 | Davlat ro'yxatidan o'tganlik guvohnomasi (2021, qayta 2022) | taklif | nusxa va tarjima | noma'lum | egasida |
 | 4 | Ustav: loyiha maqsadiga mos band belgilangan | taklif; adliya organi baribir solishtiradi | nusxa, kerakli bandning tarjimasi | noma'lum | egasida |
 | 5 | «Hamkorlik maydoni» dalillari: bo'linma shartnomasi, natijalar varag'i, hisobot qabul qilingani | taklif: 2026-yilda ikkala tomonning tajribasi baholangan | inglizcha, 1 bet | noma'lum | [namuna 04](../../tashkilot/namunalar/04-kovorking-natijalari.md) |

@@ -43,11 +43,11 @@ Usul [K06](../../konsepsiyalar/K06-suniy-intellekt-savodxonligi.md) dan olindi (
 | B | yetakchi trener, xona va xodimlarga o'zi to'laydi | biz pul olmaymiz; kelishuv kerakmi — yurist aytadi | kutish yo'q (tasdiqlansa) |
 | C | bizga faqat mayda xarajat, 3 105 yevro (40,1 mln so'm), qolganini yetakchi to'laydi | 44 mln so'mgacha: tushumdan kamida 3 ish kuni oldin xabarnoma | B dagidek |
 
-**45 kunning oqibati.** Shartnoma 1-iyunda imzolanadi deb olindi (taxmin). Loyihaning 214 kunidan 45 tasi pulsiz o'tadi. Shuning uchun iyun–iyulda faqat hujjat, e'lon va dastur rejasi, avgustda maslahatchilarni o'qitish, darslar esa 6-sentabrdan. Adliya bir marta rad etsa va qayta topshirilsa, pul 10-avgustga suriladi: uch dars davri zaxira hisobiga baribir sig'adi. 4-sentabrdan keyin kelsa, 90 emas, 60 tadbirkor o'qiydi (06).
+**45 kunning oqibati.** Shartnoma 1-iyunda imzolanadi deb olindi (taxmin). Loyihaning 214 kunidan 45 tasi pulsiz o'tadi. Shuning uchun iyun–iyulda faqat hujjat, e'lon va dastur rejasi, avgustda maslahatchilarni o'qitish, darslar esa 6-sentabrdan. Adliya bir marta rad etsa va qayta topshirilsa, pul 10-avgustga suriladi: uch dars davri zaxira hisobiga baribir sig'adi. 11-avgustdan 4-sentabrgacha kelsa, 90 emas, 60 tadbirkor o'qiydi; undan ham kechiksa, xarajatni yetakchi o'zi to'laydi (06).
 
 Loyihaning umumiy qiymati 440 mln so'mdan (34 000 yevrocha) oshadi. Shuning uchun adliya organi ko'maklashuvchi davlat tashkilotini ham belgilaydi.
 
-**Javob qayerda bo'lishi mumkin.** To'rt hujjat hali ochilmagan: nizom, savol-javoblar (havolalari yuqorida), e'lonning 1.1-ilovasi (xarajatlar) va 1.7-ilovasi (shartnoma namunasi). Ularni ishchi xat ketishidan oldin, 8-yanvargacha o'qishi kerak; egasidan hech narsa so'ralmaydi. Natijaga qarab 02-fayl, 5-bo'limning uchinchi bandi («ask the Ministry whether…») shu uch matndan biriga almashadi. Hujjat o'qilmaguncha birortasi qo'yilmaydi, band raqami hujjatdan yoziladi.
+**Javob qayerda bo'lishi mumkin.** To'rt hujjat hali ochilmagan: nizom, savol-javoblar (havolalari yuqorida), e'lonning 1.1-ilovasi (xarajatlar) va 1.7-ilovasi (shartnoma namunasi). Ularni ishchi xat ketishidan oldin, 2027-yil 4-yanvargacha o'qiydi; egasidan hech narsa so'ralmaydi. Natijaga qarab 02-fayl, 5-bo'limning uchinchi bandi («ask the Ministry whether…») shu uch matndan biriga almashadi. Hujjat o'qilmaguncha birortasi qo'yilmaydi, band raqami hujjatdan yoziladi.
 
 | Hujjatda | 02 ga qo'yiladigan matn |
 |---|---|
@@ -55,7 +55,7 @@ Loyihaning umumiy qiymati 440 mln so'mdan (34 000 yevrocha) oshadi. Shuning uchu
 | taqiq bor | «The 2026 regulations (point …) do not allow payments to a partner in the project country. You would pay the trainers, rooms and staff here directly; the budget shows the split.» |
 | javob yo'q | «We read the 2026 announcement, regulations and questions and answers and found no rule on paying a partner in the project country. Please ask the Ministry when the call opens. If the answer is no, you would pay the trainers, rooms and staff here directly; the budget shows the split.» |
 
-Shu hujjatlardan ma'muriy foiz, audit talabi, ariza tili va «yangi arizachi» ta'rifi ham olinadi.
+Shu hujjatlardan yana yetti javob olinadi, har biri band raqami bilan: ma'muriy xarajat chegarasi; ish haqi va soliq qoidasi; audit talabi; o'z hissa pulsiz (ish vaqti bilan) ham hisoblanadimi; to'lov tartibi (avans, oxirgi to'lov); ariza tili va sherik to'ldiradigan varaqlar; «yangi arizachi» ta'rifi. O'z hissa pulsiz hisoblansa, UZTIRA haq olmaydigan ish (iyun–iyuldagi tayyorgarlik, 2028-yil apreldagi so'rov) kunlarda ko'rsatiladi: 2026-yilda o'z hissa qo'shimcha ball bergan.
 
 **Yuristga beriladigan savollar:**
 
@@ -72,7 +72,7 @@ Arizaning bo'limlari, belgi, so'z va bet chegarasi noma'lum. Ariza tili e'londa 
 | Nima kerak bo'lishi mumkin | Qaysi faylda |
 |---|---|
 | Yetakchiga taklif, PDF da 4 bet | 02 |
-| Sherik bo'limi, arizaga qo'yishga tayyor yetti band | 03 (18-bo'lim) |
+| Sherik bo'limi, arizaga qo'yishga tayyor sakkiz band | 03 (18-bo'lim) |
 | Natijalar jadvali | 04 |
 | Byudjetning bizga tegishli qismi | 05 (.md va .csv) |
 | Ish rejasi, kechikish holatlari | 06 |

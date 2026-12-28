@@ -18,12 +18,13 @@ ariza_tili: [en, fr]
 ariza_usuli: "onlayn platforma orqali; tayyorlov grantiga qabul 2027-yilda qayta ochiladi"
 royxatdan_otish: null
 manbalar:
+  - "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/oda-eligibility-and-conditions/DAC-List-of-ODA-Recipients-for-reporting-2027-flows.pdf"
   - "https://fundinnovation.dev/en/launch-project"
   - "https://fundinnovation.dev/en/approach"
   - "https://fundinnovation.wiin.io/en/applications/application"
   - "https://back.fundinnovation.dev/uploads/FID_CALL_FOR_PROPOSAL_EN_maj_juillet_25_a101b574d9.pdf"
   - "https://www.oecd.org/en/topics/official-development-assistance-oda.html"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 72
 mehnat_hajmi: orta
@@ -45,7 +46,7 @@ FID — Fransiyaning rivojlanish uchun innovatsiyalar jamg'armasi. U kambag'alli
 
 Loyiha o'tadigan joy — Iqtisodiy hamkorlik va taraqqiyot tashkiloti (OECD) ro'yxatidagi davlat: unga past va o'rta daromadli davlatlar kiradi ([OECD](https://www.oecd.org/en/topics/official-development-assistance-oda.html)). Burkina-Faso, Mali va Niger olinmaydi ([ariza sahifasi](https://fundinnovation.dev/en/launch-project)).
 
-FIDning o'z hujjatlarida O'zbekiston nomi uchramadi. Ro'yxatning 2024–2025-yillarga mo'ljallangan nusxasida u quyi-o'rta daromadli davlatlar guruhida turibdi, lekin bu uchinchi tomon ko'chirmasi ([Messina universiteti](https://international.unime.it/sites/sten/files/2024-11/Countries%20by%20group%20according%20to%20OECD%20-%20DAC%20List%20of%20ODA%20Recipients.pdf)). OECDning o'z fayli ochilmadi, arizadan oldin eng yangi ro'yxat qaraladi. Jahon banki ham O'zbekistonni quyi-o'rta daromadli deb tasniflagan ([2027-moliya yili](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups)).
+FIDning o'z hujjatlarida O'zbekiston nomi uchramadi, lekin OECDning [2027-yil oqimlari uchun rasmiy ro'yxatida](https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/oda-eligibility-and-conditions/DAC-List-of-ODA-Recipients-for-reporting-2027-flows.pdf) u quyi-o'rta daromadli davlatlar guruhida turibdi (2026-12-29 da ko'rildi). Jahon banki ham O'zbekistonni quyi-o'rta daromadli deb tasniflagan ([2027-moliya yili](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups)).
 
 **Mahalliy NNT uchun xulosa: o'zi bera oladi, chet ellik sherik shart emas.**
 
@@ -84,7 +85,7 @@ Eng yaqini — K08 (chekka tumanlar uchun o'zbekcha onlayn kasb kurslari): ta'li
 |---|---|---|
 | Mavzu mosligi (30) | 22 | Ta'limdagi yangilikka bevosita; gender va iqlim keng ma'noda; kasb ta'limi aytilmagan |
 | Ariza beruvchi mosligi (20) | 18 | NNT nomma-nom, yakka ham bera oladi; tayyorlov granti aynan mahalliy tashkilotlarga; ariza shakli va undagi hujjatlar ko'rilmagan |
-| Geografiya (15) | 13 | Past va o'rta daromadli davlatlar, uchta istisno bilan; O'zbekiston OECD ro'yxatining ko'chirmasida bor, rasmiy fayli ochilmagan |
+| Geografiya (15) | 13 | Past va o'rta daromadli davlatlar, uchta istisno bilan; O'zbekiston OECDning 2027-yilgi rasmiy ro'yxatida bor |
 | Grant hajmi (10) | 8 | Tayyorlov granti 50 000 yevrogacha, taxminan 53 500 dollar; eng kami yozilmagan |
 | Muddat qulayligi (10) | 6 | Tayyorlov granti hozir yopiq, 2027-yilda qayta ochiladi, sanasi yo'q |
 | Yutish ehtimoli (10) | 2 | Butun dunyo bo'yicha raqobat, dalilga qattiq talab |
@@ -97,4 +98,4 @@ Eng yaqini — K08 (chekka tumanlar uchun o'zbekcha onlayn kasb kurslari): ta'li
 - **Nomlar farq qiladi.** Qo'llanmada tayyorlov granti bitta (Prepare Grant), hozirgi [bosqichlar sahifasida](https://fundinnovation.dev/en/approach) ikkita. Arizada hozirgi nom yoziladi: Preparation for a pilot.
 - **Xorijiy mablag'.** 50 000 yevro ≈ 646 mln so'm: adliya organi bilan oldindan kelishiladi, davlat hamkori ham belgilanadi ([tartib](../huquqiy/xorijiy-mablag-tartibi.md)). Umumiy qiymat 440 mln so'mdan (taxminan 34 000 yevro) kam bo'lsa, davlat hamkori majburiy emas.
 
-Aniqlash kerak: OECDning eng yangi rasmiy ro'yxatida O'zbekiston bormi; ariza shakli bo'limlari, belgi chegarasi va so'raladigan hujjatlar; loyiha davomiyligi; ma'muriy va qoplanmaydigan xarajatlar; mintaqadagi oldingi loyihalar; yutish ulushi.
+Aniqlash kerak: ariza shakli bo'limlari, belgi chegarasi va so'raladigan hujjatlar; loyiha davomiyligi; ma'muriy va qoplanmaydigan xarajatlar; mintaqadagi oldingi loyihalar; yutish ulushi.

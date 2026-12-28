@@ -20,7 +20,7 @@ All results about people are broken down by sex, age group (18–30, over 30), d
 
 ## The test
 
-Sixty minutes, before the course and again in lesson 6. With an AI tool the owner prepares a short document for a business and finds five mistakes planted in a text. Four criteria, 25 points each: fit to the task, mistakes found, sources shown, personal data protected. For selection, the coordinator will mark the entry test with the trainers' key. After each round the independent expert will mark again, in mixed order and with names and dates hidden, the entry and final tests of everyone who took both; only these marks count for R2 and R3. At the entry test versions A and B will be handed out in turn, and each owner will take the other version at the end, so the version does not show which test is which. No AI tool will be used for marking. At most 180 papers in four days leave about 11 minutes for each. The two versions will be tried on the six owners of the trial lesson to see whether they are about equally difficult.
+Sixty minutes, at the start of the first class and again in lesson 6; 16 of the 18 hours are left for teaching. With an AI tool the owner prepares a short document for a business and finds five mistakes planted in a text. Four criteria, 25 points each: fit to the task, mistakes found, sources shown, personal data protected. After each round the independent expert will mark again, in mixed order and with names and dates hidden, the entry and final tests of everyone who took both; only these marks count for R2 and R3. At the entry test versions A and B will be handed out in turn, and each owner will take the other version at the end, so the version does not show which test is which. No AI tool will be used for marking. At most 180 papers in four days leave about 11 minutes for each. The two versions will be tried on the six owners of the trial lesson to see whether they are about equally difficult.
 
 ## Data quality
 
@@ -39,11 +39,11 @@ Each person will be called up to three times on different days and then sent one
 
 ## Use of findings
 
-The component manager, the trainers, the independent expert and the lead's expert will meet in the week of 27 September. They will have three choices: go on, rewrite lessons, or move round 2 to 25 October. The thresholds are in the Work Plan (file 06, "Decision points"). The results ready by 15 December will go to the closing meeting together with the cost of one business (€231 in our part) and of one more business after the project (about €16), ESTIMATE (TAXMINIY).
+The component manager, the trainers, the independent expert and the lead's expert will meet in the week of 27 September. They will have the owners' anonymous forms in front of them. They will have three choices: go on, rewrite lessons, or move round 2 to 25 October. The thresholds are in the Work Plan (file 06, "Decision points"). The results ready by 15 December will go to the closing meeting together with the cost of one business (€231 in our part) and of one more business after the project (about €16), ESTIMATE (TAXMINIY).
 
 ## Reporting
 
-- To the lead: a results and expense table by the fifth working day of each month from August; interim report by 8 October; final data by 17 December; last expense table by 24 December. The lead reports to the Ministry.
+- To the lead: a results and expense table by the fifth working day of each month from August; interim report by 8 October; final data by 22 December; last expense table by 24 December. The lead reports to the Ministry.
 - To the justice authority: use of the money every quarter, results within one month of the end ([Resolution No. 527](https://lex.uz/acts/-6627539)).
 
 ## Data protection
