@@ -1,0 +1,19 @@
+kod,guruh,satr,birlik,miqdor,birlik_narxi,jami,valyuta,asos,belgi
+A1,A,"Koordinator, to'liq stavka: ish haqi",oy,9,6250000,56250000,UZS,"N02 dan ijtimoiy soliq ajratilgan: 7 000 000 ÷ 1,12; 1-, 4–9-ishlar",TAXMINIY
+A2,A,"Buxgalter, yarim stavka: ish haqi",oy,9,3570000,32130000,UZS,"N03 dan ajratilgan: 4 000 000 ÷ 1,12, yaxlitlangan; oyiga 4 kun NNT qabuli, 7 kun hisob; 2- va 9-ishlar",TAXMINIY
+A3,A,"Ijtimoiy soliq, A1 va A2 dan 12 foiz",foiz,12,883800,10605600,UZS,88 380 000 so'mning 1 foizi × 12,TAXMINIY
+A4,A,"Aloqa, kommunal, tozalash (20 ish o'rni)",oy,9,3000000,27000000,UZS,N26; 1-ish,TAXMINIY
+A5,A,Bank xizmati va ofis telefoni,oy,9,400000,3600000,UZS,N42; 9-ish,TAXMINIY
+B1,B,Ko'chma pandus va olinadigan tutqich,to'plam,1,5000000,5000000,UZS,taxmin; kirish o'lchangach aniqlanadi; 7-ish,TAXMINIY
+B2,B,Balandligi o'zgaradigan stol,dona,1,4500000,4500000,UZS,taxmin; 7-ish,TAXMINIY
+B3,B,"Yordamchi vositalar: yirik tugmali klaviatura, quloqchin, lupa",to'plam,2,500000,1000000,UZS,N29; 7-ish,TAXMINIY
+B4,B,Kirishni sinab ko'rish: aravachada yuradigan ikki kishi,kishi,2,100000,200000,UZS,N43; 7-ish,TAXMINIY
+B5,B,"Ishdan chiqqan buyum o'rniga: klaviatura, sichqoncha, quloqchin",to'plam,3,800000,2400000,UZS,taxmin; chorakda bittadan; 8-ish,TAXMINIY
+B6,B,"Texnik xizmat: kompyuter, tarmoq, printer",chorak,3,1000000,3000000,UZS,taxmin; chorakda bir marta; 8-ish,TAXMINIY
+C1,C,Yurist: NNT qabuli,kun,9,900000,8100000,UZS,N25; oyiga 1 kun; 3-ish,TAXMINIY
+C2,C,Ariza klinikasi: trener,akademik soat,32,100000,3200000,UZS,N06; 2 klinika × 16 soat; 4-ish,TAXMINIY
+C3,C,Ariza klinikasi: choy va yengil ovqat,kishi/kun,80,35000,2800000,UZS,N16; 2 klinika × 2 kun × 20 kishi; 4-ish,TAXMINIY
+C4,C,Uchrashuv: choy va yengil ovqat,kishi/kun,75,35000,2625000,UZS,N16; 3 uchrashuv × 25 kishi; 5-ish,TAXMINIY
+C5,C,Imo-ishora tili tarjimoni,soat,38,150000,5700000,UZS,N08; 2 klinika × 16 soat + 3 uchrashuv × 2 soat; 4- va 5-ishlar,TAXMINIY
+C6,C,E'lon va targ'ibot,oy,2,3000000,6000000,UZS,N21; ikki klinika oyida; 4-ish,TAXMINIY
+C7,C,Mustaqil tekshiruvchi,kun,6,900000,5400000,UZS,N04; 3 chorak × 2 kun; 9-ish,TAXMINIY

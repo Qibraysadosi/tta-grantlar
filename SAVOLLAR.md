@@ -127,6 +127,7 @@ Tayyor shakllar bor: kovorking natijalari, jamoa ma'lumoti, markaz xati, bayonno
 ### 22. «Ayollar daftari» granti uchun qaysi mahallani tanlaymiz va ishlashga rozi uch ayol bormi?
 - Nega kerak: davlat jamg'armasi bitta mahallada kamida uch ayolga ish beradigan loyihaga 26,4 mln so'mgacha beradi, muddat amalda 29-yanvar ([shartlar](imkoniyatlar/2027-01-31-ayollar-daftari-loyiha-granti.md)). Mahalla nomini ariza matniga qo'yish kerak; ayollarning ismini bu yerga yozmang.
 - Hozirgi taxmin: hamkor markazlarning sartaroshlik yoki vizaj kursini bitirgan ayollar, mahalla nomi `[EGASI TO'LDIRADI]`.
+- Shu tartibda yoshlar uchun ham grant bor (muddat 30-aprel, [to'plam](arizalar/yoshlar-daftari-loyiha-granti/00-xulosa-uz.md)): kambag'al oiladagi uch yosh va 12 oyga bepul xona topiladimi? Shoshilinch emas, qaror 15-fevralda.
 - Javob:
 
 ### 23. Vakansiyalar portalini xalqaro mukofotga kim topshiradi: markazmi yoki assotsiatsiya?
