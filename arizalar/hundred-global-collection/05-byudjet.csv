@@ -1,0 +1,12 @@
+code,group,line,unit,qty,unit_cost,total,currency,basis,mark
+A1,A,Centre staff count children and dates from the registers (step 2),day,5,333000,1665000,UZS,"N02 ÷ 21 working days, rounded",TAXMINIY
+A2,A,"Checker from outside the centre: 50 names (1 day), 60 calls and a one-page note (3 days)",day,4,900000,3600000,UZS,N04,TAXMINIY
+A3,A,"Coordinator: answers and live form (3 days), guide (2), profile updates (2)",day,7,333000,2331000,UZS,"N02 ÷ 21 working days, rounded",TAXMINIY
+A4,A,"Lawyer: children's data, foreign website, agreement with the centre (step 3)",day,1,900000,900000,UZS,N25,TAXMINIY
+A5,A,Sign-language interpreter for calls to deaf parents,hour,2,150000,300000,UZS,N08,TAXMINIY
+A,A,Path A: submission,,,,8796000,UZS,sum of A1–A5,TAXMINIY
+B1,B,"Coordinator: 1 day a month, March 2027 – April 2028 without July and August",day,12,333000,3996000,UZS,"N02 ÷ 21 working days, rounded",TAXMINIY
+B2,B,Assistant for the supervised computer hour: 2 groups × 12 weeks × 3 hours,hour,72,42000,3024000,UZS,"N02 ÷ 168 working hours, rounded",TAXMINIY
+B3,B,"Protection officer's visits (2 days), review of children's work (2), follow-up calls (2)",day,6,900000,5400000,UZS,N04,TAXMINIY
+B4,B,Adjustments for a child or parent with a disability: interpreter or aids,hour,10,150000,1500000,UZS,N08,TAXMINIY
+B,B,"Path B: trial with 24 families, only if chosen",,,,13920000,UZS,sum of B1–B4,TAXMINIY
