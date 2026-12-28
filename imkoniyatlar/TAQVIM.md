@@ -8,6 +8,7 @@ Skript yaratadi — qo'lda tahrirlamang. Yangilangan: 2026-12-29.
 |---|---|---|---|---|
 | 2026-12-31 | 2 | [Xalifa ta'lim mukofoti, 20-davra (2026–2027)](2026-12-31-khalifa-talim-mukofoti.md) | 42 | mos-emas |
 | 2027-01-21 | 23 | [Disability Smart Impact Awards 2027](2027-01-21-disability-smart-impact-awards.md) | 50 | hujjat-yetishmaydi |
+| 2027-01-24 | 26 | [Right Livelihood mukofoti 2027: nomzod ko'rsatish](2027-01-24-right-livelihood-mukofoti.md) | 46 | mos-emas |
 | 2027-01-27 | 29 | [NED: nodavlat tashkilotlar uchun grant arizalari (27-yanvar muddati)](2027-01-27-ned-nodavlat-tashkilotlar-grantlari.md) | 57 | hujjat-yetishmaydi |
 | 2027-01-29 | 31 | [O'zbekistonda fuqarolik jamiyati, inson huquqlari va demokratiyani qo'llab-quvvatlash (2026–2027)](2027-01-29-yevropa-ittifoqi-fuqarolik-jamiyati.md) | 58 | hujjat-yetishmaydi |
 | 2027-01-31 | 33 | [«Ayollar daftari»: kamida uch ayolga ish beradigan loyihaga 26,4 mln so'mgacha grant](2027-01-31-ayollar-daftari-loyiha-granti.md) | 77 | hujjat-yetishmaydi |

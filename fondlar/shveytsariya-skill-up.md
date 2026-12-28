@@ -22,9 +22,10 @@ manbalar:
   - "https://www.eda.admin.ch/content/countries/uzbekistan/en/home/international-cooperation/projects.html"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 56
+moslik_bali: 60
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01]
 ---
 
@@ -40,7 +41,7 @@ Sahifada tanlov, grant yoki sheriklik sharti yozilmagan. Loyihani kim bajarishi 
 
 ## Nimani moliyalashtiradi va qancha
 
-Summa va o'z hissa talabi topilmadi. Sahifada Shveytsariya bozorga mos kasbiy o'qitish, tadbirkorlik va bandlik dasturlarini qo'llashi aytilgan. Yonida VET4UZ (kasbiy ta'lim islohotiga ko'mak, 2026–2029) loyihasi ham sanalgan. Shveytsariya dasturining mavzulari bizga qanchalik yaqinligi — [donorlar strategiyasida](../hisobot/DONORLAR-STRATEGIYASI.md).
+Summa va o'z hissa talabi topilmadi. Sahifaga ko'ra, Shveytsariya yoshlar, ayollar va mehnat migrantlari uchun bozorga mos kasbiy o'qitish, tadbirkorlik va bandlik dasturlarini qo'llaydi. Unda VET4UZ (kasbiy ta'lim islohotiga ko'mak) loyihasi ham sanalgan; uning 2026–2029 yillari boshqa manbadan. Shveytsariya dasturining mavzulari bizga qanchalik yaqinligi — [donorlar strategiyasida](../hisobot/DONORLAR-STRATEGIYASI.md).
 
 ## Qanday ariza beriladi
 
@@ -56,14 +57,14 @@ K01 (kasbga o'qitish va ishga joylashtirish) mavzuga to'g'ri keladi. UZTIRA ishs
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 22 | Loyiha nomida ko'nikma va mehnat bozori; batafsil ustuvorliklar o'qilmadi |
+| Mavzu mosligi (30) | 26 | Kasbiy o'qitish va bandlik; yoshlar, ayollar, migrantlar sahifada aytilgan |
 | Ariza beruvchi mosligi (20) | 6 | NNT uchun shart topilmadi |
 | Geografiya (15) | 15 | Loyiha aynan O'zbekiston uchun |
 | Grant hajmi (10) | 5 | Hajm e'lon qilinmagan |
 | Muddat qulayligi (10) | 4 | Tanlov muddati noma'lum |
 | Yutish ehtimoli (10) | 2 | Ochiq tanlov ko'rinmaydi |
 | Ariza mehnati (5) | 2 | Sheriklik kelishuvi vaqt oladi (taxmin) |
-| **Jami** | **56** | |
+| **Jami** | **60** | |
 
 ## Xavf va cheklovlar
 

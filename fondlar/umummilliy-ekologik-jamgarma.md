@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 42
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K11]
 ---
 
@@ -49,7 +50,7 @@ Qarorning o'qilgan qismida ariza beruvchilar, tanlov yoki talablar yozilmagan.
 
 Ariza tartibi yo'q. Jamg'arma boshqaruv kengashi har yili noyabrda yillik loyihalar dasturini ko'rib, Prezident Administratsiyasiga kiritadi ([14-band](https://lex.uz/uz/docs/-7847341)). Jamg'armadan foydalanish tartibini Administratsiya rahbari belgilaydi.
 
-Shu qaror ixtiyoriy korporativ xayriyalardan tushadigan alohida «Yashil xayriya jamg'armasi»ni ham tuzgan (16-band).
+Qarorda alohida «Yashil xayriya jamg'armasi» ham tilga olingan: unga yuridik shaxslarning ixtiyoriy xayriyalarini foyda solig'idan ozod qiluvchi qonun loyihasini tayyorlash topshirilgan (16-band).
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 

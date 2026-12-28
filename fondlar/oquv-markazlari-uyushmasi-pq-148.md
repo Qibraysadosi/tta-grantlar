@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 64
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K12]
 ---
 
@@ -31,13 +32,14 @@ konsepsiyalar: [K01, K12]
 Prezidentning 2026-yil 20-apreldagi PQ-148-son qarori nodavlat qo'shimcha ta'lim sohasida O'quv markazlari uyushmasini tuzishni belgilagan. Davlat ro'yxatidan o'tkazish muddati 2026-yil iyun deb yozilgan. Uyushma amalda tuzilgani tekshirilmadi. Bu grant dasturi emas.
 
 ## Kim ariza bera oladi
-Qarorda a'zolik shartlari, badal va a'zolarga imtiyozlar aytilmagan. Assotsiatsiya kabi nodavlat notijorat tashkiloti (NNT) a'zo yoki sherik bo'la olishi ham noma'lum. Mahalliy NNT uchun xulosa: noaniq.
+Uyushma nodavlat ta'lim markazlarini birlashtirishga mo'ljallangan. Qarorda a'zolik shartlari, badal va a'zolarga imtiyozlar aytilmagan. Assotsiatsiya kabi nodavlat notijorat tashkiloti (NNT) a'zo yoki sherik bo'la olishi ham noma'lum. Mahalliy NNT uchun xulosa: noaniq.
 
 ## Nimani moliyalashtiradi va qancha
 Uyushmaning vazifalari:
 - o'quv markazlari ishini muvofiqlashtirish va manfaatlarini himoya qilish;
 - yagona sifat standartlarini ishlab chiqish;
 - o'qituvchilar malakasini oshirish;
+- davlat, xususiy va xalqaro sheriklar bilan qo'shma dasturlar;
 - ishsiz va ehtiyojmand yoshlarni zamonaviy kasblarga o'qitishni kengaytirish.
 
 Moliya manbai: Yoshlarga oid davlat siyosatini qo'llab-quvvatlash jamg'armasi va homiylar mablag'i. A'zolarga yoki sheriklarga pul ajratilishi yozilmagan.

@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 51
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K06]
 ---
 
@@ -44,6 +45,8 @@ Shartnomadan keyin beriladiganlar:
 - kurslarni o'qitish huquqi;
 - o'qituvchilarga nazariya, amaliyot va sertifikatlash bo'yicha bepul tayyorgarlik;
 - onlayn o'rganish va amaliyot platformasi.
+
+Sahifaga ko'ra, 2019-yil oxirida dastur 72 mamlakatda 927 oliy o'quv yurti va kollejni qamragan.
 
 Yo'nalishlar: tarmoqlar, ma'lumot saqlash, bulut xizmatlari, simsiz aloqa, katta ma'lumotlar, buyumlar interneti va sun'iy intellekt. Qo'shilish narxi va muassasaga qo'yiladigan texnik talablar yozilmagan.
 

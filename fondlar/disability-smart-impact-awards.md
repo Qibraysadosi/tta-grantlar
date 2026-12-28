@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 50
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K02]
 ---
 
@@ -52,7 +53,7 @@ K02 (nogironligi bor yoshlar) yo'nalishiga mavzu jihatdan yaqin. Mukofot qilinga
 | Geografiya (15) | 6 | mamlakat sharti ko'rinmadi |
 | Grant hajmi (10) | 5 | pul mukofoti aytilmagan |
 | Muddat qulayligi (10) | 4 | 23 kun qolgan |
-| Yutish ehtimoli (10) | 2 | xalqaro tajribamiz yo'q, raqobat darajasi noma'lum |
+| Yutish ehtimoli (10) | 2 | xalqaro mukofot tajribasi ma'lum emas, raqobat darajasi noma'lum |
 | Ariza mehnati (5) | 3 | onlayn yozma ariza va dalillar |
 | **Jami** | **50** | |
 

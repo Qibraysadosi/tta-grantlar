@@ -20,6 +20,8 @@ royxatdan_otish: "OneID bilan kirish"
 manbalar:
   - "https://madaniyatgrant.uz/"
   - "https://lex.uz/uz/docs/-8156378"
+  - "https://www.norma.uz/uz/qonunchilikda_yangi/madaniyat_va_sanat_sohasida_grantlar_olish_uchun_tanlov_qanday_tashkil_etiladi"
+  - "https://talimxabarlari.uz/81899/"
 tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 65
@@ -32,13 +34,13 @@ konsepsiyalar: [K02, K06, K12]
 
 ## Qisqacha
 
-2026-yil avgustdan madaniyat sohasida nodavlat va xususiy tashkilotlarga grant berish tizimi joriy qilingan ([PQ-150-son qaror](https://lex.uz/uz/docs/-8156378)). Tanlovlar [madaniyatgrant.uz](https://madaniyatgrant.uz/) platformasida e'lon qilinadi. Platforma hozir sinov rejimida: unda bitta qo'llangan loyiha ko'rsatilgan, **ochiq tanlov ko'rinmadi**.
+2026-yil avgustdan madaniyat sohasida nodavlat va xususiy tashkilotlarga grant berish tizimi joriy qilingan ([PQ-150-son qaror](https://lex.uz/uz/docs/-8156378)). Grant ajratish nizomi 2026-yil 11-noyabrda tasdiqlangan (Madaniyat vazirining buyrug'i, ro'yxat raqami 3972) va 12-noyabrdan kuchda ([Norma](https://www.norma.uz/uz/qonunchilikda_yangi/madaniyat_va_sanat_sohasida_grantlar_olish_uchun_tanlov_qanday_tashkil_etiladi)). Tanlovlar [madaniyatgrant.uz](https://madaniyatgrant.uz/) platformasida e'lon qilinadi. Platforma hozir sinov rejimida: unda bitta qo'llangan loyiha ko'rsatilgan, **ochiq tanlov ko'rinmadi**.
 
 Yo'nalishlar orasida bizga yaqini ikkita: inklyuziv va ijtimoiy loyihalar hamda sun'iy intellekt va raqamlashtirish.
 
 ## Kim ariza bera oladi
 
-Platformada shart yozilmagan. Grant berish tartibi (nizom) loyihasida, 2026-yil oktabr holatiga: O'zbekistonda ro'yxatdan o'tgan nodavlat yuridik shaxslar, **nodavlat notijorat tashkilotlari (NNT) ham**, yakka tadbirkorlar, o'zini o'zi band qilganlar, 18 yoshdan katta ijodkorlar ([loyiha haqidagi xabar](https://talimxabarlari.uz/81899/)). Bir tashkilot bitta yo'nalishga ariza beradi. Shu loyiha boshqa davlat puli olgan bo'lsa, qatnasha olmaydi.
+Tasdiqlangan nizomning to'liq matnini ko'ra olmadik. Uning 2026-yil oktabrdagi loyihasida: O'zbekistonda ro'yxatdan o'tgan nodavlat yuridik shaxslar, **nodavlat notijorat tashkilotlari (NNT) ham**, yakka tadbirkorlar, o'zini o'zi band qilganlar, 18 yoshdan katta ijodkorlar ([loyiha haqidagi xabar](https://talimxabarlari.uz/81899/)). Bir tashkilot bitta yo'nalishga ariza beradi. Shu loyiha boshqa davlat puli olgan bo'lsa, qatnasha olmaydi.
 
 **Mahalliy NNT uchun xulosa: bera oladi** (nizom loyihasi bo'yicha; tasdiqlangan matni ko'rilmagan).
 
@@ -59,7 +61,7 @@ O'z hissa talabi ko'rinmadi.
 2. Ariza OneID orqali platformada topshiriladi.
 3. Texnik tekshiruv — 5 ish kuni. Keyin 20 daqiqalik himoya: 3 daqiqa tushuntirish, 12 daqiqa namoyish, 5 daqiqa savol.
 4. O'tish bali — 100 dan 60.
-5. G'olib bilan shartnoma tuziladi.
+5. G'olib bilan shartnoma tuziladi. Pulning 50 foizi 15 ish kunida beriladi; qolgani 25 foizdan ikki bo'lib, asosiy ko'rsatkichlar bajarilib, oraliq hisobot tasdiqlangach ([Norma](https://www.norma.uz/uz/qonunchilikda_yangi/madaniyat_va_sanat_sohasida_grantlar_olish_uchun_tanlov_qanday_tashkil_etiladi)).
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -85,4 +87,4 @@ Loyiha madaniyat bilan bog'langan bo'lishi kerak: oddiy kasb kursi o'tmaydi. Mos
 - Summa va shartlar nizom **loyihasidan**: tasdiqlangan matnda o'zgargan bo'lishi mumkin.
 - [Yopilmagan davlat buyurtmasi](../huquqiy/davlat-grantlari-tartibi.md) bu yerda ham to'siq bo'lish-bo'lmasligi yozilmagan.
 
-Aniqlash kerak: nizom tasdiqlanganmi; 2027-yilgi birinchi tanlov sanasi (platformani oyiga bir marta oching); savol-javobdagi hujjatlar ro'yxati; ustavda madaniyat maqsadi shartmi.
+Aniqlash kerak: tasdiqlangan nizomning to'liq matni (lex.uz, ro'yxat raqami 3972): summalar, NNT sharti, o'tish bali; 2027-yilgi birinchi tanlov sanasi (platformani oyiga bir marta oching); savol-javobdagi hujjatlar ro'yxati; ustavda madaniyat maqsadi shartmi.

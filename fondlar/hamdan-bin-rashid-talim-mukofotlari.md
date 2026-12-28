@@ -24,13 +24,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 40
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-Dubaydagi jamg'arma ta'lim mukofotlarini beradi; 2026-yilda yangi davra o'tkazilgan ([e'lon](https://www.ha.ae/-/media-center/news/hamdan-bin-rashid-al-maktoum-foundation-announces-the-launch-of-the-new-cycle-of-its-local-and-gulf-awards-along-with-the-hamdanalecso-awards-and-world-giftedness-center-awards)). UNESCO bilan qo'shma o'qituvchilar mukofoti alohida yozuvda.
+Dubaydagi jamg'arma ta'lim mukofotlarini beradi; 2026-yilda yangi davra o'tkazilgan ([e'lon](https://www.ha.ae/-/media-center/news/hamdan-bin-rashid-al-maktoum-foundation-announces-the-launch-of-the-new-cycle-of-its-local-and-gulf-awards-along-with-the-hamdanalecso-awards-and-world-giftedness-center-awards)). BMTning ta'lim, fan va madaniyat tashkiloti (UNESCO) bilan qo'shma o'qituvchilar mukofoti alohida yozuvda.
 
 ## Kim ariza bera oladi
 

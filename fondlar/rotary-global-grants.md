@@ -4,80 +4,73 @@ nomi_asl: "The Rotary Foundation: Global Grants"
 toifa: F07
 turi: grant
 mamlakat: null
-sayt: "https://www.rotary.org/en/who-we-are/the-rotary-foundation"
+sayt: "https://my-cms.rotary.org/en/take-action/apply-grants/global-grants?embed=true"
 yonalishlar: [kasbiy-talim, yoshlar]
 geografiya_mos: noaniq
-ariza_beruvchi_mos: noaniq
+ariza_beruvchi_mos: sherik-bilan
 grant_min: null
-grant_max: null
-valyuta: null
-hamkor_moliya: null
+grant_max: 400000
+valyuta: USD
+hamkor_moliya: "klub va okruglar mablag'i bilan birga"
 muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [noaniq]
-ariza_usuli: null
+ariza_usuli: "Rotary klubi yoki okrugi beradi, NNT o'zi bera olmaydi"
 royxatdan_otish: null
 manbalar:
+  - "https://my-cms.rotary.org/en/take-action/apply-grants/global-grants?embed=true"
   - "https://www.rotary.org/en/articles/2024/02/classic-car-repair-program-opens-path-risk-youth"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 45
-mehnat_hajmi: orta
+moslik_bali: 42
+mehnat_hajmi: yuqori
 holat: yangi
 konsepsiyalar: [K01, K12]
 ---
 
 ## Qisqacha
 
-Rotary jamg'armasi (The Rotary Foundation) «global grant» deb ataladigan grantlar beradi. Rasmiy maqoladagi misol bizga yaqin: AQShning Kaliforniya shtatida xavf ostidagi yoshlar uchun avtomobil ta'mirlash kursining birinchi uch yili 56 000 dollardan ko'p global grant bilan qoplangan ([Rotary maqolasi, 2024-yil 1-fevral](https://www.rotary.org/en/articles/2024/02/classic-car-repair-program-opens-path-risk-youth)). **Hal qiluvchi savol: O'zbekistonda Rotary klubi bormi.** Bu savolga hali javob topilmadi.
+Rotary jamg'armasi klublar birgalikda olib boradigan yirik loyihalarga «global grant» beradi: loyiha byudjeti kamida 30 000 dollar, jamg'arma ulushi 400 000 dollargacha ([rasmiy sahifa](https://my-cms.rotary.org/en/take-action/apply-grants/global-grants?embed=true)). Arizani NNT emas, klub beradi. **To'siq: O'zbekistonda Rotary klubi borligi qidiruvda topilmadi.** Qozog'istonda klublar bor (Olmaota — 1995-yildan, Ostona — 2015-yildan; [Astana Times](https://astanatimes.com/2017/06/international-rotary-club-launches-in-capital/)).
 
 ## Kim ariza bera oladi
 
-Global grant shartlari maqolada yozilmagan. Misoldagi taqsimot ([Rotary maqolasi](https://www.rotary.org/en/articles/2024/02/classic-car-repair-program-opens-path-risk-youth)):
+Ikki tomon: loyiha o'tadigan mamlakatdagi klub yoki okrug va xorijiy hamkor klub yoki okrug. Ikkalasi ham oldindan jamg'arma malakasidan o'tgan bo'lishi shart ([rasmiy sahifa](https://my-cms.rotary.org/en/take-action/apply-grants/global-grants?embed=true)). Notijorat tashkilot — joyda ishlaydigan hamkor.
 
-- loyihani Rotary klubi a'zolari boshlagan;
-- kurs Rancho Cielo notijorat kasb dasturida o'tgan: hamkor joy va o'quv sharoitini bergan;
-- boshqa homiylar ham pul qo'shgan.
-
-**Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.** Misoldan ko'rinadigan yo'l — Rotary klubining hamkor tashkiloti bo'lish. NNT o'zi mustaqil ariza bera olishi yozilmagan.
+**Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: faqat klub orqali, sherik sifatida.**
 
 ## Nimani moliyalashtiradi va qancha
 
-| Misoldagi loyiha | Raqam |
-|---|---|
-| Kurs | klassik avtomobillarni ta'mirlash: payvandlash, kuzov va dvigatel ishlari |
-| Global grant | birinchi uch yil uchun 56 000 dollardan ko'p (taxminan 676 mln so'm) |
-| Birinchi guruh | 14 o'quvchi, 10 nafari tugatgan |
-| Reja | dars 110 soatdan 500 soatga, yiliga 24 o'quvchi |
-
-Bu bitta misol, dasturning rasmiy chegarasi emas. Eng kam va eng ko'p summa, mavzular ro'yxati, o'z hissasi va qoplanmaydigan xarajatlar ko'rsatilmagan ([Rotary maqolasi](https://www.rotary.org/en/articles/2024/02/classic-car-repair-program-opens-path-risk-youth)). Kurs: Markaziy bank, 2026-12-22.
+- Gumanitar loyiha, oliy ta'lim stipendiyasi, kasbiy o'qitish guruhi (mutaxassislarning o'qish yoki o'qitish safari).
+- Mavzular orasida boshlang'ich ta'lim va savodxonlik, jamoa iqtisodiyotini rivojlantirish va atrof-muhit bor ([shartlar hujjati](https://clubrunner.blob.core.windows.net/00000050025/en-ca/files/sitepage/district-rotary-foundation-committee/terms-and-conditions-for-rotary-foundation-gl/terms-conditions-rotary-foundation-global-grants-en-2.pdf)).
+- Misol: AQShning Kaliforniya shtatida xavf ostidagi yoshlar uchun avtomobil ta'mirlash kursining birinchi uch yili 56 000 dollardan ko'p global grant bilan qoplangan; birinchi guruhda 14 o'quvchi, 10 nafari tugatgan ([Rotary maqolasi, 2024](https://www.rotary.org/en/articles/2024/02/classic-car-repair-program-opens-path-risk-youth)).
 
 ## Qanday ariza beriladi
 
-Ariza tartibi, shakli, tili va muddati maqolada yo'q. Misolda ishni klub tomoni boshlagan: klub a'zosi o'z okrugida global grantlarga qiziquvchilar guruhini tuzgan.
+1. Klub avval jamoa ehtiyojini o'rganadi va loyihani shunga qarab tuzadi (shart).
+2. Ikki klub yoki okrug qo'shma ariza beradi. Muddatni rasmiy sahifada ko'rmadik; rasmiy bo'lmagan grantlar katalogida yil davomida qabul qilinadi deyilgan ([katalog](https://grantable.co/grants/global-grants-240ded1cee19)).
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Topilmadi: maqolada Markaziy Osiyo tilga olinmagan.
+Markaziy Osiyodagi global grantlar ro'yxati topilmadi. O'zbekiston bilan aloqa izi: Tokiodagi Waseda Rotary klubi vakillari Farg'ona viloyati hokimi bilan uchrashgan ([UzDaily](https://www.uzdaily.uz/en/khokim-of-ferghana-meets-delegation-from-rotary-club-of-tokyo-waseda-to-discuss-cooperation/)).
 
 ## UZTIRA uchun
 
-K01 (bepul kasbga o'qitish) va K12 (yoshlar bandligi) mos: misoldagi kurs ham xavf ostidagi yoshlarga kasb beradi. Hamkor o'quv markazlari elektromontyorlik va sartaroshlik kabi bepul kasb kurslarini o'tkazadi. Klub topilsa, vazifalar shunday bo'linishi mumkin: klub — grant va nazorat, o'quv markazi — joy va ustalar, UZTIRA — ishtirokchilarni tanlash va hisobot (bizning taklif).
+K01 (bepul kasbga o'qitish) va K12 (yoshlar bandligi) mos: misoldagi kurs ham xavf ostidagi yoshlarga kasb beradi. Klub topilsa, vazifalar shunday bo'linadi: klublar — grant va nazorat, hamkor o'quv markazi — joy va ustalar, UZTIRA — tanlash va hisobot (bizning taklif). Klub bo'lmasa, ish boshlanmaydi.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 20 | Misolda xavf ostidagi yoshlarga kasb berilgan; dasturning umumiy mavzulari ko'rilmagan |
-| Ariza beruvchi mosligi (20) | 7 | Misolda notijorat markaz — hamkor; O'zbekiston uchun shart noaniq |
-| Geografiya (15) | 5 | O'zbekistonda klub bor-yo'qligi aniqlanmagan |
-| Grant hajmi (10) | 5 | Rasmiy chegara ko'rsatilmagan; misolda 56 000 dollardan ko'p |
-| Muddat qulayligi (10) | 3 | Muddat noaniq |
-| Yutish ehtimoli (10) | 3 | Klub bilan birga, tanlov shartlari noma'lum |
-| Ariza mehnati (5) | 2 | Klub bilan kelishuv va qo'shma loyiha tayyorlash kerak bo'ladi |
-| **Jami** | **45** | |
+| Mavzu mosligi (30) | 20 | Misolda xavf ostidagi yoshlarga kasb berilgan; mavzular orasida ta'lim va jamoa iqtisodiyoti bor |
+| Ariza beruvchi mosligi (20) | 6 | Faqat klub ariza beradi, NNT — hamkor |
+| Geografiya (15) | 4 | O'zbekistonda klub topilmadi |
+| Grant hajmi (10) | 4 | Jamg'arma ulushining faqat yuqori chegarasi ma'lum: 400 000 dollar |
+| Muddat qulayligi (10) | 5 | Yil davomida deb ko'rsatilgan, lekin rasmiy sahifadan tasdiqlanmadi |
+| Yutish ehtimoli (10) | 2 | Ikki malakali klub topish kerak |
+| Ariza mehnati (5) | 1 | Ehtiyoj tahlili, ikki klub kelishuvi, qo'shma ariza |
+| **Jami** | **42** | |
 
 ## Xavf va cheklovlar
 
-- **Klub bo'lmasa, yo'l ochilmasligi mumkin.** Misolda loyihani klub boshlagan (bizning bahomiz).
-- **Bitta misol — qoida emas.** Loyiha AQShda bo'lgan, boshqa mamlakatda shartlar boshqacha bo'lishi mumkin.
+- **Klub bo'lmasa, yo'l yopiq.** Mahalliy klub ham, xorijiy klub ham kerak.
+- Bitta misol qoida emas: u AQShda bo'lgan.
 
-Aniqlash kerak: global grantga arizani kim beradi; O'zbekistonda Rotary klubi bormi va qaysi okrugga kiradi; hamkor tashkilotga qo'yiladigan talablar va hujjatlar; grantning eng kam va eng ko'p hajmi, o'z hissasi; mavzular, muddat va ariza tili.
+Aniqlash kerak: O'zbekistonda Rotary klubi bormi va qaysi okrugga kiradi; klub bo'lmagan mamlakatda loyiha qilish mumkinmi; hamkor tashkilotga talablar; ariza muddati.

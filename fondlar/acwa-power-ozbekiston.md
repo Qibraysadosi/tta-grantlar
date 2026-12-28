@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 36
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K11]
 ---
 
 ## Qisqacha
 
-ACWA Power O'zbekistonda qayta tiklanuvchi energiya loyihalarini amalga oshiradi. Ochilgan rasmiy hujjat — Nukusdagi 200 megavattli shamol stansiyasi va elektr uzatish liniyasi bo'yicha manfaatdor tomonlar bilan ishlash rejasi ([hujjat](https://acwapower.com/media/honhz2v2/beruniy-wind-ipp-stakeholder-engagement-plan.pdf)). Uning o'qilgan qismida nodavlat notijorat tashkilotlari (NNT) uchun grant yoki ijtimoiy investitsiya dasturi ko'rinmadi.
+ACWA Power O'zbekistonda qayta tiklanuvchi energiya loyihalarini amalga oshiradi. Ochilgan rasmiy hujjat — Qoraqalpog'istonning Beruniy va Qoraozak tumanlari oralig'idagi 200 megavattli «Nukus» shamol stansiyasi va elektr uzatish liniyasi bo'yicha manfaatdor tomonlar bilan ishlash rejasi ([hujjat](https://acwapower.com/media/honhz2v2/beruniy-wind-ipp-stakeholder-engagement-plan.pdf)). Uning o'qilgan qismida nodavlat notijorat tashkilotlari (NNT) uchun grant yoki ijtimoiy investitsiya dasturi ko'rinmadi; bir necha mahalliy NNT faqat manfaatdor tomon sifatida sanalgan.
 
 ## Kim ariza bera oladi
 

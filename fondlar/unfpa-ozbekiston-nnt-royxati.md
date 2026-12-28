@@ -14,7 +14,7 @@ valyuta: null
 hamkor_moliya: null
 muddat_turi: noaniq
 keyingi_muddat: null
-ariza_tili: [en, ru]
+ariza_tili: [en, ru, uz]
 ariza_usuli: "elektron pochta yoki pochta orqali"
 royxatdan_otish: null
 manbalar:
@@ -24,7 +24,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 50
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K03]
 ---
 
@@ -46,7 +47,7 @@ E'londa to'rt natija bor: reproduktiv salomatlik va ayollar imkoniyati bo'yicha 
 
 - **Shakl:** 1-ilova, «NNT profili va dastur taklifi»; batafsil byudjet bu bosqichda kerak emas.
 - **Hujjatlar:** tashkilotning huquqiy maqomini ko'rsatuvchi nizom hujjati, 1-ilova, oxirgi yillik hisobot va audit hisoboti.
-- **Til:** to'plam ingliz va rus tillarida.
+- **Til:** ingliz, rus yoki o'zbek tili ([e'lon](https://uzbekistan.unfpa.org/en/call-for-submissions)).
 - **Yuborish:** rfq.uzb@unfpa.org yoki UNFPA Toshkent ofisiga pochta orqali.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan

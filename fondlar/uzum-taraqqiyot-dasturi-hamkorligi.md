@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 61
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K03, K12]
 ---
 
@@ -31,7 +32,7 @@ konsepsiyalar: [K03, K12]
 Uzum (o'zbek raqamli xizmatlar kompaniyasi) va BMT (Birlashgan Millatlar Tashkiloti) Taraqqiyot dasturi 2024-yil 16-iyulda hamkorlik e'lon qilgan. Maqsad: ehtiyojmand aholini moliyaviy savodxonlik va tadbirkorlik asoslariga o'qitish. Bu grant tanlovi emas. Hamkorlik 2026-yil oxirida davom etayotgani tasdiqlanmadi.
 
 ## Kim ariza bera oladi
-E'londa nodavlat notijorat tashkiloti (NNT) yoki o'quv markazi qanday qo'shilishi aytilmagan. Ariza shakli ham, aloqa manzili ham yo'q. Mahalliy NNT uchun xulosa: noaniq.
+E'londa nodavlat notijorat tashkiloti (NNT) yoki o'quv markazi qanday qo'shilishi aytilmagan. Ariza shakli ham, dasturga oid aloqa manzili ham yo'q; faqat BMT Taraqqiyot dasturining umumiy aloqa havolasi bor. Mahalliy NNT uchun xulosa: noaniq.
 
 ## Nimani moliyalashtiradi va qancha
 E'londa pul miqdori yo'q. Rejalashtirilgan ishlar:

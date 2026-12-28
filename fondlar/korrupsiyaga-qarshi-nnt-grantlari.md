@@ -24,7 +24,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 60
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -42,11 +43,11 @@ Qarorda oluvchi sifatida NNTlar aytilgan; alohida shartlar (tajriba, hisobot) yo
 
 - **Mavzu:** korrupsiyaning oldini olish va unga qarshi kurashish.
 - **Umumiy mablag':** yiliga 10 mlrd so'm. Bitta loyihaning eng ko'p summasi yozilmagan.
-- **Manba:** Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondining yil davomida ishlatilmay qolgan puli hamda Agentlik reytingida «qoniqarsiz» baho olgan idoralarning budjetdan tashqari mablag'i.
+- **Manba:** Fuqarolik jamiyati institutlarini qo'llab-quvvatlash jamoat fondining yil davomida ishlatilmay qolgan puli hamda Korrupsiyaga qarshi kurashish agentligi reytingida «qoniqarsiz» baho olgan idoralarning budjetdan tashqari mablag'i.
 
 ## Qanday ariza beriladi
 
-Tartib qarorda yozilmagan. Ishga mas'ullar: Jamoat fondi ishini nazorat qiluvchi parlament komissiyasi, Korrupsiyaga qarshi kurashish agentligi, vazirliklar va hokimliklar. Davlat grant tanlovlariga korrupsiyaga qarshi mavzu muntazam qo'shilishi ham belgilangan. Shuning uchun Jamoat fondi va uning hududiy bo'linmalari e'lonlarini kuzating ([fond granti](jamoat-fondi-davlat-granti.md)).
+Tartib qarorda yozilmagan. Yillik loyihalar va moliyalashtirish dasturini Korrupsiyaga qarshi milliy kengash tasdiqlaydi; agentlik unga takliflarni har yili 1-aprelgacha kiritadi. Ishga mas'ullar: Jamoat fondi ishini nazorat qiluvchi parlament komissiyasi, Korrupsiyaga qarshi kurashish agentligi, vazirliklar va hokimliklar. Davlat grant tanlovlariga korrupsiyaga qarshi mavzu muntazam qo'shilishi ham belgilangan. Shuning uchun Jamoat fondi va uning hududiy bo'linmalari e'lonlarini kuzating ([fond granti](jamoat-fondi-davlat-granti.md)).
 
 Fondning shu mavzudagi bitta tanlovida (yili ko'rinmadi) loyihaga 200 mln so'mgacha, hududiy bo'linmalarnikida 150 mln so'mgacha ko'rsatilgan ([agentlik xabari](https://aca.uz/oz/article/korrupsiya-jamiyat-taraqqiyotining-kushandasidir-mavzusida-davlat-granti-tanlovi-elon-qilindi), faqat qidiruvdagi parchasi o'qildi).
 

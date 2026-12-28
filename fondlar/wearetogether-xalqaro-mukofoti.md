@@ -23,15 +23,16 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 47
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
-Ijtimoiy va ko'ngillilik tashabbuslari uchun xalqaro mukofot. Xalqaro yo'nalishda uchta toifa bor: yil xayrli ishi, insonga yordam va barqaror kelajak. 2026-yilgi mavsumda ariza qabul qilish tugagan; keyingi mavsum sanasi ko'rinmadi.
+Ijtimoiy va ko'ngillilik tashabbuslari uchun xalqaro mukofot. Sahifada 6-mavsum (2026) e'lon qilingan; xalqaro yo'nalishda uchta toifa bor: yil xayrli ishi, insonga yordam va barqaror kelajak. 2026-yilgi mavsumda ariza qabul qilish tugagan; keyingi mavsum sanasi ko'rinmadi.
 
 ## Kim ariza bera oladi
-Bosh sahifada shart yozilmagan. Savol-javob bo'limida yosh va ro'yxatdan o'tmagan tashkilotlar haqida savollar bor, lekin javoblari ko'rinmadi. Mahalliy NNT uchun xulosa: noaniq.
+Bosh sahifada shart yozilmagan. Savol-javob bo'limida ro'yxatdan o'tish maqomi va bir nechta ariza berish haqida savollar bor, lekin javoblari ko'rinmadi. Mahalliy NNT uchun xulosa: noaniq.
 
 ## Nimani moliyalashtiradi va qancha
 Mukofot miqdori va nima berilishi sahifada ko'rinmadi.
@@ -40,7 +41,7 @@ Mukofot miqdori va nima berilishi sahifada ko'rinmadi.
 Onlayn shakl orqali. 2026-yilgi mavsumda arizalar 18-martdan 14-iyungacha qabul qilingan. Til va hujjatlar ko'rinmadi.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
-Topilmadi.
+Sahifadagi g'oliblar ro'yxatida Qozog'iston ham bor (yo'nalishi va yili aniqlanmadi).
 
 ## UZTIRA uchun
 Alohida konsepsiya bog'lanmadi: mukofot bajarilgan ijtimoiy ishni taqdirlaydi. Assotsiatsiyaning tugallangan ko'ngillilik yoki yordam loyihasi bo'lsa, keyingi mavsumda ko'rish mumkin.

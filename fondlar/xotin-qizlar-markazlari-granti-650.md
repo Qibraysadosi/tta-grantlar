@@ -24,13 +24,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 71
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K03, K01]
 ---
 
 ## Qisqacha
 
-Mahallada ayollar uchun markaz ochib, ishsiz ayollarni kasbga o'rgatgan va doimiy ish bergan tadbirkorga davlat har bir ayol uchun 3 mln so'mgacha grant beradi ([650-son qaror](https://lex.uz/uz/docs/-6277196), matnga oxirgi o'zgarish 2026-yil yanvarda kirgan). 2025-yil dekabrda Prezident [farmoni](https://lex.uz/uz/docs/-7878175) shu markazlarda ayollarni kasbga o'qitadigan tadbirkorlarga Bandlikka ko'maklashish davlat jamg'armasidan ham grant berish mumkinligini qo'shgan. 2026-yilda tanlov bo'lganini ko'rmadik.
+Mahallada ayollar uchun markaz ochib, ishsiz ayollarni kasbga o'rgatgan va doimiy ish bergan tadbirkorga davlat har bir ayol uchun 3 mln so'mgacha grant beradi ([650-son qaror](https://lex.uz/uz/docs/-6277196), oxirgi o'zgartirish 2026-yil yanvardagi 35-son qaror bilan). 2025-yil dekabrda Prezident [farmoni](https://lex.uz/uz/docs/-7878175) shu markazlarda ayollarni kasbga o'qitadigan tadbirkorlarga Bandlikka ko'maklashish davlat jamg'armasidan ham grant berish mumkinligini qo'shgan. 2026-yilda tanlov bo'lganini ko'rmadik.
 
 ## Kim ariza bera oladi
 
@@ -44,7 +45,7 @@ Nizomda (11-band) faqat tadbirkorlik subyekti aytilgan: u markazda ish boshlagan
 - **Nimaga:** uskuna va jihoz sotib olishga; pul shu xarid uchun korxona hisobiga o'tadi.
 - **Kasblar:** tikuvchilik, qandolatchilik, pazandachilik va boshqa ishlab chiqarish yoki xizmat; kasb va tadbirkorlikka o'qitish; sog'lomlashtirish mashg'ulotlari.
 - **Kimlar ishga olinadi:** Ijtimoiy reyestr va «Ayollar daftari»dagilar, bola qarovi bilan uyda qolgan ishsiz ayollar, migratsiyadan qaytganlar, nogironligi borlar va boshqa toifalar (12-band).
-- **O'z hissa** foizi yozilmagan, lekin resurs va uskuna borligi baholanadi.
+- **O'z hissa** foizi yozilmagan.
 
 ## Qanday ariza beriladi
 

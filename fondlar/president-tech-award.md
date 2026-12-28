@@ -15,11 +15,12 @@ manbalar:
 tekshirilgan: 2026-12-29
 ishonch: past
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: 2027-06
 ---
 
 ## Qisqacha
 
-Raqamli mahsulot yaratayotgan jamoalar tanlovi: 2026-yilda jami 5 mln dollar, shundan 1 mln dollari dastlabki bosqichdagi loyihalarga grant, qolgani investitsiya ([vazirlik xabari](https://gov.uz/oz/digital/news/view/186470)). Yo'nalishlar orasida ta'lim texnologiyalari ham bor ([e'lon](https://cbu.uz/en/press_center/adverts/4334705/)). Bu startap jamoalari uchun, nodavlat notijorat tashkilotiga (NNT) mo'ljallanmagan. Sahifalarning faqat qidiruvda chiqqan matni o'qildi.
+Raqamli mahsulot yaratayotgan jamoalar tanlovi: 2026-yilda jami 5 mln dollar, shundan 1 mln dollari dastlabki bosqichdagi loyihalarga grant, qolgani investitsiya ([vazirlik xabari](https://gov.uz/oz/digital/news/view/186470)). Yo'nalishlar orasida ta'lim texnologiyalari ham bor ([e'lon](https://cbu.uz/en/press_center/adverts/4334705/)). Bu startap jamoalari uchun, nodavlat notijorat tashkilotiga (NNT) mo'ljallanmagan.
 
-Foydasi: o'quv ilovasi yoki sun'iy intellekt mahsuloti bor yosh jamoalarga aytib qo'yish mumkin. 2026-yilda qabul 1-iyulda ochilgan, g'oliblar 13-dekabrda taqdirlangan ([rasmiy kanal](https://t.me/s/PresidentTechAward)). 2027-yil iyunida awards.gov.uz ni oching.
+Foydasi: o'quv ilovasi yoki sun'iy intellekt mahsuloti bor yosh jamoalarga aytib qo'yish mumkin. 2026-yilgi qabul avgustda yopilgan: inkubatsiya va akseleratsiya uchun 10-avgustda, eng yaxshi startap uchun 31-avgustda ([rasmiy kanal](https://t.me/s/PresidentTechAward), 10-oktabrgacha bo'lgan nusxasi). Yangi mavsum e'loni unda yo'q. 2027-yil iyunida awards.gov.uz ni oching.

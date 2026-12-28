@@ -7,12 +7,13 @@ mamlakat: "Saudiya Arabistoni"
 sayt: "https://www.isdb.org/news/isdb-seeks-nominations-for-2025-prize-in-islamic-economics"
 geografiya_mos: noaniq
 ariza_beruvchi_mos: noaniq
-muddat_turi: yillik
+muddat_turi: noaniq
 manbalar:
   - "https://www.isdb.org/news/isdb-seeks-nominations-for-2025-prize-in-islamic-economics"
 tekshirilgan: 2026-12-29
 ishonch: orta
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: null
 ---
 

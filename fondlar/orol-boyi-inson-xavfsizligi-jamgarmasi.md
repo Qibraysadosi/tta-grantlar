@@ -24,7 +24,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 62
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K11]
 ---
 
@@ -40,7 +41,7 @@ Katta tanlovga faqat qatnashuvchi BMT tashkilotlari ariza beradi; nodavlat tashk
 
 ## Nimani moliyalashtiradi va qancha
 
-- **Kichik grant (2025):** to'rt tashkilotga 10 000 dollardan, Qoraqalpog'istondagi jamoa darajasidagi tashabbuslarga.
+- **Kichik grant (2025):** to'rt tashkilotga 10 000 dollardan, Qoraqalpog'istondagi jamoa darajasidagi tashabbuslarga (jamoa infratuzilmasi, yoshlar faolligi, ijtimoiy binolarda energiya tejash, toza ichimlik suvi).
 - **4-katta tanlov (2023):** ekologik xavfsizlik; BMT tashkiloti so'raydigan eng kam summa 100 000 dollar, muddat 12 oygacha.
 
 ## Qanday ariza beriladi
@@ -57,7 +58,7 @@ K11 (yashil ko'nikmalar) Qoraqalpog'istondagi hamkor bilan moslashishi mumkin. T
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 18 | Yashil yo'nalishga mos; boshqalari tasdiqlanmagan |
+| Mavzu mosligi (30) | 18 | Yashil yo'nalishga mos; yoshlar faolligi 2025-yilgi kichik grantda bor, doimiy ustuvorligi tasdiqlanmagan |
 | Ariza beruvchi mosligi (20) | 10 | Katta tanlovda faqat sherik orqali |
 | Geografiya (15) | 15 | Aynan O'zbekistonning Orol bo'yi |
 | Grant hajmi (10) | 9 | Kichik grant 10 000 dollar |

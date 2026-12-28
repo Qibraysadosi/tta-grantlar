@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 48
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01]
 ---
 
@@ -43,7 +44,7 @@ Loyiha banklar va mikromoliya tashkilotlari xodimlari, o'qituvchilar va korxona 
 
 ## Qanday ariza beriladi
 
-Forma, muddat va hujjatlar ro'yxati yo'q. Yagona ehtimoliy yo'l — egasi jamg'armaning O'zbekistondagi jamoasiga sheriklik taklif qilishi.
+Forma, muddat va hujjatlar ro'yxati yo'q. Ehtimoliy yo'l (bizning taxmin) — egasi jamg'armaga sheriklik taklif qilishi; sahifada Germaniyadagi (Bonn) aloqa manzili berilgan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
