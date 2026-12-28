@@ -42,7 +42,7 @@ Access works as a chain: a ramp, a wide door, a desk at the right height and an 
 2. talk to at least ten young people with disabilities: [EGASI TO'LDIRADI: number, main obstacles, how many would come];
 3. ask the district social services how many registered people with disabilities aged 18 to 30 live there: [EGASI TO'LDIRADI: number, source, date]. The state pays for one course per person, so five years will need about 152 different learners (19 groups × 8). If there are too few, we will choose a larger district or invite neighbouring ones.
 
-**Why this programme.** It has met similar needs in Uzbekistan: equipment for a boarding school for visually impaired children in Qarshi (2018) and an association of visually impaired people (2023) ([list][LIST]). We understand human security as the safety, dignity and independence of each person. Here it means that people can enter, use the toilet and leave in an emergency without being carried, can study without someone else reading the screen to them, and have a real say: testers with disabilities can refuse to let the room open.
+**Why this programme.** It has met similar needs in Uzbekistan: equipment for a boarding school for visually impaired children in Qarshi (2018) and an association of visually impaired people (2023) ([list][LIST]). The room also fits the second of the three priorities in Japan's cooperation policy for Uzbekistan, building a fair and sustainable society ([policy, in Russian][POL]). We understand human security as the safety, dignity and independence of each person. Here it means that people can enter, use the toilet and leave in an emergency without being carried, can study without someone else reading the screen to them, and have a real say: testers with disabilities can refuse to let the room open.
 
 ## 4. Target groups and selection
 
@@ -188,6 +188,7 @@ Assistive devices, access works and the accessible desks, USD 10,901 or 41.0% of
 Opened on 22 December 2026: Embassy of Japan, [list of projects][LIST]; [guidelines of the Japanese Embassy in Zimbabwe][ZIM], about 2021; National Statistics Committee, [Social protection in 2025][STAT], 2026; [Resolution No. 341 of 21 June 2022][R341]; [Resolution No. 527 of 4 October 2023][R527]; [record of the state social order][NGO].
 
 [LIST]: https://www.uz.emb-japan.go.jp/itpr_ja/cooperation.html
+[POL]: https://www.uz.emb-japan.go.jp/files/100511396.pdf
 [ZIM]: https://www.mofa.go.jp/files/100334465.pdf
 [STAT]: https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf
 [R341]: https://lex.uz/docs/6076304

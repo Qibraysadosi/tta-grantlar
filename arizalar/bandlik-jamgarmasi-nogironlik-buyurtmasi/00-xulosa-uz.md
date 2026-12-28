@@ -22,7 +22,7 @@ Toshkentda nogironligi bor 24 yosh kasb va markazni o'zi tanlaydi. Hamroh, tarji
 
 ## Sizdan kerak
 
-1. Hamkor tashkilot: nomi, ishi, roziligi (03, 5.2 va 3.5).
+1. Hamkor tashkilot: nomi, ishi, roziligi (03, 5.2 va 3.5). Nomzodlar — [xarita](../../hisobot/SHERIKLAR-XARITASI.md).
 2. Vazirlik javobi: mablag', miqdor, vaucher huquqi (03, 1.3).
 3. Jamoa nomzodlari (03, 5.3); shtat soni (11-maydon; jadvalning 1, 10, 11-qatorlari).
 4. «Hamkorlik maydoni»: hisobot sanasi va sonlar (03, 5.1; 13–15-qatorlar).

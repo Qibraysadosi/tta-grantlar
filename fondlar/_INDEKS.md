@@ -60,7 +60,7 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 64 | [Xalqaro migratsiya tashkiloti (IOM) O'zbekiston: nodavlat tashkilotlar uchun tanlovlar](iom-ozbekiston-nnt-tanlovlari.md) | F03 | grant | ha | 18 000 USD | yillik | ikkinchi-tekshiruvdan-otdi |
 | 64 | [Oracle Academy: muassasa va o'qituvchilarga bepul IT ta'lim resurslari](oracle-academy.md) | F08 | in-kind | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 64 | [Youth4Climate: yoshlarning iqlim yechimlari tanlovi](youth4climate-yechimlar-tanlovi.md) | F09 | grant | noaniq | 30 000 USD | yillik | ikkinchi-tekshiruvdan-otdi |
-| 63 | [Atlassian: notijorat tashkilotlar uchun chegirmali litsenziya](atlassian-nonprofits.md) | F08 | in-kind | noaniq | — | doimiy | tekshirildi |
+| 63 | [Atlassian: notijorat tashkilotlar uchun chegirmali litsenziya](atlassian-nonprofits.md) | F08 | in-kind | noaniq | — | doimiy | ikkinchi-tekshiruvdan-otdi |
 | 63 | [AWS: notijorat tashkilotlar uchun bulut krediti](aws-nonprofit-kredit.md) | F08 | in-kind | noaniq | 5 000 USD | doimiy | ikkinchi-tekshiruvdan-otdi |
 | 63 | [Islom taraqqiyot banki: mahalliy fuqarolik jamiyati tashkilotlari uchun grant](islom-taraqqiyot-banki-fuqarolik-granti.md) | F06 | grant | noaniq | 150 000 USD | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 63 | [Microsoft Elevate: notijorat tashkilotlar xodimlari uchun sun'iy intellekt dasturi](microsoft-elevate.md) | F08 | salohiyat | ha | — | noaniq | ikkinchi-tekshiruvdan-otdi |
@@ -87,7 +87,7 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 60 | [Roddenberry jamg'armasi: Catalyst Fund](roddenberry-catalyst-fund.md) | F07 | grant | ha | 2 500–15 000 USD | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 59 | [DARYA: Markaziy Osiyoda yoshlar ko'nikmalari bo'yicha muloqot (Yevropa Ittifoqi, ETF)](darya-yoshlar-konikmalari.md) | F11 | sheriklik | noaniq | — | bir-martalik | ikkinchi-tekshiruvdan-otdi |
 | 59 | [Energetika vazirligi: energiya tejash bo'yicha NNTlarga ijtimoiy buyurtma](energetika-vazirligi-nnt-buyurtmasi.md) | F01 | ijtimoiy-buyurtma | ha | — | noaniq | tekshirildi |
-| 59 | [KOICA: yoshlar bandligi va tadbirkorligi uchun IT ta'limi loyihasi](koica-yoshlar-it-talimi-loyihasi.md) | F05 | sheriklik | noaniq | — | noaniq | tekshirildi |
+| 59 | [KOICA: yoshlar bandligi va tadbirkorligi uchun IT ta'limi loyihasi](koica-yoshlar-it-talimi-loyihasi.md) | F05 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 59 | [Nippon Foundation grantlari (Yaponiya)](nippon-foundation-grantlari.md) | F05 | grant | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 59 | [SALTO-YOUTH Otlas: yoshlar loyihalariga sherik topish vositasi](salto-youth-otlas.md) | F11 | sheriklik | noaniq | — | doimiy | ikkinchi-tekshiruvdan-otdi |
 | 59 | [Shveytsariya (SDC): O'zbekistonda mahalliy fuqarolik jamiyati va muloqot maydonlari loyihasi](shveytsariya-fuqarolik-jamiyati-loyihasi.md) | F04 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
@@ -105,7 +105,7 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 57 | [CIVICUS fuqarolik jamiyati global alyansi a'zoligi](civicus-global-alyansi.md) | F11 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 57 | [GIZ: Markaziy Osiyo uchun kasbiy va yashil ko'nikmalar loyihasi](giz-yashil-konikmalar-markaziy-osiyo.md) | F04 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 57 | [Bolalar uchun global jamg'arma: jamoa tashkilotlari bilan hamkorlik](global-fund-for-children.md) | F07 | grant | noaniq | — | noaniq | tekshirildi |
-| 57 | [Islom hamkorlik yoshlar forumi: loyiha takliflari](islom-hamkorlik-yoshlar-forumi-icyf.md) | F06 | grant | noaniq | — | noaniq | tekshirildi |
+| 57 | [Islom hamkorlik yoshlar forumi: loyiha takliflari](islom-hamkorlik-yoshlar-forumi-icyf.md) | F06 | grant | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 57 | [Schwarzkopf Professional: og'ir sharoitdagi yoshlarni sartaroshlikka o'qitish](schwarzkopf-shaping-futures.md) | F08 | sheriklik | noaniq | — | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 57 | [BMT Demokratiya jamg'armasi (UNDEF): loyiha takliflari tanlovi](undef-demokratiya-fondi.md) | F03 | grant | ha | 100 000–200 000 USD | noaniq | ikkinchi-tekshiruvdan-otdi |
 | 57 | [UNICEF O'zbekiston: nodavlat tashkilotlar bilan hamkorlik (UN Partner Portal orqali)](unicef-ozbekiston-hamkorlik.md) | F03 | sheriklik | ha | — | noaniq | ikkinchi-tekshiruvdan-otdi |

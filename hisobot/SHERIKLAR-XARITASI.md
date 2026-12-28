@@ -82,12 +82,16 @@ Mos yo'l topilmagan: [HEKS/EPER](../fondlar/heks-eper-mahalliylashtirish.md), [H
 
 | Kim kerak | Qaysi arizada | Bazada nomi bor nomzod |
 |---|---|---|
-| Nogironligi bor shaxslar tashkiloti | Yaponiya elchixonasi, Bandlik vazirligi, Awesome, ijtimoiy buyurtma | [Toshkent viloyati nogironligi bor tadbirkor ayollar assotsiatsiyasi](../fondlar/shveytsariya-fuqarolik-jamiyati-loyihasi.md); ["Sharoit Plus"](../fondlar/eurasia-foundation.md); eshitmaydiganlar tashkiloti (nomi yo'q) |
+| Nogironligi bor shaxslar tashkiloti | Yaponiya elchixonasi, Bandlik vazirligi, Awesome, ijtimoiy buyurtma | O'zbekiston nogironlar assotsiatsiyasi (Kanada granti, 2024; UNICEF bilan o'qitish, 2022–2023); [Toshkent viloyati nogironligi bor tadbirkor ayollar assotsiatsiyasi](../fondlar/shveytsariya-fuqarolik-jamiyati-loyihasi.md); ["Sharoit Plus"](../fondlar/eurasia-foundation.md); eshitmaydiganlar uchun — Karlar jamiyati (Qashqadaryo bo'limi 2026-yilda davlat granti olgan) |
 | Migratsiya bo'yicha tashkilot | Xalqaro migratsiya tashkiloti (IOM) | nomi yo'q |
-| Zo'ravonlikdan himoya hamkori | Kanada, UNDP, Chexiya | nomi yo'q |
-| Ekologik yoki texnik hamkor | GEF | nomi yo'q; ustav mos kelmasa, ekologik tashkilot yetakchi bo'ladi |
+| Zo'ravonlikdan himoya hamkori | Kanada, UNDP, Chexiya | «Istiqbolli avlod» va «Yuksak salohiyat»: ikkalasi 2024-yilda shu mavzuda Kanada granti olgan |
+| Ekologik yoki texnik hamkor | GEF | O'zbekiston ekoforumi (Kanada granti, 2022), «Ekolog» jamoat birlashmasi (davlat granti, 2026, Toshkent); ustav mos kelmasa, ekologik tashkilot yetakchi bo'ladi |
 | Universitet, ilmiy sherik | Erasmus+, Fransiya FID | nomi yo'q |
+| Ayollar bandligi bo'yicha tashkilot | viloyat granti, ijtimoiy buyurtma | «Tadbirkor ayol» assotsiatsiyasi: 2026-yilda shahar bo'limlari ikki davlat grantini yutgan (biri Olmaliqda, kasb va bandlik) |
+| Sun'iy intellekt savodxonligi | UNOPS mini-grantlari, davlat granti | IT Education Association: qizlar uchun shunday loyihaga Yevropa Ittifoqi puliga mini-grant olgan |
 | Hokimlik | tashabbusli loyiha, xatlar | Toshkent viloyati hokimligi ("Hamkorlik maydoni" buyurtmachisi) |
+
+Yangi nomlar [o'tgan g'oliblar tahlilidan](GOLIBLAR-TAHLILI.md). Ularga murojaat qilinmagan, hozirgi holati va roziligi noma'lum.
 
 [IT Park](../fondlar/it-park-dasturlari.md) (K06, K08; ball 51): ko'rilgan AWS dasturi faqat oliygohlarga.
 

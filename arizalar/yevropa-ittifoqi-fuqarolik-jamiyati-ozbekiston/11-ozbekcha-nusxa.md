@@ -106,7 +106,7 @@ UZTIRA kichik NNT va yoshlar guruhlariga hisobot, moliya, huquq va ariza yozishd
 UZTIRA 2021-yilda ro'yxatdan o'tgan, 2022-yilda qayta ro'yxatdan o'tgan; rais: Shohrux Yerjanov. Buyurtma 2026-yil 19-avgustdagi 01-10/90-son qaror bilan berilgan. Ariza buyurtma tugagan bo'lishi mumkinligi, moliyaviy tanaffus, hujjatlanmagan natijalar va tasdiqlanmagan siyosatlarni ochiq aytadi.
 
 ### 3. Konsorsiumdagi rol
-Assotsiatsiya sherik arizachi bo'lib imzolaydi, kundalik ishni bo'linma yuritadi (bo'linma maqomi va tanlov ruxsat bersa). Shartnoma, umumiy byudjet va YeI bilan aloqa yetakchida. Ulushimiz asosiy paketda davlat buyurtmasining 1,3 baravari, to'liqda uch baravari.
+Loyiha Yevropa Ittifoqining O'zbekiston bo'yicha 2021–2027-yilgi dasturiga ham mos: unda ayollar, yoshlar va nogironligi bor odamlarga alohida e'tibor aytilgan. Assotsiatsiya sherik arizachi bo'lib imzolaydi, kundalik ishni bo'linma yuritadi (bo'linma maqomi va tanlov ruxsat bersa). Shartnoma, umumiy byudjet va YeI bilan aloqa yetakchida. Ulushimiz asosiy paketda davlat buyurtmasining 1,3 baravari, to'liqda uch baravari.
 
 ### 4. Vaziyat va muammo
 Muammo konsept-notadagidek. Prezident murojaatida fuqarolik jamiyatiga mablag'ni ikki baravar oshirish rejasi aytilgan, yili va boshlang'ich nuqtasi ko'rsatilmagan. Viloyatdagi NNTlar soni noma'lum; juda kam bo'lsa, maqsadlar kamaytiriladi.

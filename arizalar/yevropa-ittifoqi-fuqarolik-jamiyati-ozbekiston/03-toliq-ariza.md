@@ -58,6 +58,8 @@ The core package would serve 50 organisations (40 NGOs and 10 youth groups) for 
 | Inclusion | places for women and people with disabilities, interpretation, organisations from outside Nurafshon | I1–I3 |
 | Human rights and democracy | practical use of two rights: to form and run an association, and to take part in public affairs. The component would not monitor violations or represent people in court | G, 3a |
 
+**Fit with the EU's programme for the country.** The Multi-annual Indicative Programme 2021–2027 asks for special attention to women, young people and vulnerable groups such as persons with disabilities [15]. This component reserves clinic places for women and for people with disabilities (section 9) and works with youth groups as clients in their own right (section 5).
+
 **Our part.** UZTIRA would take responsibility for one region and one service, from the first survey to the final report. We do not ask to manage the whole action or to work in other regions. We propose that the association signs as co-applicant and its branch runs the daily work in Nurafshon, if the branch's status and the call allow it (to be verified).
 
 What the lead would gain:
@@ -293,7 +295,7 @@ By 20 January 2027 the lead would receive from us the registration certificate, 
 
 ## Sources
 
-All pages were opened on 22 December 2026, the first one in its copy of 18 November.
+All pages were opened on 22 December 2026, the first one in its copy of 18 November, and number 15 on 29 December.
 
 1. EU Delegation to Uzbekistan, call announcement, 11 November 2026. https://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launched-support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_en
 2. Public Fund for Support of Civil Society Institutions, state social order for *Hamkorlik maydoni*, 2026. https://ngo.gov.uz/contests/social-orders/118
@@ -309,3 +311,4 @@ All pages were opened on 22 December 2026, the first one in its copy of 18 Novem
 12. Ministry of Justice, Order No. 308-mh on notice of events and trips, 2018. https://lex.uz/mact/-3775212
 13. Public Fund, list of state social orders, 2026. https://ngo.gov.uz/contests/social-orders
 14. Central Bank of Uzbekistan, exchange rates. https://cbu.uz/uz/arkhiv-kursov-valyut/json/
+15. European Commission, *Republic of Uzbekistan: Multi-annual Indicative Programme 2021–2027*. https://international-partnerships.ec.europa.eu/document/download/21f06771-c5aa-46a6-bb0a-0c3a88540ab5_en

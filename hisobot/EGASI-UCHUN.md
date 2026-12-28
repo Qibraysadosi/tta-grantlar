@@ -34,15 +34,17 @@ Loyiha 19-dekabrda tugagan bo'lishi mumkin. Davlat granti qoidasi bilan hisoblas
 
 Buyurtma «yopilgan» degani — yakuniy hisobot qabul qilinib, fond loyihani yakunlangan deb topgan.
 
-## 2. Hokimlik va Bandlik vazirligidan bitta savol so'rang
+## 2. Hokimlik, Bandlik vazirligi va jamoat fondidan bittadan savol so'rang
 
 - **Qachongacha:** 8-yanvar, juma.
-- **Vaqt:** ikkita qo'ng'iroq, 30 daqiqa.
+- **Vaqt:** uchta qo'ng'iroq, 40 daqiqa.
 - **Nima ochadi:** tanlov kutmasdan beriladigan loyihani, 440 mln so'mgacha.
 
 Savol: «2027-yilda nodavlat tashkilot loyihasiga byudjetdan tashqari mablag' bormi?» «Yo'q» bo'lsa, ariza yozmaymiz. «Ha» bo'lsa, loyihani bittasiga berasiz: [hokimlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) yoki [vazirlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md). Yozma so'rash uchun [tayyor xat](../arizalar/tashabbusli-loyiha-davlat-organi-k01/10-kuzatuv-xati.md) bor.
 
 Shart: 1-banddagi hisobot qabul qilingan bo'lsin. Hozir topshirsak, o'tmaymiz: hokimlikka taklifimiz 25 balldan 16 (o'z hisobimiz), 21 kerak.
+
+**Uchinchi savol — jamoat fondining Toshkent viloyati bo'linmasiga:** «2027-yilgi grant yo'nalishlari tuzildimi, taklif bera olamizmi?» Nega kerak: 2026-yilda viloyat tanlovining yo'nalishlari tuman, mahalla va odamlar soni bilan yozilgan edi. O'z tumaningiz muammosi ro'yxatga kirsa, ariza ancha aniq bo'ladi. [Tayyor xat va ariza](../arizalar/jamoat-fondi-viloyat-bandlik/00-xulosa-uz.md): ishsizlarga usta yonida kasb, 98,3 mln so'm.
 
 ## 3. Sakkizta savolga javob bering
 
@@ -197,7 +199,7 @@ Sanalgan son bo'lmasa, mukofotga topshirmaymiz.
 
 - 15-fevral, dushanba — lex.uz va Bandlik vazirligi sahifasi: PQ-418 bo'yicha o'quv markazlari reyestri tartibi chiqdimi ([yozuv](../fondlar/pq-418-nodavlat-oquv-markazlari.md)).
 - 15-fevral, dushanba — [«Yoshlar daftari» granti](../arizalar/yoshlar-daftari-loyiha-granti/00-xulosa-uz.md) bo'yicha qaror. Topshirish — 28-aprel, chorshanba (muddat 30-aprel).
-- Mart — hokimlik va vazirlikka 2028-yilgi ijtimoiy buyurtma uchun mavzu taklifi. Ular buyurtmani 15-maygacha yuboradi.
+- Mart — hokimlik va vazirlikka 2028-yilgi ijtimoiy buyurtma uchun mavzu taklifi. Ular buyurtmani 15-maygacha yuboradi. Shu paytda jamoat fondining viloyat bo'linmasiga ham 2028-yil granti uchun mavzu taklifi ([xat](../arizalar/jamoat-fondi-viloyat-bandlik/10-kuzatuv-xati.md)).
 - Mart — guvohnoma va ustavning inglizcha tarjimasi.
 - Mart–aprel — AQSh hukumati grantlari uchun tashkilotlar reyestri ([SAM.gov](../tashkilot/royxatdan-otish/05-sam-gov.md), 4–8 hafta), Yaponiya elchixonasi bilan maslahat.
 - 7-may, juma — [davlat subsidiyasiga buyurtma](../imkoniyatlar/2027-05-15-jamoat-fondi-subsidiyasi.md). Oxirgi kun — 15-may, shanba.

@@ -12,6 +12,13 @@ Boshqaruvchi `<…>` joylarni to'ldirib, matnni subagentga to'liq beradi: subage
 | [hujjat-tekshiruvchi.md](hujjat-tekshiruvchi.md) | konsepsiya, siyosat, profil, huquqiy yo'riqnomani tekshiradi |
 | [ariza-yozuvchi.md](ariza-yozuvchi.md) | ariza to'plamini yozadi (G6) |
 | [donor-baholovchi.md](donor-baholovchi.md) | arizani donor ko'zi bilan baholaydi |
+| [baholovchi.md](baholovchi.md) | arizani donor ko'zi bilan baholaydi: to'liq tartib, 1- va 2-urinish (G6, G9) |
+| [tuzatuvchi.md](tuzatuvchi.md) | baholovchi topgan kamchiliklarni to'plamda tuzatadi |
+| [ozbekcha-nusxa.md](ozbekcha-nusxa.md) | inglizcha arizaning o'zbekcha o'qish nusxasi |
+| [ikkinchi-tekshiruvchi.md](ikkinchi-tekshiruvchi.md) | eng yuqori ballli yozuvlarning ikkinchi tekshiruvi (G3-01) |
+| [golib-tahlilchi.md](golib-tahlilchi.md) | o'tgan g'oliblarni topadi (G8-01) |
+| [donor-strategiyasi.md](donor-strategiyasi.md) | donorning mamlakat strategiyasini o'qiydi (G8-02) |
+| [viloyat-granti-yozuvchi.md](viloyat-granti-yozuvchi.md), [viloyat-varianti-yozuvchi.md](viloyat-varianti-yozuvchi.md) | Toshkent viloyati hududiy granti uchun matnlar (G9-01) |
 
 ## Ish tartibi
 

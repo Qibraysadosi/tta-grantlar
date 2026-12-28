@@ -23,7 +23,7 @@ Nogironligi bor 18–30 yoshlilar uchun birinchi qavatda 10 o'rinli qulay raqaml
 
 ## Sizdan kerak
 1. Elchixona javoblari (01, 12 savol): +1.
-2. Nogironligi borlar tashkilotining xati yoki o'z tajribangiz (03, 2-, 7-bo'lim): +3.
+2. Nogironligi borlar tashkilotining xati yoki o'z tajribangiz (03, 2-, 7-bo'lim): +3. Nomzod: O'zbekiston nogironlar assotsiatsiyasi ([xarita](../../hisobot/SHERIKLAR-XARITASI.md)).
 3. Xonalar tekshiruvi, 10 suhbat, tumandagi yoshlar soni (03, 3-bo'lim): +3.
 4. Hisobot, audit, mas'ullar, [jadvalning](../../tashkilot/aniq-malumotlar.md) 1, 6–9, 11, 13, 14, 16-qatorlari (03, 2-, 7-bo'lim): +3.
 5. Joy: manzil, bino egasi roziligi, besh yillik xat (03, 7-bo'lim): +2.

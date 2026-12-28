@@ -1,19 +1,18 @@
 # HOLAT — UZTIRA grant va donorlar
-Yangilandi: 2026-12-29 03:45 (Toshkent) · Ishchi: asosiy
+Yangilandi: 2026-12-29 04:08 (Toshkent) · Ishchi: asosiy
 
 ## Bir qarashda
-- Bajarildi: 47 / 78 band (60%); yana 30 tasining matni tayyor, sizdagi ma'lumot kutilyapti (jami 99%)
-- Oxirgi 12 soatda: 16 band va 17 ta ariza to'plami (matni tayyor)
-- Qo'shimcha ish (navbatdan keyin): —
-- Hozir: asosiy navbat deyarli tugadi: ikkinchi tekshiruvda 5 yozuv qoldi; keyin chuqurlashtirish (TZ 6.9): donorlar strategiyasi va o'tgan g'oliblar tahlili
+- Bajarildi: 48 / 78 band (62%); yana 30 tasining matni tayyor, sizdagi ma'lumot kutilyapti (jami 100%)
+- Oxirgi 12 soatda: 17 band va 17 ta ariza to'plami (matni tayyor)
+- Qo'shimcha ish (navbatdan keyin): 4 / 9 band, yana 1 ta ariza matni
+- Hozir: asosiy navbat tugadi; qo'shimcha ish (TZ 6.9): yangi arizalar, ko'rsatkichlar banki, bazani kengaytirish
 
 ## Ko'rishga tayyor
-- **[Ariza to'plamlari jadvali](arizalar/README.md)** — 30 ta, sanasi bo'yicha: qancha, qaysi kun, sizning birinchi ishingiz. Har biri mustaqil baholangan. **Yangi:** 18 ta inglizcha arizaning yonida «o'zbekcha matni» bor, boshida nimani va'da qilayotganingiz jadvali ([namuna: Kanada](arizalar/kanada-cfli/11-ozbekcha-nusxa.md)); xatlarniki — [alohida faylda](arizalar/XATLAR-OZBEKCHA.md)
+- **[Ariza to'plamlari jadvali](arizalar/README.md)** — 31 ta, sanasi bo'yicha: qancha, qaysi kun, sizning birinchi ishingiz. Har biri mustaqil baholangan. Inglizcha arizalarning yonida o'zbekcha matni bor ([namuna: Kanada](arizalar/kanada-cfli/11-ozbekcha-nusxa.md))
 - **[Nogironligi bor yoshlar subsidiyasi, 10-yanvar](arizalar/vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md)** — kunma-kun reja, e'lon, varaqa va shartnoma qolipi; ish 30-dekabrdan boshlanadi
-- **[Siz uchun 15 harakat](hisobot/EGASI-UCHUN.md)** — muhimlik tartibida, sanalari bilan
-- **[TOP-20](hisobot/TOP-20.md)** va **[12 oylik strategiya](hisobot/STRATEGIYA.md)** — nima beradi, qachon, nima to'sadi
-- **[PQ-418-son qaror](fondlar/pq-418-nodavlat-oquv-markazlari.md)** (2026-yil 10-dekabr) — nodavlat o'quv markaziga malakani baholash vositasi va dastur litsenziyasi xarajatining 30 foizi, xorijiy trener ish haqining 50 foizi qaytariladi; reyestr tartibi fevralda kutiladi (taxmin)
-- [Fondlar bazasi](fondlar/_INDEKS.md) — 337 yozuv, har toifada kamida 30 ta, 333 tasi mustaqil tekshirilgan, eng yuqori ballli 100 tadan 95 tasi ikki marta · [har loyihaga mos fondlar](hisobot/MOS-FONDLAR.md) · [kim bilan sherik bo'lish mumkin](hisobot/SHERIKLAR-XARITASI.md) · [ochiq tanlovlar taqvimi](imkoniyatlar/TAQVIM.md) · [12 loyiha konsepsiyasi](konsepsiyalar/README.md) · [tayyor shakllar](tashkilot/namunalar/README.md) · [davlat tanlovlari tartibi](huquqiy/davlat-grantlari-tartibi.md)
+- **Yangi: [oldin kim yutgan](hisobot/GOLIBLAR-TAHLILI.md)** — kim, qancha va nima uchun olgan, nechta arizadan bittasi yutadi. **[Donorlar nimani ustuvor deydi](hisobot/DONORLAR-STRATEGIYASI.md)** — har donorga qaysi loyihangiz mos. Shu ikkisi asosida [Toshkent viloyati granti](arizalar/jamoat-fondi-viloyat-bandlik/00-xulosa-uz.md) uchun yangi ariza yozildi
+- **[Siz uchun 15 harakat](hisobot/EGASI-UCHUN.md)**, **[TOP-20](hisobot/TOP-20.md)** va **[12 oylik strategiya](hisobot/STRATEGIYA.md)** — nima qilish kerak, nima beradi, qachon, nima to'sadi
+- [Fondlar bazasi](fondlar/_INDEKS.md) — 337 yozuv, 333 tasi mustaqil tekshirilgan, eng yuqori ballli 100 tadan 98 tasi ikki marta (ikkitasining rasmiy sahifasi ochilmadi). Yana: [har loyihaga mos fondlar](hisobot/MOS-FONDLAR.md) · [sheriklar xaritasi](hisobot/SHERIKLAR-XARITASI.md) · [ochiq tanlovlar taqvimi](imkoniyatlar/TAQVIM.md) · [12 konsepsiya](konsepsiyalar/README.md) · [tayyor shakllar](tashkilot/namunalar/README.md) · [davlat tanlovlari tartibi](huquqiy/davlat-grantlari-tartibi.md) · [PQ-418: o'quv markaziga 30–50 foiz qaytarish](fondlar/pq-418-nodavlat-oquv-markazlari.md)
 
 ## Sizdan kerak
 1. **30-dekabr, chorshanba, uch ish.** Xabar va qo'ng'iroq matnlari tayyor, nusxalab yuborasiz: **[30-dekabr varaqasi](hisobot/30-DEKABR.md)**. (a) Nogironligi bor yoshlar subsidiyasi: mas'ul odam va o'rinbosarini tayinlang, qisqa e'lonni joylang, shartnoma qolipini yuristga bering ([reja](arizalar/vm-341-nogironligi-bor-yoshlar/06-ish-rejasi.md)). (b) Tuman xotin-qizlar bo'limiga bitta qo'ng'iroq: «Ayollar daftari» grantiga 2027-yilda pul bormi, tashkilot qatnasha oladimi ([22-savol](SAVOLLAR.md)). (c) «Kelajak kasblari»: ariza beradigan bitta markazni tanlang, 1093 raqamidan talablarni so'rang ([xulosa](arizalar/kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md))
@@ -23,7 +22,7 @@ Yangilandi: 2026-12-29 03:45 (Toshkent) · Ishchi: asosiy
 5. **Ish yakunida:** taxminiy 29 ta sonning anig'i ([jadval](tashkilot/aniq-malumotlar.md)). Hozir ular o'ylab topilgan namuna, har birida `TAXMIN` belgisi bor; ariza shu holda yuborilmaydi
 
 ## Muammolar
-- Ariza to'plamlarining birortasi hali 75 ballik ichki chegaradan o'tmagan: eng yuqorisi 74. Matn tuzatilgan, qolgan ball asosan tashkilot ma'lumoti va hamkorlarga bog'liq ([26-qaror](QARORLAR.md))
+- Ariza to'plamlarining birortasi hali 75 ballik ichki chegaradan o'tmagan: eng yuqorisi 74 (taqqoslash uchun: haqiqiy grant tanlovlarida 9 va undan ko'p arizadan bittasi yutadi). Matn tuzatilgan, qolgan ball asosan tashkilot ma'lumoti va hamkorlarga bog'liq ([26-qaror](QARORLAR.md))
 - **Repo hammaga ochiq:** ariza matnlarini istagan odam o'qiy oladi, ba'zi tanlovlarda esa ariza nomsiz ko'riladi. GitHub sozlamasida yopiq (private) qilish tavsiya etiladi; buni faqat siz qila olasiz
 - Bir siklda ko'pi bilan 100 ta sahifa so'rovi, ba'zi saytlar ochilmaydi: fondlar bazasi bosqichma-bosqich to'ladi
 
@@ -33,8 +32,10 @@ Yangilandi: 2026-12-29 03:45 (Toshkent) · Ishchi: asosiy
 | G0 — tayyorgarlik | 3 | 3 |
 | G1 — huquqiy va tashkiliy asos | 4 | 4 |
 | G2 — fondlar bazasi: kenglik | 11 | 11 |
-| G3 — chuqurlik | 3 | 2 |
+| G3 — chuqurlik | 3 | 3 |
 | G4 — loyiha konsepsiyalari | 12 | 12 |
 | G5 — tashkilot to'plami | 12 | 12 |
 | G6 — ariza loyihalari | 30 | 0 (yana 30 tasining matni tayyor) |
 | G7 — strategiya | 3 | 3 |
+| G8 — navbat tugasa | 7 | 4 |
+| G9 — ikkinchi o'ttizlik ariza to'plamlari | 2 | 0 (yana 1 tasining matni tayyor) |

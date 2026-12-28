@@ -26,7 +26,7 @@ Mavzusi ayollar daromadi va ishini qamraydi.
 2. Jadvalning 1, 6–11-qatorlari; himoya mas'uli tajribasi, tuman, ustav bandi (03, 1-, 2-, 7-bo'lim): +4.
 3. Ayollar bilan tajriba, jadvalning 13–14-qatorlari, bo'linma maqomi (03, 2-bo'lim): +2.
 4. 10 ayol va 10 usta bilan suhbat (03, 3-bo'lim): +2.
-5. Zo'ravonlikka uchragan ayollarga yordam beradigan hamkor (03, 7-bo'lim): +1.
+5. Zo'ravonlikka uchragan ayollarga yordam beradigan hamkor (03, 7-bo'lim): +1. Nomzodlar: «Istiqbolli avlod», «Yuksak salohiyat» — ikkalasi shu jamg'armadan grant olgan ([xarita](../../hisobot/SHERIKLAR-XARITASI.md)).
 6. Avans: 20,6 mln so'm yoki yurist javobi (05).
 7. Yurist javobi (09, 12-qator); jadvalning 4-qatori, siyosatlar sanasi (03, 8–9-bo'lim).
 

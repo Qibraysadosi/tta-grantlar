@@ -168,3 +168,13 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Tekshiruvchi topgan xato: 598-son qarordagi foizsiz qarzni o'quv markazi emas, loyiha tashabbuskori olar ekan, yozuv tuzatildi.
 - Yangi: [30-dekabr varaqasi](hisobot/30-DEKABR.md) — e'lon, uch xabar va uch qo'ng'iroq matni. Yurist uchun shartnoma qolipi va savollar Word faylda egasiga chatda berildi (matni 341-son to'plamidan).
 - Veb-so'rovlar: 99.
+
+## 2026-12-28 22:48–23:10 UTC · asosiy (20-sikl)
+- **G3-01 yopildi, asosiy navbat (G0–G7) tugadi.** Eng yuqori ballli 100 yozuvdan 98 tasi ikki marta tekshirildi. Ikkitasining rasmiy sahifasi bir necha urinishda ham ochilmadi (gov.uz va president.uz rad javobi): bepul-oqitadigan-markazlarga-yengilliklar, energetika-vazirligi-nnt-buyurtmasi. Ular birinchi tekshiruvdan o'tgan.
+- **O'tgan g'oliblar tahlili** (6.9, 3-band): [hisobot](hisobot/GOLIBLAR-TAHLILI.md). Davlat granti: 360 arizadan 32 tasi, Toshkent viloyatida 63 dan 7 tasi; ijtimoiy buyurtma: 217 dan 29. Kanada jamg'armasi O'zbekistonda yetti grant bergan, o'rtadagi qiymat 34 000 dollar. 17 fond yozuviga qo'shildi.
+- **Donorlar strategiyasi** (6.9, 4-band): [hisobot](hisobot/DONORLAR-STRATEGIYASI.md). Eng yaqini — Shveytsariyaning 2026–2029-yilgi dasturi. UNDP, Yevropa Ittifoqi va Yaponiya arizalariga donorning o'z dasturiga bog'lovchi bittadan gap qo'shildi. Uch yangi loyiha bazaga nomzod qilindi.
+- **Yangi to'plam (G9-01):** Toshkent viloyati hududiy granti, ishsizlarga usta yonida kasb, 98,3 mln so'm. Mustaqil baho 53, tuzatilgach 58 ball; ikkinchi bahodan keyingi 8 kamchilik ham tuzatildi. Qolgani tuman ma'lumoti, xatlar va mos yo'nalishga bog'liq (≈ 82). Davlat grantining 100 mln so'mlik viloyat varianti ham yozildi.
+- «Kelajak kasblari» to'plamiga dasturning oldingi mavsumdagi yetti talabi kiritildi (dastur kanali to'liq ochildi). Kanada arizasiga 33 787 dollarlik zaxira variant. Hamkor izlanadigan oltita to'plamga nomzodlar yozildi.
+- Vositalar: `tools/aniqlash.py` sonlar almashgach ogohlantirishni o'zi olib tashlaydi; `tools/yuborish.py` Word faylga ichki izlarni chiqarmaydi, `--variant` qo'shildi; `tools/holat.py` qo'shimcha ishni alohida sanaydi.
+- Tekshiruvchi ikki hisobotda 10 ta jiddiy va 6 ta mayda xato topdi, hammasi tuzatildi.
+- Veb-so'rovlar: 98.

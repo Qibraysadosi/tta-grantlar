@@ -21,7 +21,7 @@ Viloyat tanlovi e'lon qilinsa va yo'nalishi raqamli xavfsizlik, firibgarlik, yos
 
 ### 3.1. Tashkilot
 
-Arizachi — 2021-yilda ro'yxatdan o'tgan nodavlat notijorat tashkiloti. Uning hududiy bo'linmasi ijtimoiy buyurtma tanlovida g'olib bo'lib, loyihani qarordan keyin olti hafta ichida ochgan; hokimlik va joylashgan muassasa bilan kelishuv imzolangan. Loyihaga [TAXMIN 150 · kovorking_odam] kishi va [TAXMIN 12 · kovorking_tashkilot] tashkilot kelgan.
+Arizachi — 2021-yilda ro'yxatdan o'tgan nodavlat notijorat tashkiloti. Uning hududiy bo'linmasi ijtimoiy buyurtma tanlovida g'olib bo'lib, loyihani qarordan keyin olti hafta ichida ochgan; hokimlik va joylashgan muassasa bilan kelishuv imzolangan. O'sha loyihadan [TAXMIN 150 · kovorking_odam] kishi va [TAXMIN 12 · kovorking_tashkilot] tashkilot foydalangan.
 
 Firibgarlikdan himoya kursini arizachi hali o'tkazmagan. Shuning uchun hajm kichik: ikki tuman, uch guruh, olti oy. Trenerlar ochiq e'lon bilan tanlanadi, dars avval olti kishida sinaladi, natijani tashqi tashkilot tekshiradi. Kompyuter va internet ijaraga olinadigan xona bilan keladi, jihoz sotib olinmaydi.
 
@@ -56,7 +56,7 @@ So'raladi 98 810 000 so'm, o'z hissa 23 600 000 so'm (23,88 foiz), jami 122 410 
 
 Grantning asosiy qismi bevosita faoliyatga ketadi: xona, to'plam, video, yo'riqnoma, e'lon va moslashtirish. Loyiha rahbari, hisobchi, bank va aloqa grantdan so'ralmaydi. Grantdagi trener, muallif, tarjimon va tekshiruvchi haqi ehtiyot uchun cheklangan guruhga qo'shildi: u 27 560 000 so'm, grantning 27,89 foizi; chegara 30 foiz.
 
-O'z hissa manbai: [EGASI TO'LDIRADI: pul yoki mehnat, hisob va hujjat]. Jihoz va safar xarajati umuman yo'q: yoshlar o'z tumanida o'qiydi, o'qituvchilar markazga haftada bir kun keladi. Xarid davlat xaridlari qonuni bo'yicha o'tkaziladi. Davlat vaucheri yoki boshqa manba to'lagan o'qish loyihaga yozilmaydi. Har oylik hujjat keyingi oyning 5-ish kunigacha yopiladi, shunda yakuniy hisobot muddatida topshiriladi.
+O'z hissa manbai: [EGASI TO'LDIRADI: pul yoki mehnat, hisob va hujjat]. Jihoz va safar xarajati so'ralmaydi: yoshlar o'z tumanida o'qiydi, o'qituvchilar markazga haftada bir kun o'z hisobidan keladi, bu e'londa oldindan aytiladi. Xarid davlat xaridlari qonuni bo'yicha o'tkaziladi. Davlat vaucheri yoki boshqa manba to'lagan o'qish loyihaga yozilmaydi. Har oylik hujjat keyingi oyning 5-ish kunigacha yopiladi, shunda yakuniy hisobot muddatida topshiriladi.
 
 ### 3.5. Ahamiyat
 
@@ -78,6 +78,8 @@ Jamoa: loyiha rahbari, hisobchi, ikki trener, metodist va tashqi tekshiruvchi.
 | Ochiq video va yo'riqnoma | 0 | 8 va 1 500 | rahbar, 5-oy |
 
 ## 5. Byudjet (TAXMINIY)
+
+«30/70» ustuni: 30 — fond 30 foizdan oshirmaydigan xarajatlar (ehtiyot uchun hamma mehnat haqi shu yerda), 70 — bevosita loyiha faoliyati. N kodlari — [narx jadvali](../../shablonlar/narxlar.md).
 
 ### Grant
 
@@ -117,7 +119,7 @@ Jamoa: loyiha rahbari, hisobchi, ikki trener, metodist va tashqi tekshiruvchi.
 | Grant ichida | 27 560 000 | 98 810 000 | 27,89% |
 | To'liq qiymatdan | 50 110 000 | 122 410 000 | **40,94% — oshadi** |
 
-Fond to'liq qiymatdan hisoblasa: A1, A7, O1–O3 yozilmaydi, o'rniga 10 050 000 so'mlik bevosita xarajat pul bilan qo'shiladi (mashq xonasi 1 oy, e'lon 1 oy, uchrashuv). Unda ulush 25,32%.
+Fond to'liq qiymatdan hisoblasa: A1, A7, O1–O3 byudjetga yozilmaydi. O'rniga arizachi o'z hissasini pul bilan qo'shadi: 10 050 000 so'm (mashq xonasi 1 oy, e'lon 1 oy, uchrashuv). Shunda jami 108 860 000 so'm, cheklangan guruh 27 560 000 so'm, ya'ni 25,32%.
 
 ## 6. Oyma-oy reja
 

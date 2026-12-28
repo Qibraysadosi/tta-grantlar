@@ -1,13 +1,13 @@
 # Donorlar O'zbekistonda nimani ustuvor deydi va bizga nima mos
 
-Tekshirildi: 2026-12-29. Asos — donorlarning rasmiy strategiya hujjatlari; xom topilmalar: [1-qism](../holat/topilmalar/strategiya-1.md), [2-qism](../holat/topilmalar/strategiya-2.md). «Mos loyiha» — bizning xulosamiz. Hujjatda ustuvor yozilgani tanlov ochiq degani emas.
+Tekshirildi: 2026-12-29. Asos — donorlarning rasmiy strategiya hujjatlari; xom topilmalar: [1-qism](../holat/topilmalar/strategiya-1.md), [2-qism](../holat/topilmalar/strategiya-2.md), [3-qism: rasmiy matnda qayta ko'rilganlari](../holat/topilmalar/strategiya-3.md). «Mos loyiha» — bizning xulosamiz. Hujjatda ustuvor yozilgani tanlov ochiq degani emas.
 
 ## Bir qarashda
 
 1. **Eng yaqin donor — Shveytsariya.** 2026–2029-yilgi dasturida bozorga mos kasb o'qitish, tadbirkorlik va bandlik alohida turadi; maqsadli guruhi yoshlar, ayollar va mehnat migrantlari.
 2. **BMT Taraqqiyot dasturining (UNDP) o'lchanadigan maqsadlari bor:** 5 000 kishiga tadbirkorlik ko'nikmasi (yarmi ayol), 1 000 ayol tadbirkorga moliya, 10 ta ko'nikma dasturi. Arizada shu ko'rsatkichlarni nomi bilan aytish mumkin.
 3. **Yevropa Ittifoqi 2025–2027-yillarga yana 43 mln yevro ajratadi;** nogironligi bor odamlar, ayollar va yoshlar ustuvor guruhlar.
-4. **Uchala yirik donorda takrorlanadigan uch so'z:** ko'nikma, yashil ish o'rni, hech kim chetda qolmasin. Loyihalarimiz tili shunga mos.
+4. **Ko'p takrorlanadigan mavzular:** mehnat bozoriga mos ko'nikma (Shveytsariya, UNDP, Yevropa Ittifoqi, Germaniya), yashil ish o'rni (Shveytsariya, UNDP, Osiyo taraqqiyot banki), nogironligi bor odamlar (UNDP, Yevropa Ittifoqi). Loyihalarimiz shularga mos.
 
 ## Donor va loyiha
 
@@ -16,7 +16,7 @@ Tekshirildi: 2026-12-29. Asos — donorlarning rasmiy strategiya hujjatlari; xom
 | Shveytsariya | [Markaziy Osiyo dasturi, 2026–2029](https://www.deza.eda.admin.ch/dam/de/sd-web/KhJUA5vGFZpf/swiss-cooperation-programme-central-asia-2026-2029.pdf): jami 154,4 mln frank, O'zbekistonga 12 foiz | kasb o'qitish, yashil ko'nikma, mehnat migratsiyasi, fuqarolik jamiyati; mahalliy boshchilikdagi loyihalar ko'payadi | K01, K03, K07, K11 | hozir ochiq tanlov yo'q; [fuqarolik jamiyati loyihasi](../fondlar/shveytsariya-fuqarolik-jamiyati-loyihasi.md) |
 | UNDP | [mamlakat dasturi, 2026–2030](https://digitallibrary.un.org/record/4085443/files/DP_DCP_UZB_5-EN.pdf) (DP/DCP/UZB/5) | ko'nikmani mehnat bozoriga moslash, ayollar tadbirkorligi, norasmiy bandlikni kamaytirish, nogironligi bor odamlar tashkilotlari bilan ish | K03, K11, K01, K02 | [UNDP](../arizalar/undp-ozbekiston-kichik-grantlar/00-xulosa-uz.md), [GEF](../arizalar/gef-kichik-grantlar-dasturi/00-xulosa-uz.md) |
 | Yevropa Ittifoqi | [ko'p yillik dastur, 2021–2027](https://international-partnerships.ec.europa.eu/document/download/21f06771-c5aa-46a6-bb0a-0c3a88540ab5_en): 76 mln yevro (2021–2024), yana [43 mln](https://www.eeas.europa.eu/sites/default/files/2025/documents/EEAS-CA%20MINISTERIAL%20FACTSHEETS-Uzbekistan_2025-Oct24.pdf) (2025–2027) | kasb ta'limi, ko'nikmani tan olish, qishloq ayollari va yoshlariga raqamli ko'nikma, nogironligi bor odamlar | K02, K05, K11, K12 | [187607-tanlov](../arizalar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md) |
-| Germaniya | [BMZ sahifasi, 2025](https://www.bmz.de/en/countries/uzbekistan/core-area-sustainable-economic-development-training-employment-56054) | korxonada o'qitish (dual ta'lim), xususiy sektor bilan dastur tuzish | K01 | [sequa](../fondlar/sequa-uzbekistan-palatalar-sherikligi.md), [GIZ](../fondlar/giz-ozbekiston-kasb-talimi-islohoti-2.md) — sherik sifatida |
+| Germaniya | [taraqqiyot vazirligi (BMZ) sahifasi, 2025](https://www.bmz.de/en/countries/uzbekistan/core-area-sustainable-economic-development-training-employment-56054) | korxonada o'qitish (dual ta'lim), xususiy sektor bilan dastur tuzish | K01 | [sequa](../fondlar/sequa-uzbekistan-palatalar-sherikligi.md), [GIZ](../fondlar/giz-ozbekiston-kasb-talimi-islohoti-2.md) — sherik sifatida |
 | Yaponiya | [mamlakat siyosati, elchixona nashri](https://www.uz.emb-japan.go.jp/files/100511396.pdf) (sanasi ko'rinmadi, 2016-yildan keyingi) | uch soha: iqtisodiy o'sish va ish o'rni; adolatli va barqaror jamiyat (ta'lim shu yerda); boshqaruv salohiyati. Nogironlik va NNT tilga olinmagan | K02 (jihoz) | [«Kusanone»](../arizalar/yaponiya-elchixonasi-kusanone/00-xulosa-uz.md): ikkinchi soha |
 | Buyuk Britaniya | [hamkorlik bayoni, 2024](https://gov.uk/government/publications/uk-uzbekistan-development-partnership-summary/uk-uzbekistan-development-partnership-summary-march-2024) | fuqarolik jamiyati uchun qulay muhit, gender tafovuti; kasb ko'nikmasi yo'q | K04 | [elchixona grantlari](../fondlar/buyuk-britaniya-elchixonasi-loyiha-grantlari.md) |
 | Osiyo taraqqiyot banki | [strategiya, 2024–2028](https://www.adb.org/documents/uzbekistan-country-partnership-strategy-2024-2028) | yashil iqtisodiyot, xususiy sektor, inson kapitali | K11 (taxmin) | NNT uchun to'g'ridan-to'g'ri yo'l ko'rinmadi |
@@ -52,13 +52,13 @@ Ikki eslatma. UNDPda «norasmiy bandlik»ning boshqa soni ham bor: 2025-yilgi hi
 
 ## Kuzatiladigan yangi loyihalar
 
-Shveytsariya elchixonasi [loyihalar sahifasida](https://www.eda.admin.ch/content/countries/uzbekistan/en/home/international-cooperation/projects.html) ko'rindi, tafsiloti hali ochilmagan. Uchalasi bazaga nomzod qilib qo'shildi.
+Shveytsariya elchixonasining [loyihalar sahifasida](https://www.eda.admin.ch/content/countries/uzbekistan/en/home/international-cooperation/projects.html) ko'rindi, tafsiloti hali ochilmagan. Uchalasi bazaga nomzod qilib qo'shildi.
 
 | Loyiha | Muddat | Nega kerak |
 |---|---|---|
 | SKILL UP: asosiy tarmoqlar uchun ko'nikma va mehnat bozori aloqasi | 2025-yil aprel – 2031-yil fevral | qisqa kurs, kasbga yo'naltirish, ish beruvchilar bilan bog'lash: K01 ning o'zi |
 | VET4UZ: kasb ta'limi islohotiga yordam | 2026–2029 | dual ta'lim, sifat nazorati: K01, K05 |
-| Markaziy Osiyoda mehnat migratsiyasini boshqarish (IOM va ACTED ijrosida) | 2026-yil sentabr – 2030-yil avgust | mahalliy, ayollar boshqaradigan tashabbuslar tilga olingan: K07, K03 |
+| Markaziy Osiyoda mehnat migratsiyasini boshqarish (Xalqaro migratsiya tashkiloti va ACTED ijrosida) | 2026-yil sentabr – 2030-yil avgust | mahalliy, ayollar boshqaradigan tashabbuslar tilga olingan: K07, K03 |
 
 ## Topilmagani
 

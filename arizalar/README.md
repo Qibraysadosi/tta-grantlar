@@ -2,7 +2,7 @@
 
 Bu jadvalni skript yaratadi (`python3 tools/arizalar.py`), qo'lda tahrirlamang: manbasi — `royxat.csv`.
 
-Jami **30** to'plam. Hech biri yuborilmagan. Har birida o'zbekcha bir betlik xulosa bor: jadvaldagi nomni bosing.
+Jami **31** to'plam. Hech biri yuborilmagan. Har birida o'zbekcha bir betlik xulosa bor: jadvaldagi nomni bosing.
 
 **Ball** — mustaqil o'quvchi qo'ygan baho, 100 dan. Ichki chegaramiz 75. Hozircha hech biri undan o'tmagan: qolgan ball asosan sizdagi ma'lumotga bog'liq ([aniq sonlar jadvali](../tashkilot/aniq-malumotlar.md), [savollar](../SAVOLLAR.md)). Summalar TAXMINIY.
 
@@ -38,6 +38,7 @@ Sanasi ma'lum yoki o'tgan yilga qarab taxmin qilingan.
 | aprel–may (taxmin) | [Yevropa Ittifoqi va UNDP: korrupsiyaga qarshi kichik grant](yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar/00-xulosa-uz.md) | 5,9 ming dollar | 70 | ustavdagi mos maqsad bandini toping |
 | 7-may (rasmiy muddat 15-may) | [Davlat subsidiyasi, 2028-yil uchun](jamoat-fondi-subsidiya/00-xulosa-uz.md) | 179,5 mln so'm | 68 | ustav bandi va buyurtma yopilgani |
 | may–iyun (taxmin) | [Jamoat fondining davlat granti: sun'iy intellekt savodxonligi](jamoat-fondi-davlat-granti/00-xulosa-uz.md) | 167,1 mln so'm | 68 | buyurtma hisoboti qabul qilinsin |
+| may–iyun (taxmin), mos yo'nalish chiqsa | [Toshkent viloyati granti: ishsizlarga usta yonida kasb](jamoat-fondi-viloyat-bandlik/00-xulosa-uz.md) | 98,3 mln so'm | 58 | yanvar: viloyat bo'linmasidan 2027-yil yo'nalishlarini so'rang |
 
 ## Doimiy ochiq, pul emas, xizmat beradi
 

@@ -98,7 +98,7 @@ Ayollar erkaklardan o'rtacha 34% kam topgan (2022). Mahallalar ehtiyojga qarab t
 108 ayol taklif qilinadi: 100 va zaxiradagi 8. Bolaga yordam: 7 yoshgacha bolaga kuniga UZS 20 000, 160 bola-kungacha.
 
 ### A4. Maqsad va natijalar
-Maqsad: 8 savoldan kamida 6 tasiga 70 ayol to'g'ri javob beradi. Rejada 22 ayol o'z ishini sotadi, 8 tasi ishga kiradi.
+Loyiha UNDPning 2026–2030-yilgi mamlakat dasturiga bog'lanadi: 5 000 kishining (yarmi ayol) tadbirkorlik ko'nikmasini oshirish (2.4.1-ko'rsatkich) va rasmiy ishga o'tishga yordam beradigan choralar (2.3.3). Maqsad: 8 savoldan kamida 6 tasiga 70 ayol to'g'ri javob beradi. Rejada 22 ayol o'z ishini sotadi, 8 tasi ishga kiradi.
 
 ### A5. Faoliyatlar
 Ruxsat uchun 1-haftada murojaat, kamida 45 kun. Guruhlarda narx, telefon, to'lov, yozma shart, xavfsizlik. 24 ish beruvchiga 8 kunda boriladi. Birinchi buyurtmaga materiallar UZS 100 000 gacha, naqd emas. Sertifikat olishga ariza topshirishda yordam beriladi. Imtihon haqini grant to'lamaydi, bu bo'yicha son maqsadi ham qo'yilmagan.

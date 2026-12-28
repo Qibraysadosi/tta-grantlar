@@ -105,7 +105,7 @@ USD 26 587 (taxminan UZS 321 million, TAXMINIY) bitta qulay xona uchun so'raladi
 Kovorking markazi qarordan 41 kun keyin, 2026-yil 29-sentyabrda ochilgan; buyurtmada bir vaqtda 20 kishilik ish o'rni talab qilingan. Hozircha: jihozlangan ish o'rni [TAXMIN 20 · kovorking_orin], foydalanuvchi [TAXMIN 150 · kovorking_odam] kishi va [TAXMIN 12 · kovorking_tashkilot] tashkilot. Maoshli xodim [TAXMIN 3 · xodimlar_soni]; byudjet 2024-yilda UZS [TAXMIN 60 · byudjet_2024] million, 2025-yilda UZS [TAXMIN 90 · byudjet_2025] million, 2026-yilda UZS [TAXMIN 430 · byudjet_2026] million.
 
 ### 3. Muammo tahlili
-Arizadan oldin xonalar tekshiriladi, kamida 10 nogironligi bor yosh bilan suhbatlashiladi va tuman ijtimoiy xizmatidan son so'raladi. 5 yilga taxminan 152 nafar turli (takrorlanmaydigan) o'quvchi kerak (19 guruh × 8). Elchixona 2018-yilda Qarshida va 2023-yilda shunga o'xshash ehtiyojlarni qo'llagan.
+Arizadan oldin xonalar tekshiriladi, kamida 10 nogironligi bor yosh bilan suhbatlashiladi va tuman ijtimoiy xizmatidan son so'raladi. 5 yilga taxminan 152 nafar turli (takrorlanmaydigan) o'quvchi kerak (19 guruh × 8). Elchixona 2018-yilda Qarshida va 2023-yilda shunga o'xshash ehtiyojlarni qo'llagan. Xona Yaponiyaning O'zbekiston bo'yicha hamkorlik siyosatidagi uch yo'nalishdan ikkinchisiga ham mos: adolatli va barqaror jamiyat qurish.
 
 ### 4. Maqsadli guruh
 Kurs 3 oy, 40 dars kuni. O'rindan ko'p ariza bo'lsa, qur'a tashlanadi. Tashxis so'ralmaydi, ochiq mashg'ulot bepul.

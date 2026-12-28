@@ -91,6 +91,8 @@ The 2026 regulation names two different minimum results, in paragraphs 7.2 and 1
 
 **Goal.** Women in three rural mahallas earn from the skill they have, on terms they can prove and in conditions that are safe.
 
+**Link to UNDP's programme.** UNDP's [country programme for 2026–2030][CPD] sets out to improve the entrepreneurship skills of 5,000 people, half of them women (indicator 2.4.1), and counts measures that help people move into the formal economy (indicator 2.3.3). This project works in both directions: first paid orders for women who already have a skill, and written terms for women who work without any.
+
 | No. | Indicator | Start | Target | When | Measured by |
 |---|---|---|---|---|---|
 | 1 | Women who attend a full rights session | 0 | 100, at least 50 of whom work or have worked informally | month 4 | coordinator |
@@ -341,6 +343,7 @@ Projects that helped women to earn, 2021 to 2026 (paragraph 4.1 asks for five ye
 
 [CALL]: https://www.undp.org/uzbekistan/news/call-proposals-small-grants-programme-civil-society-organizations
 [REG]: https://www.undp.org/sites/g/files/zskgke326/files/2026-08/eng_regulations-on-the-implementation-of-the-small-grants-programme.pdf
+[CPD]: https://digitallibrary.un.org/record/4085443/files/DP_DCP_UZB_5-EN.pdf
 [IE]: https://www.undp.org/sites/g/files/zskgke326/files/2025-10/report_informal_economy_eng.pdf
 [WB]: https://documents1.worldbank.org/curated/en/099052824010093257/pdf/P1756961bcc2a50811a9d21c373fd390418.pdf
 [ETF]: https://www.etf.europa.eu/sites/default/files/2026-07/Country%20Analysis%20ALMP_Uzbekistan_Final_EN.pdf

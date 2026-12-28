@@ -110,4 +110,5 @@ TZ.md 6.9-band bo'yicha. Bular — qo'shimcha ish: asosiy hisobga kirmaydi, `HOL
 
 ## G9 — ikkinchi o'ttizlik ariza to'plamlari
 TZ.md 6.9, 2-band. Bu ham qo'shimcha ish. Fond tanlangach, band oxiriga nomi yoziladi.
-- [ ] G9-01 — ariza to'plami: Toshkent viloyati hududiy granti, aholi bandligi (K01, K12)
+- [!] G9-01 — ariza to'plami: Toshkent viloyati hududiy granti, ishsizlarga usta yonida kasb (K01, K12; 58 ball; matn tayyor, tuman ma'lumoti, xatlar va mos yo'nalish kerak)
+- [ ] G9-02 — ariza to'plami: Yevropa Ittifoqi va UNOPS mini-granti (K06; chaqiriq hujjati topilsa)

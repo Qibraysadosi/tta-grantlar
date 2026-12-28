@@ -25,7 +25,7 @@ Qishloqda 100 ayol, 10 oy. 60 nafarining kasbi bor, ishi yo'q: mentor bilan mijo
 Ball tartibida:
 1. Ayollar daromadi bo'yicha besh yillik loyihalar (03: A9, B2; 10). Yo'q bo'lsa, o'z nomingizdan topshirmang: 01, «Zaxira yo'l».
 2. Tuman, uch mahalla, 10 ayol bilan suhbat (03, A2).
-3. Ixtisoslashgan hamkorning imzolangan xati (03, B4). Xatsiz topshirilmaydi.
+3. Ixtisoslashgan hamkorning imzolangan xati (03, B4). Xatsiz topshirilmaydi. Nomzodlar: «Istiqbolli avlod», «Yuksak salohiyat» ([xarita](../../hisobot/SHERIKLAR-XARITASI.md)).
 4. 10 tadbirkor javobi, bo'sh ish o'rinlari (03, A6).
 5. Jamoa tajribasi va natijalari (03: A10, B1).
 6. Boshqaruv organi, Himoya mas'uli, siyosatlar sanasi (03, B3).

@@ -1,0 +1,92 @@
+{
+  "ball": 58,
+  "hukm": "otmadi",
+  "mezonlar": {
+    "moslik": 13,
+    "muammo": 3,
+    "yondashuv": 14,
+    "salohiyat": 5,
+    "tasir": 10,
+    "byudjet": 7,
+    "monitoring": 3,
+    "shakl": 3
+  },
+  "majburiy": {
+    "faktlar": true,
+    "statistika": true,
+    "byudjet_belgisi": true,
+    "shakl": true
+  },
+  "kuchli_tomonlar": [
+    "1-urinishdagi 12 kamchilikning matnga oid qismi bajarilgan: ustoz roziligi, shogirdning bepul ishchi bo'lmasligi, ikki marta davlat puli, tekshiruvchi tanlanmasi va trener, 6-oylik asosiy ko'rsatkich, santexnika va sug'urta, davomat ziddiyati, byudjet asoslari, 26,61 foiz. Mahalliy muammo va salohiyat uchun joy ochilgan, lekin ma'lumot bo'sh.",
+    "Python bilan qayta hisob: grant 98 260 000, o'z hissa 13 950 000 (14,20%), jami 112 210 000; 30% guruhi 28 260 000 (28,76%, zaxira 1 218 000); 69,47 / 36,90 / 37,62 / 26,61 va 100 kishilik variant (99 100 000) to'g'ri; md va csv bir xil.",
+    "40/36/32/28/24/12, 9-oyda 20, 10 ustoz, 12 hafta, 240 soat 02–07 da bir xil.",
+    "02–08 da arizachi nomi, rais ismi, sayt va oldingi loyiha nomi topilmadi (skript bilan).",
+    "2027- va 2028-yil yo'li 00, 01, 06, 10 da bir xil.",
+    "Tekshirilgan raqamlar (14,2; 33,3; 41,2/57,5) statistika.md S44, S34, S27 bilan mos; taqiqlangan olti raqam ishlatilmagan. Fond shakli ko'rilmagani ochiq aytilgan."
+  ],
+  "zaif_tomonlar": [
+    {
+      "fayl": "04-mantiqiy-ramka.md",
+      "joy": "jadval boshi",
+      "muammo": "YANGI XATO: sarlavha qatori «Maqsad» qatori bilan qo'shilib ketgan (11 ustun, ajratgich |---| yo'q, «Manba» va «Taxmin» nomlari yo'qolgan). Jadval ochilmaydi, asosiy maqsad sarlavhaga aylangan.",
+      "tavsiya": "Birinchi qatorni shu uch qator bilan almashtiring:\n| Daraja | Tavsif | Ko'rsatkich | Boshlang'ich | Maqsad | Manba | Taxmin |\n|---|---|---|---|---|---|---|\n| Maqsad | Shogirdlar kasbdan daromad topadi | oxirgi 30 kunda shu kasbdan daromad olgan | qabulda o'lchanadi | 24 kishi (6-oy) | so'rov, chek yoki buyurtma yozuvi, tanlanma tekshiruv | mahallada xizmatga talab bor |"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "5.1, birinchi xatboshi",
+      "muammo": "Topshiriladigan matnda muallifga ko'rsatma turibdi («jadvalga ... yoziladi», «ro'yxati ... tuziladi»): mahalliy muammo bayoni o'rnida reja o'qiladi.",
+      "tavsiya": "«[EGASI TO'LDIRADI: tuman] tumanining to'rt mahallasida [EGASI TO'LDIRADI: sana] holatiga [EGASI TO'LDIRADI: son] kishi ishsiz sifatida hisobda (manba: [EGASI TO'LDIRADI: mahalla yoki bandlik bo'limi]). Mart oyida [EGASI TO'LDIRADI: son] kishi bilan suhbatlashdik: [EGASI TO'LDIRADI: son] nafari ish joyida kasb o'rganmoqchi, eng ko'p so'ralgan kasblar: [EGASI TO'LDIRADI: ro'yxat], asosiy to'siq: [EGASI TO'LDIRADI: javob].»"
+    },
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "«Muammo»",
+      "muammo": "Konsept-notada muammoning o'zi yo'q: boshqa hujjatdagi jadvalga havola va «(taxmin)». Nota yolg'iz o'qilganda son ko'rinmaydi.",
+      "tavsiya": "«[EGASI TO'LDIRADI: tuman] tumanining to'rt mahallasida [EGASI TO'LDIRADI: sana] holatiga [EGASI TO'LDIRADI: son] kishi ishsiz (manba: [EGASI TO'LDIRADI: kim bergan]). Ularga kasb va boshlang'ich asbob yetishmaydi (taxmin, mart so'rovida tekshiriladi).»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "5.4 (05, I2 bilan)",
+      "muammo": "«Har mahallada kamida bitta ustoz ish joyi zinasiz yoki ko'chma pandus bilan» deyilgan, byudjetda esa to'rt mahallaga 1 komplekt (1,5 mln).",
+      "tavsiya": "«Nogironligi bor qatnashchi zinasiz ish joyi bor ustozga biriktiriladi; bunday joy bo'lmasa, bitta ko'chma pandus o'sha ish joyiga o'rnatiladi; eshitishi zaif qatnashchi so'rasa, imo-ishora tarjimoni; dars vaqti bolasi bor ayollarga qarab tanlanadi.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "6. Manfaatlar to'qnashuvi",
+      "muammo": "Bog'liq markazlarga 0 so'm deyilgan, lekin rahbarning o'zi loyihadan haq oladimi yoki loyiha rahbari bo'ladimi — aytilmagan (09 da bo'sh, baholovchi 02–08 dan ko'rmaydi).",
+      "tavsiya": "Bo'lim oxiriga: «Arizachi rahbarining loyihadagi vazifasi va haqi: [EGASI TO'LDIRADI: «loyihada vazifasi va haqi yo'q» yoki vazifa; grantdan haq olmaydi]. U ustoz va shogird tanlovida ovoz bermaydi.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "2-bo'lim va 5.2, 6-faoliyat (05, K1)",
+      "muammo": "Sinovdan 36 kishi o'tadi, asbob bilan birinchi ishni 32 kishi bajaradi, byudjetda 40 to'plam: farqlar tushuntirilmagan.",
+      "tavsiya": "6-faoliyat oxiriga: «40 to'plam ko'pi bilan hisoblangan: asbob faqat sinovdan o'tganlarga olinadi (reja 36), berilmagan to'plam puli fondga qaytariladi. Ko'rsatkich 3 (32 kishi) asbob olib birinchi ishni bajarganlarni sanaydi.» Xarid 05 dagi qoidaga mos ravishda sinov natijasidan keyin yakunlanadi (06 «Xarid» qatorida ham shunday yozilsin)."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "5.1, ikkinchi ro'yxat",
+      "muammo": "33,3 % Statistika qo'mitasi hisobi ekani aytilmagan (statistika.md qoidasi: asl manba ham aytiladi).",
+      "tavsiya": "«norasmiy faoliyat katta: kuzatilmaydigan iqtisodiyot YaIMning 33,3 foizi (Statistika qo'mitasining 2025-yil yanvar–sentabr dastlabki hisobi, ETF hujjati orqali) [3], shuning uchun maqsad hunar bilan birga rasmiy ro'yxatdan o'tishni ham o'z ichiga oladi»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "5.6. Xavflar",
+      "muammo": "Shaklga ketadigan matn «8-hujjatda» deb ichki faylga yuboradi; shaklda bu hujjat bo'lmasligi mumkin, choralar ko'rinmaydi.",
+      "tavsiya": "«Asosiy xavflar va choralar: ustoz topilmasa — topshirishdan oldin 12 ustozdan yozma rozilik; shogird tashlab ketsa — zaxira ro'yxat; asbob sotib yuborilsa — sinovdan keyin dalolatnoma bilan berish va 6-oyda ko'rik; jarohat — xavfli kasblarsiz, yo'riqnoma, himoya vositasi va sug'urta.»"
+    }
+  ],
+  "egasidan_kerak": [
+    "Tuman, 4 mahalla, ishsizlar soni (sana, manba) va mart so'rovi: +7 ball (muammo, moslik).",
+    "Qo'llab-quvvatlash va tavsiya xatlari: +4 ball (yondashuv, tasir).",
+    "Ustav maqsadi, o'xshash ishlar, rahbar va hisobchi ma'lumoti, [TAXMIN 4 · rahbar_tajriba] o'rniga haqiqiy yil: +4 ball (salohiyat).",
+    "10 + 2 ustozning yozma roziligi: +3 ball (yondashuv, tasir).",
+    "O'z hissa manbai, 10 mln so'm pul imkoni (himoya vositasi jihoz sanalsa yana 8 mln), asbob bo'yicha fond javobi: +2 ball (byudjet).",
+    "Oldingi buyurtma yakunlangani haqida hujjat va yurist javobi (5.7-band): ball emas, to'siq.",
+    "Tasdiqlang: shogirdlik loyihasi o'tkazilmagan va o'z o'qituvchisi yo'q (03, 1-bo'lim; faktlar.yaml da bunday yozuv yo'q, hozircha cheklovchi da'vo sifatida qabul qilindi).",
+    "2027-yilda mos yo'nalish e'lon qilinmasa, ariza berib bo'lmaydi: balllar shunday yo'nalish chiqadi degan shartda.",
+    "00-xulosa-uz.md dagi «≈ 79 ball» yangi hisobga moslansin (bu tekshiruvda o'zgartirilmadi).",
+    "Umumiy hisob: hozir 58 → faqat matn tuzatilsa 62 → faqat egasi ma'lumoti to'ldirilsa 78 → ikkalasi 82."
+  ],
+  "tekshirilgan": "2026-12-29",
+  "urinish": 2
+}

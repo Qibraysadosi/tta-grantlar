@@ -1,0 +1,15 @@
+kod,guruh,satr,birlik,miqdor,birlik_narxi,jami,valyuta,asos,belgi,nisbat_guruhi,manba
+U1,U,Ustozga haq (to'g'ridan-to'g'ri ustozning o'ziga),shogird-oy,120,180000,21600000,UZS,"10 ustoz × 4 shogird × 3 oy; ustozlar roziligi bilan tasdiqlanadi",TAXMINIY,30,grant
+K1,K,Ish boshlash asbob to'plami (shogirdga),shogird,40,1000000,40000000,UZS,"40 to'plam; ikkita narx taklifi",TAXMINIY,70,grant
+M1,M,Amaliyot xomashyosi va sarf,shogird-oy,120,125000,15000000,UZS,40 kishi × 3 oy; taxmin,TAXMINIY,70,grant
+H1,H,"Himoya vositasi va ish kiyimi (fartuk, qo'lqop, ko'zoynak, niqob)",shogird,40,200000,8000000,UZS,40 kishi; taxmin,TAXMINIY,70,grant
+S1,S,Baxtsiz hodisa sug'urtasi,shogird,40,100000,4000000,UZS,N35,TAXMINIY,70,grant
+D1,D,"Ish boshlash darsi: narx, hisob, soliq, ro'yxatdan o'tish",akademik soat,16,60000,960000,UZS,2 guruh × 8 soat; N05,TAXMINIY,30,grant
+E1,E,Mahallada e'lon va tanlov,komplekt,1,3000000,3000000,UZS,ustoz va shogird tanlovi; N21 (bir oylik),TAXMINIY,70,grant
+I1,I,"Imo-ishora tarjimoni, so'rov bo'lsa",soat,10,150000,1500000,UZS,N08,TAXMINIY,30,grant
+I2,I,Zinasiz kirish: ko'chma pandus va moslama,komplekt,1,1500000,1500000,UZS,taxmin; jihoz deb sanaldi,TAXMINIY,30,grant
+X1,X,"Mustaqil tekshiruv (ish joylari, tanlanma sinov va so'rov)",kun,3,900000,2700000,UZS,N04,TAXMINIY,30,grant
+A1,A,"Loyiha rahbari, 0,2 stavka",stavka-oy,1.2,7000000,8400000,UZS,"6 oy × 0,2; N02",TAXMINIY,30,oz-hissa
+O1,O,"Hisobchi, 0,1 stavka",stavka-oy,0.6,8000000,4800000,UZS,"6 oy × 0,1; N03",TAXMINIY,30,oz-hissa
+O2,O,Bank xizmati,oy,6,75000,450000,UZS,taxmin,TAXMINIY,30,oz-hissa
+O3,O,Aloqa,oy,6,50000,300000,UZS,taxmin,TAXMINIY,30,oz-hissa

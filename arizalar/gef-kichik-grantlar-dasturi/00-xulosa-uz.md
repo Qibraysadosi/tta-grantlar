@@ -44,7 +44,7 @@ Qavsda ball; 02/5: 02-fayl, 5-bo'lim.
 ## Zaif joylari
 
 - 75 ball faqat sizning hujjatlaringiz bilan chiqadi.
-- Ekologik tajriba yo'q; ustav mos kelmasa, ekologik tashkilot yetakchi.
+- Ekologik tajriba yo'q; ustav mos kelmasa, ekologik tashkilot yetakchi. Nomzodlar — [xarita](../../hisobot/SHERIKLAR-XARITASI.md).
 - Kilovatt-soat va CO2 soni yo'q; 10 foizlik chegara: o'z taklifimiz.
 - Tarmoqqa ulash kechikishi mumkin (zaxira reja: 03/6.3).
 - 440 mln so'm chegarasigacha 16,5 mln.
