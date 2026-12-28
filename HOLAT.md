@@ -1,10 +1,10 @@
 # HOLAT — UZTIRA grant va donorlar
-Yangilandi: 2026-12-29 03:06 (Toshkent) · Ishchi: asosiy
+Yangilandi: 2026-12-29 03:19 (Toshkent) · Ishchi: asosiy
 
 ## Bir qarashda
 - Bajarildi: 34 / 78 band (44%); yana 30 tasining matni tayyor, sizdagi ma'lumot kutilyapti (jami 82%)
 - Oxirgi 12 soatda: 3 band va 17 ta ariza to'plami (matni tayyor)
-- Hozir: fondlar bazasi 308 yozuv, 305 tasi mustaqil tekshirilgan; eng yaxshi 100 tasi ikkinchi marta ko'rilyapti
+- Hozir: fondlar bazasi 308 yozuv; eng yaxshi 101 tasidan 58 tasi ikkinchi tekshiruvdan o'tdi
 
 ## Ko'rishga tayyor
 - **[Ariza to'plamlari jadvali](arizalar/README.md)** — 30 ta, sanasi bo'yicha: qancha, qaysi kun, sizning birinchi ishingiz. Har biri mustaqil baholangan. Inglizcha xatlarning [o'zbekcha matni](arizalar/XATLAR-OZBEKCHA.md) ham bor

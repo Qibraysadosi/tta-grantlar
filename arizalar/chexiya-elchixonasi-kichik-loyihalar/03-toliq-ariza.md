@@ -8,6 +8,8 @@
 
 In Uzbekistan most working-age women who are not working give housework and care as the reason. A free course does not change that by itself: someone has to mind the children, and afterwards there is no money for tools. UZTIRA asks for USD 19,763.36 (ESTIMATE, TAXMINIY), under the themes of education and social services, to remove both obstacles for 24 women on low incomes in [EGASI TO'LDIRADI: city and district].
 
+Education: 24 women take a course of 144 academic hours in a trade (120 hours of trade and 24 hours of start-up skills); the grant equips the training room and provides the tools and materials without which the course cannot be taught. Social services: a supervised children's room, a ramp and assistive devices let mothers and women with disabilities use that education. For three years the host must run at least one intake a year with the children's room open.
+
 The grant will equip a children's room with 12 places and a training room for two trades: hairdressing, and smartphone photography and video. In 2028 (ASSUMPTION), from mid-June to mid-September, the women will study in two groups of 12 while two carers look after their children. The teaching is to be paid for by state vouchers or by the training centre that hosts the course, not by the grant. Each woman will train with her own kit and keep it if she finishes.
 
 We expect 18 women to finish, 9 of them to have three paid orders or a paid job by 9 October, and 6 to be working at least 20 hours a week six months after the course.
@@ -30,7 +32,7 @@ To be added before submission:
 
 | Term | This proposal |
 |---|---|
-| Local legal entity, for example an NGO, confirming legal personality and signing authority | UZTIRA is an NGO registered in Uzbekistan; documents attached |
+| Local legal entity, for example an NGO, confirming legal personality and signing authority | UZTIRA is an NGO registered in Uzbekistan; documents to be attached |
 | USD 10,000 to 20,000, including a 3% exchange-rate reserve | USD 19,763.36 |
 | Themes: environment, agriculture, health, education, social services | education and social services |
 | Meets the OECD/DAC criteria for official development assistance | training and childcare for women on low incomes in Uzbekistan |
@@ -107,7 +109,7 @@ Suppliers will be chosen by open tender or from at least three quotes. The tende
 **1.4 Trade courses.** Each group will have 120 academic hours in ten weeks: three mornings a week, four academic hours a morning. The groups will come on alternate days, so one training room and one children's room serve both. The host centre's teachers will teach; vouchers or the host are to pay them. The first class in each trade will cover safe use of tools and chemicals, and asking before touching a client or classmate. The pass mark in the practical test is 71 of 100, the same as in the voucher scheme ([voucher resolution][VOU], paragraphs 28 and 32); one resit is possible during the start-up module. Under that scheme the host receives the second half of the money only for women who pass, so a practitioner from outside the centre will mark the test together with the teacher.
 *Responsible:* host centre; the project manager checks attendance. *When:* mid-June to late August. *Output:* two courses of 120 academic hours.
 
-**2.1 Tools.** Each woman will sign for a learning kit (about USD 99.41) in the first week and train with it. If she finishes, it will be hers; if she leaves, it returns to a shared pool. Six more kits, three for each trade, will be bought for that pool, so that women in later intakes can practise too. A graduate who wants to work for herself will also choose further tools, up to USD 165.69, from a price list fixed in the tender. UZTIRA will buy them; no cash changes hands. The budget lists what the kits contain.
+**2.1 Tools.** Each woman will sign for a learning kit (about USD 99.41) in the first week and train with it. If she finishes, it will be hers; if she leaves, it returns to a shared pool. Six more kits, three for each trade, will be bought for that pool, so that women in later intakes can practise too. A graduate who wants to work for herself will also choose further tools, up to USD 165.68, from a price list fixed in the tender. UZTIRA will buy them; no cash changes hands. The budget lists what the kits contain.
 *Responsible:* project manager. *When:* kits in June, top-ups by 25 September. *Output:* 24 kits issued, 18 kept; up to 18 top-ups; 6 kits for the pool.
 
 **2.2 Start-up module and client days.** Working practitioners and a bookkeeping trainer, none of them employed by the host, will teach 24 academic hours per group in two weeks. Topics: setting a price, a simple income ledger, registering as self-employed, finding clients, hygiene, and staying safe when working at home or visiting a client. Each woman will write a one-page start-up plan. Each trade will then hold one client day for the neighbourhood at low prices.
@@ -127,7 +129,7 @@ Suppliers will be chosen by open tender or from at least three quotes. The tende
 Bids that meet all five conditions will be scored on one sheet. Draft weights, 100 points in all: teachers and past results in both trades 30, childcare offered after the grant 30, rooms and access 20, places for women without a voucher 10, distance for the women 10. The weights will be fixed before the call opens. The Embassy can see the scores and the minutes. The use agreement will be signed before any equipment is delivered, and in October UZTIRA and the host will check every item together.
 *Responsible:* members of the governing body without a link to any training centre. *When:* call before the application; agreement by 10 May; joint check by 31 October. *Output:* signed agreement, complete asset register.
 
-**3.2 Management, approvals and reporting.** As a rule, foreign funding above 100 base calculation units a year from one source (UZS 44 million at present) must be agreed with the justice authority before it arrives ([foreign-funding resolution][R527]). We will apply in the first week of April and plan 45 days between signing and the first transfer, so nothing before mid-May depends on grant money. The same resolution asks us to publish how the grant is used after each quarter and to report the result on the justice authority's portal within a month of the end.
+**3.2 Management, approvals and reporting.** As a rule, foreign funding above 100 base calculation units a year from one source (UZS 44 million at present) must be agreed with the justice authority before it arrives ([foreign-funding resolution][R527]). We will apply in the first week of April and plan 45 days between signing and the first transfer, so no payment falls before mid-May: project management, translation and announcements before the first transfer are paid in arrears from the advance. Suppliers are asked to accept 40% of the price of lines B1 to B4 (USD 1,405.01) after the second payment. The same resolution asks us to publish how the grant is used after each quarter and to report the result on the justice authority's portal within a month of the end.
 *Responsible:* project manager, accountant. *When:* all eight months, then November. *Output:* approval, quarterly information from July, financial documents by 15 October, cost note, final report by 15 November, portal report by 30 November.
 
 ## 7. Team, partners and roles
@@ -201,6 +203,8 @@ The condition for the host is therefore smaller. One carer for three months and 
 
 No centre has signed this commitment yet. If none does, we will not submit the application in this form. To move back to the full service, we will send the project's cost note to the regional administration and to the Public Fund for Support of Civil Society Institutions, with a proposal to include childcare in the training they buy.
 
+**Links with other measures.** The project adds to what already exists: state training vouchers can pay for teaching, the Social Registry confirms low income, and mahallas carry the announcement. The grant pays for childcare, travel and tools, subject to the voucher comparison in section 8. We have no Czech partner; material results will carry the CzechAid logo.
+
 ## 12. Monitoring, reporting and visibility
 
 The project manager will count and the independent reviewer will verify. The reviewer will make four checks: delivery against the asset register and the voucher price comparison (June), an unannounced visit to the class and the children's room (July), tests and handed-over kits (mid-September), and a sample of survey answers with the final inventory (early October).
@@ -222,7 +226,7 @@ ESTIMATE (TAXMINIY). The full table is in the budget.
 | G. Reserve | 592.90 | 3.0% | exchange-rate differences only; returned if unused |
 | **Total** | **19,763.36** | **100%** | |
 
-Administrative costs (D1, E5 and group F) are USD 1,458.01, or 7.4%; the limit is 8%. The budget shows the calculation and the costs the grant will not pay for. The call welcomes co-funding and scores it; we show none, because none is confirmed yet. Cost per woman: USD 823.47.
+Administrative costs are USD 1,458.01, or 7.4% (limit: 8%). [File 05](05-byudjet.md) shows the calculation and the costs the grant will not pay for. We show no co-funding, because none is confirmed yet. Cost per woman: USD 823.47.
 
 ## Sources
 

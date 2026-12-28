@@ -1,65 +1,78 @@
 {
-  "ball": 71,
+  "ball": 66,
+  "oldingi_ball": 71,
   "hukm": "otmadi",
-  "mezonlar": {"moslik": 17, "muammo": 7, "yondashuv": 16, "salohiyat": 5, "tasir": 10, "byudjet": 8, "monitoring": 5, "shakl": 3},
-  "majburiy": {"faktlar": true, "statistika": true, "byudjet_belgisi": true, "shakl": true},
+  "mezonlar": {
+    "moslik": 14,
+    "muammo": 7,
+    "yondashuv": 15,
+    "salohiyat": 5,
+    "tasir": 10,
+    "byudjet": 7,
+    "monitoring": 5,
+    "shakl": 3
+  },
+  "majburiy": {
+    "faktlar": true,
+    "statistika": true,
+    "byudjet_belgisi": false,
+    "shakl": true
+  },
   "kuchli_tomonlar": [
-    "25 foizlik chegara eng qattiq hisobda ham saqlangan: odamlarga va odamlar uchun hamma to'lov 96 770 ÷ 426 406 = 22,7 foiz. Yegulik satri olib tashlangan, ma'muriy xarajat 0, oxirgi to'lov 10-oktabrda.",
-    "Byudjet toza: 23 satr skript bilan qayta hisoblandi, md va csv bir xil, fayllardagi summa va ulushlar mos, eski raqam qolmagan, to'plamlar tarkibi yozilgan.",
-    "Rais bilan bog'liqlik yaxshi yopilgan: qarorni markazlarga aloqasi yo'q a'zolar qabul qiladi, besh shart va 100 ballik varaq bor, jihoz arizadan oldin solishtiriladi, markazning vaucher tushumi bayonnomaga yoziladi.",
-    "Vaucher bilan ikki marta to'lash xavfi ismlar emas, xarajatlar bo'yicha tekshiriladi: arizadan oldin, xariddan oldin va iyunda. Markaz narx tarkibini ko'rsatmasa, C3 va sinovni baholash grantdan chiqadi.",
-    "Dalillar halol: J-PAL sharhidagi aralash natija, Ruanda misoli va mahalliy ma'lumot yo'qligi ochiq aytilgan.",
-    "Barqarorlik shartlari aniq: ta'mir 30 kunda, yo'qolganini almashtirish, bola xavfsizligi, sug'urta, 10 ish kunida qaytarish, navbatdagi markaz. Keyingi oqimlar nimasiz qolishi ham yozilgan.",
-    "O'lchash kuchli: o'tish bali vaucher tizimiga tenglashtirilgan (71), ikki natija farqi tekshiruvchi xulosasida izohlanadi, javob bermagan ayol ishlamayapti deb sanaladi."
+    "Byudjet skript bilan qayta hisoblandi: jami 19 763,36 dollar (10 000–20 000 ichida), zaxira 3,0%, ma'muriy 1 458,01 = 7,4% (chegara 8%), avans chegarasi 50% deb to'g'ri olingan. csv va md jadvallari mos; faqat matndagi uch summa xato.",
+    "Eski shartdan krona, 25 foiz va «status of women» qolmagan (02–08, 10 qidirildi); 2027 faqat yopilgan tur va kutilayotgan e'lon haqida, loyiha yili 2028 taxmin deb belgilangan.",
+    "Rais bilan bog'liqlik ochiq va yaxshi boshqarilgan.",
+    "Dalillar halol, o'lchash va bola xavfsizligi qoidalari kuchli; shakl ko'rilmagani ochiq aytilgan.",
+    "Oldingi baho (urinish 2): 71, eski shartlar bo'yicha."
   ],
   "zaif_tomonlar": [
     {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "9-bo'lim, «Child-safety rules»: 4-, 5- va 8-qoidalar; 6-bo'lim, 3.1 ning ikkinchi sharti",
-      "muammo": "Qoidalar siyosat loyihasidan yengil emas, lekin uch teshik bor. 1) Yangi zidlik: 3-qoida ikki kattani yopilguncha xonada qoldiradi, 4-qoida esa ona kelolmasa, ikkovini bir bola bilan hojatxonaga yuboradi; qolgan 11 tagacha bola qarovsiz qoladi. 2) Qo'shni xonada 12 ayol telefonda suratga olishni mashq qiladi, 8-qoida esa ularga tegmaydi: qoidalar faqat loyihada ishlaydiganlarni bog'laydi. 3) Yegulik byudjetdan chiqqach, uydan kelgan ovqat yoz issig'ida 4–5 soat qayerda turishi va bolalar uni almashmasligi yozilmagan.",
-      "tavsiya": "4-qoida: «The mother, who is next door, is called. If she cannot come at once, two adults help together while a third checked adult, the project manager or a checked teacher, stays with the other children.» 5-qoida oxiriga: «Food from home is labelled with the child's name, kept in the host's refrigerator and not shared.» 3.1, ikkinchi shart: «… with drinking water and a refrigerator, one of them with drainage for the hair-washing units;». 8-qoida oxiriga: «Women on the photo and video course do not photograph or film children, and the children's room is never a practice subject; this is said in the first class.»"
+      "fayl": "05-byudjet.md",
+      "joy": "«Advance» bandi (06-ish-rejasi.md, «When the money can arrive»; 08-xavflar.md, 14-qator)",
+      "muammo": "Avans yetmaydi. 50% = 9 881,68. Ikkinchi to'lovgacha faqat jihoz (9 667,67) va D1 e'lonlar (248,53) 9 916,20; mart–iyun F1 (331,36) va tarjima (165,68) bilan 10 413,24: kamida 531,56 kam. Iyun o'rtasidagi C3, E4, E1, E3 bunga kirmagan. Faqat C4 ni kechiktirish yetmaydi. 03 3.2 «may o'rtasigacha hech narsa grant puliga bog'liq emas» deydi, F1, D1, F2 esa martdan boshlanadi.",
+      "tavsiya": "«Advance» bandining 2-gapi o'rniga: «The costs due before the second payment are higher than the advance: equipment, announcements, translation and project management to June come to about USD 10,413. Supplier contracts will therefore provide that 40% of the price of lines B1 to B4 (USD 1,405.01) is paid after the second payment. This brings the sum to about USD 9,008 and leaves room for C3 and E4 in June. Project management and translation before the first transfer are paid in arrears from the advance; C4 is bought after the second payment.» Shu shart xarid tenderiga va 06, 08 (14-qator) ga ham yozilsin. Yetkazib beruvchi rozi bo'lishi egasi tomonidan tekshiriladi."
     },
     {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "11-bo'lim, «What later intakes will not have», 3-gap (05-byudjet.md: C4 satri va «Shared kits» izohi; 05-byudjet.csv: C4)",
-      "muammo": "Yangi xato: «one kit per woman in class» noto'g'ri. Umumiy to'plamlar ikki kasbga bo'linadi (05-fayl, «Purchasing»: C4 ning yarmi sartaroshlik, yarmi mobilografiya). Demak har kasbga oltitacha to'plam tushadi, bir guruhda esa bitta kasbdan 10–12 ayol o'qiydi: aslida ikki ayolga bitta. Guruhlarning kunora kelishi buni o'zgartirmaydi. Bu gap fond hal qiluvchi deb atagan barqarorlik bo'limida turibdi, shuning uchun ta'sirdan 1 ball ketdi.",
-      "tavsiya": "03, 3-gap o'rniga: «That is about six kits in each trade, one for every two women in class; they will work in pairs, as they do at the workstations.» 05, C4 asosi (md va csv): «price list N13; three for each trade; with about six returned kits, one for two women in class; activities 2.1 and 3.1». 05, «Shared kits (C4)»: «Six are bought for later intakes, three for each trade, and about six more should come back from women who leave. That gives about six kits in each trade, one for every two women in class.»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "9-bo'lim, «Disability», 2-gap (13-bo'lim oxirgi gapi va 05-byudjet.md, «If equipment is cheaper than planned» bilan zid)",
-      "muammo": "Yangi zidlik. Nogironligi bor bolaga uchinchi katta odam va'da qilinadi va 25 foizlik chegara bir oylik haqqa yetishi aytiladi, lekin byudjetda bunday satr yo'q. 05-fayl va 13-bo'lim esa tejalgan pul E guruhiga hech qachon o'tmasligini yozadi. Donor bu pul qayerdan kelishini ko'rmaydi.",
-      "tavsiya": "2-gapning oxiri: «… before the course starts. If this person has to be paid, we will ask the Embassy to move one carer-month (CZK 8,705) from the top-ups (line C2); payments to people would then be 24.7%, still under the limit.» 05-fayl: «Savings will buy more learning kits. Line E may grow only for one-to-one care of a child, by one carer-month at most.» 13-bo'lim: «… more tools for women, not more fees; the only exception is one-to-one care for a child (section 9).»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "8-bo'lim, «Who decides», 3-gap («If there are fewer than two of them …»)",
-      "muammo": "Bajarib bo'lmaydigan shart; bu birinchi bahodagi tavsiyaning xatosi edi. Markaz ariza imzolanishidan oldin tanlanadi, tashqi mutaxassisni esa elchixona yozma ma'qullashi kerak deyilgan. Ariza berilmasdan turib elchixonadan bunday rozilik olish qiyin. Mustaqil a'zo yetmasa, tanlov shu joyda to'xtab qoladi.",
-      "tavsiya": "Gapni almashtiring: «If there are fewer than two of them, an outside specialist with no link to the chair or to any training centre joins the decision. The application names this person and says how they were chosen, so that the Embassy can object before it signs.»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "6-bo'lim, 2.3 «Support group and follow-up» va 2.2 dagi mijozlar kuni",
-      "muammo": "Loyihaning asosiy fikri: bola qarovisiz ona kela olmaydi. Lekin bolalar xonasi faqat 72 dars kuni ochiq; to'rtta qo'llov uchrashuvi va ikki mijozlar kunida qarov ham, yo'lkira ham ko'zda tutilmagan (E3 faqat 36 dars kuniga hisoblangan). Aynan kichik bolali bitiruvchilar chetda qolishi va «ilk pullik ish» ko'rsatkichi tushishi mumkin.",
-      "tavsiya": "2.3 ga qo'shing: «The children's room will also be open for the two client days and the four meetings. The safeguarding lead and the project manager, both checked and trained, will look after the children, so no extra fee is needed. Travel is paid from class days that were not attended; about 90 woman-days are needed.» 05-fayl, E3 asosi (md va csv): «24 women × 36 class days, paid for days attended; days not attended pay for travel to client days and support meetings»."
+      "fayl": "05-byudjet.md, 02-konsept-nota.md, 03-toliq-ariza.md",
+      "joy": "05: «Advance» va «If prices rise»; 02: 3-bo'lim, 5-band; 03: 6-bo'lim, 2.1",
+      "muammo": "Matndagi summalar byudjetga mos emas (majburiy talab): C4 594,36 deb yozilgan, satrda 596,46; top-up 165,69, satrda 165,68; C2 ning beshdan biri 596,48, to'g'risi 596,45.",
+      "tavsiya": "05: «C4 (USD 596.46)»; «(USD 596.45)». 02 va 03: «up to USD 165.68»."
     },
     {
       "fayl": "05-byudjet.md",
-      "joy": "«Costs that the grant does not cover», xona satri; «Notes», «If the crown weakens or prices rise» (08-fayl, 9-qator ham)",
-      "muammo": "1) Yangi nomuvofiqlik: 03 ning 3.1 sharti ikki xonani may o'rtasidan sentabr o'rtasigacha, ya'ni to'rt oyga so'raydi, jadvalda esa 2 × 3 oy. Qoplanmaydigan xarajat 12 mln so'mga kam ko'rsatilgan, markaz esa shu jadvalga qarab va'da beradi. 2) Narx oshsa, birinchi bo'lib to'rt telefon olib tashlanadi. Telefoni yo'q ayol mobilografiya guruhiga aynan shu telefonlar bilan kiradi (03, 4-bo'lim): eng kambag'al ayol chetda qoladi.",
-      "tavsiya": "1) Satr: «| Training room and children's room | room-month | 8 | 6,000,000 | 48,000,000 | 92,856 | N10, an upper estimate; 2 rooms × 4 months, mid-May to mid-September | host centre |»; jami 122,400,000 so'm va 236,768 krona. 2) Birinchi ikki gap: «We will first buy basic phones instead of better ones (price list N36; saves CZK 7,736) and one hair-washing unit instead of two (CZK 9,672), then cut each top-up (C2) by up to a fifth. Together this absorbs 7.3% of the budget, and payments to people stay below the limit, at 24.5%.» 08-fayl, 9-qator: «buy basic phones and one hair-washing unit, then cut top-ups by up to a fifth: this absorbs 7.3% of the budget»."
+      "joy": "«If the host already has the hairdressing equipment» bandi",
+      "muammo": "Bog'liq markaz sartaroshlikni o'qitadi, ya'ni jihoz borligi ehtimoli katta. B1–B4 (3 512,52) chiqsa, zaxira qayta hisoblanganda jami 16 142,21, ma'muriy 1 458,01 = 9,0% (8% dan oshadi). Qanday tushirilishi yozilmagan.",
+      "tavsiya": "Bandga qo'shing: «In that case F1 falls from USD 662.72 to 463.92 (8 months at UZS 700,000) and the reserve is recalculated: the total is about USD 15,937 and administrative costs about USD 1,259, or 7.9%. UZTIRA covers the rest of the manager's pay.» (egasi rozilik bersin)."
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "5-, 6- (1.2), 8-, 9-, 10-, 11- va 13-bo'limlar",
-      "muammo": "Matn 4 449 so'zdan 6 175 so'zga uzaydi (jadval belgilari bilan sanalgan), grant esa 17 ming yevro va shakl — Excel. Takror ko'p: 5-bo'limning «Output» satrlari 04 da, 10-bo'lim 08 da, 13-bo'limning oxiri 05 da, vaucher solishtiruvi 05, 07 va 08 da ham bor. 9-bo'limdagi qoidalar 481 so'z.",
-      "tavsiya": "Bu olti qadam taxminan 920 so'z tejaydi (5 255 so'z qoladi). 1) 9-bo'limdagi sakkiz qoidani to'liq holda 08-fayl oxiriga ko'chiring, 03 da qoldiring: «**Child-safety rules.** The full rules are in [file 08](08-xavflar.md) and follow our draft safeguarding policy. In short: everyone who works on the project is checked, interviewed and trained and signs our code of conduct before the first day; two checked adults look after the children from opening to closing, and a trained stand-in replaces an absent carer; a child leaves only with the mother or a person she has named in writing; the mother helps with the toilet; food is labelled and not shared; nobody photographs children without written consent; any sign of harm is reported the same day, and the competent authority is contacted at once if a child has been harmed; the safeguarding lead visits without notice at least twice a month.» 2) 5-bo'lim jadvalidan sakkizta «Output» satrini olib tashlang, ostiga: «Outputs are in [file 04](04-mantiqiy-ramka.md).» 3) 8-bo'lim, 5-qoida: «The same women will be on the course list and on the voucher list, so we compare costs, not names. Before the application is signed, and again before the first purchase, the host's breakdown of the voucher price is set beside our budget lines (file 05), and the reviewer checks it in June. Whatever the voucher covers comes out of the grant, and we tell the Embassy. Without a breakdown we treat practice materials (C3) and test marking as covered. Voucher income the host expects from these women: [EGASI TO'LDIRADI: number of places and amount per place]. If the host is a linked centre, the minutes record it as a benefit to it.» 4) 10-bo'lim: «The full register is in [file 08](08-xavflar.md). Three risks decide the project: the grant arrives after mid-May (file 06 has a shorter plan), no host signs the commitment (then we do not apply), and the children's room closes after October (section 11).» 5) 13-bo'limda jadvaldan keyin faqat: «Everything paid to or for people takes CZK 96,770, or 22.7%, on the strictest count; the limit is CZK 106,601. [File 05](05-byudjet.md) shows the calculation and the costs the grant will not pay for. We show no co-funding, because none is confirmed yet. Cost per woman: CZK 17,767 (about EUR 711).» 6) Olib tashlang: 1.2 dagi «The equipment has to be UZTIRA's own for one more reason …» (oldingi «markazda bori byudjetdan chiqadi» gapini yumshatadi), 11-bo'limdagi «For scale, a 2026 state order …» va «Everything we buy can be moved …»."
+      "joy": "1-bo'lim, 2-abzatsdan oldin (02, 1-bo'lim boshida ham)",
+      "muammo": "Mavzu bog'lanishi zaif: o'qitish haqi grantdan emas, «ijtimoiy xizmat» esa faqat kurs vaqtidagi bola qarovi. Baholovchi buni ayollar kasbi loyihasi deb o'qishi mumkin.",
+      "tavsiya": "«Education: 24 women take a 144-hour course in a trade (120 hours of trade and 24 hours of start-up skills); the grant equips the training room and provides the tools and materials without which the course cannot be taught. Social services: a supervised children's room, a ramp and assistive devices let mothers and women with disabilities use that education. For three years the host must run at least one intake a year with the children's room open.»"
     },
     {
-      "fayl": "04-mantiqiy-ramka.md",
-      "joy": "Output 1.3, «Means of verification» (06-fayl, 2.2 va 2.3-qatorlar; 08-fayl, 8-qator)",
-      "muammo": "Tuzatishdan qolgan izlar. 04 da hali ham «public draw» turibdi, 02, 03 va 06 da esa ism o'qilmaydigan, raqam bo'yicha qur'a. 06 va 08 da mas'ul «practitioners», 03 va 05 da «guest trainers».",
-      "tavsiya": "04: «applications; record of the draw by number; sign-in sheets». 06, 2.2: «guest trainers»; 2.3: «project manager, guest trainers». 08, 8-qator, «Owner»: «guest trainers»."
+      "fayl": "03-toliq-ariza.md",
+      "joy": "11-bo'lim oxiri, yangi kichik band",
+      "muammo": "E'lon mezonlarida «boshqa tashabbuslar bilan bog'liqlik», Chex sherigi/mahsuloti va o'z hissa bor. Birinchisi bo'yicha alohida javob yo'q, Chex aloqasi faqat logotip, o'z hissa ko'rsatilmagan.",
+      "tavsiya": "«**Links with other measures.** The project adds to what already exists: state training vouchers can pay for teaching, the Social Registry confirms low income, and mahallas carry the announcement. The grant pays for childcare, travel and tools, subject to the voucher comparison in section 8. We have no Czech partner; material results will carry the CzechAid logo.» Chex mahsuloti/sherigi bo'lsa, egasi yozadi; o'ylab topilmaydi."
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "«Exchange rate used», oxirgi gap",
+      "muammo": "«the form asks for the rate and its date»: Excel shakli ochib ko'rilmagan (01, 03), ya'ni asossiz da'vo, eski matndan qolgan bo'lishi mumkin.",
+      "tavsiya": "«TAXMINIY: to be recalculated on the day of application, with the date of the rate.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "2-bo'lim va 7-bo'lim",
+      "muammo": "Salohiyat dalili deyarli yo'q: o'qitish va bola qarovi tajribasi ko'rsatilmagan, uch mas'ul noma'lum, «taxminiy» sonlar dalil emas. Bular faqat egasi ma'lumoti bilan yopiladi.",
+      "tavsiya": "Egasi to'ldirmaguncha qo'shimcha da'vo yozilmaydi. To'ldirilmagan TAXMIN sonlar bilan ariza yuborilmaydi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "butun fayl (8-, 10-, 11-, 13-bo'limlar)",
+      "muammo": "Excel shakli uchun matn juda uzun va takror: vaucher solishtiruvi 03, 05, 07, 08 da; 10 va 13-bo'lim 08 va 05 ni takrorlaydi. Shakl olinmaguncha moslik tekshirilmaydi.",
+      "tavsiya": "13-bo'limda jadvaldan keyin qoldiring: «Administrative costs are USD 1,458.01, or 7.4% (limit: 8%). [File 05](05-byudjet.md) shows the calculation and the costs the grant will not pay for. We show no co-funding, because none is confirmed yet. Cost per woman: USD 823.47.»"
     }
   ],
   "egasidan_kerak": [
@@ -69,12 +82,13 @@
     "Boshqaruv organida markazlarga aloqasi yo'q a'zolar soni va uch siyosat tasdiqlangan sana (03, 8- va 9-bo'limlar): +1 ball (salohiyat).",
     "Shahar va tuman (02 va 03 boshida): +1 ball (moslik). Qishloq tumani bo'lsa, dasturning «qishloqda ta'lim» mavzusiga ham mos keladi.",
     "Kamida 10 ayol bilan suhbat natijasi (03, 3-bo'lim): +1 ball (muammo).",
-    "Yurist javobi (09, 12-qator; 03, 2- va 3-bo'limlar): vaucher nimani qoplaydi, vaucherli va vauchersiz ayol bitta guruhda o'qiy oladimi, bolalar xonasiga ruxsat va yosh chegarasi, Chexiya qonuni bo'yicha shartnoma: +2 ball (muammo +1, yondashuv +1). 03 da keltirilgan vaucher bandlari (10, 11, 14, 19, 22, 28, 32) hali mustaqil tekshirilmagan yozuvdan olingan («holat: yangi»): ularni ham ko'rsin.",
+    "Yurist javobi (09, 12-qator; 03, 2- va 3-bo'limlar): vaucher nimani qoplaydi, vaucherli va vauchersiz ayol bitta guruhda o'qiy oladimi, bolalar xonasiga ruxsat va yosh chegarasi, shartnoma qonuni: +2 ball (muammo +1, yondashuv +1). 03 da keltirilgan vaucher bandlari (10, 11, 14, 19, 22, 28, 32) hali mustaqil tekshirilmagan yozuvdan olingan («holat: yangi»): ularni ham ko'rsin.",
     "Grant qoplamaydigan to'rt xarajatni kim to'laydi va hujjati (05); C1, C2, B1, B5 uchun yozma narx takliflari (09, 10-qator): birga +1 ball (byudjet). Tasdiqlansa, o'z hissasi sifatida ko'rsatiladi, fond buni ma'qul ko'radi.",
     "Ikki majburiy hujjat inglizcha (09, 2- va 3-qatorlar; 10-fayl): ro'yxatdan o'tganlik nusxasi va imzo vakolati: +1 ball (shakl).",
     "Ball qo'shmaydi, lekin kerak: mustaqil tekshiruvchi kim (07), mahalliy hamkorlar va zo'ravonlikka uchragan ayollarga yordam beradigan tashkilot (03, 7-bo'lim; 08, 6-qator), xatdagi sana, qabul raqami va aloqa (10).",
-    "Umumiy hisob: hozir 71 → faqat matn tuzatilsa 72 → faqat egasi ma'lumoti to'ldirilsa 85 → ikkalasi 86."
+    "Avans taklifi (yetkazib beruvchiga 40% keyin to'lash) va jihoz chiqsa F1 kamayishiga rozilik.",
+    "Umumiy hisob: hozir 66 → faqat matn tuzatilsa 71 → faqat egasi ma'lumoti to'ldirilsa 80 → ikkalasi 85."
   ],
-  "tekshirilgan": "2026-12-22",
-  "urinish": 2
+  "tekshirilgan": "2026-12-29",
+  "urinish": 3
 }

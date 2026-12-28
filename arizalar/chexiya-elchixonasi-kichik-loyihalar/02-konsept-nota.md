@@ -14,7 +14,7 @@
 
 ## 1. The problem
 
-This is an education project (a trade course for women) with a social service (care for their children while they learn).
+Education: 24 women take a course of 144 academic hours in a trade (120 hours of trade and 24 hours of start-up skills); the grant equips the training room and provides the tools and materials without which the course cannot be taught. Social services: a supervised children's room, a ramp and assistive devices let mothers and women with disabilities use that education. For three years the host must run at least one intake a year with the children's room open.
 
 A course can be free and still be out of reach. Someone has to mind the children, the journey costs money, and a newly trained hairdresser without scissors and a dryer cannot take her first client.
 
@@ -38,7 +38,7 @@ The course will take place at a training centre, the host, which is to provide t
 2. **Equip two rooms (mid-May to mid-June).** One is a children's room with 12 places. The other is a training room for two trades: hairdressing, and smartphone photography and video.
 3. **Teach, with childcare next door (mid-June to late August).** Each group will have 120 academic hours over ten weeks, three mornings a week, on alternate days. Two checked and trained carers will look after the children on every class day, and the women will receive a travel allowance.
 4. **Help graduates start (late August to mid-September).** A module of 24 academic hours will cover prices, a simple ledger, registration as self-employed and finding clients. Each trade will then hold a day with real clients.
-5. **Hand over tools.** Each woman will train with her own kit and keep it if she finishes. A graduate with a one-page start-up plan will receive further tools worth up to USD 165.69. We will buy the tools; no cash is paid.
+5. **Hand over tools.** Each woman will train with her own kit and keep it if she finishes. A graduate with a one-page start-up plan will receive further tools worth up to USD 165.68. We will buy the tools; no cash is paid.
 6. **Follow up.** Four support meetings and a survey will take place by 9 October. Calls three and six months after the course will be made at our own cost.
 
 State vouchers or the host are to pay for the teaching. It is not charged to the grant.

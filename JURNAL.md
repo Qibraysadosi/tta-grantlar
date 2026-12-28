@@ -142,3 +142,11 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Davlat idoralarining 2027-yilgi yangi buyurtma e'lonlari hali ko'rinmadi (Energetika, Favqulodda vaziyatlar, Oliy ta'lim, Adliya tekshirildi).
 - Ikkinchi tekshiruv (G3-01) ro'yxati tayyor: 57 va undan yuqori ballli 101 yozuv, ikki siklga bo'lingan.
 - Veb-so'rovlar: 98.
+
+## 2026-12-28 22:08–22:25 UTC · asosiy (17-sikl)
+- G3-01, ikkinchi tekshiruv: 67 yozuv ko'rildi, 58 tasi o'tdi, 9 tasining sahifasi ochilmadi (keyingi siklda boshqa yo'l bilan). Qoldi: 34 yozuv va shu 9 tasi.
+- **Muhim farq — Chexiya elchixonasi:** 2027-yilgi loyihalar uchun qabul 2026-yil 23-oktabrda e'lon qilinib, noyabrda yopilgan ekan. Shartlar ham boshqa: 10–20 ming dollar, ma'muriy xarajat 8 foizgacha, «ayollar» alohida mavzu emas. To'plam shu shartlarga moslandi va qayta baholandi (66 ball), hisobotlar yangilandi.
+- Qolgan 57 yozuvda muddat, summa va kim ariza bera olishi bo'yicha farq topilmadi: 341-, 365-, 405-, 203-, 527- va 135-son qarorlar amalda.
+- 598-son qaror (2026-yil 30-oktabr) «Ayollar daftari» grantlariga aloqasi ko'rinmadi; matnning ikkinchi yarmi keyingi siklda o'qiladi.
+- «Ikkinchi tekshiruvdan o'tgan, lekin ishonch past» degan 37 ogohlantirish qoldirildi: bu yozuvlarda rasmiy sahifaning o'zi muddat yoki ariza beruvchini aniq yozmagan, TZ 5.1 bo'yicha ishonch past turishi kerak.
+- Veb-so'rovlar: 98.

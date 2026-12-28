@@ -49,7 +49,8 @@ Together: 72 class days in 12 weeks, one training room and one children's room.
 | Top-ups delivered | 25 September | hand-over forms |
 | Survey and last reviewer's check | 9 October | survey file, reviewer's note |
 | Last payment | 10 October | bank statement |
-| First advance (at most 50%, for up to three months) reported; second payment requested | as soon as the equipment is delivered, mid-June | advance report |
+| First advance (at most 50%, for up to three months) reported; second payment requested | report as soon as the equipment is delivered, mid-June; payment needed by early July | advance report |
+| 40% of the price of B1 to B4 (USD 1,405.01), C4, the rest of C3 and the carers' June pay paid | after the second payment | bank statement |
 | Financial papers checked and ready | 15 October | accounting file |
 | Joint equipment check, cost note published, project ends | 31 October | signed inventory, web page |
 | Final and financial report with photographs | by 15 November | report |
@@ -64,7 +65,7 @@ As a rule, foreign funding above 100 base calculation units a year from one sour
 
 | First transfer | What we do |
 |---|---|
-| by 15 May | the plan above; the advance is at most half, so C4 and later costs depend on the second payment |
+| by 15 May | the plan above; spending before the second payment is about USD 9,841.13, within the advance of USD 9,881.68. This needs the suppliers' agreement to be paid 40% of B1 to B4 later; C4 is bought after the second payment |
 | 16 May to 9 June | courses start by the first full week of July; top-ups by 5 October; the survey moves to the last week of October; the reviewer's last paid check stays in early October and covers attendance, kits and the inventory, and a sample of the survey answers is checked later at UZTIRA's own cost |
 | 10 June to 15 July | we propose to the Embassy, in writing, one group of 12 women who study six days a week for six weeks, with the targets halved; the second group follows after the grant on vouchers |
 | after 15 July | the course no longer fits before the 10 October payment date; we ask the Embassy to postpone or to cancel, and spend nothing until it answers |

@@ -57,7 +57,7 @@ Matn oldindan tayyor turadi: e'lon chiqqach, shartlar qayta solishtiriladi.
 | Qachon | To'plam | Qancha | Ball | Birinchi ish |
 |---|---|---|---|---|
 | o'tgan safar 30-aprelgacha | [Kanada mahalliy tashabbuslar jamg'armasi: ayollar uchun kasb](kanada-cfli/00-xulosa-uz.md) | 42,8 ming Kanada dollari | 72 | hamkor markazning yozma va'dasi |
-| 2027-yil kuzi (taxmin); oldingisi noyabrda yopilgan | [Chexiya elchixonasining kichik loyihalari: ayollar](chexiya-elchixonasi-kichik-loyihalar/00-xulosa-uz.md) | 19,8 ming dollar | 71 | hamkor markazning yozma majburiyati |
+| 2027-yil kuzi (taxmin); oldingisi noyabrda yopilgan | [Chexiya elchixonasining kichik loyihalari: ayollar](chexiya-elchixonasi-kichik-loyihalar/00-xulosa-uz.md) | 19,8 ming dollar | 66 | hamkor markazning yozma majburiyati |
 | shartnomalar oktabr–martda | [Yaponiya «Kusanone» granti: nogironligi bor yoshlarga jihoz](yaponiya-elchixonasi-kusanone/00-xulosa-uz.md) | 26,6 ming dollar | 68 | elchixonaga 12 savol |
 | keyingi tanlov noma'lum | [BMT Taraqqiyot dasturi: ayollar daromadi](undp-ozbekiston-kichik-grantlar/00-xulosa-uz.md) | 7,8 ming dollar | 67 | besh yillik tajriba dalili |
 | odatda yoz va kuz | [Xalqaro migratsiya tashkiloti tanlovi](iom-ozbekiston-nnt-tanlovlari/00-xulosa-uz.md) | 17,7 ming dollar | 65 | migratsiya bo'yicha tajribali hamkor |
