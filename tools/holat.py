@@ -44,13 +44,14 @@ def git(*a: str) -> str:
     return r.stdout if r.returncode == 0 else ""
 
 
-def oldingi_tayyor(soat: int) -> int:
-    """Bundan `soat` soat oldingi NAVBAT.md dagi tayyor bandlar soni (git tarixidan)."""
+def oldingi_tayyor(soat: int):
+    """Bundan `soat` soat oldingi NAVBAT.md dagi (tayyor, matni tayyor) bandlar soni (git tarixidan) yoki None."""
     chegara = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=soat)).strftime("%Y-%m-%dT%H:%M:%SZ")
     rev = git("rev-list", "-1", f"--before={chegara}", "HEAD").strip()
     if not rev:  # sayoz klon yoki git yo'q — aniq son yo'q
-        return 0 if git("rev-parse", "--is-shallow-repository").strip() == "false" else None
-    return sum(v[1] for v in sana(git("show", f"{rev}:NAVBAT.md")).values())
+        return (0, 0) if git("rev-parse", "--is-shallow-repository").strip() == "false" else None
+    v = sana(git("show", f"{rev}:NAVBAT.md")).values()
+    return sum(x[1] for x in v), sum(x[2] for x in v)
 
 
 def main() -> None:
@@ -65,17 +66,22 @@ def main() -> None:
     tayyor = sum(v[1] for v in bosqichlar.values())
     chiqmagan = sum(v[2] for v in bosqichlar.values())
     oldin = oldingi_tayyor(12)
-    yangi = "noma'lum (git fetch --unshallow origin main)" if oldin is None else f"{tayyor - oldin} band"
+    yangi = "noma'lum (git fetch --unshallow origin main)" if oldin is None else f"{tayyor - oldin[0]} band"
+    if oldin is not None and chiqmagan - oldin[1] > 0:
+        yangi += f" va {chiqmagan - oldin[1]} ta ariza to'plami (matni tayyor)"
     foiz = round(100 * tayyor / jami) if jami else 0
     toshkent = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5)
     bajarildi = f"- Bajarildi: {tayyor} / {jami} band ({foiz}%)"
-    jadval = ["| Bosqich | Jami | Tayyor |", "|---|---|---|"] + [f"| {k} | {v[0]} | {v[1]} |" for k, v in bosqichlar.items()]
+    if chiqmagan:
+        bajarildi += f"; yana {chiqmagan} tasining matni tayyor, sizdagi ma'lumot kutilyapti (jami {round(100 * (tayyor + chiqmagan) / jami)}%)"
+    jadval = ["| Bosqich | Jami | Tayyor |", "|---|---|---|"] + [
+        f"| {k} | {v[0]} | {v[1]}" + (f" (yana {v[2]} tasining matni tayyor)" if v[2] else "") + " |" for k, v in bosqichlar.items()]
 
     print(bajarildi)
     print(f"- Oxirgi 12 soatda: {yangi}")
     print("\n".join(jadval))
     if chiqmagan:
-        print(f"«Muammolar» bo'limiga yozing: {chiqmagan} ta band chiqmadi ([!])")
+        print(f"«Muammolar» bo'limiga yozing: {chiqmagan} ta band 75 ballga yetmagan ([!])")
     if not a.yoz:
         return
     fayl = ILDIZ / "HOLAT.md"

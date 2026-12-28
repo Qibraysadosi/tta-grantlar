@@ -88,10 +88,10 @@ Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
 - [!] G6-24 — ariza to'plami: Xalqaro migratsiya tashkiloti tanlovi (K07; 65 ball; matn tayyor, migratsiya bo'yicha hamkor va egasi ma'lumoti kerak)
 - [ ] G6-25 — ariza to'plami: Jamoat fondining davlat ijtimoiy buyurtmasi 2027, kasbga o'qitish (K01, K03)
 - [!] G6-26 — ariza to'plami: HundrED Global Collection, 1-maygacha (K09; 53 ball; 1000 bola va bir yillik ish tasdiqlanmasa, topshirilmaydi)
-- [ ] G6-27 — ariza to'plami: Dubai Cares, konsept-nota (K12)
+- [!] G6-27 — ariza to'plami: Dubai Cares, konsept-nota (K12; 64 ball; matn tayyor, O'zbekiston kirishi va egasi ma'lumoti kerak)
 - [!] G6-28 — to'plam: bir xil hujjatlar bilan oltita bepul yoki arzon raqamli dastur (OpenAI, Anthropic, Zoom, Slack, Canva, GitHub; K06; 73 ball; matn tayyor, egasi ma'lumoti kerak)
-- [ ] G6-29 — ariza to'plami: Schneider Electric jamg'armasi, energiya kasblari (K11)
-- [ ] G6-30 — ariza to'plami
+- [!] G6-29 — ariza to'plami: Schneider Electric jamg'armasi, quyosh va energiya kasblari (K11; 61 ball; matn tayyor, O'zbekistondagi vakil va hamkorlar kerak)
+- [ ] G6-30 — ariza to'plami: yangi yozuvlar orasidan eng mos imkoniyatga
 
 ## G7 — strategiya
 - [ ] G7-01 — hisobot/TOP-20.md

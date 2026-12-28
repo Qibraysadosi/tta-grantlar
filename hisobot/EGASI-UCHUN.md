@@ -8,7 +8,7 @@
 
 | Qachongacha | Qaysi band |
 |---|---|
-| 30-dekabr, chorshanba | 7 (bitta qo'ng'iroq) |
+| 30-dekabr, chorshanba | 7 (bitta qo'ng'iroq), 6 (koordinator va qisqa e'lon) |
 | 31-dekabr, payshanba | 1 (tayyor bo'lsin), 4 |
 | 5-yanvar, seshanba | 1 (oxirgi kun), 13 (qaror) |
 | 6-yanvar, chorshanba | 7 (qaror) |
@@ -70,13 +70,13 @@ Elektron imzo bilan topshirsa bo'ladi. Shu imzo davlat granti platformasiga ham 
 
 ## 6. Hamkor markazlarga ikki ish bering
 
-- **Qachongacha:** ro'yxat va shartnomalar — 8-yanvar, juma. Ikkinchi ish — 15-yanvar, juma.
+- **Qachongacha:** mas'ul va e'lon — 30-dekabr, chorshanba. Shartnomalar — 8-yanvar, juma. Ikkinchi ish — 15-yanvar, juma.
 - **Vaqt:** markaz xodimlariga 2–3 kun.
 - **Nima ochadi:** o'qish haqini davlat to'laydi. Nogironligi bor bir yoshga 22 mln so'mgacha.
 
-**Nogironligi bor yoshlar (341-son qaror).** Qabul 10-yanvarda, yakshanba kuni ochiladi. Butun mamlakatga yiliga 500 o'rin, kelgan tartibda. Arizani yoshning o'zi topshiradi, unga markaz bilan shartnoma kerak. [Yozuv](../fondlar/vm-341-nogironligi-bor-yoshlar.md)
+**Nogironligi bor yoshlar (341-son qaror).** Qabul 10-yanvarda, yakshanba kuni ochiladi. Butun mamlakatga yiliga 500 o'rin, kelgan tartibda. Arizani yoshning o'zi topshiradi, unga markaz bilan shartnoma kerak. **30-dekabrda** markazda ishlamaydigan ikki odamni mas'ul qiling va qisqa e'lonni joylang. [Kunma-kun reja, e'lon, varaqa va shartnoma tayyor](../arizalar/vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md)
 
-**«Kelajak kasblari».** Davlat kambag'al oiladagi yoshning kursiga oyiga 1,76 mln so'mgacha to'laydi. Yoshlar ishlari agentligi 2026-yil sentabrda markazlarni hamkorlikka chaqirgan, tugash sanasi yozilmagan. Arizani markaz elektron imzo bilan beradi. [Yozuv](../fondlar/kelajak-kasblari-yoshlar-daftari.md)
+**«Kelajak kasblari».** Davlat kambag'al oiladagi yoshning kursiga oyiga 1,76 mln so'mgacha to'laydi. Yoshlar ishlari agentligi 2026-yil sentabrda markazlarni hamkorlikka chaqirgan, tugash sanasi yozilmagan. Arizani markaz elektron imzo bilan beradi. Avval bitta markazni tanlang. [Matni tayyor](../arizalar/kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md)
 
 ## 7. «Ayollar daftari» granti: avval bitta qo'ng'iroq
 

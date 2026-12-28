@@ -62,17 +62,19 @@ The indicators, targets and dates are those in section 4 of the concept note and
 
 | No. | Activity | Steps | Responsible | Months | Output |
 |---|---|---|---|---|---|
-| 1.1 | Preparation | approvals, interviews, 12 businesses consenting in writing, three course quotes, mentors checked, safety procedure approved | project manager | 1–2 | signed consents, mentor list |
+| 1.1 | Preparation | interviews, 12 businesses consenting in writing, course start dates and computer access confirmed in writing, three course quotes, mentors checked, safety procedure approved | project manager | 1–2 | signed consents, mentor list |
 | 1.2 | Outreach, try-out, selection | open announcement, try-out in three trades, public draw | youth adviser | 3 | list of 45 |
 | 1.3 | Trade course | help with payment applications; grant places; weekly attendance contact | youth adviser | 4–6 | 45 start |
 | 2.1 | Business module | 24 hours per group | contracted trainers | 6 | 3 groups, 72 hours |
 | 2.2 | Workplace practice | four weeks with a paying client, up to 40 hours on site; practical task before and after | youth adviser, mentors | 7 | about 11 teams |
-| 3.1 | Mentoring and coworking | two meetings a month, job search for those who choose it | mentors, adviser | 8–11 | 320 mentor hours |
+| 3.1 | Mentoring and coworking | two meetings a month, job search for those who choose it | mentors, adviser | 7–10 | 320 mentor hours |
 | 3.2 | Toolkits | open criteria, panel of three without the chair | panel | 9 | up to 6 personal sets |
 | 4.1 | Safety and inclusion | travel, rides, childcare support, complaints, accessibility | safety and inclusion coordinator | 3–11 | monthly record |
 | 4.2 | Monitoring and audit | follow-up, verification, reports | project manager, monitoring specialist | 1–12 | reports |
 
-**Course length.** It is set by each state scheme; we plan up to three months. A longer course moves practice and mentoring later.
+**Course length.** It is set by each state scheme; we plan up to three months. The try-out opens only when course start dates for all three trades are confirmed in writing, so that courses end by month 6.
+
+**Computers.** Digital marketing and bookkeeping teams need them. No computer line is budgeted: free access must be confirmed before the intake [EGASI TO'LDIRADI: where, how many, written confirmation].
 
 **Business consent.** If fewer than 12 businesses agree in writing to pay a team, the intake does not open.
 
@@ -109,7 +111,7 @@ Young women's needs are listed in section 3 of the concept note, and costed in l
 | Risk | Response |
 |---|---|
 | Young people cannot get state payment | check eligibility at try-out; up to 9 grant places; change numbers before the start |
-| Foreign funding approval is late | no transfer-dependent activity in months 1–2; the intake shifts |
+| Foreign funding approval is late | month 1 starts only when the first transfer arrives; later dates shift |
 | Businesses do not pay | written agreement, half paid in advance where possible |
 | Young women drop out over travel, safety or family pressure | section 9 and section 3 of the concept note |
 | The linked centres are seen to benefit | section 8, public report of the numbers |

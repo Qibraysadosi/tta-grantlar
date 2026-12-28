@@ -1,0 +1,28 @@
+F04-07 | European Solidarity Corps | https://youth.europa.eu/solidarity_en
+F04-09 | SWITCH-Asia | https://www.switch-asia.eu/
+F04-14 | Konrad Adenauer Stiftung: Markaziy Osiyo | https://www.kas.de/en/web/zentralasien
+F04-15 | Friedrich Ebert Stiftung: Markaziy Osiyo | https://centralasia.fes.de/
+F04-16 | Hanns Seidel Stiftung: Markaziy Osiyo | https://centralasia.hss.de/
+F04-17 | Rosa Luxemburg Stiftung: Markaziy Osiyo | https://rosalux.kz/en/
+F04-18 | Friedrich Naumann Stiftung: Markaziy Osiyo | https://www.freiheit.org/
+F04-19 | Sparkassenstiftung: O'zbekiston | https://www.sparkassenstiftung.de/en/
+F04-23 | British Council: Cultural Protection Fund | https://www.britishcouncil.org/arts/culture-development/cultural-protection-fund
+F04-45 | British Council: English and Inclusion Partnerships | (WebSearch: "British Council English and Inclusion Partnerships grants Uzbekistan")
+F04-24 | Sida (Shvetsiya) | https://www.sida.se/en
+F04-26 | Norad (Norvegiya) | https://www.norad.no/en/front/funding/
+F04-28 | OSCE ODIHR: fuqarolik jamiyati uchun dasturlar | https://odihr.osce.org/
+F04-29 | Yevropa Kengashi: Markaziy Osiyo dasturi | https://www.coe.int/en/web/central-asia
+F04-30 | AFD: O'zbekiston | https://www.afd.fr/en/page-region-pays/uzbekistan
+F04-32 | ACTED: O'zbekiston | https://www.acted.org/en/countries/uzbekistan/
+F04-34 | Save the Children: Markaziy Osiyo | https://www.savethechildren.net/
+F04-35 | Mercy Corps: Markaziy Osiyo | https://www.mercycorps.org/where-we-work
+F04-36 | Swisscontact: O'zbekiston | https://www.swisscontact.org/en/countries/uzbekistan
+F04-37 | European Training Foundation: Network for Excellence | https://www.etf.europa.eu/en/what-we-do/etf-network-excellence
+F04-38 | International Visegrad Fund | https://www.visegradfund.org/
+F04-39 | sequa (nemis palatalari hamkorligi) | https://www.sequa.de/en/
+F04-40 | Internews: Markaziy Osiyo | https://internews.org/
+F04-41 | Search for Common Ground: Markaziy Osiyo | https://www.sfcg.org/
+F04-42 | DanChurchAid | https://www.danchurchaid.org/
+F04-47 | GIZ: ayollarni o'qitish va bandlik tanlovi | (WebSearch: "GIZ call for proposals women training employment Uzbekistan 2026")
+F04-48 | GIZ: Professional and Green Skills in Central Asia | (WebSearch: "GIZ Professional and Green Skills in Central Asia")
+F04-49 | GIZ: O'zbekiston kasb ta'limi islohotini qo'llash II | (WebSearch: "GIZ support to vocational education reform Uzbekistan II")

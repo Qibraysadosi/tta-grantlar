@@ -8,22 +8,22 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 84 | [DataCamp Donates: notijorat tashkilotlarga bepul o'quv litsenziyasi](datacamp-donates.md) | F08 | in-kind | ha | — | doimiy | tekshirildi |
 | 82 | [Jamoat fondi: davlat ijtimoiy buyurtmasi](jamoat-fondi-ijtimoiy-buyurtma.md) | F01 | ijtimoiy-buyurtma | ha | 340 000 000–2 000 000 000 UZS | yillik | tekshirildi |
 | 82 | [Kanada: mahalliy tashabbuslar jamg'armasi (CFLI), Markaziy Osiyo](kanada-cfli.md) | F02 | grant | ha | 100 000 CAD | yillik | tekshirildi |
-| 78 | [«Ayollar daftari», «Yoshlar daftari» va «Saxovat va ko'mak»: kamida uch ish o'rni uchun kichik grant](daftar-jamgarmalari-loyiha-grantlari.md) | F01 | grant | ha | 26 400 000 UZS | 2027-01-31 | yangi |
+| 78 | [«Ayollar daftari», «Yoshlar daftari» va «Saxovat va ko'mak»: kamida uch ish o'rni uchun kichik grant](daftar-jamgarmalari-loyiha-grantlari.md) | F01 | grant | ha | 26 400 000 UZS | 2027-01-31 | tekshirildi |
 | 78 | [Google Ad Grants: notijorat tashkilotlar uchun bepul qidiruv reklamasi](google-ad-grants.md) | F08 | in-kind | ha | 10 000 USD | doimiy | tekshirildi |
 | 78 | [Nogironligi bor yoshlarga o'qish subsidiyasi (341-son qaror)](vm-341-nogironligi-bor-yoshlar.md) | F01 | subsidiya | sherik-bilan | — | yillik | tekshirildi |
 | 77 | [Kasb va xorijiy tilga o'qitish vaucheri](kasbga-oqitish-vaucheri.md) | F01 | subsidiya | sherik-bilan | — | doimiy | tekshirildi |
-| 76 | [«Kelajak kasblari»: yoshlarning kasb kursi haqini davlat to'laydi (o'quv markazi orqali)](kelajak-kasblari-yoshlar-daftari.md) | F01 | subsidiya | sherik-bilan | — | noaniq | yangi |
+| 76 | [«Kelajak kasblari»: yoshlarning kasb kursi haqini davlat to'laydi (o'quv markazi orqali)](kelajak-kasblari-yoshlar-daftari.md) | F01 | subsidiya | sherik-bilan | — | noaniq | tekshirildi |
 | 76 | [Ijtimoiy reyestrdagi o'quvchilar uchun to'garaklar (365-son qaror)](vm-365-togaraklar.md) | F01 | subsidiya | sherik-bilan | — | doimiy | tekshirildi |
 | 74 | [«Besh million sun'iy intellekt yetakchilari»: bepul kurslar platformasi va milliy tanlov](besh-million-suniy-intellekt-yetakchilari.md) | F01 | in-kind | noaniq | — | doimiy | yangi |
 | 74 | [Jamoat fondi: davlat granti](jamoat-fondi-davlat-granti.md) | F01 | grant | ha | 200 000 000 UZS | yillik | tekshirildi |
 | 74 | [OpenAI: notijorat tashkilotlarga ChatGPT chegirmasi va bepul OpenAI Academy](openai-notijorat.md) | F08 | in-kind | ha | — | doimiy | tekshirildi |
 | 73 | [Anthropic: notijorat tashkilotlar uchun arzon Claude tarifi va bepul kurslar](anthropic-notijorat.md) | F08 | in-kind | ha | — | doimiy | tekshirildi |
-| 73 | [Bandlikka ko'maklashish davlat jamg'armasi: nogironligi bor odamlar bilan ishlaydigan NNTlarga ijtimoiy buyurtma](bandlik-jamgarmasi-nogironlik-buyurtmasi.md) | F01 | ijtimoiy-buyurtma | ha | 88 000 000 UZS | noaniq | yangi |
+| 73 | [Bandlikka ko'maklashish davlat jamg'armasi: nogironligi bor odamlar bilan ishlaydigan NNTlarga ijtimoiy buyurtma](bandlik-jamgarmasi-nogironlik-buyurtmasi.md) | F01 | ijtimoiy-buyurtma | ha | 88 000 000 UZS | noaniq | tekshirildi |
 | 73 | [Microsoft: notijorat tashkilotlarga bepul litsenziya va bulut krediti](microsoft-nonprofits.md) | F08 | in-kind | ha | 2 000 USD | doimiy | tekshirildi |
 | 72 | [Awesome Foundation: nogironlik bo'limining oylik kichik granti](awesome-foundation.md) | F07 | grant | ha | 1 000–1 000 USD | doimiy | tekshirildi |
 | 72 | [Chexiya elchixonasi (Toshkent): kichik mahalliy loyihalar](chexiya-elchixonasi-kichik-loyihalar.md) | F02 | grant | ha | 200 000–500 000 CZK | noaniq | tekshirildi |
 | 72 | [Fransiya: rivojlanish uchun innovatsiyalar jamg'armasi (FID)](fransiya-fid-innovatsiya-jamgarmasi.md) | F02 | grant | ha | 4 000 000 EUR | doimiy | tekshirildi |
-| 72 | [Nogironligi bor odamni ishga joylashtirgani uchun davlat to'lovi (405-son qaror)](vm-405-nogironlik-bandligi-ragbati.md) | F01 | subsidiya | sherik-bilan | — | doimiy | yangi |
+| 72 | [Nogironligi bor odamni ishga joylashtirgani uchun davlat to'lovi (405-son qaror)](vm-405-nogironlik-bandligi-ragbati.md) | F01 | subsidiya | sherik-bilan | — | doimiy | tekshirildi |
 | 71 | [HP LIFE: tadbirkorlik va raqamli ko'nikmalar bo'yicha bepul onlayn kurslar](hp-life.md) | F08 | in-kind | noaniq | — | noaniq | tekshirildi |
 | 70 | [Global ekologik jamg'arma (GEF): kichik grantlar dasturi, O'zbekiston](gef-kichik-grantlar-dasturi.md) | F03 | grant | ha | 50 000 USD | noaniq | tekshirildi |
 | 70 | [Samsung Innovation Campus: O'zbekistonda raqamli kasb kurslari](samsung-innovation-campus.md) | F08 | in-kind | noaniq | — | noaniq | tekshirildi |
@@ -45,7 +45,7 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 64 | [GitHub: notijorat tashkilotlarga bepul Team tarifi](github-nonprofits.md) | F08 | in-kind | ha | — | doimiy | tekshirildi |
 | 64 | [Global Youth Mobilization: yoshlar loyihalari uchun kichik grantlar (Youth Empowerment Fund)](global-youth-mobilization.md) | F09 | grant | sherik-bilan | 500–5 000 EUR | noaniq | tekshirildi |
 | 64 | [HundrED Global Collection: maktab ta'limidagi 100 ta yangilik](hundred-global-collection.md) | F10 | mukofot | ha | — | 2027-05-01 | tekshirildi |
-| 64 | [Xalqaro migratsiya tashkiloti (IOM) O'zbekiston: nodavlat tashkilotlar uchun tanlovlar](iom-ozbekiston-nnt-tanlovlari.md) | F03 | grant | ha | 18 000 USD | yillik | yangi |
+| 64 | [Xalqaro migratsiya tashkiloti (IOM) O'zbekiston: nodavlat tashkilotlar uchun tanlovlar](iom-ozbekiston-nnt-tanlovlari.md) | F03 | grant | ha | 18 000 USD | yillik | tekshirildi |
 | 63 | [AWS: notijorat tashkilotlar uchun bulut krediti](aws-nonprofit-kredit.md) | F08 | in-kind | noaniq | 5 000 USD | doimiy | tekshirildi |
 | 63 | [Coursera: muhtoj tinglovchilar uchun ijtimoiy ta'sir dasturi](coursera-ijtimoiy-dastur.md) | F08 | in-kind | ha | — | noaniq | tekshirildi |
 | 63 | [Microsoft Elevate: notijorat tashkilotlar xodimlari uchun sun'iy intellekt dasturi](microsoft-elevate.md) | F08 | salohiyat | ha | — | noaniq | tekshirildi |

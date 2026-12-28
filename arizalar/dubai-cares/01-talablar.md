@@ -46,6 +46,7 @@ Eng kam va eng ko'p summa, valyuta, o'z hissa, ma'muriy ulush yozilmagan. Dollar
 - [TEKSHIRILSIN] tashkilot nomining inglizcha yozilishi ustav bilan; sayt/shakl tili.
 - [TEKSHIRILSIN] davlat to'lovi yo'lkira, bola parvarishi, asbobni qoplamaydimi (bandlik markazi, yoshlar bo'limi); kurs muddati; berilgan asbob solig'i.
 - Narxlar: tashkilot narx jadvalidagi rejaviy taxminlar (N01–N50), bozor taklifi yo'q. B7 (30 000 so'm) va D3 (1,5 mln so'm) jadvalda yo'q: boshqaruvchi qo'shsin, transport va pandus taklifi olinsin. B11 (92 dollar) uch taklif bilan tasdiqlansin.
+- Kompyuter satri byudjetda yo'q: marketing va buxgalteriya jamoalari uchun bepul foydalanish qabuldan oldin yozma tasdiqlansin; bo'lmasa C guruhi qayta hisoblansin (noutbuk N11 — 538 dollar/dona, TAXMINIY).
 - Bog'liq markaz ulushi chegarasi (1/3) egasi tasdig'ini talab qiladi; ikki tumanda boshqa markaz bormi, avval tekshirilsin.
 - 02 dagi boshqaruv tartiblari (xarid, choraklik ko'rik, maslahatchi tashkilot) egasi tasdiqlamaguncha taklif.
 - Onlayn shakl va konsept-nota shakli ko'rilmagan; ko'chirgach bet soni qayta sanalsin.

@@ -5,24 +5,16 @@ Ikki sessiya bitta faylni ikki marta yozib qo'ymasligi uchun. Har kim faqat o'z 
 ## asosiy
 
 - **Oladi:** hamma ochiq bandlar (hozir bitta ishchi ishlayapti). Soatlik ishchi ijarani olsa, quyidagi rejadan davom etadi.
-- **Holat:** 2026-12-22 10:25 UTC — **TO'XTATILDI, egasi so'rovi bilan. Egasi «davom et» demaguncha hech kim ishlamaydi.** Baza 152, to'plamlar 17.
+- **Holat:** 2026-12-28 20:30 UTC — egasi «Davom ettir» dedi, muddat 2027-01-05 01:00 UTC gacha uzaytirildi. Baza 152, to'plamlar 29 (hammasi mustaqil baholangan).
 
-### Davom etganda birinchi qilinadigan ishlar (limit sabab chala qolgan)
+### Keyingi sikllar rejasi (bir siklda veb jami 100 dan oshmaydi)
 
-- G6-13 korrupsiyaga qarshi: 1-baho 66, tuzatildi (70 780 000 so'm) → 2-baho.
-- G6-15 vazirlikka K01: 1-baho 64, tuzatildi → 2-baho.
-- G6-16 Latviya: 1-baho 63, **tuzatish boshlanmagan**. Yangi birinchi sherik — Baltic Education and Development Centre (O'zbekistonda loyihasi bor; fond yozuvida). «Asosiy mavzular» gapi olib tashlansin, yozda tayyorgarlik safari granti zaxira yo'l bo'lsin.
-- G6-17 «Ayollar daftari»: yozildi (26 268 000 so'm) → 1-baho.
-- G6-18 nogironlik buyurtmasi: faqat ariza matnining qoralamasi bor, `holat/qoralamalar/G6-18-nogironlik-buyurtmasi/`; tekshirilmagan, qolgan 11 fayl yo'q.
-- FID: 2-bahodagi 8 kamchilik (68 ball) onlayn kurslar ko'rigi bilan birga tuzatiladi.
-- Hisobotlarni (TOP-20, 15 harakat, strategiya) mustaqil solishtirish boshlanmagan.
-
-### Keyingi sikl rejasi (veb jami 100 dan oshmaydi)
-
-1. **F01 yangi yozuvlarining mustaqil tekshiruvi:** daftar-jamgarmalari-loyiha-grantlari va uchta tanlovi, vm-405, bandlik-jamgarmasi-nogironlik-buyurtmasi, raqobat-, oliy-talim-, adliya-, energetika-, favqulodda-, sanoat-, iom-. gov.uz sahifalarini subagentlar ocholmaydi: ular asosiy oynadagi qidiruv orqali ko'riladi.
-2. **FID va K08 uchun ko'rik:** bor o'zbekcha onlayn kasb kurslari (15 ta), masofaviy o'qish samarasi bo'yicha 3–5 tadqiqot, OECD davlatlar ro'yxati → `konsepsiyalar/dalillar/onlayn-kurslar-korigi.md`.
-3. **Yangi yozuvlar:** F06 (06, 07, 11, 15, 16, 17, 19, 26, 27, 28, 40, 41), F05 (02, 03, 05, 06, 13, 18, 21, 23, 25, 30, 33, 35, 41), F11 (03, 10, 11, 23, 26–32), F09 (03, 06, 07, 09, 11, 15, 24, 28, 29, 31–33, 35), F03 (06, 11, 12, 17, 18, 22, 27–29, 33, 35).
-4. **Ariza to'plamlari:** G6-19 davlat subsidiyasi (K04), G6-20 «Yoshlar daftari» (K12), G6-21 UNDP, G6-22 IOM (K07), G6-23 UN Women yoki UNESCO Ishtirok dasturi, G6-24 Schneider Electric (elektromontyorlik), G6-25 Coursera yoki AWS, G6-26 Zero Project (K02), G6-27 HundrED (K09), G6-28 Qirol Hamad mukofoti, G6-29 Dubai Cares (K09), G6-30 MIT Solve yoki SlovakAid.
+1. **Fondlar bazasi, 152 → 300+.** Har toifada kamida 30 yozuv kerak. Hozir: F01 25, F02 21, F03 11, F04 15, F05 6, F06 6, F07 17, F08 22, F09 10, F10 16, F11 3. Nomzodlar havolasi bilan guruhlarga ajratilgan: `holat/guruhlar/F02.txt` … `F11.txt` (248 qator); F01 — `nomzodlar.csv` dan, gov.uz sahifalari asosiy oynadagi qidiruv orqali. Topshiriq matni — `shablonlar/topshiriqlar/tadqiqotchi.md`; har yordamchiga 12–15 nomzod va 15–16 so'rov.
+2. **Birinchi tekshiruv (22 yozuv):** adliya-, bepul-oqitadigan-, besh-million-, britaniya-kengashi-, energetika-, equality-fund-connect, favqulodda-, gcerf-, gef-iucn-, ikki-plus-olti-, light-for-the-world, mit-solve-, oliy-talim-, ozbekiston-ozarbayjon-, raqobat-, rotary-, sanoat-, volontyorlik-, womens-fund-asia, xmt-, youth-business-, yxht-. Yangi yozuvlar ham shu yerga qo'shiladi.
+3. **G3:** eng yuqori 100 yozuvning ikkinchi tekshiruvi; ochiq tanlovlar (`imkoniyatlar/`).
+4. **G6-30:** yangi yozuvlar orasidan eng mos imkoniyatga. Yangi to'plam qo'shilsa, `arizalar/royxat.csv` ga qator yozib, `python3 tools/arizalar.py` ishga tushiriladi.
+5. **Veb qoldiqlar:** ngo.gov.uz dagi 15/4, 15/17, 15/22 buyurtmalarning muddati va natija talabi (G6-25); 117-son qaror va jamg'arma tasnifi (K01, 30⁵-band); Latviya nizomi, savol-javobi, 1.1- va 1.7-ilovalari, 2026-yil g'oliblari (4-yanvargacha); yevro kursi va pandus narxi `shablonlar/narxlar.md` ga; SDG 8.5, 10.2, 17.17, 4.4 bandlari matni (WSIS).
+6. **Yakunda:** egasi 29 ta aniq sonni bersa, `python3 tools/aniqlash.py --almashtir`, keyin qayta baho.
 
 ### Asosiy ishchidan yordamchiga
 

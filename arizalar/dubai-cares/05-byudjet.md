@@ -53,6 +53,7 @@ Rules applied: Dubai Cares publishes no ceiling, overhead limit or co-funding ru
 
 - **Per young person:** USD 37,338 ÷ 45 who start = **USD 830**. Per young person earning six months after the course (target 12): USD 3,112. Fixed costs such as management and audit are spread over one intake, so the cost per person is higher than in a larger programme.
 - **State payment and grant places:** the state is expected to pay tuition for most participants, through vouchers or the Youth Register fund. Line B11 pays the course only for up to 9 applicants with a written refusal or no eligibility for any state scheme, at an independent centre. USD 92 is a ceiling estimate, not a market price; it will be confirmed by three written quotes.
+- **Computers:** no line buys them. Digital marketing and bookkeeping teams need free access, to be confirmed before the intake [EGASI TO'LDIRADI: where, how many, written confirmation]. If it cannot be confirmed, the toolkit and equipment lines are revised, with written consent from Dubai Cares.
 - **No co-funding is counted** from the state or other donors, because no amount is confirmed.
 - **UZTIRA's own contribution:** none is promised. The coworking running costs in months 7–11 are in line C4; whether the centre stays open then is still to be confirmed.
 - **Toolkits** are bought only after the review; any saving is returned or moved only with written consent from Dubai Cares.

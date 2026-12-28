@@ -29,7 +29,7 @@ Sanasi ma'lum yoki o'tgan yilga qarab taxmin qilingan.
 | 1–10-fevral | [Awesome Foundation, nogironlik bo'limi: imo-ishora tilida to'rt dars](awesome-foundation/00-xulosa-uz.md) | 1 000 dollar | 72 | 8-yanvargacha eshitmaydiganlar tashkilotiga xat |
 | fevral–mart (taxmin) | [Latviya tanlovi, latviyalik yetakchi bilan](latviya-taraqqiyot-hamkorligi-grantlari/00-xulosa-uz.md) | 20,8 ming yevro | 67 | yetakchi tashkilotga xat |
 | 12-mart | [WSIS mukofoti: vakansiyalar portali](wsis-mukofotlari/00-xulosa-uz.md) | pul yo'q, sertifikat | 64 | kim topshiradi: markazmi, assotsiatsiyami |
-| mavzu xati mart–15-aprel; ariza iyun–iyul (taxmin) | [Davlat ijtimoiy buyurtmasi 2027: kasbga o'qitish](jamoat-fondi-ijtimoiy-buyurtma/00-xulosa-uz.md) | 770,3 mln so'm | 66 | tuman bandlik bo'limidan to'rt sonni oling |
+| mavzu xati mart–15-aprel; ariza iyun–iyul (taxmin) | [Davlat ijtimoiy buyurtmasi 2027: kasbga o'qitish](jamoat-fondi-ijtimoiy-buyurtma/00-xulosa-uz.md) | 770,3 mln so'm | 74 | tuman bandlik bo'limidan to'rt sonni oling |
 | 28-aprel | [«Yoshlar daftari» granti: uch yoshga ish o'rni](yoshlar-daftari-loyiha-granti/00-xulosa-uz.md) | 25,4 mln so'm | 71 | 15-fevralgacha uch yosh va xona |
 | 30-aprel | [HundrED: bolalar to'garaklari](hundred-global-collection/00-xulosa-uz.md) | pul yo'q, tanilish | 53 | hozir shart emas: ming bola va bir yillik ish kerak |
 | aprel–may (taxmin) | [Yevropa Ittifoqi va UNDP: korrupsiyaga qarshi kichik grant](yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar/00-xulosa-uz.md) | 5,9 ming dollar | 70 | ustavdagi mos maqsad bandini toping |
@@ -60,5 +60,5 @@ Matn oldindan tayyor turadi: e'lon chiqqach, shartlar qayta solishtiriladi.
 | odatda yoz va kuz | [Xalqaro migratsiya tashkiloti tanlovi](iom-ozbekiston-nnt-tanlovlari/00-xulosa-uz.md) | 17,7 ming dollar | 65 | migratsiya bo'yicha tajribali hamkor |
 | keyingi tanlov noma'lum | [GEF kichik grantlari: quyosh va energiya tejash](gef-kichik-grantlar-dasturi/00-xulosa-uz.md) | 29,5 ming dollar | 65 | texnik hamkor xati |
 | 2027-yilda qayta ochiladi | [Fransiya innovatsiyalar jamg'armasi: onlayn kurs sinovi](fransiya-fid-tayyorlov-granti/00-xulosa-uz.md) | 30,8 ming yevro | 68 | ilmiy hamkorning dastlabki xati |
-| portal ochiq, sanasi yo'q | [Schneider Electric jamg'armasi: quyosh va energiya kasblari](schneider-electric-foundation/00-xulosa-uz.md) | 87,4 ming yevro | 58 | O'zbekiston kiradimi: xat bilan so'raladi |
-| sanasi yo'q | [Dubai Cares: yoshlarga kasb va birinchi mijoz](dubai-cares/00-xulosa-uz.md) | 37,3 ming dollar | 56 | O'zbekiston kiradimi: xat bilan so'raladi |
+| portal ochiq, sanasi yo'q | [Schneider Electric jamg'armasi: quyosh va energiya kasblari](schneider-electric-foundation/00-xulosa-uz.md) | 87,4 ming yevro | 61 | O'zbekiston kiradimi: xat bilan so'raladi |
+| sanasi yo'q | [Dubai Cares: yoshlarga kasb va birinchi mijoz](dubai-cares/00-xulosa-uz.md) | 37,3 ming dollar | 64 | O'zbekiston kiradimi: xat bilan so'raladi |
