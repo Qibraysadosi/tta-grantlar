@@ -9,8 +9,8 @@ Rasmiy ilovalar ro'yxati tanlov sahifasida yo'q. Quyidagilar shartlardan kelib c
 | 3 | Davlat to'lovi ro'yxati: 365-son qaror platformasidagi oylik hisoblar va bank tushumi | davlat to'lagan bolalar soni | platformadan jami sonlar | noma'lum; markaz ulanmagan bo'lsa, «0» | hamkor markaz |
 | 4 | Qolgan bolalar bo'yicha shartnoma va kvitansiyalar | jurnaldagi bola haqiqatan o'qiganini tasdiqlash | asli ko'riladi | noma'lum | hamkor markaz |
 | 5 | To'garak va kasb kurslarining dars jadvali; ota-onasi ham o'qigan oilalar soni | yangilik sharti (4-shart) | bitta son va jadval nusxasi | noma'lum | hamkor markaz |
-| 6 | Natija dalili: o'quv yili boshi va oxiridagi sinovlar | ta'sir mezoni | jami natija, ismsiz | noma'lum | hamkor markaz |
-| 7 | Tekshiruvchining bir betlik xulosasi: 50 ism, 60 qo'ng'iroq | sonlar xolis tekshirilgani | o'zbek va ingliz | yo'q, 31-yanvar va 15-martgacha yoziladi | markazda ishlamaydigan odam; uni boshqaruv organining markazga aloqasi yo'q a'zosi tanlaydi (taklif) |
+| 6 | Natija dalili: fevral va aprelda bir xil qisqa amaliy topshiriq, ota-ona roziligi bilan | ta'sir mezoni | jami natija, ismsiz | yo'q, rejada (06, 3b va 4a) | markaz; markazda ishlamaydigan odam baholaydi |
+| 7 | Tekshiruvchining bir betlik xulosasi: 50 ism, 60 qo'ng'iroq | sonlar xolis tekshirilgani | o'zbek va ingliz | yo'q, 28-fevral va 15-martgacha yoziladi | markazda ishlamaydigan odam; uni boshqaruv organining markazga aloqasi yo'q a'zosi tanlaydi (taklif) |
 | 8 | Boshqaruv organining raissiz qarori | kim topshiradi, UZTIRA ishtiroki | [bayonnoma namunasi](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md), 1- va 3-masala; markazga aloqasi yo'q kamida ikki a'zo kerak (taklif) | yo'q, namunasi bor | boshqaruv organi |
 | 9 | Markazning yozma roziligi | sonlarni e'lon qilish, himoya qoidalarini qabul qilish, raisning vazifasi va ulushi | [majburiyat xati namunasi](../../tashkilot/namunalar/01-markaz-majburiyati.md), 3-, 8- va 10-bandlar | yo'q, namunasi bor | markazning raisdan boshqa vakolatli odami |
 | 10 | Bolalar himoyasi va shaxsiy ma'lumotlar siyosati | shakldagi himoya savoli; so'rovdan oldin shart | [05](../../tashkilot/siyosatlar/05-bolalar-va-zaif-guruhlar-himoyasi.md), [06](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md) | loyihasi bor, tasdiqlanmagan | boshqaruv organi |
@@ -48,6 +48,6 @@ Markaz to'ldiradi, 2027-yil 31-yanvargacha. Faqat son yoziladi, ism yozilmaydi.
 1. Bitta bola — bitta son: ikki to'garakka yoki ikki yil kelgan bo'lsa ham.
 2. Maktabni tugatganlar va kattalar kirmaydi.
 3. 8 darsdan kam kelganlar bilangina 1000 dan oshsa, topshirishdan oldin HundrEDdan so'raladi (`10`, 2-savol).
-4. Mustaqil tekshiruvchi markazga kelib, qur'a bilan tanlangan 50 ismni jurnal, shartnoma va to'lov ro'yxati bo'yicha solishtiradi. Ikkitadan ko'pi tasdiqlanmasa, hammasi qayta sanaladi.
+4. 31-yanvargacha markaz faqat jami sonlarni beradi. Boshqaruv organi tekshiruvchini tayinlab, rozilik va maxfiylik shakllarini tasdiqlagach (15-fevral), tekshiruvchi markazga kelib, qur'a bilan tanlangan 50 ismni jurnal, shartnoma va to'lov ro'yxati bo'yicha solishtiradi (28-fevralgacha). Ikkitadan ko'pi tasdiqlanmasa, hammasi qayta sanaladi.
 5. Jami 1001–1050 chiqsa, 50 ism yetmaydi: hamma yozuv tekshiriladi.
 6. Ismli ro'yxat markazdan chiqmaydi, messenjerda yuborilmaydi.

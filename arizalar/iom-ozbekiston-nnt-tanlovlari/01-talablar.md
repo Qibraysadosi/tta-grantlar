@@ -20,6 +20,7 @@ Ariza shakli: **ko'rilmagan.** E'lonlarda shakl, hujjatlar ro'yxati va ariza til
 | 9 | O'z ulush byudjet bahosiga kiradi, foizi yozilmagan | [2026][E67] | egasidan kerak | 05-fayl, «Grantga kirmagan xarajat» |
 | 10 | 44 mln so'mdan ortiq xorijiy mablag' adliya organi bilan kelishiladi; IOM ro'yxatda bo'lsa, xabarnoma yetadi | [nizom][N], 3-, 8-, 10-bandlar | egasidan kerak | [EGASI TO'LDIRADI: ro'yxatdan o'tkazgan adliya organi; ustavdagi mos maqsad bandi] |
 | 11 | Hamkorlar bilan birga ariza berish | e'lonlarda ko'rilmagan | noaniq | bizning reja shunga tayanadi: yangi e'lon chiqqach birinchi savol |
+| 12 | Tashkilot hajmi va tajribasi: xodimlar, byudjet, Boshqaruv organi, rahbar, «Hamkorlik maydoni» | — | taxminiy, aniqlanadi | 03, 2-, 7- va 8-bo'lim; [jadval](../../tashkilot/aniq-malumotlar.md) |
 
 ## 2. Hajm: talab va bizning halol hisobimiz
 
@@ -30,11 +31,11 @@ Ariza shakli: **ko'rilmagan.** E'lonlarda shakl, hujjatlar ro'yxati va ariza til
 | tadbirlarda kamida 3 000 yosh | 30 uchrashuv, 3 000 yosh | 5 uchrashuv, 500 yosh |
 | internetda 100 000 kishi | 100 000 | 100 000: pullik ko'rsatishga bog'liq |
 | 5 video | 5 | 5 |
-| 18 000 dollargacha, bitta g'olib | 206,2 mln so'm ≈ 17 079 dollar (TAXMINIY) | ≈ 76,5 mln so'm ≈ 6 340 dollar (TAXMINIY) |
+| 18 000 dollargacha, bitta g'olib | 214,2 mln so'm ≈ 17 744 dollar (TAXMINIY) | ≈ 83,5 mln so'm ≈ 6 916 dollar (TAXMINIY) |
 
 **Vaqt hisobi.** Ikki kishilik jamoa va koordinator bitta hududda 4 kunda 3 mashg'ulot va 5 uchrashuv o'tkazadi. Olti hudud — 24 ish kuni, uch oyga yoyilgan.
 
-**Xulosa.** Uchrashuv zallari bepul berilsa, vaqt ham, pul ham talabga yetadi, zaxira esa kichik: 612 kishi 600 dan 12 taga ko'p, pulda 5 foiz qoladi. Yetmaydigani ikkita: migratsiya tajribasi va beshta viloyatdagi hamkor. Ular bo'lmasa, biz talabning oltidan birini qila olamiz, xolos.
+**Xulosa.** Uchrashuv zallari bepul berilsa, vaqt ham, pul ham talabga yetadi, zaxira esa kichik: 612 kishilik reja 600 dan 12 taga ko'p (kutiladigan 648), pulda 1,4 foiz qoladi. Yetmaydigani ikkita: migratsiya tajribasi va beshta viloyatdagi hamkor. Ular bo'lmasa, biz talabning oltidan birini qila olamiz, xolos.
 
 **Talab bajarilmasa nima bo'ladi**
 
@@ -45,7 +46,7 @@ Ariza shakli: **ko'rilmagan.** E'lonlarda shakl, hujjatlar ro'yxati va ariza til
 
 1. **Asosiy:** hamkorlar oldindan topiladi, shu ariza to'liq topshiriladi.
 2. **Zaxira:** respublika miqyosidagi tajribali tashkilot yetakchi bo'ladi. UZTIRA hamkor sifatida kasb va ish maslahatchisini, «Qonuniy yo'l» varag'ini, videolarni va Toshkentdagi tadbirlarni oladi.
-3. **Yangi e'lon qisman arizaga ruxsat bersa:** faqat Toshkent hududi, taxminan 76,5 mln so'm (hisobi 05-fayl, «Asosiy sonlar»).
+3. **Yangi e'lon qisman arizaga ruxsat bersa:** faqat Toshkent hududi, taxminan 83,5 mln so'm (hisobi 05-fayl, «Asosiy sonlar»).
 
 ## 3. Ariza bo'limlari va chegaralar
 

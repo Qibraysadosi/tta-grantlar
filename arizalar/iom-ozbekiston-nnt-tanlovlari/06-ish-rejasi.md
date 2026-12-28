@@ -8,7 +8,7 @@
 | 1.2 | Mahallalar, ssenariy, test, «Qonuniy yo'l» varag'i, 10 yosh bilan sinov | ■ | ■ | | | | | | | loyiha rahbari; 2-oy o'rtasidan mutaxassis va maslahatchi |
 | 1.3 | 6 koordinatorning onlayn tayyorlov kuni | | ■ | | | | | | | migratsiya mutaxassisi |
 | 2.1 | 18 ta mashg'ulot | | | ■ | ■ | ■ | | | | mutaxassis, maslahatchi |
-| 2.2 | 30 ta uchrashuv | | | ■ | ■ | ■ | | | | hudud koordinatori |
+| 2.2 | 30 ta uchrashuv | | | ■ | ■ | ■ | | | | maslahatchi yoki mutaxassis; zal va sanoq — koordinator |
 | 2.3 | 180 ta shaxsiy reja | | | ■ | ■ | ■ | | | | maslahatchi |
 | 3.1 | 5 ta video | | ■ | ■ | ■ | | | | | loyiha rahbari |
 | 3.2 | Internetda tarqatish | | | ■ | ■ | ■ | | | | loyiha rahbari |

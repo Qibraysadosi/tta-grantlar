@@ -1,0 +1,86 @@
+{
+  "ball": 68,
+  "hukm": "otmadi",
+  "mezonlar": {
+    "moslik": 14,
+    "muammo": 6,
+    "yondashuv": 15,
+    "salohiyat": 9,
+    "tasir": 9,
+    "byudjet": 7,
+    "monitoring": 4,
+    "shakl": 4
+  },
+  "majburiy": {
+    "faktlar": true,
+    "statistika": true,
+    "byudjet_belgisi": true,
+    "shakl": true
+  },
+  "kuchli_tomonlar": [
+    "Cheklovlar ochiq aytilgan: shakllar ko'rilmagan, O'zbekistonga ochiqlik va narxlar tasdiqlanmagan, davlat buyurtmasi Canva uchun xavf",
+    "Markazlar assotsiatsiyadan aniq ajratilgan, ularga o'rin berilmaydi, raisning bog'liqligi aytilgan",
+    "Byudjet arifmetikasi va md/csv mosligi skriptda tasdiqlandi; TAXMINIY belgisi bor; narxi noma'lum qatorlar o'ylab topilmagan",
+    "To'xtash qoidalari aniq: avval sanoq, keyin ariza; 3- va 6-oyda o'rin qisqartiriladi",
+    "00 xulosa 300 so'zdan oshmaydi (297); 06 dagi daqiqalar yig'indisi 12 soatga mos"
+  ],
+  "zaif_tomonlar": [
+    {
+      "fayl": "06-ish-rejasi.md; 00-xulosa-uz.md",
+      "joy": "«5-kundagi sinov» va «Qaysi biridan boshlash»",
+      "muammo": "Sinov bepul versiyalarda o'tadi, lekin «bepulining o'zi yetadimi» deb so'ralmaydi: bittasi albatta sotib olinadi. Yiliga 72 yoki 480 dollar yangi xarajat, «120 dollar tejash» esa faqat baribir sotib olinadigan bo'lsa haqiqiy.",
+      "tavsiya": "06, sinov oxiriga: «Bepul versiya uch vazifani qabul qilinadigan darajada bajarsa, 1–2-dasturga ariza berilmaydi va hech narsa sotib olinmaydi.» 00: «Bepuli yetsa, pullik yordamchi olmang.»"
+    },
+    {
+      "fayl": "00-xulosa-uz.md",
+      "joy": "«Qaysi biridan boshlash» jadvali va ostidagi xatboshi",
+      "muammo": "Nimani umuman tashlab ketish mumkinligi aytilmagan. 06 da GitHub va Slack kerakligi 1/5, ular egasiga deyarli foyda bermasligi mumkin, lekin 00 da olti dastur teng navbatda turadi.",
+      "tavsiya": "Jadval ostiga: «Eng qisqa yo'l: Academy, bitta yordamchi (bepuli yetmasa), Zoom (Microsoft javobidan keyin). GitHub va Slack'ni sanoq ehtiyojni ko'rsatmasa tashlab keting; Canva'ni faqat yurist ruxsat bersa. 1–3 bilan 12 soat o'rniga 9 soat 35 daqiqa.» 300 so'zdan oshmasligi uchun «Zaif joylari»dagi takrorni qisqartiring."
+    },
+    {
+      "fayl": "00-xulosa-uz.md; 06-ish-rejasi.md",
+      "joy": "Tartib jadvali; «Tartib nega shunday»",
+      "muammo": "00 da OpenAI 1-, Anthropic 2-o'rinda, 06 ballida esa Claude Team 12,3, ChatGPT Team 7,4. Birinchi o'rin arizasiz Academy hisobidan chiqqan. OpenAI uchun O'zbekiston tasdiqlanmagan («istalgan mamlakat» tasdiq emas). «Oltalasida ham nomma-nom tasdiqlanmagan» esa Anthropic qatoridagi «ro'yxatda bor»ga zid ko'rinadi.",
+      "tavsiya": "00 jadvalida alohida qator: «0. OpenAI Academy — ariza shart emas», keyin «1. Anthropic yoki OpenAI (sinov tanlaydi)». OpenAI qatorida: «tasdiqlanmagan (yozuvda: istalgan mamlakat)». Zaif joyda: «Dastur sahifalarining birortasi O'zbekistonni nomma-nom aytmaydi; Anthropic'ning umumiy mamlakatlar ro'yxatida bor.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "E2 va uning ustidagi kursiv ko'rsatma",
+      "muammo": "Matn yaxlit emas: «such texts» oldingi gapsiz osilib qoladi, ko'rsatilgan 407 belgi ham qo'shiladigan birinchi gapni hisoblamaydi.",
+      "tavsiya": "Kursivni o'chirib, to'liq matn qo'ying va belgini qayta sanang: «In the last 30 days we wrote [EGASI TO'LDIRADI: number] applications, reports and letters in English. We plan to use Claude for first drafts and translations of such texts; a person will check each one before it is sent. We ask for two seats, each with a named user, at the price for low- and middle-income countries: the World Bank lists Uzbekistan as a lower-middle-income country. We also plan to take the free AI Fluency for Nonprofits course and, if its terms allow, to use it in seminars for other NGOs.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "C. Mission",
+      "muammo": "«as its name says» missiya emas, nomni takrorlaydi. Canva asosiy maqsadni (xayriya, jamoatga xizmat) tekshiradi, bu gap esa uni ko'rsatmaydi.",
+      "tavsiya": "«[EGASI TO'LDIRADI: main purpose from the charter, one sentence in English] In 2026 our main project serves civil society: a shared workplace in Nurafshon where NGOs, young people and civil society institutions can work and meet.»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "F7, F8 va G jadvali",
+      "muammo": "F7 va F8 G jadvalida birorta dasturga biriktirilmagan. F8 ariza javobi emas: ichki huquqiy shartni tekshiruvchiga aytadi va savol qo'yadi.",
+      "tavsiya": "F8 ni 03 dan olib, 10 ga ixtiyoriy xatboshi qiling: «Before we accept an offer, we may have to notify our justice authority. Please tell us how long an approved offer stays open.» F7 ustiga: «Only if a form asks about data protection.»"
+    },
+    {
+      "fayl": "02-konsept-nota.md; 04-mantiqiy-ramka.md; 03-toliq-ariza.md",
+      "joy": "butun fayllar",
+      "muammo": "Hajm ortiqcha: pulsiz va arzon olti hisob uchun 8 000 so'zga yaqin. 02 va 04 ni birorta dastur so'ramaydi, ular 06 va 07 ni takrorlaydi.",
+      "tavsiya": "02 va 04 ni har biri 3–4 qatorga qisqartiring: «Bu dasturlar so'ramaydi. Reja: 06; ko'rsatkichlar: 07.» 00 ga: «Siz faqat 00, 03 va 06 ni o'qing.»"
+    },
+    {
+      "fayl": "04-mantiqiy-ramka.md; 07-monitoring.md; 02-konsept-nota.md",
+      "joy": "7-ko'rsatkich; «Known saving»",
+      "muammo": "Nishon «kamida 120 dollar», hisoblash qoidasi esa faqat baribir sotib olinadigan vositani sanaydi: sanoq ehtiyoj ko'rsatmasa yoki bepuli yetsa, natija 0. 02 buni ma'lum tejash deb beradi.",
+      "tavsiya": "04 va 07: «Saving: ordinary price minus price paid, only for tools we would have bought anyway; recorded in month 12, may be USD 0.» 02: «Possible saving: up to USD 120 a year, only if we would have bought the tool anyway; new spending: USD 72 or 480.»"
+    }
+  ],
+  "egasidan_kerak": [
+    "Guvohnoma, soliq hujjati, ustav (bergan organ nomi ham: F6 va 10 dagi «justice authority» faktlar.yaml da yo'q): salohiyat +3, moslik +1",
+    "Ustavdagi maqsad va a'zolik bandi, a'zolar kim (C, F1): moslik +1",
+    "Oxirgi 30 kun sanog'i va hozirgi vositalar (E1–E6, A): muammo +2",
+    "Rasmiy pochta, domen egasi, sayt sahifalari; mas'ul xodim va dollarda to'lov kartasi: salohiyat +1, yondashuv +1",
+    "Yurist javobi (527-son, buyurtma shartnomasi turi): yondashuv +1. Umumiy: hozir 68 → faqat matn 76 → faqat egasi ma'lumoti 78 → ikkalasi 86"
+  ],
+  "tekshirilgan": "2026-12-29",
+  "urinish": 1
+}

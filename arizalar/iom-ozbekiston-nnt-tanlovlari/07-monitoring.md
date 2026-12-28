@@ -6,9 +6,9 @@
 |---|---|---|---|---|---|---|
 | 1 | Mashg'ulotda qatnashganlar: 612, ayollar kamida 306 | 4 akademik soatning kamida 3 tasida bo'lgan 18–30 yoshli odam | imzoli ro'yxat | har mashg'ulot | hudud koordinatori | jins, yosh, hudud, nogironlik¹ |
 | 2 | Uchrashuvga kelganlar: 3 000 | kirishda kartochka olgan 18–30 yoshli odam | raqamlangan ismsiz kartochkalar: tarqatilgani sanaladi | har uchrashuv | hudud koordinatori | jins, yosh, hudud |
-| 3 | Rasmiy joyni biladiganlar: 1 800 (60 foiz) | kartochkadagi «Taklifni qayerda tekshirasiz?» savoliga tasdiqlangan ro'yxatdagi bitta joyni yozgan; qaytarilmagan kartochka «yo'q» deb sanaladi | qutiga tashlangan kartochkalar | har uchrashuv | maslahatchi | jins, yosh, hudud |
+| 3 | Rasmiy joyni biladiganlar: 1 800 (60 foiz) | kartochkadagi «Taklifni qayerda tekshirasiz?» savoliga tasdiqlangan ro'yxatdagi bitta joyni yozgan; qaytarilmagan kartochka «yo'q» deb sanaladi; sinov hududida kirishdagi javob bilan solishtiriladi | qutiga tashlangan kartochkalar | har uchrashuv | maslahatchi | jins, yosh, hudud |
 | 4 | Videoni ko'rganlar: 100 000 | olti hududdagi 18–30 yoshli takrorsiz akkaunt; qo'shimcha sifatida oxirigacha ko'rganlar ham yoziladi | reklama kabineti hisoboti | har hafta | loyiha rahbari | jins, yosh, hudud |
-| 5 | Testdan o'tganlar: 428 (70 foiz) | oxirgi testda 10 savoldan kamida 7 tasiga to'g'ri javob bergan; test boshida ham beriladi | test varaqlari | har mashg'ulot boshi va oxiri | migratsiya mutaxassisi | jins, yosh, hudud |
+| 5 | Testdan o'tganlar: 428 (70 foiz) | oxirgi testda 10 savoldan kamida 7 tasiga to'g'ri javob bergan; test boshida ham beriladi; kamida 4 savol Shvetsiya va Yevropa Ittifoqi yo'nalishida | test varaqlari | har mashg'ulot boshi va oxiri | migratsiya mutaxassisi | jins, yosh, hudud |
 | 6 | Shaxsiy rejalar: 180, shundan 36 nafari qaytgan yoki oila a'zosi | yo'l, keyingi qadam, joy va sana yozilgan varaq | reja varag'i | har mashg'ulotdan keyin | maslahatchi | jins, yosh, hudud, qaytgan¹, nogironlik¹ |
 | 7 | Qonuniy qadam: 54 (30 foiz), shundan 18 nafari kurs boshlagan yoki ishga kirgan | uch oyda kamida bittasi: bandlik bo'limida ro'yxatdan o'tgan yoki vaucher so'ragan; kurs boshlagan; shu yerda ishga kirgan; chet elga ishga rasmiy tartibda ariza bergan | telefon so'rovi; hujjat bo'lsa, surati emas, o'zi ko'riladi | mashg'ulotdan 3 oy keyin | koordinator, 7–8-oyda UZTIRA | jins, yosh, hudud, qadam turi |
 | 8 | Mustaqil koordinatorlar: 6 | uchinchi mashg'ulotni o'zi olib borib, kuzatuv varag'idagi 20 banddan kamida 15 tasini bajargan | kuzatuv varag'i | har hududning 3-mashg'uloti | migratsiya mutaxassisi | hudud |
@@ -47,7 +47,7 @@ Toshkent va Samarqanddagi 60 kishi 6-oyda, grant davrida so'raladi (shu bosqich 
 ## IOM'ga hisobot
 
 - **Oraliq** (4-oy oxiri): to'rt hudud natijasi, sarf, o'zgartirilgan narsalar.
-- **Yakuniy** (6-oy oxiri): 1–6- va 8-ko'rsatkich to'liq, 7-ko'rsatkich — 60 kishi bo'yicha; moliyaviy hisobot; bog'liq markazni tanlaganlar soni; ehtiyoj xulosasi.
+- **Yakuniy** (6-oy oxiri): 1–6- va 8-ko'rsatkich to'liq, 7-ko'rsatkich — 60 kishi bo'yicha; hamma 180 kishidan bir oylik eslatmada so'ralgan birinchi qadam; moliyaviy hisobot; bog'liq markazni tanlaganlar soni; ehtiyoj xulosasi.
 - **Xat** (8-oy oxiri): 7-ko'rsatkich 180 kishi bo'yicha.
 
 Shartnomada boshqa shakl yoki muddat bo'lsa, o'shanisi amal qiladi. Adliya portaliga natija loyiha tugagach bir oy ichida joylanadi, mablag' sarfi har chorakda e'lon qilinadi ([nizom](https://lex.uz/acts/-6627539), 30- va 31-1-bandlar).

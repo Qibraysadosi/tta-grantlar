@@ -5,8 +5,8 @@
 | № | Xavf | Ehtimol | Ta'sir | Birinchi belgi | Nima qilamiz | Kim |
 |---|---|---|---|---|---|---|
 | 1 | Migratsiya bo'yicha tajribali hamkor yoki beshta viloyatdan birida tashkilot topilmaydi | yuqori | yuqori | yangi e'longacha rozilik xati yo'q | ariza topshirilmaydi; UZTIRA yetakchi tashkilotga hamkor bo'lib, kasb va ish qismini taklif qiladi | Boshqaruv organi |
-| 2 | Yangi tanlov boshqa hudud, hajm yoki mavzu so'raydi | yuqori | o'rta | e'lon matni | 01-fayl, 7-bo'limdagi tartib; bitta viloyat qo'shilsa yoki chiqsa, 22,7 mln so'm (TAXMINIY) farq qiladi | loyiha rahbari |
-| 3 | Tadbirga kam odam keladi | o'rta | yuqori | sinov hududida mashg'ulotga 25 dan kam odam | 45 kishi yoziladi; e'lon kanali va soat o'zgaradi; oltinchi uchrashuv | hudud koordinatori |
+| 2 | Yangi tanlov boshqa hudud, hajm yoki mavzu so'raydi | yuqori | o'rta | e'lon matni | 01-fayl, 7-bo'limdagi tartib; bitta viloyat qo'shilsa yoki chiqsa, 22,9 mln so'm (TAXMINIY) farq qiladi | loyiha rahbari |
+| 3 | Tadbirga kam odam keladi | o'rta | yuqori | sinov hududida mashg'ulotga 25 dan kam odam | 48 kishi yoziladi; e'lon kanali va soat o'zgaradi; oltinchi uchrashuv | hudud koordinatori |
 | 4 | Xorijiy pulga rozilik yoki to'lov kechikadi | o'rta | yuqori | 45-kunda pul tushmagan | birinchi 45 kunda pulsiz ishlar; to'rtta bo'sh hafta kechikishni qoplaydi | loyiha rahbari |
 | 5 | Yoshlar «ketmoqchi bo'lganlar ro'yxatiga tushaman» deb qo'rqadi | o'rta | yuqori | rejadan bosh tortish, bo'sh kartochkalar | uchrashuvda ism yozilmaydi, niyat so'ralmaydi, bu e'londa ochiq aytiladi | hudud koordinatori |
 | 6 | Ogohlantirish teskari ishlaydi: yo'l ko'rsatib qo'yadi yoki qaytganlarni uyaltiradi | past | yuqori | izohlarda yo'l va narx so'rala boshlaydi | yo'l, narx va vositachi nomi aytilmaydi; har matn va videoni IOM oldindan ko'radi | migratsiya mutaxassisi |
@@ -15,7 +15,7 @@
 | 9 | Bitta ish uchun ikki marta to'lov: vaucher va grant | past | yuqori | byudjetda dars haqi yoki o'quv materiali paydo bo'ladi | kurs, imtihon va o'quv materiali grantga yozilmaydi; o'zgarish bo'lsa, buxgalter avval vaucher tarkibi bilan solishtiradi | buxgalter |
 | 10 | Vaucher hududda berilmaydi yoki odam shartga to'g'ri kelmaydi | o'rta | o'rta | bandlik bo'limi javobi | har hudud uchun bir hafta oldin aniqlanadi; varaqqa kamida ikki yo'l yoziladi; vaucher va'da qilinmaydi | maslahatchi |
 | 11 | Internetda ko'rsatish narxi rejadan qimmat | o'rta | o'rta | sinov haftasida 1 000 kishiga 90 000 so'mdan ko'p | matn va auditoriya almashadi; bo'lmasa, hudud koordinatorlari va hamkor sahifalari orqali bepul tarqatish | loyiha rahbari |
-| 12 | Narx oshadi yoki dollar arzonlashadi | o'rta | o'rta | zal, chipta narxi 10 foizdan ko'p oshgan; 1 dollar 11 453 so'mdan arzon | arizadan oldin yangi narx takliflari; 05-fayldagi qisqartirish tartibi | buxgalter |
+| 12 | Narx oshadi yoki dollar arzonlashadi | o'rta | o'rta | zal, chipta narxi 10 foizdan ko'p oshgan; 1 dollar 11 899 so'mdan arzon | arizadan oldin yangi narx takliflari; 05-fayldagi qisqartirish tartibi | buxgalter |
 | 13 | Shaxsiy ma'lumot tarqaladi | past | yuqori | ro'yxat umumiy guruhga tashlangan | ro'yxat faqat uch kishida; himoya mas'uliga shu kuni xabar; odamga aytiladi | loyiha rahbari |
 | 14 | Adliya organi tadbirni taqiqlaydi yoki xabar kech beriladi | past | o'rta | xabar 10 kundan kam vaqt qolganda ketgan | tadbirlar hudud bo'yicha bir yo'la, vaqtida bildiriladi; taqiqlansa, hudud keyingi bo'sh haftaga ko'chadi ([tadbirlar nizomi](https://lex.uz/mact/-3775212), 9- va 15–17-bandlar) | loyiha rahbari |
 

@@ -14,9 +14,9 @@ O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) �
 
 2023-yilda chet elda ishlayotgan o'zbekistonliklarning uchdan biri yoshlar edi. Bizningcha, ularga faqat xavf haqida gapirish yetmaydi. Olti oyda 18 ta mashg'ulotda 612 kishi, 30 ta uchrashuvda 3 000 yosh qatnashadi, 5 ta video 100 000 kishiga yetib boradi. 180 kishi shaxsiy reja tuzadi, uch oydan keyin ularning kamida 54 nafari birinchi qonuniy qadamini qo'yishini maqsad qilganmiz.
 
-Migratsiya — tashkilotimiz uchun yangi yo'nalish. Shuning uchun mazmunga shu sohada tajribali hamkor javob beradi, beshta viloyatda joydagi tashkilotlar ishlaydi; ularning rozilik xatlari ilova qilinadi. O'zimiz davlat puli bilan ishlash tajribasini qo'shamiz: 2026-yilda Toshkent viloyati bo'linmamiz «Hamkorlik maydoni» ijtimoiy buyurtmasini yutgan. Raisimiz ishsizlarni vaucher hisobidan o'qitadigan markazlar bilan bog'liq, bu markazlarga grantdan pul o'tmaydi; tafsilot arizaning 8-bo'limida.
+Migratsiya — tashkilotimiz uchun yangi yo'nalish. Shuning uchun mazmunga shu sohada tajribali hamkor javob beradi, beshta viloyatda joydagi tashkilotlar ishlaydi: [EGASI TO'LDIRADI: tashkilot nomlari va rozilik xati sanalari; xatlar olinmaguncha ariza yuborilmaydi]. O'zimiz davlat puli bilan ishlash tajribasini qo'shamiz: 2026-yilda Toshkent viloyati bo'linmamiz «Hamkorlik maydoni» ijtimoiy buyurtmasini yutgan. Raisimiz ishsizlarni vaucher hisobidan o'qitadigan markazlar bilan bog'liq, bu markazlarga grantdan pul o'tmaydi; tafsilot arizaning 8-bo'limida.
 
-So'ralayotgan summa — 206 156 900 so'm (taxminan 17 079 AQSh dollari, TAXMINIY). Loyiha taklifi, byudjet, ish rejasi va hamkorlar xatlari ilova qilinadi. Savollaringizga javob berishga tayyormiz.
+So'ralayotgan summa — 214 181 900 so'm (taxminan 17 744 AQSh dollari, TAXMINIY). Loyiha taklifi, byudjet va ish rejasi ilova qilinadi. Savollaringizga javob berishga tayyormiz.
 
 Hurmat bilan,
 

@@ -13,7 +13,7 @@ Dear Sir or Madam,
 
 I chair the Uzbekistan Education and Innovation Development Association (UZTIRA), a non-profit NGO. We are deciding whether the work of a training centre in Uzbekistan meets the conditions of the Global Collection 2028. I run or am linked to this centre, so UZTIRA's governing body will take its decision without me.
 
-The centre runs after-school IT and foreign-language clubs for school pupils. It also teaches trades to unemployed adults. What may be new is one timetable for one family: the parent learns a trade while the child is at the club. Before any submission, the centre's registers will be checked: how long this has been in use and for how many children. Seven answers would help us to decide:
+The centre runs after-school IT and foreign-language clubs for school pupils. It also teaches trades to unemployed adults. One idea we are checking is one timetable for one family: a parent learns a trade while the child is at the club. We do not yet know whether the centre has ever offered this on purpose. Before any submission, its registers and timetables will be checked. Seven answers would help us to decide:
 
 1. Must the organisation that runs the innovation submit it, or may a partner NGO do so with its written consent? If several centres work in the same way, may their children be counted together?
 2. How do you count "more than 1,000 children": since the start or within a year? Does a child count after one class? If all the children came to the clubs but only some families used the joint timetable, which number applies?
@@ -29,7 +29,7 @@ Yours faithfully,
 Shohrux Yerjanov, Chair
 Uzbekistan Education and Innovation Development Association (UZTIRA), uztira.uz
 
-## Letter B. Cover note with the submission (by 30 April 2027, only if the gates are passed and steps 2–5 of `06` are done)
+## Letter B. Cover note with the submission (by 30 April 2027, only if the gates are passed and steps 2–5 of `06`, with 3a are done)
 
 *Use it if the form has a message field or asks for a letter. If the centre submits, its authorised person signs, not UZTIRA's chair.*
 
@@ -38,7 +38,7 @@ Subject: Submission to the HundrED Global Collection 2028: One Family, Two Cours
 
 Dear Sir or Madam,
 
-**[SUBMITTER]** submits "One Family, Two Courses" from **[CITY]**, Uzbekistan: while a child is at an after-school IT or language club, a parent learns a trade free of charge in the same centre.
+**[SUBMITTER]** submits "One Family, Two Courses" from **[CITY]**, Uzbekistan. Since **[LINK]**, the centre has offered families one timetable: while a child is at an after-school IT or language club, a parent can learn a trade free of charge in the same centre.
 
 The clubs have run since **[START]**, and **[CHILDREN]** different school pupils have each come to at least eight classes. In **[FAMILIES]** families a parent studied in the same months. A person who does not work for the centre checked a sample of 50 names against the registers, contracts and payment lists. The numbers show how many children took part and stayed; they do not prove what caused it.
 

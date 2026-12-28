@@ -8,7 +8,7 @@ How to read this file:
 - Every paragraph starts with a label. Delete the labels before pasting.
   - **Base**: true once the values are filled in.
   - **Link**: describes one timetable for a child and a parent. We do not know yet whether the centre works this way. Use it only if gate 4 is confirmed, and correct it to what really happens.
-  - **After step 2, 3, 4 or 5**: true only when that step of `06` is done.
+  - **After step 2, 3, 3a, 3b, 4, 4a or 5**: true only when that step of `06` is done.
 - The first paragraph of each answer has up to 300 characters and can stand alone; the whole answer has up to 1,000. Labels are not counted; codes are counted at the length allowed in section 2. The form's real limits are unknown.
 - This repository is public: no child's name, list, phone number or picture is kept here.
 
@@ -18,10 +18,10 @@ How to read this file:
 |---|---|---|---|
 | 1 | School-age children (K12) | HundrED | every counted child was a school pupil at the time |
 | 2 | In practice for at least a year | HundrED | the first class was on or before 30 April 2026, and classes still run |
-| 3 | More than 1,000 children | HundrED | more than 1,000 different children, each with at least 8 classes (our stricter rule) |
+| 3 | More than 1,000 children | HundrED | more than 1,000 different children, each with at least 8 classes (our stricter rule); if fewer than 1,000 used the joint timetable, HundrED has confirmed in writing that all club children count |
 | 4 | Something an ordinary club does not have | us | the joint timetable, or another documented difference, has been in use for at least a year |
 
-None of the four is confirmed today. If gate 1, 2 or 3 fails, we do not submit. If only gate 4 fails, submission is possible, but we advise waiting for the next collection (`06`, path B): what is left is an ordinary club. The documents to check are listed in `01` and `09`.
+None of the four is confirmed today. If gate 1, 2 or 3 fails, we do not submit. If only gate 4 fails, what is left is an ordinary club: we submit only with the written confirmation named in gate 3, and even then we advise waiting for the next collection (`06`, path B). The documents to check are listed in `01` and `09`.
 
 ## 2. Values to get, each asked for once
 
@@ -39,8 +39,9 @@ None of the four is confirmed today. If gate 1, 2 or 3 fails, we do not submit. 
 | FAMILIES | [EGASI TO'LDIRADI: number of families in which a parent took a trade course at the centre in the same months; 0 if none] | 6 | the centre compares its own two lists and gives only the number |
 | LINK | [EGASI TO'LDIRADI: month and year when the centre first offered both courses to one family on purpose, or "never"] | 14 | timetables, the centre's orders |
 | FINISHED | [EGASI TO'LDIRADI: 2025/26: how many of all children came to at least 80% of classes; the same for children whose parent studied at the centre] | 130 | registers |
-| RESULT | [EGASI TO'LDIRADI: one measured result: which test, how many children, start and end score; or "not measured yet"] | 110 | test papers |
+| RESULT | [EGASI TO'LDIRADI: one measured result: which test, how many children, start and end score; or "not measured yet"] | 110 | practical task, steps 3b and 4a of `06` |
 | SURVEY | [EGASI TO'LDIRADI: how many of the 60 families answered; the most common answer of the children and of the parents] | 200 | the checker's note, step 4 of `06` |
+| GROWTH | [EGASI TO'LDIRADI: different children in 2024/25, 2025/26, 2026/27] | 60 | attendance registers |
 | SPREAD | [EGASI TO'LDIRADI: places in the first year and now, in the form "one place and now run in three"] | 45 | timetables, leases |
 | CHANGE | [EGASI TO'LDIRADI: one thing the centre changed in the clubs, when and why] | 160 | the centre |
 | ACCESS | [EGASI TO'LDIRADI: step-free entrance and toilet, yes or no; what is missing] | 80 | a visit to the building |
@@ -68,9 +69,11 @@ If gate 4 fails, the name, the one-line text and all **Link** paragraphs are dro
 
 ## 4. Answers
 
+**Do not paste any Link paragraph until LINK has a date that the timetables and the centre's orders confirm. If LINK is "never", delete them all.**
+
 ### 1. What is it?
 
-> **Link.** One family, one timetable: while a child is at an after-school IT or language club, a parent learns a trade free of charge in the same centre. The state helps to pay for both, but through separate programmes. **[CENTRE]**, **[CITY]**, joins them.
+> **Link.** Since **[LINK]**, **[CENTRE]** in **[CITY]** has offered families one timetable: while a child is at an after-school IT or language club, a parent can learn a trade free of charge in the same centre. The state helps fund both, separately.
 
 > **Base.** The clubs have run since **[START]**. **[CHILDREN]** different children have each come to at least eight classes. They are school pupils: **[AGES]**.
 
@@ -82,13 +85,15 @@ If gate 4 fails, the name, the one-line text and all **Link** paragraphs are dro
 
 > **Link.** An unemployed adult in such a family can also apply for one free trade course on a state voucher. So one household may use two programmes, but they come from two resolutions, two ministries and two application systems. The family has to find both and fit two timetables together.
 
-> **Base.** Poverty in Uzbekistan is falling: 8.9% of people were below the national line in 2024 and 5.8% in 2025 (World Bank). We think that for the families still in need, the remaining 20% and the trip to class decide whether a child stays. This is our assumption, not a finding.
+> **Base.** Poverty in Uzbekistan is falling: 8.9% of people were below the national line in 2024 and 5.8% in 2025 (World Bank).
+
+> **Link.** The joint timetable does not lower the fee. It is meant to help with the trip: one journey serves the child and the parent, and the parent gets a free trade course. Whether this keeps children in the clubs is not yet measured.
 
 ### 3. What does it look like in practice?
 
 > **Base.** Children choose IT or a foreign language: **[CLASS]**. The state paid 80% of the fee for **[STATE]** of the children. Other families: **[FEE]**.
 
-> **Link.** At enrolment the centre asks one question: is an adult at home looking for work or a trade? If so, staff show the courses that run at the child's hours, such as accounting, computer skills, hairdressing or electrical work. The parent chooses the trade and applies for the voucher; the state system, not the centre, decides who gets it. On club days both classes start together, in separate rooms. The child's place never depends on the parent's course.
+> **Link.** Since **[LINK]**, at enrolment the centre has asked one question: is an adult at home looking for work or a trade? If so, staff show the courses that run at the child's hours, such as accounting, computer skills, hairdressing or electrical work. The parent chooses the trade and applies for the voucher; the state system, not the centre, decides who gets it. On club days both classes start together, in separate rooms. The child's place never depends on the parent's course.
 
 > **Link.** After the course the parent can look for work on the partner centres' job portal, which lists more than 15,000 vacancies in Tashkent.
 
@@ -98,17 +103,21 @@ If gate 4 fails, the name, the one-line text and all **Link** paragraphs are dro
 
 > **Base.** In the 2025/26 school year, **[FINISHED]**. Learning: **[RESULT]**.
 
-> **After steps 2 and 4.** A person who does not work for the centre compared 50 names from the registers with contracts and payment lists, and called 60 families, drawn by lot from those who agreed to a call. With the parent on the line, the child was asked: what can you do now that you could not do before? **[SURVEY]**.
+> **After steps 3a and 4.** A person who does not work for the centre compared 50 names from the registers with contracts and payment lists, and called 60 families, drawn by lot from those who agreed to a call. With the parent on the line, the child was asked: what can you do now that you could not do before? **[SURVEY]**.
 
 > **Base.** These are counts, not proof of cause: families that take both courses may have been more motivated from the start. We do not use certificates or competition prizes as results, because they show only the strongest children.
 
+> **After steps 3b and 4a.** The same practical task was given in February and April 2027 and marked by an outsider: **[RESULT]**. This shows change, not its cause.
+
+*If the practical task was really run twice, delete "Learning: [RESULT]." from the first paragraph and use the last paragraph instead of the one that begins "These are counts".*
+
 ### 5. How is it spreading, and can others copy it?
 
-> **Base.** The clubs started in **[SPREAD]**. The state programme that helps to pay for them is national: it is set by a government resolution, not by our centre.
+> **Base.** The clubs started in **[SPREAD]**. The state programme that helps to pay for them is national: it is set by a government resolution, not by our centre. Different children in the clubs by school year: **[GROWTH]**.
 
-> **Link.** One timetable for a child and a parent can work in any centre that is on two state lists: one for school-age clubs, one for adult training. It needs two rooms free at the same hours and about two working days of a coordinator for each pair of groups. No extra lessons are taught. The voucher programme began in Samarkand region and Tashkent city in 2025 and is meant to reach all regions.
+> **Link.** Since **[LINK]**, one centre has offered this timetable. We think it can work in any centre that is on two state lists: one for school-age clubs, one for adult training. It needs two rooms free at the same hours and about two working days of a coordinator for each pair of groups. No extra lessons are taught. The voucher programme began in Samarkand region and Tashkent city in 2025 and is meant to reach all regions.
 
-> **Link.** The subject, the trade and the hours can change. Three things must stay: free choice for the family, separate rooms for children and adults, and child protection rules. Outside Uzbekistan the idea fits places where public money supports both children's clubs and adult training. We have not tested it there.
+> **Link.** The subject, the trade and the hours can change. Three things must stay: free choice for the family, separate rooms for children and adults, and child protection rules. Abroad, it may fit places where public money supports both. It is not tested there.
 
 *If STATE is 0, delete the second sentence. "Two working days" is our planning estimate (TAXMINIY). Before pasting, check in which regions vouchers are issued today [TEKSHIRILSIN].*
 
@@ -144,7 +153,7 @@ If gate 4 fails, the name, the one-line text and all **Link** paragraphs are dro
 
 > **Base.** One link we state openly: UZTIRA's chair, Shohrux Yerjanov, runs or is linked to the centre: **[CHAIR]**. The state and parents pay the centre for its courses, and this profile gives it publicity. No money passes between UZTIRA and the centre for this submission.
 
-> **After steps 2 and 3.** UZTIRA's governing body decided on UZTIRA's part in this submission without the chair. A person with no link to the centre checked a sample of the numbers.
+> **After steps 3 and 3a.** UZTIRA's governing body decided on UZTIRA's part in this submission without the chair. A person with no link to the centre checked a sample of the numbers.
 
 > **Base.** UZTIRA's own documented work is different: in 2026 its Tashkent region branch won a state social order and opened a coworking centre for NGOs and young people in Nurafshon.
 

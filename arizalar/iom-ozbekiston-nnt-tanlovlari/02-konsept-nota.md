@@ -11,7 +11,7 @@
 | Arizachi | O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA) |
 | Fond va tanlov | Xalqaro migratsiya tashkiloti (IOM), O'zbekiston, nodavlat tashkilotlar tanlovi. Hozir ochig'i yo'q; [2025-yil kuz][E61] va [2026-yil yoz][E67] shartlari asos qilib olindi |
 | Joy va muddat | Toshkent, Samarqand, Farg'ona, Andijon, Qashqadaryo, Surxondaryo; 6 oy, keyin 8-oygacha so'rov |
-| So'raladigan summa | 206 156 900 so'm ≈ 17 079 AQSh dollari — TAXMINIY |
+| So'raladigan summa | 214 181 900 so'm ≈ 17 744 AQSh dollari — TAXMINIY |
 
 ## 1. Muammo
 
@@ -26,7 +26,7 @@ Ketish ko'p uchraydigan 18 mahalladagi 18–30 yoshlilar bilan, har hududda ucht
 ## 3. Nima qilamiz
 
 1. **Tayyorgarlik.** Hamkorlar, ruxsatlar, mahallalar, IOM ko'rigidan o'tgan ssenariy; oltita hudud koordinatorini tayyorlash.
-2. **18 ta mashg'ulot, 612 kishi.** Soxta taklifni topish, barbod bo'lgan safarning narxi, shartnoma va vizani tekshirish, uchta qonuniy yo'l: davlat vaucheri bilan kasb kursi, vakansiya, chet elga rasmiy mehnat migratsiyasi.
+2. **18 ta mashg'ulot, 612 kishi.** Soxta taklifni topish, barbod bo'lgan safarning narxi, shartnoma va vizani tekshirish, Shvetsiya va Yevropa Ittifoqi yo'nalishi bo'yicha viza va ishlash huquqi, uchta qonuniy yo'l: davlat vaucheri bilan kasb kursi, vakansiya, chet elga rasmiy mehnat migratsiyasi.
 3. **30 ta uchrashuv, 3 000 yosh.** 18 tasi texnikum va universitetlarda, 12 tasi mahallalarda.
 4. **180 ta shaxsiy reja,** kamida 36 tasi qaytganlar yoki migrantlarning oila a'zolari bilan. Bir oydan keyin eslatma, uch oydan keyin so'rov.
 5. **5 ta qisqa video, 100 000 kishi** ijtimoiy tarmoqlarda.
@@ -51,7 +51,7 @@ UZTIRA raisi ishsizlarni vaucher hisobidan o'qitadigan markazlar bilan bog'liq. 
 
 ## 6. Byudjet qisqacha (TAXMINIY)
 
-Odamlar 49,8 foiz; hududlardagi tadbirlar 27,0; video va internet 8,0; nogironligi borlar uchun moslashtirish 3,2; mustaqil tekshiruv 4,5; aloqa va bank 0,9; ma'muriy xarajat 6,5 foiz.
+Odamlar 50,9 foiz; hududlardagi tadbirlar 26,6; video va internet 7,7; nogironligi borlar uchun moslashtirish 3,1; mustaqil tekshiruv 4,3; aloqa va bank 0,8; ma'muriy xarajat 6,5 foiz.
 
 ## 7. Grantdan keyin
 
@@ -66,7 +66,7 @@ Ssenariy, test va videolar uztira.uz da ochiq turadi. Oltita koordinator mashg'u
 | Applicant | Uzbekistan Education and Innovation Development Association (UZTIRA), Uzbekistan |
 | Funder and call | International Organization for Migration (IOM) Uzbekistan, call for NGOs. No call is open now; this note follows the [autumn 2025][E61] and [summer 2026][E67] calls |
 | Location and duration | Tashkent, Samarkand, Fergana, Andijan, Kashkadarya and Surkhandarya; 6 months, with a follow-up survey until month 8 |
-| Amount requested | UZS 206,156,900, about USD 17,079 — ESTIMATE (TAXMINIY) |
+| Amount requested | UZS 214,181,900, about USD 17,744 — ESTIMATE (TAXMINIY) |
 
 ## 1. The problem
 
@@ -81,7 +81,7 @@ People aged 18 to 30 in 18 mahallas (neighbourhoods) with high out-migration, th
 ## 3. What we will do
 
 1. **Prepare.** Sign up partners, obtain approvals, choose mahallas, write a script that IOM reviews, and train six regional coordinators.
-2. **Hold 18 training sessions for 612 people.** Participants learn to spot a fake job offer, count the cost of a failed journey, and check a contract and a visa. They then compare three legal routes: a trade course paid for by a state voucher, a local vacancy, and official labour migration.
+2. **Hold 18 training sessions for 612 people.** Participants learn to spot a fake job offer, count the cost of a failed journey, and check a contract and a visa, including whether a visa for Sweden or the European Union gives a right to work. They then compare three legal routes: a trade course paid for by a state voucher, a local vacancy, and official labour migration.
 3. **Hold 30 meetings for 3,000 young people:** 18 at colleges and universities, 12 in mahallas.
 4. **Write 180 personal plans,** at least 36 of them with returned migrants or members of migrants' families, with a reminder after one month and a survey after three.
 5. **Release 5 short videos that reach 100,000 people** on social media.
@@ -106,7 +106,7 @@ UZTIRA's chair is linked to training centres that teach unemployed people on sta
 
 ## 6. Budget at a glance (ESTIMATE, TAXMINIY)
 
-People 49.8%; regional events 27.0%; video and social media 8.0%; accessibility 3.2%; independent review 4.5%; communication and bank 0.9%; administration 6.5%.
+People 50.9%; regional events 26.6%; video and social media 7.7%; accessibility 3.1%; independent review 4.3%; communication and bank 0.8%; administration 6.5%.
 
 ## 7. After the grant
 

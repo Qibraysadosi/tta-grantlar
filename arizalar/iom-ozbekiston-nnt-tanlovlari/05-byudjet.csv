@@ -1,14 +1,14 @@
 kod,guruh,satr,birlik,miqdor,birlik_narxi,jami,valyuta,asos,belgi
 A1,A,"Loyiha rahbari, yarim stavka",oy,4.5,5500000,24750000,UZS,N01 ÷ 2; to'lovdan yakungacha (2-oy o'rtasi – 6-oy),TAXMINIY
 A2,A,"Buxgalter, chorak stavka",oy,4.5,2000000,9000000,UZS,N03 (yarim stavka) ÷ 2; shu davr,TAXMINIY
-A3,A,"Migratsiya mutaxassisi, tajribali hamkordan",kun,28,900000,25200000,UZS,N25 narxi olindi; 6 hudud × 4 kun + mazmun va tayyorlov 4 kun,TAXMINIY
+A3,A,"Migratsiya mutaxassisi, tajribali hamkordan",kun,35,900000,31500000,UZS,"N25 narxi olindi; 6 hudud × 4 kun + mazmun, sinov va IOM tuzatishlari 7 kun + tayyorlov 1 kun + video, test va hisobot 3 kun",TAXMINIY
 A4,A,Kasb va ish maslahatchisi,oy,3.5,6500000,22750000,UZS,N09; 2-oy o'rtasi – 5-oy,TAXMINIY
 A5,A,"Hudud koordinatorlari, 6 kishi × 0,5 oy",oy,3,7000000,21000000,UZS,N02; har hududda taxminan 11 ish kuni,TAXMINIY
-B1,B,"Mashg'ulot zali: 34 kishi, zinasiz kirish",kun,18,900000,16200000,UZS,"N44 (15–20 kishilik zal) × 1,5; 18 mashg'ulot",TAXMINIY
-B2,B,"Mashg'ulot: suv, choy, varaq va test",kishi,612,10000,6120000,UZS,"N48 × 2, taxmin; 18 × 34 kishi",TAXMINIY
-B3,B,"Yo'lkira, uzoqdan keladiganlarga",kishi,204,15000,3060000,UZS,N15; qatnashchilarning uchdan biri,TAXMINIY
-B4,B,Ta'lim muassasasidagi uchrashuv: kartochka va varaq,kishi,2160,2000,4320000,UZS,"taxmin, ro'yxatda yo'q; 18 uchrashuv × 120 kishi",TAXMINIY
-B5,B,"Mahalladagi uchrashuv: suv, kartochka va varaq",kishi,840,5000,4200000,UZS,N48; 12 uchrashuv × 70 kishi,TAXMINIY
+B1,B,"Mashg'ulot zali: kamida 36 kishi, zinasiz kirish",kun,18,900000,16200000,UZS,"N44 (15–20 kishilik zal) × 1,5; 18 mashg'ulot",TAXMINIY
+B2,B,"Mashg'ulot: suv, choy, varaq va test",kishi,648,10000,6480000,UZS,"N48 × 2, taxmin; 18 × 36 kishi (kutiladigan)",TAXMINIY
+B3,B,"Yo'lkira, uzoqdan keladiganlarga",kishi,216,15000,3240000,UZS,N15; kutiladigan qatnashchilarning uchdan biri,TAXMINIY
+B4,B,Ta'lim muassasasidagi uchrashuv: kartochka va varaq,kishi,2340,2000,4680000,UZS,"taxmin, ro'yxatda yo'q; 18 uchrashuv × 130 kishi",TAXMINIY
+B5,B,"Mahalladagi uchrashuv: suv, kartochka va varaq",kishi,900,5000,4500000,UZS,N48; 12 uchrashuv × 75 kishi,TAXMINIY
 B6,B,"Tajribasini aytadigan qaytgan odam haqi, 2 soat",mashg'ulot,18,100000,1800000,UZS,N43 narxi olindi; har mashg'ulotda bir kishi,TAXMINIY
 B7,B,"Viloyatga chipta, borib-kelish",safar,10,500000,5000000,UZS,"taxmin, ro'yxatda yo'q; 5 viloyat × 2 kishi",TAXMINIY
 B8,B,Mehmonxona,kecha,30,350000,10500000,UZS,"taxmin, ro'yxatda yo'q; 10 safar × 3 kecha",TAXMINIY
@@ -21,4 +21,4 @@ D2,D,Nogironligi bor qatnashchi uchun transport,kishi,24,60000,1440000,UZS,N38; 
 E1,E,Mustaqil tekshiruvchi,kun,8,900000,7200000,UZS,"N04; tashriflar 5 kun, hujjat va qo'ng'iroq 2 kun, xulosa 1 kun",TAXMINIY
 E2,E,Tekshiruvchining 2 viloyatga safari,safar,2,1050000,2100000,UZS,"B7–B9 narxi bilan: chipta, 1 kecha, 2 kun",TAXMINIY
 F1,F,Aloqa va bank xarajati,oy,4.5,400000,1800000,UZS,N42,TAXMINIY
-G1,G,Ma'muriy xarajat: to'g'ridan-to'g'ri xarajatning 7 foizi,foiz,7,1926700,13486900,UZS,"192 670 000 so'mning 1 foizi × 7; umumiy qoidamiz, taklif",TAXMINIY
+G1,G,Ma'muriy xarajat: to'g'ridan-to'g'ri xarajatning 7 foizi,foiz,7,2001700,14011900,UZS,"200 170 000 so'mning 1 foizi × 7; umumiy qoidamiz, taklif; shundan 4 000 000 — 5 hududiy hamkorga",TAXMINIY

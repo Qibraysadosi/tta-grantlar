@@ -10,14 +10,14 @@
 |---|---|---|---|---|---|---|---|
 | A1 | Loyiha rahbari, yarim stavka | oy | 4,5 | 5 500 000 | 24 750 000 | N01 ÷ 2; to'lovdan yakungacha (2-oy o'rtasi – 6-oy) | TAXMINIY |
 | A2 | Buxgalter, chorak stavka | oy | 4,5 | 2 000 000 | 9 000 000 | N03 (yarim stavka) ÷ 2; shu davr | TAXMINIY |
-| A3 | Migratsiya mutaxassisi, tajribali hamkordan | kun | 28 | 900 000 | 25 200 000 | N25 narxi olindi; 6 hudud × 4 kun + mazmun va tayyorlov 4 kun | TAXMINIY |
+| A3 | Migratsiya mutaxassisi, tajribali hamkordan | kun | 35 | 900 000 | 31 500 000 | N25 narxi olindi; 6 hudud × 4 kun + mazmun, sinov va IOM tuzatishlari 7 kun + tayyorlov 1 kun + video, test va hisobot 3 kun | TAXMINIY |
 | A4 | Kasb va ish maslahatchisi | oy | 3,5 | 6 500 000 | 22 750 000 | N09; 2-oy o'rtasi – 5-oy | TAXMINIY |
 | A5 | Hudud koordinatorlari, 6 kishi × 0,5 oy | oy | 3 | 7 000 000 | 21 000 000 | N02; har hududda taxminan 11 ish kuni | TAXMINIY |
-| B1 | Mashg'ulot zali: 34 kishi, zinasiz kirish | kun | 18 | 900 000 | 16 200 000 | N44 (15–20 kishilik zal) × 1,5; 18 mashg'ulot | TAXMINIY |
-| B2 | Mashg'ulot: suv, choy, varaq va test | kishi | 612 | 10 000 | 6 120 000 | N48 × 2, taxmin; 18 × 34 kishi | TAXMINIY |
-| B3 | Yo'lkira, uzoqdan keladiganlarga | kishi | 204 | 15 000 | 3 060 000 | N15; qatnashchilarning uchdan biri | TAXMINIY |
-| B4 | Ta'lim muassasasidagi uchrashuv: kartochka va varaq | kishi | 2 160 | 2 000 | 4 320 000 | taxmin, ro'yxatda yo'q; 18 uchrashuv × 120 kishi | TAXMINIY |
-| B5 | Mahalladagi uchrashuv: suv, kartochka va varaq | kishi | 840 | 5 000 | 4 200 000 | N48; 12 uchrashuv × 70 kishi | TAXMINIY |
+| B1 | Mashg'ulot zali: kamida 36 kishi, zinasiz kirish | kun | 18 | 900 000 | 16 200 000 | N44 (15–20 kishilik zal) × 1,5; 18 mashg'ulot | TAXMINIY |
+| B2 | Mashg'ulot: suv, choy, varaq va test | kishi | 648 | 10 000 | 6 480 000 | N48 × 2, taxmin; 18 × 36 kishi (kutiladigan) | TAXMINIY |
+| B3 | Yo'lkira, uzoqdan keladiganlarga | kishi | 216 | 15 000 | 3 240 000 | N15; kutiladigan qatnashchilarning uchdan biri | TAXMINIY |
+| B4 | Ta'lim muassasasidagi uchrashuv: kartochka va varaq | kishi | 2 340 | 2 000 | 4 680 000 | taxmin, ro'yxatda yo'q; 18 uchrashuv × 130 kishi | TAXMINIY |
+| B5 | Mahalladagi uchrashuv: suv, kartochka va varaq | kishi | 900 | 5 000 | 4 500 000 | N48; 12 uchrashuv × 75 kishi | TAXMINIY |
 | B6 | Tajribasini aytadigan qaytgan odam haqi, 2 soat | mashg'ulot | 18 | 100 000 | 1 800 000 | N43 narxi olindi; har mashg'ulotda bir kishi | TAXMINIY |
 | B7 | Viloyatga chipta, borib-kelish | safar | 10 | 500 000 | 5 000 000 | taxmin, ro'yxatda yo'q; 5 viloyat × 2 kishi | TAXMINIY |
 | B8 | Mehmonxona | kecha | 30 | 350 000 | 10 500 000 | taxmin, ro'yxatda yo'q; 10 safar × 3 kecha | TAXMINIY |
@@ -30,31 +30,31 @@
 | E1 | Mustaqil tekshiruvchi | kun | 8 | 900 000 | 7 200 000 | N04; tashriflar 5 kun, hujjat va qo'ng'iroq 2 kun, xulosa 1 kun | TAXMINIY |
 | E2 | Tekshiruvchining 2 viloyatga safari | safar | 2 | 1 050 000 | 2 100 000 | B7–B9 narxi bilan: chipta, 1 kecha, 2 kun | TAXMINIY |
 | F1 | Aloqa va bank xarajati | oy | 4,5 | 400 000 | 1 800 000 | N42 | TAXMINIY |
-| G1 | Ma'muriy xarajat: to'g'ridan-to'g'ri xarajatning 7 foizi | foiz | 7 | 1 926 700 | 13 486 900 | 192 670 000 so'mning 1 foizi × 7; umumiy qoidamiz, taklif | TAXMINIY |
-| | **Jami** | | | | **206 156 900** | | TAXMINIY |
+| G1 | Ma'muriy xarajat: to'g'ridan-to'g'ri xarajatning 7 foizi | foiz | 7 | 2 001 700 | 14 011 900 | 200 170 000 so'mning 1 foizi × 7; umumiy qoidamiz, taklif; shundan 4 000 000 — 5 hududiy hamkorga | TAXMINIY |
+| | **Jami** | | | | **214 181 900** | | TAXMINIY |
 
 | Guruh | Jami, so'm | Ulush |
 |---|---|---|
-| A. Odamlar | 102 700 000 | 49,8 % |
-| B. Hududlardagi tadbirlar | 55 680 000 | 27,0 % |
-| C. Video va internet | 16 500 000 | 8,0 % |
-| D. Moslashtirish (nogironlik) | 6 690 000 | 3,2 % |
-| E. Mustaqil tekshiruv | 9 300 000 | 4,5 % |
-| F. Aloqa va bank | 1 800 000 | 0,9 % |
-| G. Ma'muriy xarajat | 13 486 900 | 6,5 % |
-| **Jami** | **206 156 900** | 100 % |
+| A. Odamlar | 109 000 000 | 50,9 % |
+| B. Hududlardagi tadbirlar | 56 880 000 | 26,6 % |
+| C. Video va internet | 16 500 000 | 7,7 % |
+| D. Moslashtirish (nogironlik) | 6 690 000 | 3,1 % |
+| E. Mustaqil tekshiruv | 9 300 000 | 4,3 % |
+| F. Aloqa va bank | 1 800 000 | 0,8 % |
+| G. Ma'muriy xarajat | 14 011 900 | 6,5 % |
+| **Jami** | **214 181 900** | 100 % |
 
 Ulushlar yaxlitlangan, shuning uchun yig'indisi 99,9 foiz chiqadi. CSV nusxasi: [05-byudjet.csv](05-byudjet.csv).
 
 ## Asosiy sonlar
 
-- **So'raladi:** 206 156 900 so'm ≈ 17 079 dollar. Chegaragacha 11 121 100 so'm (5,1 foiz) qoladi. 1 dollar 11 453 so'mdan arzon bo'lsa, summa 18 000 dollardan oshib ketadi.
-- **Kimga boradi:** tajribali hamkorga 25 200 000 so'm (A3), beshta hududiy hamkorga 17 500 000 so'm (A5 dan 5 × 3 500 000). Rais bilan bog'liq markazlarga — 0.
-- **Boshqaruvga** (A1, A2, F1, G1) 49 036 900 so'm, ya'ni 23,8 foiz ketadi. Qolgani — bevosita ish, moslashtirish va tekshiruv.
-- **Bitta yuzma-yuz qatnashuv** 57 076 so'm ≈ 4,7 dollar: 206 156 900 ÷ (612 + 3 000). 2025-yilgi talabda bu nisbat 5 dollar edi: 18 000 ÷ (600 + 3 000).
-- **Bitta viloyatning narxi** 21 190 000 so'm, ma'muriy xarajat bilan 22 673 300 so'm. Tarkibi, mln so'm: mutaxassis 3,6; maslahatchi 3,25; koordinator 3,5; zal 2,7; material va yo'lkira 1,53; uchrashuvlar 1,42; qaytgan odam haqi 0,3; safar 3,9; moslashtirish 0,99. Yettinchi hudud 18 000 dollarga sig'maydi.
-- **Faqat Toshkent hududi** (hamkorsiz variant, bu arizada so'ralmaydi) 71 520 000 so'm, ma'muriy xarajat bilan 76 526 400 so'm ≈ 6 340 dollar. Tarkibi, mln so'm: rahbar va buxgalter 3 oy 22,5; mutaxassis 8 kun 7,2; maslahatchi 1,5 oy 9,75; koordinator 3,5; tadbirlar 6,43; video va internet 16,5; moslashtirish 1,74; tekshiruv 3 kun 2,7; aloqa 1,2.
-- **Monitoring** (E guruhi) — to'g'ridan-to'g'ri xarajatning 4,8 foizi, **moslashtirish** (D guruhi) — 3,5 foizi. Ikkalasi ham ichki qoidamizdagi 3–7 va 3–5 foiz oralig'ida.
+- **So'raladi:** 214 181 900 so'm ≈ 17 744 dollar. Chegaragacha 3 096 100 so'm (1,4 foiz) qoladi. 1 dollar 11 899 so'mdan arzon bo'lsa, summa 18 000 dollardan oshib ketadi.
+- **Kimga boradi:** tajribali hamkorga 31 500 000 so'm (A3), beshta hududiy hamkorga 21 500 000 so'm (A5 dan 5 × 3 500 000 va G1 dan 5 × 800 000, TAXMINIY). Rais bilan bog'liq markazlarga — 0.
+- **Boshqaruvga** (A1, A2, F1 va G1 ning hamkorlarga beriladigan 4 000 000 so'mdan qolgani) 45 561 900 so'm, ya'ni 21,3 foiz ketadi. Qolgani — bevosita ish, moslashtirish va tekshiruv.
+- **Bitta yuzma-yuz qatnashuv** 59 297 so'm ≈ 4,9 dollar: 214 181 900 ÷ (612 + 3 000). 2025-yilgi talabda bu nisbat 5 dollar edi: 18 000 ÷ (600 + 3 000).
+- **Bitta viloyatning narxi** 21 390 000 so'm, ma'muriy xarajat bilan 22 887 300 so'm. Tarkibi, mln so'm: mutaxassis 3,6; maslahatchi 3,25; koordinator 3,5; zal 2,7; material va yo'lkira 1,62; uchrashuvlar 1,53; qaytgan odam haqi 0,3; safar 3,9; moslashtirish 0,99. Yettinchi hudud 18 000 dollarga sig'maydi.
+- **Faqat Toshkent hududi** (hamkorsiz variant, bu arizada so'ralmaydi) 78 020 000 so'm, ma'muriy xarajat bilan 83 481 400 so'm ≈ 6 916 dollar. Tarkibi, mln so'm: rahbar va buxgalter 3 oy 22,5; mutaxassis 15 kun 13,5; maslahatchi 1,5 oy 9,75; koordinator 3,5; tadbirlar 6,63; video va internet 16,5; moslashtirish 1,74; tekshiruv 3 kun 2,7; aloqa 1,2.
+- **Monitoring** (E guruhi) — to'g'ridan-to'g'ri xarajatning 4,6 foizi, **moslashtirish** (D guruhi) — 3,3 foizi. Ikkalasi ham ichki qoidamizdagi 3–7 va 3–5 foiz oralig'ida.
 
 ## Satrlarga izoh
 
@@ -67,7 +67,7 @@ Ulushlar yaxlitlangan, shuning uchun yig'indisi 99,9 foiz chiqadi. CSV nusxasi: 
 - **B2:** test varaqlari va «Qonuniy yo'l» varag'i shu satrda; ovqat yo'q, mashg'ulot yarim kunlik.
 - **C2:** 100 000 kishi × 90 so'm. Haqiqiy narx birinchi haftalik sinovda ko'rinadi.
 - **D1:** tarjimon hamma mashg'ulotga yetmaydi, har hududda bittasiga yetadi. Eshitmaydigan odam boshqa kunga yozilsa, soatlar o'sha kunga ko'chiriladi.
-- **G1:** ofis, kommunal xarajat va kanselyariya. Raisga haq yozilmagan.
+- **G1:** ofis, kommunal xarajat va kanselyariya; shundan 4 000 000 so'm beshta hududiy hamkorning ma'muriy xarajatiga (800 000 so'mdan). Raisga haq yozilmagan.
 
 ## Grantga kirmagan xarajat
 

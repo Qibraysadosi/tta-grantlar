@@ -16,7 +16,8 @@ Ariza shakli: saytdagi bitta onlayn shakl («Submit innovation»). **Savollari h
 | 4 | Oddiy to'garakda yo'q narsa | pastdagi «Yangilik bormi» bo'limi | hujjati bor farq, kamida bir yildan beri |
 
 - **1, 2 yoki 3 o'tmasa — topshirmaymiz.** «Keyin tuzatamiz» deb ham yuborilmaydi.
-- **Faqat 4 o'tmasa** — topshirish mumkin, lekin foydasi kam: oddiy to'garak dunyo bo'yicha 100 talikka kirishi qiyin. Keyingi to'plamga tayyorlangan ma'qul (`06`, B yo'l).
+- **1000 bola yangilikning o'ziga tegishli.** Qo'shma jadvaldan 1000 dan kam bola foydalangan bo'lsa, HundrED to'garakdagi hamma bolani sanashga yozma rozilik bermaguncha topshirmaymiz.
+- **Faqat 4 o'tmasa** — HundrEDning shu yozma roziligisiz topshirilmaydi; rozilik bo'lsa ham foydasi kam: oddiy to'garak dunyo bo'yicha 100 talikka kirishi qiyin. Keyingi to'plamga tayyorlangan ma'qul (`06`, B yo'l).
 
 **Besh daqiqalik sinov.** Hamma yillardagi guruhlar sonini guruhdagi bolalar soniga ko'paytiring. 1000 dan kam chiqsa, sanashga hojat yo'q. 1000 dan oshish uchun 20 kishilik 51 ta yoki 12 kishilik 84 ta guruh kerak.
 
@@ -82,13 +83,13 @@ Ikkita, ballari e'lon qilinmagan ([tanlov sahifasi](https://hundred.org/en/colle
 
 | Mezon | Hozirgi holatimiz |
 |---|---|
-| **Ta'sir** — o'z sharoitida foydali yaxshilanish | eng zaif joy: o'lchangan natija yo'q. 15-martgacha davomat va 60 oila so'rovi bilan qisman yopiladi |
+| **Ta'sir** — o'z sharoitida foydali yaxshilanish | eng zaif joy: o'lchangan natija yo'q. 15-martgacha davomat va 60 oila so'rovi, fevral va apreldagi amaliy topshiriq bilan qisman yopiladi |
 | **Kengayish** — o'sib boryapti yoki boshqa joyga oson ko'chadi | o'rtacha: ikkala davlat dasturi bor, yangi dars kerak emas. Lekin boshqa joyda sinalmagan |
 
 ## Byudjet qoidalari
 
 - Pul so'ralmaydi va berilmaydi; o'z hissasi talabi yozilmagan. Topshirish yoki tanlanish uchun to'lov bor-yo'qligi noma'lum [TEKSHIRILSIN].
-- O'z xarajatimiz — `05` da, TAXMINIY: 8,8 mln so'm, 31-yanvarda to'xtalsa — 2,6 mln so'm.
+- O'z xarajatimiz — `05` da, TAXMINIY: 10,6 mln so'm, 31-yanvarda to'xtalsa — 1,7 mln so'm.
 - Chet eldan pul kelmaydi, shuning uchun oldindan kelishish va 45 kun kutish kerak emas (bizning xulosamiz). Anjumanga borilsa, adliya organiga kamida 7 kun oldin xabar beriladi; safarni boshqa birov to'lasa, avval yuristdan so'raladi ([tartib](../../huquqiy/xorijiy-mablag-tartibi.md)).
 
 ## Shakl ko'rinmagan joylar

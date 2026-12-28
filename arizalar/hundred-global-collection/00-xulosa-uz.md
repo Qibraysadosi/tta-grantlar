@@ -1,40 +1,37 @@
 # HundrED Global Collection 2028: egasi uchun xulosa
 
-> **Shu ikki son tasdiqlanmasa, topshirmaymiz:** to'garak kamida bir yildan beri ishlaydi, 1000 dan ortiq bola qatnashgan. Hozir ikkalasi ham noma'lum. Hamkor markazdan oling: hamma guruhning davomat jurnali (birinchi dars sanasi, takrorsiz bolalar soni) va davlat to'lovi ro'yxati (365-son qaror bo'yicha oylik hisob). Jadvali — 09 da.
+> **Hozir topshirishga arzimaydi. 31-yanvarda uch son bo'yicha qaror:** bolalar soni, birinchi dars oyi, davlat to'lagan bolalar soni.
+>
+> **Uch shart tasdiqlanmasa, topshirmaymiz:** maktab o'quvchilari; to'garak kamida bir yildan beri ishlayapti; 1000 dan ortiq bola. Hozir uchalasi ham noma'lum. 1000 bola yangilikning o'ziga tegishli: qo'shma jadvaldan kamrog'i foydalangan bo'lsa, HundrED hamma bolani sanashga yozma rozilik bermaguncha topshirmaymiz.
 
 | | |
 |---|---|
 | Tanlov | [HundrED Global Collection 2028](https://hundred.org/en/collections/hundred-global-collection-2028) |
-| Summa | pul yo'q, faqat tan olinish; o'z xarajatimiz 8,8 mln so'm — TAXMINIY (05) |
-| Muddat | 2027-yil 1-may, shanba; 30-aprelgacha topshiring |
-| Yutish ehtimoli | past — butun dunyodan 100 o'rin |
-| Tayyorlik | matn tayyor; sizdan 20 ta ma'lumot kerak |
-| Donor ko'zi bilan tekshiruv | hali baholanmagan |
-
-## Nega aynan shu fond
-Bolalar to'garagini xalqaro maydonda ko'rsatadi, hamkor topishga yordam beradi.
+| Summa | pul yo'q; o'z xarajatimiz 10,6 mln so'm — TAXMINIY (05) |
+| Muddat | 2027-yil 1-may; 30-aprelgacha topshiring |
+| Yutish ehtimoli | past — 100 o'rin |
+| Tayyorlik | qoralama; 20 ma'lumot va shakl savollari yo'q |
+| Baho | birinchi baho: 50 ball; matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 72 ball (baholovchi hisobi) |
 
 ## Loyiha bir xatboshida
-**Haqiqiy yangilik hozircha topilmadi:** IT va til to'garagi — odatdagi dars, 80 foiz to'lov — davlat qarori. Taklif: bola to'garakda ekan, ota-onasi shu binoda, shu soatda vaucher bilan bepul kasb o'rganadi. Ikkala kurs markazlarda bor, bitta oilaga birga taklif qilinganmi — noma'lum. Qilinmagan bo'lsa, martdan 24 oila bilan sinab, keyingi to'plamga topshirgan ma'qul (06).
+**Haqiqiy yangilik hozircha topilmadi:** to'garak — odatdagi dars. Taklif: bola to'garakda ekan, ota-onasi shu binoda vaucher bilan kasb o'rganadi. Bitta oilaga birga taklif qilinganmi — noma'lum.
 
-## Sizdan kerak (hammasi 03, 2-bo'lim)
-1. Bolalar soni (CHILDREN).
-2. Birinchi dars oyi (START).
-3. Davlat to'lagan bolalar soni (STATE).
-4. Ota-onasi ham o'qigan oilalar soni, qachondan beri (FAMILIES, LINK).
-5. **Qaroringiz:** kim topshiradi — markazmi, assotsiatsiyami (SUBMITTER)? Tavsiyamiz: markaz (01).
-6. O'lchangan natija (FINISHED, RESULT).
-7. Markazdagi vazifangiz, ulushingiz (CHAIR).
-8. Bolalar himoyasi qoidalari tasdiqlangan sana (RULES).
+## Sizdan kerak (03, 2-bo'lim jadvali)
+1. CHILDREN, START, AGES: uch shart.
+2. LINK, FAMILIES: qo'shma jadval qachondan, nechta oila.
+3. RESULT, FINISHED, SURVEY: o'lchangan natija.
+4. STATE, FEE, CLASS: davlat ro'yxati va amaliyot.
+5. CHANGE, SPREAD, GROWTH: o'zgarish va o'sish.
+6. SUBMITTER, CENTRE, CHAIR: kim topshiradi, ulushingiz.
+7. RULES: himoya qoidalari sanasi.
 
 ## Yuborish qadamlari
-1. 15-yanvargacha shaklni ochib, savollarini bizga bering; savol xatini yuboring (10).
-2. 31-yanvargacha sanang (son boshqa arizalarga ham kerak). Tez sinov: guruhlar soni × guruhdagi bolalar 1000 dan kam bo'lsa, darhol to'xtang.
-3. Boshqaruv organi sizsiz qaror qiladi.
-4. 30-aprelgacha o'zingiz topshirasiz.
+1. 15-yanvargacha shaklni oching, savol xatini yuboring (10).
+2. 31-yanvargacha faqat jami sonlar; 1000 dan kam bo'lsa, to'xtang.
+3. 15-fevral: qaror sizsiz; 28-fevralgacha 50 ism tekshiruvi; 15-mart: 60 oila; 15-aprel: matn; 30-aprel: topshirasiz.
 
-Hech narsa hali yuborilmagan.
+Hech narsa yuborilmagan.
 
 ## Zaif joylari
-- O'lchangan natija yo'q; shakl savollari ko'rilmagan.
-- Markaz sizga bog'liq: ariza reklamadek ko'rinishi mumkin. Shuning uchun bog'liqlik ochiq yoziladi, sonlarni markazdan tashqaridagi odam tekshiradi.
+- O'lchangan natija yo'q; shakl ko'rilmagan.
+- Markaz sizga bog'liq: ariza reklamadek ko'rinishi mumkin.

@@ -1,0 +1,87 @@
+{
+  "ball": 50,
+  "hukm": "otmadi",
+  "mezonlar": {
+    "moslik": 9,
+    "muammo": 7,
+    "yondashuv": 11,
+    "salohiyat": 3,
+    "tasir": 4,
+    "byudjet": 8,
+    "monitoring": 4,
+    "shakl": 4
+  },
+  "majburiy": {
+    "faktlar": true,
+    "statistika": true,
+    "byudjet_belgisi": true,
+    "shakl": true
+  },
+  "kuchli_tomonlar": [
+    "To'xtash qoidasi ochiq va qat'iy: uch shart tasdiqlanmasa topshirilmaydi (00, 01, 03).",
+    "Oddiy to'garak yangilik deb ko'rsatilmaydi; «first», «only» ishlatilmagan; raisning markaz bilan bog'liqligi ochiq.",
+    "Bola surati va ismi ommaga chiqmaydi, faqat jami sonlar; rozilik va 5 dan kichik guruh qoidasi bor.",
+    "Byudjet arifmetikasi to'g'ri, md va csv bir xil, TAXMINIY belgisi bor; kambag'allik raqamlari (8,9 → 5,8 %) raqamlar bankiga, 352 000 va 1 408 000 so'm fond yozuviga mos.",
+    "Ingliz matni sodda va qisqa (1–4-javoblar 1000 belgidan oshmaydi). HundrED shakli ko'rilmagani ochiq aytilgan."
+  ],
+  "zaif_tomonlar": [
+    {
+      "fayl": "01-talablar.md; 00-xulosa-uz.md; 03-toliq-ariza.md",
+      "joy": "01 «To'xtash qoidasi» 3-shart; 03 1-bo'lim, gate 3",
+      "muammo": "1000 bola hamma oddiy to'garak bo'yicha sanaladi, topshiriladigan yangilik esa qo'shma jadval (to'garakning o'zi yangilik emasligi ochiq yozilgan). HundrED sharti yangilikning o'ziga qo'yilgan: jadvaldan foydalangan bolalar 1000 dan ancha kam chiqsa, ariza shartdan o'tmaydi. Xavf 08 (3-band) da bor, lekin to'xtash qoidasida yo'q.",
+      "tavsiya": "01 ga 3-shart ostiga va 00 dagi ogohlantirishga: «1000 bola yangilikning o'ziga tegishli. Qo'shma jadvaldan 1000 dan kam bola foydalangan bo'lsa, HundrED to'garakdagi hamma bolani sanashga yozma rozilik bermaguncha topshirmaymiz.» 03 gate 3 «Passed if» oxiriga: «; if fewer than 1,000 used the joint timetable, HundrED has confirmed in writing that all club children count»."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "4-bo'lim: 1-javob 1-xatboshi, 3- va 5-javobdagi Link; 10 B xati",
+      "muammo": "Tasdiqlanmagan qo'shma jadval hozirgi zamonda, amalda bordek yozilgan («joins them», «staff show the courses»). Himoya faqat yorliq, yorliq esa nusxalashdan oldin o'chiriladi.",
+      "tavsiya": "4-bo'lim boshiga: «Do not paste any Link paragraph until LINK has a date that the timetables and the centre's orders confirm. If LINK is \"never\", delete them all.» 1-javobning birinchi xatboshisi: «**Link.** Since **[LINK]**, **[CENTRE]** in **[CITY]** has offered families one timetable: while a child is at an after-school IT or language club, a parent can learn a trade free of charge in the same centre. The state helps fund both, separately.» 3- va 5-javobdagi Link xatboshilari boshiga «Since [LINK], » shartini saqlang."
+    },
+    {
+      "fayl": "06-ish-rejasi.md; 07-monitoring.md; 09-ilovalar-royxati.md",
+      "joy": "06 2–3-qadam; 07 «Data protection»; 09 «Qanday sanaladi» 4-band",
+      "muammo": "Bolalarning 50 ismi markazdan tashqaridagi odamga 31-yanvargacha ko'rsatiladi, himoya va ma'lumot qoidalari esa 15-fevralda tasdiqlanadi, yurist javobi ham keyin. Tekshiruvchini kim tayinlashi shu sanagacha hal emas.",
+      "tavsiya": "06 2-qadam: «Count children and dates from the registers (09); totals only, no name leaves the centre», Who: «centre staff», By: «31 January», Done when: «totals pass gates 1–3, or stop». 3-qadam ro'yxatiga: «appoint the outside checker; approve consent and confidentiality forms». Yangi 3a-qadam: «Compare 50 names with contracts and payment lists, after step 3, on the centre's premises | checker | 28 February | at most 2 names not confirmed, otherwise recount». 07 1-ko'rsatkichdagi tekshiruvni va 09 4-bandni shu tartibga moslang."
+    },
+    {
+      "fayl": "03-toliq-ariza.md; 06-ish-rejasi.md",
+      "joy": "4-javob (ta'sir mezoni); 06 2- va 4-qadam",
+      "muammo": "Ta'sir mezoni bo'yicha dalil yo'q: faqat davomat va bir martalik so'rov. Bolada nima yaxshilangani o'lchanmaydi, RESULT uchun sinov rejada ko'rsatilmagan, «not measured yet» bilan akademiya bahosi juda past bo'ladi.",
+      "tavsiya": "06 ga qadam: «Fevral va aprelda bir xil qisqa amaliy topshiriq (IT yoki til), ota-ona roziligi bilan, markazda ishlamaydigan odam baholaydi.» 4-javobning oxirgi («These are counts…») xatboshisi o'rniga (sinov haqiqatan o'tkazilsa): «**After steps 2 and 4.** The same practical task was given in February and April 2027 and marked by an outsider: **[RESULT]**. This shows change, not its cause.» 05 ga baholovchi kuni (TAXMINIY) qo'shing."
+    },
+    {
+      "fayl": "00-xulosa-uz.md",
+      "joy": "yuqoridagi ogohlantirish, «Tayyorlik» satri, «Yuborish qadamlari»",
+      "muammo": "Uch shartdan faqat ikkitasi aytilgan (maktab yoshi yo'q). «Matn tayyor» degani noto'g'ri taassurot beradi: Link matni tasdiqlanmagan. 31-yanvardan keyingi 15-fevral, 15-mart, 15-aprel ishlari ko'rinmaydi. Matn 300 so'z chegarasiga taqalgan, shuning uchun qo'shmasdan almashtiring.",
+      "tavsiya": "Ogohlantirish boshi: «Uch shart tasdiqlanmasa, topshirmaymiz: maktab o'quvchilari; to'garak kamida bir yildan beri ishlayapti; 1000 dan ortiq bola. Hozir uchalasi ham noma'lum.» Tayyorlik: «qoralama; 20 ma'lumot va shakl savollari yo'q». 3-qadam: «15-fevral: qaror sizsiz; 15-mart: 60 oila; 15-aprel: matn; 30-aprel: topshirasiz.» 4-qadamni olib tashlang."
+    },
+    {
+      "fayl": "10-kuzatuv-xati.md",
+      "joy": "A xati, 2-xatboshi",
+      "muammo": "15-yanvarda yuboriladigan xatda «how long this has been in use» deyiladi: qo'shma jadval amalda bor degan taassurot beradi.",
+      "tavsiya": "2-xatboshining oxirgi uch gapi o'rniga: «One idea we are checking is one timetable for one family: a parent learns a trade while the child is at the club. We do not yet know whether the centre has ever offered this on purpose. Before any submission, its registers and timetables will be checked. Seven answers would help us to decide:»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "2-javob, 3-xatboshidan keyin",
+      "muammo": "Muammo «20 foiz to'lov va yo'l bola qolishini hal qiladi» deydi, yechim esa to'lovni ham, bolaning yo'lini ham kamaytirmaydi: muammo bilan yangilik orasidagi bog'lanish tushuntirilmagan.",
+      "tavsiya": "3-xatboshining «We think…» va «This is our assumption…» gaplarini olib, o'rniga Link xatboshi (LINK tasdiqlansa): «**Link.** The joint timetable does not lower the fee. It is meant to help with the trip: one journey serves the child and the parent, and the parent gets a free trade course. Whether this keeps children in the clubs is not yet measured.» 1000 belgidan oshsa, qashshoqlik gapini qisqartiring."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "2-bo'lim jadvali va 5-javob, 1-xatboshi",
+      "muammo": "Kengayish mezoni: «o'sib boryapti» degan son yo'q, faqat joylar soni (SPREAD); boshqa joyda sinalmagan.",
+      "tavsiya": "2-bo'limga satr: «| GROWTH | [EGASI TO'LDIRADI: different children in 2024/25, 2025/26, 2026/27] | 60 | attendance registers |». 5-javob 1-xatboshisiga qo'shing: «**Base.** Different children in the clubs by school year: **[GROWTH]**.» Kamaygan bo'lsa ham o'zini yozing."
+    }
+  ],
+  "egasidan_kerak": [
+    "CHILDREN, START, AGES (uch shart): tasdiqlansa moslik +5, salohiyat +2; tasdiqlanmasa ariza topshirilmaydi.",
+    "LINK va FAMILIES (qo'shma jadval bir yildan beri, nechta oila): moslik +2, yondashuv +2.",
+    "RESULT, FINISHED, SURVEY (o'lchangan natija): tasir +6, salohiyat +2.",
+    "STATE, FEE, CLASS (davlat ro'yxati bilan tasdiqlangan amaliyot): salohiyat +2.",
+    "CHANGE, SPREAD (va GROWTH): salohiyat +1; tasir bahosiga yuqoridagi +6 ichida hisoblangan.",
+    "SUBMITTER, CENTRE, CITY, CHAIR, RULES, ACCESS va xatdagi sana/aloqa: ballga alohida ta'sir qilmaydi, ularsiz topshirib bo'lmaydi."
+  ],
+  "tekshirilgan": "2026-12-29",
+  "urinish": 1
+}
