@@ -1,17 +1,17 @@
 # HOLAT — UZTIRA grant va donorlar
-Yangilandi: 2026-12-29 01:28 (Toshkent) · Ishchi: asosiy
+Yangilandi: 2026-12-29 01:38 (Toshkent) · Ishchi: asosiy
 
 ## Bir qarashda
 - Bajarildi: 31 / 78 band (40%); yana 29 tasining matni tayyor, sizdagi ma'lumot kutilyapti (jami 77%)
 - Oxirgi 12 soatda: 0 band va 16 ta ariza to'plami (matni tayyor)
-- Hozir: 30 ta ariza to'plamidan 29 tasi yozildi va baholandi; endi fondlar bazasi to'ldiriladi, 152 dan 300 ga
+- Hozir: fondlar bazasi to'ldirilyapti: 184 yozuv (maqsad 300); 30 ta ariza to'plamidan 29 tasi yozilib baholangan
 
 ## Ko'rishga tayyor
 - **[Ariza to'plamlari jadvali](arizalar/README.md)** — 29 ta, sanasi bo'yicha: qancha, qaysi kun, sizning birinchi ishingiz. Har biri mustaqil baholangan
 - **[Nogironligi bor yoshlar subsidiyasi, 10-yanvar](arizalar/vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md)** — kunma-kun reja, e'lon, varaqa va shartnoma qolipi; ish 30-dekabrdan boshlanadi
 - **[Siz uchun 15 harakat](hisobot/EGASI-UCHUN.md)** — muhimlik tartibida, sanalari bilan
 - **[TOP-20](hisobot/TOP-20.md)** va **[12 oylik strategiya](hisobot/STRATEGIYA.md)** — nima beradi, qachon, nima to'sadi
-- [Fondlar bazasi](fondlar/_INDEKS.md) — 152 yozuv, 22 tasi hali mustaqil tekshirilmagan · [ochiq tanlovlar taqvimi](imkoniyatlar/TAQVIM.md) · [12 loyiha konsepsiyasi](konsepsiyalar/README.md) · [tayyor shakllar](tashkilot/namunalar/README.md) · [davlat tanlovlari tartibi](huquqiy/davlat-grantlari-tartibi.md)
+- [Fondlar bazasi](fondlar/_INDEKS.md) — 184 yozuv, yangilari hali mustaqil tekshirilmagan · [ochiq tanlovlar taqvimi](imkoniyatlar/TAQVIM.md) · [12 loyiha konsepsiyasi](konsepsiyalar/README.md) · [tayyor shakllar](tashkilot/namunalar/README.md) · [davlat tanlovlari tartibi](huquqiy/davlat-grantlari-tartibi.md)
 
 ## Sizdan kerak
 1. **30-dekabr, chorshanba, ikki ish.** (a) Nogironligi bor yoshlar subsidiyasi uchun mas'ul odam va uning o'rinbosarini tayinlang, qisqa e'lonni joylang ([reja](arizalar/vm-341-nogironligi-bor-yoshlar/06-ish-rejasi.md)). (b) Tuman xotin-qizlar bo'limiga bitta qo'ng'iroq: «Ayollar daftari» grantiga 2027-yilda pul bormi, tashkilot qatnasha oladimi ([22-savol](SAVOLLAR.md))
