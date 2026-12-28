@@ -84,9 +84,11 @@ Beshta ilovaning savollari va chegaralari ko'rilmagan: 03 bo'limlari to'rt bahol
 
 ## Topshirishdan oldin: nomsizlik
 
-- UNDP shakllariga 03 ning A qismi va 04–08 dan matn ko'chiriladi (02 — faqat so'ralsa). Unda tashkilot nomi, sayti, rahbari va «Hamkorlik maydoni» yo'q.
+- UNDP shakllariga 03 ning A qismi va 04–08 dan matn ko'chiriladi (02 — faqat so'ralsa). Unda tashkilot nomi, sayti, rahbari va «Hamkorlik maydoni» yo'q. Bilvosita belgilar ham yo'q: ro'yxatdan o'tgan yil, viloyat bo'linmasi, 2026-yilgi davlat buyurtmasi, ochilgan obyekt; ularning hammasi B qismda.
 - Ichki izohlar, fayl havolalari, narx kodlari va hamma belgilar olib tashlanadi. «Before we apply» va «None of these agreements is confirmed yet» gaplari (03: A2, A6, A8) bajarilgan ish va sanasi bilan almashtiriladi.
 - B qism va kuzatuv xati alohida fayl bo'ladi.
+- Ayollar daromadi bo'yicha loyihalar bo'lmasa (03: A9, B2; 10): o'z nomidan topshirilmaydi, kuzatuv xati yuborilmaydi, malakali hamkor bosh arizachi bo'ladi («Zaxira yo'l»).
+- Xona narxi (05, C1) 15–20 kishilik xona uchun taxmin (N44): narx takliflari 25 kishigacha bo'lgan xonaga olinadi.
 - **Repo hammaga ochiq:** matn internetdan topilsa, nomsizlik yo'qoladi. Topshirishdan oldin reponi yopiq qilish tavsiya etiladi; buni faqat egasi qiladi.
 
 ## Zaxira yo'l: tajriba yoki huquqiy shakl yetmasa
@@ -102,6 +104,24 @@ Bosh arizachi — ayollar daromadi bo'yicha besh yillik tajribasi bor jamoat bir
 | Grant asosan nimaga | asbob (vaqtincha), bola qarovi, mentor | jihoz, asbob, bola qarovi | yurist, ixtisoslashgan hamkor, mentor, birinchi buyurtma |
 
 Bir ayol ikki loyihada sanalmaydi (shu jumladan [«Ayollar daftari»](../daftar-jamgarmalari-loyiha-grantlari/00-xulosa-uz.md) loyihasidagi ayollar ham), tuman boshqa bo'ladi, ro'yxatlar solishtiriladi. Ikki grant bir vaqtda tushsa, koordinator va hisobchi ish vaqti jadvalini yuritadi.
+
+## Ichki eslatmalar (UNDPga yuborilmaydi)
+
+Byudjetdagi "estimate" satrlarining `shablonlar/narxlar.md` kodlari: A1 — N02, B1 — N30, B2 — N30, B3 — N05, B4 — N06, C1 — N44, C2 — N50, C3 — N48, D1 — N45, D2 — N46, D3 — N14, D4 — N21, D5 — N36, E1 — N08, E2 — N29, E4 — N43, F1 — N04, G1 — N03, G2 — N42. E3 — o'z taxminimiz.
+
+Topshiriladigan matndan belgisi bilan birga toraytirilgan yoki olib tashlangan da'volar:
+
+| Joy | Nima qilindi | Sabab |
+|---|---|---|
+| 03, A2 | «tumanda birinchi buyurtmagacha yordam beradigan xizmatni bilmaymiz» olib tashlandi | bandlik bo'limidan so'ralmagan |
+| 03, 7.2/10.5 jadvali | 18–30 yosh bizning ta'rifimiz deb yozildi | UNDPning «yosh» chegarasi noma'lum |
+| 03, 2.2 | sertifikat arizasi faqat baholanadigan ko'nikmaga | qaysi ko'nikma baholanishi bandlik bo'limidan so'ralmagan |
+| 03, 3.1 | istisno faqat yurist tasdiqlasa | yurist javobi yo'q |
+| 05 | ma'muriy xarajat chegarasi haqidagi gap olib tashlandi | UNDP shakli ko'rilmagan |
+| 05 | bola puli solig'ini hisobchi birinchi to'lovgacha aniqlaydi | soliq tartibi tekshirilmagan |
+| 07 | UNDP hisobot shakli «hali ko'rilmagan» deb yozildi | shakl ochilmagan |
+| 08 | oila nafaqasiga ta'sir: aniq bo'lmasa, ayolga shunday deyiladi | yurist javobi yo'q |
+| 08 | UNDPga shikoyat manzili birinchi mashg'ulotgacha tasdiqlanadi | manzil noma'lum: kartaga yozishdan oldin UNDPdan oling |
 
 [E]: https://www.undp.org/uzbekistan/news/call-proposals-small-grants-programme-civil-society-organizations
 [N]: https://www.undp.org/sites/g/files/zskgke326/files/2026-08/eng_regulations-on-the-implementation-of-the-small-grants-programme.pdf

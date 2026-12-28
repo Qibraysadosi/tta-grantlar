@@ -17,10 +17,10 @@ Ishni ikki kishi qiladi: rais va mas'ul — [EGASI TO'LDIRADI: mas'ulning lavozi
 | 5 (15-yanvar) | ChatGPT va Claude'ni nomsiz sinash (tartibi quyida); bepuli yetmasa, rais bittasini tanlaydi | 15 | 60 | bitta tanlov |
 | 5 | Yurist javobi bo'yicha qaror: davom etamizmi | 15 | — | ha yoki yo'q |
 | 6 (18-yanvar) | **OpenAI yoki Anthropic** arizasi (5-kuni tanlangani), faqat bepuli yetmasa | 15 | 15 | yuborilgani haqida xat |
-| 7 | **Zoom** arizasi, faqat bepuli yetmasa (Microsoft javobidan keyin) | 15 | 25 | javob 2–3 ish kunida |
-| 8 | **GitHub** arizasi | 15 | 30 | yuborilgani haqida xat |
-| 9 | **Slack** arizasi; oldin TechSoup sahifasida O'zbekiston bormi ([yo'riqnoma](../../tashkilot/royxatdan-otish/04-techsoup.md)) | 15 | 25 | yuborilgani haqida xat |
-| 10 (22-yanvar) | **Canva** arizasi | 20 | 40 | yuborilgani haqida xat |
+| 7 | **Zoom** arizasi, faqat rejadagi seminar bepul versiyaning vaqt yoki qatnashchi chegarasiga sig'masa (chegarani o'sha kuni rasmiy sahifadan yozib oling; Microsoft javobidan keyin) | 15 | 25 | javob 2–3 ish kunida |
+| 8 | **GitHub** arizasi, faqat sanoq ehtiyoj ko'rsatsa | 15 | 30 | yuborilgani haqida xat |
+| 9 | **Slack** arizasi; oldin TechSoup sahifasida O'zbekiston bormi ([yo'riqnoma](../../tashkilot/royxatdan-otish/04-techsoup.md)); faqat sanoq ehtiyoj ko'rsatsa | 15 | 25 | yuborilgani haqida xat |
+| 10 (22-yanvar) | **Canva** arizasi, faqat yurist ruxsat bersa | 20 | 40 | yuborilgani haqida xat |
 | 10 | Javoblar jadvali va eslatmalar (07) | 10 | 20 | jadval |
 | **Jami** | **12 soat** | **240** | **480** | |
 

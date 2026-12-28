@@ -6,7 +6,7 @@
 >
 > **Part A is anonymous.** In the last round the project text was not allowed to reveal who the applicant is. Part B names the organisation and goes into a separate file: the self-certification form and the capacity questionnaire.
 >
-> EGASI TO'LDIRADI is Uzbek for "owner to complete", TEKSHIRILSIN for "to be checked", TAXMINIY for "estimate". A number marked TAXMIN is an invented sample that holds the place of the real one. All of them must be replaced before submission.
+> EGASI TO'LDIRADI is Uzbek for "owner to complete", TAXMINIY for "estimate". A number marked TAXMIN is an invented sample that holds the place of the real one. All of them must be replaced before submission.
 
 | Scoring criterion in 2026 (points) | Where it is answered |
 |---|---|
@@ -26,7 +26,7 @@ This project is for women who can already do a job, such as cutting hair, sewing
 
 In three mahallas (neighbourhoods) of one rural district of Tashkent region, 100 women will learn what they can ask for at work and where to get help. Forty of them already work without a contract or registration; a lawyer will help them to get their terms in writing. Sixty have a skill but no regular paid work. For 16 weeks they will meet in groups of ten with a mentor, a local woman who makes a living from her own trade. They will set a price, show their work by phone and make real offers to clients and employers.
 
-By month 9 we expect 30 women to have a job or paid orders, which is 30% of all participants, and 12 of the 40 informal workers to have written terms. A woman who needs protection from violence will be put in touch, if she wishes, with a specialised organisation. We will not counsel her ourselves.
+By month 9 we expect 30 women to have a job or paid orders, which is 30% of all participants, and 12 of the 40 informal workers to have their work on paper, at least 8 of them with signed terms. A woman who needs protection from violence will be put in touch, if she wishes, with a specialised organisation. We will not counsel her ourselves.
 
 We ask for UZS 94,490,000, about USD 7,828 (ESTIMATE, TAXMINIY), for ten months. The grant pays for no trade courses, tools, transport, furniture or building work, and no money goes to organisations linked to the applicant's leadership.
 
@@ -43,11 +43,11 @@ The project deals with one group: women in a rural district who have a skill but
 
 **A skill does not bring clients by itself.** The research centre J-PAL reviewed five studies in which a course was combined with career advice or a referral to employers; in three of them employment improved ([J-PAL, 2023][JPAL]). In the same review, all six programmes that were designed for women or included an empowerment component improved women's results in the labour market. The review is about training programmes, not about mentoring on its own, and we have seen no example from Uzbekistan in it. We therefore treat the effect of mentoring as an assumption, measure our own result and report it, good or bad.
 
-Since 2025 state vouchers have paid for courses for unemployed people ([ETF, 2026][ETF]). We do not know of any service in the district that stays with a woman until her first paid order [TEKSHIRILSIN: ask the employment office].
+Since 2025 state vouchers have paid for courses for unemployed people ([ETF, 2026][ETF]). This project is meant for the step after a course: the first paid order.
 
 **Why income and safety together.** Income alone can leave a woman exposed: an employer may not pay, a client may harass her, somebody at home may take what she earns. The sessions and the groups therefore cover both how to earn and how to keep the money, the terms and herself safe. A woman who can prove what she is owed, controls her own money and knows whom to call has more choices if a job or a home becomes unsafe.
 
-**Why here.** The UNDP report says that informality is lower in the city and region of Tashkent than elsewhere, without giving a percentage. We still propose a rural district of this region, for a practical reason: the applicant has a branch in the region and can be on site every week, which matters in a project where women's safety is at stake. The place: [EGASI TO'LDIRADI: district and three rural mahallas, and why these; a different district from the applicant's other projects].
+**Why here.** The UNDP report says that informality is lower in the city and region of Tashkent than elsewhere, without giving a percentage. We still propose a rural district of this region, because the team can be on site every week, which matters in a project where women's safety is at stake. Inside the region we choose the district by need, not by convenience: [EGASI TO'LDIRADI: district and three rural mahallas; distance to the regional centre, number of women registered as looking for work, and why these; a different district from the applicant's other projects].
 
 **What we do not know yet.** The figures above are national. Before we apply, we will talk to at least ten women in the chosen mahallas: [EGASI TO'LDIRADI: how many have a skill but no paid work, how many work without a contract, what they say stands in the way]. We give no figure for violence, because we have none for the district that we could check.
 
@@ -69,19 +69,19 @@ The 2026 regulation names two different minimum results, in paragraphs 7.2 and 1
 | 7.2 | 100 participants, 70% of them women | 100, all women |
 | 7.2 | 30% find a job or start paid work | 30 women |
 | 7.2 | legal information for 50 women who work informally | at least 50: 40 already-working places and 10 reserved first-income places |
-| 10.5 | 60 participants, 70% of them young women | 60 women in the first-income groups, at least 42 of them aged 18 to 30 [TEKSHIRILSIN: UNDP's age limit for "young"] |
+| 10.5 | 60 participants, 70% of them young women | 60 women in the first-income groups, at least 42 of them aged 18 to 30, the range we use for "young" |
 
 **How women will be selected**
 
 1. The announcement goes out through the mahallas, the employment office, every training centre in the district, partner organisations and local online channels. It gives the rules and says that the first session is about pay, contracts and safety at work.
 2. The form is short and can be filled in on paper, by phone or in conversation. It does not ask about marriage, pregnancy, plans for children or violence, and nobody needs permission from a husband or parent. No certificate is needed: at a short entry talk the woman shows or describes work she has done.
-3. If more women qualify than there are places, numbers are drawn in front of an observer from outside the applicant and its partners. The others go on a waiting list and fill places that become free before the second group meeting.
+3. If more women qualify than there are places, numbers are drawn in front of an observer from outside the applicant and its partners. The others go on a waiting list and fill places that become free before the second group meeting. The first eight women on the waiting list, four for each kind of place, are invited to the rights session together with the 100. A few absences then do not take us below the 100 participants and the 50 informal workers of paragraph 7.2, and a woman who takes a free place later has already had the session.
 4. The specialised partner may invite women it already helps. They fill in the same form as everyone else, and neither the form nor the list shows who invited them.
 5. A woman enrolled in another project of the applicant cannot take a place here.
 
 | Who could be left out | What we will do |
 |---|---|
-| Mothers of small children | UZS 20,000 for each child under seven and each day the mother attends; a baby can come along |
+| Mothers of small children | UZS 20,000 for a child under seven on each day the mother attends, up to 160 child-days in all. If more is needed, children with no kindergarten place and nobody at home to look after them come first, and second children of the same mother come last; a baby can come along |
 | Women who cannot travel | the project comes to their mahalla; the grant does not cover transport, so nothing depends on it |
 | Women with a disability | reserved places, step-free rooms, an interpreter and devices (A11) |
 | Women without a smartphone | their work is photographed with the project phone; offers can also be made face to face |
@@ -96,27 +96,27 @@ The 2026 regulation names two different minimum results, in paragraphs 7.2 and 1
 | 1 | Women who attend a full rights session | 0 | 100, at least 50 of whom work or have worked informally | month 4 | coordinator |
 | 2 | Women who answer at least 6 of 8 questions on rights and safe work correctly | measured at the start of the session | 70 of 100 | month 4 | lawyer |
 | 3 | Requests for specialised help passed on the same day | 0 | all of them; no target for the number | months 4 to 10 | safeguarding lead |
-| 4 | Informal workers who get written terms | 0 of 40 | 12 of 40 | month 9 | lawyer, coordinator |
+| 4 | Informal workers whose work is now on paper: signed terms or, for women with several clients, registration | 0 of 40 | 12 of 40, at least 8 with signed terms | month 9 | lawyer, coordinator |
 | 5 | Women who complete a first-income group (at least 6 of 8 meetings) | 0 of 60 | 45 of 60 | month 8 | mentors |
 | 6 | Women who have a job or have started paid work | 0 of 60 | 30 of 60 | month 9 | coordinator, checked by the reviewer |
 | 7 | Groups that still meet at least once a month | 0 of 6 | 4 of 6 | month 14 | the applicant, after the grant |
 | 8 | Women who completed a group and work at least 20 hours a week | 0 of 45 | 15 of 45 | month 14 | the applicant, after the grant |
 
-A woman counts under indicator 6 if she has a signed contract, or if in the last 30 days she had at least three paid orders from at least two clients. We also note what she earned and how many hours it took, because an order that does not pay is not a result.
+A woman counts under indicator 6 if she has a signed contract, or if in the last 30 days she had at least three paid orders from at least two clients. If she already had one or two orders when she joined, both her orders and her earnings must have at least doubled. We also note what she earned and how many hours it took, because an order that does not pay is not a result.
 
-**Why these numbers.** Thirty women, 30% of all participants, is the minimum in the last regulation. It is also our least certain figure, because it means every second woman in the groups. We think it is within reach: the women already have the skill, and the test is modest. After the fourth meeting we check whether the groups are on course (activity 2.1). The figure for month 14 is lower because 20 hours a week is a harder test, and a woman with small children may not want that much. All of these are plans, not past results.
+**Why these numbers.** Thirty women, 30% of all participants, is the minimum in the last regulation. It is also our least certain figure, because it means every second woman in the groups and two out of three of the 45 we expect to complete them. We plan for about 22 women who sell their own work and 8 who find a job; this split is an assumption. We think it is within reach: the women already have the skill, and the test is modest. After the fourth meeting we check whether the groups are on course (activity 2.1). The figure for month 14 is lower because 20 hours a week is a harder test, and a woman with small children may not want that much. All of these are plans, not past results.
 
 ## A5. Activities
 
 **Rights and safe work**
 
-**1.1 Rights sessions.** Every participant should know what she can ask for and whom to call. There will be six sessions of three hours, with 16 or 17 women in each: two at each site on the same day, one in the morning and one in the afternoon. For two hours a lawyer explains pay, working time, written terms, registration as self-employed, and what to do about unpaid wages or harassment at work. For one hour a specialist from the partner organisation explains how to recognise pressure and violence, at home or at work, and what help exists. All women get the same card, "Useful numbers for work".
+**1.1 Rights sessions.** Every participant should know what she can ask for and whom to call. There will be six sessions of three hours, with up to 18 women in each (108 invited, at least 100 expected): two at each site on the same day, one in the morning and one in the afternoon. For two hours a lawyer explains pay, working time, written terms, registration as self-employed, and what to do about unpaid wages or harassment at work. For one hour a specialist from the partner organisation explains how to recognise pressure and violence, at home or at work, and what help exists. All women get the same card, "Useful numbers for work".
 *Responsible:* coordinator, lawyer, the partner's specialist. *When:* month 4. *Output:* 100 women attend; 70 give at least 6 correct answers out of 8.
 
-**1.2 Legal help with papers.** Each of the 40 informal workers will have half an hour in private with the lawyer. They look at what she could ask for and what it might cost her, since some employers may answer by ending the work. She decides whether to ask, and nobody contacts her employer without her consent. The lawyer prepares three forms in plain Uzbek: an order form, a simple service agreement and a checklist for an employment contract. Court cases are passed to a free legal aid service.
-*Responsible:* lawyer. *When:* months 5 to 8. *Output:* 40 talks; 12 women with written terms by month 9.
+**1.2 Legal help with papers.** Each of the 40 informal workers has 20 minutes in private with the lawyer in months 5 and 6. About 20 women who decide to ask for written terms come back for another 20 minutes in months 7 and 8, with the draft or the employer's answer. The talks are held in the room after a group has left, by phone, or on a Saturday if she works on weekdays. They look at what she could ask for and what it might cost her, since some employers may answer by ending the work. She decides whether to ask, and nobody contacts her employer without her consent. The lawyer prepares three forms in plain Uzbek: an order form, a simple service agreement and a checklist for an employment contract. Court cases are passed to a free legal aid service.
+*Responsible:* lawyer. *When:* months 5 to 8. *Output:* about 60 short private talks; 12 women with their work on paper, at least 8 with signed terms, by month 9.
 
-**1.3 Safe referral.** All counselling of women who face violence is done by the specialised partner. Our own team listens, asks no questions beyond immediate safety, gives no advice and, if the woman agrees, calls the partner the same day. The partner checks the list of services by phone in months 3, 6 and 9. No session takes place until the partner's agreement is signed and everyone who meets participants has been trained. The procedure is in [file 08](08-xavflar.md).
+**1.3 Safe referral.** All counselling of women who face violence is done by the specialised partner. Our own team listens, asks no questions beyond immediate safety, gives no advice and, if the woman agrees, calls the partner the same day. The partner checks the list of services by phone in months 3, 6 and 9. No session takes place until the partner's agreement is signed and everyone who meets participants has been trained. The procedure is in the risk and safety annex.
 *Responsible:* safeguarding lead, partner. *When:* months 4 to 10. *Output:* every request passed on the same day. We set no target for the number, because a target would push staff to ask.
 
 **First income**
@@ -128,24 +128,24 @@ A woman counts under indicator 6 if she has a signed contract, or if in the last
 | 1 | My offer or the job I want; what my work costs me; my price | mentor |
 | 2 | The phone as a shop window: photos, a one-page portfolio, messages, privacy | digital trainer, mentor |
 | 3 | Round of calls: my first offers and the answers | mentor |
-| 4 | Getting paid: phone payments, scams, a simple ledger, keeping control of my own money; half-way check | digital trainer, mentor |
-| 5 | Written terms, registration, tax and benefits (both groups of the site together) | lawyer |
-| 6 | Safe work: visiting a client's home, harassment, where to get help (both groups together) | the partner's specialist |
+| 4 | Getting paid: phone payments, scams, a simple ledger, keeping control of my own money; half-way check; the group chooses two leaders | digital trainer, mentor |
+| 5 | Written terms, registration, tax and benefits: one hour with the lawyer, one hour with the mentor to fill in the order form | lawyer, mentor |
+| 6 | Safe work: visiting a client's home, harassment, where to get help: one hour with the partner's specialist, one hour with the mentor on orders in progress | the partner's specialist, mentor |
 | 7 | Round of calls: repeat orders, job applications | mentor |
-| 8 | My plan for three months; the group chooses its leaders | mentor |
+| 8 | My plan for three months; the leaders run part of the meeting | mentor |
 
-By the fifth meeting each woman makes at least five offers to real clients or employers, about 300 in all, and writes down the answers. Between meetings her mentor helps her one to one. If fewer than 15 women have had a paid order or a job interview by the half-way check, we change the second half: groups take joint orders, the coordinator visits more employers, and the mentors' individual hours go first to women who have no result yet.
+By the fifth meeting each woman makes at least five offers to real clients or employers, about 300 in all, and writes down the answers. Between meetings her mentor helps her one to one, about an hour for each woman over the 16 weeks. If fewer than 15 women have had a paid order or a job interview by the half-way check, we change the second half: groups take joint orders, the coordinator visits more employers, and the mentors' individual hours go first to women who have no result yet.
 *Responsible:* coordinator, mentors. *When:* months 5 to 8. *Output:* 45 of 60 women complete a group.
 
-**2.2 Client days and employer contacts.** In month 7 each site has one open day. Women show their work, take orders at prices they have set themselves and talk to employers. Local businesses and the employment office are invited; relatives come only if the woman wants them to. A woman who sells her own work can receive materials for her first orders worth up to UZS 100,000, bought by the applicant, not given in cash. A woman who wants a job gets the vacancy lists of the employment office, practice for an interview and a sheet that explains how to have a skill officially certified.
+**2.2 Client days and employer contacts.** In month 7 each site has one open day. Women show their work, take orders at prices they have set themselves and talk to employers. Local businesses and the employment office are invited; relatives come only if the woman wants them to. A woman who sells her own work can receive materials for her first orders worth up to UZS 100,000, bought by the applicant, not given in cash. A woman who wants a job gets the vacancy lists of the employment office, practice for an interview and a sheet that explains how to have a skill officially certified. In month 3 the coordinator finds out which of the women's skills can be officially assessed, where, at what price and whether the state pays. On the client day every woman in the groups whose skill can be assessed, not only those who look for a job, can fill in the application with the coordinator. All assessment centres are named on equal terms; one linked to the applicant's leadership would get no preference. The grant pays no fee. We report how many women applied and how many received a certificate, without a target. In months 5 to 8 the coordinator spends eight days visiting about 24 employers in the district with a list of the skills on offer, without names. At each visit the coordinator also leaves the simple service agreement and the employment-contract checklist and explains why written terms protect both sides. No participant is named and no employer is approached about a particular woman without her consent.
 *Responsible:* coordinator, mentors. *When:* months 5 to 8, client days in month 7. *Output:* 3 client days; about 300 offers recorded.
 
-**2.3 Group leaders and open materials.** Each group chooses two leaders, 12 women in all. They prepare the last meeting with the mentor and agree where and how often the group will meet afterwards. The workbook, the session plan and the three forms are published free of charge.
-*Responsible:* mentors, coordinator. *When:* months 8 to 10. *Output:* 12 leaders; one set of open materials.
+**2.3 Group leaders and open materials.** At the fourth meeting each group chooses two leaders, 12 women in all. With the mentor's support they open meetings 5 to 8, run part of the last one and agree where and how often the group will meet afterwards. The workbook, the session plan and the three forms are published free of charge.
+*Responsible:* mentors, coordinator. *When:* months 6 to 10. *Output:* 12 leaders; one set of open materials.
 
 **Preparation, checking and reporting**
 
-**3.1 Agreements, approval and safety rules.** Foreign funding above 100 base calculation units a year from one source (UZS 44 million at present) must, as a rule, be agreed with the justice authority before it arrives ([foreign-funding resolution][R527]). We will apply in the first week and plan at least 45 days between signing and the first transfer. If the lawyer confirms that this grant falls under the exemption for international organisations, a notice three working days ahead is enough (same resolution, paragraphs 10 and 11) [TEKSHIRILSIN]. No contract paid by the grant starts before the transfer. In month 3 the partner trains the team, and a woman with a disability checks the three rooms. The justice authority is told of the sessions and client days at least ten days before the first one ([events rules][EV]).
+**3.1 Agreements, approval and safety rules.** Foreign funding above 100 base calculation units a year from one source (UZS 44 million at present) must, as a rule, be agreed with the justice authority before it arrives ([foreign-funding resolution][R527]). We will apply in the first week and plan at least 45 days between signing and the first transfer. If the lawyer confirms that this grant falls under the exemption for international organisations, a notice three working days ahead is enough (same resolution, paragraphs 10 and 11). No contract paid by the grant starts before the transfer. In month 3 the partner trains the team, and a woman with a disability checks the three rooms. The justice authority is told of the sessions and client days at least ten days before the first one ([events rules][EV]).
 *Responsible:* the applicant's management, safeguarding lead. *When:* months 1 to 3. *Output:* approval or notice, signed partner agreement, trained team.
 
 **3.2 Demand check, invitation and selection.** See A6 and A3.
@@ -163,7 +163,7 @@ By the fifth meeting each woman makes at least five offers to real clients or em
 |---|---|
 | Explaining labour rights | 1.1, 1.2, meeting 5 |
 | Training in a trade and in business, with weight on digital skills | 2.1: how to earn from a skill, not the skill itself; meetings 2 and 4 are digital |
-| Certificates and help in finding work | 2.2 |
+| Certificates and help in finding work | 2.2: help to apply for an official certificate of a skill the woman already has; vacancy lists, interview practice, client days |
 | Women's leadership and local economic initiatives | 2.3, client days |
 
 ## A6. Market demand
@@ -180,14 +180,14 @@ We do not assume that clients are waiting. Demand is checked three times, and ea
 
 ## A7. Budget
 
-ESTIMATE (TAXMINIY). The full table is in [file 05](05-byudjet.md).
+ESTIMATE (TAXMINIY). The full table is in the budget.
 
 | Cost group | UZS | Share | What it pays for |
 |---|---|---|---|
 | A. Coordination | 22,400,000 | 23.7% | one coordinator, two days a week for eight months |
-| B. Legal, specialised, mentoring and digital help | 23,240,000 | 24.6% | lawyer, the partner's specialist, six mentors, digital trainer: 250 hours in all |
-| C. Rooms, childcare support and session costs | 18,100,000 | 19.2% | 24 days in rooms near home, childcare support, handouts |
-| D. Workbook, first orders and announcements | 14,450,000 | 15.3% | 70 workbooks, materials for first orders, announcements, project phone |
+| B. Legal, specialised, mentoring and digital help | 24,680,000 | 26.1% | lawyer, the partner's specialist, six mentors, digital trainer: 274 hours in all |
+| C. Rooms, childcare support and session costs | 18,160,000 | 19.2% | 24 days in rooms near home, childcare support, handouts |
+| D. Workbook, first orders and announcements | 12,950,000 | 13.7% | 70 workbooks, materials for first orders, announcements, project phone |
 | E. Access for women with disabilities | 5,500,000 | 5.8% | interpreter, devices, portable ramp, access check |
 | F. Independent check | 3,600,000 | 3.8% | four days of an outside reviewer |
 | G. Administrative costs | 7,200,000 | 7.6% | accountant, telephone, bank |
@@ -209,7 +209,7 @@ None of these agreements is confirmed yet (29 December 2026). The specialised pa
 
 ## A9. Experience and links to other organisations
 
-**Experience.** The applicant is a non-governmental organisation registered in Uzbekistan in 2021. In 2026 its regional branch won a state order in a competition and opened the public facility it was for. This shows that it can win and launch a publicly funded project. It is not experience of helping women to earn, which the last regulation required for at least five years (paragraph 4.1): [EGASI TO'LDIRADI: projects that helped women earn, 2021 to 2026: year, district, number of women, result; no names. If there are none, do not submit in the applicant's own name: see file 01]. We claim no experience of our own in work on violence. That is why a specialised organisation does this part.
+**Experience.** The applicant is a non-governmental organisation registered in Uzbekistan. Its own record is described in the capacity questionnaire, because this text is anonymous. The last regulation required at least five years of experience of helping women to earn (paragraph 4.1): [EGASI TO'LDIRADI: projects that helped women earn in the last five years: years, number of women, result; no names and no district]. We claim no experience of our own in work on violence. That is why a specialised organisation does this part.
 
 **Links.** The chair of the applicant runs or is linked to training centres that teach trades free of charge to unemployed people, paid for by state vouchers. These rules will apply:
 
@@ -225,19 +225,19 @@ None of these agreements is confirmed yet (29 December 2026). The specialised pa
 | Project coordinator | two days a week, months 3 to 10 | invitation, timetable, employers, records, reports | has run a community or employment project; not on the staff of a linked training centre |
 | Lawyer | 44 hours | sessions, private talks, forms | practice in labour law |
 | Specialist from the partner organisation, a psychologist or social worker | 36 hours | team training, sessions, women who are referred | daily work with women who face violence |
-| Six mentors | 24 hours each | groups, calls, client days | have made a living from their own trade for at least two years, in or near the district; take no commission from participants and do not hire them during the project |
+| Six mentors | 28 hours each | groups, calls, client days | have made a living from their own trade for at least two years, in or near the district; take no commission from participants and do not hire them during the project |
 | Digital trainer | 26 hours | meetings 2 and 4 | experience of teaching adults with little digital practice |
 | Safeguarding lead and a deputy | about 3 hours a month, unpaid | keeps the safety rules, receives reports of harm | neither the chair nor the coordinator |
 | Accountant | about 10 hours a month | separate records for the grant | experience with grant or project accounts |
 | Independent reviewer | 4 days | checks lists, visits, results, costs | works for neither the applicant nor its partners |
 
-Mentors, digital trainer and reviewer are chosen by open call. Once a month the coordinator reports to a member of the governing body who has no link to the training centres. Every participant can ask to speak with a woman. Years of experience: coordinator [TAXMIN 3 · koordinator_tajriba], accountant [TAXMIN 6 · hisobchi_tajriba]; [EGASI TO'LDIRADI: the lawyer's years in labour law, and two relevant results for each of the three, without names].
+Mentors, digital trainer and reviewer are chosen by open call. Once a month the coordinator reports to a member of the governing body who has no link to the training centres. Every participant can ask to speak with a woman. Experience of the three: [EGASI TO'LDIRADI: years of the coordinator, the lawyer (in labour law) and the accountant, and two relevant results for each, without names].
 
 ## A11. Inclusion, safety and confidentiality
 
 **Disability.** Ten of the 100 places are reserved. The form asks what a woman needs, not what her diagnosis is. Each room must have a step-free entrance, or a step that the portable ramp can cover, and a toilet she can use. The budget holds an interpreter for one deaf participant from the first session to the client day (18 hours), two assistive devices, the ramp and the room checks. If more is needed, we will ask UNDP to move money from the announcements.
 
-**Safety.** The full procedure is in [file 08](08-xavflar.md). Its main rules are:
+**Safety.** The full procedure is in the risk and safety annex. Its main rules are:
 
 - a signed agreement with the specialised partner is a condition for starting;
 - everyone who works in the project signs a code of conduct that bans harassment and sexual exploitation, and complaints do not go through the coordinator;
@@ -255,13 +255,13 @@ Mentors, digital trainer and reviewer are chosen by open call. Once a month the 
 |---|---|
 | The specialised partner is not in place or stops working | sessions do not start, or stop, until a replacement has signed |
 | Too few women find paid work | half-way check after the fourth meeting, with the changes listed in activity 2.1 |
-| The transfer comes later than the end of month 2 | work moves by the same number of weeks; the fallback is in [file 06](06-ish-rejasi.md) |
+| The transfer comes later than the end of month 2 | work moves by the same number of weeks; the fallback is in the work calendar |
 
-The register in file 08 covers 14 risks.
+The register in the risk and safety annex covers 14 risks.
 
 ## A13. Monitoring
 
-The coordinator collects the data, and an independent reviewer checks them on four days: the draw and the lists in month 4, a visit without notice in month 7, results and costs on two days in month 9. In month 9 the reviewer contacts 15 women whom we have counted under indicators 4 and 6, chosen at random. A woman who cannot be reached counts as having no result. In month 14, six months after the groups end, the applicant repeats the questions at its own cost and sends UNDP the answer. Definitions are in [file 07](07-monitoring.md).
+The coordinator collects the data, and an independent reviewer checks them on four days: the draw and the lists in month 4, a visit without notice in month 7, results and costs on two days in month 9. In month 9 the reviewer contacts 15 women whom we have counted under indicators 4 and 6, chosen at random. A woman who cannot be reached counts as having no result. In month 14, six months after the groups end, the applicant repeats the questions at its own cost and sends UNDP the answer [EGASI TO'LDIRADI: confirm who does this unpaid; without this, remove this sentence and indicators 7 and 8]. Definitions are in the monitoring plan.
 
 ## A14. After the grant
 
@@ -272,9 +272,13 @@ The coordinator collects the data, and an independent reviewer checks them on fo
 | Workbook, session plan, three forms | published on the applicant's website; anyone may copy them | none |
 | The help list | the specialised partner continues its own service; the applicant checks the list once more, in month 14 | a few unpaid hours |
 
+[EGASI TO'LDIRADI: keep the next paragraph only if the applicant agrees to this and name who does it, unpaid; otherwise delete it]
+
+**After the grant the applicant will**, at its own cost, call the 12 leaders in months 11 and 12 and help a group that has stopped meeting to find a free place. This promises no money and no paid mentor.
+
 **What stops.** Mentors' paid hours, free talks with the lawyer, room rent and childcare support end with the grant. Nobody has promised to pay for them, so we do not count on them.
 
-**What it would cost to repeat.** One day with two rights sessions for 33 women costs about UZS 1.7 million (USD 138). One first-income group of ten women costs about UZS 4.3 million (USD 355) for 16 weeks, without coordination (ESTIMATE, TAXMINIY). In month 10 we will give these figures and the materials to the employment office and the three mahallas. Whether they use them is their decision.
+**What it would cost to repeat.** One day with two rights sessions for 33 women costs about UZS 1.7 million (USD 138). One first-income group of ten women costs about UZS 4.5 million (USD 375) for 16 weeks, without coordination (ESTIMATE, TAXMINIY). In month 10 we will give these figures and the materials to the employment office and the three mahallas. Whether they use them is their decision.
 
 ## Sources
 
@@ -306,6 +310,8 @@ For the self-certification form and the capacity questionnaire. This repository 
 | Charter | [EGASI TO'LDIRADI: name as in the charter, and the clauses that cover women's employment, legal information and support of vulnerable people] |
 | Size | paid staff: [TAXMIN 3 · xodimlar_soni]; income: UZS [TAXMIN 60 · byudjet_2024] million in 2024, UZS [TAXMIN 90 · byudjet_2025] million in 2025, UZS [TAXMIN 430 · byudjet_2026] million in 2026, the state order included |
 | Previous grants | [EGASI TO'LDIRADI: funder, year, amount; if none, say so] |
+| Team experience | coordinator: [TAXMIN 3 · koordinator_tajriba] years; accountant: [TAXMIN 6 · hisobchi_tajriba] years |
+| Legal form and the call | The 2026 regulation names public associations (jamoat birlashmasi), public foundations and institutions; the announcement says non-governmental organisations. The applicant's form in its charter: [EGASI TO'LDIRADI: exact words]. UNDP's written answer that this form can apply: [EGASI TO'LDIRADI: date] |
 
 ## B2. Recent public contract
 
@@ -314,6 +320,8 @@ In August 2026 the association's Tashkent region branch won a state social order
 Users so far: [TAXMIN 150 · kovorking_odam] people and [TAXMIN 12 · kovorking_tashkilot] organisations. Status: [EGASI TO'LDIRADI: end date, whether the final report was accepted, whether the branch is a separate legal entity].
 
 This was a shared workspace, not a project on training or women's income, and the forms should say so.
+
+Projects that helped women to earn, 2021 to 2026 (paragraph 4.1 asks for five years): [EGASI TO'LDIRADI: name, funder, years, district, number of women, result, supporting document; if there are none, say so].
 
 ## B3. Governance, links and safeguarding
 
@@ -326,7 +334,7 @@ This was a shared workspace, not a project on training or women's income, and th
 
 | Partner | What is needed before submission |
 |---|---|
-| Specialised organisation | [EGASI TO'LDIRADI: name, registration, years of work with women who face violence, services and hours; a signed letter accepting 36 hours, the talks with referred women and the rules in file 08] |
+| Specialised organisation | [EGASI TO'LDIRADI: name, registration, years of work with women who face violence, services and hours; a signed letter accepting 36 hours, the talks with referred women and the rules in the risk and safety annex] |
 | District employment office | [EGASI TO'LDIRADI: letter: it will invite women from its lists and share vacancies] |
 | Mahallas and rooms | [EGASI TO'LDIRADI: three rooms: address, free or rented, step-free entrance and toilet] |
 | Organisation of people with disabilities | [EGASI TO'LDIRADI: name and letter, if it has agreed] |

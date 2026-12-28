@@ -12,7 +12,7 @@ Hujjatlar yoshning o'zida turadi: assotsiatsiya faqat ko'radi, nusxa olmaydi.
 | 2 | Nogironlikni tasdiqlaydigan amaldagi hujjat | majburiy; turi [TEKSHIRILSIN] | asli va skani | noma'lum | o'zida |
 | 3 | Markaz bilan shartnoma: kurs muddati, oylik va umumiy to'lov | majburiy | o'zbekcha, ikki nusxa | namuna tayyor (03, B) | markazda, 7–8-yanvar |
 | 4 | Vakillik hujjati, ariza vakil nomidan berilsa | vakil bo'lsa | asli va skani | noma'lum | ota-ona yoki vakilda |
-| 5 | Davlat xizmatlari portalida o'z hisobi va ishlaydigan telefon raqami | texnik shart (taxmin) | elektron | noma'lum | 9-yanvarda sinaladi |
+| 5 | Davlat xizmatlari portalida o'z hisobi va ishlaydigan telefon raqami | texnik shart (taxmin) | elektron | noma'lum | 7–8-yanvarda sinaladi, 9-yanvarda takror |
 | 6 | Shaxsiy ma'lumotga rozilik varag'i | ichki | qog'oz, katta shrift | shakl tayyor, tasdiqlanmagan ([06-siyosat](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), 1- va 2-ilova) | koordinatorda |
 | 7 | Qulay sharoit varag'i, tashxissiz | ixtiyoriy | qog'oz yoki og'zaki | shakl tayyor, tasdiqlanmagan ([07-siyosat](../../tashkilot/siyosatlar/07-gender-tengligi-va-inklyuziya.md), 3-ilova) | koordinatorda |
 | 8 | Ijara shartnomasi yoki yo'l masofasi — keyingi alohida ariza uchun | ixtiyoriy; ro'yxati [TEKSHIRILSIN] | — | noma'lum | yoshda, 3–5-fevral |
@@ -26,7 +26,7 @@ Hujjatlar yoshning o'zida turadi: assotsiatsiya faqat ko'radi, nusxa olmaydi.
 | 11 | Kurs taklifi: dastur, soat, narx | yosh tanlashi uchun | o'zbekcha | qolip tayyor (03, A) | markazda, 4-yanvar |
 | 12 | Narx hisobi va oddiy tinglovchi narxi | ichki, bo'lim so'rashi mumkin | jadval | misol tayyor (05) | markazda, 4-yanvar |
 | 13 | O'qituvchining malaka hujjati | ichki | nusxa | noma'lum | markazda |
-| 14 | Bino qulayligi varag'i | ichki | qog'oz | shakl tayyor (07-siyosat, 2-ilova) | koordinatorda, 6-yanvar |
+| 14 | Bino qulayligi varag'i | ichki | qog'oz | shakl tayyor (07-siyosat, 2-ilova) | koordinatorda, 4–6-yanvar |
 | 15 | Imo-ishora tili tarjimoni bilan kelishuv | tarjimon kerak bo'lsa | yozma | noma'lum | markazda, 5-fevralgacha |
 | 16 | Tuman bo'limi bilan shartnoma | 18-band [TEKSHIRILSIN] | bo'lim shakli | noma'lum | bo'limda, 3–5-fevral |
 | 17 | Davomat varag'i, hisob-faktura, yetakchi tavsiyasi | har oy majburiy (07) | qog'oz yoki elektron | shakli noma'lum | markaz, bo'lim |
@@ -48,9 +48,10 @@ Siyosatlar hali loyiha. Ularni boshqaruv organi to'liq tasdiqlashga ulgurmasa, 1
 ## Yuristga savollar
 
 1. Xabarnoma asosida ishlaydigan markaz «ta'lim faoliyatini yuritishga qonuniy huquqi bor» tashkilotmi (1-ilova, 2- va 16-bandlar)? Hujjatda yo'nalish qanday yozilishi kerak?
-2. Shartnoma subsidiya tayinlangandan keyin kuchga kirsa (4.1), arizaga xalaqit beradimi? 3.4-band (to'lov kechiksa, dars to'xtamaydi) markazga qanday majburiyat yuklaydi?
+2. Shartnoma subsidiya tayinlangandan keyin kuchga kirsa (4.1), arizaga xalaqit beradimi? 3.4-band (to'lov kechiksa, dars kamida ikki oy to'xtamaydi) markazga qanday majburiyat yuklaydi?
 3. 16–17 yoshli yosh shartnomani o'zi imzolaydimi yoki ota-ona roziligi kerakmi? Vasiysi bor katta yoshli odam uchun-chi? Imzo qo'yishi qiyin odam uchun ikki guvoh yetadimi?
 4. 18-banddagi 90 kun qaysi shartnomaga tegishli va qaysi kundan sanaladi?
 5. Vaucher bilan o'qigan yosh shu subsidiyani ham olsa bo'ladimi, aksincha-chi?
 6. Subsidiya yoshning nafaqasi, pensiyasi yoki oilasining Ijtimoiy reyestrdagi holatiga ta'sir qiladimi?
 7. 01-faylda yulduzcha (\*) bilan belgilangan talablarning band raqami qaysi?
+8. Markaz kursni boshlamasa yoki to'xtatsa, yosh qolgan pul bilan boshqa markazga o'ta oladimi? O'qish to'xtasa, pulni kim qaytaradi? Shartnomada «yurist tasdig'iga» belgili bandlar (03, B) to'g'rimi?

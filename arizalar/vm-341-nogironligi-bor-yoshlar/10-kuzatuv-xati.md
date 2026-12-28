@@ -1,6 +1,6 @@
 # Tuman yoshlar ishlari bo'limiga xat: qabul tartibi haqida savollar
 
-> **LOYIHA — YUBORILMAGAN.** Xatni faqat tashkilot rahbari o'zi yuboradi. Eng qulayi — 30-dekabrda avval qo'ng'iroq, keyin shu xat. Savollar qo'ng'iroq uchun ham yaraydi, muhimi 1–4-savol. Markazning shu qaror bo'yicha oldingi hujjatlaridan javobi topilganini o'chiring.
+> **LOYIHA — YUBORILMAGAN.**
 
 [EGASI TO'LDIRADI: sana va bo'limning to'liq nomi]
 
@@ -22,6 +22,9 @@ Yoshlarni noto'g'ri yo'naltirmaslik uchun quyidagi savollarga javob berishingizn
 6. Har oylik to'lov uchun markaz qaysi hujjatlarni, qaysi kungacha beradi? Mahalla yoshlar yetakchisi tavsiyasining shakli bormi: uni yosh yashaydigan mahalladagi yetakchi beradimi yoki markaz joylashgan mahalladagisi?
 7. Kursning bir qismi onlayn o'tsa bo'ladimi? Eng kam soat belgilanganmi?
 8. 500 o'rin hududlarga taqsimlanadimi? 2026-yilda o'rinlar qaysi sanada to'lgan? Bo'sh o'rin qolganini qayerdan bilish mumkin?
+9. Markaz kursni boshlamasa yoki to'xtatsa, yosh qolgan pul bilan boshqa markazga o'ta oladimi?
+10. O'qish to'xtasa, to'langan pulni kim qaytaradi?
+11. O'qish subsidiyasini olgan yosh keyin asbob-uskuna subsidiyasini ololmaydimi?
 
 Yoshlar bilan shartnomalar 7–8-yanvarda imzolanadi, shuning uchun javobni 6-yanvargacha, og'zaki bo'lsa ham, berishingizni so'raymiz. Nomzodlarning ismi va sog'lig'i haqidagi ma'lumotni bu xatda bermaymiz.
 

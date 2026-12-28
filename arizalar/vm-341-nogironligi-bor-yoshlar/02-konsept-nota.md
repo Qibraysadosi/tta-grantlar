@@ -1,9 +1,5 @@
 # Kursga o'qish: pulini davlat to'laydi
 
-> **Egasi uchun, bu qism chop etilmaydi.** Davlat konsept-nota so'ramaydi. Shuning uchun bu fayl — yoshlar va ota-onalarga beriladigan bir betlik tushuntirish (LOYIHA). Summalar TAXMINIY: bazaviy hisoblash miqdori o'zgarsa, 2-qadamdagi ikki son qayta yoziladi. Tarqatishdan oldin bo'lim javobi (10) va yurist fikri olinadi: hujjatlar ro'yxati hozircha taxmin. Varaqa Telegramda matn qilib yuboriladi: ekran o'qigich rasmdagi yozuvni o'qimaydi. Katta harfli va ovozli nusxasi ham tayyorlanadi.
-
----
-
 ## Bu qanday yordam
 
 Davlat nogironligi bor yoshlarning kurs pulini to'laydi. Kompyuter va dasturlash, kasb, chet tili yoki maktab fani kursini tanlash mumkin. Pulni o'quv markazi oladi. Siz markazga pul to'lamaysiz.
@@ -20,16 +16,16 @@ Arizalar 2027-yil 10-yanvardan, yakshanba kunidan qabul qilinadi. Butun mamlakat
 
 - Shu dasturdan o'qish puli yoki asbob-uskuna puli olgan odamga.
 - «Yoshlar daftari» jamg'armasidan kurs puli olgan odamga. Oliygoh kontrakti uchun olingan pul bunga kirmaydi.
-- Ruhiy kasallik yoki narkologiya bo'yicha tibbiy hisobda turgan odamga.
+- Ruhiy salomatlik yoki narkologiya bo'yicha tibbiy hisobda turgan odamga.
 
-Oxirgi shartni davlat qarori belgilagan. U odamga baho emas. Sizga tegishlimi yoki yo'qmi, bizga aytishingiz shart emas. Biz buni so'ramaymiz va yozib qo'ymaymiz. Shart sizga tegishli bo'lsa, «boshqa yo'l bormi?» deb so'rang. Sababini so'ramaymiz, boshqa bepul kursni birga qidiramiz.
+Bu shartlarni davlat qarori belgilagan, ular odamga baho emas. Birortasi to'g'ri kelmasa, qaysi biri ekanini aytmang. Biz ham so'ramaymiz va yozib qo'ymaymiz. Boshqa bepul kurslar ro'yxatini hammaga beramiz, sizga ham.
 
 «Yoshlar daftari»da tursangiz, kurs tanlashdan oldin bizga ayting. Til yoki maktab fani uchun pul berilmasligi mumkin.
 
 ## Nima qilasiz
 
-1. 6-yanvargacha bizga qo'ng'iroq qiling yoki yozing. Suhbat yarim soat. Telefonda ham bo'ladi.
-2. Kurs va markazni o'zingiz tanlang. Shoshilmang: bu davlat yordami bir marta beriladi. Kurs necha oyligini so'rang: davlat 12 oygacha to'laydi. Narxini ham so'rang. Kompyuter yoki kasb kursi oyiga 2 million 200 ming so'mdan oshmasin. Til yoki maktab fani kursi oyiga 1 million 320 ming so'mdan oshmasin. Oshsa, ariza rad etiladi.
+1. 6-yanvargacha bizga qo'ng'iroq qiling yoki yozing. Suhbat yarim soat. Telefonda ham bo'ladi. Portalda hisobingiz bo'lmasa, darrov ayting: uni oldindan ochish kerak.
+2. Kurs va markazni o'zingiz tanlang. Shoshilmang: bu davlat yordami bir marta beriladi. Uch oylik kurs olsangiz, qolgan oylar uchun keyin pul so'rab bo'lmaydi. Shuning uchun uzunroq kursni ham so'rang. Davlat 12 oygacha to'laydi. Lekin kurs, yo'l va ijara puli birga 22 million so'mdan oshmaydi. Narxini ham so'rang. Kompyuter yoki kasb kursi oyiga 2 million 200 ming so'mdan oshmasin. Til yoki maktab fani kursi oyiga 1 million 320 ming so'mdan oshmasin. Oshsa, ariza rad etiladi.
 3. 7 yoki 8-yanvarda markaz bilan shartnoma tuzing. Avval uni sizga o'qib beramiz yoki imo-ishora tilida tushuntiramiz.
 4. 10-yanvarda arizani o'zingiz topshiring. Uni uyda, davlat xizmatlari portalida topshirish mumkin. Xonamizga kelsangiz, yordam beramiz. Parolingizni hech kimga aytmang, bizga ham.
 5. Javobni kuting. U 15 ish kunida keladi: yanvar oxirida yoki fevral boshida. Rozilik kelsa, markaz birinchi dars kunini aytadi. Hamkor markazda u fevralga rejalangan.
@@ -43,10 +39,17 @@ Yoshingiz 16 ga to'lmagan bo'lsa, arizani ota-onangiz yoki qonuniy vakilingiz be
 - Markaz bilan tuzilgan shartnoma.
 - O'z telefoningiz. Portalga kirishda unga kod kelishi mumkin.
 
-Hujjatlaringizni faqat ko'ramiz, nusxa olmaymiz.
+Bu ro'yxat hozircha taxmin. O'zgarsa, sizga qayta yuboramiz.
+
+Hujjatlaringizning nusxasini olib qolmaymiz. Arizaga yuklash uchun skaner qilsak, faylni ko'z oldingizda o'chiramiz.
 
 ## Bilib qo'ying
 
+- Kurs joyi: [EGASI TO'LDIRADI: tuman; zinasiz kirish va mos hojatxona bormi, nima yo'q].
+- Shu dasturda asbob-uskuna uchun ham pul bor. Ikkalasi birga berilmaydi. Sizga qaysi biri kerakroq, avval o'ylab ko'ring.
+- Bu pul nafaqa yoki pensiyangizga ta'sir qiladimi, yuristdan so'rayapmiz. Javobini shartnomadan oldin aytamiz.
+- Rad javobi kelsa, hech kimga qarzdor bo'lmaysiz.
+- O'rin tugasa, qabul to'xtaydi. Keyingi qabul: 2028-yil 10-yanvar.
 - Yordamimiz bepul. Kimdir pul so'rasa, bermang va bizga ayting.
 - Assotsiatsiyamiz raisi hamkor o'quv markazi bilan bog'liq. Boshqa markazni tanlasangiz ham, xuddi shunday yordam beramiz.
 - Hamkor markazning kurslari 18 yoshdan 30 yoshgacha bo'lganlar uchun. Yoshi kichikroq bo'lsa, boshqa markaz topishga yordam beramiz.
@@ -55,3 +58,5 @@ Hujjatlaringizni faqat ko'ramiz, nusxa olmaymiz.
 - Yo'l va ijara puliga keyin alohida ariza beriladi. Bunga ham yordam beramiz.
 
 **Murojaat:** [EGASI TO'LDIRADI: telefon va yozish uchun manzil, faqat bosma nusxada]
+
+*LOYIHA. Summalar TAXMINIY: davlat me'yori o'zgarsa, ular ham o'zgaradi.*

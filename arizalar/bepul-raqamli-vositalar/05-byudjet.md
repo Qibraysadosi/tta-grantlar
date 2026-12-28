@@ -9,9 +9,9 @@
 | A3 | Zoom, one yearly licence: we pay half and save the same amount | licence-year | 1 | unknown | unknown | USD | price is not in the record [TEKSHIRILSIN] | TAXMINIY |
 | B1 | OpenAI: saving | seat-month | 24 | 5 | 120 | USD | 20 ÷ 0.8 = 25 without the discount; 25 − 20 = 5 | TAXMINIY |
 | B2 | Anthropic: saving, lowest estimate | seat-month | 24 | 5 | 120 | USD | 8 − 3 = 5, against its price for NGOs in other countries; the ordinary price is not in the record [TEKSHIRILSIN] | TAXMINIY |
-| B3 | GitHub Team: saving is the full price | seat-month | 24 | unknown | unknown | USD | free; 2 users × 12 months; price is not in the record [TEKSHIRILSIN] | TAXMINIY |
-| B4 | Slack Pro: saving is the full price | seat-month | 120 | unknown | unknown | USD | free up to 250 members; 10 members × 12 months; price is not in the record [TEKSHIRILSIN] | TAXMINIY |
-| B5 | Canva: saving is the full price | seat-month | 36 | unknown | unknown | USD | free up to 50 seats; 3 seats × 12 months; price is not in the record [TEKSHIRILSIN] | TAXMINIY |
+| B3 | GitHub Team: saving is the full price | seat-month | 24 | unknown | unknown | USD | free; 2 users × 12 months (sample number for the calculation); price is not in the record [TEKSHIRILSIN] | TAXMINIY |
+| B4 | Slack Pro: saving is the full price | seat-month | 120 | unknown | unknown | USD | free up to 250 members; 10 members × 12 months (sample number for the calculation); price is not in the record [TEKSHIRILSIN] | TAXMINIY |
+| B5 | Canva: saving is the full price | seat-month | 36 | unknown | unknown | USD | free up to 50 seats; 3 seats × 12 months (sample number for the calculation); price is not in the record [TEKSHIRILSIN] | TAXMINIY |
 | C1 | Lawyer, one meeting | day | 0.5 | 900,000 | 450,000 | UZS | price list N25; one meeting also serves the Google and Microsoft packages: count it once | TAXMINIY |
 | C2 | Responsible person, preparation and forms | hour | 8 | 40,000 | 320,000 | UZS | 480 minutes in 06; N02 ÷ 173 hours, rounded | TAXMINIY |
 
@@ -19,3 +19,4 @@
 - **A discount saves money only on something we would buy anyway.** If the count on day 1 (`06`) shows no need, the best saving is to skip the tool.
 - **Our own cost (C) is 770,000 soums, about 64 dollars.** Not priced: the chair's 4 hours, a certified translation if someone asks for it, moving the domain, teaching people to use the tools.
 - **Ask for the seats we need, not for the maximum.** Above 44 million soums (about 3,645 dollars) a year from one foreign source, prior agreement with the justice authority may be needed. For 50 Canva seats that is about 73 dollars per seat; for 3 seats, 1,215.
+- **Who pays:** [EGASI TO'LDIRADI: which funds of the association]. Yearly ceiling for all paid plans: [EGASI TO'LDIRADI: USD]. State social order money is not used unless its estimate has such a line ([risks](08-xavflar.md), risk 10).

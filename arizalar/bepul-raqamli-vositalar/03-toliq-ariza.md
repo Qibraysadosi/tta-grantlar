@@ -24,7 +24,7 @@
 | Person who applies | Shohrux Yerjanov, chair. For Slack this must be the owner of the workspace | Zoom, Slack |
 | Yearly budget | UZS [TAXMIN 90 · byudjet_2025] million for last year; [EGASI TO'LDIRADI: the same in US dollars]; Zoom's limit is 10 million dollars | Zoom |
 | Which of the six services we use now | [EGASI TO'LDIRADI: free or paid, renewal date] | Zoom: only new customers or at renewal |
-| Number of users (TAXMINIY) | AI assistant 2, Zoom 1 host, GitHub 2, Slack 10, Canva 3; [EGASI TO'LDIRADI: confirm or correct these numbers] | not named |
+| Number of users (TAXMINIY) | AI assistant 2, Zoom 1 host; GitHub, Slack and Canva: [EGASI TO'LDIRADI: number for each, after the day 1 count] | not named |
 
 ## B. Who we are
 
@@ -80,25 +80,25 @@
 
 **E3. Zoom, 50% discount** (278 characters)
 
-> We plan online seminars and consultations for NGOs in districts of Tashkent region that are far from Nurafshon. In the last 30 days we held [EGASI TO'LDIRADI: number of online meetings, people in the largest one]. One yearly licence with one host is enough. We know that the discount covers yearly payment only, and we are ready to pay the other half.
+> We plan online seminars and consultations for NGOs in districts of Tashkent region that are far from Nurafshon. In the last 30 days we held [EGASI TO'LDIRADI: number of online meetings, people in the largest one]. One yearly licence with one host is enough. We know that the discount covers yearly payment only; we will decide after we see the price.
 
-**E4. GitHub, free Team plan** (340 characters)
+**E4. GitHub, free Team plan** (337 characters)
 
-> We plan to keep the code of our website, uztira.uz, in the association's own GitHub organisation: every change will be recorded, and the code will stay with us when a developer leaves. The site is maintained by [EGASI TO'LDIRADI: staff member or contractor; where the code is kept now]. We ask for the Team plan for two people. The online course platform of our partner training centres is not part of this request.
+> We plan to keep the code of our website, uztira.uz, in the association's own GitHub organisation: every change will be recorded, and the code will stay with us when a developer leaves. The site is maintained by [EGASI TO'LDIRADI: staff member or contractor; where the code is kept now]. We ask for the Team plan for [EGASI TO'LDIRADI: number] people. The online course platform of our partner training centres is not part of this request.
 
-**E5. Slack, free Pro plan** (276 characters)
+**E5. Slack, free Pro plan** (264 characters)
 
-> We plan to keep the association's work in separate channels (projects, reports, seminars), so that a decision can be found later and stays with us when a person leaves. Today the team writes in [EGASI TO'LDIRADI: which chat; what is hard to find or control there]. We ask for the Pro plan for about ten people, far below the limit of 250 members.
+> We plan to keep the association's work in separate channels (projects, reports, seminars), so that a decision can be found later and stays with us when a person leaves. Today the team writes in [EGASI TO'LDIRADI: which chat; what is hard to find or control there]. We ask for the Pro plan for [EGASI TO'LDIRADI: number] people, within the limit of 250 members.
 
-**E6. Canva, free nonprofit plan** (295 characters)
+**E6. Canva, free nonprofit plan** (289 characters)
 
-> We plan to use Canva for seminar announcements, social media posts and slides in one visual style. In the last 30 days we made [EGASI TO'LDIRADI: number] such items. We ask for three seats for our own staff, not for the full fifty. Learners, visitors of the coworking centre and partner training centres will not use them.
+> We plan to use Canva for seminar announcements, social media posts and slides in one visual style. In the last 30 days we made [EGASI TO'LDIRADI: number] such items. We ask for [EGASI TO'LDIRADI: number] seats for our own staff, not for the full fifty. Learners, visitors of the coworking centre and partner training centres will not use them.
 
 ## F. Likely questions
 
-**F1. Are you a trade, professional or membership association?** (356 characters)
+**F1. Are you a trade, professional or membership association?** (296 characters)
 
-> "Association" is our legal form as an NGO. We have [TAXMIN 15 · azolar_soni] members. [EGASI TO'LDIRADI: who our members are and what membership gives them] We believe we are not a trade or professional body: the work we can document serves the public. In 2026 the Tashkent region administration commissioned our regional branch to open a coworking centre for NGOs, young people and civil society institutions (ngo.gov.uz/contests/social-orders/118).
+> "Association" is our legal form as an NGO. We have [TAXMIN 15 · azolar_soni] members. [EGASI TO'LDIRADI: who our members are and what membership gives them] Our main documented work is public: in 2026 the Tashkent region administration commissioned our regional branch to open a coworking centre for NGOs, young people and civil society institutions (ngo.gov.uz/contests/social-orders/118).
 
 *Send this only if the charter supports it. If the charter puts the members' business or professional interests first, do not apply to Zoom or Canva.*
 
@@ -122,9 +122,9 @@
 
 > Only people who work for or lead the association itself. Each seat will have one named user. Learners, visitors of the coworking centre and the partner training centres that our chair manages or is linked to will not get seats. Every quarter we will compare the list of users with our staff list and give back seats that are not used.
 
-**F6. What proves your non-profit status?** (258 characters)
+**F6. What proves your non-profit status?** (223 characters)
 
-> Our state registration certificate, issued by the justice authority of Uzbekistan. We can add the charter and English translations. We do not have US 501(c)(3) status and do not claim it; we ask you to assess the certificate as its equivalent in our country.
+> Our state registration certificate, issued by [EGASI TO'LDIRADI: issuing body exactly as written on the certificate]. We can add the charter and English translations. We do not have US 501(c)(3) status and do not claim it; we ask you to assess the certificate as its equivalent in our country.
 
 *Only if a form asks about data protection.*
 

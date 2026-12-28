@@ -4,9 +4,9 @@ Maqsadlar TAXMINIY. Oylar pul tushgan oydan sanaladi. «Mas'ul» — assotsiatsi
 
 | № | Nima sanaladi | Hozir | Maqsad | Qachon | Kim va nima bilan |
 |---|---|---|---|---|---|
-| 1 | Hujjati bor, ishlayotgan ayollar | 0 | 3 | 2-oy oxiri, 6-oy | mas'ul, ish hujjatini ko'radi |
+| 1 | Ish hujjati bor ayollar | 0 | 3 | 2-oyning birinchi haftasi, amaliyotdan oldin; 6-oy | mas'ul, ish hujjatini ko'radi |
 | 2 | Haftasiga kamida 25 soat ishlayotganlar | 0 | 3 | 3-oydan har oy | faol, ish vaqti daftari |
-| 3 | O'z amaliyot soatlarini tugatib, sinovdan o'tganlar | 0 | 3 | 2-oy | ikki usta, sinov varag'i |
+| 3 | O'z amaliyot soatlarini tugatib, sinovdan o'tganlar | 0 | 3 | 2-oy oxiri | ikki usta, sinov varag'i |
 | 4 | Salon mijozlari, oyiga | 0 | 132; 198 | 3–5-oylar; 6-oy | ayollar, mijozlar daftari |
 | 5 | Kasbi yo'q ayolning mijozlari, oyiga | 0 | 44 | 6-oy | ayolning o'zi, mijozlar daftari |
 | 6 | Bir ayolning oylik soliqdan oldingi daromadi, uch ayol o'rtachasi, mln so'm | tanlashda so'raladi | 1,56; 1,76 | 3–5-oylar; 6-oy | ayolning o'zi, kirim-chiqim daftari |

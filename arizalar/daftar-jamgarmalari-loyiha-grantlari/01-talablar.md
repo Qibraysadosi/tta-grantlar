@@ -27,7 +27,7 @@ Hudud (taxmin): Nurafshon shahri olindi, chunki assotsiatsiyaning viloyat bo'lin
 
 | Bo'lim | Chegara | Qaysi faylda |
 |---|---|---|
-| Loyiha va kutilgan natija tavsifi | yozilmagan; qisqa bo'lgani ma'qul, uni faol o'qiydi | 03: A qism — uch betgacha (A4, 11 o'lchamli shrift), B namunasi — bir bet |
+| Loyiha va kutilgan natija tavsifi | yozilmagan; qisqa bo'lgani ma'qul, uni faol o'qiydi | 03: A qism — 1 000 so'zgacha, uch betdan oshmaydi (A4, 11 o'lchamli shrift); B namunasi — bir bet |
 | Smeta | 60 BHM | 05 (A); 09, 2-shakl (B) |
 | Platformaga kiritiladigan matn | noma'lum; 2026-yilda uni faolning o'zi kiritgan | 02, 500 belgigacha |
 
@@ -40,13 +40,14 @@ Ball yo'q. Birinchi navbat — ishsiz (ayniqsa qishloqda bola qarayotgan), chet 
 | Kambag'al oiladagi ayolga doimiy ish | 1 | uch ayolning ahvoli bittadan qatorda, faol tasdig'i bilan |
 | Bor mablag', dastgoh va jihoz | 2 | bepul xona, ayollarning o'z asbobi |
 | Mahalla ixtisosi, dolzarblik, daromad | 3 | qo'shnilar so'rovi; ixtisos boshqa bo'lsa, eng yaqin salongacha masofa |
-| Tashabbuskor tajribasi | 4 | kovorking hisoboti, ustalarning tajribasi |
+| Tashabbuskor tajribasi | 4 | kovorking hisoboti, ustalarning tajribasi; mas'ulning tajribasi — taxminiy, aniqlanadi |
 | Mehnat sharoiti va munosib haq | 5 | xona rasmi, ish vaqti |
 | Malakasi past ayolni o'rgatish | 6 | ustalarning yozma roziligi |
 
 ## Byudjet qoidalari
 
 - Eng ko'pi 60 BHM. O'z hissa va ma'muriy ulush haqida talab ko'rinmadi.
+- O'qitishga pul faqat ishga olingan ayollar uchun beriladi. Shuning uchun avval ish hujjati, keyin amaliyot (06, 3-bo'lim, 2-oy).
 - Pul nimaga berilmasligi va ish o'rni necha oy saqlanishi yozilmagan. Loyihada 12 oyni o'zimiz belgiladik.
 - Natija chiqmasa pul qaytarilishi haqida alohida band ko'rinmadi. Sarfni Davlat moliyaviy nazorati inspeksiyasi tekshiradi (nizom, 22–23-bandlar).
 
@@ -58,7 +59,7 @@ Nizomda «ish bilan ta'minlash» qaysi hujjat bilan tasdiqlanishi aytilmagan.
 |---|---|---|
 | Ayol kimga ishlaydi | A da assotsiatsiyaga, B da tashabbuskor ayolga | o'ziga |
 | Mijoz puli | ish beruvchiga tushadi, u har oy ish haqi to'laydi | ayolning o'zida qoladi |
-| Qiyin joyi | mijoz kam oyda ham ish haqi kerak, smetada bunga pul yo'q | bo'lim buni «ish bilan ta'minlash» deb tan oladimi, noma'lum |
+| Qiyin joyi | amaliyot oyida ham, mijoz kam oyda ham ish haqi kerak, smetada bunga pul yo'q | bo'lim buni «ish bilan ta'minlash» deb tan oladimi, noma'lum |
 | Kimdan so'raladi | yurist, buxgalter | tuman bo'limi, buxgalter |
 
 Smeta ikkinchi yo'lga tuzilgan (taxmin): unda ish haqi puli kerak emas.
@@ -72,6 +73,8 @@ Smeta ikkinchi yo'lga tuzilgan (taxmin): unda ish haqi puli kerak emas.
 3. **Buxgalterga.** Grantga olingan 18 600 000 so'mlik jihozni (A1–A5, B1–B3) ayollarga bepul foydalanishga bersak yoki 12 oydan keyin o'tkazsak, assotsiatsiya va ayol qanday soliq to'laydi, qanday hisobot beradi?
 
 Javoblar: [EGASI TO'LDIRADI: yurist javobi, sanasi]; [EGASI TO'LDIRADI: buxgalter javobi, sanasi]. 22-yanvargacha javob bo'lmasa, A topshirilmaydi.
+
+**B yo'l uchun:** 09 dagi kelishuv qog'ozi 4-yanvarda yuristga beriladi, javob 14-yanvargacha kerak: ayollar uni shu kuni imzolaydi. Tekin olingan jihozning solig'ini ayol tuman soliq idorasidan so'raydi (09).
 
 ## Shakl ko'rinmagan joylar
 

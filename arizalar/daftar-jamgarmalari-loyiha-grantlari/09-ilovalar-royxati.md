@@ -4,28 +4,36 @@ Nizom faqat ikki hujjatni so'raydi: loyiha tavsifi va smeta (1- va 2-qator). Qol
 
 | № | Hujjat | Talab | Kimga | Holat | Qayerdan olinadi |
 |---|---|---|---|---|---|
-| 1 | Loyiha va kutilgan natija tavsifi | majburiy | A, B | matn tayyor, to'ldiriladi | A — 03; B — 1-shakl |
-| 2 | Smeta | majburiy | A, B | taxminiy tayyor, narx tasdiqlanadi | A — 05; B — 2-shakl |
+| 1 | Loyiha va kutilgan natija tavsifi | majburiy | A, B | matn tayyor, to'ldiriladi | A — 03, A qism; B — 1-shakl |
+| 2 | Smeta | majburiy | A, B | taxminiy tayyor, narx tasdiqlanadi | A — 05, qaysi qismi berilishi fayl boshida; B — 2-shakl |
 | 3 | Qo'shnilar so'rovi | tavsiya | A, B | yo'q | 3-shakl |
 | 4 | Do'kon narxlari | tavsiya | A, B | yo'q | A — uchta, B — ikkita do'kon |
 | 5 | Xona egasining yozma roziligi, 12 oyga | tavsiya | A, B | yo'q | xona egasi |
-| 6 | Uch ayolning yozma roziligi; B da jihozdan birga foydalanish kelishuvi ham | tavsiya | A, B | yo'q | B — 1-shakl oxiridagi imzolar va alohida bir qog'oz |
+| 6 | Uch ayolning yozma roziligi; B da jihozdan birga foydalanish kelishuvi ham | tavsiya | A, B | yo'q | B — 1-shakl oxiridagi imzolar va kelishuv qog'ozi (fayl oxirida) |
 | 7 | Kurs guvohnomasi nusxasi | tavsiya | kasbi bor ayollar | noma'lum | ayolning o'zida |
 | 8 | Ro'yxatdan o'tganlik guvohnomasi va ustav nusxasi | so'ralmagan, shartnomada kerak bo'lishi mumkin | A | noma'lum | egasida |
 | 9 | Bank hisobvarag'i | shartnoma uchun, pul shu yerga o'tadi | A | [EGASI TO'LDIRADI: bor yoki yo'q; raqami yozilmaydi] | bank |
 | 10 | Boshqaruv organi qarori | o'z tartibimiz | A | yo'q | 22-yanvar, 06 |
+| 11 | Oylar bo'yicha ish rejasi | tavsiya | A | tayyor | 06, 3-bo'lim |
 
 # Ayol uchun shakllar (B yo'l)
 
-Chop etib, qo'lda to'ldiriladi. To'ldirilgan nusxa repoga qo'yilmaydi: unda ism va manzil bor. Qanday yozish namunasi — 03, B qism.
+> **Maslahatchiga.** Ayolga pastdagi hamma narsa (uch shakl va kelishuv qog'ozi) va 03 dagi namuna chop etib beriladi, u qo'lda to'ldiradi. Yurist kelishuv qog'ozini o'qigach, undagi «TEKSHIRILSIN» belgisi o'chiriladi. To'ldirilgan nusxa repoga qo'yilmaydi: unda ism va manzil bor.
 
 **Boshlashdan oldin bilib qo'ying**
 
 - Loyiha sizniki. Assotsiatsiya bepul maslahat beradi, haq va ulush olmaydi, yutishni va'da qilmaydi.
 - Yutsangiz, pul emas, jihoz, xomashyo yoki xizmat olib beriladi.
-- Rasmiy ro'yxatdan o'tishdan oldin ikki narsani so'rang: qancha soliq to'laysiz (tuman soliq idorasi) va bu oila nafaqasiga ta'sir qiladimi (mahalla ijtimoiy xodimi).
-- Jihoz loyiha bergan ayolniki bo'ladi. Shuning uchun uchalangiz oldindan bir qog'ozga yozib, imzo qo'ying: hamma 12 oy jihozdan bepul foydalanadi; kim ketsa, o'rniga shu mahalladan boshqa ayol olinadi.
+- Rasmiy ro'yxatdan o'tishdan oldin uch narsani so'rang: qancha soliq to'laysiz (tuman soliq idorasi); bu oila nafaqasiga ta'sir qiladimi (mahalla ijtimoiy xodimi); jihoz tekin berilgani uchun soliq yoki hisobot bormi (tuman soliq idorasi).
+- Yutsangiz, avval ish hujjatingiz rasmiylashadi, keyin ustalar bilan mashq boshlanadi. Birinchi ikki oyda daromad bo'lmaydi.
+- Jihoz loyiha bergan ayolniki bo'ladi. Shuning uchun uchalangiz oldindan kelishuv qog'ozini imzolang (matni oxirida): hamma 12 oy jihozdan bepul foydalanadi; kim ketsa, o'rniga shu mahalladan boshqa ayol olinadi.
 - Assotsiatsiya raisi ayrim o'quv markazlari bilan bog'liq. Siz u yerda o'qigan bo'lsangiz ham, loyihadan markazga pul o'tmaydi va sizdan evaziga hech narsa so'ralmaydi.
+
+**Qanday topshirasiz**
+
+1. Ikki nusxa tayyorlang. 1-shakl (loyiha) va 2-shakl (smeta) majburiy; 3-shakl, do'kon narxlari va xona roziligini qo'shing.
+2. 26- yoki 27-yanvarda mahallangizdagi xotin-qizlar faoliga bering. O'z nusxangizga sana va imzo qo'ydiring.
+3. 28-yanvarda faoldan so'rang: loyiha platformaga kiritildimi. Raqamini yozib oling. Oxirgi kun — 29-yanvar, juma.
 
 ## 1-shakl. Loyiha, bir bet
 
@@ -38,7 +46,7 @@ Chop etib, qo'lda to'ldiriladi. To'ldirilgan nusxa repoga qo'yilmaydi: unda ism 
 | 3. Mahalla ixtisosi, mijoz va daromad (3-shakldan) | ____<br><br><br><br> |
 | 4. Tajribam: qayerda o'rgandim, qancha ishladim | ____<br><br><br> |
 | 5. Ish sharoiti: vaqt, tozalik, xavfsizlik, kim qancha oladi, ish qaysi hujjat bilan rasmiy bo'ladi | ____<br><br><br> |
-| 6. Kasbi yo'q ayolni kim va qanday o'rgatadi? | ____<br><br><br> |
+| 6. Kasbi yo'q ayolni ishga olgach, kim va qanday o'rgatadi? | ____<br><br><br> |
 | Kutilgan natija: 2, 6 va 12 oydan keyin | ____<br><br><br> |
 | Nima so'rayman: 2-shakldagi jihoz, xomashyo va xizmat, jami so'm | ____ |
 | Kim yordam berdi | UZTIRA assotsiatsiyasi shaklni to'ldirishda bepul maslahat berdi, loyihadan haq, ulush yoki jihoz olmaydi. Uning raisi men o'qigan markaz bilan bog'liq: ha / yo'q |
@@ -46,7 +54,7 @@ Chop etib, qo'lda to'ldiriladi. To'ldirilgan nusxa repoga qo'yilmaydi: unda ism 
 
 ## 2-shakl. Smeta: pul emas, narsa va xizmat
 
-Narxlar TAXMINIY: ikki do'kondan so'rab, o'z narxingizni yozing. O'zingizda bor narsani o'chiring. Jami 26 400 000 so'mdan oshmasin.
+Narxlar TAXMINIY: ikki do'kondan so'rab, o'z narxingizni yozing. O'zingizda bor narsani o'chiring. Jami 26 400 000 so'mdan oshmasin. Oshsa, shu tartibda qisqartiring: varaqa (15-qator), bir oylik xomashyo (16-qatorda 396 o'rniga 264 mijoz), mashq uchun xomashyo (17-qator).
 
 | № | Nima kerak | Soni | Bittasi, so'm | Jami, so'm | 1-do'kon | 2-do'kon |
 |---|----------------------------|-----|---------|---------|---------|---------|
@@ -100,3 +108,11 @@ O'nta xonadonga boring, har biridan bitta ayolga to'rt savol bering. Ism yozilma
 | **G. Qoladi, soliqdan oldin = C − D − E − F** | **1 762 000** | ____ |
 
 **Qoida.** A soni B dan kamida 20 foiz ko'p bo'lsin: 198 uchun — 238. Kam bo'lsa, shu holicha topshirmang: xizmat turini yoki narxni o'zgartiring. Yarmini olamiz, chunki aytgan odamning hammasi kelavermaydi, bir qismi o'z salonida qoladi (taxmin).
+
+So'rovdan oldin faoldan mahallangizdagi xonadonlar sonini bilib oling: ____. 1 000 xonadonda 10 tadan kamida 5 tasi, 800 xonadonda kamida 6 tasi «ha» deyishi va shunchasi hozir ham oyiga bir marta salonga borishi kerak.
+
+## Kelishuv qog'ozi: jihozdan birga foydalanish
+
+Biz, ____ mahallasida yashaydigan uch ayol: ____, ____, ____. Loyiha yutsa, jihoz ____ nomiga olinadi. Uchalamiz undan 12 oy bepul foydalanamiz. Jihoz sotilmaydi, mahalladan olib chiqilmaydi. Kim ketsa, o'rniga shu mahalladan boshqa ayol olinadi.
+
+Sana va uch imzo: ____ [TEKSHIRILSIN: matnini yuristdan].

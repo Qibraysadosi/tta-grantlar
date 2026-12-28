@@ -1,0 +1,75 @@
+{
+  "ball": 67,
+  "hukm": "otmadi",
+  "mezonlar": {
+    "moslik": 17,
+    "muammo": 7,
+    "yondashuv": 15,
+    "salohiyat": 4,
+    "tasir": 10,
+    "byudjet": 7,
+    "monitoring": 4,
+    "shakl": 3
+  },
+  "majburiy": {
+    "faktlar": true,
+    "statistika": true,
+    "byudjet_belgisi": true,
+    "shakl": true
+  },
+  "kuchli_tomonlar": [
+    "Nomsizlik tiklangan: 02, 03 ning A qismi va 04–08 da tashkilot nomi, sayti, rahbari, ro'yxatdan o'tgan yili, viloyat bo'linmasi, davlat buyurtmasi va ochilgan obyekt yo'q. Rais bilan bog'liq markazlar ochiq aytilgan va cheklangan.",
+    "Nizomdagi ikkala eng kam natijaga (7.2 va 10.5) bitta tuzilma javob beradi; qishloq, kam ta'minlangan va nogironligi bor ayollarga joy ajratilgan.",
+    "Zo'ravonlik bo'yicha chegara va xavfsizlik tartibi puxta: faqat yo'naltirish, hamkorsiz mashg'ulot boshlanmaydi, javob bo'lmaganda va jamoa ustidan shikoyatda nima qilinishi yozilgan (08).",
+    "Byudjet: 20 satr skript bilan tekshirildi, md va csv bir xil; 94 490 000 so'm = 7 828 dollar (00, 02, 03, 10 da mos); mentor 6 × 28 = 168 soat, yurist 44, mutaxassis 36, jami 274 soat; chegaradan 2,2 foiz past.",
+    "Natija o'lchovi halol: oldingi buyurtmasi bor ayol faqat ikki baravar o'ssa sanaladi, tasodifiy 15 ayol qayta tekshiriladi, javobsiz ayol natijasiz hisoblanadi (07).",
+    "Raqamlar (42 va 8,8; 34 foiz; korxonalar 34 foiz; 7,1 mln so'm) statistika bankiga mos; mentor samarasi taxmin deb atalgan."
+  ],
+  "zaif_tomonlar": [
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "A5: 2.1 jadvali 8-uchrashuv va 2.3; 06-ish-rejasi.md, M6 va M8 qatorlari",
+      "muammo": "Ichki ziddiyat: guruh yetakchilari oxirgi, 8-uchrashuvda saylanadi, 2.3 esa ular o'sha oxirgi uchrashuvni mentor bilan tayyorlaydi deydi. Demak yetakchilar tayyorgarliksiz qoladi: «ayollar yetakchiligi» mavzusi (maqsadga moslik) va grantdan keyin guruhlarning yashashi zaiflashadi.",
+      "tavsiya": "2.1, 4-qator: «Getting paid: phone payments, scams, a simple ledger, keeping control of my own money; half-way check; the group chooses two leaders». 8-qator: «My plan for three months; the leaders run part of the meeting».\n2.3: «**2.3 Group leaders and open materials.** At the fourth meeting each group chooses two leaders, 12 women in all. With the mentor's support they open meetings 5 to 8, run part of the last one and agree where and how often the group will meet afterwards. The workbook, the session plan and the three forms are published free of charge.»\n06: M6 ga «groups choose 12 leaders» qo'shiladi, M8 dan olinadi."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "A5, 2.2, oxiridan oldingi gaplar (ish beruvchilarga borish); A4, 4-ko'rsatkich",
+      "muammo": "40 norasmiy ishlovchidan 12 tasi yozma shart olishi kerak, lekin ish beruvchi tomonda hech qanday ish yo'q: ayol bitta o'zi so'raydi. Baholovchi bu maqsadni asossiz deb ko'radi. Koordinatorning 8 kunlik tashriflari faqat ish izlayotganlar uchun.",
+      "tavsiya": "2.2, «...with a list of the skills on offer, without names.» dan keyin: «At each visit the coordinator also leaves the simple service agreement and the employment-contract checklist and explains why written terms protect both sides. No participant is named and no employer is approached about a particular woman without her consent.»"
+    },
+    {
+      "fayl": "07-monitoring.md",
+      "joy": "«Half-way check» birinchi gapi va «Use of findings», M9–M10 bandi; 05, B3 asosi",
+      "muammo": "Yarim yo'l tekshiruvida va M9–M10 muhokamasida mentorlar qatnashadi, lekin 28 soatlik hisobda (2+10+4+10+2) bunga soat yo'q: yo haqsiz ish, yo bajarilmaydi.",
+      "tavsiya": "Summa o'zgarmaydi. Half-way check: «At the end of M6 the coordinator and the lawyer look at the numbers so far, using the notes each mentor hands in at meeting 4: attendance, offers made, ...».\nUse of findings: «M9 and M10: the coordinator collects the mentors' and leaders' notes made at the last meeting, and a two-page note says what worked, what did not, and what it cost. It is published with the workbook.»"
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "Tepadagi «ESTIMATE» izohi (3-qator); «Basis» ustuni va 05-byudjet.csv",
+      "muammo": "Nomsiz to'plamdagi byudjetda ichki fayl yo'li (`shablonlar/narxlar.md`) va ichki narx kodlari turibdi. Repo ochiq: yo'l UNDP shakliga ko'chib qolsa, tashkilot topilishi mumkin; kodlar donorga hech narsa demaydi.",
+      "tavsiya": "Izoh: «> **ESTIMATE — TAXMINIY.** Every figure below is a planning estimate and must be confirmed by written price offers before submission. No supplier has quoted any of these prices yet.»\n«Basis» ustunida UNDP shakliga «price list N..» o'rniga «estimate» yoziladi; kodlar faqat ichki csv da qolishi mumkin."
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "A14, «What stops» xatboshisidan oldin",
+      "muammo": "Grantdan keyin guruhlarga hech kim majburiyat olmagan; «groups that want to go on» faqat ayollarning o'ziga tashlangan, holbuki 7-ko'rsatkich (6 guruhdan 4 tasi) shunga bog'liq. Ta'sir va barqarorlik ballini pasaytiradi.",
+      "tavsiya": "Egasi rozi bo'lsa: «**After the grant the applicant will**, at its own cost, call the 12 leaders in months 11 and 12 and help a group that has stopped meeting to find a free place: [EGASI TO'LDIRADI: who does this, unpaid]. This promises no money and no paid mentor.»"
+    }
+  ],
+  "egasidan_kerak": [
+    "Ayollar daromadi bo'yicha besh yillik loyihalar: yil, ayollar soni, natija, hujjat (03, A9 va B2). Nizom sharti; bo'lmasa o'z nomidan topshirilmaydi (01, «Zaxira yo'l»). Salohiyat +4.",
+    "Ixtisoslashgan hamkorning imzolangan xati (03, B4). Busiz topshirilmaydi. Salohiyat +1, yondashuv +1.",
+    "Tuman, uch mahalla va tanlash sababi; kamida 10 ayol bilan suhbat (03, A2). Moslik +1, muammo +2.",
+    "10 tadbirkor javobi: eng ko'p so'raladigan uch xizmat, narxlar, bo'sh ish o'rinlari (03, A6). Yondashuv +1.",
+    "Koordinator, yurist, hisobchi: tajriba yillari va ikkitadan natija, ismsiz (03, A10; TAXMIN 3 va 6 ball bermaydi). Salohiyat +1.",
+    "Boshqaruv organi, mustaqil a'zolar, Himoya mas'uli va o'rinbosari, siyosatlar tasdiqlangan sana (03, B3). Salohiyat +1.",
+    "Bandlik bo'limi xati: taklif, vakansiya va loyihadan keyin materiallarni ishlatish (03, B4). Ta'sir +1.",
+    "Uchta xona va yozma narx takliflari (03, B4; 05). Xonalar 14,4 mln so'm (15 foiz): bepul yoki arzonligi ko'rsatilsa, byudjet +1.",
+    "UNDPning yozma javobi (assotsiatsiya shakli, til, 7.2 yoki 10.5) va yurist javobi (09). Ball qo'shmaydi, lekin busiz ariza ko'rilmasligi mumkin.",
+    "Ustav bandlari, oldingi grantlar, xodim va tushum sonlari, kovorking holati (03, B1–B2); haqsiz ishlarni kim qilishi (05). Alohida ball qo'shmaydi.",
+    "Umumiy hisob: hozir 67 → faqat matn tuzatilsa 70 → faqat egasi ma'lumoti to'ldirilsa 81 → ikkalasi 84. Matnning o'zi 75 ga yetkazmaydi. 5 yillik tajriba topilmasa, ikkalasi bilan 80, lekin ariza o'z nomidan shartga to'g'ri kelmaydi."
+  ],
+  "tekshirilgan": "2026-12-29",
+  "urinish": 2
+}

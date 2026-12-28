@@ -15,7 +15,7 @@
 
 **Kim bilan.** Kursni hamkor o'quv markazi o'tadi, u assotsiatsiya raisi bilan bog'liq. Shuning uchun har yoshga kamida ikki boshqa markaz ham ko'rsatiladi va u qaysi birini tanlasa ham, yordam bir xil bo'ladi.
 
-**Kim nimaga qodir.** Hamkor markaz nogironligi bor 18–30 yoshlilarga sun'iy intellekt va ingliz tilini shu qaror asosida o'rgatadi ([faktlar](../../tashkilot/faktlar.yaml)): [EGASI TO'LDIRADI: qaysi yildan beri, necha kishi o'qigan, nechtasi tugatgan]. Undagi oldingi shartnoma va to'lov hujjatlari 10-fayldagi savollarning bir qismiga javob berishi mumkin, shuning uchun avval shular ko'riladi. Assotsiatsiyada nogironligi bor odamlar bilan ishlash tajribasi ko'rsatilmagan: u dars bermaydi, faqat tushuntirish va ariza kunini tashkil qiladi.
+**Kim nimaga qodir.** Hamkor markaz nogironligi bor 18–30 yoshlilarga sun'iy intellekt va ingliz tilini shu qaror asosida o'rgatadi ([faktlar](../../tashkilot/faktlar.yaml)): [EGASI TO'LDIRADI: qaysi yildan beri, necha kishi o'qigan, nechtasi tugatgan]. Undagi oldingi shartnoma va to'lov hujjatlari 10-fayldagi savollarning bir qismiga javob berishi mumkin, shuning uchun avval shular ko'riladi. Assotsiatsiyada nogironligi bor odamlar bilan ishlash tajribasi ko'rsatilmagan: u dars bermaydi, faqat tushuntirish va ariza kunini tashkil qiladi. Joy va tadbir tashkil qilish tajribasi bor: assotsiatsiyaning Toshkent viloyati bo'linmasi 2026-yil 19-avgustdagi 01-10/90-son qaror bilan davlat ijtimoiy buyurtmasini olgan, Nurafshondagi «Hamkorlik maydoni» kovorkingi 29-sentabrda ochilgan.
 
 **Yosh chegarasi.** Davlat 14–30 yoshdagilarga to'laydi, markazning kurslari esa 18–30 yoshlilarga mo'ljallangan. Bolalarni himoya qilish tartibi ([loyihasi](../../tashkilot/siyosatlar/05-bolalar-va-zaif-guruhlar-himoyasi.md)) tasdiqlanib, ishlay boshlaguncha 14–17 yoshli nomzodga boshqa markaz topishda yordam beriladi (taxmin, qaror egasiniki).
 
@@ -35,7 +35,7 @@ Markaz to'ldiradi, imzodan oldin yoshga beriladi. Ikki namuna bor: sun'iy intell
 | Soat | 40 dars × 3 = 120 akademik soat, oyiga 40 | 40 dars × 3 = 120, oyiga 40 |
 | Boshlanishi | 2027-yil 8-fevral, dushanba (taxmin), subsidiya tayinlangach | shunday |
 | Jadval | haftasiga 3 dars, ayrim haftalarda 4; vaqti tinglovchilar bilan kelishiladi | shunday |
-| Guruh | 12 kishi, ko'pi bilan 15 | shunday |
+| Guruh | aralash (subsidiyali va oddiy tinglovchilar), ko'pi bilan 15; subsidiyali 11 va undan ko'p bo'lsa, alohida guruh | 12 kishi, ko'pi bilan 15 |
 | Shakl | xonada; uydan ulanish — faqat bo'lim ruxsat bersa (10, 7-savol) | shunday |
 | Oylik narx, so'm | [MARKAZ TO'LDIRADI: ko'pi bilan 2 200 000] | [MARKAZ TO'LDIRADI: ko'pi bilan 1 320 000] |
 | Uch oylik narx, so'm | oylik × 3, ko'pi bilan 6 600 000 | oylik × 3, ko'pi bilan 3 960 000 |
@@ -74,7 +74,18 @@ Topshiriq odamga moslanadi: ko'rmaydigan tinglovchi 4-modulda rasm o'rniga ovozl
 2. Oddiy tinglovchi to'laydigan narxdan yuqori bo'lsa, farqi yozma asoslanadi: tarjimon, kichik guruh, moslashtirilgan material.
 3. Bir guruhdagi hamma yoshga bir xil narx yoziladi. Tarjimon kerak bo'lgan yoshning narxi oshirilmaydi.
 4. Chegara imzo kuni qayta tekshiriladi: bazaviy hisoblash miqdori (BHM) o'zgargan bo'lishi mumkin.
-5. Kurs uzunligini yosh tanlaydi. Davlat 12 oygacha, lekin bir odamga bir marta to'laydi: 3 oylik kursni olgan yosh qolgan oylardan keyin foydalana olmaydi. Shuning uchun markaz, imkoni bo'lsa, 6 oylik variantni ham ko'rsatadi (240 soat, IT — ko'pi bilan 13,2 mln, til — 7,92 mln so'm). U markazga ko'proq pul keltiradi, shu sabab nega uzunroq kerakligi yozma tushuntiriladi.
+5. Kurs uzunligini yosh tanlaydi. Davlat 12 oygacha, lekin bir odamga bir marta to'laydi: 3 oylik kursni olgan yosh qolgan oylardan keyin foydalana olmaydi. Shuning uchun markaz, imkoni bo'lsa, 6 oylik variantni ham ko'rsatadi (240 soat, IT — ko'pi bilan 13,2 mln, til — 7,92 mln so'm). U markazga ko'proq pul keltiradi, shu sabab nega uzunroq kerakligi yozma tushuntiriladi. Buni yoshga markaz emas, koordinator tushuntiradi.
+
+Chegara narxida solishtirish (mln so'm, TAXMINIY):
+
+| Kurs | 3 oy | 6 oy | 10 oy |
+|---|---|---|---|
+| IT, kasb (oyiga 2,2): davlat to'laydi | 6,6 | 13,2 | 22,0 |
+| shunda yo'l va ijaraga qoladi | 15,4 | 8,8 | 0 |
+| Til, maktab fani (oyiga 1,32): davlat to'laydi | 3,96 | 7,92 | 13,2 |
+| shunda yo'l va ijaraga qoladi | 18,04 | 14,08 | 8,8 |
+
+Bir yoshga kurs, yo'l va ijara puli birga 22 mln so'mdan oshmaydi. Uzun kursda bir martalik imkon to'liqroq ishlatiladi. Qatnov qiyin bo'lsa yoki yo'l va ijara puli ko'p kerak bo'lsa, qisqaroq kurs to'g'riroq bo'lishi mumkin.
 
 ### A5. Yosh solishtirishi uchun varaq
 
@@ -93,7 +104,7 @@ Boshqa markazlar: [EGASI TO'LDIRADI: shu shaharda IT yoki til o'qitadigan kamida
 
 ## B. Shartnoma namunasi
 
-> **LOYIHA — yurist tekshiradi.** Yurist ko'rmaguncha imzolanmaydi. Qaror shartnomada uch narsa bo'lishini talab qiladi: kurs muddati, oylik to'lov, umumiy to'lov (2- va 3-bo'limlar). To'ldirilgan nusxa repoga qo'yilmaydi.
+> **LOYIHA.**
 
 **Imzodan oldin o'qib beriladi:** *Markaz sizni o'qitadi, pulini davlat to'laydi, siz to'lamaysiz. Davlat rad etsa, shartnoma bekor bo'ladi va hech kim qarzdor bo'lib qolmaydi. O'qishni istagan payt to'xtatishingiz mumkin, lekin davlat bu yordamni bir marta beradi. Boshqa markazni ham tanlashingiz mumkin.*
 
@@ -111,13 +122,13 @@ Boshqa markazlar: [EGASI TO'LDIRADI: shu shaharda IT yoki til o'qitadigan kamida
 
 1.3. Dastur va dars jadvali — 1-ilovada, kelishilgan qulay sharoit — 2-ilovada.
 
-1.4. Dars joyi: ______________________. Kurs oxirida beriladigan hujjat: ______________________.
+1.4. Dars joyi: ______________________. Kurs oxirida beriladigan hujjat: ______________________. Binoda bor: ☐ zinasiz kirish ☐ aravacha o'tadigan eshik ☐ birinchi qavat yoki lift ☐ mos hojatxona.
 
 **2. Muddat**
 
 2.1. Kurs ____ oy davom etadi (12 oydan ko'p emas), jami ____ akademik soat.
 
-2.2. Darslar davlat subsidiyasi tayinlangandan keyin, taxminan 2027-yil «___» ____________ kuni boshlanadi.
+2.2. Darslar davlat subsidiyasi tayinlangandan keyin, taxminan 2027-yil «___» ____________ kuni boshlanadi. Eng kechki kun — 2027-yil «___» ____________. *(yurist tasdig'iga)*
 
 **3. Narx va to'lov**
 
@@ -127,13 +138,13 @@ Boshqa markazlar: [EGASI TO'LDIRADI: shu shaharda IT yoki til o'qitadigan kamida
 | Oylar soni | ______ | ____________________________ |
 | Umumiy to'lov | ______________ so'm | ____________________________ |
 
-3.1. Oylik to'lov imzo kunidagi chegaradan oshmaydi: IT, dasturlash va kasb-hunar uchun — bazaviy hisoblash miqdorining 5 barobari, xorijiy til va umumta'lim fani uchun — 3 barobari.
+3.1. Oylik to'lov imzo kunidagi chegaradan oshmaydi: IT, dasturlash va kasb-hunar uchun — bazaviy hisoblash miqdorining 5 barobari, xorijiy til va umumta'lim fani uchun — 3 barobari. Umumiy to'lov Tinglovchi so'raydigan yo'l va ijara puli bilan birga shu miqdorning 50 barobaridan oshmaydi. *(yurist tasdig'iga)*
 
 3.2. Kurs haqini davlat Vazirlar Mahkamasining 2022-yil 21-iyundagi 341-son qarori asosida Markazga har oy to'laydi. Markaz buning uchun hisob-faktura beradi.
 
 3.3. Tinglovchi kurs, material va kelishilgan qulay sharoit uchun Markazga pul to'lamaydi. Garov, oldindan to'lov yoki keyin qaytariladigan pul olinmaydi.
 
-3.4. Davlat to'lovi kechiksa, Markaz darsni to'xtatmaydi va Tinglovchidan pul so'ramaydi.
+3.4. Davlat to'lovi kechiksa, Markaz darsni kamida ikki oy to'xtatmaydi, keyin tomonlar birga tuman yoshlar ishlari bo'limiga murojaat qiladi. Hech qanday holatda Tinglovchidan pul so'ralmaydi. *(yurist tasdig'iga)*
 
 **4. Kuchga kirish va bekor bo'lish**
 
@@ -147,7 +158,7 @@ Boshqa markazlar: [EGASI TO'LDIRADI: shu shaharda IT yoki til o'qitadigan kamida
 
 5.1. Darsni 1-ilovadagi dastur va jadval bo'yicha o'tadi, davomat yuritadi.
 
-5.2. 2-ilovadagi sharoitni birinchi darsgacha tayyorlaydi. Bajara olmasa, buni imzodan oldin yozma aytadi va boshqa yechim taklif qiladi.
+5.2. 2-ilovadagi sharoitni birinchi darsgacha tayyorlaydi. Keyin bajara olmay qolsa, 3 ish kunida yozma aytadi va teng qulay yechim beradi. Yechim to'g'ri kelmasa, 7.5-band qo'llanadi. *(yurist tasdig'iga)*
 
 5.3. Topshiriq va sinovga 25 foizgacha qo'shimcha vaqt beradi, hamrohni bepul kiritadi.
 
@@ -169,23 +180,25 @@ Boshqa markazlar: [EGASI TO'LDIRADI: shu shaharda IT yoki til o'qitadigan kamida
 
 7.1. Tinglovchi o'qishni istagan payt to'xtatishi mumkin, jarima to'lamaydi. Subsidiya bir marta berilishi unga imzodan oldin aytiladi.
 
-7.2. O'qish to'xtasa, ishlatilmagan davlat puli 10 ish kunida qaytariladi.
+7.2. O'qish to'xtasa, o'tilmagan darslar uchun olingan davlat pulini 10 ish kunida Markaz qaytaradi. Tinglovchidan bu pul talab qilinmaydi. *(yurist tasdig'iga)*
 
 7.3. Vaqtincha davolanish o'qishni to'xtatish hisoblanmaydi: joy saqlanadi, qoldirilgan mavzular keyin o'tiladi.
 
 7.4. Markaz shartnomani Tinglovchining nogironligi, qulay sharoit so'ragani yoki shu sharoit xarajati sababli bekor qila olmaydi.
 
+7.5. Markaz darsni 2.2-banddagi eng kechki kungacha boshlamasa, kursni to'xtatsa yoki o'qitish huquqini yo'qotsa, Tinglovchi shartnomani bekor qilishi mumkin. Markaz 3 ish kunida tuman yoshlar ishlari bo'limiga sabab o'zida ekanini yozadi, nusxasini Tinglovchiga beradi. *(yurist tasdig'iga)*
+
 **8. Manfaat va shaxsiy ma'lumot**
 
 8.1. Markaz O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi raisi bilan bog'liq. Tinglovchiga boshqa markazlar ham ko'rsatildi, markazni u o'zi tanladi: ☐ ha.
 
-8.2. Markaz Tinglovchining ma'lumotidan faqat shu kurs va davlat to'lovi uchun foydalanadi. Davomatni tuman yoshlar ishlari bo'limi va mahalla yoshlar yetakchisi ko'rishi mumkin: ☐ roziman.
+8.2. Davlat to'lovi uchun Markaz tuman yoshlar ishlari bo'limiga Tinglovchining ismi, kursi, oylik to'lovi va davomatini, mahalla yoshlar yetakchisiga faqat davomatini beradi: ☐ roziman. Rozilikni qaytarib olish mumkin, lekin unda davlat to'lovi to'xtashi oldindan aytiladi. *(yurist tasdig'iga)*
 
 8.3. Tashxis, nogironlik guruhi va sog'liq haqidagi boshqa ma'lumot shartnomaga ham, ilovalarga ham yozilmaydi.
 
 **9. Shikoyat va nizo**
 
-9.1. Shikoyat Markazga yozma yoki og'zaki beriladi, unga ____ kunda javob qaytariladi.
+9.1. Shikoyat Markazga yozma yoki og'zaki beriladi, unga ____ kunda javob qaytariladi. Tinglovchi assotsiatsiya koordinatoriga yoki tuman yoshlar ishlari bo'limiga ham murojaat qilishi mumkin. *(yurist tasdig'iga)*
 
 9.2. Kelisha olmasalar, nizo qonunchilikda belgilangan tartibda hal qilinadi.
 
@@ -210,7 +223,11 @@ Boshqa markazlar: [EGASI TO'LDIRADI: shu shaharda IT yoki til o'qitadigan kamida
 
 ## C. Nomzodlar ro'yxati (ismsiz)
 
-**Nomzodlar qayerdan.** Markazga kurs so'rab murojaat qilganlar (ularga markazning o'zi qo'ng'iroq qiladi, ro'yxatni ularning roziligisiz bermaydi), mahalla yoshlar yetakchilari, nogironligi bor shaxslar tashkilotlari, sahifalardagi e'lon. E'lon uchun 02-varaqa matni yetadi, uni egasi joylaydi. Suhbatni markaz xodimi emas, koordinator o'tkazadi.
+**Nomzodlar qayerdan.** Markazga kurs so'rab murojaat qilganlar (ularga markazning o'zi qo'ng'iroq qiladi, ro'yxatni ularning roziligisiz bermaydi), mahalla yoshlar yetakchilari, nogironligi bor shaxslar tashkilotlari, sahifalardagi e'lon. Yetakchi va tashkilotlardan ro'yxat so'ralmaydi va olinmaydi: ular e'lonni yetkazadi, yosh o'zi yozadi. Qisqa e'lonni egasi 30-dekabrda joylaydi:
+
+> Nogironligi bor 14–30 yoshli yoshlarga: kurs pulini davlat to'lashi mumkin. Kompyuter, kasb, chet tili yoki maktab fani. Arizalar 10-yanvardan olinadi, butun mamlakatga 500 ta o'rin bor. Shartlarni tushuntiramiz, ariza topshirishda bepul yordam beramiz. Eng kechi 6-yanvargacha shaxsiy xabar yozing: [EGASI TO'LDIRADI: aloqa]. Sog'lig'ingiz haqida yozmang.
+
+ Suhbatni markaz xodimi emas, koordinator o'tkazadi.
 
 **Qoidalar** ([06-siyosat loyihasi](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md) asosida):
 
@@ -220,9 +237,9 @@ Boshqa markazlar: [EGASI TO'LDIRADI: shu shaharda IT yoki til o'qitadigan kamida
 - Ruhiy yoki narkologik hisob haqida savol ham, ustun ham yo'q. Shart 02-varaqada: yosh uni o'zi o'qiydi yoki unga o'qib beriladi, qarorni o'zi qiladi.
 - Ariza rad etilsa, sababi faqat yosh o'zi aytsa yoziladi. Sog'liqqa oid sabab yozilmaydi.
 - Rozilik varag'i (1- yoki 2-ilova) imzo kuni to'ldiriladi. Suhbat telefonda bo'lsa, rozilik avval og'zaki so'raladi; shu yetarlimi — [TEKSHIRILSIN].
-- Hujjat ko'riladi, nusxa olinmaydi. Ro'yxat ishi tugagach, qog'oz 3 oydan keyin yo'q qilinadi (taklif).
+- Hujjat ko'riladi, nusxa olinmaydi. Qog'oz oxirgi qo'ng'iroqdan keyin, 2027-yil 30-noyabrgacha yo'q qilinadi. Qo'ng'iroqqa rozi bo'lmaganlarning ismi va telefoni 15-fevralda o'chiriladi (taklif).
 
-**Suhbat: har nomzodga bir xil olti savol.** 1–4-savol javobi «mos», «mos emas» yoki «aniqlanadi» deb belgilanadi.
+**Suhbat: har nomzodga bir xil yetti savol.** 1–4-savol javobi «mos», «mos emas» yoki «aniqlanadi» deb belgilanadi.
 
 1. Yoshingiz 14–30 orasidami? 16 ga to'lmagan bo'lsangiz, arizani kim beradi?
 2. Nogironligingizni tasdiqlaydigan amaldagi hujjat bormi?
@@ -230,6 +247,9 @@ Boshqa markazlar: [EGASI TO'LDIRADI: shu shaharda IT yoki til o'qitadigan kamida
 4. Hozir vaucher yoki boshqa davlat puliga o'qiyapsizmi? Til yoki maktab fanini tanlasangiz: «Yoshlar daftari»da turasizmi?
 5. Hozir haq to'lanadigan ishingiz yoki buyurtmangiz bormi? (Javob qabulga ta'sir qilmaydi, natijani keyin solishtirish uchun kerak.)
 6. Qatnashishingiz uchun qanday sharoit kerak? (Tashxis so'ralmaydi.)
+7. Davlat xizmatlari portalida hisobingiz bormi, unga hozir kira olasizmi, kod keladigan telefon o'zingizdami? (Parol so'ralmaydi.)
+
+Suhbat oxirida hamma nomzodga bir xil aytiladi: «Mana boshqa bepul kurslar ro'yxati, shulardan ham tanlashingiz mumkin. Tanlashdan oldin so'rang: ayrimlari shu yordamga ta'sir qilishi mumkin». Ro'yxat — 08, 1-xavfdagi yo'llar. Kim undan foydalangani va sababi yozilmaydi.
 
 | Kod | Yosh guruhi, jinsi | Ishi bormi | Yo'nalish, markaz | 1–4-savol | Kerakli sharoit | Shartnoma | Ariza: kun, soat | Javob |
 |---|---|---|---|---|---|---|---|---|
@@ -252,7 +272,7 @@ Qatorlar N-15 gacha davom etadi. Yosh guruhi: 14–15, 16–17 yoki 18–30.
 
 | Kim | Nechta | Vazifasi |
 |---|---|---|
-| Koordinator: [EGASI TO'LDIRADI: lavozimi; markazda ishlamasin] | 1 | kutib oladi, navbatni yuritadi, ariza vaqtini kod yoniga yozadi |
+| Koordinator va o'rinbosari: [EGASI TO'LDIRADI: ikkalasining lavozimi; markazda ishlamasin] | 2 | kutib oladi, navbatni yuritadi, ariza vaqtini kod yoniga yozadi |
 | Yordamchi, ko'ngilli | 4 | bitta yoshga bittadan: so'rasa, o'qib beradi, keyingi qadamni ko'rsatadi |
 | Imo-ishora tili tarjimoni | 1 | 09:00–12:00; eshitmaydigan yoshlar birinchi ikki navbatga yoziladi |
 
@@ -267,7 +287,9 @@ Har yordamchi oldin xulq-atvor qoidalariga imzo qo'yadi ([05-siyosat loyihasi](.
 
 ### D3. Zinasiz kirish
 
-6-yanvarda bino [tekshiruv varag'i](../../tashkilot/siyosatlar/07-gender-tengligi-va-inklyuziya.md) (07-siyosat loyihasi, 2-ilova) bo'yicha ko'riladi, imkon bo'lsa, aravachada yuradigan odam bilan birga. To'rt narsa shart: zinasiz kirish yoki pandus, aravacha o'tadigan eshiklar, birinchi qavat yoki ishlaydigan lift, aravacha kiradigan hojatxona. Bittasi yo'q bo'lsa, boshqa joy topiladi.
+Shu to'rt shart kurs binosiga ham tegishli: bajarilmasa, yoshga imzodan oldin aytiladi va boshqa markaz ko'rsatiladi.
+
+4–6-yanvarda har ikki bino [tekshiruv varag'i](../../tashkilot/siyosatlar/07-gender-tengligi-va-inklyuziya.md) (07-siyosat loyihasi, 2-ilova) bo'yicha ko'riladi, imkon bo'lsa, aravachada yuradigan odam bilan birga. To'rt narsa shart: zinasiz kirish yoki pandus, aravacha o'tadigan eshiklar, birinchi qavat yoki ishlaydigan lift, aravacha kiradigan hojatxona. Bittasi yo'q bo'lsa, boshqa joy topiladi.
 
 Natija: [EGASI TO'LDIRADI: to'rttadan qaysi biri bor].
 
@@ -298,6 +320,7 @@ Bitta arizaga 40 daqiqa ajratilgan (taxmin). Har kim o'z vaqtiga keladi, uzoq ku
 
 - **Portal ochilmasa:** har 15 daqiqada qayta uriniladi. 13:00 da yoshlar uyiga qaytadi, koordinator kechgacha kuzatib, ochilganini aytadi. 11-yanvar, dushanba kuni kelishilgan davlat xizmatlari markaziga boriladi.
 - **Qabul 09:00 dan oldin ochilsa** (10, 1-savol): uyidan topshira oladigan va istagan yosh o'sha soatda boshlaydi. 8-yanvargacha soati ma'lum bo'lmasa, koordinator portalni 10-yanvarga o'tar kechasi 00:00 da ko'radi: o'rin kelgan tartibda beriladi.
+- **Uyida yordamchisi yo'q yoshlar** 8-yanvarda aniqlanadi. Portal tunda ochilsa, ikki yordamchi ular bilan 00:00 dan telefonda turadi.
 - **Yosh kela olmasa:** telefon yoki video orqali yordam beriladi, boshqa birov uning o'rniga topshirmaydi.
 
 ### D7. Taqiqlanadi

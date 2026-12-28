@@ -11,7 +11,7 @@
 | 5-ish kunigacha | hisob-faktura va tavsiyalar bo'limga beriladi; summa shartnomadagi oylik to'lovga teng | buxgalter | hisob-faktura |
 | to'lov tushganda | kim uchun, qaysi oyga tushgani solishtiriladi; bir odamga ikki xil davlat puli yo'qligi tekshiriladi | buxgalter | to'lov jadvali |
 | o'qish to'xtasa | ishlatilmagan pul 10 ish kunida qaytariladi | buxgalter | qaytarish hujjati |
-| avgust va noyabr | kursdan 3 va 6 oy keyin qo'ng'iroq: ish yoki buyurtma bormi; faqat rozi bo'lganlarga | koordinator | ismsiz yakun (04, 7-qator) |
+| avgust va noyabr | kursdan 3 va 6 oy keyin qo'ng'iroq: ish yoki buyurtma bormi; faqat rozi bo'lganlarga; shundan keyin, 30-noyabrgacha qog'oz ro'yxat yo'q qilinadi | koordinator | ismsiz yakun (04, 7-qator) |
 
 **Ma'lumot.** Yetakchiga faqat davomat ko'rsatiladi, sog'liq va sharoit haqida gapirilmaydi; bunga tinglovchi shartnomada rozilik beradi (03, B, 8.2). Hisobotda 5 kishidan kichik guruh «5 dan kam» deb yoziladi.
 

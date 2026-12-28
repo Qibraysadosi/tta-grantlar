@@ -10,7 +10,7 @@ Misol: sun'iy intellekt kursi (axborot texnologiyalari, IT), 12 kishi, 3 oy, 120
 | X1 | IT o'qituvchisi | akademik soat | 120 | 100 000 | 12 000 000 | N06; 40 dars × 3 soat | TAXMINIY |
 | X2 | O'quv xonasi, kompyuter va internet bilan | oy | 1,5 | 6 000 000 | 9 000 000 | N10; 3 oy × yarim kun | TAXMINIY |
 | X3 | Kurs ma'muri: darsda yordamchi, davomat, oylik hujjatlar | oy | 1,5 | 7 000 000 | 10 500 000 | N02; 3 oy × yarim stavka | TAXMINIY |
-| X4 | Buxgalter | oy | 0,75 | 4 000 000 | 3 000 000 | N03; 3 oy × chorak vaqt | TAXMINIY |
+| X4 | Buxgalter | oy | 0,75 | 4 000 000 | 3 000 000 | N03 (yarim stavka narxi); 3 oy × shuning choragi, haftasiga ≈ 5 soat | TAXMINIY |
 | X5 | O'quv materiali | kishi | 12 | 250 000 | 3 000 000 | N14 | TAXMINIY |
 | X6 | Aloqa va bank | oy | 3 | 400 000 | 1 200 000 | N42 | TAXMINIY |
 | M1 | Imo-ishora tili tarjimoni, darsda | soat | 120 | 150 000 | 18 000 000 | N08; eshitmaydigan tinglovchi bo'lsa | TAXMINIY |
@@ -45,10 +45,16 @@ D — davlat to'lovi, X — kurs xarajati, M — moslashtirish, T — tayyorgarl
 | IT, tarjimon bilan, birinchi oydan keyin 3 kishi ketdi | 66,0 | 69,0 | −3,0 |
 | Ingliz tili (o'qituvchi N07), tarjimonsiz, oyiga 1,32 mln | 47,52 | 46,5 | 1,02 |
 | Ingliz tili, tarjimon bilan, oyiga 1,32 mln | 47,52 | 65,4 | −17,88 |
+| IT, aralash guruh: 7 kishi subsidiya bilan oyiga 1,6 mln, 5 oddiy tinglovchi, tarjimonsiz | 33,6 | 47,6 | −14,0: besh kishi oyiga 0,93 mln so'mdan to'lasa, qoplanadi |
+| IT, tarjimon bilan, 6 oy, oyiga 2,2 mln | 158,4 | 125,7 | 32,7 |
+| IT, tarjimonsiz, 6 oy, oyiga 1,6 mln | 115,2 | 88,8 | 26,4 |
+| Ingliz tili, tarjimonsiz, 6 oy, oyiga 1,32 mln | 95,04 | 81,6 | 13,44 |
+
+Qatorda oy ko'rsatilmagan bo'lsa, kurs 3 oylik. 6 oylik hisobda material ham ikki barobar olingan.
 
 ## Bundan nima chiqadi
 
-1. **Eng kichik guruh.** Chegara narxida IT kursi tarjimonsiz 8, tarjimon bilan 11 kishidan boshlab o'zini qoplaydi, ingliz tili — tarjimonsiz 12 kishidan. Kam bo'lsa, guruh boshqa tinglovchilar bilan aralash ochiladi.
+1. **Eng kichik guruh.** Oyiga 2,2 mln so'mda IT kursi tarjimonsiz 8, tarjimon bilan 11 kishidan o'zini qoplaydi. Oyiga 1,6 mln so'mda tarjimonsiz guruh 11 kishidan o'zini qoplaydi, 8 kishida −8,7 mln so'm. Ingliz tili — tarjimonsiz 12 kishidan. Shuning uchun asosiy reja — aralash guruh.
 2. **Narx avtomatik 2,2 mln emas.** Bir kishining bir oyi tarjimon bilan 1,92 mln, tarjimonsiz 1,39 mln so'mga tushadi. Tarjimon kerak bo'lmasa, 1,6 mln so'm atrofidagi narx taklif qilinadi. Pul davlatniki, markaz esa rais bilan bog'liq: narx hisobini boshqaruv organi raissiz ko'radi.
 3. **Subsidiya qoplamaydigan moslashtirish — 24,4 mln so'm**, bir kishiga ≈ 2,03 mln. O'qish subsidiyasida tarjimon va yordamchi vosita uchun alohida to'lov ko'rinmadi; qarordagi asbob-uskuna subsidiyasini esa o'qish puli bilan birga olib bo'lmaydi (1-ilova, 16-band). Shuning uchun bu xarajat kurs narxi ichida (chegaradan oshmasa) yoki boshqa grantdan qoplanadi, ikkalasidan birga emas.
 4. **Xarajat rad etishga sabab bo'lmaydi.** Tarjimon kerak bo'lgan yosh ham navbati bilan olinadi. Ingliz tilida tarjimon haqi chegara narxiga sig'maydi: markaz yechimini (aralash guruh yoki boshqa grant) imzodan oldin yozma aytadi.

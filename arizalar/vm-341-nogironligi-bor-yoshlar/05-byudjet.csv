@@ -3,7 +3,7 @@ D1,D,"Davlat to'lovi: IT kursi, chegara narxida",kishi-oy,36,2200000,79200000,UZ
 X1,X,IT o'qituvchisi,akademik soat,120,100000,12000000,UZS,N06; 40 dars × 3 soat,TAXMINIY
 X2,X,"O'quv xonasi, kompyuter va internet bilan",oy,1.5,6000000,9000000,UZS,N10; 3 oy × yarim kun,TAXMINIY
 X3,X,"Kurs ma'muri: darsda yordamchi, davomat, oylik hujjatlar",oy,1.5,7000000,10500000,UZS,N02; 3 oy × yarim stavka,TAXMINIY
-X4,X,Buxgalter,oy,0.75,4000000,3000000,UZS,N03; 3 oy × chorak vaqt,TAXMINIY
+X4,X,Buxgalter,oy,0.75,4000000,3000000,UZS,"N03 (yarim stavka narxi); 3 oy × shuning choragi, haftasiga ≈ 5 soat",TAXMINIY
 X5,X,O'quv materiali,kishi,12,250000,3000000,UZS,N14,TAXMINIY
 X6,X,Aloqa va bank,oy,3,400000,1200000,UZS,N42,TAXMINIY
 M1,M,"Imo-ishora tili tarjimoni, darsda",soat,120,150000,18000000,UZS,N08; eshitmaydigan tinglovchi bo'lsa,TAXMINIY
