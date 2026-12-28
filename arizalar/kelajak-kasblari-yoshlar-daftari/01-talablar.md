@@ -70,6 +70,7 @@ E'lon qilinmagan. Kengash nutqi oltita tabiiy savolga javob beradi (taxmin): kim
 
 ## Matndan oldin tekshiriladi
 
+- **Ochiq savol (markaz rahbariga):** ortgan pulni yoshlarga sarflashga rozimi? Hozir bunday va'da yo'q; faqat rahbar rozi bo'lsa qo'shiladi (matni [06](06-ish-rejasi.md), 6-bo'limda).
 - [TEKSHIRILSIN: birinchi haftada ketgan yoshni zaxiradagisi bilan almashtirish uchun Vasiylik kengashining yangi qarori kerakmi] (03, A, 4-bo'lim, 5-band).
 - [TEKSHIRILSIN: uch kursdagi xizmatlar o'zini o'zi band qilganlarning ruxsat etilgan faoliyatlari ro'yxatida bormi] (03, C, yakuniy modul).
 - Dasturning elektron davomat tizimi qanday ishlashi ma'lum emas: shartnomadagi qoida 03, D dagi tartibdan ustun.

@@ -54,6 +54,8 @@ Yosh ketsa ham xarajat kamaymaydi deb olindi: xona va o'qituvchi haqi baribir to
 
 **Farq nimaga ketadi.** Avval soliqqa, keyin kechikkan to'lov va bo'sh qolgan o'rin zaxirasiga. Qolgani — markaz foydasi. Markaz assotsiatsiya raisi bilan bog'liq, shuning uchun bu summa ochiq yozildi.
 
+[EGASI TO'LDIRADI: markaz rahbari bu summaga chegara qo'yishga rozimi — ochiq savol, [06](06-ish-rejasi.md), 6-bo'lim]
+
 ## Oldindan qancha pul kerak
 
 To'lov qachon kelishi hali noma'lum (1093 dan so'raladi). Asbob to'plami va uch telefon birinchi guruhda to'liq narxida olinadi: 5 000 000 + 3 × 1 500 000 = 9 500 000 so'm.

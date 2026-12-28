@@ -83,14 +83,14 @@ Fond tanlangach, band oxiriga fond nomi qo'shib yoziladi.
 - [!] G6-19 — ariza to'plami: davlat subsidiyasi, 15-maygacha (K04; 68 ball; matn tayyor, buyurtma yopilishi va egasi ma'lumoti kerak)
 - [!] G6-20 — ariza to'plami: «Yoshlar daftari» jamg'armasi granti, 30-aprelgacha (K12; 71 ball; matn tayyor, uch yosh va tadbirkorlar so'rovi kerak)
 - [ ] G6-21 — to'plam: nogironligi bor yoshlar subsidiyasi (341-son qaror), 10-yanvarga tayyorgarlik (K02)
-- [ ] G6-22 — to'plam: «Kelajak kasblari» dasturiga hamkor markazning qo'shilishi (K12, K06)
+- [!] G6-22 — to'plam: «Kelajak kasblari» dasturiga hamkor markazning qo'shilishi (K12, K06; 72 ball; matn tayyor, bitta markaz ma'lumoti kerak)
 - [ ] G6-23 — ariza to'plami: BMT Taraqqiyot dasturining kichik grantlari (K03)
 - [!] G6-24 — ariza to'plami: Xalqaro migratsiya tashkiloti tanlovi (K07; 65 ball; matn tayyor, migratsiya bo'yicha hamkor va egasi ma'lumoti kerak)
 - [ ] G6-25 — ariza to'plami: Jamoat fondining davlat ijtimoiy buyurtmasi 2027, kasbga o'qitish (K01, K03)
 - [!] G6-26 — ariza to'plami: HundrED Global Collection, 1-maygacha (K09; 53 ball; 1000 bola va bir yillik ish tasdiqlanmasa, topshirilmaydi)
-- [ ] G6-27 — ariza to'plami
-- [ ] G6-28 — to'plam: bitta tekshiruv bilan olti bepul raqamli dastur (OpenAI, Anthropic, Zoom, Slack, Canva, GitHub)
-- [ ] G6-29 — ariza to'plami
+- [ ] G6-27 — ariza to'plami: Dubai Cares, konsept-nota (K12)
+- [!] G6-28 — to'plam: bir xil hujjatlar bilan oltita bepul yoki arzon raqamli dastur (OpenAI, Anthropic, Zoom, Slack, Canva, GitHub; K06; 73 ball; matn tayyor, egasi ma'lumoti kerak)
+- [ ] G6-29 — ariza to'plami: Schneider Electric jamg'armasi, energiya kasblari (K11)
 - [ ] G6-30 — ariza to'plami
 
 ## G7 — strategiya

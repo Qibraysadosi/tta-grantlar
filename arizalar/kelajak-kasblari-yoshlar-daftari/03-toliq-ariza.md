@@ -33,6 +33,7 @@ Markazimizni dasturning hamkor o'quv markazlari qatoriga qo'shishingizni so'raym
 | 15–25 yoshli ayollarning 42 foizi, erkaklarning esa 8,8 foizi ishlamaydi, o'qimaydi va kasb o'rganmaydi ([Jahon banki, 2024][gender]; ma'lumot yili aytilmagan) | kamida 8 o'rin qizlarga; dars kunduzi |
 | Kamida besh xodimi bor rasmiy xususiy korxonalarning 19,3 foizi xodimini rasman o'qitadi (2024-yilgi so'rov, [Jahon banki, 2025][es]) | yosh ish beruvchiga tayyor ish namunasi bilan boradi |
 | Tumanimizda «Yoshlar daftari»da turgan ishsiz yoshlar: «M12» | birinchi guruh shu ro'yxatdan |
+| Uch kasbga talab, [EGASI TO'LDIRADI: sana] holati: ofis yordamchisi va operator — [EGASI TO'LDIRADI: soni], marketing — [EGASI TO'LDIRADI: soni], surat va video — [EGASI TO'LDIRADI: soni] ta vakansiya ([EGASI TO'LDIRADI: hudud va manba]) | kurs tanlashda yoshlarga shu son ko'rsatiladi; yakuniy ish shu vakansiyalardagi vazifaga o'xshatiladi |
 
 Aynan 18–30 yosh bo'yicha rasmiy raqam topilmadi, eng yaqin yosh oralig'i olindi. Birinchi uch raqam — butun mamlakat bo'yicha, tuman ahvolini «M12» ko'rsatadi.
 
@@ -60,6 +61,8 @@ Eng ko'p tanlangan kurs birinchi ochiladi. Zaxira yo'nalish — buxgalteriya: tu
 
 **Narx qanday chiqdi.** Bitta guruh markazga taxminan 34,4 mln so'mga tushadi. 15 o'rindan 12 tasiga to'lansa ham xarajat qoplanadigan, soliq va kechikish uchun 10 foiz qoladigan narx olindi. Rejadagi 80 foiz davomatda tushum 39,6 mln, markazda soliqdan oldin 5,2 mln so'm qoladi; hamma har kuni kelsa (eng yaxshi holat) — 15,1 mln ([hisob](05-byudjet.md)). Shu kursning oddiy pullik narxidan ko'p so'ralmaydi. Dasturda bir yoshga o'rtacha 2,3 mln so'm sarflangan (56,7 mlrd so'm ÷ 25 ming yosh, 2025-yil marti holati; kurslar necha oylik bo'lgani bizga ma'lum emas). Bizda bir yoshga xarajat ham 2,3 mln so'm, narx esa 3,3 mln: oradagi 1 mln — qoldirilgan darslar, soliq, kechikkan to'lov zaxirasi va markaz foydasi. Haq faqat kelgan kunga yozilgani uchun rejadagi 80 foiz davomatda bir yoshga amalda 2,64 mln so'm chiqadi (TAXMINIY).
 
+[EGASI TO'LDIRADI: markaz rahbari guruhdan ortib qoladigan pulga chegara qo'yishga rozimi. Rozi bo'lsagina shu yerga gap qo'shiladi (matni 06, 6-bo'limda), rozi bo'lmasa, bu belgi o'chiriladi]
+
 ## 6. Sharoit va o'qituvchilar
 
 - **Xona:** «M8». Dars zinasiz kiriladigan xonada yoki ko'chma rampa bilan o'tadi (reja).
@@ -69,7 +72,7 @@ Eng ko'p tanlangan kurs birinchi ochiladi. Zaxira yo'nalish — buxgalteriya: tu
 
 ## 7. Kursdan keyin
 
-- Kurs boshlanguncha beshta kichik biznes yoki tashkilotdan yozma rozilik olinadi. Yoshlar uch kishidan bo'lib, yakuniy ishni shular uchun qiladi.
+- Kurs boshlanguncha beshta kichik biznes yoki tashkilotdan yozma rozilik olinadi. Yoshlar uch kishidan bo'lib, yakuniy ishni shular uchun qiladi. Rozilik xatida biznes ikki narsani belgilaydi: yaxshi chiqqan ishga haq to'lashni ko'rib chiqadimi va keyingi oyda yana buyurtma berishi mumkinmi. Bu majburiyat emas; «ha» deganlar soni 30-iyundagi hisobotga yoziladi.
 - Kursdan keyin sakkiz hafta, haftada ikki soat ochiq ustaxona: yosh o'z buyurtmasi bilan keladi, o'qituvchi yordam beradi.
 - Yollanib ishlamoqchi bo'lganlar rezyume tayyorlaydi va vakansiyalar portalidan foydalanadi.
 - 3 va 6 oydan keyin har bitiruvchiga qo'ng'iroq qilinadi.

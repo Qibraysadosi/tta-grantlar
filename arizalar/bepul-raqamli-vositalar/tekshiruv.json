@@ -1,12 +1,12 @@
 {
-  "ball": 74,
+  "ball": 73,
   "hukm": "otmadi",
   "mezonlar": {
     "moslik": 15,
     "muammo": 6,
     "yondashuv": 17,
     "salohiyat": 9,
-    "tasir": 11,
+    "tasir": 10,
     "byudjet": 8,
     "monitoring": 4,
     "shakl": 4
@@ -18,51 +18,51 @@
     "shakl": true
   },
   "kuchli_tomonlar": [
-    "Oldingi tekshiruvning 8 kamchiligi bajarilgan: bepul versiya sinovi, qisqa yo'l, jadval, to'liq E2, yangi missiya gapi, F8 xatga ko'chirilgan, 02/04 qisqargan, tejash rostgo'y",
-    "Markazlar assotsiatsiyadan ajratilgan, raisning bog'liqligi aytilgan; davlat buyurtmasi yashirilmagan",
-    "Byudjet arifmetikasi va md/csv mosligi skriptda tasdiqlandi; TAXMINIY belgisi bor; noma'lum narx o'ylab topilmagan",
-    "03 dagi hamma so'z va belgi sonlari skript hisobiga teng; shakllar ko'rilmagani ochiq aytilgan",
-    "To'xtash qoidalari aniq: avval sanoq va bepul sinov, yurist javobi, keyin ariza"
+    "Markazlar assotsiatsiyadan ajratilgan, raisning bog'liqligi aytilgan, o'rinlar faqat assotsiatsiyaga; davlat buyurtmasi yashirilmagan",
+    "Avval 30 kunlik sanoq va bepul sinov, yurist javobi, keyin ariza: to'xtash qoidalari aniq",
+    "Byudjet ko'paytmalari va md/csv mosligi skriptda tekshirildi; TAXMINIY belgisi bor, noma'lum narx o'ylab topilmagan",
+    "Shakllar ko'rilmagani va Claude tavsiyasidagi manfaat to'qnashuvi ochiq aytilgan"
   ],
   "zaif_tomonlar": [
     {
-      "fayl": "07-monitoring.md",
-      "joy": "4-ko'rsatkich va «Decision»",
-      "muammo": "Haftalik 80% faollik seminar (Zoom), sayt kodi (GitHub) va e'lon (Canva) vositalariga mos emas: kerakli, lekin haftada ishlatilmaydigan vosita 6-oyda yopiladi.",
-      "tavsiya": "4-qator: «Seats used: AI assistant and Slack, at least 80% every week; Zoom, GitHub and Canva, at least once in each of the last three months | people who signed in ÷ seats, for the period of each tool | months 3 and 6». Decision: «A seat below its target in month 3 is cut. A tool still below in month 6 is closed and its files are exported.»"
+      "fayl": "03-toliq-ariza.md",
+      "joy": "F1",
+      "muammo": "«We believe we are not a trade or professional body» — o'ziga ishonchsiz, hujjatsiz fikr; Zoom va Canva'da hal qiluvchi savolga tekshiruvchi fikr emas, fakt kutadi.",
+      "tavsiya": "F1 matni (296 belgi): \"Association\" is our legal form as an NGO. We have [TAXMIN 15 · azolar_soni] members. [EGASI TO'LDIRADI: who our members are and what membership gives them] Our main documented work is public: in 2026 the Tashkent region administration commissioned our regional branch to open a coworking centre for NGOs, young people and civil society institutions (ngo.gov.uz/contests/social-orders/118)."
+    },
+    {
+      "fayl": "05-byudjet.md; 03-toliq-ariza.md",
+      "joy": "Izohlar ro'yxati; E3 oxirgi gap",
+      "muammo": "72/480 dollar va Zoom'ning yarim narxi qaysi puldan to'lanishi va yillik yuqori chegara yozilmagan; E3 narx noma'lum holda to'lashga tayyorlikni aytadi.",
+      "tavsiya": "05 ga band: «Who pays: [EGASI TO'LDIRADI: which funds of the association]. Yearly ceiling for all paid plans: [EGASI TO'LDIRADI: USD]. State social order money is not used unless its estimate has such a line (08, risk 10).» E3 oxirgi gap: «We know that the discount covers yearly payment only; we will decide after we see the price.» Belgi sonini qayta sanang."
     },
     {
       "fayl": "07-monitoring.md",
-      "joy": "Ko'rsatkichlar jadvali",
-      "muammo": "Faqat hujjat, ariza, kirish va xavfsizlik o'lchanadi; vositalar ish natijasini o'zgartirdimi, ko'rinmaydi, 1-kungi sanoq (baseline) hech bir ko'rsatkichda solishtirilmaydi.",
-      "tavsiya": "8-qator: «Work done with the tools: documents in English, online seminars or consultations, announcements and slides per 30 days, compared with the day 1 count; we set no target before the count | the same count repeated | months 6 and 12 | responsible person»."
+      "joy": "8-ko'rsatkich",
+      "muammo": "Ish natijasi bo'yicha maqsad yo'q va keyin qo'yilishi ham rejalanmagan: 6–12-oyda muvaffaqiyatni baholab bo'lmaydi.",
+      "tavsiya": "8-qator ko'rsatkichi: «Work done with the tools: documents in English, online seminars or consultations, announcements and slides per 30 days, compared with the day 1 count; on day 5 the chair writes a target next to each count» ; qachon: «day 5 (targets); months 6 and 12»."
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "E5, E6 (va A dagi foydalanuvchilar soni)",
-      "muammo": "«about ten people», «three seats for our own staff» tayyor matnda xodim sonini bildiradi, xodimlar soni esa faktlar.yaml da noma'lum; belgisiz qolsa, o'ylab topilgan son yuboriladi.",
-      "tavsiya": "E5 oxirgi gap: «We ask for the Pro plan for [EGASI TO'LDIRADI: number] people, within the limit of 250 members.» E6: «We ask for [EGASI TO'LDIRADI: number] seats for our own staff, not for the full fifty.» Belgi sonlarini qayta sanang."
+      "joy": "A, «Number of users»",
+      "muammo": "GitHub 2, Slack 10, Canva 3 hech qanday sanoqqa tayanmaydi, E4–E6 da esa shu sonlar bo'sh qoldirilgan; Slack 10 kishi jamoa hajmi haqidagi taxmindek o'qiladi.",
+      "tavsiya": "Javob katagi: «AI assistant 2, Zoom 1 host; GitHub, Slack and Canva: [EGASI TO'LDIRADI: number for each, after the day 1 count]». 05 dagi 2, 10 va 3 «sample number for the calculation» deb belgilansin."
     },
     {
-      "fayl": "06-ish-rejasi.md",
-      "joy": "7-kun (Zoom) va 8–9-kun (GitHub, Slack)",
-      "muammo": "Zoom uchun «bepuli yetmasa» mezoni yo'q. 00 GitHub va Slack'ni «sanoq ehtiyoj ko'rsatmasa» tashlashni aytadi, 06 jadvalida esa ular shartsiz.",
-      "tavsiya": "7-kun: «Zoom arizasi, faqat rejadagi seminar bepul versiyaning vaqt yoki qatnashchi chegarasiga sig'masa (chegarani o'sha kuni rasmiy sahifadan yozib oling)». 8- va 9-kun qatorlariga: «faqat sanoq ehtiyoj ko'rsatsa»."
-    },
-    {
-      "fayl": "03-toliq-ariza.md; 10-kuzatuv-xati.md",
-      "joy": "F6 va «Proof of status»",
-      "muammo": "Guvohnomani adliya organi bergani faktlar.yaml da yo'q; hujjat hali ko'rilmagan.",
-      "tavsiya": "«Our state registration certificate, issued by [EGASI TO'LDIRADI: issuing body exactly as written on the certificate].» 10 da ham shu; F6 belgi sonini qayta sanang."
+      "fayl": "02-konsept-nota.md",
+      "joy": "3-qator",
+      "muammo": "«up to USD 120 a year» 05 bilan zid: B2 da 120 dollar Anthropic bo'yicha eng past baho deb yozilgan.",
+      "tavsiya": "«Possible saving that we can calculate from our records: USD 120 a year, only if we would have bought the tool anyway. New spending, only if needed: USD 72 or 480 a year before tax (TAXMINIY, [budget](05-byudjet.md)).»"
     }
   ],
   "egasidan_kerak": [
-    "Guvohnoma, soliq hujjati, ustav (bergan organ nomi bilan): salohiyat +3, moslik +1",
-    "Ustavdagi maqsad va a'zolik bandi, a'zolar kim (C, F1): moslik +1",
+    "Guvohnoma (bergan organ), soliq hujjati, ustav: salohiyat +3, moslik +1",
+    "Ustavdagi maqsad va a'zolik bandi, a'zolar kim va soni (03, C, F1): moslik +1",
     "Oxirgi 30 kun sanog'i, hozirgi vositalar, foydalanuvchilar soni (A, E): muammo +2",
-    "Rasmiy pochta, domen egasi, sayt sahifalari, mas'ul xodim, dollarda to'lov kartasi: salohiyat +1",
-    "Yurist javobi (527-son, buyurtma shartnomasi turi): yondashuv +1. Umumiy: hozir 74 → faqat matn 77 → faqat egasi ma'lumoti 83 → ikkalasi 86"
+    "Rasmiy pochta, domen egasi, sayt sahifalari, mas'ul xodim, to'lov kartasi: salohiyat +1",
+    "Yurist javobi (527-son, buyurtma shartnomasi turi): yondashuv +1. Yuborishdan oldin 5 ta TAXMIN soni almashtirilsin (ball qo'shmaydi)",
+    "Umumiy: hozir 73 → faqat matn 76 → faqat egasi ma'lumoti 82 → ikkalasi 85 (baholovchi taxmini)"
   ],
   "tekshirilgan": "2026-12-29",
-  "urinish": 2
+  "urinish": 3
 }

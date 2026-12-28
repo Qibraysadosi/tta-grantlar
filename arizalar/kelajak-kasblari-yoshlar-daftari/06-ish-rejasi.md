@@ -82,3 +82,9 @@ Dars kunlari: dushanba, chorshanba, juma; 12 hafta — 36 kun. Bayramga to'g'ri 
 **03 qismlari.** A — saytdagi ariza, B — jamoatchilik kengashi oldidagi nutq, C — kurs pasportlari, D — davomat va sifat tartibi (markaz rahbari tasdiqlaydi). 500 belgilik javoblarda kodlar o'rniga javob qo'yilgach, belgilar qayta sanaladi. Davomatdan haq hisoblash qoidasini (A, 8-bo'lim) rahbar tasdiqlaydi; boshqa qoida tanlansa, 2,64 mln va 39,6 mln qayta hisoblanadi.
 
 **Nutq (B).** Bu talab oldingi mavsumda bo'lgan, kerakligi 1093 dan so'raladi. Nutq — 8 slayd. Sonlar so'z bilan aytilganda 900 so'z atrofida (skript bilan: 902, kodlarsiz), kodlar o'rniga javob qo'yilgach 960 atrofida: daqiqasiga 100 so'zda 9 yarim daqiqa. Kengashdan oldin soat bilan ikki marta ovoz chiqarib aytiladi. Slaydda faqat qisqa matn turadi; odam tushgan surat yozma rozilik bilan qo'yiladi. 1-slayddagi vaucher va nogironligi bor yoshlar haqidagi gap faqat M10 tasdiqlasa qoladi.
+
+**Jadvalni to'ldirish tartibi.** Avval bitta markaz tanlanadi, keyin 02 da M5–M6, M7, M8–M9, M10 to'ldiriladi. Faqat shu markazning o'z soni yoziladi; javob yo'q qatorga taxmin qo'yilmaydi.
+
+**Ochiq savol: ortgan pul.** Hamma kelsa, 15,1 mln so'm (tushumning 30 foizi, TAXMINIY) rais bilan bog'liq markazda qoladi va bunga chegara qo'yilmagan — kengashda e'tiroz bo'lishi mumkin. Markaz rahbari **rozi bo'lsagina** 03, A, 5-bo'lim oxiriga qo'shiladi: «Guruhdan soliqdan keyin 5,2 mln so'mdan ortiq qolsa (TAXMINIY), ortig'i shu yoshlar uchun ustaxonani uzaytirishga va asbobga sarflanadi; sarfi dekabrdagi hisobotda ko'rsatiladi.» Rozi bo'lmasa, gap qo'shilmaydi. Har ikki holda 03 va 05 dagi belgi o'chiriladi.
+
+**Portal sharti.** Portal faqat Toshkent bo'yicha. Markaz Toshkentdan tashqarida bo'lsa, portal haqidagi gaplar A (2- va 7-bo'lim), B (5-slayd, savol-javob) va 02 dan olinadi, o'rniga: «Yollanib ishlamoqchi bo'lganlar rezyume tayyorlaydi va tuman bandlik bo'limidagi vakansiyalar bilan tanishtiriladi» (reja).
