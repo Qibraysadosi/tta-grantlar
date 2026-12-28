@@ -58,34 +58,34 @@ F02-11,F02,1,Avstraliya: Direct Aid Program (O'zbekiston),yozildi,avstraliya-dir
 F02-12,F02,3,Yangi Zelandiya: Embassy / Head of Mission Fund,navbatda,,,
 F02-13,F02,1,Polsha elchixonasi Toshkent: kichik grantlar (Polska pomoc),yozildi,polsha-polska-pomoc,https://www.gov.pl/web/uzbekistan/z2,soatlik-0359 yozgan
 F02-14,F02,1,Chexiya elchixonasi Toshkent: kichik mahalliy loyihalar,yozildi,chexiya-elchixonasi-kichik-loyihalar,https://mzv.gov.cz/tashkent/ru/novosti/mlp_3.html,soatlik-0359 yozgan
-F02-15,F02,1,Chexiya: Transition Promotion Programme,navbatda,,,
+F02-15,F02,1,Chexiya: Transition Promotion Programme,yozildi,chexiya-transition-dasturi,,
 F02-16,F02,1,Slovakiya: SlovakAid mikrograntlari,yozildi,slovakaid-mikrograntlar,https://slovakaid.sk/en/microgrants/,soatlik-0359 yozgan
-F02-17,F02,2,Vengriya: Hungary Helps va elchixona grantlari,navbatda,,,
+F02-17,F02,2,Vengriya: Hungary Helps va elchixona grantlari,yozildi,vengriya-hungary-helps,,
 F02-18,F02,1,Finlandiya: Fund for Local Cooperation (Markaziy Osiyo),yozildi,fondlar/finlandiya-mahalliy-hamkorlik-fondi.md,,
-F02-19,F02,2,Norvegiya: Markaziy Osiyo uchun elchixona jamg'armasi,navbatda,,,
+F02-19,F02,2,Norvegiya: Markaziy Osiyo uchun elchixona jamg'armasi,yozildi,norvegiya-elchixonasi-markaziy-osiyo,,
 F02-20,F02,1,Latviya: taraqqiyot hamkorligi grantlari (O'zbekiston),yozildi,latviya-taraqqiyot-hamkorligi-grantlari,,
 F02-21,F02,1,Litva: Development Cooperation and Democracy Promotion Programme,yozildi,litva-taraqqiyot-hamkorligi-tanlovlari,,
 F02-22,F02,1,Estoniya: ESTDEV (Markaziy Osiyo),yozildi,estdev-estoniya,https://estdev.ee/en/funding-and-procurements,soatlik-0359 yozgan
-F02-23,F02,2,Ruminiya: RoAid,navbatda,,,
+F02-23,F02,2,Ruminiya: RoAid,navbatda,,,2026-12-29: sayt ochilmadi
 F02-24,F02,2,"Bolgariya: taraqqiyot yordami, elchixona loyihalari",navbatda,,,
 F02-25,F02,1,Italiya: AICS Toshkent ofisi,yozildi,italiya-aics-tanlovlari,,
-F02-26,F02,3,Ispaniya: AECID,navbatda,,,
-F02-27,F02,3,Avstriya: Austrian Development Agency,navbatda,,,
+F02-26,F02,3,Ispaniya: AECID,yozildi,ispaniya-aecid,,
+F02-27,F02,3,Avstriya: Austrian Development Agency,yozildi,avstriya-taraqqiyot-agentligi,,
 F02-28,F02,2,Isroil: MASHAV va elchixona,navbatda,,,
 F02-29,F02,1,Koreya Respublikasi elchixonasi Toshkent: kichik loyihalar,navbatda,,,iz: mofa.go.kr TIV xabari seq=377477
 F02-30,F02,2,Turkiya elchixonasi Toshkent,navbatda,,,
 F02-31,F02,2,Xitoy elchixonasi Toshkent,navbatda,,,
 F02-32,F02,1,Hindiston elchixonasi: High Impact Community Development Projects,yozildi,fondlar/hindiston-hicdp.md,,
 F02-33,F02,3,Malayziya: Malaysian Technical Cooperation Programme,navbatda,,,
-F02-34,F02,3,Indoneziya: Indonesian AID,navbatda,,,
+F02-34,F02,3,Indoneziya: Indonesian AID,navbatda,,,2026-12-29: sahifada matn yo'q
 F02-35,F02,3,Quvayt elchixonasi,navbatda,,,
-F02-36,F02,2,Rossiya: Rossotrudnichestvo / Gorchakov fondi / Russkiy mir,navbatda,,,
-F02-37,F02,3,Qozog'iston: KazAID,navbatda,,,
-F02-38,F02,3,Ozarbayjon: AIDA,navbatda,,,
+F02-36,F02,2,Rossiya: Rossotrudnichestvo / Gorchakov fondi / Russkiy mir,yozildi,rossiya-gorchakov-jamgarmasi,,
+F02-37,F02,3,Qozog'iston: KazAID,navbatda,,,2026-12-29: sayt ochilmadi
+F02-38,F02,3,Ozarbayjon: AIDA,navbatda,,,2026-12-29: sayt xatosi
 F02-39,F02,3,Irlandiya: elchixona kichik grantlari,navbatda,,,
 F02-40,F02,3,Belgiya va Lyuksemburg: O'zbekiston uchun dasturlar,navbatda,,,
-F02-41,F02,3,Shvetsiya: elchixona va Swedish Institute,navbatda,,,
-F02-42,F02,3,Daniya: O'zbekiston uchun dasturlar,navbatda,,,
+F02-41,F02,3,Shvetsiya: elchixona va Swedish Institute,yozildi,shvetsiya-instituti-grantlari,,
+F02-42,F02,3,Daniya: O'zbekiston uchun dasturlar,yozildi,daniya-danida-fuqarolik-jamiyati,,
 F02-43,F02,3,Sloveniya va Xorvatiya: taraqqiyot hamkorligi,navbatda,,,
 F02-44,F02,3,Birlashgan Arab Amirliklari elchixonasi,navbatda,,,
 F02-45,F02,3,Pokiston: PTAP texnik yordam,navbatda,,,
@@ -167,9 +167,9 @@ F04-33,F04,1,Hilfswerk International: O'zbekiston,yozildi,hilfswerk-internationa
 F04-34,F04,2,Save the Children: Markaziy Osiyo,navbatda,,,
 F04-35,F04,2,Mercy Corps: Markaziy Osiyo,navbatda,,https://ap9.mercycorps.org/where-we-work/uzbekistan,2026-12-29: sahifa ochilmadi
 F04-36,F04,2,Swisscontact: O'zbekiston,navbatda,,,
-F04-37,F04,2,European Training Foundation: Network for Excellence va boshqa tashabbuslar,navbatda,,https://www.etf.europa.eu/hu/media-centre/newsroom/3-reasons-become-member-etf-networks,
+F04-37,F04,2,European Training Foundation: Network for Excellence va boshqa tashabbuslar,yozildi,etf-tarmoqlari,https://www.etf.europa.eu/hu/media-centre/newsroom/3-reasons-become-member-etf-networks,
 F04-38,F04,3,International Visegrad Fund,navbatda,,,
-F04-39,F04,2,Sequa va nemis palatalari hamkorligi,navbatda,,https://www.sequa.de/en/news/uzbekistan-second-phase-of-bsw-cciu-partnership-launched/,
+F04-39,F04,2,Sequa va nemis palatalari hamkorligi,yozildi,sequa-uzbekistan-palatalar-sherikligi,https://www.sequa.de/en/news/uzbekistan-second-phase-of-bsw-cciu-partnership-launched/,
 F04-40,F04,2,Internews: Markaziy Osiyo,yozildi,internews-ozbekiston,https://internews.org/?region=uzbekistan,
 F04-41,F04,2,Search for Common Ground: Markaziy Osiyo,yozildi,search-for-common-ground-ozbekiston,https://www.sfcg.org/asia/uzbekistan/,
 F04-42,F04,3,DanChurchAid / Danish aid: Markaziy Osiyo,navbatda,,,
@@ -502,7 +502,7 @@ F04-46,F04,1,"Yevropa Ittifoqi: korrupsiyaga qarshi kichik grantlar tanlovi (eea
 F03-45,F03,2,GEF SGP CSO Challenge Program (IUCN),yozildi,gef-iucn-cso-challenge,,
 F03-46,F03,1,"UNGM 315237: ochiq ma'lumotlar islohoti uchun ijrochi hamkor (O'zbekiston), muddati tekshirilsin",yozildi,yxht-ochiq-malumotlar-ijrochi-hamkor,,
 F11-37,F11,1,GCERF: O'zbekistondagi dasturi (gcerf.org),yozildi,caritas-ozbekiston,,
-F02-48,F02,2,Fransiya: I-OSC mexanizmi (rivojlanish yordami oladigan davlatlar tashkilotlariga),navbatda,,,
+F02-48,F02,2,Fransiya: I-OSC mexanizmi (rivojlanish yordami oladigan davlatlar tashkilotlariga),yozildi,fransiya-afd-fuqarolik-jamiyati,,
 F08-59,F08,2,Google.org Impact Challenge: AI for Science,navbatda,,,
 F02-49,F02,2,Shveytsariya elchixonasi: madaniyat tanlovi (2023-yilgi yo'riqnoma),navbatda,,,
 F03-47,F03,1,"UNDP «Borderlands» grantlari (2026-09, UNDP O'zbekiston hujjatlarida)",navbatda,,,
@@ -536,14 +536,14 @@ F01-60,F01,1,"O'quv markazlariga yengilliklar: ehtiyojmand oila farzandini bepul
 F01-61,F01,2,"O'quv markazlari uyushmasi (PQ-148, 20-band): a'zolik nima beradi https://lex.uz/docs/-8154679",navbatda,,,
 F01-62,F01,2,Ekologiya jamg'armasi 2027: umummilliy va ijtimoiy ekologik loyihalarga pul (budjetnoma 2027-2029) https://api-portal.gov.uz/uploads/3/2026/12/09/868a6243-2ac8-3d66-3083-8df5e25521bb_media_.pdf,navbatda,,,
 F01-63,F01,1,"PQ-49 (2026-02-05), 33-band: reyestrdagi oilalarning 36 ming farzandini bepul IT, til, marketing kurslarida o'qitish, 5 mingiga 6 oylik intensiv kurs; ijrochi markazlar qanday tanlanadi? https://lex.uz/ru/docs/-8038302",navbatda,,,
-F11-38,F11,1,UNESCO-UNEVOC: kasb ta'limi markazlari tarmog'i,navbatda,,https://unevoc.unesco.org/home/UNEVOC+Network,12-siklda qo'shildi
-F11-39,F11,2,EAEA: kattalar ta'limi Yevropa uyushmasi,navbatda,,https://eaea.org/,12-siklda qo'shildi
-F11-40,F11,2,EfVET: kasb ta'limi Yevropa forumi,navbatda,,https://efvet.org/membership/,12-siklda qo'shildi
-F11-41,F11,2,WFCP: kollej va politexnikumlar jahon federatsiyasi,navbatda,,https://wfcp.org/,12-siklda qo'shildi
-F11-42,F11,2,IVETA: xalqaro kasb ta'limi uyushmasi,navbatda,,https://iveta.global/,12-siklda qo'shildi
-F11-43,F11,2,CIVICUS: fuqarolik jamiyati global alyansi,navbatda,,https://www.civicus.org/,12-siklda qo'shildi
-F11-44,F11,2,ASPBAE: Osiyo-Tinch okeani kattalar ta'limi uyushmasi,navbatda,,https://www.aspbae.org/,12-siklda qo'shildi
-F11-45,F11,2,ALL DIGITAL: raqamli ko'nikma markazlari tarmog'i,navbatda,,https://all-digital.org/,12-siklda qo'shildi
-F11-46,F11,1,SALTO-YOUTH Otlas: Erasmus+ yoshlar loyihasiga sherik topish,navbatda,,https://www.salto-youth.net/tools/otlas-partner-finding/,12-siklda qo'shildi
-F11-47,F11,2,GAN Global: shogirdlik tarmog'i,navbatda,,https://www.gan-global.org/,12-siklda qo'shildi
-F11-48,F11,1,"Erasmus+ milliy idorasi, O'zbekiston",navbatda,,https://www.erasmusplus.uz/,12-siklda qo'shildi
+F11-38,F11,1,UNESCO-UNEVOC: kasb ta'limi markazlari tarmog'i,navbatda,,https://unevoc.unesco.org/home/UNEVOC+Network,12-siklda qo'shildi; 2026-12-29: manzil o'zgargan (connect.unevoc.unesco.org/home/UNEVOC+Network)
+F11-39,F11,2,EAEA: kattalar ta'limi Yevropa uyushmasi,yozildi,eaea-kattalar-talimi-uyushmasi,https://eaea.org/,12-siklda qo'shildi
+F11-40,F11,2,EfVET: kasb ta'limi Yevropa forumi,yozildi,efvet-kasbiy-talim-forumi,https://efvet.org/membership/,12-siklda qo'shildi
+F11-41,F11,2,WFCP: kollej va politexnikumlar jahon federatsiyasi,yozildi,wfcp-jahon-federatsiyasi,https://wfcp.org/,12-siklda qo'shildi
+F11-42,F11,2,IVETA: xalqaro kasb ta'limi uyushmasi,yozildi,iveta-kasbiy-talim-uyushmasi,https://iveta.global/,12-siklda qo'shildi
+F11-43,F11,2,CIVICUS: fuqarolik jamiyati global alyansi,yozildi,civicus-global-alyansi,https://www.civicus.org/,12-siklda qo'shildi
+F11-44,F11,2,ASPBAE: Osiyo-Tinch okeani kattalar ta'limi uyushmasi,yozildi,aspbae-osiyo-kattalar-talimi,https://www.aspbae.org/,12-siklda qo'shildi
+F11-45,F11,2,ALL DIGITAL: raqamli ko'nikma markazlari tarmog'i,yozildi,all-digital-raqamli-konikmalar-tarmogi,https://all-digital.org/,12-siklda qo'shildi
+F11-46,F11,1,SALTO-YOUTH Otlas: Erasmus+ yoshlar loyihasiga sherik topish,yozildi,salto-youth-otlas,https://www.salto-youth.net/tools/otlas-partner-finding/,12-siklda qo'shildi
+F11-47,F11,2,GAN Global: shogirdlik tarmog'i,yozildi,gan-global-shogirdlik-tarmogi,https://www.gan-global.org/,12-siklda qo'shildi
+F11-48,F11,1,"Erasmus+ milliy idorasi, O'zbekiston",navbatda,,https://www.erasmusplus.uz/,12-siklda qo'shildi; 2026-12-29: server xatosi
