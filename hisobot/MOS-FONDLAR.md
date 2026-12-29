@@ -40,7 +40,7 @@ Yana 54 ta yozuv bazada bor.
 | [Nogironligi bor odamni ishga joylashtirgani uchun davlat to'lovi (405-son qaror)](../fondlar/vm-405-nogironlik-bandligi-ragbati.md) | davlat to'lovi, hamkor orqali | yozilmagan | doimiy | 72 |
 | [Samsung Innovation Campus: O'zbekistonda raqamli kasb kurslari](../fondlar/samsung-innovation-campus.md) | pulsiz resurs | pul emas | noma'lum | 70 |
 
-Yana 31 ta yozuv bazada bor.
+Yana 32 ta yozuv bazada bor.
 
 ## [K03](../konsepsiyalar/K03-ayollar-kasb-va-ozini-ozi-band-qilish.md). Kam ta'minlangan ayollar uchun kasb va o'zini o'zi band qilish
 
@@ -59,7 +59,7 @@ Yana 31 ta yozuv bazada bor.
 | [BMT Taraqqiyot dasturi (UNDP) O'zbekiston: nodavlat tashkilotlar uchun kichik grantlar](../fondlar/undp-ozbekiston-kichik-grantlar.md) | grant | 8 000 dollargacha | noma'lum | 69 |
 | [Coursera: muhtoj tinglovchilar uchun ijtimoiy ta'sir dasturi](../fondlar/coursera-ijtimoiy-dastur.md) | pulsiz resurs | pul emas | noma'lum | 68 |
 
-Yana 33 ta yozuv bazada bor.
+Yana 34 ta yozuv bazada bor.
 
 ## [K04](../konsepsiyalar/K04-hamkorlik-maydonini-kengaytirish.md). «Hamkorlik maydoni»ni kengaytirish: NNTlar va yoshlar tashabbuslari uchun kovorking va salohiyat markazi
 
@@ -78,7 +78,7 @@ Yana 33 ta yozuv bazada bor.
 | [Notion: notijorat tashkilotlarga Business tarifida 50 foiz chegirma](../fondlar/notion-nonprofits.md) | pulsiz resurs | pul emas | noma'lum | 69 |
 | [Miro: notijorat tashkilotlarga 30 foiz chegirma](../fondlar/miro-nonprofit.md) | pulsiz resurs | pul emas | doimiy | 68 |
 
-Yana 29 ta yozuv bazada bor.
+Yana 30 ta yozuv bazada bor.
 
 ## [K05](../konsepsiyalar/K05-malakani-baholash-va-tan-olish.md). Norasmiy tajribaga ega ishchilar malakasini baholash va tan olish
 
@@ -209,4 +209,4 @@ Yana 14 ta yozuv bazada bor.
 | [Yoshlar uchun kasb vaucheri va bepul vaucher (2026-yil 30-iyundagi e'lon)](../fondlar/yoshlar-bepul-kasb-vaucheri.md) | davlat to'lovi, hamkor orqali | yozilmagan | noma'lum | 68 |
 | [Hirschmann jamg'armasi](../fondlar/hirschmann-stiftung.md) | grant | yozilmagan | doimiy | 67 |
 
-Yana 35 ta yozuv bazada bor.
+Yana 36 ta yozuv bazada bor.

@@ -24,17 +24,18 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 57
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K03]
 ---
 
 ## Qisqacha
 
-Birlashgan Millatlar Tashkilotining oziq-ovqat va qishloq xo'jaligi tashkiloti (FAO) O'zbekistonda qishloq ayollari va oilaviy fermerlar bilan ishlaydi. Nodavlat notijorat tashkilotlari (NNT) uchun ochiq grant yoki doimiy qabul topilmadi. Foydasi — hamkorlik imkoni va arizalarga kuchli dalil: FAO ning 2026-yil fevraldagi hisobotida yosh qishloq ayollarining qariyb to'rtdan uchi ishlamaydi va o'qimaydi, deyiladi ([yangilik](https://www.fao.org/europe/news/detail/fao-releases-updated-gender-profile-to-guide-inclusive-agricultural-and-rural-development-in-uzbekistan/en)).
+Birlashgan Millatlar Tashkilotining oziq-ovqat va qishloq xo'jaligi tashkiloti (FAO) O'zbekistonda qishloq ayollari va oilaviy fermerlar bilan ishlaydi. Nodavlat notijorat tashkilotlari (NNT) uchun ochiq grant yoki doimiy qabul topilmadi. Foydasi — hamkorlik imkoni va arizalarga kuchli dalil: FAO ning 2026-yil 12-fevraldagi yangiligiga ko'ra, yosh qishloq ayollarining qariyb to'rtdan uchi ishlamaydi, o'qimaydi va kasb o'rganmaydi (yosh oralig'i va ma'lumot yili ko'rsatilmagan) ([yangilik](https://www.fao.org/europe/news/detail/fao-releases-updated-gender-profile-to-guide-inclusive-agricultural-and-rural-development-in-uzbekistan/en)).
 
 ## Kim ariza bera oladi
 
-NNT uchun shart ochilgan sahifalarda yo'q. FAO boshqa davlatlarda NNTlardan qiziqish bildirish xatini e'lon orqali yig'gani ko'rindi (Turkiya, 2026-yil avgust), O'zbekistonda bunday e'lon topilmadi.
+NNT uchun shart va tanlov e'loni ochilgan sahifalarda yo'q.
 
 **Mahalliy NNT uchun xulosa: noaniq.**
 
@@ -48,7 +49,7 @@ Tartib topilmadi. BMT tashkilotlarining xarid e'lonlari odatda [BMT hamkorlar po
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Forumni davlat idoralari, KfW banki, Osiyo taraqqiyot banki va qishloq xo'jaligidagi ayollar uyushmasi bilan birga o'tkazgan. Boshqa NNTlar ko'rinmadi.
+Forumni davlat idoralari, KfW banki, Osiyo taraqqiyot banki va qishloq xo'jaligidagi ayollar uyushmasi bilan birga o'tkazgan. Qatnashchilar orasida jamoat tashkilotlari ham bo'lgan, lekin NNTga mablag' berilgani aytilmagan.
 
 ## UZTIRA uchun
 

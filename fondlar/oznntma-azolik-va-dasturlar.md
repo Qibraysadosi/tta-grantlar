@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 67
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K04]
 ---
 
@@ -46,11 +47,11 @@ Pul emas, yordam:
 | Loyiha ofisi | xorijiy grant topish, donorlar bazasi, monitoring va hujjatlar bo'yicha yordam |
 | Grant yozish seminarlari | xorijiy mutaxassislar bilan, yiliga 500 dan ortiq NNT vakili |
 | Boshqaruv kurslari | ijtimoiy ta'sir va notijorat boshqaruv, biznes maktabi bilan |
-| «NNTlar uyi»dagi umumiy ish joyi | Toshkentda ochiq ish o'rinlari |
+| «NNTlar uyi»dagi umumiy ish joyi | doimiy xonasi yo'q NNTlar uchun ochiq ish o'rinlari |
 | Yangi a'zoga to'plam | guvohnoma, materiallar va 300 ming so'mlik vaucher |
 | Shaffoflik standarti | ixtiyoriy sertifikat va ochiq reyestr |
 
-Bular 2026-yil rejasi. Qaysilari ishlagani va 2027-yil rejasi ko'rinmadi.
+Bular 2026-yil rejasi (yana 2 ta amaldagi loyiha bor: salohiyatni oshirish va xalqaro tajriba almashish). Qaysilari ishlagani va 2027-yil rejasi ko'rinmadi.
 
 ## Qanday ariza beriladi
 
@@ -77,6 +78,6 @@ K04 (NNTlar uchun kovorking) bilan ikki tomonlama foyda: assotsiatsiya grant yoz
 
 ## Xavf va cheklovlar
 
-Reja 2026-yilga tuzilgan, sahifada sana yo'q. A'zolik majburiyat yoki badal talab qilishi mumkin.
+Reja 2026-yilga tuzilgan, aniq oylar ko'rsatilmagan; sayt o'zini sinov rejimida deb belgilagan. A'zolik majburiyat yoki badal talab qilishi mumkin.
 
 Aniqlash kerak: a'zolik sharti va badali; 2027-yil birinchi yarmidagi grant yozish seminari sanasi; viloyat tashkiloti qatnasha oladimi.

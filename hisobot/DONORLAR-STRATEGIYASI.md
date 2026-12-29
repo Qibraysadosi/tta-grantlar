@@ -4,7 +4,7 @@ Tekshirildi: 2026-12-29. Asos — donorlarning rasmiy strategiya hujjatlari; xom
 
 ## Bir qarashda
 
-1. **Eng yaqin donor — Shveytsariya.** 2026–2029-yilgi dasturida bozorga mos kasb o'qitish, tadbirkorlik va bandlik alohida turadi; maqsadli guruhi yoshlar, ayollar va mehnat migrantlari.
+1. **Eng yaqin donor — Shveytsariya.** 2026–2029-yilgi dasturida bozorga mos kasb o'qitish, tadbirkorlik va bandlik alohida turadi; maqsadli guruhi yoshlar, ayollar va mehnat migrantlari. 2025-yilda mahalliy NNTlar ittifoqiga 150 000 dollargacha [tanlov](../fondlar/shveytsariya-fuqarolik-jamiyati-loyihasi.md) o'tkazgan (Toshkent viloyati ham kirgan); shart — kamida uchta NNT birga.
 2. **BMT Taraqqiyot dasturining (UNDP) o'lchanadigan maqsadlari bor:** 5 000 kishiga tadbirkorlik ko'nikmasi (yarmi ayol), 1 000 ayol tadbirkorga moliya, 10 ta ko'nikma dasturi. Arizada shu ko'rsatkichlarni nomi bilan aytish mumkin.
 3. **Yevropa Ittifoqi 2025–2027-yillarga yana 43 mln yevro ajratadi;** nogironligi bor odamlar, ayollar va yoshlar ustuvor guruhlar.
 4. **Ko'p takrorlanadigan mavzular:** mehnat bozoriga mos ko'nikma (Shveytsariya, UNDP, Yevropa Ittifoqi, Germaniya), yashil ish o'rni (Shveytsariya, UNDP, Osiyo taraqqiyot banki), nogironligi bor odamlar (UNDP, Yevropa Ittifoqi). Loyihalarimiz shularga mos.

@@ -13,9 +13,10 @@ manbalar:
 tekshirilgan: 2026-12-29
 ishonch: orta
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: null
 ---
 
 ## Qisqacha
 
-Echoing Green yangi tashabbus boshlagan asoschilarga ikki yillik stipendiya beradi (rasmiy [shartlar sahifasi](https://echoinggreen.org/?p=153)). Mos emas: ariza beruvchi jismoniy shaxs bo'lishi kerak, tashkilot esa uning o'z g'oyasi asosida yaqinda (odatda ikki yil ichida) boshlangan bo'lishi shart; ochilgan sahifa eski (2017-yil) va joriy muddat ko'rsatilmagan. Yangi, alohida tashabbus asoschisi shaxsan ariza berishi mumkin.
+Echoing Green yangi tashabbus boshlagan asoschilarga ikki yillik stipendiya beradi (rasmiy [shartlar sahifasi](https://echoinggreen.org/?p=153)). Mos emas: arizani asoschining o'zi (yoki ikki asoschi birga) beradi, tashkilot g'oya yoki boshlanish bosqichida (odatda dastlabki ikki yil) bo'lishi kerak; ochilgan sahifa eski (2017-yilda e'lon qilingan, 2018-yilgi tur) va joriy muddat ko'rsatilmagan. Yangi, alohida tashabbus asoschisi shaxsan ariza berishi mumkin.

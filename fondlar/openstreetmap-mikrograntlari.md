@@ -22,9 +22,10 @@ manbalar:
   - "https://blog.openstreetmap.org/category/organisation/osmf-working-groups/"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 60
+moslik_bali: 58
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K06, K12]
 ---
 
@@ -41,7 +42,7 @@ Ochiq xarita bilan bog'liq ish qiladigan jamoat tashkilotlari va fondning mahall
 ## Nimani moliyalashtiradi va qancha
 
 - **Mos ish:** birga xarita chizish kuni, bir kunlik ko'cha kuzatuvi, maktab yoki universitet guruhi bilan ustaxona, qo'llanma tarjimasi ([e'lon](https://blog.openstreetmap.org/category/organisation/osmf-working-groups/)).
-- **Kam ehtimol:** konferensiyaga yo'l, oylik, haqli xarita chizish, doimiy xarajat.
+- **Mos emas:** konferensiyaga yo'l, oylik, haqli xarita chizish, doimiy xarajat.
 - **Ijro vaqti (2026-yilgi tur):** noyabr o'rtasidan martgacha, hisobot 30-aprelgacha.
 
 ## Qanday ariza beriladi
@@ -62,10 +63,10 @@ Kichik, lekin oson birinchi xalqaro tajriba: yosh tinglovchilar bir kunda Nurafs
 | Ariza beruvchi mosligi (20) | 15 | Jamoat tashkilotlariga ochiq |
 | Geografiya (15) | 8 | Cheklov ko'rinmadi, O'zbekiston aytilmagan |
 | Grant hajmi (10) | 6 | 5 000 dollardan kam |
-| Muddat qulayligi (10) | 4 | 2026-yilgi tur yopilgan, keyingisi e'lon qilinmagan |
-| Yutish ehtimoli (10) | 4 | Jami taxminan 10 ta grant |
+| Muddat qulayligi (10) | 2 | 2026-yilgi tur yopilgan, keyingisi e'lon qilinmagan |
+| Yutish ehtimoli (10) | 4 | 500 yevrodan bo'lsa, taxminan 10 ta grant |
 | Ariza mehnati (5) | 4 | Bitta qisqa sahifa |
-| **Jami** | **60** | |
+| **Jami** | **58** | |
 
 ## Xavf va cheklovlar
 

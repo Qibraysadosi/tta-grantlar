@@ -19,7 +19,7 @@ ariza_usuli: null
 royxatdan_otish: null
 manbalar:
   - "https://www.schweiz-usbekistan.eda.admin.ch/en/international-cooperation"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 34
 mehnat_hajmi: orta
@@ -30,7 +30,7 @@ konsepsiyalar: []
 
 ## Qisqacha
 
-Shveytsariyaning O'zbekiston uchun rasmiy saytida xalqaro hamkorlik sahifasi bor ([sahifa](https://www.schweiz-usbekistan.eda.admin.ch/en/international-cooperation), 2026-yil 26-oktabrda yangilangan). Unda kichik loyihalar dasturi, ariza shakli yoki tanlov e'loni yo'q. Ilgarigi «mahalliy tashabbuslar» (local initiatives) sahifasi ham endi shu umumiy sahifaga yo'naltiradi. **Shu sabab elchixona mahalliy tashkilotlarga kichik grant berishi hozircha tasdiqlanmagan.** Bu yozuv ariza tayyorlash uchun asos emas.
+Shveytsariyaning O'zbekiston uchun rasmiy saytida xalqaro hamkorlik sahifasi bor ([sahifa](https://www.schweiz-usbekistan.eda.admin.ch/en/international-cooperation), 2026-yil 26-oktabrda yangilangan). Unda kichik loyihalar dasturi, ariza shakli yoki tanlov e'loni yo'q. Ilgarigi «mahalliy tashabbuslar» (local initiatives) sahifasi ham endi shu umumiy sahifaga yo'naltiradi; u yerda 2025-yilda NNTlar ittifoqlari uchun boshqa tanlov e'lon qilingan edi, u [fuqarolik jamiyati loyihasi](shveytsariya-fuqarolik-jamiyati-loyihasi.md) yozuvida. **Shu sabab elchixona mahalliy tashkilotlarga kichik grant berishi hozircha tasdiqlanmagan.** Bu yozuv ariza tayyorlash uchun asos emas.
 
 ## Kim ariza bera oladi
 

@@ -11,11 +11,12 @@ muddat_turi: noaniq
 manbalar:
   - "https://www.ashoka.org/nominate"
 tekshirilgan: 2026-12-29
-ishonch: yuqori
+ishonch: orta
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: null
 ---
 
 ## Qisqacha
 
-Ashoka yangi g'oyali ijtimoiy tadbirkorlarni tanlab, to'liq vaqt ishlashi uchun moliyaviy yordam beradi. Mos emas: rasmiy [tavsiya sahifasida](https://www.ashoka.org/nominate) faqat jismoniy shaxslar qo'llab-quvvatlanishi aytilgan, tashkilot o'z nomidan ariza bermaydi. Kuchli g'oyasi bor shaxsni shu sahifa orqali tavsiya qilish mumkin, lekin bu assotsiatsiyaga grant emas.
+Ashoka yangi g'oyali ijtimoiy tadbirkorlarni tanlab, to'liq vaqt ishlashi uchun moliyaviy yordam beradi. Mos emas: rasmiy [tavsiya sahifasida](https://www.ashoka.org/nominate) stipendiyaga shaxs (ijtimoiy tadbirkor) tavsiya qilinadi, tashkilot nomidan grant arizasi yo'li ko'rsatilmagan. Kuchli g'oyasi bor shaxsni shu sahifa orqali tavsiya qilish mumkin, lekin bu assotsiatsiyaga grant emas.

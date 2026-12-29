@@ -65,7 +65,7 @@ Prezidentning 2026-yil 11-sentabrdagi [PF-193-son farmoni](https://lex.uz/docs/8
 - **Kimga:** Ijtimoiy reyestrdagi oila farzandiga (umumta'lim maktabi o'quvchisiga).
 - **Asos:** vaucher «mahalla yettiligi» tasdiqlagan individual reja yoki bolaning qonuniy vakili murojaati asosida shakllantiriladi. Uni qaysi idora rasmiylashtirishi ko'rinmadi.
 - **Qayerda:** **mulkchilik shaklidan qat'i nazar** qo'shimcha ta'lim beradigan tashkilotda, demak nodavlat markazda ham.
-- **Kurs haqi:** foiz yoki summa chegarasi yozilmagan. Pul davlat byudjetidan xizmat ko'rsatgan tashkilotga to'lanishi aytiladi, lekin bu gap faqat bog'cha qismiga tegishli bo'lishi ham mumkin [TEKSHIRILSIN].
+- **Kurs haqi:** shu bandning «d» kichik bandiga ko'ra qo'shimcha ta'lim xarajati davlat byudjetidan xizmat ko'rsatgan tashkilotga qoplab beriladi. Foiz yoki summa chegarasi yozilmagan. Matnda bu tashkilot «maktabgacha ta'lim xizmatini ko'rsatgan» deb atalgan; chamasi tahrir xatosi, lekin buni vazirlik izohlashi kerak.
 - **Yo'lkira:** bazaviy hisoblash miqdorining bir baravarigacha (440 000 so'm), qonuniy vakil nomidagi ijtimoiy kartaga. Davri (oyiga yoki yiliga) ko'rsatilmagan.
 - **Muddat:** 12 oy, oila reyestrdan chiqsa ham saqlanadi.
 - **Mas'ul:** Maktabgacha va maktab ta'limi vazirligi.

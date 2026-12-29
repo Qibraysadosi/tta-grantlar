@@ -24,7 +24,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 56
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K04]
 ---
 
@@ -48,11 +49,11 @@ Pul berilmaydi. A'zolik badali bor-yo'qligi ko'rilgan sahifalarda aniqlanmadi.
 
 ## Qanday ariza beriladi
 
-Onlayn shakl: tashkilot ma'lumoti, maqsadi, ro'yxatdan o'tganlik isboti. A'zo bo'lgach, vaqti-vaqti bilan hisobot topshiriladi. Topshirmaganlar ro'yxatdan chiqariladi: O'zbekiston savdo-sanoat palatasi shu sabab bilan chiqarilgan.
+Onlayn shakl: tashkilot ma'lumoti, aloqa shaxsi, majburiyat xati va davlat bergan ro'yxatdan o'tish hujjati. Arizada yillik hisobot havolasi ham so'raladi; a'zolikdan keyingi hisobot shartlari shaklda yozilmagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Pul berilmaydi. O'zbekistondagi a'zolarning ko'pi kompaniyalar va davlat korxonalari.
+Pul berilmaydi. O'zbekistonlik notijorat a'zoga misol yuqorida berilgan.
 
 ## UZTIRA uchun
 
@@ -66,11 +67,11 @@ Hozircha shoshilinch emas. Korporativ homiy yoki bitiruvchilarni ishga oladigan 
 | Grant hajmi (10) | 5 | Pul yo'q, tanilish |
 | Muddat qulayligi (10) | 4 | Muddat ko'rsatilmagan |
 | Yutish ehtimoli (10) | 5 | Tanlov emas, talabga moslik |
-| Ariza mehnati (5) | 3 | Shakl, hujjat va keyingi hisobotlar |
+| Ariza mehnati (5) | 3 | Shakl, hujjat va majburiyat xati |
 | **Jami** | **56** | |
 
 ## Xavf va cheklovlar
 
-Hisobot topshirilmasa, ro'yxatdan chiqarilgani ochiq ko'rinib turadi. A'zolik sababli yozma majburiyat olinadi.
+Hisobot topshirmagan a'zo ro'yxatdan chiqarilishi mumkin (taxmin). A'zolik sababli yozma majburiyat olinadi.
 
 Aniqlash kerak: notijorat tashkilotga badal; hisobot davri va shakli; Markaziy Osiyo tarmog'i NNTlarga nima beradi.

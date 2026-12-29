@@ -13,11 +13,12 @@ manbalar:
 tekshirilgan: 2026-12-29
 ishonch: orta
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: null
 ---
 
 ## Qisqacha
 
-O'zbekiston kirmaydi: qo'llanma sobiq sovet davlatlari va Bolqondagi loyihalarni chetda qoldiradi ([qo'llanma](https://cfhfoundation.grantsmanagement08.com/)). Markaziy Osiyo nomi alohida yozilmagan, lekin O'zbekiston sobiq sovet davlati.
+O'zbekiston kirmaydi: qo'llanma sobiq sovet davlatlari va Bolqondagi loyihalarni chetda qoldiradi ([rasmiy sahifa](https://cfhfoundation.grantsmanagement08.com/)). Markaziy Osiyo nomi alohida yozilmagan, lekin O'zbekiston sobiq sovet davlati.
 
-Mavzusi ham uzoq: tabiatni asrash, qishloq xo'jaligi va sog'liqni saqlash. Yig'uvchi portallar uni «Osiyo davlatlari uchun ochiq» deb yozadi, shunga ishonib vaqt sarflamang.
+Mavzusi ham uzoq: tabiatni asrash, qishloq xo'jaligi va sog'liqni saqlash.

@@ -24,7 +24,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 45
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K02]
 ---
 
@@ -48,7 +49,7 @@ Kasbga o'qitish yoki tashkilotlarga grant haqida ma'lumot yo'q.
 
 ## Qanday ariza beriladi
 
-Tartib topilmadi. Fondning o'z sayti qidiruvda chiqmadi.
+Tartib topilmadi.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 

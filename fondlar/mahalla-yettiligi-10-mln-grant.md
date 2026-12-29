@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 49
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K12, K03]
 ---
 
@@ -41,7 +42,7 @@ Xabarda faqat mahalla yettiligi aytilgan.
 
 - **Hajm:** bitta loyihaga 10 mln so'm, taxminan 830 dollar.
 - **Mavzu:** ijtimoiy muammoni hal qilish, tozalik, odamlar daromadini oshirish.
-- **Qamrov:** mamlakatdagi 8 992 mahallaning har birida bittadan loyiha bo'lishi ko'zda tutilgan.
+- **Qamrov:** xabarda 8 992 mahallaning har birida bittadan loyiha misol sifatida keltirilgan.
 
 ## Qanday ariza beriladi
 
@@ -53,7 +54,7 @@ Topilmadi.
 
 ## UZTIRA uchun
 
-Bu pul uchun alohida ariza yozish shart emas. Boshqa ish bilan birga keladi: «Ayollar daftari» yoki «Yoshlar daftari» granti ([yozuv](daftar-jamgarmalari-loyiha-grantlari.md)) uchun mahalla bilan gaplashganda rahbarlardan bitta savol so'raladi: 10 mln so'mlik loyihaga bepul qisqa kurs kerakmi.
+Bu pul uchun alohida ariza yozish shart bo'lmasligi mumkin (taxmin). Boshqa ish bilan birga keladi: «Ayollar daftari» yoki «Yoshlar daftari» granti ([yozuv](daftar-jamgarmalari-loyiha-grantlari.md)) uchun mahalla bilan gaplashganda rahbarlardan bitta savol so'raladi: 10 mln so'mlik loyihaga bepul qisqa kurs kerakmi.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
@@ -62,7 +63,7 @@ Bu pul uchun alohida ariza yozish shart emas. Boshqa ish bilan birga keladi: «A
 | Geografiya (15) | 15 | O'zbekiston |
 | Grant hajmi (10) | 6 | 5 000 dollardan kam |
 | Muddat qulayligi (10) | 3 | Muddat yo'q |
-| Yutish ehtimoli (10) | 4 | Har mahallaga bittadan, tanlash tartibi noma'lum |
+| Yutish ehtimoli (10) | 4 | Kichik summa, tanlash tartibi noma'lum |
 | Ariza mehnati (5) | 3 | Mahalla bilan birga qisqa loyiha (taxmin) |
 | **Jami** | **49** | |
 

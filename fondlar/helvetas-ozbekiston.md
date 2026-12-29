@@ -31,7 +31,7 @@ konsepsiyalar: [K01, K12]
 
 ## Qisqacha
 
-Helvetas — Shveytsariyaning taraqqiyot tashkiloti. O'zbekiston sahifasida ikki loyiha kartasi turibdi: «Vocational Education on a Moving Ground» (kasb ta'limi; matndagi VET4UZ shu bo'lishi mumkin, xulosa) va Farg'ona vodiysining uch hududida turizmni rivojlantirish ([sahifa](https://helvetas.org/en/switzerland/what-we-do/where-we-work/partner-countries/uzbekistan)). [VET4UZ loyiha sahifasida](https://helvetas.org/en/switzerland/what-we-do/how-we-work/our-projects/asia/uzbekistan/Supporting%20VET%20reforms) uning davri 2021–2025-yillar deb ko'rsatilgan; davomi haqida gap yo'q. Mamlakatdagi ishiga Shveytsariya taraqqiyot va hamkorlik agentligi (SDC) ham pul qo'shadi.
+Helvetas — Shveytsariyaning taraqqiyot tashkiloti. O'zbekiston sahifasida ikki loyiha kartasi turibdi: «Vocational Education on a Moving Ground» (kasb ta'limi; matndagi VET4UZ shu bo'lishi mumkin, xulosa) va Farg'ona vodiysining uch hududida turizmni rivojlantirish ([sahifa](https://helvetas.org/en/switzerland/what-we-do/where-we-work/partner-countries/uzbekistan)). [VET4UZ loyiha sahifasida](https://helvetas.org/en/switzerland/what-we-do/how-we-work/our-projects/asia/uzbekistan/Supporting%20VET%20reforms) uning davri 2021–2025-yillar deb ko'rsatilgan. Shveytsariya elchixonasining [loyihalar ro'yxatida](https://www.eda.admin.ch/content/countries/uzbekistan/en/home/international-cooperation/projects.html) esa VET4UZ 2026–2029-yillarga qo'yilgan; davomini kim bajarishi ko'rilmadi. Mamlakatdagi ishiga Shveytsariya taraqqiyot va hamkorlik agentligi (SDC) ham pul qo'shadi.
 
 **Bu grant dasturi emas:** mahalliy tashkilotga mablag' berilishi, tanlov yoki hamkor qidiruvi sahifada yo'q. Shu sababli ishonch past.
 
@@ -45,7 +45,7 @@ Ariza tartibi ham, hamkorga talab ham yozilmagan. Sahifa davlat idoralari bilan 
 
 - **VET4UZ:** davom etayotgan kasb ta'limi islohotiga yordam; maqsad — yoshlar ish topa oladigan bo'lishi. Trening, so'rov va tavsiyalar orqali ishlaydi; diqqat — o'qitilgan va ish beruvchi so'ragan ko'nikma orasidagi farqda va ish joyida o'qitishda.
 - **Turizm:** Farg'ona vodiysidagi uch hudud.
-- **Davr:** VET4UZ — 2021–2025; turizm loyihasiniki ko'rilmagan.
+- **Davr:** VET4UZ — 2021–2025, elchixona ro'yxatida keyingi bosqich 2026–2029; turizm loyihasiniki ko'rilmagan.
 - **Summa:** ko'rsatilmagan.
 
 Suv, fuqarolik jamiyati va migratsiya bo'yicha O'zbekistondagi loyiha ko'rinmadi ([sahifa](https://helvetas.org/en/switzerland/what-we-do/where-we-work/partner-countries/uzbekistan)).

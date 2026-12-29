@@ -13,11 +13,12 @@ manbalar:
 tekshirilgan: 2026-12-29
 ishonch: orta
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: 2027-09
 ---
 
 ## Qisqacha
 
-Bu shaxsiy stipendiya, tashkilotga grant emas: O'zbekistonda yashaydigan olti mutaxassis 2027-yil 15-fevraldan 15-maygacha Vashingtonda ishlaydi ([e'lon](https://centralasiaprogram.org/capuz-current-fellows/call-for-applications-uzbekistan-reform-support-fellowship-spring-2027/)). Magistr darajasi, kamida besh yillik tajriba va ravon ingliz tili so'raladi. Bu tur uchun ariza muddati ko'rilgan qismda chiqmadi, boshlanishi yaqin.
+Bu shaxsiy stipendiya, tashkilotga grant emas: O'zbekistonda yashaydigan olti mutaxassis 2027-yil 15-fevraldan 15-maygacha Vashingtonda ishlaydi ([e'lon](https://centralasiaprogram.org/capuz-current-fellows/call-for-applications-uzbekistan-reform-support-fellowship-spring-2027/)). O'zbekiston fuqaroligi, magistr darajasi, kamida besh yillik tajriba va ravon ingliz tili so'raladi. Bu tur uchun ariza muddati 2026-yil 20-oktabr edi, qabul yopilgan.
 
 Assotsiatsiya uchun foydasi bilvosita: xodim yoki hamkor mutaxassis qatnashsa, ta'lim islohoti bo'yicha tahlil va aloqalar olib keladi.

@@ -6,7 +6,9 @@ Skript yaratadi — qo'lda tahrirlamang. Yangilangan: 2026-12-29.
 
 | Muddat | Qolgan kun | Tanlov | Moslik | Tayyorlik |
 |---|---|---|---|---|
+| 2026-12-31 | 2 | [CEPF: Markaziy Osiyo tog'lari, yirik grantlar uchun qisqa so'rovnoma](2026-12-31-cepf-markaziy-osiyo-toglari.md) | 51 | mos-emas |
 | 2026-12-31 | 2 | [Xalifa ta'lim mukofoti, 20-davra (2026–2027)](2026-12-31-khalifa-talim-mukofoti.md) | 42 | mos-emas |
+| 2027-01-08 | 10 | [IKI kichik grantlari: sakkizinchi xalqaro tanlov, tabiatga asoslangan yechimlar](2027-01-08-iki-kichik-grantlar.md) | 44 | hujjat-yetishmaydi |
 | 2027-01-21 | 23 | [Disability Smart Impact Awards 2027](2027-01-21-disability-smart-impact-awards.md) | 50 | hujjat-yetishmaydi |
 | 2027-01-24 | 26 | [Right Livelihood mukofoti 2027: nomzod ko'rsatish](2027-01-24-right-livelihood-mukofoti.md) | 46 | mos-emas |
 | 2027-01-27 | 29 | [NED: nodavlat tashkilotlar uchun grant arizalari (27-yanvar muddati)](2027-01-27-ned-nodavlat-tashkilotlar-grantlari.md) | 57 | hujjat-yetishmaydi |

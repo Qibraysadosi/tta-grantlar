@@ -83,6 +83,7 @@ Yangi e'londa oltita narsani tekshiring:
 | [Davlat granti, 1-tur](../fondlar/jamoat-fondi-davlat-granti.md) | [sahifa](https://ngo.gov.uz/contests/grants) | taxmin: 2026-yilda qabul 22-mayda ochilgan | shartlarni solishtiring; [respublika](../arizalar/jamoat-fondi-davlat-granti/00-xulosa-uz.md), [viloyat](../arizalar/jamoat-fondi-viloyat-bandlik/00-xulosa-uz.md) |
 | [GEF kichik grantlari](../fondlar/gef-kichik-grantlar-dasturi.md) | [sahifa](https://www.undp.org/uzbekistan/news/gef-small-grants-programme-sgp-uzbekistan) | taxmin: 2026-yilda 20-may – 5-iyun (atigi 16 kun) | shu hafta texnik hamkor xatini oling; [to'plam](../arizalar/gef-kichik-grantlar-dasturi/00-xulosa-uz.md) |
 | [Zero Project (pul bermaydi)](../fondlar/zero-project-mukofoti.md) | [sahifa](https://zeroproject.org/research/call-for-nominations-2027) | taxmin: 2026-yilda 11-may – 28-iyun | yangi yil mavzusi bizga mosligini ko'ring |
+| [CEPF: Markaziy Osiyo tog'lari, kichik grantlar](../fondlar/cepf-markaziy-osiyo-toglari.md) | [sahifa](https://www.cepf.net/grants/open-calls-for-proposals) | taxmin: 2026-yil noyabrdagi e'londa «olti oydan keyin» deyilgan | faqat tabiatni asrash tashkiloti sherik bo'lsa: K11 |
 
 ## Iyun 2027
 
@@ -132,6 +133,7 @@ Yangi e'londa oltita narsani tekshiring:
 | [Chexiya elchixonasi](../fondlar/chexiya-elchixonasi-kichik-loyihalar.md) | [sahifa](https://mzv.gov.cz/tashkent/ru/ru_business/x2026_10_23.html) | taxmin: 2026-yilgi e'londa muddat bir joyda 31-oktabr, boshqa joyda 7-noyabr (zid); ertasini oling | [to'plam](../arizalar/chexiya-elchixonasi-kichik-loyihalar/00-xulosa-uz.md) |
 | [Davlat granti, 3-tur](../fondlar/jamoat-fondi-davlat-granti.md) | [sahifa](https://ngo.gov.uz/contests/grants) | taxmin: 2026-yilda 22-noyabrgacha | [to'plam](../arizalar/jamoat-fondi-davlat-granti/00-xulosa-uz.md) |
 | [UNOPS mini-grantlari](../fondlar/yevropa-ittifoqi-unops-mini-grantlar.md) | [sahifa](https://www.ungm.org/Public/Notice/288345) | taxmin: 2026-yilda 30-noyabrda yopilgan | [to'plam](../arizalar/yevropa-ittifoqi-unops-mini-grantlar/00-xulosa-uz.md) |
+| [IKI kichik grantlari](../fondlar/iki-kichik-grantlar.md) | [sahifa](https://iki-small-grants.de/application/) | taxmin: 2025- va 2026-yillarda noyabr o'rtasida ochilgan | uch yillik o'rtacha daromad 60 000 yevrodan oshsagina |
 
 ## Dekabr 2027
 
@@ -140,6 +142,7 @@ Yangi e'londa oltita narsani tekshiring:
 | [Nogironligi bor yoshlar subsidiyasi (341)](../fondlar/vm-341-nogironligi-bor-yoshlar.md) | [qaror](https://lex.uz/docs/6076304) | qabul har yili 10-yanvardan | koordinator va shartnomalarni tayyorlang; [to'plam](../arizalar/vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md) |
 | [«Ayollar daftari» granti](../fondlar/daftar-jamgarmalari-loyiha-grantlari.md) | [nizom](https://lex.uz/docs/-7645251) | muddat har yili yanvar oxiri (nizom) | mahalla va uch ayolni toping; [to'plam](../arizalar/daftar-jamgarmalari-loyiha-grantlari/00-xulosa-uz.md) |
 | [Kanada (CFLI)](../fondlar/kanada-cfli.md) | [sahifa](https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/kazakhstan-kyrgyzstan-tajikistan-turkmenistan-uzbekistan.aspx?lang=eng) | taxmin: ayrim davlatlarda qabul 2026-yil dekabrda ochiq | sahifa yangilanganini ko'ring; [to'plam](../arizalar/kanada-cfli/00-xulosa-uz.md) |
+| [Norvegiya Xelsinki qo'mitasi](../fondlar/norvegiya-xelsinki-qomitasi-kichik-grantlar.md) | [sahifa](https://nhc.no/en/small-grants-programme-for-central-asia-2025-2026/) | taxmin: 2025-yilda qabul dekabrda ochilib, 15-yanvarda yopilgan | mavzusi inson huquqlari: egasi qaror qiladi |
 
 ## Yil oxirida nimani yangilash kerak
 

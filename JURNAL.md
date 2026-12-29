@@ -228,3 +228,12 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - 22-dekabrda ko'rilgan 19 amaldagi yozuvdan 15 tasi qayta ko'rildi, yangi ochiq tanlov topilmadi. YXHT ning ijrochi hamkor tanlovi 14-oktabrda yopilgan. Yevropa Ittifoqi tanlovigacha 31 kun qoldi.
 - Tuzatish: Conservation, Food and Health jamg'armasini portallar «Osiyo uchun ochiq» deydi, rasmiy qo'llanma esa sobiq sovet davlatlarini chetda qoldiradi.
 - Veb-so'rovlar: 98.
+
+## 2026-12-29 01:00–01:20 UTC · asosiy (27-sikl)
+- **Shveytsariya pul yo'li topildi:** agentlik 2025-yilda kamida uchta mahalliy nodavlat tashkilot ittifoqiga 150 000 dollargacha tanlov o'tkazgan, hududlardan biri Toshkent viloyati. Tanlov yopilgan, yangisi e'lon qilinmagan. [Yozuv](fondlar/shveytsariya-fuqarolik-jamiyati-loyihasi.md) 59 → 67 ball; sheriklar xaritasi va donorlar strategiyasi moslandi. Mustaqil tekshiruvi 28-siklda.
+- **Ikki yangi ochiq tanlov:** IKI kichik grantlari (8-yanvar, 60 000–200 000 yevro; shart — uch yillik o'rtacha daromad 60 000 yevrodan ko'p, tabiat mavzusi) va CEPF (31-dekabr, tog' tabiati). Ikkalasi ham hozir biz uchun emas, CEPF ning kichik grantlari 2027-yil mayda kutiladi. Kuzatuv jadvali va taqvimga qo'shildi.
+- To'garak vaucheri: farmonning 2-bandi «d» kichik bandiga ko'ra ta'lim xarajati davlat byudjetidan xizmat ko'rsatgan tashkilotga qoplanadi, foizi yozilmagan.
+- Baza: 14 yangi yozuv (F02 — 2, F03 — 1, F04 — 3, F06 — 1, F07 — 2, F08 — 1, F09 — 1, F10 — 3), jami 495. 22 yozuv birinchi tekshiruvdan o'tdi (jami 474). Tekshiruvchi bitta xatoni tutdi: O'zbekiston islohotlari bo'yicha CAP stipendiyasining qabuli 20-oktabrda yopilgan ekan.
+- 27 ta «mos emas» yoki «yopiq» yozuv qidiruv orqali qayta ko'rildi: 12 tasi o'zgarmagan, 4 tasini ochib ko'rish kerak, 11 tasi aniqlanmadi ([hisobot](holat/topilmalar/qayta-tekshiruv-27.md)).
+- Yangi dalil: FAO ga ko'ra yosh qishloq ayollarining qariyb to'rtdan uchi ishlamaydi va o'qimaydi (S67).
+- Veb-so'rovlar: 98.
