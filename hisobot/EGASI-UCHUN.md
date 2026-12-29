@@ -56,7 +56,7 @@ Shart: 1-banddagi hisobot qabul qilingan bo'lsin. Hozir topshirsak, o'tmaymiz: h
 
 Markazlardan ikki sonni so'rang: nechta odam o'qitgan, to'garaklarida nechta bola bor. Ism va hisob raqamini yozmang.
 
-Keyin, vaqt bo'lganda, [to'ldirish varag'i](../tashkilot/toldirish-varagi.md): 40 ta qisqa savol, 30–45 daqiqa. 34 to'plamda 733 ta bo'sh joy bor, sakkiz javob, qolgan savollar va shu varaq birga ularning yarmini bir yo'la yopadi.
+Keyin, vaqt bo'lganda, [to'ldirish varag'i](../tashkilot/toldirish-varagi.md): 40 ta qisqa savol, 30–45 daqiqa. 36 to'plamda 758 ta bo'sh joy bor, sakkiz javob, qolgan savollar va shu varaq birga ularning yarmini bir yo'la yopadi.
 
 ## 4. Kovorkingdan foydalanganlarni sanang
 

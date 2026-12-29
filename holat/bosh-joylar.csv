@@ -732,3 +732,28 @@ id,papka,fayllar,bosh_joy,kod
 731,yevropa-ittifoqi-unops-mini-grantlar,05,checked round-trip fare for line B7,B
 732,yevropa-ittifoqi-unops-mini-grantlar,05,confirm that the project lead and the accountant can work at the rates in A1 and A3,S17
 733,yevropa-ittifoqi-unops-mini-grantlar,10,contact details,J
+734,madaniyat-vazirligi-inklyuziv-ijod,03,bir gap va band raqami,S03
+735,madaniyat-vazirligi-inklyuziv-ijod,03,"yil, ish, hujjat; bo'lmasa bu qator olib tashlanadi",B
+736,madaniyat-vazirligi-inklyuziv-ijod,03,nomi,S20
+737,madaniyat-vazirligi-inklyuziv-ijod,03,markazlar nomi va tumanlari,B
+738,madaniyat-vazirligi-inklyuziv-ijod,03,"qaysi markaz, raisning undagi lavozimi va daromad olishi",S13
+739,madaniyat-vazirligi-inklyuziv-ijod,03,kim to'laydi,B
+740,madaniyat-vazirligi-inklyuziv-ijod,05,yetmaydigan summaga manba bormi; yo'q bo'lsa «yo'q» deb yoziladi,T37
+741,madaniyat-vazirligi-inklyuziv-ijod,07,kim o'z vaqtidan bajarishi,T24
+742,madaniyat-vazirligi-inklyuziv-ijod,10,yuborish sanasi va tashkilot aloqasi,J
+743,madaniyat-vazirligi-inklyuziv-ijod,10,"mavzu, kim suratga olishi",B
+744,madaniyat-vazirligi-inklyuziv-ijod,10,"taqdimotchi; imkon bo'lsa, nogironligi bor hamkor ham",B
+745,madaniyat-vazirligi-inklyuziv-ijod,10,kim,B
+746,bepul-oquv-dasturlari,02,hamkor markaz nomi va shahri,T18
+747,bepul-oquv-dasturlari,02,"rahbari, ta'sischisi yoki boshqacha",S13
+748,bepul-oquv-dasturlari,03,yes or no,B
+749,bepul-oquv-dasturlari,03,measured speed; at least 512 Kbit/s is needed,B
+750,bepul-oquv-dasturlari,03,"yes or no, and teaching language",B
+751,bepul-oquv-dasturlari,03,"legal form; notification or licence for educational activity, as written in the document",B
+752,bepul-oquv-dasturlari,05,markazning qaysi mablag'i; assotsiatsiyaning qaysi mablag'i,B
+753,bepul-oquv-dasturlari,06,lavozimi va ingliz yoki rus tilini bilishi,T28
+754,bepul-oquv-dasturlari,06,markaz tasdig'i — ikkala guruh 4-yanvarda bormi,B
+755,bepul-oquv-dasturlari,06,qaysi ikki kurs,B
+756,bepul-oquv-dasturlari,10,date,J
+757,bepul-oquv-dasturlari,10,"legal form, as in the registration document",B
+758,bepul-oquv-dasturlari,10,"name, job title and official contact of the centre's signer",J

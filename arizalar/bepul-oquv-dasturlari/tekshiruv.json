@@ -1,0 +1,309 @@
+{
+  "ball": 73,
+  "hukm": "otmadi",
+  "mezonlar": {
+    "moslik": 17,
+    "muammo": 6,
+    "yondashuv": 16,
+    "salohiyat": 6,
+    "tasir": 12,
+    "byudjet": 8,
+    "monitoring": 4,
+    "shakl": 4
+  },
+  "majburiy": {
+    "faktlar": true,
+    "statistika": true,
+    "byudjet_belgisi": true,
+    "shakl": true
+  },
+  "kuchli_tomonlar": [
+    "Halollik: Cisco akademiyasi deb e'lon qilinmagan (03, 10, 11), sertifikat davlat hujjati emasligi va rais bilan bog'liqlik ochiq.",
+    "Byudjet skript bilan qayta hisoblandi: 6 580 000 so'm (markaz 5 810 000, assotsiatsiya 770 000), keyingi ikki guruh 2 400 000; md va csv mos.",
+    "Sinov sanalari, 30/18 va 12 akademik soat fayllararo mos; standart ikki kurs tanlangan.",
+    "S11 va S49 raqamlari statistika.md bilan mos; 'Arizaga yozilmaydi' raqamlari ishlatilmagan.",
+    "00 sarlavhasi ertangi asosiy ishni darhol ko'rsatadi."
+  ],
+  "zaif_tomonlar": [
+    {
+      "fayl": "03-toliq-ariza.md; 11-ozbekcha-nusxa.md",
+      "joy": "5-qadam iqtibos bloki",
+      "muammo": "Cisco'ga yuboriladigan matn ichida ichki ish rejasi: 'Before submitting, we will read the Agreement...' — nusxalansa, ariza beruvchi shartnomani o'qimay yozayotgandek ko'rinadi; 'with a later group only' sinov kontekstisiz tushunarsiz.",
+      "tavsiya": "03 iqtibos: «> We want to add short networking, cybersecurity, programming and data analysis modules to our existing vocational courses, so that adult learners can earn an additional certificate of completion. We plan to start with one group. We will not present ourselves as a Cisco Networking Academy unless we receive written confirmation.» Iqtibosdan tashqariga: «Before submitting: read the Networking Academy Agreement and the Membership Guide; check course languages, instructor training needs and fees.» 11: «5. Mavjud kurslarga tarmoq, kiberxavfsizlik, dasturlash va ma'lumotlar tahlili bo'yicha qisqa modullar qo'shmoqchimiz. Bitta guruhdan boshlashni rejalashtiramiz. Yozma tasdiqsiz o'zimizni Cisco akademiyasi demaymiz. (Yuborishdan oldin: shartnoma va qo'llanma o'qiladi; tillar, o'qituvchi tayyorlash va to'lov tekshiriladi.)»"
+    },
+    {
+      "fayl": "06-ish-rejasi.md",
+      "joy": "«Zaxira muddat» xatboshisi",
+      "muammo": "Zaxirada mashg'ulotlar 25-yanvar – 7-martga suriladi, lekin guruh sharti 28-fevralligicha qoladi; 17-yanvar va 14-fevral to'xtash sanalari ham surilishi aytilmagan.",
+      "tavsiya": "«**Zaxira muddat:** mas'ul 30-dekabrda topilmasa, tayinlash va tekshiruv 5–6-yanvarda, sinov 11-yanvardan. Sinov surilsa, hamma sana (jadval, to'xtash shartlari, 07, guruh kursining davom etish sharti) shuncha suriladi. 1 haftaga surilsa: mashg'ulotlar 7-martda, sinov 21-martda tugaydi, asosiy kurs kamida 7-martgacha davom etishi kerak, uch oylik so'rov 21-iyunda. 03 va 11 dagi sanalar yangilanadi.»"
+    },
+    {
+      "fayl": "06-ish-rejasi.md",
+      "joy": "«To'xtash sharti»",
+      "muammo": "Yurist 1-haftada so'raladi, hisoblar 2-haftada ochiladi, lekin javob 'yo'q' bo'lsa yoki kelmasa nima bo'lishi yozilmagan; shaxsiy ma'lumot xavfi 08 da yuqori/yuqori.",
+      "tavsiya": "Qator qo'shing: «- Yurist yozma javob bermaguncha yoki hisob ochishga ruxsat yo'q desa — tinglovchi hisob ochmaydi, sinov suriladi.»"
+    },
+    {
+      "fayl": "00-xulosa-uz.md",
+      "joy": "«Siz», «Keyin» qatorlari va tekshiruv qatori",
+      "muammo": "'4-yanvarda borligi, ... o'qishini ayting' jumlasi g'aliz; to'lov manbai (7) va [TAXMIN] sonlar Cisco guruhiga qo'shib yuborilgan; tekshiruv qatorida o'tgan-o'tmagani yo'q.",
+      "tavsiya": "«**Siz (30-dekabr), 10 daqiqa:** 1) mas'ul tayinlang (ingliz yoki rus tilini biladigan); 2) kompyuter savodxonligi va SMM guruhlari 4-yanvarda bormi va 28-fevralgacha o'qiydimi, yozing; 3) markaz nomi va shahrini yozing.» «**Keyin:** 4-yanvargacha 7-band; Cisco arizasidan oldin 3–6-bandlar.» Jadval: «| Donor ko'zi bilan tekshiruv | mustaqil baho 73 ball, chegara 75: hali o'tmadi |»"
+    },
+    {
+      "fayl": "06-ish-rejasi.md",
+      "joy": "«Standart tanlov», zaxira dastur",
+      "muammo": "aileaders.uz faqat sun'iy intellekt kurslari platformasi: kompyuter savodxonligi yoki marketing kursi o'rnini bosmaydi.",
+      "tavsiya": "«Mos tildagi HP LIFE kursi topilmasa, aileaders.uz'dagi sun'iy intellekt kursi olinadi (modul mavzusi shunga almashadi; yosh sharti tekshiriladi).»"
+    },
+    {
+      "fayl": "10-kuzatuv-xati.md; 11-ozbekcha-nusxa.md",
+      "joy": "Birinchi xatboshi",
+      "muammo": "'whether a centre of our type is eligible' so'ralgan, lekin markaz turi xatda aytilmagan.",
+      "tavsiya": "10: «We are a vocational training centre in Uzbekistan ([EGASI TO'LDIRADI: legal form, as in the registration document]) and we are considering joining Cisco Networking Academy to add short modules to our courses for adult learners. We are not yet an academy.» 11: «Biz O'zbekistondagi kasb-hunar o'quv markazimiz ([EGASI TO'LDIRADI: huquqiy shakl])...»"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "Sarlavha ostidagi qatorlar va 3-qadam",
+      "muammo": "Inglizcha faylda ichki izoh (o'zbekcha nusxa havolasi, boshqa dasturlar) qolgan; 'basis for teaching' noaniq.",
+      "tavsiya": "«Uzbek reading copy... need no organisation application.» qatorini 01 «Ichki eslatmalar»ga ko'chiring. 3-qadam: «Legal form and authorisation to teach: [EGASI TO'LDIRADI: legal form; notification or licence for educational activity, as written in the document].»"
+    },
+    {
+      "fayl": "07-monitoring.md",
+      "joy": "Jadval ostidagi izoh",
+      "muammo": "Bitta guruh qolishi mumkin (02, 06), lekin 30/18 maqsadi bunda nima bo'lishi yozilmagan.",
+      "tavsiya": "«Bitta guruh qolsa, maqsadlar ikki baravar kamayadi: 1-qator 15, 2-, 3- va 8-qator 9.»"
+    },
+    {
+      "fayl": "06-ish-rejasi.md",
+      "joy": "«Sinovdan keyin»",
+      "muammo": "Mas'ulning 24 soati faqat dars haftalari; ro'yxatga olish, rozilik va sertifikat tekshirish kirmagan, narx kam ko'rinadi.",
+      "tavsiya": "«Ro'yxatga olish, rozilik va sertifikat tekshirish vaqti 2 400 000 so'mga kirmagan; markaz uni sinovdagi haqiqiy soat bo'yicha qo'shadi.»"
+    },
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "«Byudjet va natija»",
+      "muammo": "Konsept-notani yolg'iz o'qigan odam sinov qachon va necha soatligini bilmaydi.",
+      "tavsiya": "«Sinov (reja): 2027-yil 4-yanvar – 14-mart, 2 guruh, har biriga 12 akademik soat; 30 kishi boshlaydi, 18 kishi tugatib sertifikat oladi ([07](07-monitoring.md)).»"
+    }
+  ],
+  "egasidan_kerak": [
+    "Markaz nomi, shahri; ikki guruh 4-yanvarda borligi (02, 06): moslik +2, yondashuv +1",
+    "Huquqiy shakl va ta'lim faoliyati hujjati (03, 3-qadam; 10): salohiyat +2",
+    "Mas'ul lavozimi va tillari (06); yuzma-yuz dars, internet, o'qituvchi va dars tili (03, 1-qadam): salohiyat +1",
+    "[TAXMIN] xona, kompyuter, o'qituvchi sonlarining haqiqiysi (03, 11): yuborish uchun shart; salohiyat +1",
+    "To'lov manbai (05): byudjet +1",
+    "Rais bilan bog'liqlik shakli (02): ball moslikka kirgan, alohida qo'shilmaydi",
+    "Xat sanasi va imzolovchi (10): ball o'zgarmaydi"
+  ],
+  "ball_prognozi": {
+    "hozir": 73,
+    "faqat_matn": 75,
+    "faqat_egasi": 81,
+    "ikkalasi": 83
+  },
+  "oldingi_bandlar_tekshiruvi": [
+    "1 (00): bajarildi; prognoz raqami yozilmagan",
+    "2 (06, guruhlar va tanlov): bajarildi",
+    "3 (06, sinovdan keyin): bajarildi",
+    "4 (03/11, 5-qadam tartibi): bajarildi, lekin ichki reja yuboriladigan matn ichida qoldi",
+    "5 (06, 30-dekabr): bajarildi, zaxira muddat alohida; 28-fevral sharti bilan ziddiyat paydo bo'ldi",
+    "6 (10/11, ortiqcha jumla): bajarildi",
+    "7 (03, Pilot sarlavhasi): bajarildi",
+    "8 (07/09, ro'yxatni ko'rish roziligi): bajarildi"
+  ],
+  "tekshirilgan": "2026-12-29",
+  "urinish": 3,
+  "bosqich": 2,
+  "oldingi": {
+    "ball": 72,
+    "hukm": "otmadi",
+    "mezonlar": {
+      "moslik": 17,
+      "muammo": 6,
+      "yondashuv": 16,
+      "salohiyat": 6,
+      "tasir": 11,
+      "byudjet": 8,
+      "monitoring": 4,
+      "shakl": 4
+    },
+    "majburiy": {
+      "faktlar": true,
+      "statistika": true,
+      "byudjet_belgisi": true,
+      "shakl": true
+    },
+    "kuchli_tomonlar": [
+      "Halollik: sertifikat davlat hujjati emasligi, Cisco nomi tasdiqsiz ishlatilmasligi va rais bilan bog'liqlik ochiq yozilgan.",
+      "Byudjet skript bilan qayta hisoblandi: 6 580 000 so'm, md va csv mos, har satr TAXMINIY.",
+      "42 %/8,8 % (S11) va 90 % (S49) statistika.md bilan mos.",
+      "18+, yozma rozilik, to'xtash shartlari, ko'nikma o'lchovi bor; sana va sonlar fayllararo mos.",
+      "Cisco shakli ko'rilmagani 01 da ochiq aytilgan."
+    ],
+    "zaif_tomonlar": [
+      {
+        "fayl": "00-xulosa-uz.md",
+        "joy": "Sarlavha, qalin qator, «Sizdan kerak», «Qadamlar»",
+        "muammo": "Egasi ertaga o'zi nima qilishini bir qarashda ko'rmaydi: sarlavha dasturlar ro'yxati, 7 band muhimlik va muddatsiz, mas'ul hali tayinlanmagan, lekin «ertaga mas'ul ochadi» deyilgan.",
+        "tavsiya": "Sarlavha: «# Ertaga (30-dekabr): mas'ul tayinlang». Uning ostidagi qalin qator o'rniga:\n«**Siz (10 daqiqa):** 1) mas'ulni tayinlang (ingliz yoki rus tilini biladigan); 2) SMM va kompyuter savodxonligi guruhlari 4-yanvarda bor va 28-fevralgacha o'qiydimi, ayting; 3) markaz nomi va shahrini yozing.\n**Mas'ul (30–31-dekabr):** HP LIFE va aileaders.uz'da o'z hisobini ochib, til, yosh sharti va foydalanish shartlarini tekshiradi.\n**Keyin, Cisco arizasidan oldin:** quyidagi 3–6-bandlar. Hech narsa yuborilmagan.»\nJadvaldagi summa: «pul so'ralmaydi; 6,58 mln so'm (TAXMINIY): markaz 5,81 mln, assotsiatsiya 0,77 mln». Tekshiruv qatori: «ikkinchi baho: 72 ball, hali o'tmadi; matn va egasi ma'lumoti to'ldirilsa ≈ 85 (baholovchi hisobi)»."
+      },
+      {
+        "fayl": "06-ish-rejasi.md",
+        "joy": "«Guruhlar» va «Standart tanlov»",
+        "muammo": "2-guruh «SMM kursi yoki ... kasb kursi» — tanlov qilinmagan. «4-yanvardan o'qiyotgan ikki guruh» borligi faktlarda yo'q va tasdiqlanmagan.",
+        "tavsiya": "«Guruhlar: 4-yanvardan o'qiydigan ikki guruh, har birida 15 kishi [EGASI TO'LDIRADI: shunday guruhlar bormi].» «**Standart tanlov:** 1-guruh — kompyuter savodxonligi kursi va HP LIFE'ning raqamli ko'nikma mavzusi; 2-guruh — SMM (marketing) kursi va HP LIFE'ning biznes yoki marketing mavzusi. SMM guruhi bo'lmasa yoki 28-fevralgacha davom etmasa — buxgalteriya guruhi va biznes boshlash mavzusi.»"
+      },
+      {
+        "fayl": "06-ish-rejasi.md",
+        "joy": "«Sinovdan keyin»",
+        "muammo": "Mas'ulning oyiga 16 soati asoslanmagan (pilotdagi 4 soat/haftaga so'rov, yozish va hisobot ham kiradi), uni kim to'lashi yozilmagan; «jadvalga kiradi» markaz nomidan va'da.",
+        "tavsiya": "«**Sinovdan keyin.** Natija yaxshi bo'lsa (18 kishi tugatsa), markaz modulni shu ikki kursning doimiy dars jadvaliga kiritishni rejalashtiradi; tinglovchiga narxi 0. Har yangi ikki guruhga (TAXMINIY): o'qituvchi 24 akademik soat, 1 440 000 so'm; mas'ul dars ketadigan 6 haftada haftasiga 4 soat (ikki darsda davomat va yordam 3 soat, yozuv 1 soat), jami 24 soat, 960 000 so'm (oyiga taxminan 16 soat). Ikkalasini markaz to'laydi: 2 400 000 so'm. O'zbekcha varaq so'ragan markazga bepul beriladi. 18 kishiga yetmasa, sabab yoziladi va modul yoki til almashtiriladi.»"
+      },
+      {
+        "fayl": "03-toliq-ariza.md; 11-ozbekcha-nusxa.md",
+        "joy": "5-qadam",
+        "muammo": "«After approval ... once we have read the Agreement»: shartnoma tasdiqdan keyin o'qiladigandek; 06 va 09 da arizadan oldin.",
+        "tavsiya": "03: «Before submitting, we will read the Networking Academy Agreement and the Membership Guide and check course languages, instructor training needs and any fees. After approval, we plan to use Cisco courses with a later group only. We will not call ourselves a Cisco Networking Academy before written confirmation.» 11: «Yuborishdan oldin shartnoma va qo'llanmani o'qib, tillar, o'qituvchi tayyorlash va to'lovni tekshiramiz. Tasdiqdan keyin Cisco kurslarini faqat keyingi guruhda ishlatamiz. Yozma tasdiqsiz o'zimizni Cisco akademiyasi demaymiz.»"
+      },
+      {
+        "fayl": "06-ish-rejasi.md",
+        "joy": "«Sinovdan oldin (30–31-dekabr)» qatori",
+        "muammo": "Ikki ish kuni real, lekin mas'ul hali yo'q: qator boshlanmay qolishi mumkin.",
+        "tavsiya": "«| Sinovdan oldin (30–31-dekabr) | 30-dekabr: mas'ul tayinlanadi; 30–31-dekabr: HP LIFE va aileaders.uz'da o'z hisobi, tillar, yosh sharti, foydalanish shartlari (ulgurmasa, 4–5-yanvar; tekshirilmaguncha tinglovchi yozilmaydi) | egasi, mas'ul | «yaraydi» yoki «yaramaydi» |»"
+      },
+      {
+        "fayl": "10-kuzatuv-xati.md; 11-ozbekcha-nusxa.md",
+        "joy": "Ochiqlik xatboshisi",
+        "muammo": "Cisco yordam markaziga savol xatida hisob ochish tartibi ortiqcha va sun'iy (tuzatishda boshqa fayllardan ko'chgan).",
+        "tavsiya": "10: «For transparency: our centre is linked to the chair of UZTIRA, a non-governmental association that will help us with planning and follow-up.» — keyingi «Learners will open ... show them how.» jumlasi o'chiriladi. 11 dagi «Tinglovchilar hisobini ... yo'l ko'rsatadi.» jumlasi (10-xat qismida) ham o'chiriladi."
+      },
+      {
+        "fayl": "03-toliq-ariza.md",
+        "joy": "«## Pilot (TAXMINIY)» sarlavhasi",
+        "muammo": "Inglizcha arizada o'zbekcha ichki belgi qolgan.",
+        "tavsiya": "«## Pilot (planned; all figures are estimates)»"
+      },
+      {
+        "fayl": "07-monitoring.md; 09-ilovalar-royxati.md",
+        "joy": "07 oxirgi xatboshi; 09 rozilik matni",
+        "muammo": "«Assotsiatsiyaga faqat sonlar beriladi», lekin 7-ko'rsatkichda assotsiatsiya ro'yxatni joyida ko'radi; rozilik matnida bu yo'q.",
+        "tavsiya": "07: «Ayol va erkaklar alohida sanaladi. Ismli ro'yxat va sertifikat nusxasi repoga yozilmaydi. 7-qator tekshiruvida assotsiatsiya vakili ro'yxatni markazda ko'radi, ko'chirib olmaydi; assotsiatsiyaga faqat sonlar beriladi.» 09 rozilikka: «Assotsiatsiya vakili tekshiruv uchun ro'yxatni markazda ko'rishi mumkinligiga roziman.»"
+      }
+    ],
+    "egasidan_kerak": [
+      "Markaz nomi, shahri; ikki guruh 4-yanvarda bormi (02, 06): moslik +2, yondashuv +1",
+      "Mas'ul lavozimi va tillari (06): yondashuv +1, salohiyat +1",
+      "Huquqiy shakl va ta'lim faoliyati hujjati (03, 3-qadam): salohiyat +2",
+      "Yuzma-yuz dars, internet tezligi, o'qituvchi va dars tili (03, 1-qadam): salohiyat +1",
+      "[TAXMIN] xona, kompyuter, o'qituvchi sonlarining haqiqiysi (03, 11): yuborish uchun shart; salohiyat +1",
+      "Rais bilan bog'liqlik shakli (02): moslik ochiqligi, ball yuqoridagiga kirgan",
+      "To'lov manbai (05): byudjet +1",
+      "Xat sanasi va imzolovchi (10): ball o'zgarmaydi"
+    ],
+    "ball_prognozi": {
+      "hozir": 72,
+      "faqat_matn": 77,
+      "faqat_egasi": 82,
+      "ikkalasi": 85
+    },
+    "tekshirilgan": "2026-12-29",
+    "urinish": 2,
+    "bosqich": 2,
+    "oldingi": {
+      "urinish": 1,
+      "ball": 63,
+      "hukm": "otmadi",
+      "mezonlar": {
+        "moslik": 15,
+        "muammo": 5,
+        "yondashuv": 13,
+        "salohiyat": 6,
+        "tasir": 9,
+        "byudjet": 8,
+        "monitoring": 4,
+        "shakl": 3
+      },
+      "kamchiliklar": [
+        "1. Pilot bloki va Cisco rejasi ajratildi (03, 11): bajarildi",
+        "2. Hisobni tinglovchi o'zi ochadi (00, 02): bajarildi",
+        "3. [TEKSHIRILSIN] va ichki izoh (02, 03, 01): bajarildi; 09 dagi belgi ichki ro'yxatda, qolishi mumkin (31-qaror faqat 02, 03, 04, 10)",
+        "4. Standart ikki kurs va 28-fevral sharti (06): qisman — 2-guruh «yoki» bilan hal qilinmagan",
+        "5. Akademik soat (05 md/csv, 06, 00, 02, 03, 04, 07, 11): bajarildi",
+        "6. 4 savollik so'rov (02, 06): bajarildi",
+        "7. 8-ko'rsatkich va 18 kishi izohi (07, 04): bajarildi",
+        "8. Kurs jadvali faktlarga moslandi (02, 03, 11): bajarildi",
+        "9. «will help» va darsning yuzma-yuzligi (03, 10, 11): bajarildi",
+        "10. Barqarorlik bandi (06): bajarildi, lekin mas'ul soatining asosi yo'q",
+        "11. O'zbekcha nusxadagi dars tili va dasturlar (11): bajarildi"
+      ],
+      "zaif_tomonlar": [
+        {
+          "fayl": "03-toliq-ariza.md",
+          "joy": "5-qadam va «Pilot (TAXMINIY)» bloki; 11-ozbekcha-nusxa.md shu joylar",
+          "muammo": "Bir arizada ikki xil reja: 5-qadamda «tasdiqdan keyin bitta guruh», pastda «4-yanvardan 2 guruh». Cisco 4-yanvargacha tasdiqlamaydi, sinov esa boshqa dasturlarda o'tadi.",
+          "tavsiya": "«Pilot (TAXMINIY)» bloki o'rniga: «Separately, the centre plans a 10-week pilot (4 January to 14 March 2027) with free courses that need no organisation application. The pilot does not depend on this application, and no Cisco course is part of it.» 11 dagi «Sinov» xatboshisi: «Markaz tashkilot arizasi talab qilmaydigan bepul kurslar bilan alohida 10 haftalik sinov (2027-yil 4-yanvar – 14-mart) rejalashtirmoqda. Sinov bu arizaga bog'liq emas, unda Cisco kursi yo'q.»"
+        },
+        {
+          "fayl": "00-xulosa-uz.md; 02-konsept-nota.md",
+          "joy": "00 «Loyiha bir xatboshida»; 02 «Yechim»",
+          "muammo": "Hisobni kim ochishi ziddiyatli: 00 va 02 da «akkauntni markaz ochadi», 08 va 09 rozilik matnida «tinglovchi o'zi ochadi». Bu shaxsiy ma'lumot va rozilikka tegadi.",
+          "tavsiya": "«Akkauntni markaz ochadi» / «Akkauntni markaz ochadi;» o'rniga: «Har tinglovchi hisobini yozma rozilikdan keyin o'zi ochadi; markaz mas'uli yordam beradi va parolini so'ramaydi;»"
+        },
+        {
+          "fayl": "02-konsept-nota.md; 03-toliq-ariza.md; 01-talablar.md",
+          "joy": "02 jadval ostidagi qator; 03 «Status» va «Izoh: aniq modul nomlari…»; 01 oxiri",
+          "muammo": "31-qaror buzilgan: 02 va 03 da [TEKSHIRILSIN] va ichki izoh qolgan; 01 da «Ichki eslatmalar» bo'limi umuman yo'q.",
+          "tavsiya": "02: «Aniq modul nomlari tanlanadi (…)» qatori o'rniga: «Har yo'nalishdagi aniq kurs, uning tili va soati sinovning 1-haftasida tanlanadi.» 03: «*Izoh: aniq modul nomlari… [TEKSHIRILSIN].*» qatori va «Only the step names … before pasting.» jumlalari o'chiriladi (qoladi: «Status: DRAFT, not submitted. The training centre applies, not UZTIRA.»). 01 oxiriga: «## Ichki eslatmalar\n- Cisco shaklidan faqat qadam nomlari qidiruv parchasida ko'rilgan; yuborishdan oldin jonli shakl bilan solishtirilsin.\n- Aniq kurs nomi, tili, soati tekshirilmagan [TEKSHIRILSIN].\n- Oracle akkreditatsiya sharti va IBM ning 1000 tinglovchi sharti faqat qidiruv parchasidan; fond yozuvlarida bu shartlar ko'rinmagan, sahifani ochib tasdiqlang.»"
+        },
+        {
+          "fayl": "06-ish-rejasi.md",
+          "joy": "«Mas'ul» xatboshisi",
+          "muammo": "Qaysi ikki kurs va qaysi dastur ekani hal qilinmagan, sinov esa 6 kundan keyin. Tanlangan kurs 28-fevralgacha davom etishi ham shart qilinmagan.",
+          "tavsiya": "Xatboshidan keyin: «Tavsiya (egasi tasdiqlaydi): kompyuter savodxonligi va marketing guruhlari; dastur — HP LIFE, mos tildagi kurs topilmasa, aileaders.uz. Faqat asosiy kursi kamida 28-fevralgacha davom etadigan guruh olinadi.»"
+        },
+        {
+          "fayl": "05-byudjet.md; 05-byudjet.csv; 06-ish-rejasi.md",
+          "joy": "B2 birligi; 3–8-hafta qatori",
+          "muammo": "B2 narxi N05 bo'yicha akademik soat uchun, byudjetda esa «soat»: 2 soatlik dars 45 daqiqalik soatda sanalsa, summa kam chiqadi.",
+          "tavsiya": "Summa o'zgarmasin desangiz, birlikni aniqlang. B2 birligi: «akademik soat» (csv: academic hour), asos: «2 guruh x 6 mashg'ulot x 2 akademik soat; N05». 06: «har guruhga 6 mashg'ulot, 2 akademik soatdan (90 daqiqa)». 00, 02, 03, 04, 11 da «12 soatlik» → «12 akademik soatlik» («a 12 academic-hour module»). Agar dars 120 daqiqa bo'lsa: B2 = 32 x 60 000 = 1 920 000, B = 4 160 000, jami 7 060 000, markaz 6 290 000."
+        },
+        {
+          "fayl": "02-konsept-nota.md",
+          "joy": "«Ehtiyoj» oxiri",
+          "muammo": "Statistika sinov guruhini tasvirlamaydi (ular allaqachon kasb o'rganmoqda); tinglovchiga aynan shu modul kerakligi haqida dalil ham, uni to'plash rejasi ham yo'q.",
+          "tavsiya": "Qo'shing: «Yuqoridagi raqamlar mamlakat bo'yicha, sinov guruhini tasvirlamaydi. Tinglovchining ehtiyoji hali so'ralmagan. Yozilishdan oldin 4 savol beriladi: qaysi ko'nikma yetishmaydi, qaysi tilda o'qiy oladi, qurilmasi bormi, haftasiga necha soat ajratadi. Qiziqqanlar 15 kishidan kam bo'lsa, ikkinchi guruh ochilmaydi.» 06 ning 1-haftasiga «4 savollik so'rov» qo'shilsin."
+        },
+        {
+          "fayl": "07-monitoring.md; 04-mantiqiy-ramka.md",
+          "joy": "07 jadval; 04 «Natija» qatori",
+          "muammo": "Faqat sertifikat sanaladi; tinglovchi biror ko'nikma olgani o'lchanmaydi. 18/30 maqsadining sababi ham aytilmagan.",
+          "tavsiya": "07 ga qator: «| 8 | Amaliy topshiriqni yordamsiz bajarganlar | 1-mashg'ulotda o'lchanadi | 18 | 28-fevral | o'qituvchi, bir xil topshiriq |». Jadval ostiga: «18 kishi (60 foiz) — ehtiyotkor taxmin, birinchi sinovdan keyin qayta ko'riladi.» 04 «Natija» ko'rsatkichi: «2, 3, 4, 8»."
+        },
+        {
+          "fayl": "02-konsept-nota.md; 03-toliq-ariza.md",
+          "joy": "Kurs jadvali: «Tadbirkorlik (…ichida)», «IT», «Sun'iy intellekt» qatorlari",
+          "muammo": "«Kurs ichidagi tadbirkorlik» markazda bor kursdek yozilgan, faktlar.yaml da bunday kurs yo'q. «IT» va «Sun'iy intellekt» alohida kursdek, faktda esa bitta: nogironligi bor yoshlar uchun IT (sun'iy intellekt).",
+          "tavsiya": "02: «Sartaroshlik, vizaj | biznes boshlash (taklif) | HP LIFE | 6–8». «IT» va «Sun'iy intellekt» qatorlari o'rniga bitta: «IT (sun'iy intellekt), 18–30 yoshli nogironligi bor yoshlar | sun'iy intellekt; keyinroq tarmoqlar, kiberxavfsizlik, dasturlash | aileaders.uz, IBM SkillsBuild; Cisco (tasdiqdan keyin) | 6–20». 03: «Hairdressing and make-up | starting a business (proposed) | HP LIFE | 6–8»; «IT (AI) for young people with disabilities aged 18–30 | …». 11 dagi ro'yxat ham moslansin."
+        },
+        {
+          "fayl": "03-toliq-ariza.md; 10-kuzatuv-xati.md; 11-ozbekcha-nusxa.md",
+          "joy": "1-qadam 1-jumla; 3-qadam; xatning oxirgi xatboshisi",
+          "muammo": "Hali boshlanmagan yordam «helps us» deb bo'lib turgandek yozilgan.",
+          "tavsiya": "«that helps us with planning and follow-up» → «that will help us with planning and follow-up» (03 va 10). 11: «yordam beradi» → «yordam beradigan bo'ladi». «We teach face to face.» faqat markaz tasdiqlasa qolsin."
+        },
+        {
+          "fayl": "06-ish-rejasi.md",
+          "joy": "«Cisco (parallel)» dan oldin",
+          "muammo": "Barqarorlik yo'q: sinov muvaffaqiyatli bo'lsa, keyin nima bo'lishi va kim to'lashi yozilmagan.",
+          "tavsiya": "«**Sinovdan keyin.** 18 kishi tugatsa, modul shu ikki kursning doimiy rejasiga qo'shiladi; o'qituvchi soatini markaz to'laydi (ikki guruhga 1 440 000 so'm, TAXMINIY); o'zbekcha varaq so'ragan markazga bepul beriladi. 18 kishiga yetmasa, sabab yoziladi va modul yoki til almashtiriladi.»"
+        },
+        {
+          "fayl": "11-ozbekcha-nusxa.md",
+          "joy": "«1. Talablar» va «Kurs va modul»",
+          "muammo": "Nusxa to'liq emas: o'qituvchining dars tili so'rovi va jadvaldagi dastur nomlari tushib qolgan; egasi Cisco arizasida HP LIFE va aileaders borligini ko'rmaydi.",
+          "tavsiya": "1-qismga: «... o'qituvchi bormi va u qaysi tilda o'qitadi.» «Kurs va modul» ga: «Dasturlar: kompyuter savodxonligi va buxgalteriya — HP LIFE, keyin Cisco; IT — aileaders.uz, keyin Cisco; marketing — HP LIFE, aileaders.uz; kasb kurslari — HP LIFE; sun'iy intellekt — aileaders.uz, IBM SkillsBuild, keyin Cisco.»"
+        }
+      ]
+    }
+  }
+}

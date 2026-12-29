@@ -1,0 +1,289 @@
+{
+  "ball": 61,
+  "hukm": "otmadi",
+  "mezonlar": {
+    "moslik": 15,
+    "muammo": 6,
+    "yondashuv": 13,
+    "salohiyat": 4,
+    "tasir": 10,
+    "byudjet": 7,
+    "monitoring": 4,
+    "shakl": 2
+  },
+  "majburiy": {
+    "faktlar": true,
+    "statistika": true,
+    "byudjet_belgisi": true,
+    "shakl": true
+  },
+  "kuchli_tomonlar": [
+    "36 satr: arifmetika to'g'ri, md = csv, guruhlar va 333 950 000, transhlar mos; 80 soat, 260 soat tarjimon, 16 oy server birdek",
+    "Reja bo'yicha va 2 oylik kechikish kassa ustunlari skriptda tasdiqlandi",
+    "Asar, badiiy baho, tomoshabin va muassasa ko'rsatkichlari qo'shildi",
+    "Maslahat kengashi, olib tashlash huquqi, 341-son tekshiruvi aniq; til hurmatli",
+    "Tajriba, hamkor va rais bog'liqligi haqida halol"
+  ],
+  "zaif_tomonlar": [
+    {
+      "fayl": "04-mantiqiy-ramka.md",
+      "joy": "jadval boshi",
+      "muammo": "Jadval buzilgan: sarlavha maqsad qatori bilan yopishgan, ajratuvchi qator yo'q; 'Manba' va 'Faraz' ustun nomlari yo'qolgan",
+      "tavsiya": "Birinchi qatorni uch qator bilan almashtiring:\n| Daraja | Tavsif | Ko'rsatkich | Boshlang'ich | Maqsad | Manba | Faraz |\n|---|---|---|---|---|---|---|\n| Maqsad | Nogironligi bor yoshlar muallif bo'ladi, asar hammaga qulay | 6: qo'llanma chorasini ishlatgan markazlar | 1-oy varag'i | 3 tadan 2 (12-oy) | tashrif, nazorat varag'i | markaz rahbariyati rejani saqlaydi |"
+    },
+    {
+      "fayl": "05-byudjet.md; 00, 08",
+      "joy": "Kechikish uzaysa nima to'xtaydi",
+      "muammo": "3-to'lov 9-oygacha kechiksa 9-oy qoldig'i -6 137 500 so'm, jadvalda ko'rsatilmagan. 2-to'lov kelmagan holatda 5-oy xona haqi (6 mln) hisobga kirmagan. 6-oy 17 562 500 qaysi satrlar surilganidan chiqqani yozilmagan",
+      "tavsiya": "2-holatning Qoldiq katagi: '6-oy 17 562 500; 7-oy 9 662 500; 8-oy 1 762 500; 9-oy -6 137 500 (jamoa va aloqaga yetmaydi)'. Jadval ostiga: '6-oyda reja 43 350 000 o'rniga 27 350 000 sarflanadi deb hisoblandi (16 000 000 so'mlik xizmat suriladi). Surilgan xona haqi 3-to'lov kelguncha qarz bo'lib turadi. 1-holatda xona shartnomasini to'xtatib bo'lmasa, 5-oyda 3 225 000, 6-oy oxirida 17 125 000 so'm yetishmaydi.' 00 'Zaif joylari'ga: '3-to'lov 9-oygacha kelmasa, 9-oyda 6,1 mln so'm yetmaydi.'"
+    },
+    {
+      "fayl": "03-toliq-ariza.md; 07, 08, 10",
+      "joy": "4-bo'lim, Chiqib ketganning o'rni",
+      "muammo": "4-oy oxirida (studiya tugagach) olingan kishi ham davomat qo'shilgan kundan hisoblangani uchun 'tugatgan' bo'lib qoladi: 16 ko'rsatkichi ma'nosini yo'qotadi",
+      "tavsiya": "'Qatnashchi ketsa, navbatdagi nomzod 2 hafta ichida, eng kechi studiyaning 6-haftasigacha olinadi. O'tkazib yuborgan mavzularini dars yozuvi va jamoadoshlari yordamida to'ldiradi; 75% davomat 80 soatdan hisoblanadi, to'ldirilgan mavzular trener tasdig'i bilan qo'shiladi. Undan keyin o'rin to'ldirilmaydi; boshlanmagan film chiqariladi, boshlangani muallifning yozma roziligi bilan jamoada tugatiladi.' 07 (8), 08 (5), 10 javobida shu muddatni yozing"
+    },
+    {
+      "fayl": "10-kuzatuv-xati.md",
+      "joy": "savollar jadvali",
+      "muammo": "Eng qiyin uch savol yo'q: badiiy sifat va tomosha qiymati; hamkor/tomoshabin bo'lmasa; to'lov kechiksa",
+      "tavsiya": "| 80 soat o'qigan yangi muallif filmi badiiy asar bo'ladimi? | Rejissyor-ustoz 5-oyda qoralamani ko'radi, 7-oyda badiiy kengash baholaydi; maqsad kamida 12 film 7+ olishi. Natija qanday chiqsa, hisobotda shunday yoziladi |\n| Markaz zal bermasa, tomoshabin kelmasa? | Hamkorsiz ariza topshirmaymiz. Ko'rsatuv markaz tadbirlariga ulanadi, nogironligi bor tomoshabin transporti byudjetda. 150 tomoshabin va 3 000 ko'rish reja, kafolat emas |\n| To'lov kechiksa, filmlar chiqadimi? | Ikki oylik kechikish jadvalga sig'adi, zaxira kichik (1,56 mln). Uzoqroq bo'lsa ish to'xtaydi va muddatni fond bilan yozma uzaytirish kerak; o'z pulimizdan qoplashni va'da qilmaymiz |"
+    },
+    {
+      "fayl": "10-kuzatuv-xati.md",
+      "joy": "3 daqiqalik matn va 12 daqiqalik namoyish",
+      "muammo": "Matn taxminan 2 daqiqaga yetadi, muassasadagi o'zgarish va tajriba holati aytilmaydi. Namuna film bo'lmasa 12 daqiqaning 8 daqiqasi bo'sh; zaxira atigi 1 daqiqa",
+      "tavsiya": "4-qism oxiriga: 'Loyiha filmlar bilan tugamaydi. Uch madaniyat markazidan kamida ikkitasi yakundan uch oy o'tib ham kamida bitta qulaylik chorasini ishlatishini maqsad qilganmiz. Film tajribamiz ko'rsatilmagan, shuning uchun rejissyor-ustoz va muharrirlarni ochiq tanlov bilan olamiz.' Zaxira: 'Film bo'lmasa: 3 daqiqa ssenariy parchasi jonli ijro (matn, imo-ishora, og'zaki tasvir), 3 daqiqa bir sahnaning uch qatlam varaqlari, 3 daqiqa yaratish va sinov tartibi, 3 daqiqa ko'rsatuv, markazlar, to'lov.' Ovoz chiqarib vaqtini o'lchang"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "4-bo'lim, Maslahat kengashi",
+      "muammo": "A'zolarni kim tanlashi aytilmagan; rahbar o'zi tanlasa, 'tasdiqlaydi' huquqi rasmiyatga aylanadi",
+      "tavsiya": "'Nogironligi bor a'zolarni hamkor tashkilot tavsiya qiladi, qatnashchi vakilini qatnashchilar saylaydi; arizachi rahbari a'zo tanlamaydi. Kengash raisini a'zolar saylaydi. Qulaylik masalasida kelishilmasa, nogironligi bor a'zolar ko'pchiligi hal qiladi.'"
+    },
+    {
+      "fayl": "05-byudjet.md/csv",
+      "joy": "B10, B11",
+      "muammo": "Qatnashish 45 kun, moslashtirilgan transport 40 kun; 5 kun farqi izohsiz",
+      "tavsiya": "B11: '5 kishi x 45 kun', 225, 40 000, 9 000 000. Jami 334 950 000; B 168 750 000; ulushlar 20,2/50,4/15,2/9,1/5,2; transhlar 167 475 000 / 83 737 500 / 83 737 500; 27 748 dollar; bir film 16 748 000 / 20 934 000; tomoshabin 2 233 000; kechikishdagi eng past qoldiq 1 312 500. Hamma fayldagi summa va kassa jadvali qayta hisoblansin. Farq ataylab bo'lsa, sababini egasi/muallif yozsin"
+    },
+    {
+      "fayl": "00-xulosa-uz.md",
+      "joy": "Baho, Nega shu fond, Sizdan kerak, Yuborish",
+      "muammo": "Telefonda tushunilmaydi ('baholovchi hisobi: ro'yxatidagi ballar qo'shildi', 'chegara va mezonlar loyihasidan', 'oyiga bir ko'rish'); 'hamkorsiz topshirmang' qarori yo'q",
+      "tavsiya": "Baho: '100 dan 61 (ikkinchi baho). Ichki chegaramiz 75, fond loyihasida 60.' Ma'lumot: 'Matn va sizning ma'lumotlaringiz to'ldirilsa ≈ 77 (taxmin).' Fond: 'Nizom tasdiqlangan, lekin to'liq matnini ko'rmadik: summa va shartlar loyihadan.' Qaror: 'Hamkor va namuna film bo'lmasa topshirmang.' Yuborish: 'Platformani oyiga bir marta tekshirish'"
+    },
+    {
+      "fayl": "03, 04, 07, 10",
+      "joy": "'kamida 16 kishi yakunlaydi (qabul — 20)' iborasi",
+      "muammo": "Ibora jadval katagi va ko'rsatkich nomiga mexanik qo'yilgan (qavs ichida qavs); '18–30 yoshli yoshlar' takrori",
+      "tavsiya": "03 vazifa 1: '20 yoshga ijod va qulaylik ko'nikmalarini berish; kamida 16 nafari studiyani yakunlaydi.' 8-ko'rsatkich maqsadi: '16 (20 qabuldan)'; 07 nomi: '8. Tugatganlar'. 'yoshli yoshlar' -> 'nogironligi bor 18–30 yoshli yigit-qizlar'"
+    },
+    {
+      "fayl": "03-toliq-ariza.md, 07-monitoring.md",
+      "joy": "2-ko'rsatkich",
+      "muammo": "Uch kishilik kengashda '10 balldan 7' qanday chiqishi aytilmagan",
+      "tavsiya": "'Uch a'zo bahosining o'rtachasi 7,0 va undan yuqori bo'lgan film; mezonlar: hikoya, tasvir va ovoz, meros bilan aloqa, qulaylik qatlamining uyg'unligi.'"
+    },
+    {
+      "fayl": "03-toliq-ariza.md",
+      "joy": "6-bo'lim, 5-faoliyat",
+      "muammo": "3 000 onlayn ko'rish qanday yig'ilishi yozilmagan",
+      "tavsiya": "'To'plam havolasi uch markaz, hamkor tashkilot va mualliflar (ixtiyoriy) orqali 7–9-oylarda tarqatiladi; koordinator ko'rishlarni har ikki haftada yozadi.'"
+    },
+    {
+      "fayl": "02-konsept-nota.md, 05-byudjet.csv/md",
+      "joy": "8-bo'lim; D6",
+      "muammo": "Keyingi 12 oy server haqini oldindan to'lash '03' da fond roziligiga bog'langan, 02 da shartsiz",
+      "tavsiya": "02: 'server haqi 16 oyga (loyiha davrida 4 oy va keyingi 12 oy, fond oldindan to'lashga rozi bo'lsa)'"
+    }
+  ],
+  "egasidan_kerak": [
+    "Madaniyat markazi/muzey va nogironlar tashkiloti nomi, xati (yondashuv +2, salohiyat +2, moslik +1)",
+    "Namuna film va roziliklar (salohiyat +2, moslik +1)",
+    "Oldingi film/ko'rgazma/inklyuziya ishlari, hujjati bilan (salohiyat +2; yo'q bo'lsa 0)",
+    "Uch ko'rgazma markazi (yondashuv +1, tasir +1)",
+    "Ustavdagi madaniy/ijtimoiy band (moslik +1)",
+    "Server keyingi haqi va 12-oy o'lchovi kimda (tasir +1, monitoring +1)",
+    "Tasdiqlangan nizom (3972) va shakl (shakl +1)",
+    "Yuridik shaxs, soliq qarzi, yopilmagan buyurtma (to'siq xavfi)",
+    "Rais bog'liqligi turi, himoyachi, TAXMIN sonlar o'rniga haqiqiylari"
+  ],
+  "ball_prognozi": {
+    "hozir": 61,
+    "matn": 66,
+    "egasi": 73,
+    "ikkalasi": 77,
+    "izoh": "baholovchi taxmini; salohiyat egasida dalil borligiga bog'liq"
+  },
+  "oldingi_bandlar_holati": [
+    {
+      "band": 1,
+      "holat": "bajarildi",
+      "izoh": "16/20 va jamoa qoidasi bor; almashtirish muddati yangi teshik ochdi"
+    },
+    {
+      "band": 2,
+      "holat": "bajarildi",
+      "izoh": "260 soat, 60 kun, D6 16 oy, D8"
+    },
+    {
+      "band": 3,
+      "holat": "qisman",
+      "izoh": "mavzular, 2 va 5-ko'rsatkich, E4 bor; davomat ko'rsatkichi (8) asosiy jadvalda qolgan"
+    },
+    {
+      "band": 4,
+      "holat": "bajarildi",
+      "izoh": "kengash va E5; a'zo tanlash tartibi yo'q"
+    },
+    {
+      "band": 5,
+      "holat": "qisman",
+      "izoh": "xavf ochiq yozilgan; 9-oy yetishmovchiligi va 5-oy xona haqi yo'q"
+    },
+    {
+      "band": 6,
+      "holat": "bajarildi",
+      "izoh": "05 dan ichki belgilar olib tashlangan"
+    },
+    {
+      "band": 7,
+      "holat": "bajarildi",
+      "izoh": ""
+    },
+    {
+      "band": 8,
+      "holat": "bajarildi",
+      "izoh": ""
+    },
+    {
+      "band": 9,
+      "holat": "qisman",
+      "izoh": "matn va 2 savol qo'shilgan; matn qisqa, zaxira 1 daqiqa"
+    },
+    {
+      "band": 10,
+      "holat": "bajarildi",
+      "izoh": "03 va 07 mos"
+    },
+    {
+      "band": 11,
+      "holat": "bajarildi",
+      "izoh": "15 xodim va 02 manbalari; lekin hozirgi 04 jadvali buzuq"
+    }
+  ],
+  "tarix": [
+    {
+      "ball": 54,
+      "hukm": "otmadi",
+      "mezonlar": {
+        "moslik": 13,
+        "muammo": 6,
+        "yondashuv": 11,
+        "salohiyat": 4,
+        "tasir": 8,
+        "byudjet": 6,
+        "monitoring": 3,
+        "shakl": 3
+      },
+      "majburiy": {
+        "faktlar": true,
+        "statistika": true,
+        "byudjet_belgisi": true,
+        "shakl": true
+      },
+      "kuchli_tomonlar": [
+        "Yo'nalish aniq: inklyuziv asar; uch qulaylik qatlami va nogironligi bor sinovchilarga haq byudjetda",
+        "33 satr: arifmetika to'g'ri, md = csv, guruh jami va 298 700 000 mos; 2 oylik kechikish jadvali (haq kechiktirilsa) manfiy emas",
+        "Halollik: film tajribasi va hamkor yo'qligi, rais bog'liqligi, taxminlar ochiq yozilgan; tashxis so'ralmaydi",
+        "1 063,1 ming va 45,3% statistika.md S21/S22 bilan mos; rozilik, musiqa, SI belgisi ko'zda tutilgan",
+        "Himoya 3+12+5 va 12 daqiqalik namoyish (1+4+3+2+2) aniq; shakl ko'rilmagani aytilgan"
+      ],
+      "zaif_tomonlar": [
+        {
+          "fayl": "03-toliq-ariza.md",
+          "joy": "5 (1 va 3-ko'rsatkich), 6 (3-faoliyat); 04; 02, 3-4",
+          "muammo": "20 film 'har qatnashchiga bitta' deb rejalangan, lekin 16 kishi tugatishi kutiladi: 4 kishi ketsa 20 film chiqmaydi. 'Muallif bitta qatnashchi' va 'qatnashchi va jamoa' ham ziddiyatli",
+          "tavsiya": "3-ko'rsatkich: «Sinovdan o'tgan uch qatlamli film | 0 | kamida 16 (reja 20)». 6-bo'limga: «4 kishilik 5 jamoa ishlaydi, har filmning bitta muallif-rejissyori bor, jamoadoshlari hammuallif. 3-haftagacha ketgan qatnashchi o'rni zaxiradan to'ldiriladi; keyin ketganning boshlanmagan filmi chiqariladi, boshlangani uning yozma roziligi bilan jamoada tugatiladi.» 02, 04, 10 dagi «20 film»ni «reja 20, kamida 16» qiling"
+        },
+        {
+          "fayl": "05-byudjet.md, 05-byudjet.csv",
+          "joy": "B3, B12, D6; yangi D8",
+          "muammo": "Tarjimon 150 soat: 2×80 akademik soat darsning o'zi 120 astronomik soat, syomka (25 safar), sinov, 3 ko'rgazma va mashg'ulotga 30 soat qoladi. Hamroh 30 kun, qatnashish 45 kun. Ko'rgazmaga 45 nogironligi bor tomoshabin uchun transport yo'q. D6 4 oy, matn esa loyiha davri va keyingi yilni va'da qiladi",
+          "tavsiya": "B3: 260 soat × 150 000 = 39 000 000 (dars 120, tanlov 10, syomka 80, sinov va ko'rgazma 35, mashg'ulot 12, zaxira 3). B12: 60 kun × 200 000 = 12 000 000. D6: 16 oy × 500 000 = 8 000 000. Yangi satr: «D8 | Tomoshabin transporti (nogironligi bor) | kishi | 45 | 40 000 | 1 800 000 | taxmin | TAXMINIY». Bu bandning o'zi: 298 700 000 → 329 000 000; 3 va 4-band satrlari bilan 333 950 000. Keyin guruh jami, ulushlar, kassa jadvali va hamma summani qayta hisoblang (nizom loyihasi chegarasi 1 mlrd)"
+        },
+        {
+          "fayl": "03-toliq-ariza.md",
+          "joy": "5-jadval, 6-bo'lim mavzular",
+          "muammo": "Asar sifati va tomoshabin zaif: badiiy sifat ko'rsatkichi, onlayn ko'rish maqsadi yo'q; 80 soatda ssenariy/rejissura yo'q; 8 ko'rsatkichdan 1,2,7,8 kurs ko'rsatkichi. Komissiya kasb kursi deb o'qiydi (1 film ≈ 14,9 mln, 1 jonli tomoshabin ≈ 2 mln so'm, asoslanmagan)",
+          "tavsiya": "Mavzular: «mobil video 16, montaj 16, ssenariy, dramaturgiya va rejissura 16, imo-ishora va og'zaki hikoya 10, subtitr 6, tiflosharh 8, sun'iy intellekt 4, huquq va rozilik 4». Jadvalga: «9 | Onlayn to'plamda ko'rishlar (reja) | 0 | 3 000 | 9-oy | koordinator» va «10 | Badiiy kengash 10 balldan kamida 7 bergan filmlar | 0 | 12 | 7-oy | kengash». Byudjetga: «E4 | Badiiy kengash (kinorejissyor, meros mutaxassisi, nogironligi bor ijodkor) | kishi-kun | 3 | 900 000 | 2 700 000». 8-ko'rsatkichni asosiy jadvaldan olib, «qo'shimcha kuzatiladi» deb yozing"
+        },
+        {
+          "fayl": "03-toliq-ariza.md",
+          "joy": "4-bo'limdan keyin (02, 2 ga qisqasi)",
+          "muammo": "Nogironligi bor odamlar qarorda deyarli qatnashmaydi: komissiyada bitta vakil; K02 dagi 5 kishilik kengash tushib qolgan",
+          "tavsiya": "«Loyiha maslahat kengashi: 5 kishi, kamida 3 nafari nogironligi bor, shundan kamida 1 nafari qatnashchilardan. 1, 4 va 7-oyda yig'iladi; qabul mezoni, moslashtirish xarajati va ko'rsatuv shaklini tasdiqlaydi; qulay emas deb topgan material qayta ishlanmaguncha ko'rsatilmaydi. A'zo vaqti haqli.» Byudjet: «E5 | Maslahat kengashi a'zolari haqi | kishi-yig'ilish | 15 | 150 000 | 2 250 000»"
+        },
+        {
+          "fayl": "05-byudjet.md, 06-ish-rejasi.md",
+          "joy": "Kassa oqimi",
+          "muammo": "Jadval faqat reja oylaridan 2 oy kechikishni ko'radi. 3-transh filmlar (6-oy) ko'rsatkichiga bog'lansa va 8-oyda tushsa, 7-oy qoldig'i taxminan −39,0 mln. Haq kechiktirilmasa 2 oylik kechikishda ham 4-oy −13,6 mln, 6-oy −9,1 mln",
+          "tavsiya": "«3-to'lov qaysi ko'rsatkichga bog'lanishi shartnomada kelishiladi: 4-oy natijalariga (studiyani tugatganlar) bog'lashni so'raymiz. U filmlar tayyorligiga bog'lansa va 7-oydan keyin tushsa, joriy jadval yetmaydi; bu holda ko'rsatuv va syomka hajmi fond bilan yozma qayta kelishiladi. Jamoa haqini kechiktirmasak, 2 oylik kechikishda 4-oyda 13,6 mln, 6-oyda 9,1 mln so'm yetishmaydi.» Kechiktirishni rozi bo'lmagan odamga qo'llamaslik va eng kechi 2 oyda to'lash shartini qo'shing"
+        },
+        {
+          "fayl": "05-byudjet.md",
+          "joy": "Kassa oqimi, «Kechikishga chidamlilik» (va N-kod, ichki havolalar)",
+          "muammo": "Donorga boradigan faylda [TEKSHIRILSIN] va ichki izoh bor (31-qaror faqat 02,03,04,10 ni tozalagan)",
+          "tavsiya": "Ikki oxirgi jumlani almashtiring: «Bosqichli to'lov faqat yakka shartnoma bilan ishlaydigan va yozma rozi bo'lgan mutaxassislarga qo'llanadi; mehnat shartnomasi bo'yicha ish haqi kechiktirilmaydi.» Yurist tekshiruvi eslatmasini 01 «Ichki eslatmalar»ga ko'chiring; narxlar.md, N-kod va 01-talablar havolalarini «Asos» ustunida «bozor narxi taxmini» bilan almashtiring"
+        },
+        {
+          "fayl": "03-toliq-ariza.md",
+          "joy": "9-bo'lim, Rozilik va Mualliflik",
+          "muammo": "Qatnashchining o'z filmi/yuzini olib tashlash huquqi muddat va oqibatsiz; qaytarib bo'lmaydigan ochiq litsenziya bilan ziddiyat; jamoa filmida va vasiylik holatida tartib yo'q",
+          "tavsiya": "«Kadrdagi har kishi va muallif istalgan vaqtda sababsiz olib tashlashni so'rashi mumkin: onlayn to'plam va keyingi ko'rsatuvdan 5 ish kunida olinadi yoki uning tasviri va ovozi montajdan chiqariladi; grant qaytarish talab qilinmaydi. Ochiq litsenziya qaytarib olinmasligi yozma va o'zi tanlagan shaklda tushuntiriladi, u alohida, ko'rsatuvdan kamida 30 kun keyin so'raladi. Qonuniy vakili bor kishidan ham, vakilidan ham rozilik olinadi.»"
+        },
+        {
+          "fayl": "03-toliq-ariza.md",
+          "joy": "8-bo'lim; 3-bo'lim",
+          "muammo": "Bog'liqlik turi aytilmagan; 341-son bilan takror to'lov yo'qligi faqat va'da, tekshirish tartibi 03 da yo'q",
+          "tavsiya": "8: «Assotsiatsiya raisi boshqaradigan yoki u bilan bog'liq o'quv markazlari bor. [EGASI TO'LDIRADI: qaysi markaz, rais lavozimi va daromadi]». 3: «Qabulda har qatnashchi 341-son bo'yicha kursda o'qiyotganini yozma aytadi. Koordinator har oy studiya va kurs davomatini solishtiradi; ustma-ust tushgan kun va bir xil mavzu uchun grantdan xarajat hisoblanmaydi, solishtirma hisobotga ilova qilinadi.»"
+        },
+        {
+          "fayl": "10-kuzatuv-xati.md",
+          "joy": "4. Himoya ssenariysi",
+          "muammo": "3 daqiqalik matn yo'q; namuna film yoki video imkoni bo'lmasa zaxira yo'q; tannarx va tashlab ketish savollari yo'q",
+          "tavsiya": "Qo'shing: «Zaxira: video ko'rsatib bo'lmasa, 1 daqiqalik ssenariy parchasi ovoz, matn va imo-ishora bilan jonli ijro etiladi.» Savollar: «Bir film nega shuncha? — Summada o'qitish, tarjima, tiflosharh, transport va ko'rsatuv ham bor; bu faqat syomka narxi emas» va «Qatnashchi ketsa? — zaxiradan olinadi, kamida 16 film». 3 daqiqalik matn: muammo 40 s, kim muallif 40 s, nima ko'riladi 60 s, pul va muddat 40 s"
+        },
+        {
+          "fayl": "07-monitoring.md, 03-toliq-ariza.md",
+          "joy": "5-ko'rsatkich",
+          "muammo": "'4/5 (70% dan yuqori)' 80% demak, 03 dagi ta'rifdan farqli; boshlang'ich va yakuniy tomoshabin guruhi aniqlanmagan",
+          "tavsiya": "«Har kishiga 10 savol; 7 va undan ko'p to'g'ri javob — tushundi. 1-oyda kamida 10 (qulaysiz namuna), 8-oyda kamida 30 nogironligi bor tomoshabin; guruhlar boshqa bo'lishi hisobotda aytiladi.» Ikkala faylda bir xil yozing"
+        },
+        {
+          "fayl": "04-mantiqiy-ramka.md, 02-konsept-nota.md",
+          "joy": "Mahsulot 3.1; Manbalar",
+          "muammo": "'kamida 15' xodim 03 da yo'q; 02 manbalari ichki konsepsiya K02 ga havola",
+          "tavsiya": "03, 6-faoliyat chiqishiga «qo'llanma, markaz rejasi, kamida 15 xodim» yozing. 02 «Manbalar»: «Milliy statistika qo'mitasi, ijtimoiy himoya 2025-yil uchun, 2026, https://stat.uz/img/news/izhtimoij-khimoya-lotin_p50370.pdf; VM 341-son qarori, https://lex.uz/docs/6076304»"
+        }
+      ],
+      "egasidan_kerak": [
+        "Madaniyat markazi/muzey va nogironlar tashkilotining nomi va xati (salohiyat +3, yondashuv +2, moslik +1)",
+        "Namuna film va ishtirokchilar roziligi (salohiyat +2, moslik +1, himoya uchun shart)",
+        "Film/ko'rgazma/inklyuziya bo'yicha oldingi ishlar, hujjati bilan (salohiyat +1..3; yo'q bo'lsa 0)",
+        "Ustavdagi madaniyat yoki ijtimoiy maqsad bandi (moslik +1)",
+        "Uch ko'rgazma markazi (yondashuv +1, tasir +1)",
+        "Ariza beruvchi yuridik shaxs, soliq qarzi va yopilmagan buyurtma (ball emas, to'siq xavfi)",
+        "Tasdiqlangan nizom (3972) va ariza shakli (shakl +1; shartlar o'zgarishi mumkin)",
+        "Onlayn to'plam server haqini keyin kim to'laydi; 12-oy o'lchovini kim qiladi (tasir +1, monitoring +1)",
+        "Rais bog'liqligi turi; himoyachi; [TAXMIN] sonlar o'rniga haqiqiylari"
+      ],
+      "tekshirilgan": "2026-12-29",
+      "urinish": 1
+    }
+  ],
+  "bosqich": 2,
+  "tekshirilgan": "2026-12-29",
+  "urinish": 2
+}

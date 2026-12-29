@@ -1,0 +1,37 @@
+code,group,line,unit,qty,unit_cost,total,currency,basis,mark
+A1,A,Loyiha rahbari (qisman bandlik),oy,9,3500000,31500000,UZS,"rejalash taxmini, qisman bandlik",TAXMINIY
+A2,A,Qulaylik va qatnashchilar koordinatori (qisman bandlik),oy,9,3000000,27000000,UZS,"rejalash taxmini, qisman bandlik",TAXMINIY
+A3,A,Hisobchi (qisman bandlik),oy,9,1000000,9000000,UZS,"rejalash taxmini, qisman bandlik",TAXMINIY
+B1,B,"IT, montaj va sun'iy intellekt treneri (2 guruh x 80 soat)",akademik soat,160,100000,16000000,UZS,rejalash taxmini,TAXMINIY
+B2,B,Rejissyor-ustoz (yakka shartnoma),kun,20,700000,14000000,UZS,rejalash taxmini,TAXMINIY
+B3,B,"Imo-ishora tarjimoni: dars 120, tanlov 10, syomka 80, sinov va ko'rsatuv 35, mashg'ulot 12, zaxira 3 soat",soat,260,150000,39000000,UZS,rejalash taxmini,TAXMINIY
+B4,B,Imo-ishora tarjimasini filmga yozish (20 film x 3 soat),soat,60,150000,9000000,UZS,rejalash taxmini,TAXMINIY
+B5,B,Tiflosharh muharriri (matn va tekshiruv),film,20,350000,7000000,UZS,rejalash taxmini,TAXMINIY
+B6,B,Tiflosharhni ovozga yozish,film,20,100000,2000000,UZS,rejalash taxmini,TAXMINIY
+B7,B,Subtitr muharriri (qatnashchi yozganini tekshiradi),film,20,100000,2000000,UZS,rejalash taxmini,TAXMINIY
+B8,B,Nogironligi bor sinovchilar,2 soatlik sinov,60,100000,6000000,UZS,rejalash taxmini,TAXMINIY
+B9,B,"O'quv va montaj xonasi (kompyuter, internet bilan)",oy,5,6000000,30000000,UZS,rejalash taxmini,TAXMINIY
+B10,B,Qatnashchilar yo'lkirasi (20 kishi x 45 kun),kishi-kun,900,15000,13500000,UZS,rejalash taxmini,TAXMINIY
+B11,B,Moslashtirilgan transport (5 kishi x 45 kun),kishi-kun,225,40000,9000000,UZS,rejalash taxmini,TAXMINIY
+B12,B,Hamroh-yordamchi (ko'rmaydigan va harakati cheklanganlar uchun),kun,60,200000,12000000,UZS,rejalash taxmini,TAXMINIY
+B13,B,Syomkaga borish (5 jamoa x 5 safar),safar,25,250000,6250000,UZS,rejalash taxmini,TAXMINIY
+B14,B,Hunarmand va so'zlovchiga vaqt haqi,kishi,20,150000,3000000,UZS,rejalash taxmini,TAXMINIY
+C1,C,Noutbuk (uyda montaj uchun vaqtincha beriladi),dona,2,6500000,13000000,UZS,rejalash taxmini,TAXMINIY
+C2,C,Kamerasi yaxshi telefon,dona,5,2500000,12500000,UZS,rejalash taxmini (video sifati uchun),TAXMINIY
+C3,C,"Shtativ, mikrofon va chiroq to'plami",to'plam,5,1500000,7500000,UZS,rejalash taxmini,TAXMINIY
+C4,C,"Yordamchi vosita (quloqchin, klaviatura va boshqa)",qatnashchi,20,500000,10000000,UZS,rejalash taxmini,TAXMINIY
+C5,C,Ko'chma pandus va yo'naltiruvchi belgilar,to'plam,1,4000000,4000000,UZS,rejalash taxmini,TAXMINIY
+C6,C,Pullik sun'iy intellekt obunasi (bepul muqobili bo'lmasa),o'rin-oy,15,250000,3750000,UZS,rejalash taxmini,TAXMINIY
+D1,D,"Ko'chma ko'rgazma: ekran, ovoz, quloqchin ijarasi, stendlar",ko'rgazma,3,3000000,9000000,UZS,rejalash taxmini,TAXMINIY
+D2,D,Qo'llanmani sahifalash,qo'llanma,1,2000000,2000000,UZS,rejalash taxmini,TAXMINIY
+D3,D,Qo'llanma chop etish,nusxa,60,35000,2100000,UZS,rejalash taxmini,TAXMINIY
+D4,D,Qo'llanmaning audio va sodda tildagi nusxasi,to'plam,1,1500000,1500000,UZS,rejalash taxmini,TAXMINIY
+D5,D,Ekran o'quvchiga mos onlayn to'plam sahifasi,sahifa,1,3000000,3000000,UZS,rejalash taxmini,TAXMINIY
+D6,D,Server va domen (loyiha davrida 4 oy va keyingi 12 oy),oy,16,500000,8000000,UZS,"rejalash taxmini; keyingi 12 oy fond oldindan to'lashga rozi bo'lsa",TAXMINIY
+D7,D,E'lon va taklifnomalar,oy,1,3000000,3000000,UZS,rejalash taxmini,TAXMINIY
+D8,D,Nogironligi bor tomoshabin transporti,kishi,45,40000,1800000,UZS,rejalash taxmini,TAXMINIY
+E1,E,Mustaqil monitoring va baholash,kun,8,900000,7200000,UZS,rejalash taxmini,TAXMINIY
+E2,E,Yurist: rozilik va mualliflik shartnomalari,kun,2,900000,1800000,UZS,rejalash taxmini,TAXMINIY
+E3,E,Aloqa va bank xarajati,oy,9,400000,3600000,UZS,rejalash taxmini,TAXMINIY
+E4,E,"Badiiy kengash (kinorejissyor, meros mutaxassisi, nogironligi bor ijodkor)",kishi-kun,3,900000,2700000,UZS,rejalash taxmini,TAXMINIY
+E5,E,Maslahat kengashi a'zolari haqi (5 kishi x 3 yig'ilish),kishi-yig'ilish,15,150000,2250000,UZS,rejalash taxmini,TAXMINIY

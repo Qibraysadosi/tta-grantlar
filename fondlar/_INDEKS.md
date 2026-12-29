@@ -131,7 +131,7 @@ Bu faylni skript yaratadi — qo'lda tahrirlamang (`python3 tools/tekshir.py --i
 | 55 | [Energy Globe ekologik mukofoti](energy-globe-mukofoti.md) | F10 | mukofot | ha | — | noaniq | tekshirildi |
 | 55 | [Germaniya: Engagement Global (bengo) orqali nemis NNTi bilan sheriklik](germaniya-bengo-nemis-nnt-sherikligi.md) | F11 | sheriklik | sherik-bilan | 50 000 EUR | noaniq | tekshirildi |
 | 55 | [Xalqaro elektraloqa ittifoqi: raqamli ko'nikma markazlari (DTC)](itu-raqamli-transformatsiya-markazlari.md) | F03 | sheriklik | noaniq | — | noaniq | tekshirildi |
-| 55 | [UNDP O'zbekiston: bepul yuridik yordam ko'rsatadigan tashkilotlar uchun kichik grantlar](undp-bepul-yuridik-yordam-grantlari.md) | F03 | grant | ha | — | yillik | tekshirildi |
+| 55 | [UNDP O'zbekiston: bepul yuridik yordam ko'rsatadigan tashkilotlar uchun kichik grantlar](undp-bepul-yuridik-yordam-grantlari.md) | F03 | grant | ha | 20 000 USD | yillik | tekshirildi |
 | 55 | [UNESCOning global fuqarolik ta'limi mukofoti](unesco-global-fuqarolik-talimi-mukofoti.md) | F10 | mukofot | ha | 50 000–50 000 USD | 2027-03-23 | tekshirildi |
 | 54 | [Asana: notijorat tashkilotlarga 50 foiz chegirma](asana-nonprofits.md) | F08 | in-kind | noaniq | — | noaniq | tekshirildi |
 | 54 | [Cloudflare Galileo: jamoat manfaatidagi saytlarni bepul himoya qilish](cloudflare-project-galileo.md) | F08 | in-kind | noaniq | — | noaniq | tekshirildi |

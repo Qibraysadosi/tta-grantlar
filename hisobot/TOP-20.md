@@ -125,16 +125,17 @@ Hammasida bitta savol ochiq: bular xorijiy mablag'ni kelishish tartibiga tushadi
 - Yevropa Ittifoqi va BMT Taraqqiyot dasturining (UNDP) korrupsiyaga qarshi kichik grantlari, 6 000 dollargacha: bahorda kutiladi (taxmin). [Matn tayyor](../arizalar/yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar/00-xulosa-uz.md), bahosi 70 ball.
 - Yevropa Ittifoqi va BMT loyiha xizmatlari idorasining (UNOPS) Markaziy Osiyo tashkilotlariga mini-grantlari, 15 000 dollargacha: O'zbekiston nomma-nom yozilgan, mavzulari orasida raqamlashtirish, ayollar va yoshlar bor. 2026-yilda ikki qabul bo'lgan, uchinchisi bo'lishi noaniq ([yozuv](../fondlar/yevropa-ittifoqi-unops-mini-grantlar.md), [ariza matni](../arizalar/yevropa-ittifoqi-unops-mini-grantlar/00-xulosa-uz.md)).
 - «Yashil tashabbuslar» jamg'armasining ekologik loyihalar tanlovi: qabul 20-yanvarda ochilishi mumkin (taxmin). [Ariza tayyor](../arizalar/yashil-tashabbuslar-ekologik-loyiha/00-xulosa-uz.md): 21,6 mln so'm, lekin bahoning choragi oldingi ekologik ishga beriladi.
+- Madaniyat vazirligining nodavlat tashkilotlarga granti, 1 mlrd so'mgacha (nizom loyihasidan): nizom 2026-yil noyabrda tasdiqlandi, birinchi tanlov hali e'lon qilinmagan. E'lon kamida 30 kun oldin chiqadi, shuning uchun [ariza oldindan tayyor](../arizalar/madaniyat-vazirligi-inklyuziv-ijod/00-xulosa-uz.md): 335 mln so'm (TAXMINIY), 61 ball. Avval madaniyat markazi yoki muzey va bitta namuna film kerak ([yozuv](../fondlar/madaniyat-vazirligi-grantlari.md)).
 - UNDPning boshqa kichik grantlari, 8 000 dollargacha: mavzusi ayollar bandligi, lekin 2026-yilda shu sohada besh yillik tajriba so'ralgan ([yozuv](../fondlar/undp-ozbekiston-kichik-grantlar.md)).
 - AQSh almashinuv dasturlari bitiruvchilari jamg'armasi (AEIF), 5 000–35 000 dollar: arizani kamida ikki bitiruvchi beradi, assotsiatsiya sherik bo'ladi. 2026-yilda 8-aprel – 6-may ([yozuv](../fondlar/aqsh-aeif-bitiruvchilar-fondi.md)).
 - Xalqaro migratsiya tashkiloti: 2024-yildan beri nodavlat tashkilotlarga besh e'lon chiqqan ([yozuv](../fondlar/iom-ozbekiston-nnt-tanlovlari.md)).
 
 **Bepul litsenziya, qabuli kutiladi:** Coursera kurslari nodavlat tashkilot orqali muhtoj tinglovchilarga bepul beriladi. Keyingi qabul 2027-yil boshida, aniq sanasi yo'q. Shart: kamida 250 tinglovchi va xayriya tashkilotlari reyestrida (Benevity) ro'yxat; O'zbekiston kirishi tasdiqlanmagan ([yozuv](../fondlar/coursera-ijtimoiy-dastur.md)).
 
-**Ariza shart emas:** [OpenAI](../fondlar/openai-notijorat.md) va [Anthropic](../fondlar/anthropic-notijorat.md) ochiq kurslari, [HP LIFE](../fondlar/hp-life.md) tadbirkorlik kurslari (o'zbekchasi bor-yo'qligi noma'lum). OpenAI va Anthropic pullik tarifga chegirma ham qiladi, lekin u ariza va maqom tekshiruvidan keyin beriladi.
+**Ariza shart emas:** [OpenAI](../fondlar/openai-notijorat.md) va [Anthropic](../fondlar/anthropic-notijorat.md) ochiq kurslari, [HP LIFE](../fondlar/hp-life.md) tadbirkorlik kurslari (o'zbekchasi bor-yo'qligi noma'lum; markaz uchun [10 haftalik sinov rejasi tayyor](../arizalar/bepul-oquv-dasturlari/00-xulosa-uz.md)). OpenAI va Anthropic pullik tarifga chegirma ham qiladi, lekin u ariza va maqom tekshiruvidan keyin beriladi.
 
 ## Arizalarimiz qanchalik tayyor
 
-34 ariza to'plamining hammasi mustaqil baholangan: 30 tasi 61–74 ball, to'rttasi 53–59 ball (HundrED, UNESCO-UNEVOC, Toshkent viloyati granti, «Yashil tashabbuslar»). 75 — bizning ichki chegaramiz, donorniki emas. [Hammasi bitta jadvalda](../arizalar/README.md).
+36 ariza to'plamining hammasi mustaqil baholangan: 32 tasi 61–74 ball, to'rttasi 53–59 ball (HundrED, UNESCO-UNEVOC, Toshkent viloyati granti, «Yashil tashabbuslar»). 75 — bizning ichki chegaramiz, donorniki emas. [Hammasi bitta jadvalda](../arizalar/README.md).
 
 Qolgan ball ikki narsaga bog'liq: tashkilot haqidagi [sakkizta javob](../SAVOLLAR.md) va har arizaning o'z hujjatlari (markaz majburiyati, hamkor xati, narx takliflari). Nima qilish kerakligi — [15 ta harakat](EGASI-UCHUN.md).

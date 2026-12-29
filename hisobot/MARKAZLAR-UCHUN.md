@@ -34,6 +34,8 @@ Ish beruvchi bilan gaplashganda shu ikki yo'lni ayting: ular ham davlatdan.
 
 Tartib chiqmaguncha subsidiyaga suyanib jihoz olmang: oldingi xarajat qaytarilishi noma'lum.
 
+**Pulsiz qo'shimcha:** kompyuter savodxonligi yoki SMM kursiga xalqaro bepul modul qo'shsa bo'ladi (HP LIFE va boshqalar), tinglovchi tugatganlik sertifikati oladi. Bu davlat hujjati emas. 10 haftalik sinov rejasi: [tayyor to'plam](../arizalar/bepul-oquv-dasturlari/00-xulosa-uz.md).
+
 ## 4. Oldindan tayyorlab qo'yiladigan narsalar
 
 Har yo'lda hammasi ham so'ralmaydi:

@@ -9,8 +9,8 @@ yonalishlar: [fuqarolik-jamiyati, nogironlik, ayollar]
 geografiya_mos: ha
 ariza_beruvchi_mos: ha
 grant_min: null
-grant_max: null
-valyuta: null
+grant_max: 20000
+valyuta: USD
 hamkor_moliya: null
 muddat_turi: yillik
 keyingi_muddat: null
@@ -21,7 +21,7 @@ manbalar:
   - "https://www.undp.org/uzbekistan/news/call-applications-participate-low-value-grants-programme-2025"
   - "https://www.undp.org/ru/uzbekistan/press-releases/programma-malykh-grantov-programmy-razvitiya-oon-na-2026-god-dlya-negosudarstvennykh-nekommercheskikh-organizaciy"
   - "https://www.undp.org/uzbekistan/press-releases/five-civil-society-organizations-selected-under-the2026-low-value-grants-programme-expand-access-justice-across-uzbekistan"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: orta
 moslik_bali: 55
 mehnat_hajmi: orta
@@ -51,8 +51,8 @@ Uch xil ish: birlamchi yuridik maslahat, huquqiy savodxonlik tadbirlari, qonunch
 | | 2025-yilgi tur | 2026-yilgi tur |
 |---|---|---|
 | Qabul | 2024-yil 17-dekabrda e'lon qilingan, 2025-yil 31-yanvarda ish kuni oxirida yopilgan | 19-mart – 15-aprel |
-| Bitta grant | 9 900 dollargacha, so'mda | aytilmagan; o'rtacha 20 000 dollarga yaqin (hisob) |
-| Jami | 50 000 dollar | qariyb 100 000 dollar |
+| Bitta grant | 9 900 dollargacha, so'mda | 20 000 dollargacha ([2026-yilgi e'lon](https://www.undp.org/ru/uzbekistan/press-releases/programma-malykh-grantov-programmy-razvitiya-oon-na-2026-god-dlya-negosudarstvennykh-nekommercheskikh-organizaciy)) |
+| Jami | 50 000 dollar | 100 000 dollar |
 | Natija | ko'rilmadi | 57 arizadan 5 tasi yutgan |
 
 O'z hissa, davomiylik va qoplanmaydigan xarajatlar ikkala sahifada ham yo'q.
@@ -74,7 +74,7 @@ To'g'ridan-to'g'ri mos konsepsiya yo'q: assotsiatsiyaning yuridik yordam bo'yich
 | Mavzu mosligi (30) | 10 | Muhtoj guruhlar umumiy, lekin ish turi — yuridik yordam; kasb va bandlik yo'q |
 | Ariza beruvchi mosligi (20) | 9 | NNT uchun ochiq, lekin yuridik ixtisoslik shart; bizga sherik orqali |
 | Geografiya (15) | 15 | Dastur aynan O'zbekistonda |
-| Grant hajmi (10) | 9 | 2025-yilda 9 900 dollargacha, 2026-yilda o'rtacha 20 000 |
+| Grant hajmi (10) | 9 | 2025-yilda 9 900 dollargacha, 2026-yilda 20 000 dollargacha |
 | Muddat qulayligi (10) | 6 | 2025- va 2026-yilgi turlar bo'lgan, keyingisi e'lon qilinmagan |
 | Yutish ehtimoli (10) | 3 | 57 arizadan 5 tasi o'tgan, soha tajribasi hal qiladi |
 | Ariza mehnati (5) | 3 | Shablon va ilovalar |
@@ -85,4 +85,4 @@ To'g'ridan-to'g'ri mos konsepsiya yo'q: assotsiatsiyaning yuridik yordam bo'yich
 - **Ixtisoslik.** Yakka ariza asosiy shartdan o'tmasligi mumkin: [EGASI TO'LDIRADI: ustavda yoki o'tgan ishlarda yuridik yordam, huquqiy ma'rifat bormi].
 - **Davomi kafolatlanmagan.** Pul bitta donor loyihasidan keladi, uning tugash sanasi ko'rilmadi.
 
-Aniqlash kerak: 2027-yilgi tur bo'ladimi; 2026-yilgi summa chegarasi va shartlar; sherik sifatida qatnashish mumkinligi; baholash mezonlari; xorijiy mablag' olish tartibi (yurist).
+Aniqlash kerak: 2027-yilgi tur bo'ladimi; 2026-yilgi batafsil shartlar; sherik sifatida qatnashish mumkinligi; baholash mezonlari; xorijiy mablag' olish tartibi (yurist).

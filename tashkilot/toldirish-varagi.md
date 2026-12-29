@@ -1,6 +1,6 @@
 # To'ldirish varag'i: bir marta javob bering
 
-Tayyor arizalarda 733 ta bo'sh joy bor, ularning taxminan yarmi bir xil narsalarni qayta-qayta so'raydi. Shu yarmini [savollar ro'yxati](../SAVOLLAR.md), [aniq sonlar jadvali](aniq-malumotlar.md) va shu varaqdagi 40 ta savol yopadi. Javobni bir marta yozasiz, keyin u hamma kerakli arizaga qo'yiladi. Bu varaq taxminan 30–45 daqiqa oladi (taxmin), qolgan ikki ro'yxat bunga kirmaydi. Javobni shu faylda «Javob:» qatoriga yoki bo'sh katakka yozing, yoki chatga kodi bilan yuboring (masalan, «T01: ...»). Bilmasangiz, bo'sh qoldiring va hech narsani o'ylab yozmang.
+Tayyor arizalarda 758 ta bo'sh joy bor, ularning taxminan yarmi bir xil narsalarni qayta-qayta so'raydi. Shu yarmini [savollar ro'yxati](../SAVOLLAR.md), [aniq sonlar jadvali](aniq-malumotlar.md) va shu varaqdagi 40 ta savol yopadi. Javobni bir marta yozasiz, keyin u hamma kerakli arizaga qo'yiladi. Bu varaq taxminan 30–45 daqiqa oladi (taxmin), qolgan ikki ro'yxat bunga kirmaydi. Javobni shu faylda «Javob:» qatoriga yoki bo'sh katakka yozing, yoki chatga kodi bilan yuboring (masalan, «T01: ...»). Bilmasangiz, bo'sh qoldiring va hech narsani o'ylab yozmang.
 
 **OGOHLANTIRISH: bu repo (loyiha papkasi) hammaga ochiq.** Telefon, pasport, manzil, STIR (soliq to'lovchining raqami), hisob raqami, xodim va tinglovchi ismini yozmang. «Bor» yoki «yo'q» yetadi.
 
@@ -12,12 +12,12 @@ Bu jadval ishning hajmini ko'rsatadi.
 
 | Ro'yxat | Yopadigan bo'sh joylar | To'plamlar |
 |---|---|---|
-| [Savollar ro'yxati](../SAVOLLAR.md) | 190 | 33 |
+| [Savollar ro'yxati](../SAVOLLAR.md) | 194 | 35 |
 | [Aniq sonlar jadvali](aniq-malumotlar.md) | 5 | 4 |
-| Shu varaqdagi savollar | 185 | 31 |
-| Faqat yuborishda yoziladi (sana, imzo, aloqa, raqam, manzil) | 69 | 32 |
-| Faqat bitta to'plamga xos (oxirgi jadval) | 284 | 34 |
-| Jami | 733 | 34 |
+| Shu varaqdagi savollar | 189 | 33 |
+| Faqat yuborishda yoziladi (sana, imzo, aloqa, raqam, manzil) | 72 | 34 |
+| Faqat bitta to'plamga xos (oxirgi jadval) | 298 | 36 |
+| Jami | 758 | 36 |
 
 Ayrim bo'sh joy ikki-uch narsani birga so'raydi. Bunday joyda bitta javob yetmasligi mumkin, qolgani yuborishdan oldin aniqlanadi.
 
@@ -114,7 +114,7 @@ Masalan: sartaroshlik: 1 million so'm (namuna)
 
 Javob:
 
-**T18** · 3 to'plam
+**T18** · 4 to'plam
 Hamkor o'quv markazlari qaysi shahar va tumanlarda dars beradi?  
 Masalan: Toshkent, Yashnobod; Nurafshon (namuna)
 
@@ -145,7 +145,7 @@ Qisqa javoblar:
 
 Donor ishni kim bajarishini bilmoqchi. Ism yozmang.
 
-**T24** · 8 to'plam
+**T24** · 9 to'plam
 Oylik to'lanmaydigan ishlarni (qo'ng'iroq, keyingi so'rov, texnik ish) kim bepul qiladi? Lavozimini yozing, bo'lmasa «hech kim».  
 Masalan: koordinator, oyiga 2 kun (namuna)
 
@@ -168,7 +168,7 @@ Qisqa javoblar:
 | Kod | Savol | To'plam | Javob |
 |---|---|---|---|
 | T27 | Shikoyatni raisdan boshqa kim qabul qiladi (lavozimi)? Masalan: boshqaruv organi a'zosi (namuna) | 3 | |
-| T28 | Donor bilan ingliz yoki rus tilida yozisha oladigan xodim bormi (lavozimi, qaysi til)? Masalan: koordinator, rus tili (namuna) | 2 | |
+| T28 | Donor bilan ingliz yoki rus tilida yozisha oladigan xodim bormi (lavozimi, qaysi til)? Masalan: koordinator, rus tili (namuna) | 3 | |
 
 ## Hujjatlar
 
@@ -224,7 +224,7 @@ Qisqa javoblar:
 
 Donor pul kechiksa yoki qaytarilsa nima qilishingizni so'raydi.
 
-**T37** · 6 to'plam
+**T37** · 7 to'plam
 Grant puli kechiksa yoki xarajat rad etilsa, assotsiatsiya o'z hisobidan eng ko'pi bilan qancha to'lab tura oladi va qaysi puldan? Bo'lmasa «0».  
 Masalan: 10 million so'm, a'zolik badalidan (namuna)
 
@@ -275,9 +275,11 @@ Bularni hozir to'ldirmang: o'sha arizani topshirishga qaror qilganingizda kerak 
 | [Jamoat fondining davlat granti](../arizalar/jamoat-fondi-davlat-granti/00-xulosa-uz.md) | may–iyun (taxmin) | 3 | Yoshlar va kattalar bilan so'rov natijasi va har buyum uchun ikkitadan narx taklifi. |
 | [Toshkent viloyati granti](../arizalar/jamoat-fondi-viloyat-bandlik/00-xulosa-uz.md) | may–iyun (taxmin) | 2 | Tumandagi ishsizlar soni (kim bergani bilan) va ular bilan suhbat natijasi. |
 | [DataCamp](../arizalar/datacamp-donates/00-xulosa-uz.md) | doimiy ochiq | 7 | Tinglovchilar so'rovi (nechtasi darsdan tashqari mashq qila olmaydi) va o'rin sonini tasdiqlash. |
+| [Bepul xalqaro o'quv dasturlari](../arizalar/bepul-oquv-dasturlari/00-xulosa-uz.md) | doimiy ochiq; sinov 4-yanvardan | 8 | Ikki guruh 4-yanvarda bor-yo'qligi va markazning ta'lim faoliyati hujjati. |
 | [Oltita raqamli dastur](../arizalar/bepul-raqamli-vositalar/00-xulosa-uz.md) | doimiy ochiq | 9 | Dasturlarning pulli qismini kim to'lashi va har dasturga necha o'rin kerakligi. |
 | [Google Ad Grants (bepul reklama)](../arizalar/google-ad-grants/00-xulosa-uz.md) | doimiy ochiq | 13 | Saytda va'da qilingan xizmatlardan qaysilari bugun haqiqatan borligi va sahifa manzillari. |
 | [Microsoft dasturlari](../arizalar/microsoft-nonprofits/00-xulosa-uz.md) | doimiy ochiq | 7 | Necha kishi akkaunt ishlatishi va oxirgi 20 rasmiy xat qayerdan yuborilgani. |
+| [Madaniyat vazirligi granti](../arizalar/madaniyat-vazirligi-inklyuziv-ijod/00-xulosa-uz.md) | birinchi tanlov e'lon qilinmagan | 6 | Rozi bo'lgan uch madaniyat markazi va bitta namuna film. |
 | [Kanada jamg'armasi](../arizalar/kanada-cfli/00-xulosa-uz.md) | o'tgan safar 30-aprel | 4 | O'n ayol va o'n hunarmand ayol bilan suhbat natijasi hamda hamkor idoralar xatlari. |
 | [Chexiya elchixonasi](../arizalar/chexiya-elchixonasi-kichik-loyihalar/00-xulosa-uz.md) | 2027-yil kuzi (taxmin) | 6 | Markazda qaysi jihoz borligi va grantdan tashqari xarajatlarni kim to'lashi. |
 | [Yaponiya «Kusanone» granti](../arizalar/yaponiya-elchixonasi-kusanone/00-xulosa-uz.md) | shartnomalar oktabr–mart | 16 | Jihozlar uchun narx takliflari va grantga kirmaydigan yillik xarajatlarni kim to'lashi. |

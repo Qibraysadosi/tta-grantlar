@@ -14,11 +14,11 @@ Bu yerdagi hamma ariza — **loyiha**: hech biri hech qayerga yuborilmagan. Byud
 
 <!-- RAQAMLAR:BOSHI -->
 
-- Fond yozuvlari: **363** (ikkinchi-tekshiruvdan-otdi: 103, mos-emas: 81, tekshirildi: 144, yangi: 21, yopiq: 14)
-- Ochiq tanlovlar (oldinda): **15**
+- Fond yozuvlari: **382** (ikkinchi-tekshiruvdan-otdi: 103, mos-emas: 88, tekshirildi: 170, yangi: 7, yopiq: 14)
+- Ochiq tanlovlar (oldinda): **16**
 - Konsepsiyalar: **12** / 12
-- Ariza loyihalari: **34** (75 balldan o'tgan: 0)
-- Tekshiruv: 0 xato, 70 ogohlantirish
+- Ariza loyihalari: **36** (75 balldan o'tgan: 0)
+- Tekshiruv: 0 xato, 72 ogohlantirish
 
 | Toifa | Nomi | Yozuvlar |
 |---|---|---|
@@ -26,12 +26,12 @@ Bu yerdagi hamma ariza — **loyiha**: hech biri hech qayerga yuborilmagan. Byud
 | F02 | Elchixonalar va hukumat agentliklari | 30 |
 | F03 | BMT va xalqaro moliya institutlari | 34 |
 | F04 | Yevropa | 34 |
-| F05 | Osiyo | 30 |
-| F06 | Islom va arab dunyosi | 30 |
-| F07 | Xususiy fondlar | 31 |
-| F08 | Korporativ va texnologik | 34 |
+| F05 | Osiyo | 32 |
+| F06 | Islom va arab dunyosi | 31 |
+| F07 | Xususiy fondlar | 36 |
+| F08 | Korporativ va texnologik | 40 |
 | F09 | Ixtisoslashgan fondlar | 31 |
-| F10 | Mukofot va tanlovlar | 36 |
+| F10 | Mukofot va tanlovlar | 41 |
 | F11 | Konsorsiumlar | 34 |
 
 <!-- RAQAMLAR:OXIRI -->

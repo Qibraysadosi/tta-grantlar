@@ -188,3 +188,11 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Baza: 26 yangi yozuv (F01 — 6, F03 — 4, F04 — 4, F07 — 1, F08 — 4, F09 — 1, F10 — 6), jami 363. Yangilar hali mustaqil tekshirilmagan. Ochiq tanlov bitta: Disability Smart Impact Awards, 21-yanvar, chet el tashkiloti qatnasha olishi noma'lum.
 - Korrupsiyaga qarshi NNT grantlari yozuviga xavf qo'shildi: 2025-yilda «Ezgulik» jamiyati yutgan 500 mln so'm berilmagan, chunki agentlik shartnomani imzolamagan.
 - Veb-so'rovlar: 97.
+
+## 2026-12-28 23:38 – 2026-12-29 00:04 UTC · asosiy (22-sikl)
+- **Madaniyat vazirligi granti:** nizomi tasdiqlangani aniqlandi (ro'yxat raqami 3972, 2026-yil 11-noyabr; to'lov 50/25/25). To'liq matni ko'rilmagan, 2027-yilgi tanlov e'lon qilinmagan. Oldindan tayyor to'plam yozildi (G9-06): nogironligi bor yoshlarning uch qulaylik qatlamli qisqa filmlari, 334,95 mln so'm; mustaqil baho 54 → 61.
+- **Bepul xalqaro modullar to'plami (G9-05):** hamkor markaz kurslariga HP LIFE, IBM va Cisco, 10 haftalik sinov, pul so'ralmaydi; mustaqil baho 63 → 72 → 73. Ikkala to'plamning oxirgi kamchiliklari ham tuzatildi.
+- Baza: 19 yangi yozuv (F05 — 2, F06 — 1, F07 — 5, F08 — 6, F10 — 5), jami 382. Birinchi tekshiruvdan 34 yozuv o'tdi (jami 367); bitta jiddiy tuzatish: 2026-yil 598-son qaror startap grantini o'zgartirgani tasdiqlanmagan. Rotary va XMT yozuvlari yangi manbalar bilan qayta yozildi: O'zbekistonda Rotary klubi topilmadi.
+- Yangi ochiq tanlov: Right Livelihood mukofoti, 24-yanvar (o'zini ko'rsatib bo'lmaydi, bizga mos emas). Skaner (kasbiy ta'lim, nogironlik, sun'iy intellekt, 2027-yil muddatlari) O'zbekiston NNTi uchun boshqa yangi ochiq pullik tanlov topmadi.
+- 118 yangi nomzod qo'shildi (`holat/nomzodlar.csv`, 313 tasi navbatda): faxriy mutaxassislar dasturlari, kichik xususiy fondlar, bepul texnologik dasturlar. Bo'sh joylar ro'yxati va to'ldirish varag'i 36 to'plamga moslandi (758 ta joy).
+- Veb-so'rovlar: 98.

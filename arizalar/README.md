@@ -2,7 +2,7 @@
 
 Bu jadvalni skript yaratadi (`python3 tools/arizalar.py`), qo'lda tahrirlamang: manbasi — `royxat.csv`.
 
-Jami **34** to'plam. Hech biri yuborilmagan. Har birida o'zbekcha bir betlik xulosa bor: jadvaldagi nomni bosing.
+Jami **36** to'plam. Hech biri yuborilmagan. Har birida o'zbekcha bir betlik xulosa bor: jadvaldagi nomni bosing.
 
 **Ball** — mustaqil o'quvchi qo'ygan baho, 100 dan. Ichki chegaramiz 75. Hozircha hech biri undan o'tmagan: qolgan ball asosan sizdagi ma'lumotga bog'liq ([aniq sonlar jadvali](../tashkilot/aniq-malumotlar.md), [savollar](../SAVOLLAR.md)). Summalar TAXMINIY.
 
@@ -52,6 +52,7 @@ Istagan kuni topshiriladi.
 | doimiy ochiq | [Oltita raqamli dastur: OpenAI, Anthropic, Zoom, Slack, Canva, GitHub](bepul-raqamli-vositalar/00-xulosa-uz.md) · [o'zbekcha matni](bepul-raqamli-vositalar/11-ozbekcha-nusxa.md) | bepul yoki chegirma | 73 | guvohnoma, soliq hujjati, ustav |
 | doimiy ochiq | [Google Ad Grants: bepul qidiruv reklamasi](google-ad-grants/00-xulosa-uz.md) · [o'zbekcha matni](google-ad-grants/11-ozbekcha-nusxa.md) | oyiga 10 000 dollarlik reklama | 71 | sayt o'n talabga mosligini tekshiring |
 | doimiy ochiq | [Microsoft: ofis dasturlari](microsoft-nonprofits/00-xulosa-uz.md) · [o'zbekcha matni](microsoft-nonprofits/11-ozbekcha-nusxa.md) | 8 ta litsenziya (taxminiy son) | 69 | ustavdagi maqsad va a'zolar soni |
+| istalgan payt; sinov 4-yanvardan | [Kurslarga bepul xalqaro modul: HP LIFE, IBM, Cisco (hamkor markaz uchun)](bepul-oquv-dasturlari/00-xulosa-uz.md) · [o'zbekcha matni](bepul-oquv-dasturlari/11-ozbekcha-nusxa.md) | tinglovchiga qo'shimcha sertifikat, pulsiz | 73 | mas'ul xodimni tayinlang |
 
 ## Qabul e'lon qilinishi kutiladi
 
@@ -59,6 +60,7 @@ Matn oldindan tayyor turadi: e'lon chiqqach, shartlar qayta solishtiriladi.
 
 | Qachon | To'plam | Qancha | Ball | Birinchi ish |
 |---|---|---|---|---|
+| birinchi tanlov hali e'lon qilinmagan | [Madaniyat vazirligi granti: nogironligi bor yoshlarning qisqa filmlari](madaniyat-vazirligi-inklyuziv-ijod/00-xulosa-uz.md) | 335 mln so'm | 61 | madaniyat markazi yoki muzey bilan kelishuv va bitta namuna film |
 | o'tgan safar 30-aprelgacha | [Kanada mahalliy tashabbuslar jamg'armasi: ayollar uchun kasb](kanada-cfli/00-xulosa-uz.md) · [o'zbekcha matni](kanada-cfli/11-ozbekcha-nusxa.md) | 42,8 ming Kanada dollari | 72 | hamkor markazning yozma va'dasi |
 | 2027-yil kuzi (taxmin); oldingisi noyabrda yopilgan | [Chexiya elchixonasining kichik loyihalari: ayollar](chexiya-elchixonasi-kichik-loyihalar/00-xulosa-uz.md) · [o'zbekcha matni](chexiya-elchixonasi-kichik-loyihalar/11-ozbekcha-nusxa.md) | 19,8 ming dollar | 66 | hamkor markazning yozma majburiyati |
 | shartnomalar oktabr–martda | [Yaponiya «Kusanone» granti: nogironligi bor yoshlarga jihoz](yaponiya-elchixonasi-kusanone/00-xulosa-uz.md) · [o'zbekcha matni](yaponiya-elchixonasi-kusanone/11-ozbekcha-nusxa.md) | 26,6 ming dollar | 68 | elchixonaga 12 savol |

@@ -114,4 +114,5 @@ TZ.md 6.9, 2-band. Bu ham qo'shimcha ish. Fond tanlangach, band oxiriga nomi yoz
 - [!] G9-02 — ariza to'plami: Yevropa Ittifoqi va UNOPS mini-granti (K06; 61 ball; matn tayyor, yangi qabul va boshqa davlatdan sherik kerak)
 - [!] G9-03 — ariza to'plami: «Yashil tashabbuslar» jamg'armasi, elektron chiqindi va ta'mir kunlari (K11; 59 ball; matn tayyor, ikki usta, chiqindi qabul qiluvchi va ekologik maslahatchi kerak; qabul 20-yanvarda ochilishi mumkin)
 - [!] G9-04 — ariza to'plami: Ta'lim va ilm-fan vazirligiga tashabbusli loyiha, o'qituvchilar uchun sun'iy intellekt javobini tekshirish (K06; 63 ball; matn tayyor, vazirlik javobi va metodist kerak)
-- [ ] G9-05 — to'plam: bepul xalqaro o'quv dasturlari (HP LIFE, Cisco, IBM, Oracle, Coursera), hamkor markaz uchun
+- [!] G9-05 — to'plam: bepul xalqaro o'quv dasturlari (HP LIFE, IBM, Cisco), hamkor markaz uchun (73 ball; matn tayyor, markaz va mas'ul xodim kerak)
+- [!] G9-06 — ariza to'plami: Madaniyat vazirligi granti, nogironligi bor yoshlarning qisqa filmlari (K02; 61 ball; matn tayyor, tanlov e'loni, madaniyat markazi va namuna film kerak)

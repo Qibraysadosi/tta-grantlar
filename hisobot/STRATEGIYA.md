@@ -5,7 +5,7 @@
 ## Bir qarashda
 
 - **Tartib:** avval «Hamkorlik maydoni» buyurtmasini yopib, natijani raqam bilan yozish. Yopilgan degani: yakuniy hisobot qabul qilinib, fond loyihani yakunlangan deb topgan. Keyin tanlovsiz va kichik pul, so'ng xorijiy grant, oxirida katta loyihada sherik bo'lish.
-- **Nega shunday:** arizalarni hozir matn emas, tashkilot haqidagi ma'lumot to'xtatib turibdi. 34 to'plam baholangan, eng yuqorisi 74 ball, ichki chegaramiz 75: asosiy sabab shu ([26-qaror](../QARORLAR.md)).
+- **Nega shunday:** arizalarni hozir matn emas, tashkilot haqidagi ma'lumot to'xtatib turibdi. 36 to'plam baholangan, eng yuqorisi 74 ball, ichki chegaramiz 75: asosiy sabab shu ([26-qaror](../QARORLAR.md)).
 - **Yil maqsadi (taklif):** 7–8 ta ariza topshirish. Oylar jadvalida 20 ta imkoniyat bor: hammasi emas, saralangani topshiriladi. Ko'pida yutish ehtimoli past: 2026-yilgi davlat granti 3-tanlovining respublika qismida 360 arizadan 32 tasi, Latviya tanlovida 54 tadan 9 tasi yutgan. Shuning uchun bitta donorga suyanib bo'lmaydi.
 - **Yo'nalish:** uchta mavzu bilan boramiz — [kovorking markazi](../konsepsiyalar/K04-hamkorlik-maydonini-kengaytirish.md), [ayollar uchun kasb](../konsepsiyalar/K03-ayollar-kasb-va-ozini-ozi-band-qilish.md), [nogironligi bor yoshlar](../konsepsiyalar/K02-nogironligi-bor-yoshlar-raqamli-kasb.md). Qolgan g'oyalar faqat aniq mos tanlov chiqsa ishga tushadi.
 
@@ -44,6 +44,7 @@ Maqsad: birinchi xorijiy grant yoki birinchi davlat granti.
 | [Davlat granti](../arizalar/jamoat-fondi-davlat-granti/00-xulosa-uz.md) | 167 mln so'm, ustiga o'z hissamiz 26,3 mln | may–iyun, avgust–sentabr, oktabr–noyabr (taxmin) | matn bor, hujjatlar va o'z hissaga rozilik kerak |
 | Shu fondning [Toshkent viloyati tanlovi](../arizalar/jamoat-fondi-viloyat-bandlik/00-xulosa-uz.md) | 98,3 mln so'm (chegara 100 mln), o'z hissamiz 14 mln | respublika bilan bir vaqtda (taxmin) | matn bor; mos yo'nalish chiqsagina topshiriladi, yanvarda bo'linmadan so'raladi |
 | [Global ekologik jamg'arma (GEF)](../arizalar/gef-kichik-grantlar-dasturi/00-xulosa-uz.md) | 29 525 dollar | may–iyun (taxmin), 2026-yilda atigi 16 kun | matn tayyor (65 ball); texnik hamkor va ustav bandi kerak |
+| [Madaniyat vazirligi granti](../arizalar/madaniyat-vazirligi-inklyuziv-ijod/00-xulosa-uz.md) | 335 mln so'm | birinchi tanlov e'lon qilinmagan; e'lon kamida 30 kun oldin chiqadi | matn tayyor (61 ball); madaniyat markazi va namuna film kerak |
 | [Fransiya jamg'armasi (FID)](../arizalar/fransiya-fid-tayyorlov-granti/00-xulosa-uz.md) | 30 800 yevro | 2027-yilda qayta ochiladi, oyi noma'lum | matn tayyor (68 ball), ilmiy hamkor kerak |
 | [UNDP](../fondlar/undp-ozbekiston-kichik-grantlar.md) va [BMTning ayollar bo'yicha tuzilmasi (UN Women)](../fondlar/un-women-hamkorlar.md) kichik grantlari | 8 000 dollargacha | iyul–avgust (taxmin) | 2026-yilda ayollar sohasida tajriba shart edi: bo'lmasa, topshirilmaydi |
 

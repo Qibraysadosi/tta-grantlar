@@ -1,18 +1,18 @@
 # HOLAT — UZTIRA grant va donorlar
-Yangilandi: 2026-12-29 04:35 (Toshkent) · Ishchi: asosiy
+Yangilandi: 2026-12-29 05:01 (Toshkent) · Ishchi: asosiy
 
 ## Bir qarashda
 - Bajarildi: 48 / 78 band (62%); yana 30 tasining matni tayyor, sizdagi ma'lumot kutilyapti (jami 100%)
 - Oxirgi 12 soatda: 17 band va 17 ta ariza to'plami (matni tayyor)
-- Qo'shimcha ish (navbatdan keyin): 5 / 12 band, yana 4 ta ariza matni
-- Hozir: qo'shimcha ish (TZ 6.9): yangi yozuvlarni mustaqil tekshirish, yangi ochilgan tanlovlarni qidirish, keyingi arizalar
+- Qo'shimcha ish (navbatdan keyin): 5 / 13 band, yana 6 ta ariza matni
+- Hozir: qo'shimcha ish (TZ 6.9): bazani 500 yozuvga yetkazish va hamma muddatni qayta tekshirish
 
 ## Ko'rishga tayyor
-- **[Ariza to'plamlari jadvali](arizalar/README.md)** — 34 ta, sanasi bo'yicha: qancha, qaysi kun, sizning birinchi ishingiz. Har biri mustaqil baholangan. Yangi uchtasi: [«Yashil tashabbuslar»](arizalar/yashil-tashabbuslar-ekologik-loyiha/00-xulosa-uz.md) (qabul 20-yanvarda ochilishi mumkin), [Ta'lim va ilm-fan vazirligiga loyiha](arizalar/tashabbusli-loyiha-davlat-organi-k06/00-xulosa-uz.md), [Yevropa Ittifoqi va UNOPS mini-granti](arizalar/yevropa-ittifoqi-unops-mini-grantlar/00-xulosa-uz.md). Inglizcha arizalarning yonida o'zbekcha matni bor ([namuna: Kanada](arizalar/kanada-cfli/11-ozbekcha-nusxa.md))
+- **[Ariza to'plamlari jadvali](arizalar/README.md)** — 36 ta, sanasi bo'yicha: qancha, qaysi kun, sizning birinchi ishingiz. Har biri mustaqil baholangan. Yangi ikkitasi: [bepul xalqaro modul](arizalar/bepul-oquv-dasturlari/00-xulosa-uz.md) (markaz kurslariga HP LIFE va boshqalar, 4-yanvardan boshlasa bo'ladi, puli yo'q) va [Madaniyat vazirligi granti](arizalar/madaniyat-vazirligi-inklyuziv-ijod/00-xulosa-uz.md) (nizomi noyabrda tasdiqlandi, birinchi tanlovi kutilmoqda). Inglizcha arizalarning yonida o'zbekcha matni bor ([namuna: Kanada](arizalar/kanada-cfli/11-ozbekcha-nusxa.md))
 - **[Nogironligi bor yoshlar subsidiyasi, 10-yanvar](arizalar/vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md)** — kunma-kun reja, e'lon, varaqa va shartnoma qolipi; ish 30-dekabrdan boshlanadi
 - **Yangi: [o'quv markazi uchun varaq](hisobot/MARKAZLAR-UCHUN.md)** — qaysi tinglovchiga davlat qancha to'laydi, markazning qaysi xarajati qaytariladi, nima tayyorlab qo'yiladi. Markaz rahbariga bersangiz bo'ladi. Vaucher bilan o'qitadigan markazda o'qituvchilar hujjatiga yangi talab bor (PQ-49)
 - **[Siz uchun 15 harakat](hisobot/EGASI-UCHUN.md)**, **[TOP-20](hisobot/TOP-20.md)** va **[12 oylik strategiya](hisobot/STRATEGIYA.md)** — nima qilish kerak, nima beradi, qachon, nima to'sadi
-- [Fondlar bazasi](fondlar/_INDEKS.md) — 363 yozuv, 333 tasi mustaqil tekshirilgan (bugun qo'shilganlari navbatda), eng yuqori ballli 100 tadan 93 tasi ikki marta. Yana: [oldin kim yutgan](hisobot/GOLIBLAR-TAHLILI.md) · [donorlar nimani ustuvor deydi](hisobot/DONORLAR-STRATEGIYASI.md) · [har loyihaga mos fondlar](hisobot/MOS-FONDLAR.md) · [sheriklar xaritasi](hisobot/SHERIKLAR-XARITASI.md) · [ochiq tanlovlar taqvimi](imkoniyatlar/TAQVIM.md) · [12 konsepsiya](konsepsiyalar/README.md) · [tayyor shakllar](tashkilot/namunalar/README.md) · [davlat tanlovlari tartibi](huquqiy/davlat-grantlari-tartibi.md) · [PQ-418: o'quv markaziga 30–50 foiz qaytarish](fondlar/pq-418-nodavlat-oquv-markazlari.md)
+- [Fondlar bazasi](fondlar/_INDEKS.md) — 382 yozuv, 367 tasi mustaqil tekshirilgan, eng yuqori ballli 100 tadan 90 tasi ikki marta (qolgani yangi qo'shilganlar). Yana: [oldin kim yutgan](hisobot/GOLIBLAR-TAHLILI.md) · [donorlar nimani ustuvor deydi](hisobot/DONORLAR-STRATEGIYASI.md) · [har loyihaga mos fondlar](hisobot/MOS-FONDLAR.md) · [sheriklar xaritasi](hisobot/SHERIKLAR-XARITASI.md) · [ochiq tanlovlar taqvimi](imkoniyatlar/TAQVIM.md) · [12 konsepsiya](konsepsiyalar/README.md) · [tayyor shakllar](tashkilot/namunalar/README.md) · [davlat tanlovlari tartibi](huquqiy/davlat-grantlari-tartibi.md) · [PQ-418: o'quv markaziga 30–50 foiz qaytarish](fondlar/pq-418-nodavlat-oquv-markazlari.md)
 
 ## Sizdan kerak
 1. **30-dekabr, chorshanba, uch ish.** Xabar va qo'ng'iroq matnlari tayyor, nusxalab yuborasiz: **[30-dekabr varaqasi](hisobot/30-DEKABR.md)**. (a) Nogironligi bor yoshlar subsidiyasi: mas'ul odam va o'rinbosarini tayinlang, qisqa e'lonni joylang, shartnoma qolipini yuristga bering ([reja](arizalar/vm-341-nogironligi-bor-yoshlar/06-ish-rejasi.md)). (b) Tuman xotin-qizlar bo'limiga bitta qo'ng'iroq: «Ayollar daftari» grantiga 2027-yilda pul bormi, tashkilot qatnasha oladimi ([22-savol](SAVOLLAR.md)). (c) «Kelajak kasblari»: ariza beradigan bitta markazni tanlang, 1093 raqamidan talablarni so'rang ([xulosa](arizalar/kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md))
@@ -38,4 +38,4 @@ Yangilandi: 2026-12-29 04:35 (Toshkent) · Ishchi: asosiy
 | G6 — ariza loyihalari | 30 | 0 (yana 30 tasining matni tayyor) |
 | G7 — strategiya | 3 | 3 |
 | G8 — navbat tugasa | 7 | 5 |
-| G9 — ikkinchi o'ttizlik ariza to'plamlari | 5 | 0 (yana 4 tasining matni tayyor) |
+| G9 — ikkinchi o'ttizlik ariza to'plamlari | 6 | 0 (yana 6 tasining matni tayyor) |

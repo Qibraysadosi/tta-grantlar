@@ -1,0 +1,9 @@
+code,group,line,unit,qty,unit_cost,total,currency,basis,mark
+A1,A,"Licences and course access: HP LIFE, IBM SkillsBuild, aileaders.uz, Cisco Networking Academy (if accepted)",lot,1,0,0,UZS,free according to our fund records; Cisco equipment and exam fees are not included,TAXMINIY
+B1,B,Responsible person of the training centre,hour,48,40000,1920000,UZS,"8 hours of preparation + 10 weeks x 4 hours; N02 / 173 hours, rounded",TAXMINIY
+B2,B,Teacher who leads the module (paid by the centre),academic hour,24,60000,1440000,UZS,2 groups x 6 sessions x 2 academic hours; price list N05,TAXMINIY
+B3,B,"Association: plan, texts, follow-up",hour,8,40000,320000,UZS,same hourly estimate as B1,TAXMINIY
+C1,C,Extra internet for module sessions,month,3,100000,300000,UZS,estimate at the level of price list N28,TAXMINIY
+C2,C,Printing the Uzbek help sheet and consent form,learner,30,5000,150000,UZS,estimate,TAXMINIY
+C3,C,"Accessibility: headphones, keyboard or software for a learner who asks",learner,4,500000,2000000,UZS,2 places per group; price list N29,TAXMINIY
+D1,D,"Lawyer: consent text, age and personal data",day,0.5,900000,450000,UZS,price list N25,TAXMINIY
