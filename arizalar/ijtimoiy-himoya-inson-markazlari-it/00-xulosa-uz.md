@@ -20,7 +20,7 @@
 
 ## Zaif joylari
 
-- Organda pul borligi noma'lum.
+- Organda pul borligi noma'lum. Ijtimoiy himoya davlat jamg'armasi nodavlat loyihalarga pul bera oladi, murojaat tartibi ko'rinmadi ([01](01-talablar.md)).
 - Bolalar bilan ishlash tajribasi ko'rsatilmagan.
 - Markazda xona borligi taxmin.
 - Viloyat va yosh guruhi bo'yicha raqam yo'q.
@@ -40,4 +40,4 @@ Topshirish sharti: guvohnoma, ustav, soliq ma'lumotnomasi (09), yurist javoblari
 
 Baholovchi: egasi ma'lumoti bilan 19–20; 21 kafolatlanmaydi.
 
-**Baho:** birinchi baho: 58 ball, keyin 12 kamchilik tuzatildi (ikkinchi baho kutilmoqda).
+**Baho:** birinchi 58, ikkinchi 66 ball (chegara 75). Ikkinchi bahodagi olti kamchilik ham tuzatildi, qayta baholanmadi. Baholovchi taxmini: matn bilan 71, sizning hujjatlaringiz ham bo'lsa 84 gacha.

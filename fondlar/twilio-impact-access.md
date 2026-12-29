@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 52
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K04]
 ---
 
@@ -65,7 +66,7 @@ K01 kurslarida tinglovchilarga eslatma SMS yuborish uchun sinovda ishlatilishi m
 | Ariza beruvchi mosligi (20) | 9 | Tashkilot turi sharti sahifada yo'q |
 | Geografiya (15) | 6 | Mamlakatlar yozilmagan |
 | Grant hajmi (10) | 6 | 100 dollar, 5000 dollardan kam |
-| Muddat qulayligi (10) | 9 | Oxirgi muddat yo'q |
+| Muddat qulayligi (10) | 9 | Sahifada oxirgi muddat yo'q; dastur doimiy (taxmin) |
 | Yutish ehtimoli (10) | 7 | Tanlov yo'q, hujjat tekshiruvi bor |
 | Ariza mehnati (5) | 5 | Bitta onlayn shakl |
 | **Jami** | **52** | |

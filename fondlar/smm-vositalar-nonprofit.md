@@ -1,5 +1,5 @@
 ---
-nomi: "Buffer (va Hootsuite): ijtimoiy tarmoq vositalariga chegirma"
+nomi: "Buffer: ijtimoiy tarmoq vositasiga notijorat chegirmasi"
 nomi_asl: "Buffer for nonprofits"
 toifa: F08
 turi: in-kind
@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 61
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K04]
 ---
 
 ## Qisqacha
 
-Buffer — ijtimoiy tarmoqlarga postlarni rejalashtirib joylaydigan xizmat. Notijorat tashkilotlarga pullik tariflarni yarim narxda beradi ([sahifa](https://buffer.com/nonprofits?gad_source=1)). Pul berilmaydi. Hootsuite chegirmasi sahifasi ochib o'qilmadi.
+Buffer — ijtimoiy tarmoqlarga postlarni rejalashtirib joylaydigan xizmat. Notijorat tashkilotlarga pullik tariflarni yarim narxda beradi ([sahifa](https://buffer.com/nonprofits?gad_source=1)). Pul berilmaydi.
 
 ## Kim ariza bera oladi
 
@@ -74,4 +75,4 @@ K04 doirasida hamkor NNTlar bilan postlarni rejalashtirishda ishlatilishi mumkin
 - Chegirmadan keyin ham to'lov qoladi.
 - Maqom tekshiruvi qanday o'tishi noma'lum.
 
-Aniqlash kerak: O'zbekiston NNTi o'tadimi; hujjatlar; narxlar; Hootsuite chegirmasi shartlari.
+Aniqlash kerak: O'zbekiston NNTi o'tadimi; hujjatlar; narxlar; Hootsuite xizmatida ham chegirma bor-yo'qligi.

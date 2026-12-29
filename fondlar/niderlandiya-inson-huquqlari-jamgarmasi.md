@@ -19,7 +19,7 @@ ariza_usuli: "avval konsept-nota; tanlanganlarga elchixona o'zi murojaat qiladi,
 royxatdan_otish: null
 manbalar:
   - "https://www.netherlandsandyou.nl/web/kazakhstan/human-rights"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 53
 mehnat_hajmi: orta

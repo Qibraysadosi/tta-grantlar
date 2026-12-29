@@ -18,9 +18,10 @@ ariza_tili: [noaniq]
 ariza_usuli: null
 royxatdan_otish: null
 manbalar:
+  - "https://www.eurasia.org/wp-content/uploads/2022/06/SICA_NOFO_IKG.pdf"
   - "https://www.eurasia.org/what-we-do/"
   - "https://www.eurasia.org/business-opportunities/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 54
 mehnat_hajmi: orta
@@ -35,11 +36,13 @@ Eurasia Foundation yoshlar va yetakchilik, fuqarolik ishtiroki, ijtimoiy tadbirk
 
 ## Kim ariza bera oladi
 
-Mahalliy tashkilotlar uchun grant ham, ularga qo'yiladigan talablar ham yozilmagan ([rasmiy sahifa](https://www.eurasia.org/what-we-do/)). «Business Opportunities» bo'limi grant uchun emas: u yerda tashkilotning o'zi xizmat va tovar sotib olish e'lonlarini beradi, hozir unda birorta e'lon ko'rinmaydi ([e'lonlar sahifasi](https://www.eurasia.org/business-opportunities/)).
+Bu sahifada mahalliy tashkilotlar uchun joriy grant ham, talablar ham yozilmagan ([rasmiy sahifa](https://www.eurasia.org/what-we-do/)). «Business Opportunities» bo'limi grant uchun emas: u yerda tashkilotning o'zi xizmat va tovar sotib olish e'lonlarini beradi, hozir unda birorta e'lon ko'rinmaydi ([e'lonlar sahifasi](https://www.eurasia.org/business-opportunities/)).
 
 **Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: noaniq.** Sharoit Plus misolidan ko'rinadigan yo'l — Eurasia Foundation loyihasining O'zbekistondagi hamkori bo'lish. Hamkordan nima so'ralishi yozilmagan.
 
 ## Nimani moliyalashtiradi va qancha
+
+**Eski e'lon (2022):** «Social Innovation in Central Asia» doirasida O'zbekistonda ro'yxatdan o'tgan mustaqil NNTlar 5 000 dollargacha pulsiz yordam (xarid jamg'arma orqali) so'ray olardi, qabul doimiy deb yozilgan ([e'lon](https://www.eurasia.org/wp-content/uploads/2022/06/SICA_NOFO_IKG.pdf)). Dastur AQSh xalqaro taraqqiyot agentligi mablag'iga tayangan va besh yillik; yillari yozilmagan. Bugun amalda ekani tasdiqlanmagan.
 
 Asosiy loyihalar sifatida uchtasi ko'rsatilgan, ularning qaysi mamlakatda ekani yozilmagan ([rasmiy sahifa](https://www.eurasia.org/what-we-do/)):
 
@@ -77,6 +80,7 @@ Eng yaqini — K02 (nogironligi bor yoshlar uchun raqamli ko'nikmalar): Eurasia 
 ## Xavf va cheklovlar
 
 - **Hozirgi ishi noma'lum.** O'zbekistondagi loyihaning sanasi yo'q, joriy loyihalarning mamlakati ko'rsatilmagan.
+- **SICA to'xtagan bo'lishi mumkin.** Uni mablag' bilan ta'minlagan agentlik dasturlari 2025-yilda keng qisqartirilgan (taxmin).
 - **Ochiq tanlov ko'rinmadi.** Yo'l, ehtimol, hamkorlik muzokaralari orqali o'tadi, bu esa ko'p vaqt oladi (bizning bahomiz).
 - **Ayrim yo'nalishlari nozik.** Matbuot va davlat boshqaruvi loyihalari davlat buyurtmasi bilan ishlaydigan tashkilot uchun qaltis bo'lishi mumkin (bizning bahomiz); bizga yoshlar va nogironlik mavzusi yaqin.
 

@@ -15,13 +15,14 @@ hamkor_moliya: null
 muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [noaniq]
-ariza_usuli: "onlayn, jamg'arma sayti orqali"
+ariza_usuli: null
 royxatdan_otish: null
 manbalar:
+  - "https://www.fordfoundation.org/work/our-grants/idea-submission/"
   - "https://www.fordfoundation.org/work/our-grants/how-we-make-grants/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 49
+moslik_bali: 45
 mehnat_hajmi: orta
 holat: tekshirildi
 birinchi_tekshiruv: 2026-12-22
@@ -30,7 +31,9 @@ konsepsiyalar: [K02, K04]
 
 ## Qisqacha
 
-Ford jamg'armasi — asosiy mavzusi tengsizlikni kamaytirish bo'lgan xususiy fond. Yiliga taxminan 1 400 grant beradi. Sahifaga ko'ra, grantlar butun dunyodagi tashkilotlarga beriladi, arizani saytdan yuborsa bo'ladi ([grant berish tartibi](https://www.fordfoundation.org/work/our-grants/how-we-make-grants/), oxirgi o'zgarishi 2026-yil 16-oktabrda).
+Ford jamg'armasi — asosiy mavzusi tengsizlikni kamaytirish bo'lgan xususiy fond. Yiliga taxminan 1 400 grant beradi. Sahifaga ko'ra, grantlar butun dunyodagi tashkilotlarga beriladi ([grant berish tartibi](https://www.fordfoundation.org/work/our-grants/how-we-make-grants/), oxirgi o'zgarishi 2026-yil 16-oktabrda).
+
+**Hozir ochiq grant imkoniyati yo'q** ([g'oya yuborish sahifasi](https://www.fordfoundation.org/work/our-grants/idea-submission/), 2026-yil 22-oktabrda o'zgargan).
 
 **Bizga mos emasligi rasmiy sahifada yozilmagan.** 11 hududiy ofis orasida Markaziy Osiyo yo'q, lekin boshqa hududlar rad etiladi deb ham aytilmagan. Shuning uchun xulosa — «noaniq». Amalda esa imkon juda kichik: so'ralmasdan kelgan arizalarning bir foizidan kami grant oladi.
 
@@ -54,13 +57,13 @@ Hududiy ofislar ([grant berish tartibi](https://www.fordfoundation.org/work/our-
 
 ## Qanday ariza beriladi
 
-Ariza jamg'arma sayti orqali yuboriladi, lekin hamkorni odatda xodimlar o'zi izlaydi. Muddat, ariza tili va javob vaqti yozilmagan. Ariza shakli ko'rilmagan.
+Hozir ommaviy tanlov yo'q; pochta, e-mail yoki telefon orqali so'ralmagan taklif qabul qilinmaydi ([sahifa](https://www.fordfoundation.org/work/our-grants/idea-submission/)). Hamkorlarning ko'pini jamg'armaning o'zi topadi; ayrim cheklangan imkoniyatlar alohida shart bilan ochiladi. Muddat, ariza tili va javob vaqti yozilmagan. Ariza shakli ko'rilmagan.
 
 Jamg'arma alohida e'lon qiladigan tanlovlar bu yerda baholanmagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Topilmadi: faqat grant berish tartibi sahifasi o'qilgan.
+Topilmadi.
 
 ## UZTIRA uchun
 
@@ -72,10 +75,10 @@ Mavzusi ikki konsepsiyaga yaqin: nogironligi bor odamlar huquqi — K02 ga (nogi
 | Ariza beruvchi mosligi (20) | 8 | Kim ariza bera olishi sahifada yozilmagan |
 | Geografiya (15) | 4 | 11 ofis orasida Markaziy Osiyo yo'q, rad etilishi ham yozilmagan |
 | Grant hajmi (10) | 5 | Grant hajmi yozilmagan |
-| Muddat qulayligi (10) | 5 | Saytdan ariza yuborsa bo'ladi, muddat yozilmagan |
+| Muddat qulayligi (10) | 1 | Hozir ochiq imkoniyat yo'q, qachon ochilishi noma'lum |
 | Yutish ehtimoli (10) | 0 | So'ralmagan arizalarning bir foizidan kami grant oladi |
 | Ariza mehnati (5) | 3 | Shakl ko'rilmadi, o'rtacha baho |
-| **Jami** | **49** | |
+| **Jami** | **45** | |
 
 ## Xavf va cheklovlar
 

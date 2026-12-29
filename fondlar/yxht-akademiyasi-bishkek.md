@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 35
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-Bishkekdagi akademiya Yevropada xavfsizlik va hamkorlik tashkiloti (YXHT) ko'magida o'quv tadbirlari o'tkazadi. Ko'rilgan namuna — 2025-yil 28–30-noyabrdagi ikki kunlik «Model OSCE» seminari: trening va muzokara o'yini ([seminar e'loni](https://osce-academy.net/en/seminars/print/id/410)). Bu NNTga grant emas.
+Bishkekdagi akademiya Yevropada xavfsizlik va hamkorlik tashkiloti (YXHT) ko'magida o'quv tadbirlari o'tkazadi. Ko'rilgan namuna — 2025-yil 28–30-noyabrdagi «Model OSCE» seminari: tashkilot ishiga taqlid qiluvchi muzokara o'yini ([seminar e'loni](https://osce-academy.net/en/seminars/print/id/410)). Bu NNTga grant emas.
 
 ## Kim ariza bera oladi
 

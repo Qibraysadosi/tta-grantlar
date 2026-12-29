@@ -4,7 +4,7 @@ nomi_asl: "TİKA, Tashkent Program Coordination Office"
 toifa: F05
 turi: sheriklik
 mamlakat: "Turkiya"
-sayt: "https://tika.gov.tr/en/office/uzbekistan-tashkent-program-coordination-office/"
+sayt: "https://tika.gov.tr/en/uzbekistan"
 yonalishlar: [kasbiy-talim, ayollar]
 geografiya_mos: ha
 ariza_beruvchi_mos: noaniq
@@ -18,8 +18,9 @@ ariza_tili: [noaniq]
 ariza_usuli: null
 royxatdan_otish: null
 manbalar:
+  - "https://tika.gov.tr/en/uzbekistan"
   - "https://tika.gov.tr/en/office/uzbekistan-tashkent-program-coordination-office/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 56
 mehnat_hajmi: orta
@@ -30,7 +31,7 @@ konsepsiyalar: [K01, K03]
 
 ## Qisqacha
 
-TIKA — Turkiya hamkorlik va muvofiqlashtirish agentligi. O'zbekistonda 1992-yildan ishlaydi, Toshkentdagi ofisi 1994-yilda ochilgan. O'zbekistonda 900 ga yaqin loyiha bajarganini yozadi ([ofis sahifasi](https://tika.gov.tr/en/office/uzbekistan-tashkent-program-coordination-office/), oxirgi o'zgarish 2024-yil 6-oktabrda). Ochiq tanlov yoki ariza e'loni sahifada yo'q.
+TIKA — Turkiya hamkorlik va muvofiqlashtirish agentligi. O'zbekistonda 1992-yildan ishlaydi, Toshkentdagi ofisi 1994-yilda ochilgan. O'zbekistonda 900 ga yaqin loyiha bajarganini yozadi ([ofis sahifasi](https://tika.gov.tr/en/office/uzbekistan-tashkent-program-coordination-office/), oxirgi o'zgarish 2024-yil 6-oktabrda). Ochiq tanlov yoki ariza e'loni sahifada yo'q. 2026-12-29 da [O'zbekiston sahifasi](https://tika.gov.tr/en/uzbekistan) o'qildi: sohalar va hamkorlar o'sha, tanlov yoki muddat yo'q, sahifada sana ko'rsatilmagan. Eski ofis sahifasi bugun qayta ochilmadi.
 
 ## Kim ariza bera oladi
 

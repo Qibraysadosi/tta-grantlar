@@ -4,7 +4,7 @@
 
 | № | Xavf | Ehtimoli | Ta'siri | Nima qilinadi | Mas'ul |
 |---|---|---|---|---|---|
-| 1 | Organda byudjetdan tashqari mablag' yo'q | yuqori | juda yuqori | javob olinmaguncha taklif topshirilmaydi | rahbar |
+| 1 | Organda va Ijtimoiy himoya davlat jamg'armasida bunga mablag' yo'q | yuqori | juda yuqori | javob olinmaguncha taklif topshirilmaydi | rahbar |
 | 2 | Birinchi buyurtma hisoboti qabul qilinmaydi | o'rta | juda yuqori | taklif va boshlanish suriladi | rahbar |
 | 3 | Markazda xona yoki zinasiz kirish yo'q | o'rta | yuqori | boshqa markaz; topilmasa, ijara bilan jami 394 081 000 so'mgacha (1-ilova); buyurtmachi rozi bo'lmasa, o'sha markazda guruh ochilmaydi | koordinator |
 | 4 | Bolaga zarar yoki siyosat buzilishi | past | juda yuqori | ikki katta odam, rozilik, shaxsiy yozishma yo'q, mas'ulga xabar, ish to'xtatiladi | himoya mas'uli |

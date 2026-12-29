@@ -19,7 +19,7 @@ ariza_usuli: "konsept-nota va byudjet shakllari e-mail orqali; saytdagi onlayn s
 royxatdan_otish: null
 manbalar:
   - "https://www.educationaboveall.org/our-programmes/silatech/become-partner"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 46
 mehnat_hajmi: orta

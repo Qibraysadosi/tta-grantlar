@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 61
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K06]
 ---
 
@@ -43,6 +44,7 @@ Jiddiy ijtimoiy muammo bilan shug'ullanadigan notijorat yoki nodavlat tashkilotl
 - Qamrab olinadigan aholining 65 foizidan ko'pi iqtisodiy jihatdan muhtoj bo'lishi shart.
 - Birinchi marta oluvchiga ko'pi bilan 100 000 dollar.
 - Umumiy boshqaruv xarajatlari 25 foizdan oshmaydi (kam istisno bilan).
+- Uskuna va dasturiy ta'minot sotib olish asosan moliyalashtirilmaydi.
 - O'z hissa haqida yozilmagan.
 
 ## Qanday ariza beriladi
@@ -75,7 +77,7 @@ K01 va K06 mos: kam ta'minlanganlarga raqamli ko'nikma va ish. Avval moslik test
 
 ## Xavf va cheklovlar
 
-- Tenglik hujjatini olish vaqt va pul talab qilishi mumkin.
+- Tenglik hujjatini olish vaqt va pul talab qilishi mumkin (taxmin).
 - Sahifadagi dastur talablari hujjati (PDF) ochilmadi.
 
 Aniqlash kerak: O'zbekiston qabul qilinadimi; ariza tili; eng kam summa; tajriba talabi; portal hozir ochiqmi.

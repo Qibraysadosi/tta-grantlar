@@ -25,7 +25,8 @@ Shartnoma kechiksa, oylar jadvali suriladi.
 | Qatnashchi qabuli, rozilik, sharoit so'rovi | ■ | ■ | | | | | | | koordinator |
 | Darslar (16-iyun – 15-noyabr) | | ■ | ■ | ■ | ■ | ■ | ■ | | o'qituvchilar |
 | Videoqo'llanma | | | | | | ■ | ■ | ■ | koordinator |
-| Yakuniy sinov, yo'naltirish | | | | | | | ■ | ■ | mutaxassis, koordinator |
+| Yakuniy sinov | | | | | | | ■ | | mutaxassis |
+| Yozma yo'naltirish (18–30 yosh) | | | | | | | ■ | ■ | koordinator |
 | Topshirish va hisobot | | | | | | | | ■ | koordinator |
 
 - **Tayyorgarlik:** 1,5 oy (1-may – 15-iyun).
@@ -42,7 +43,8 @@ Yozda bolalar ta'tilda, sentabrdan 12–17 yosh guruhi darsi maktabdan keyinga k
 | 3 markaz tasdig'i, 6 guruh, kamida 48 qatnashchi, roziliklar | 15-iyun | ismsiz jadval, markaz xatlari |
 | Dars boshlangan | 16-iyun | davomat |
 | Oraliq hisobot | 5-sentabr | ko'rsatkichlar, xarajat |
-| Dars tugagan, yakuniy sinov | 15-noyabr | baholash varaqlari |
+| Dars tugagan | 15-noyabr | davomat |
+| Yakuniy sinov tugagan (qoldirilganlari bilan) | 30-noyabr | baholash varaqlari |
 | Xodimlarga topshirish | 15-dekabr | dalolatnoma |
 | Yakuniy hisobot | 31-dekabr | hisobot |
 | Yakuniy hujjatlar | tugaganidan keyin 5 ish kuni | hisobot, dalolatnoma |

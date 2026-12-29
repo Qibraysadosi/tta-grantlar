@@ -6,7 +6,7 @@ turi: sheriklik
 mamlakat: "Xalqaro"
 sayt: "https://connect.unevoc.unesco.org/home/Explore+the+UNEVOC+Network"
 yonalishlar: [kasbiy-talim]
-geografiya_mos: ha
+geografiya_mos: noaniq
 ariza_beruvchi_mos: noaniq
 grant_min: null
 grant_max: null
@@ -21,7 +21,7 @@ manbalar:
   - "https://connect.unevoc.unesco.org/home/Explore+the+UNEVOC+Network"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 54
+moslik_bali: 52
 mehnat_hajmi: orta
 holat: yangi
 konsepsiyalar: [K01]
@@ -57,12 +57,12 @@ K01 (kasbga o'qitish va ishga joylashtirish) mos: xalqaro aloqa keyingi arizalar
 |---|---|---|
 | Mavzu mosligi (30) | 20 | Texnik va kasbiy ta'limga bevosita |
 | Ariza beruvchi mosligi (20) | 8 | Qabul sharti ko'rilmagan |
-| Geografiya (15) | 11 | Xalqaro tarmoq; qo'shni mamlakatlardan a'zolar bor |
+| Geografiya (15) | 9 | Qo'shni mamlakatlardan a'zolar bor; O'zbekiston uchun shart ko'rilmadi |
 | Grant hajmi (10) | 5 | Pul hajmi e'lon qilinmagan |
 | Muddat qulayligi (10) | 4 | Muddat noaniq |
 | Yutish ehtimoli (10) | 4 | Raqobat haqida ma'lumot yo'q (taxmin) |
 | Ariza mehnati (5) | 2 | Hujjatlar ro'yxati noma'lum (taxmin) |
-| **Jami** | **54** | |
+| **Jami** | **52** | |
 
 ## Xavf va cheklovlar
 

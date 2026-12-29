@@ -22,10 +22,12 @@ Asos: [Vazirlar Mahkamasining 135-son nizomi][n135], 30²–30⁵-bandlar. **Bu 
 | 8 | Litsenziya yoki ruxsatnoma, kerak bo'lsa | 30³ | noaniq |
 | 9 | Kengash 10 ish kunida besh mezonga 1–5 ball qo'yadi | 30⁴ | — |
 | 10 | Jami 81 foizdan yuqori (butun sonda 25 dan 21) va har mezon ijobiy | 30⁴ | hozir yetmaydi |
-| 11 | Pul — organning byudjetdan tashqari mablag'i | 30⁵ | noma'lum |
+| 11 | Pul — organning byudjetdan tashqari mablag'i | 30⁵ | noma'lum; ikkinchi manba — pastda |
 | 12 | 1 000 BHMgacha, hozir 440 mln so'm | 30⁵ | 297 781 000 so'm, chegaraning 67,7 foizi |
 
 **Shartnomadan keyin:** shartnoma kengash qaroridan keyin 10 ish kunida (31–32-bandlar); ish tugagach hujjatlar 5 ish kunida, organ 1 oyda ko'radi (33²–33³); 30 ballik bahoda 1–14 ball bo'lsa, pulning 50 foizi, maqsadsiz ishlatilsa, hammasi qaytariladi (33⁵–33⁶).
+
+**Ikkinchi manba: Ijtimoiy himoya davlat jamg'armasi.** Bu — davlat maqsadli jamg'armasi, byudjetdan tashqari emas. Nizomining 18-bandi undan nodavlat notijorat tashkilotlari loyihalari va davlat ijtimoiy buyurtmalarini moliyalashtirishga yo'l qo'yadi; xarajatni agentlik direktori buyrug'i yoki Kuzatuv kengashi qarori hal qiladi (22 va 22¹-bandlar; [687-son qaror](https://lex.uz/docs/-6720230?ONDATE=07.02.2026), 2026-yil 7-fevral holati). Murojaat shakli va yillik summasi ko'rinmadi, shuning uchun xatda (10) birinchi savol shu haqda. Pul shu yerdan berilsa, 2²-ilova o'rniga jamg'arma so'ragan shakl to'ldiriladi.
 
 **2²-ilova maydonlari:** 1–2 nom va mazmun; 3–7 organ, yo'nalish, taklif nomi, taqdim etuvchi, hudud; 8–10 manzil, rahbar, buxgalter; 11 shtat birliklari; 12–14 muddat va mablag'; 15 muammo (1 betgacha); 16–17 maqsad va vazifalar (3 tagacha); 18 mexanizm; 19 natijalar; 20 tajriba; 21 hamkorlar; 22 hissa.
 
@@ -72,7 +74,7 @@ Topshirishdan oldin aniqlanadi [TEKSHIRILSIN]:
 
 - Samarqanddagi buyurtmaning sanasi, sharti va g'olibi.
 - Toshkent viloyati boshqarmasining aniq nomi va taklif qabul qilish vakolati.
-- Byudjetdan tashqari mablag' nomi: Ijtimoiy himoya davlat jamg'armasi 2024-yilda agentlik buyurtmasining manbasi bo'lgan; tashabbusli loyihaga ishlatiladimi.
+- Ijtimoiy himoya davlat jamg'armasi 2024-yilda agentlik buyurtmasining manbasi bo'lgan; 2027-yilda nodavlat loyihalarga qancha ajratiladi va kimga murojaat qilinadi.
 - «Inson» markazlariga 12–17 yoshli bolalar va 18–30 yoshlilar darsga kela oladimi, markaz ish tartibi va ta'tildagi jadval.
 - Sun'iy intellekt xizmatlarining yosh cheklovlari.
 - 2²-ilova shaklining joriy matni.

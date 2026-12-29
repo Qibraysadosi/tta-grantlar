@@ -40,7 +40,7 @@ Bu — taxmin, arizadan oldin 10 oila bilan suhbatda tekshiriladi. Ko'lami:
 
 **Keyingi yo'l.** Iyunda eng qiziqqan bolalar (baliga emas, qatnashishi va xohishiga qarab) trener bilan 20 soat kattaroq ish qiladi, keyingi o'qish joyi haqida maslahat oladi. Kattada 24 bola ikkinchi yil ham o'qiydi.
 
-**Davlat puli bilan chegara: bitta guruh — bitta manba.** Davlat dasturiga haqli bola (15–16 yosh, oilasi reyestrda) avval o'sha yerga yo'naltiriladi. Davlat to'lagan guruhda o'qituvchi, xona va materialga grantdan 0 so'm; grant faqat davlat bermagan yordamni (yo'lkira, ovqat, noutbuk, moslama) qo'shadi, natijasi alohida satrda turadi.
+**Davlat puli bilan chegara: bitta guruh — bitta manba.** Davlat dasturiga haqli bola (15–16 yosh, oilasi reyestrda) avval o'sha yerga yo'naltiriladi. Davlat to'lagan guruhda o'qituvchi, xona va materialga grantdan 0 so'm; grant faqat davlat bermagan yordamni (yo'lkira, ovqat, noutbuk, moslama) qo'shadi, natijasi alohida satrda turadi. 2027-yil 1-yanvardan reyestrdagi oilaga yo'lkira ham vaucher bilan birga beriladi ([yozuv](../fondlar/vm-365-togaraklar.md)): uni olgan bolaga grantdan yo'lkira yozilmaydi.
 
 **Nega ishlashi mumkin.** 90 daqiqada bir bolaga 12 kishilik guruhda 7,5, 20 kishilikda 4,5 daqiqa tegadi. Yo'lkira va ovqat to'garakka qatnashishni qanchaga oshirishi bizga hali ma'lum emas. Loyiha buni davomatdan ko'radi: ikki oy 60 foizdan past bo'lsa, vaqt va joy qayta ko'riladi. O'z dalilimiz ham yo'q, kichikdan boshlash ma'qul.
 

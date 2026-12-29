@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 54
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K09, K08]
 ---
 
@@ -66,6 +67,6 @@ K09 (bolalar to'garaklari) va K08 (onlayn kurslar) da tayyor darslardan qo'shimc
 
 ## Xavf va cheklovlar
 
-Sahifadagi ma'lumot sanasi ko'rinmadi, jamoa hajmi o'zgargan bo'lishi mumkin. Tarjima ko'ngillilar vaqtini talab qiladi.
+Sahifa 2026-yil 20-mayda yangilangan; jamoa hajmi shundan keyin o'zgargan bo'lishi mumkin. Tarjima ko'ngillilar vaqtini talab qiladi.
 
 Aniqlash kerak: tashkilot sifatida qo'shilish tartibi; kontentdan kursda foydalanish shartlari; hozirgi faol yo'nalishlar.

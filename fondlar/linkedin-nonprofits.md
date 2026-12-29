@@ -23,8 +23,9 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 56
 mehnat_hajmi: past
-holat: yangi
-konsepsiyalar: [K04]
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
+konsepsiyalar: [K01]
 ---
 
 ## Qisqacha
@@ -33,7 +34,7 @@ LinkedIn — ish va kasbiy aloqalar ijtimoiy tarmog'i. Notijorat tashkilotlarga 
 
 ## Kim ariza bera oladi
 
-O'z mamlakatida rasman tan olingan xayriya maqomiga ega, foyda olishni maqsad qilmaydigan va jamiyatga xizmat qiladigan nodavlat notijorat tashkilotlari (NNT). Kamsitmaslik haqidagi bayonotni tasdiqlash kerak. Oliy ta'lim muassasalari, kredit uyushmalari, shifoxonalar va davlat tashkilotlari olinmaydi. Chegirma 200 dan ortiq mamlakatda bor deyilgan, lekin ayrim dasturlar hamma joyda ishlamasligi mumkin; O'zbekiston nomma-nom aytilmagan.
+O'z mamlakatida rasman tan olingan xayriya maqomiga ega, foyda olishni maqsad qilmaydigan va jamiyatga xizmat qiladigan nodavlat notijorat tashkilotlari (NNT). Kamsitmaslik haqidagi bayonotni tasdiqlash kerak; litsenziyalar faqat o'z tashkiloti xodimlariga beriladi, hamkor tashkilotlarga o'tkazilmaydi. Oliy ta'lim muassasalari, kredit uyushmalari, shifoxonalar va davlat tashkilotlari olinmaydi. Chegirma 200 dan ortiq mamlakatda bor deyilgan, lekin ayrim dasturlar hamma joyda ishlamasligi mumkin; O'zbekiston nomma-nom aytilmagan.
 
 **Mahalliy NNT uchun xulosa: noaniq.**
 

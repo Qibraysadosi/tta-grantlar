@@ -11,13 +11,14 @@ muddat_turi: yillik
 manbalar:
   - "https://gov.uz/en/cirns/pages/e-lonlar-va-tenderlar"
 tekshirilgan: 2026-12-29
-ishonch: past
+ishonch: orta
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: 2027-12
 ---
 
 ## Qisqacha
 
-Qo'mita nodavlat notijorat tashkilotlari (NNT) uchun davlat ijtimoiy buyurtmasi tanlovini e'lon qilgan: hujjatlar 2025-yil 20-dekabrdan 2026-yil 20-yanvargacha olingan ([sahifa](https://gov.uz/en/cirns/pages/e-lonlar-va-tenderlar)). Shart: ro'yxatdan o'tgan NNT bo'lish.
+Qo'mita nodavlat notijorat tashkilotlari (NNT) uchun davlat ijtimoiy buyurtmasi tanlovlarini e'lon qilgan ([sahifa](https://gov.uz/en/cirns/pages/e-lonlar-va-tenderlar)). Birida hujjatlar 2025-yil 20-dekabrdan 2026-yil 20-yanvargacha (30 mln so'm), keyingisida 2026-yil 20-yanvardan 20-dekabrgacha (33 mln so'm) olingan; ikkala muddat ham o'tgan. Ro'yxatdan o'tgan, ustaviga mos faoliyat yuritadigan, xodimi, texnik imkoniyati va ijtimoiy loyiha tajribasi bor NNT qatnasha oladi.
 
-Mos emas: qo'mitaning sohasi — sanoat va radiatsiya xavfsizligi, bizning yo'nalishlardan emas. Sahifaning faqat qidiruvda chiqqan parchalari ko'rildi: mavzusi, summasi va 2027-yilgi tanlov bor-yo'qligi ko'rinmadi. Mavzu ishchilarni xavfsizlikka o'qitish bo'lsa, hamkor markaz bilan qayta ko'rish mumkin.
+Mos emas: ikkala tanlovning mavzusi xavfli ishlab chiqarish obyektlarida sanoat xavfsizligi auditini tashkil qilish orqali avariyalarning oldini olish — bu bizning yo'nalishlarga kirmaydi. Ochilgan sahifa nusxasi 2026-yil 16-oktyabrniki, unda 2027-yilgi tanlov yo'q.

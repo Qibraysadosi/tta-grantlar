@@ -29,7 +29,7 @@ konsepsiyalar: [K03]
 
 ## Qisqacha
 
-Xalqaro savdo markazi (ITC) ayol tadbirkorlar uchun SheTrades tashabbusini yuritadi. Markazning O'zbekiston sahifasida SheTrades bilan bog'liq yagona band — Osiyo mamlakatlaridagi ayol tadbirkorlarga qaratilgan, Osiyo taraqqiyot banki loyihasi; O'zbekistonga oid tafsiloti yo'q ([O'zbekiston sahifasi](https://intracen.org/our-work/regions-and-countries/eastern-europe-and-central-asia/uzbekistan)). O'zbekistonda yoki Markaziy Osiyoda SheTrades markazi (hub) shu sahifada ko'rinmadi.
+Xalqaro savdo markazi (ITC) ayol tadbirkorlar uchun SheTrades tashabbusini yuritadi. Markazning O'zbekiston sahifasida SheTrades bilan bog'liq yagona band — Osiyo mamlakatlaridagi ayol tadbirkorlarga qaratilgan, Osiyo taraqqiyot banki bilan loyiha (bankning tanlangan muassasalari salohiyatini oshirish orqali); O'zbekistonga oid tafsiloti yo'q ([O'zbekiston sahifasi](https://intracen.org/our-work/regions-and-countries/eastern-europe-and-central-asia/uzbekistan)). O'zbekistonda yoki Markaziy Osiyoda SheTrades markazi (hub) shu sahifada ko'rinmadi.
 
 ## Kim ariza bera oladi
 

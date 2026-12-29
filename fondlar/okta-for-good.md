@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 57
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K04]
 ---
 
@@ -61,7 +62,7 @@ Kichik jamoaga hozircha bunday tizim shart emas (bizning taxmin). K04 platformas
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 9 | Ichki xavfsizlik vositasi, ehtiyoj ikkinchi darajali |
-| Ariza beruvchi mosligi (20) | 11 | Teng maqom tekshiriladi; ta'lim muassasasi deb qaralsa rad etiladi |
+| Ariza beruvchi mosligi (20) | 11 | Teng maqom tekshiriladi; maktab deb qaralsa rad etiladi |
 | Geografiya (15) | 8 | Tekshiruv butun dunyoda deyilgan, mamlakatlar ro'yxati yo'q |
 | Grant hajmi (10) | 9 | 50 ta bepul litsenziya |
 | Muddat qulayligi (10) | 9 | Oxirgi muddat yo'q |
@@ -71,7 +72,7 @@ Kichik jamoaga hozircha bunday tizim shart emas (bizning taxmin). K04 platformas
 
 ## Xavf va cheklovlar
 
-- O'rnatish texnik bilim talab qiladi.
-- Maqom tekshiruvi O'zbekiston NNTini o'tkazmasligi mumkin.
+- O'rnatish texnik bilim talab qiladi (taxmin).
+- Maqom tekshiruvi O'zbekiston NNTini o'tkazmasligi mumkin (taxmin).
 
 Aniqlash kerak: Goodstack'ning O'zbekiston uchun talablari; bepul litsenziya muddati; so'raladigan hujjatlar.

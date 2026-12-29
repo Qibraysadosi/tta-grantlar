@@ -1,18 +1,18 @@
 # HOLAT — UZTIRA grant va donorlar
-Yangilandi: 2026-12-29 05:38 (Toshkent) · Ishchi: asosiy
+Yangilandi: 2026-12-29 05:49 (Toshkent) · Ishchi: asosiy
 
 ## Bir qarashda
 - Bajarildi: 49 / 78 band (63%); yana 29 tasining matni tayyor, sizdagi ma'lumot kutilyapti (jami 100%)
 - Oxirgi 12 soatda: 18 band va 16 ta ariza to'plami (matni tayyor)
-- Qo'shimcha ish (navbatdan keyin): 5 / 14 band, yana 6 ta ariza matni
+- Qo'shimcha ish (navbatdan keyin): 5 / 14 band, yana 7 ta ariza matni
 - Hozir: qo'shimcha ish (TZ 6.9): bazani 500 yozuvga yetkazish va hamma muddatni qayta tekshirish
 
 ## Ko'rishga tayyor
 - **[Ariza to'plamlari jadvali](arizalar/README.md)** — 37 ta, sanasi bo'yicha: qancha, qaysi kun, sizning birinchi ishingiz. Har biri mustaqil baholangan. Yangisi: [Ijtimoiy himoya agentligiga](arizalar/ijtimoiy-himoya-inson-markazlari-it/00-xulosa-uz.md) «Inson» markazlarida nogironligi bor bola va yoshlarga kompyuter darslari, 297,8 mln so'm (TAXMINIY). Inglizcha arizalarning yonida o'zbekcha matni bor ([namuna: Kanada](arizalar/kanada-cfli/11-ozbekcha-nusxa.md))
 - **[Nogironligi bor yoshlar subsidiyasi, 10-yanvar](arizalar/vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md)** — kunma-kun reja, e'lon, varaqa, shartnoma qolipi va [tayyor shakllar](arizalar/vm-341-nogironligi-bor-yoshlar/12-shakllar.md). 75 ball: ichki chegaradan o'tgan birinchi to'plam
-- **Yangi: [12 oylik kuzatuv jadvali](hisobot/KUZATUV.md)** — qaysi oy qaysi sahifani ochish kerak; [taqvim fayli](hisobot/kuzatuv.ics) eslatmalarni telefoningizga birdan qo'shadi. **[Pulsiz yordam varag'i](hisobot/PULSIZ-YORDAM.md)** — bepul dasturlar, kurslar va mutaxassislar. [O'quv markazi uchun varaq](hisobot/MARKAZLAR-UCHUN.md) — qaysi tinglovchiga davlat qancha to'laydi
+- **Yangi: [12 oylik kuzatuv jadvali](hisobot/KUZATUV.md)** — qaysi oy qaysi sahifani ochish kerak; [taqvim fayli](hisobot/kuzatuv.ics) eslatmalarni telefoningizga birdan qo'shadi. **[Pulsiz yordam varag'i](hisobot/PULSIZ-YORDAM.md)** — bepul dasturlar, kurslar va mutaxassislar. [O'quv markazi uchun varaq](hisobot/MARKAZLAR-UCHUN.md) — qaysi tinglovchiga davlat qancha to'laydi. **Yangi:** 1-yanvardan reyestrdagi maktab o'quvchilari to'garakka vaucher bilan boradi, nodavlat markazga ham
 - **[Siz uchun 15 harakat](hisobot/EGASI-UCHUN.md)**, **[TOP-20](hisobot/TOP-20.md)** va **[12 oylik strategiya](hisobot/STRATEGIYA.md)** — nima qilish kerak, nima beradi, qachon, nima to'sadi
-- [Fondlar bazasi](fondlar/_INDEKS.md) — 444 yozuv, 416 tasi mustaqil tekshirilgan. Yana: [oldin kim yutgan](hisobot/GOLIBLAR-TAHLILI.md) · [donorlar nimani ustuvor deydi](hisobot/DONORLAR-STRATEGIYASI.md) · [har loyihaga mos fondlar](hisobot/MOS-FONDLAR.md) · [sheriklar xaritasi](hisobot/SHERIKLAR-XARITASI.md) · [ochiq tanlovlar taqvimi](imkoniyatlar/TAQVIM.md) · [12 konsepsiya](konsepsiyalar/README.md) · [tayyor shakllar](tashkilot/namunalar/README.md) · [davlat tanlovlari tartibi](huquqiy/davlat-grantlari-tartibi.md) · [PQ-418: o'quv markaziga 30–50 foiz qaytarish](fondlar/pq-418-nodavlat-oquv-markazlari.md)
+- [Fondlar bazasi](fondlar/_INDEKS.md) — 459 yozuv, 437 tasi mustaqil tekshirilgan. Yana: [oldin kim yutgan](hisobot/GOLIBLAR-TAHLILI.md) · [donorlar nimani ustuvor deydi](hisobot/DONORLAR-STRATEGIYASI.md) · [har loyihaga mos fondlar](hisobot/MOS-FONDLAR.md) · [sheriklar xaritasi](hisobot/SHERIKLAR-XARITASI.md) · [ochiq tanlovlar taqvimi](imkoniyatlar/TAQVIM.md) · [12 konsepsiya](konsepsiyalar/README.md) · [tayyor shakllar](tashkilot/namunalar/README.md) · [davlat tanlovlari tartibi](huquqiy/davlat-grantlari-tartibi.md) · [PQ-418: o'quv markaziga 30–50 foiz qaytarish](fondlar/pq-418-nodavlat-oquv-markazlari.md)
 
 ## Sizdan kerak
 1. **Bugun (29-dekabr) va 30-dekabr — yilning oxirgi ikki ish kuni:** [31-dekabr hammaga dam olish kuni](https://www.gazeta.uz/oz/2026/12/02/dekabr/), idoralar 4-yanvarda qaytadi. Faqat **[varaqa](hisobot/30-DEKABR.md)** bo'yicha yuring, xabar va qo'ng'iroq matnlari tayyor: «Hamkorlik maydoni» hisoboti bo'yicha uch xabar; nogironligi bor yoshlar subsidiyasi (ikki mas'ul, yurist, boshqaruv organi, e'lon; [reja](arizalar/vm-341-nogironligi-bor-yoshlar/06-ish-rejasi.md)); yoshlar ishlari bo'limiga qo'ng'iroq. Ulgursangiz: «Ayollar daftari» qo'ng'irog'i ([22-savol](SAVOLLAR.md)) va «Kelajak kasblari» uchun markaz tanlash
@@ -38,4 +38,4 @@ Yangilandi: 2026-12-29 05:38 (Toshkent) · Ishchi: asosiy
 | G6 — ariza loyihalari | 30 | 1 (yana 29 tasining matni tayyor) |
 | G7 — strategiya | 3 | 3 |
 | G8 — navbat tugasa | 7 | 5 |
-| G9 — ikkinchi o'ttizlik ariza to'plamlari | 7 | 0 (yana 6 tasining matni tayyor) |
+| G9 — ikkinchi o'ttizlik ariza to'plamlari | 7 | 0 (yana 7 tasining matni tayyor) |

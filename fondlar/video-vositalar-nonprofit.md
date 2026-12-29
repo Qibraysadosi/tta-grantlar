@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 57
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K08]
 ---
 
@@ -66,7 +67,7 @@ K08 onlayn kurslari uchun video darslarni tayyorlashda arzon vosita bo'lishi mum
 | Ariza beruvchi mosligi (20) | 11 | Teng xayriya maqomi talabi noaniq |
 | Geografiya (15) | 7 | Mamlakatlar ro'yxati yo'q |
 | Grant hajmi (10) | 5 | Chegirma umumiy summasi e'lon qilinmagan |
-| Muddat qulayligi (10) | 9 | Oxirgi muddat yo'q |
+| Muddat qulayligi (10) | 9 | Sahifada oxirgi muddat yo'q; chegirma doimiy (taxmin) |
 | Yutish ehtimoli (10) | 6 | Tanlov yo'q, maqom tekshiruvi bor |
 | Ariza mehnati (5) | 5 | Bitta onlayn shakl |
 | **Jami** | **57** | |

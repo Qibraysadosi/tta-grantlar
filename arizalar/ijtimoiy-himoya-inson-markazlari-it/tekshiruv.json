@@ -1,15 +1,15 @@
 {
- "ball": 58,
+ "ball": 66,
  "hukm": "otmadi",
  "mezonlar": {
-  "moslik": 13,
+  "moslik": 14,
   "muammo": 6,
-  "yondashuv": 13,
+  "yondashuv": 16,
   "salohiyat": 5,
-  "tasir": 8,
-  "byudjet": 6,
+  "tasir": 9,
+  "byudjet": 8,
   "monitoring": 4,
-  "shakl": 3
+  "shakl": 4
  },
  "majburiy": {
   "faktlar": true,
@@ -25,114 +25,83 @@
   "tashkilot_qobiliyati": 2,
   "jami": 14,
   "kerak": 21,
-  "izoh": "Nizom mezonlari: 100 ballik kalitlarga — organ ustuvorligi → moslik; muammo → muammo; ilmiy asos va samara → yondashuv, tasir; xarajat asosi → byudjet; tashkilot qobiliyati → salohiyat. Matn tuzatilsa taxminan 15-16, egasi ma'lumoti bilan ham qo'shilsa 19-20; 21 kafolatlanmaydi (yozma so'rov, hamkor roziligi va hisobot dalili shart)."
+  "izoh": "Matn tuzatilsa 15; egasi ma'lumoti va dalillari bilan 19–20. 21 kafolatlanmaydi: organning yozma javobi, hamkor roziligi, markaz xatlari va hisobot dalili shart."
  },
  "qoshimcha_tekshiruv": {
-  "a_byudjet": "Skript: 17 satrning hammasida miqdor × narx = jami; md va csv bir xil; jami 259 261 000; to'g'ridan-to'g'ri 242 300 000, 7 foizi 16 961 000; 440 mln chegaraning 58,9 foizi; to'lov bosqichlari yig'indisi mos. C1 va C2 narxlar.md da yo'qligi ochiq yozilgan. Kamchilik: noutbuk soni (1-band).",
-  "b_xavfsizlik": "Asos bor (ikki katta odam, ikki rozilik, suratsiz bola, hisobsiz SI, shikoyat), lekin kelish-ketish, tanaffus, qurilmadagi internet, bolaga tushunarli shikoyat eslatmasi yo'q.",
-  "c_yuklama": "Sig'adi: har juft haftasiga 4 dars (6 soat), 16-iyun–15-noyabr taxminan 22 hafta, 40 dars = 20 hafta. 60 akademik soat × 45 daqiqa hisobi: bir guruh 80 akademik soat = 60 astronomik soat, tarjimon 80 soati shunga yetadi, lekin guruh yig'ib bo'lmaydi (3-band). Zaxira o'qituvchi va yordamchi yo'q.",
-  "d_markaz": "Xona bepul — taxmin sifatida ochiq, boshqa markaz rejasi bor; 5 noutbuk yetmasligi va markaz kompyuteri haqidagi taxmin ochiq emas.",
-  "e_samarqand": "Sana noma'lum va sahifa ochilmasligi yozilgan; lekin «buyurtma qilgan» deb aytilgan — faqat e'lon matni ko'rilgan.",
-  "f_sanalar": "Mos emas: 06, 01, 00 da 12/15/29-yanvar, 19 va 28-fevral yo'q."
+  "a_byudjet": "Skript: 17 satrda miqdor × narx = jami, md va csv bir xil; jami 297 781 000; to'g'ridan-to'g'ri 278 300 000, 7 foizi 19 481 000; bosqichlar 89 334 300 + 104 223 350 + 89 334 300 + 14 889 050 = jami; qoldiq jadvali 32 531 612 / 3 963 637 / 0 arifmetik to'g'ri; 60 kishida 4 963 017, 48 kishida 6 203 771; 00, 02, 03, 07, 10 dagi summalar mos (04 va 06 da summa yo'q). Davr xarajatlari (56 802 688 va boshqalar) qanday taqsimlangani yozilmagan; noutbuk va internet 6 oy, dars 5 oy — farq izohlanmagan.",
+  "b_zidlik_takror": "Jiddiy zidlik yo'q. Kichik: 03 B-1 da e'lon haqidagi gap takrorlangan; 5.2 «hisobot qabul qilingach boshlanadi», 00 va 06 da esa hisobotsiz taklif topshirilmaydi; 06 jadvalida yakuniy sinov noyabr–dekabr, bosqichlarda 15-noyabr.",
+  "c_himoya": "Har darsda 2 odam (3 juft + 1+1 zaxira) yetadi. Bajarilishi ochiq qolgan: o'rin bosuvchi markaz xodimi tekshiruvdan o'tishi talab qilinmagan; siyosatdagi «dastlabki ikki darsda tajribali vakil» arizada yo'q; himoya mas'uli hali yo'q, 3 markazga 5 oyda oyiga 2 martadan taxminan 30 tashrif.",
+  "d_xat": "5 savol, qisqa; salom va minnatdorchilik yo'q, 1-savol og'ir, 4-savolda «e'lon qabul qilinadi» noto'g'ri. Sanalar YANVAR-QONGIROQLARI bilan mos; mazmunan summa chegarasi va kengash kuni so'ralmagan."
  },
  "kuchli_tomonlar": [
-  "Byudjet arifmetikasi toza, ikki marta to'lov jadvali va noutbuk ijara/xarid solishtiruvi bor",
+  "Byudjet arifmetikasi toza, ikki marta to'lov jadvali, noutbuk ijara/xarid solishtiruvi va xonasiz variant aniq summa bilan",
   "Natija va'da qilinmaydi: boshlang'ich, maqsad, o'lchovchi va mustaqil baholovchi ko'rsatilgan",
-  "Bolalar tajribasi yo'qligi va rais bilan bog'liqlik ochiq aytilgan",
-  "Raqamlar statistika.md (S21, S23, S25, S49, S03) bilan mos, viloyat bo'yicha son yo'qligi tan olingan",
-  "Qatnashchini himoya qiladigan aniq qoidalar: qur'a, tashxis so'ralmaydi, bola SI hisobi ochmaydi"
+  "Bolalar tajribasi yo'qligi, organda pul noma'lumligi va rais bilan bog'liqlik ochiq aytilgan",
+  "Bolalar himoyasi qoidalari aniq: ikki katta odam, ikki rozilik, kelish-ketish, hisobsiz SI, filtr, shikoyat",
+  "Raqamlar statistika.md (S21, S23, S25, S49, S03) bilan, J-PAL gapi K01 bilan mos; taqiqlangan raqam yo'q",
+  "Sanalar, to'xtash qoidasi va «bitta taklif» qoidasi 00, 01, 06 va YANVAR matnida mos"
  ],
  "zaif_tomonlar": [
   {
-   "fayl": "05-byudjet.md, 05-byudjet.csv",
-   "joy": "C1 satri va u bilan bog'liq jamlar",
-   "muammo": "Har markazda 5 noutbuk, guruhda 8–10 kishi: ikki kishiga bitta. «Mustaqil bajaradi» maqsadi va sinov shartiga zid. Markazda kompyuter bor degan taxmin ham yozilmagan.",
-   "tavsiya": "C1: «Noutbuk ijarasi: 3 markaz × 10 dona × 6 oy | noutbuk-oy | 180 | 400 000 | 72 000 000». F1: birlik narxi 2 783 000, jami 19 481 000. Jami: 297 781 000 so'm (chegaraning 67,7 foizi; 60 kishida 4 963 016, 48 kishida 6 203 771). C guruhi 97 100 000. To'lovlar: 89 334 300; 104 223 350; 89 334 300; 14 889 050. Qaytarish 50 foiz: 148 890 500. Xarid solishtiruvi: 30 × 6 500 000 = 195 000 000. Guruh ulushlari, davr qoldig'i jadvali va 00, 02, 03, 04, 10 dagi summalarni ham yangilang."
-  },
-  {
-   "fayl": "06-ish-rejasi.md; 01-talablar.md (oxiriga); 00-xulosa-uz.md «Yuborish qadamlari»",
-   "joy": "«Shartnomagacha» jadvali",
-   "muammo": "Sanalar YANVAR-QONGIROQLARI bilan mos emas: qo'ng'iroq, javob muddati, to'xtash sanasi va «bitta taklif» qoidasi yo'q.",
-   "tavsiya": "| Qadam | Kim | Muddat (2027) |\n|---|---|---|\n| Viloyat boshqarmasiga qo'ng'iroq | mas'ul | 12-yanvar |\n| Yozma so'rov (javob «yozma murojaat qiling» yoki «bilmaymiz» bo'lsa) | assotsiatsiya rahbari | 15-yanvar |\n| Javob bo'lmasa, qayta qo'ng'iroq | mas'ul | 29-yanvar |\n| To'xtash: yozma «mablag' bor» javobi yoki «Hamkorlik maydoni» hisoboti qabul qilingani bo'lmasa, topshirilmaydi; mavzu martda 2028-yil buyurtmasiga taklif qilinadi | rahbar | 19-fevral |\n| Uch markaz bilan kelishuv, narx takliflari, boshqaruv qarori, taklif (28-fevralgacha faqat bitta loyiha) | assotsiatsiya | 28-fevralgacha |"
+   "fayl": "03-toliq-ariza.md",
+   "joy": "5.2, birinchi banddan keyin (20-maydonga ham qisqa havola)",
+   "muammo": "Eng kam ball — salohiyatda, faktlar.yaml dagi tasdiqlangan ishlar esa ishlatilmagan; 5.1 bir qator.",
+   "tavsiya": "- «Hamkorlik maydoni» bo'yicha qilingan ishlar (bo'linma loyihasi): 2026-yil 29-sentabrda ochilish marosimi o'tdi, hokimlik va «NNT va do'stlik uyi» bilan kelishuvlar imzolandi, nodavlat tashkilotlardan o'nga yaqin taklif olindi. Bu fuqarolik jamiyati bilan ishlash tajribasi, bolalarga dars o'tish tajribasi emas."
   },
   {
    "fayl": "03-toliq-ariza.md",
-   "joy": "3.2 «Qulaylik», imo-ishora tarjimoni",
-   "muammo": "Guruhlar yosh va uch markaz bo'yicha ajralgan: eshitmaydiganlarni «bir guruhga yig'ish» deyarli mumkin emas; boshqa guruhdagilarga 60 soatlik tarjima yo'q.",
-   "tavsiya": "«Imo-ishora tarjimoni 80 soat: bitta guruhning hamma darsiga (80 akademik soat = 60 soat) va qabul, sinov, ota-onalar uchrashuviga 20 soat. Bu guruh qabuldan keyin, imo-ishoradan foydalanadigan qatnashchi eng ko'p yozilgan markaz va yosh bosqichida belgilanadi. Boshqa guruhga ham shunday qatnashchi yozilsa, yana 60 soat (60 × 150 000 = 9 000 000 so'm va 7 foizi) buyurtmachi bilan darsdan oldin kelishiladi; kelishilmaguncha unga tarjimonli guruh taklif qilinadi.»"
+   "joy": "5.5, «Hech bir katta odam bola bilan yakka qolmaydi» bandi",
+   "muammo": "O'rin bosadigan markaz xodimidan tekshiruv va imzo talab qilinmagan; 05-siyosatdagi dastlabki ikki darsda kuzatuvchi bo'lishi arizada yo'q.",
+   "tavsiya": "- Hech bir katta odam bola bilan yakka qolmaydi: darsda doim tekshiruvdan o'tgan va himoya qoidalarini imzolagan ikki katta odam bo'ladi. Biri kelmasa, o'rnini zaxiradagi nomzod yoki shu tekshiruvdan o'tib imzo qo'ygan markaz xodimi bosadi; bunday odam bo'lmasa, dars boshqa kunga ko'chiriladi.\n- Har yangi o'qituvchi va yordamchining dastlabki ikki darsida himoya mas'uli yoki u tayinlagan, tekshiruvdan o'tgan odam ham qatnashadi; bu xarajat assotsiatsiya hisobidan (taklif)."
   },
   {
-   "fayl": "03-toliq-ariza.md",
-   "joy": "5.5, ro'yxat oxiriga",
-   "muammo": "12–17 yoshlilar uchun kelish-ketish, tanaffus va hojatxona, qurilmadagi internet, ma'lumotni SIga kiritmaslik va shikoyat yo'lini bolaga tushuntirish yozilmagan; hamrohli yo'lkira faqat 20 juftga.",
-   "tavsiya": "«- 18 yoshgacha bolani kim olib kelib, olib ketishi ota-ona roziligida yoziladi; bola kutilayotgan odamsiz yuborilmaydi.\n- Tanaffusda ham ikki katta odam binoda; hojatxonada yordamni hamroh beradi, vakil yolg'iz bermaydi.\n- Noutbuklarda bolalar uchun sayt filtri yoqiladi, shaxsiy hisobga kirilmaydi, darsdan keyin brauzer ma'lumoti o'chiriladi; bolaning ismi, surati, ovozi SI xizmatiga kiritilmaydi.\n- Birinchi darsda shikoyat eslatmasi sodda til va imo-ishorada o'qiladi, ota-onaga ham beriladi.\n- O'qituvchi va yordamchi darsdan oldin himoya qoidalarini imzolaydi; mas'ul oyiga kamida ikki marta ogohlantirmay kiradi.» Oxirgi bandning safar xarajatini byudjetda yoki assotsiatsiya hissasida ko'rsating."
-  },
-  {
-   "fayl": "02-konsept-nota.md; 00-xulosa-uz.md; 01-talablar.md; 03-toliq-ariza.md",
-   "joy": "«Oldingi tajriba sohada», «Nega shu organ», «Kimga va nega», B-1 iqtibos",
-   "muammo": "«Buyurtma qilgan» — faqat qidiruvdagi e'lon matni ko'rilgan, natijasi noma'lum. «Oldingi tajriba sohada» sarlavhasi UZTIRA tajribasidek o'qiladi.",
-   "tavsiya": "Sarlavha: «**Agentlikning oldingi e'loni.**». Matn: «Agentlik Samarqand viloyati «Inson» markazlarida IT kurslari uchun nodavlat tashkilotlarga davlat buyurtmasi e'lon qilgan (bir yil, 1 mlrd 728 mln so'm). E'lon sanasi noma'lum, sahifa ochilmaydi; shartnoma tuzilgani va ijrochisi bizga ma'lum emas.» B-1 iqtibos: «**1-mezon.** Agentlik «Inson» markazlarida IT kurslari uchun buyurtma e'lon qilgan.»"
+   "fayl": "07-monitoring.md (jadvaldan keyin); 05-byudjet.md izohlari",
+   "joy": "E1: mustaqil mutaxassis, 8 kun",
+   "muammo": "60 kishiga kirish va yakuniy sinov yakka o'tkazilsa (taxminan 30 daqiqadan) 60 soat, ya'ni 8 kunning deyarli hammasi; xodimlar va sharoit so'rovlarini tekshirishga vaqt qolmaydi.",
+   "tavsiya": "**Sinov tartibi.** Kirish va yakuniy sinov guruhda o'tkaziladi: har qatnashchi o'z noutbukida yordamsiz bajaradi, mutaxassis kuzatadi va baholaydi (6 guruh × 2 sinov = 12 yarim kunlik sessiya, 6 kun). Qolgan 2 kun — yakka sharoit talab qiladiganlar sinovi, xodimlar qaydi va sharoit so'rovlarini tekshirish."
   },
   {
    "fayl": "05-byudjet.md",
-   "joy": "Izoh 2 (xona bo'lmasa)",
-   "muammo": "«Jami 260 mln so'mdan oshadi» — aniq summa va chegara ta'siri yo'q; 03 §18 va 5-xavf ham rejaning oxirini aytmaydi.",
-   "tavsiya": "(1-band qabul qilinsa) «Markaz xona bermasa, avval boshqa markaz taklif qilinadi. Topilmasa, ijara 90 000 000 so'mgacha, 7 foizi bilan 96 300 000 so'm qo'shiladi: jami 394 081 000 so'mgacha, 440 mln so'mlik chegara ichida; buyurtmachi rozi bo'lmasa, o'sha markazdagi guruhlar ochilmaydi va taklif qayta hisoblanadi.» (1-bandsiz: 355 561 000.)"
-  },
-  {
-   "fayl": "03-toliq-ariza.md",
-   "joy": "3.2 jadvaldan oldin; 05 izoh",
-   "muammo": "3 o'qituvchi va 3 yordamchi, zaxira odam yo'q; yordamchi kelmasa dars qoldiriladi, jadvalda bir-ikki hafta zaxira.",
-   "tavsiya": "«Ochiq tanlovda kamida bitta zaxira o'qituvchi va bitta zaxira yordamchi ham tanlanadi: ular shu tekshiruv va himoya mashg'ulotidan o'tadi, haq faqat o'tgan darsi uchun B2 va B3 satrlaridan to'lanadi. Qoldirilgan dars 16-iyun – 15-noyabr ichida boshqa kunda o'tiladi.»"
-  },
-  {
-   "fayl": "03-toliq-ariza.md; 02-konsept-nota.md; 04; 10",
-   "joy": "Yosh guruhlari «12–18» va «18–30», 3.3 «yoshi 12–30»",
-   "muammo": "18 yosh ikkala guruhda; 18 yoshga to'lgan qayerga yozilishi faqat bitta joyda aytilgan. Rozilik va himoya qoidasi chegarasi noaniq.",
-   "tavsiya": "Hamma joyda «12–17 yosh» va «18–30 yosh». 3.3: «yoshi 12–30; 18 yoshga to'lmaganlar uchun — ota-ona yoki qonuniy vakil yozma roziligi va bolaning o'z roziligi»."
+   "joy": "«Noutbuk: nega ijara» ro'yxati va «To'lov bosqichlari» ikkinchi jadvali ostiga",
+   "muammo": "C1 va C2 6 oy, dars 5 oy — sababi yo'q (xarajat asosi); davr xarajatlari qanday hisoblangani ko'rinmaydi.",
+   "tavsiya": "- Ijara va zaxira internet 6 oy (1-iyun – 30-noyabr): iyunning birinchi yarmida material va kirish sinovi, 16-iyun – 15-noyabr dars, noyabrning ikkinchi yarmida qoldirilgan sinovlar va topshirish.\n\nJadval ostiga: «Davr xarajati — satrlarning davrlarga taxminiy taqsimoti, 7 foizlik ma'muriy xarajat bilan; haqiqiy sarf hisobotda ko'rsatiladi.»"
   },
   {
    "fayl": "10-kuzatuv-xati.md",
-   "joy": "Savollar ro'yxati",
-   "muammo": "YANVAR matnidagi «qachon va qaysi shaklda», «qaysi bo'lim mas'ul» va «yangi buyurtma e'loni qayerda» savollari xatda yo'q.",
-   "tavsiya": "«4. Taklif yoki yangi buyurtma e'loni qachon, qayerda va qaysi shaklda qabul qilinadi? 5. Qaysi bo'lim mas'ul va javob xatini qayerga yuboramiz?» (mavzu qatorida «uch savol» → «besh savol»)."
+   "joy": "Kirish, 1- va 4-savol, yakun",
+   "muammo": "Salom va minnatdorchilik yo'q; 4-savolda «e'lon qabul qilinadi» deb chiqadi; summa chegarasi va kengash vaqti so'ralmagan (YANVAR «Javobdan keyin» ularni talab qiladi).",
+   "tavsiya": "Mavzudan keyin: «Assalomu alaykum!»\n1. 2027-yilda shunday ish uchun davlat ijtimoiy buyurtmasi yoki byudjetdan tashqari mablag' rejalashtirilganmi? Bo'lsa, manbasi va summa chegarasi qanday?\n4. Yangi buyurtma e'loni qayerda chiqadi? Tashabbusli taklif qachon va qaysi shaklda qabul qilinadi, jamoatchilik kengashi uni qachon ko'radi?\nImzodan oldin: «Javobingiz uchun oldindan rahmat.»"
   },
   {
    "fayl": "03-toliq-ariza.md",
-   "joy": "1-bo'lim, «Ikki marta to'lov» ostiga",
-   "muammo": "Nogironligi bor yoshlar mavzusi Bandlik jamg'armasi to'plami bilan yaqin, 28-fevralgacha bitta taklif qoidasi arizada ko'rinmaydi.",
-   "tavsiya": "«Shu mazmundagi taklif boshqa idoraga berilmaydi: bu taklif topshirilsa, 2027-yilda nogironligi bor yoshlarga o'xshash darslar uchun boshqa davlat organiga ariza berilmaydi.»"
-  },
-  {
-   "fayl": "09-ilovalar-royxati.md; 03-toliq-ariza.md",
-   "joy": "8-qator; A qism 21-maydon",
-   "muammo": "Markaz xati 09 da «ixtiyoriy», lekin 03 da shartnomagacha yozma tasdiq va 2-to'lov sharti; xona — loyihaning asosi.",
-   "tavsiya": "09, 8-qator «Talab»: «o'z shartimiz (shartnomagacha)»; «Holat»: «hali yo'q; xona, mas'ul xodim, mavjud kompyuterlar soni va dars vaqti yoziladi»."
-  },
-  {
-   "fayl": "03-toliq-ariza.md",
-   "joy": "3-mezon, 1-jumladan keyin",
-   "muammo": "Ilmiy asos deyarli yo'q: yechim nimaga tayanishi ko'rsatilmagan, kengash 3 dan yuqori qo'ymasligi mumkin.",
-   "tavsiya": "«Dastur uch tekshiriladigan qoidaga tayanadi: kirish sinovidan keyin darajaga moslash, har mavzuni amalda takrorlash va materialni nogironligi bor sinovchilar bilan oldindan sinash. Bu qoidalar samaraning isboti emas; natija kirish va yakuniy sinov farqi bilan o'lchanadi.» Tadqiqot topilsa, havolasi bilan qo'shing."
+   "joy": "B-1 birinchi xatboshi; 5.2 birinchi bandining ikkinchi gapi",
+   "muammo": "E'lon haqida bir narsa ikki marta aytilgan («natijasini bilmaymiz», «ijrochisi ma'lum emas»); hisobot sharti to'xtash qoidasidan yumshoqroq.",
+   "tavsiya": "B-1: «Samarqand viloyati «Inson» markazlarida IT kurslari uchun bir yillik, 1 mlrd 728 mln so'mlik buyurtma e'lon qilingan ([e'lon][ih]). Sahifa hozir ochilmaydi: e'lon sanasi, shartlari, natijasi va ijrochisi bizga ma'lum emas. 2027-yil uchun e'lon topmadik. Shu sababli kichik sinov taklif qilamiz: natija ko'rinsa, agentlik kengaytirishni o'zi hal qiladi.»\n5.2: «Bu hisobot qabul qilinmaguncha taklif topshirilmaydi.»"
   }
  ],
  "egasidan_kerak": [
-  "Agentlik yoki boshqarmaning yozma javobi: mablag' borligi va ustuvorlik (organ 3→5; umumiy +3–4)",
-  "Nogironligi bor shaxslar tashkiloti nomi, vazifasi, yozma roziligi (+3; qobiliyat 2→3–4)",
-  "«Hamkorlik maydoni» hisoboti qabul qilingan sana va hujjat (+2)",
-  "Uch tuman va markaz, xona, mavjud kompyuterlar haqida xatlar (+3)",
-  "Himoya mas'uli, shikoyat kanali, 05 va 08 siyosat tasdig'i (+2)",
-  "Noutbuk ijarasi, o'qituvchi va tarjimon bo'yicha narx takliflari (+2)",
-  "Jamoaning haqiqiy tajribasi (TAXMIN o'rniga), umumiy javobgar lavozimi, shtat soni (+1–2)",
-  "Raisning markazlardagi vazifasi va ulushi, qaytarish manbasi, ikki marta to'lov tasdig'i (+1)",
-  "Guvohnoma, ustav, soliq ma'lumotnomasi, yurist javoblari (ball emas, topshirish sharti); yuridik manzil, rahbar, buxgalter faqat qog'oz nusxada"
+  "Agentlik yoki boshqarmaning yozma javobi: mablag' va ustuvorlik (moslik +3; 25 ballikda organ 3→5)",
+  "Nogironligi bor shaxslar tashkiloti nomi, vazifasi, yozma roziligi (salohiyat va yondashuv +3)",
+  "«Hamkorlik maydoni» hisoboti qabul qilingani haqida hujjat (salohiyat +2)",
+  "Uch tuman va markaz, xona, zinasiz kirish, kompyuterlar haqida xatlar (yondashuv va moslik +2)",
+  "Himoya mas'uli, shikoyat kanali, 05 va 08 siyosat tasdig'i (+1)",
+  "Jamoaning haqiqiy tajribasi (TAXMIN o'rniga), umumiy javobgar lavozimi, shtat soni (+1)",
+  "Narx takliflari: noutbuk ijarasi, o'qituvchi, tarjimon (byudjet +1)",
+  "Raisning markazlardagi vazifasi va ulushi, qaytarish manbasi, ikki marta to'lov tasdig'i (ball deyarli oshmaydi, taklif uchun shart)",
+  "Guvohnoma, ustav, soliq ma'lumotnomasi, yurist javoblari (topshirish sharti); manzil, rahbar, buxgalter faqat qog'oz nusxada"
  ],
  "umumiy_hisob": {
-  "hozir": 58,
-  "faqat_matn": 68,
-  "faqat_egasi": 73,
-  "ikkalasi": 83
+  "hozir": 66,
+  "faqat_matn": 71,
+  "faqat_egasi": 79,
+  "ikkalasi": 84
+ },
+ "oldingi_kamchiliklar": {
+  "urinish_1_ball": 58,
+  "jami": 12,
+  "bajarildi": 12,
+  "bajarilmadi": []
  },
  "tekshirilgan": "2026-12-29",
- "urinish": 1
+ "urinish": 2
 }

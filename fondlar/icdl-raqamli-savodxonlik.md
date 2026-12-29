@@ -3,7 +3,7 @@ nomi: "ICDL: akkreditatsiyalangan test markazi maqomi"
 nomi_asl: "ICDL Accredited Test Centre"
 toifa: F08
 turi: sheriklik
-mamlakat: "noaniq"
+mamlakat: null
 sayt: "https://icdl.org/become-a-test-centre/"
 yonalishlar: [raqamli, kasbiy-talim, malaka-tan-olish]
 geografiya_mos: noaniq
@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 67
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K05, K01]
 ---
 

@@ -25,4 +25,4 @@
 
 **Ochiq aytamiz.** Bolalarga dars o'tish assotsiatsiya uchun yangi yo'nalish. Assotsiatsiya raisi bir nechta o'quv markazi bilan bog'liq; bu loyihada ularga 0 so'm.
 
-**So'raladi:** byudjetdan tashqari mablag' borligi, uch markaz, bepul xona va mas'ul xodim.
+**So'raladi:** mablag' (agentlikning byudjetdan tashqari mablag'i yoki Ijtimoiy himoya davlat jamg'armasi), uch markaz, bepul xona va mas'ul xodim.

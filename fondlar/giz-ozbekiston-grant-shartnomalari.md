@@ -18,9 +18,10 @@ ariza_tili: [noaniq]
 ariza_usuli: null
 royxatdan_otish: null
 manbalar:
+  - "https://www.giz.de/en/projects/support-reform-and-modernization-process-vocational-education-system-uzbekistan-ii"
   - "https://www.giz.de/en/partner/funding"
   - "https://www.giz.de/en/regions/asia/uzbekistan"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 56
 mehnat_hajmi: orta
@@ -32,6 +33,8 @@ konsepsiyalar: [K01]
 ## Qisqacha
 
 Germaniya xalqaro hamkorlik jamiyati (GIZ) Germaniya vazirliklari topshirig'i bilan ishlaydi. O'zbekistonda 1992-yildan beri bor: ofisi Toshkentda, Nukus va Termizda ham ish olib boradi. Ishlaridan biri — kasb-hunar ta'limi islohoti ([O'zbekiston sahifasi](https://www.giz.de/en/regions/asia/uzbekistan)).
+
+Kasb ta'limi islohotiga yordamning ikkinchi bosqichi 2026-yil 1-yanvardan 2028-yil 31-dekabrgacha davom etadi; buyurtmachi — Germaniya iqtisodiy hamkorlik va taraqqiyot vazirligi, hamkor — Oliy va o'rta maxsus ta'lim vazirligi ([loyiha sahifasi](https://www.giz.de/en/projects/support-reform-and-modernization-process-vocational-education-system-uzbekistan-ii)). Unda NNTga grant haqida gap yo'q.
 
 GIZdan pul oluvchilar orasida mahalliy ijrochi hamkorlar ham bor, ya'ni yo'l qoidada ko'zda tutilgan ([moliyalash sahifasi](https://www.giz.de/en/partner/funding)). **Lekin ikkala sahifada ham ochiq tanlov yo'q**, O'zbekistonda shunday shartnoma tuzilgani ham, hamkor qanday tanlanishi ham yozilmagan. Shu sababli ishonch past.
 
@@ -85,4 +88,4 @@ Eng yaqini — K01 (kasbga o'qitish va ishga joylashtirish): GIZ O'zbekistonda k
 - **NNTlar ko'rinmaydi.** O'zbekiston sahifasida hamkor sifatida davlat idoralari, nemis va xalqaro tashkilotlar, xususiy sektor aytilgan.
 - **Tekshiruvga tayyorlik.** Moliyaviy hujjat so'ralishi mumkin (taxmin): [EGASI TO'LDIRADI: yillik byudjet va moliyaviy hisobotlar].
 
-Aniqlash kerak: O'zbekistondagi kasb ta'limi loyihalarining muddati va mahalliy hamkorlari; shu paytgacha NNTlarga grant berilganmi; [xorijiy mablag' tartibi](../huquqiy/xorijiy-mablag-tartibi.md) (yurist).
+Aniqlash kerak: 2026–2028-yilgi loyihada NNT ijrochi bo'la oladimi; shu paytgacha NNTlarga grant berilganmi; [xorijiy mablag' tartibi](../huquqiy/xorijiy-mablag-tartibi.md) (yurist).

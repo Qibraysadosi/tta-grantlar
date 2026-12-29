@@ -212,3 +212,12 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Baza: 24 yangi yozuv (F01 — 1, F03 — 4, F08 — 13, F09 — 5, F11 — 1), jami 444. 39 yozuv birinchi tekshiruvdan o'tdi. Bittasi chala (leopold-bachmann-foundation), ikkitasining rasmiy sahifasi o'qilmadi (rotary-global-grants, startaplar-makoni-land-of-startups).
 - Yangi ochiq tanlovlar skaneri: Digital Spark 2.0 (18-yanvar, 4 000 dollar) Markaziy Osiyo uchun, lekin O'zbekiston ro'yxatda yo'q. O'zbekiston NNTi uchun boshqa yangi ochiq tanlov ko'rinmadi, Yevropa Ittifoqi tanlovining muddati qayta tasdiqlandi: 29-yanvar 2027.
 - Veb-so'rovlar: 99.
+
+## 2026-12-29 00:40–00:58 UTC · asosiy (25-sikl)
+- **Markazlar uchun muhim topilma: to'garak vaucheri.** Prezidentning 2026-yil 11-sentabrdagi PF-193-son farmoni (2-ilova, 2-band) bo'yicha 2027-yil 1-yanvardan Ijtimoiy reyestrdagi maktab o'quvchilari qo'shimcha ta'limga vaucher bilan boradi, nodavlat markaz ham qabul qiladi, muddati 12 oy. Haqning qancha qismi qoplanishi va markaz qayerda ro'yxatdan o'tishi hali ko'rinmadi. [Yozuv](fondlar/vm-365-togaraklar.md), [markazlar varag'i](hisobot/MARKAZLAR-UCHUN.md), K09 va taqvimga kiritildi.
+- **Ijtimoiy himoya davlat jamg'armasi** (687-son qaror nizomi, 18-band): nodavlat loyihalar va ijtimoiy buyurtmani moliyalashtira oladi, qarorni agentlik direktori yoki Kuzatuv kengashi qabul qiladi. «Inson» markazlari to'plamiga ikkinchi pul manbai sifatida, 12-yanvar qo'ng'irog'iga savol sifatida qo'shildi.
+- **G9-07 tugadi:** ikkinchi mustaqil baho 58 → 66 ball; oltita kamchilik (tajriba, bolalar himoyasi, sinov tartibi, ijara muddati, xat) tuzatildi. G9 dagi yetti to'plamning hammasi tayyor, endi yangi to'plam yozilmaydi.
+- Baza: 15 yangi yozuv (F01 — 2, F02 — 2, F04 — 2, F05 — 3, F06 — 1, F09 — 4, F11 — 1), jami 459. 21 yozuv birinchi tekshiruvdan o'tdi (jami 437). 5 tasining sahifasi asosiy shartni bermadi. 22-dekabrda ko'rilgan 12 yozuvdan 10 tasi qayta tekshirildi: Ford jamg'armasida hozir ochiq imkoniyat yo'q, OPEC jamg'armasi arizani istalgan vaqtda oladi, AWS Academy faqat akkreditatsiyali oliy ta'limga.
+- 85 ming ishsiz yoshga xususiy markazda bepul vaucher e'lon qilingani (2026-yil 30-iyun) yozuvga kiritildi; tartib hujjati topilmadi.
+- Bo'sh joylar jadvali va to'ldirish varag'i 37 to'plamga moslandi (783 ta joy).
+- Veb-so'rovlar: 98.

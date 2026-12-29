@@ -53,7 +53,7 @@ Assotsiatsiya bitta shartnoma imzolaydi va hisobot beradi. O'qituvchi va yordamc
 
 ### 20. Sohadagi tajriba
 
-Bolalarga va nogironligi bor odamlarga dars o'tish assotsiatsiyaning o'zi uchun yangi yo'nalish. Tasdiqlangan tajriba: davlat ijtimoiy buyurtmasi bo'yicha Nurafshonda kovorking markazi loyihasi (buyurtmani Toshkent viloyati bo'linmasi olgan). Batafsil 5.2-bandda.
+Bolalarga va nogironligi bor odamlarga dars o'tish assotsiatsiyaning o'zi uchun yangi yo'nalish. Tasdiqlangan tajriba: davlat ijtimoiy buyurtmasi bo'yicha Nurafshonda ochilgan «Hamkorlik maydoni» kovorking markazi (buyurtmani Toshkent viloyati bo'linmasi olgan). Qilingan ishlar 5.2-bandda.
 
 ### 21. Hamkorlar
 
@@ -76,7 +76,7 @@ Pul hissasi summasi ko'rsatilmaydi.
 
 > **1-mezon.** Agentlik «Inson» markazlarida IT kurslari uchun buyurtma e'lon qilgan.
 
-Samarqand viloyati «Inson» markazlarida IT kurslari bir yilga 1 mlrd 728 mln so'mlik buyurtma sifatida e'lon qilingan ([e'lon][ih]). E'lonning sanasi bizga noma'lum, sahifa hozir ochilmaydi, shartlari va natijasini bilmaymiz; shartnoma tuzilgani va ijrochisi bizga ma'lum emas. 2027-yil uchun e'lon topmadik. Shu sababli kichik sinov taklif qilamiz: natija ko'rinsa, agentlik kengaytirishni o'zi hal qiladi.
+Samarqand viloyati «Inson» markazlarida IT kurslari uchun bir yillik, 1 mlrd 728 mln so'mlik buyurtma e'lon qilingan ([e'lon][ih]). Sahifa hozir ochilmaydi: e'lon sanasi, shartlari, natijasi va ijrochisi bizga ma'lum emas. 2027-yil uchun e'lon topmadik. Shu sababli kichik sinov taklif qilamiz: natija ko'rinsa, agentlik kengaytirishni o'zi hal qiladi.
 
 **Ikki marta to'lov.**
 
@@ -167,7 +167,7 @@ UZTIRA 2021-yilda ro'yxatdan, 2022-yilda qayta ro'yxatdan o'tgan.
 
 ### 5.2. Tajriba va bo'shliq
 
-- 2026-yilda davlat ijtimoiy buyurtmasi (Parlament komissiyasining 01-10/90-son qarori), Toshkent viloyati bo'linmasi oluvchi. Loyiha 2027-yilda faqat uning hisoboti qabul qilingach boshlanadi. Holati: [EGASI TO'LDIRADI: hisobot qabul qilingan sana yoki hali topshirilmagani]
+- 2026-yilda davlat ijtimoiy buyurtmasi (Parlament komissiyasining 01-10/90-son qarori), Toshkent viloyati bo'linmasi oluvchi. «Hamkorlik maydoni» bo'yicha 2026-yil 29-sentabrda ochilish marosimi o'tdi, hokimlik va «NNT va do'stlik uyi» bilan kelishuvlar imzolandi, nodavlat tashkilotlardan o'nga yaqin taklif olindi. Bu fuqarolik jamiyati bilan ishlash tajribasi, bolalarga dars o'tish tajribasi emas. Hisoboti qabul qilinmaguncha bu taklif topshirilmaydi. Holati: [EGASI TO'LDIRADI: hisobot qabul qilingan sana yoki hali topshirilmagani]
 - Rais bilan bog'liq o'quv markazlari (bu loyihada qatnashmaydi) nogironligi bor yoshlarga SI kurslari o'tadi; bu assotsiatsiyaning tajribasi emas: [TAXMIN 20 · markaz_nogironligi_bor] nafar yosh o'qigan.
 - Bo'shliqni yopish uchun: [EGASI TO'LDIRADI: nogironligi bor shaxslar tashkiloti nomi, vazifasi va yozma roziligi] («mablag' bor» javobidan keyin so'raladi)
 
@@ -190,7 +190,8 @@ Assotsiatsiya raisi bir nechta o'quv markazi bilan bog'liq: [EGASI TO'LDIRADI: r
 
 - **Boshlash sharti:** [bolalar va zaif guruhlar himoyasi siyosati](../../tashkilot/siyosatlar/05-bolalar-va-zaif-guruhlar-himoyasi.md) va [shikoyat tartibi](../../tashkilot/siyosatlar/08-shikoyatlarni-korib-chiqish.md) tasdiqlanmaguncha va mas'ul tayinlanmaguncha dars boshlanmaydi. Hozir ikkalasi loyiha.
 - Ota-ona yoki qonuniy vakil roziligisiz bola qabul qilinmaydi.
-- Hech bir katta odam bola bilan yakka qolmaydi: darsda doim ikki katta odam; biri kelmasa va o'rnini markaz xodimi bosmasa, dars qoldiriladi.
+- Hech bir katta odam bola bilan yakka qolmaydi: darsda doim tekshiruvdan o'tgan va himoya qoidalarini imzolagan ikki katta odam bo'ladi. Biri kelmasa, o'rnini zaxiradagi nomzod yoki shu tekshiruvdan o'tib imzo qo'ygan markaz xodimi bosadi; bunday odam bo'lmasa, dars boshqa kunga ko'chiriladi.
+- Har yangi o'qituvchi va yordamchining dastlabki ikki darsida himoya mas'uli yoki u tayinlagan, tekshiruvdan o'tgan odam ham qatnashadi; xarajati assotsiatsiya hisobidan (taklif).
 - Vakil bola bilan shaxsiy xabar yozishmaydi; e'lonlar ota-ona orqali.
 - Tashxis va tibbiy hujjat so'ralmaydi; kerakli sharoit haqidagi javob ixtiyoriy va alohida saqlanadi.
 - Bola suratga olinmaydi; kattalar surati faqat rozilik bilan.

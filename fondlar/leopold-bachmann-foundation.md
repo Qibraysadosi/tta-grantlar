@@ -44,14 +44,14 @@ Yo'nalishlar: xalqaro ta'lim va kasbiy o'qitish, xalqaro tadbirkorlik, agroekolo
 - shartnomani ikki ish haftasi ichida imzolab qaytarish;
 - pul faqat tashkilot bank hisobiga o'tkaziladi, shaxsiy hisobga emas;
 - har yilgi moliyaviy hisobot va yakuniy hisobot;
-- 10 000 Shveytsariya frankidan katta qayta taqsimlash byudjet bandini 10 foizdan ko'p o'zgartirsa, oldindan rozilik olinadi;
+- tasdiqlangan byudjetga rioya qilish; bandlar orasida 10 000 Shveytsariya frankidan katta mablag' ko'chirish alohida shartga bog'liq;
 - ommaga e'lon qilish uchun oldindan ruxsat;
 - bolalar va yoshlarni himoya qilish talablari;
 - shartnomaga Shveytsariya qonuni qo'llanadi, sud joyi — Syurix.
 
 ## Qanday ariza beriladi
 
-Ariza tartibi, muddat, shakl va til o'qilgan sahifada yo'q.
+Ariza tartibi, muddat, shakl va til o'qilgan sahifada yo'q. Sahifa bu haqda alohida «ariza jarayoni» sahifasiga yuboradi; u hali o'qilmagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 

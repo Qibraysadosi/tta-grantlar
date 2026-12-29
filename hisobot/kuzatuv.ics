@@ -95,6 +95,25 @@ DESCRIPTION:Oxirgi kun: chorak va yil hisoboti\; Yevropa Ittifoqi qarori
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:6ac42e4a65d8acd27d6f@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270105T040000Z
+DTEND:20270105T043000Z
+SUMMARY:O'quv markazi: to'garak vaucheri bo'yicha to'rt savol
+DESCRIPTION:1-yanvardan reyestrdagi maktab o'quvchilari to'garakka vaucher 
+ bilan boradi (PF-193). Tuman maktab ta'limi bo'limidan: tartib qaysi hujja
+ tda\, markaz qayerda ro'yxatdan o'tadi\, haqning qancha qismi qoplanadi\, 
+ eski shartnomalar nima bo'ladi.\nhttps://github.com/Qibraysadosi/tta-grant
+ lar/blob/main/fondlar/vm-365-togaraklar.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/fondlar/vm-365-t
+ ogaraklar.md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:O'quv markazi: to'garak vaucheri bo'yicha to'rt savol
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:428b7bc5f83464eead07@uztira-grantlar
 DTSTAMP:20261229T000000Z
 DTSTART:20270106T040000Z

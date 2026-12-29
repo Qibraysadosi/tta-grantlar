@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 68
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K05]
 ---
 
@@ -33,7 +34,7 @@ Linux Professional Institute (LPI) ochiq dasturiy ta'minot mutaxassislarini sert
 
 ## Kim ariza bera oladi
 
-Ochiq texnologiyalar bo'yicha xodim o'qitmoqchi bo'lgan tijorat va notijorat tashkilotlar. Ikki yo'l bor: tijorat o'quv kompaniyalari uchun korporativ dastur; maktab, kollej, universitet va axborot texnologiyalarini o'qitadigan boshqa jamoat sektori muassasalari uchun akademik dastur. Nodavlat notijorat tashkiloti (NNT) qaysi yo'lga tushishi aytilmagan.
+Tijorat va notijorat tashkilotlar ariza bera oladi. Ikki yo'l bor: tijorat o'quv kompaniyalari uchun korporativ dastur; maktab, kollej, universitet va axborot texnologiyalarini o'qitadigan boshqa jamoat sektori muassasalari uchun akademik dastur. Nodavlat notijorat tashkiloti (NNT) qaysi yo'lga tushishi aytilmagan.
 
 **Mahalliy NNT uchun xulosa: bera oladi, lekin o'qitish shartlarini bajarishi kerak.**
 
@@ -43,7 +44,7 @@ Hamkorga beriladi: imtihon chegirmalari va kuponlari, imtihon sotib olish va kup
 
 ## Qanday ariza beriladi
 
-Saytdagi shakl orqali LPI bilan bog'laniladi. Majburiyatlar: tinglovchilarni sertifikatlash, LPI odob kodeksiga rioya qilish, kursni sertifikat bilan bog'laydigan aniq reja, amaliy mashg'ulot, bir xil baholash va malakali o'qituvchi. Sinfda o'qitilsa, har bir daraja uchun kamida bitta o'qituvchi sertifikatli bo'lishi kerak; bunga odatda bir yil muhlat beriladi.
+Saytdagi shakl orqali LPI bilan bog'laniladi. Majburiyatlar: tinglovchilarni sertifikatlash, LPI odob kodeksiga rioya qilish, kursni sertifikat bilan bog'laydigan aniq reja, amaliy mashg'ulot, bir xil baholash va malakali o'qituvchi. O'qituvchi LPI'da ro'yxatdan o'tgan yoki kompyuter o'qituvchisi tayyorgarligini tasdiqlagan bo'lishi kerak. Sinfda o'qitilsa, har bir daraja uchun kamida bitta o'qituvchi sertifikatli bo'lishi kerak; bunga odatda hamkorlik boshidan bir yil muhlat beriladi.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -56,8 +57,8 @@ K01 (kasbga o'qitish) va K05 (malakani tan olish) ga mos: tinglovchi xalqaro ser
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 27 | Raqamli ko'nikma va kasbiy ta'limga bevosita mos |
-| Ariza beruvchi mosligi (20) | 14 | Notijorat tashkilot nomma-nom aytilgan; o'qituvchi talabi savol |
-| Geografiya (15) | 8 | Mamlakatlar ro'yxati va cheklov yozilmagan |
+| Ariza beruvchi mosligi (20) | 14 | Notijorat tashkilot olinishi aytilgan; o'qituvchi talabi savol |
+| Geografiya (15) | 8 | Imtihon 190 dan ortiq mamlakatda o'tkazilgani aytilgan; hamkorlar uchun mamlakat ro'yxati yo'q |
 | Grant hajmi (10) | 5 | Pul yo'q, chegirma hajmi e'lon qilinmagan |
 | Muddat qulayligi (10) | 5 | Qabul muddati yozilmagan |
 | Yutish ehtimoli (10) | 6 | Tanlov yo'q, shartga rozilik talab qilinadi |
@@ -66,6 +67,6 @@ K01 (kasbga o'qitish) va K05 (malakani tan olish) ga mos: tinglovchi xalqaro ser
 
 ## Xavf va cheklovlar
 
-Sertifikat imtihonlari pullik, chegirmadan keyingi narx ham tinglovchiga og'ir bo'lishi mumkin. Sertifikatli o'qituvchisiz maqom saqlanmaydi.
+Sertifikat imtihonlari pullik, chegirmadan keyingi narx ham tinglovchiga og'ir bo'lishi mumkin (taxmin). Sinfda o'qitishda sertifikatli o'qituvchi bo'lmasa, maqom saqlanmasligi mumkin (taxmin).
 
 Aniqlash kerak: hamkorlik haqi; imtihon narxi; O'zbekistonda imtihon topshirish imkoni; NNT qaysi dasturga kirishi; imtihon va o'qitish tillari.

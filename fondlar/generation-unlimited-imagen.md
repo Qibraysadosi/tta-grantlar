@@ -21,7 +21,7 @@ manbalar:
   - "https://www.generationunlimited.org/global-programmes"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 43
+moslik_bali: 40
 mehnat_hajmi: orta
 holat: yangi
 konsepsiyalar: [K12]
@@ -51,21 +51,21 @@ Topilmadi.
 
 ## UZTIRA uchun
 
-Taxminan K12 (yoshlar bandligi va tadbirkorligi) konsepsiyasiga yaqin bo'lishi mumkin, lekin buni dastur shartlari bilan tekshirish kerak. Assotsiatsiya ariza beruvchi emas, yoshlar jamoalarini tayyorlovchi sherik bo'la olishi ham hozircha noma'lum.
+Taxminan K12 (yoshlar bandligi va tadbirkorligi) konsepsiyasiga yaqin bo'lishi mumkin, lekin buni dastur shartlari bilan tekshirish kerak. Assotsiatsiya o'zi ariza bera oladimi yoki yoshlar jamoalarini tayyorlovchi sherik bo'ladimi, noma'lum.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 18 | Tashabbus yoshlarga qaratilgan; dastur mazmuni sahifada yo'q |
+| Mavzu mosligi (30) | 15 | Tashabbus yoshlarga qaratilgan; dastur mazmuni sahifada yo'q |
 | Ariza beruvchi mosligi (20) | 7 | Shart noaniq |
 | Geografiya (15) | 6 | Mamlakatlar ro'yxati topilmadi |
 | Grant hajmi (10) | 5 | Hajm e'lon qilinmagan |
 | Muddat qulayligi (10) | 3 | Muddat noaniq |
 | Yutish ehtimoli (10) | 2 | Xalqaro dastur, raqobat kuchli deb taxmin qilindi |
 | Ariza mehnati (5) | 2 | Shakl noma'lum, o'rtacha deb olindi |
-| **Jami** | **43** | |
+| **Jami** | **40** | |
 
 ## Xavf va cheklovlar
 
-Dastur faqat yoshlar jamoalari uchun bo'lib, tashkilotga mablag' bermasligi mumkin.
+Dastur faqat yoshlar jamoalari uchun bo'lib, tashkilotga mablag' bermasligi mumkin (taxmin).
 
 Aniqlash kerak: dastur shartlari va yosh chegarasi; O'zbekiston qatnashishi; mamlakatdagi qabul qiluvchi tashkilot; summa; joriy tur muddati.

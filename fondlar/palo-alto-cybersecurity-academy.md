@@ -33,7 +33,7 @@ Palo Alto Networks kiberxavfsizlik kompaniyasi. Uning 2020-yil 25-iyundagi maqol
 
 ## Kim ariza bera oladi
 
-Tashkilotlar uchun shart topilmadi.
+Maqola kiberxavfsizlikni o'rganmoqchi bo'lgan shaxslarga qaratilgan; tashkilotlar uchun shart yozilmagan.
 
 **Mahalliy NNT uchun xulosa: noaniq.**
 
@@ -43,7 +43,7 @@ Pul berilmaydi. 2020-yildagi ma'lumot: 30 dan ortiq kurs, 250 soatdan ko'p musta
 
 ## Qanday ariza beriladi
 
-Ariza qadamlari yozilmagan; maqolada faqat raqamli o'quv portali tilga olingan.
+Ariza qadamlari yozilmagan; maqolada faqat raqamli o'quv portali va bepul kurslar kutubxonasi tilga olingan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -66,6 +66,6 @@ K01 (kasbga o'qitish) va K08 (onlayn kurslar) da qo'shimcha material bo'lishi mu
 
 ## Xavf va cheklovlar
 
-Ma'lumot olti yildan eski. Imtihonlar alohida to'lanishi mumkin; kurslar ingliz tilida bo'lishi ehtimoli tekshirilmagan.
+Ma'lumot olti yildan eski. Imtihonlar alohida to'lanishi mumkin (taxmin); kurs tili maqolada yozilmagan.
 
 Aniqlash kerak: dastur hozir ishlayaptimi; o'quv tashkiloti qanday a'zo bo'ladi; narx; tillar.

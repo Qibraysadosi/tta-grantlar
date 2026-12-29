@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | 1 | Boshlaganlar | kamida bitta darsda qatnashgan | iyun | koordinator |
 | 2 | 80 foiz davomat | 40 darsdan 32 tasi | har oy, yakun noyabr | koordinator |
-| 3 | Uch topshiriq | uchalasi yordamchi odamsiz; o'z yordamchi vositasi mumkin | kirish iyun, yakun noyabr | mutaxassis |
+| 3 | Uch topshiriq | uchalasi yordamchi odamsiz; o'z yordamchi vositasi mumkin | kirish iyun, yakun noyabrning ikkinchi yarmigacha | mutaxassis |
 | 4 | Sharoit so'rovlari | 10 ish kunida bajarilgan | har oy | koordinator |
 | 5 | Yo'naltirilgan kattalar | muassasa va kurs nomi yozilgan yozma yo'llanma; rais bilan bog'liq markaz alohida sanaladi | dekabr | koordinator |
 | 6 | Xodim | dasturdan bitta darsni o'zi o'tib ko'rgan | dekabr | mutaxassis |
@@ -16,6 +16,8 @@
 | 8 | Qo'llash | so'nggi 4 haftada bir marta ham bo'lsa; javob bermaganlar soni alohida yoziladi | 2028-yil mart–iyun | koordinator |
 
 Ko'rsatkichlar yosh guruhi va jins bo'yicha ajratiladi. Kichik guruhda nogironlik turi bo'yicha ajratilmaydi: odam tanilib qolishi mumkin.
+
+**Sinov tartibi.** Kirish va yakuniy sinov guruhda o'tkaziladi: har qatnashchi o'z noutbukida yordamsiz bajaradi, mutaxassis kuzatadi va baholaydi (6 guruh × 2 sinov = 12 yarim kunlik sessiya, 6 kun). Qolgan 2 kun — yakka sharoit talab qiladiganlar sinovi, xodimlar qaydi va sharoit so'rovlarini tekshirish. Jami 8 kun, 1-ilovadagi E1 satri.
 
 ## Nizomning 30 ballik bahosi
 

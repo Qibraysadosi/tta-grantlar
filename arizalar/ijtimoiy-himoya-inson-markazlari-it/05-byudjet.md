@@ -40,7 +40,8 @@
 - Har markazga 10 dona: guruhdagi har qatnashchiga bittadan. Markazdagi kompyuterlar hisobga olinmagan.
 - Ijara: 180 noutbuk-oy × 400 000 = 72 000 000 so'm.
 - Xarid: 30 dona × 6 500 000 (N11) = 195 000 000 so'm, ijaradan 123 000 000 so'm qimmat.
-- Dars 5 oy davom etadi; ijarada loyihadan keyin mulkni kimga o'tkazish masalasi qolmaydi.
+- Ijara va zaxira internet 6 oy (1-iyun – 30-noyabr): iyunning birinchi yarmida material va kirish sinovi, 16-iyun – 15-noyabr dars, noyabrning ikkinchi yarmida qoldirilgan sinovlar va topshirish.
+- Ijarada loyihadan keyin mulkni kimga o'tkazish masalasi qolmaydi.
 - Ijara narxi tekshirilmagan: narx taklifi «mablag' bor» javobidan keyin, taklifdan oldin olinadi. Markazda ishlaydigan kompyuter bo'lsa, shu satr kamayadi.
 
 ## To'lov bosqichlari (taklif)
@@ -57,6 +58,8 @@
 | 1-may – 15-iyun (tayyorgarlik) | 56 802 688 | 89 334 300 | 32 531 612 |
 | 16-iyun – 15-noyabr (dars) | 222 125 625 | 282 891 950 | 3 963 637 |
 | 16-noyabr – 31-dekabr (hisobot) | 18 852 687 | 297 781 000 | 0 |
+
+Davr xarajati — satrlarning davrlarga taxminiy taqsimoti, 7 foizlik ma'muriy xarajat bilan; haqiqiy sarf hisobotda ko'rsatiladi.
 
 ## Qisqartirish va qaytarish
 

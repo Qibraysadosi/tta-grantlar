@@ -25,7 +25,7 @@ Telefon raqamlari bizda yo'q, qabulxonadan so'raladi. Lavozim nomlari taxmin.
 | Ta'lim va ilm-fan vazirligi | jamoatchilik kengashi kotibi yoki kasbiy ta'lim bo'limi | texnikum o'qituvchilariga sun'iy intellekt | [ochish](../arizalar/tashabbusli-loyiha-davlat-organi-k06/00-xulosa-uz.md) |
 | Jamoat fondi, viloyat bo'linmasi | grant va buyurtmalar mutaxassisi | hisobot va 2027-yil yo'nalishlari | [ochish](../arizalar/jamoat-fondi-viloyat-bandlik/00-xulosa-uz.md) |
 
-**Ijtimoiy himoya agentligi — yangi va eng yaqin yo'l.** U oldin Samarqand viloyatidagi «Inson» markazlarida IT kurslari uchun nodavlat tashkilotlarga buyurtma e'lon qilgan: bir yilga 1 mlrd 728 mln so'm. E'lonning sanasi va kim yutgani ko'rinmadi, 2027-yil uchun yangisi topilmadi. Bizning loyiha: uch markaz, 60 bola va yosh, 297,8 mln so'm (TAXMINIY).
+**Ijtimoiy himoya agentligi — yangi va eng yaqin yo'l.** U oldin Samarqand viloyatidagi «Inson» markazlarida IT kurslari uchun nodavlat tashkilotlarga buyurtma e'lon qilgan: bir yilga 1 mlrd 728 mln so'm. E'lonning sanasi va kim yutgani ko'rinmadi, 2027-yil uchun yangisi topilmadi. Agentlikdagi Ijtimoiy himoya davlat jamg'armasi nodavlat loyihalarga ham pul bera oladi (nizomi, [18-band](https://lex.uz/docs/-6720230?ONDATE=07.02.2026)). Bizning loyiha: uch markaz, 60 bola va yosh, 297,8 mln so'm (TAXMINIY).
 
 ## Matn
 
@@ -39,7 +39,7 @@ Telefon raqamlari bizda yo'q, qabulxonadan so'raladi. Lavozim nomlari taxmin.
 
 - **Jamoat fondiga** 1–3-savol o'rniga: «Hisobotimiz qabul qilindimi, kamchilik bormi? 2027-yil grant yo'nalishlari tuzildimi, taklif bera olamizmi?»
 - **Ta'lim va ilm-fan vazirligiga** boshida: «Texnikumlar sizning tizimingizdami?»
-- **Ijtimoiy himoya agentligiga** qo'shimcha: ««Inson» markazlarida IT kurslari bo'yicha yangi buyurtma bo'ladimi, e'lon qayerda chiqadi?»
+- **Ijtimoiy himoya agentligiga** qo'shimcha: ««Inson» markazlarida IT kurslari bo'yicha yangi buyurtma bo'ladimi, e'lon qayerda chiqadi? Ijtimoiy himoya davlat jamg'armasidan nodavlat loyihaga pul so'rash tartibi qanday?»
 
 ## Javobdan keyin
 
