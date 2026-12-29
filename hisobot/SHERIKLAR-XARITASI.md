@@ -1,6 +1,6 @@
 # Potensial sheriklar xaritasi
 
-Bu sherik tanlash ro'yxati. Hech kimga murojaat qilinmagan. Yozuvlar 2026-yil 22–29-dekabrda tekshirilgan. Ko'pi hali mustaqil tekshirilmagan (`holat: yangi`), har qadamdan oldin rasmiy sahifani oching.
+Bu sherik tanlash ro'yxati. Hech kimga murojaat qilinmagan. Yozuvlar 2026-yil 22–29-dekabrda tekshirilgan. Hammasi kamida bir marta mustaqil tekshirilgan, lekin shartlar o'zgaradi: har qadamdan oldin rasmiy sahifani oching.
 
 **Belgilar.** «Ball» — bazadagi 100 ballik moslik bahosi; pul olish ehtimoli emas. «—» — konsepsiya bog'lanmagan. K harfi — loyiha konsepsiyamiz: K01 kasb va ishga joylash; K02 nogironligi bor yoshlar; K03 ayollar kasbi; K04 «Hamkorlik maydoni»ni kengaytirish; K05 malakani tan olish; K06 sun'iy intellekt savodxonligi; K07 qaytgan migrantlar; K08 onlayn kasb kurslari; K09 bolalar to'garaklari; K11 yashil ko'nikmalar; K12 yoshlar bandligi va tadbirkorligi.
 
@@ -28,7 +28,7 @@ Ko'pida ochiq tanlov yo'q. Ayrimlarining hozir ishlayotgani tasdiqlanmagan.
 | [Eurasia Foundation](../fondlar/eurasia-foundation.md) | nogironligi bor odamlar bandligini qo'llagan | K02, K12 | qachonligi va hozirgi ishi noma'lum | 54 |
 | [Winrock](../fondlar/winrock-xavfsiz-migratsiya.md) | xavfsiz migratsiya | K07 | tugagan-tugamagani noaniq | 54 |
 | [Search for Common Ground](../fondlar/search-for-common-ground-ozbekiston.md) | yoshlar ishtiroki | — | ikki loyiha muddati o'tgan (boshlanish sanasidan hisoblandi) | 53 |
-| [ICNL](../fondlar/icnl-yevrosiyo-dasturi.md) | NNT huquqi bo'yicha bilim | — | pul e'lon qilinmagan | 63 |
+| [ICNL](../fondlar/icnl-yevrosiyo-dasturi.md) | NNT huquqi bo'yicha bilim | — | pul e'lon qilinmagan | 62 |
 | [XMT](../fondlar/xmt-ozbekiston-hamkorlar.md) | xizmat shartnomasi, grant emas | K01 | ko'rilgan e'lon yopilgan | 47 |
 | [UNESCO](../fondlar/unesco-toshkent-ofisi.md) | tanishuv, tavsiya | — | tanlov yo'q | 44 |
 | [American Councils](../fondlar/american-councils-ozbekiston.md) | ta'lim dasturlari | — | NNT yo'li ko'rinmadi | 43 |
@@ -43,19 +43,19 @@ Bular asosan aloqa beradi, grant manbasi emas (CIVICUS va IVETA jamg'armalarni t
 | Nomi | Haqi va kim kiradi | Nima beradi | Kimga mos | Ball |
 |---|---|---|---|---|
 | [EfVET](../fondlar/efvet-kasbiy-talim-forumi.md) | Yevropa Kengashiga kirmaydigan davlatga daromad guruhiga qarab bepul yoki 80 evro; boshqa toifada: o'quv markazi 250–800, notijorat tashkilot 600 evro; NNT kira oladi, toifani kotibiyat tasdiqlaydi | sherik, aloqa | K01, K05 | 73 |
-| [ETF tarmoqlari](../fondlar/etf-tarmoqlari.md) | haqi aytilmagan; o'quv markazi, mutaxassis | bilim (manba 2021-yil) | K01, K05 | 63 |
+| [ETF tarmoqlari](../fondlar/etf-tarmoqlari.md) | haqi aytilmagan; o'quv markazi, mutaxassis | bilim (manba 2021-yil) | K01, K05 | 65 |
+| [IVETA](../fondlar/iveta-kasbiy-talim-uyushmasi.md) | noma'lum; noaniq | kurs, aloqa | K01, K05 | 61 |
+| [EAEA](../fondlar/eaea-kattalar-talimi-uyushmasi.md) | yiliga 231 yevrodan (kichik tashkilot) | tasdiqlanmagan | K01, K08 | 61 |
 | [ALL DIGITAL](../fondlar/all-digital-raqamli-konikmalar-tarmogi.md) | noma'lum; noaniq | raqamli sheriklar | K06, K08 | 60 |
 | [SALTO Otlas](../fondlar/salto-youth-otlas.md) | haqi yozilmagan; noaniq | sherik qidirish; sayt to'xtatilishi kutilmoqda | K12 | 59 |
 | [WorldSkills](../fondlar/worldskills-ozbekiston-azoligi.md) | haqi yozilmagan; O'zbekiston a'zo (2020), NNT yo'li noaniq | chempionat, standart | K01 | 59 |
-| [IVETA](../fondlar/iveta-kasbiy-talim-uyushmasi.md) | noma'lum; noaniq | kurs, aloqa | K01, K05 | 58 |
 | [CIVICUS](../fondlar/civicus-global-alyansi.md) | noma'lum; noaniq | NNT aloqalari | K04 | 57 |
-| [GAN](../fondlar/gan-global-shogirdlik-tarmogi.md) | haqi noma'lum; ish beruvchilar va kadr tayyorlashga ta'sir qiluvchi muassasalarga | shogirdlik tajribasi | K01, K12 | 50 |
+| [GAN](../fondlar/gan-global-shogirdlik-tarmogi.md) | haqi noma'lum; ish beruvchilar va kadr tayyorlashga ta'sir qiluvchi muassasalarga | shogirdlik tajribasi | K01, K12 | 52 |
+| [YBI](../fondlar/youth-business-international.md) | yiliga 500 funtdan (kichik tashkilot) | tadbirkorlik tajribasi | K12 | 51 |
 | [ASPBAE](../fondlar/aspbae-osiyo-kattalar-talimi.md) | noma'lum; noaniq | mintaqaviy aloqa (taxmin) | K01, K08 | 49 |
 | [WFCP](../fondlar/wfcp-jahon-federatsiyasi.md) | noma'lum; noaniq | kollejlar tarmog'i | K01, K05 | 49 |
-| [EAEA](../fondlar/eaea-kattalar-talimi-uyushmasi.md) | noma'lum; noaniq | tasdiqlanmagan | K01, K08 | 45 |
-| [YBI](../fondlar/youth-business-international.md) | noma'lum; noaniq | tadbirkorlik tajribasi | K12 | 43 |
 | [ICESCO](../fondlar/icesco-hamkorlik.md) | haqi aytilmagan; noaniq | hamkorlik aloqasi | K06 | 43 |
-| [EPALE](../fondlar/epale-kattalar-talimi-tarmogi.md) | noaniq | sherik qidirish (taxmin) | — | 39 |
+| [EPALE](../fondlar/epale-kattalar-talimi-tarmogi.md) | noaniq | sherik qidirish (taxmin) | — | 37 |
 
 ## Sherik bo'lib kiriladigan dasturlar
 
@@ -65,7 +65,7 @@ Bular asosan aloqa beradi, grant manbasi emas (CIVICUS va IVETA jamg'armalarni t
 | [L'Oréal](../fondlar/loreal-beauty-for-a-better-life.md) | pul berilishi yozilmagan | K03, K01 | ariza tartibi yozilmagan | 58 |
 | [DARYA](../fondlar/darya-yoshlar-konikmalari.md) | NNT puli ko'rinmaydi; ETF bajaradi | K01, K12, K11 | 2027-yil iyunda tugaydi | 59 |
 | [Schwarzkopf](../fondlar/schwarzkopf-shaping-futures.md) | pul berilishi yozilmagan | K01, K12 | sanasi ko'rsatilgan oxirgi kurs — 2023-yil | 57 |
-| [Germaniya (bengo)](../fondlar/germaniya-bengo-nemis-nnt-sherikligi.md) | nemis NNTi yetakchi; sherik ulushi noma'lum | K01 | sana noma'lum | 56 |
+| [Germaniya (bengo)](../fondlar/germaniya-bengo-nemis-nnt-sherikligi.md) | nemis NNTi yetakchi; sherik ulushi noma'lum | K01 | sana noma'lum | 55 |
 | [ITU markazlari](../fondlar/itu-raqamli-transformatsiya-markazlari.md) | pul ajratilishi aytilmagan; davlat xati kerak | K06, K01 | sana noma'lum | 55 |
 | [Norec](../fondlar/norec-xodimlar-almashinuvi.md) | kamida ikki davlatdan sheriklar; O'zbekiston kirishi yozilmagan; yetakchilik va ulush noaniq | — | 2027-09-01 | 47 |
 | [Intel](../fondlar/intel-ai-for-youth.md) | pul va qo'shilish yo'li yozilmagan | K09, K06 | sahifa 2024-yilgi | 47 |

@@ -87,7 +87,7 @@ Maqsad: tajribali tashkilotga sherik bo'lish. Yetakchi bo'lish hali erta. Ma'lum
 | Iyun | ijtimoiy buyurtma chiqsa (2026-yilda 22-iyun – 22-iyul) | yarim yillik natija raqamlari; arizalar bahosini qayta ko'rish |
 | Iyul | ijtimoiy buyurtma, davomi | UN Women va UNDP e'lonlarini kuzatish |
 | Avgust | UNDP yoki AQSh elchixonasi, shart mos bo'lsa (taxmin) | davlat granti, 2-tur |
-| Sentabr | davlat granti, 2-tur, birinchisi chiqmasa (taxmin) | Chexiya e'loni kuzatiladi: 2025-yilda 30-sentabrda, 2026-yilda 23-oktabrda chiqqan |
+| Sentabr | davlat granti, 2-tur, birinchisi chiqmasa (taxmin) | Chexiya e'loni kuzatiladi: 2025-yilda kuzda, 2026-yilda 23-oktabrda chiqqan |
 | Oktabr | Chexiya (taxmin) | ish haqi soliqlari chegirmasi [1-oktabrda tugaydi](../huquqiy/soliq-va-hisobot.md) |
 | Noyabr | davlat granti, 3-tur, oldingilari chiqmasa (taxmin) | Yevropa Ittifoqining yangi tanlovi: oldingisi 2026-yil 11-noyabrda e'lon qilingan |
 | Dekabr | — | yil yakuni, 2028-yil rejasi |
