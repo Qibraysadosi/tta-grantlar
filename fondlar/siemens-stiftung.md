@@ -13,9 +13,10 @@ manbalar:
 tekshirilgan: 2026-12-29
 ishonch: yuqori
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: null
 ---
 
 ## Qisqacha
 
-Bu jamg'arma asosiy xizmatlar, raqamlashtirish va iqlim bo'yicha o'z loyihalarini o'zi tuzib yuritadi. [Aloqa sahifasida](https://siemens-stiftung.org/en/contact) grant bermasligi va moliyalashtirish arizasi yubormaslik so'ralgani yozilgan, shuning uchun ariza berib bo'lmaydi. Faqat jamg'arma o'z loyihasiga sherik qidirsa imkoniyat ochilishi mumkin.
+Bu jamg'arma asosiy xizmatlar, raqamlashtirish va iqlim bo'yicha o'z loyihalarini o'zi tuzib yuritadi. [Aloqa sahifasida](https://siemens-stiftung.org/en/contact) grant bermasligi va moliyalashtirish arizasi yubormaslik so'ralgani yozilgan, shuning uchun ariza berib bo'lmaydi. Faqat jamg'arma o'z loyihasiga sherik qidirsa imkoniyat ochilishi mumkin (taxmin).

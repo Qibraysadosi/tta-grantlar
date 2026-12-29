@@ -18,8 +18,9 @@ ariza_tili: [noaniq]
 ariza_usuli: "onlayn shakl (unesco.org/pp), UNESCO ishlari bo'yicha Milliy komissiya orqali"
 royxatdan_otish: null
 manbalar:
+  - "https://www.unesco.org/en/member-states-portal/participation-programme"
   - "https://unescobih.mcp.gov.ba/wp-content/uploads/2026/01/en-Annexes.pdf"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 54
 mehnat_hajmi: orta
@@ -30,7 +31,7 @@ konsepsiyalar: [K06]
 
 ## Qisqacha
 
-Ishtirok dasturi UNESCOga a'zo davlatlardagi kichik loyihalarni moliyalashtiradi. U ikki yillik davrlar bilan ishlaydi. 2026–2027-yillar uchun so'rovlar 2026-yil 27-fevralgacha olingan, birinchi qarorlar iyuldan oldin chiqmasligi aytilgan ([ariza shakli va ilovalar](https://unescobih.mcp.gov.ba/wp-content/uploads/2026/01/en-Annexes.pdf)). Bu davr yopilgan; keyingisi 2028-yil boshida kutiladi (taxmin).
+Ishtirok dasturi UNESCOga a'zo davlatlardagi kichik loyihalarni moliyalashtiradi. U ikki yillik davrlar bilan ishlaydi. 2026–2027-yillar uchun so'rovlar 2026-yil 27-fevralgacha olingan, birinchi qarorlar iyuldan oldin chiqmasligi aytilgan ([ariza shakli va ilovalar](https://unescobih.mcp.gov.ba/wp-content/uploads/2026/01/en-Annexes.pdf)). Muddat va 26 000 dollarlik chegara [UNESCO sahifasida](https://www.unesco.org/en/member-states-portal/participation-programme) ham shunday. Bu davr yopilgan; keyingisi 2028-yil boshida kutiladi (taxmin).
 
 ## Kim ariza bera oladi
 

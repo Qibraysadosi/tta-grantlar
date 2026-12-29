@@ -15,11 +15,13 @@ hamkor_moliya: null
 muddat_turi: yillik
 keyingi_muddat: null
 ariza_tili: [noaniq]
-ariza_usuli: null
+ariza_usuli: "mukofotning onlayn platformasi (2026-yilgi tartib)"
 royxatdan_otish: null
 manbalar:
+  - "https://content.qs.com/reimagine2026/QS_Reimagine_Education_2026_Application_Guide.pdf"
+  - "https://qsrea.evessiocloud.com/Reimagine2026/en/page/frequently-asked-questions"
   - "https://www.qs.com/conferences/reimagine/apply"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 53
 mehnat_hajmi: orta
@@ -30,7 +32,7 @@ konsepsiyalar: [K01]
 
 ## Qisqacha
 
-QS kompaniyasi bu mukofotni ta'limdagi yangiliklar uchun beradi, u har yilgi anjuman bilan birga o'tadi. 2027-yilgi qabul shartlari **hali e'lon qilinmagan**: sahifada tafsilotlar tez orada chiqishi aytilgan. Hozir ma'lum yagona sana — anjuman: 2027-yil 5–7-dekabr, London ([mukofot sahifasi](https://www.qs.com/conferences/reimagine/apply)). Qabul ochilish va yopilish kuni yo'q, shuning uchun ishonch past.
+QS kompaniyasi bu mukofotni ta'limdagi yangiliklar uchun beradi, u har yilgi anjuman bilan birga o'tadi. 2027-yilgi qabul shartlari **hali e'lon qilinmagan**: sahifada tafsilotlar tez orada chiqishi aytilgan. Hozir ma'lum yagona sana — anjuman: 2027-yil 5–7-dekabr, London ([mukofot sahifasi](https://www.qs.com/conferences/reimagine/apply)). Oldingi tur 2026-yil 1-martda ochilib, 31-iyulda yopilgan, ariza bepul bo'lgan ([2026-yilgi yo'riqnoma](https://content.qs.com/reimagine2026/QS_Reimagine_Education_2026_Application_Guide.pdf)). Matbuotga ko'ra 2027-yilgi qabul yanvarda ochiladi ([Wisevoter, 2026-yil 9-dekabr](https://wisevoter.com/world/2026/12/09/qs-reimagine-education-awards-2026-winners)); rasmiy sana ko'rinmadi, shuning uchun ishonch past.
 
 ## Kim ariza bera oladi
 
@@ -46,7 +48,7 @@ Notijorat tashkilotlar, mamlakat cheklovi va loyihaning eng kam ish muddati haqi
 
 ## Nimani moliyalashtiradi va qancha
 
-Pul mukofoti, ariza to'lovi va anjumanga qatnashish to'lovi sahifada ko'rsatilmagan. 2027-yil toifalari ([mukofot sahifasi](https://www.qs.com/conferences/reimagine/apply)):
+2026-yilda ariza to'lovi bo'lmagan ([savol-javob](https://qsrea.evessiocloud.com/Reimagine2026/en/page/frequently-asked-questions)). Faqat ikki bosh g'olibga 25 000 dollarlik sovrin berilgan ([2026-yilgi risola](https://content.qs.com/reimagine2026/QS_Reimagine_Education_2026_Awards_Brochure.pdf)); toifa g'oliblari uchun pul ko'rsatilmagan. 2027-yilgi shart hali yo'q. 2027-yil toifalari ([mukofot sahifasi](https://www.qs.com/conferences/reimagine/apply)):
 
 | Toifa (inglizcha nomi) | Bizga yaqinmi |
 |---|---|
@@ -59,7 +61,7 @@ Pul mukofoti, ariza to'lovi va anjumanga qatnashish to'lovi sahifada ko'rsatilma
 
 ## Qanday ariza beriladi
 
-Ariza shakli, tili, hujjatlari va baholash mezonlari hali yozilmagan.
+2026-yilgi tartib: onlayn platforma, bitta loyiha bitta toifaga; endi boshlangan loyiha ham qabul qilinadi, dalil sifatida sinov natijasi yoki reja ko'rsatiladi ([savol-javob](https://qsrea.evessiocloud.com/Reimagine2026/en/page/frequently-asked-questions)). 2027-yilgi shakl va mezonlar hali yozilmagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -74,15 +76,15 @@ K01 (bepul kasb va ishga joylashtirish) «ish va ko'nikmalar» toifasiga tavsifi
 | Mavzu mosligi (30) | 26 | Ikki yo'nalish bevosita: ish va ko'nikmalar, o'qitishdagi yangilik |
 | Ariza beruvchi mosligi (20) | 6 | Kim qatnasha olishi yozilmagan; ikki toifa oliy ta'lim uchun |
 | Geografiya (15) | 7 | Mamlakatlar haqida ma'lumot yo'q |
-| Grant hajmi (10) | 5 | Summa e'lon qilinmagan |
+| Grant hajmi (10) | 5 | Asosan tanilish; 25 000 dollarlik sovrin faqat ikki bosh g'olibga |
 | Muddat qulayligi (10) | 6 | Har yilgi mukofot; 2027-yilgi qabul sanasi kutilmoqda |
-| Yutish ehtimoli (10) | 1 | Xalqaro raqobat, universitetlar va kompaniyalar bilan |
+| Yutish ehtimoli (10) | 1 | 2026-yilda 2 226 ariza bo'lgan; universitetlar va kompaniyalar bilan raqobat |
 | Ariza mehnati (5) | 2 | Shakl ko'rinmaydi; ta'sir dalili kerak bo'lishi mumkin |
 | **Jami** | **53** | |
 
 ## Xavf va cheklovlar
 
-- **Xarajat noma'lum.** Ariza yoki anjuman uchun to'lov bo'lishi mumkin: shartlar chiqqanda birinchi shu tekshirilsin.
+- **Anjuman xarajati noma'lum.** Ariza 2026-yilda bepul edi, Londonga borish xarajati esa yozilmagan.
 - **Raqiblar kuchli.** Toifalardan ko'rinishicha, mukofot ko'proq oliy ta'lim va kompaniyalarga qaratilgan.
 - **Natijamiz noma'lum.** Kurslarni hamkor markazlar o'tadi, ishga joylashganlar soni ma'lum emas.
 

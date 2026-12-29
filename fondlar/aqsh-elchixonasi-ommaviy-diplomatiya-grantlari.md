@@ -20,7 +20,7 @@ royxatdan_otish: "SAM.gov ro'yxati va UEI raqami shart; 4–8 hafta ketishi mumk
 manbalar:
   - "https://files.simpler.grants.gov/opportunities/2ef0f182-123c-479b-bd98-68a561e4c2ba/attachments/8a424245-5478-430a-a715-0dbcd0310e37/NOFO_English_Language_Teaching_and_Learning_Program.pdf"
   - "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/330727"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 55
 mehnat_hajmi: yuqori
@@ -31,7 +31,7 @@ konsepsiyalar: [K12]
 
 ## Qisqacha
 
-Toshkentdagi AQSh elchixonasining ommaviy diplomatiya bo'limi (Public Diplomacy Section) O'zbekistondagi loyihalarga tanlov orqali grant beradi; topilgan ikkala e'lon ham bitta aniq mavzuga bag'ishlangan. Dastur 2026-yilda ishlagan: ingliz tilini o'qitish bo'yicha tanlov 15-avgustda yopilgan ([2026-yilgi e'lon](https://files.simpler.grants.gov/opportunities/2ef0f182-123c-479b-bd98-68a561e4c2ba/attachments/8a424245-5478-430a-a715-0dbcd0310e37/NOFO_English_Language_Teaching_and_Learning_Program.pdf)). 2026-yilda elchixona uch tanlov e'lon qilgan: ingliz tili, [bitiruvchilar jamg'armasi](aqsh-aeif-bitiruvchilar-fondi.md) va faqat AQSh tashkilotlari uchun madaniy meros loyihasi. 2027-yil uchun e'lon topilmadi.
+Toshkentdagi AQSh elchixonasining ommaviy diplomatiya bo'limi (Public Diplomacy Section) O'zbekistondagi loyihalarga tanlov orqali grant beradi; topilgan ikkala e'lon ham bitta aniq mavzuga bag'ishlangan. Dastur 2026-yilda ishlagan: ingliz tilini o'qitish bo'yicha tanlov 15-avgustda yopilgan ([2026-yilgi e'lon](https://files.simpler.grants.gov/opportunities/2ef0f182-123c-479b-bd98-68a561e4c2ba/attachments/8a424245-5478-430a-a715-0dbcd0310e37/NOFO_English_Language_Teaching_and_Learning_Program.pdf)). 2026-yilda elchixona uch tanlov e'lon qilgan: ingliz tili, [bitiruvchilar jamg'armasi](aqsh-aeif-bitiruvchilar-fondi.md) va faqat AQSh tashkilotlari uchun madaniy meros loyihasi. 2027-yil uchun e'lon topilmadi (2026-yil 29-dekabrda yana qidirildi).
 
 ## Kim ariza bera oladi
 

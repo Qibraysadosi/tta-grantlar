@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 39
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -51,7 +52,7 @@ Topilmadi.
 
 ## UZTIRA uchun
 
-Hozircha mos konsepsiya yo'q. Mukofot odatdagi grant emas: avval ishlaydigan texnologik yechim kerak bo'lishi mumkin. Shartlar chiqqach, texnologiya sherigi bilan qatnashish imkonini qayta ko'rish mumkin.
+Hozircha mos konsepsiya yo'q. Mukofot odatdagi grant emas: avval ishlaydigan texnologik yechim kerak bo'lishi mumkin (taxmin). Shartlar chiqqach, texnologiya sherigi bilan qatnashish imkonini qayta ko'rish mumkin.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
@@ -66,6 +67,6 @@ Hozircha mos konsepsiya yo'q. Mukofot odatdagi grant emas: avval ishlaydigan tex
 
 ## Xavf va cheklovlar
 
-- Sinov va texnik yechim xarajatini jamoa o'zi ko'tarishi mumkin.
+- Sinov va texnik yechim xarajatini jamoa o'zi ko'tarishi mumkin (taxmin).
 
 Aniqlash kerak: ro'yxatdan o'tish muddati; kim qatnasha oladi; mamlakat cheklovi; mukofot taqsimoti.

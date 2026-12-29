@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 40
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K11]
 ---
 
@@ -39,8 +40,6 @@ Moslik tashkilotning huquqiy maqomi, maqsadi va faoliyatiga qarab aniqlanadi. Sh
 - Dastur va obunalarga 50–99 foiz chegirma.
 - Onlayn kurslar cheklanmagan, o'qituvchili kurslarga 20 foiz chegirma.
 - Konferensiyaga 75 foiz chegirma.
-
-Aniq narxlar moslik tasdiqlangandan keyin beriladi.
 
 ## Qanday ariza beriladi
 1. Saytdan ariza yuboriladi.

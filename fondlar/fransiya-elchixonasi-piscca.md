@@ -19,7 +19,7 @@ ariza_usuli: "Fransiya elchixonasining hamkorlik va madaniyat bo'limi (SCAC) orq
 royxatdan_otish: null
 manbalar:
   - "https://www.diplomatie.gouv.fr/files/files/priorites-et-actions/societe%20civile%20et%20volontariat/guide-subventions_solidarite_internationale_2026.pdf"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 52
 mehnat_hajmi: orta
@@ -30,7 +30,7 @@ konsepsiyalar: [K04, K03, K11]
 
 ## Qisqacha
 
-FEF-OSC — Fransiya elchixonalari mahalliy fuqarolik jamiyati tashkilotlariga pul beradigan asosiy vosita; ilgari u PISCCA nomi bilan yuritilgan. Fransiya Tashqi ishlar vazirligining 2026-yilgi yo'riqnomasida u amaldagi dastur sifatida turibdi ([14-bet](https://www.diplomatie.gouv.fr/files/files/priorites-et-actions/societe%20civile%20et%20volontariat/guide-subventions_solidarite_internationale_2026.pdf), 2025-yil noyabr). **Toshkentdagi elchixonada bu dastur ishlayotgani tasdiqlanmadi:** yo'riqnomada O'zbekiston ham, Markaziy Osiyo ham tilga olinmagan.
+FEF-OSC — Fransiya elchixonalari mahalliy fuqarolik jamiyati tashkilotlariga pul beradigan asosiy vosita; ilgari u PISCCA nomi bilan yuritilgan. Fransiya Tashqi ishlar vazirligining 2026-yilgi yo'riqnomasida u amaldagi dastur sifatida turibdi ([14-bet](https://www.diplomatie.gouv.fr/files/files/priorites-et-actions/societe%20civile%20et%20volontariat/guide-subventions_solidarite_internationale_2026.pdf), 2025-yil noyabr). **Toshkentdagi elchixonada bu dastur ishlayotgani tasdiqlanmadi:** yo'riqnomada O'zbekiston ham, Markaziy Osiyo ham tilga olinmagan, 2026-yil 29-dekabrdagi qidiruvda ham Toshkentdagi elchixona chaqirig'i chiqmadi.
 
 ## Kim ariza bera oladi
 

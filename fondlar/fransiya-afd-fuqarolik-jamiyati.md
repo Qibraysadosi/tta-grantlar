@@ -18,6 +18,7 @@ ariza_tili: [noaniq]
 ariza_usuli: null
 royxatdan_otish: null
 manbalar:
+  - "https://www.afd.fr/fr/appels-a-projets/appel-manifestation-intention-projet-osc-2026"
   - "https://ouzbekistan.afd.fr/en/financing-cso-projects"
 tekshirilgan: 2026-12-29
 ishonch: orta
@@ -30,11 +31,11 @@ konsepsiyalar: []
 
 ## Qisqacha
 
-AFD Fransiyaning davlat taraqqiyot agentligi. Uning O'zbekiston saytida fuqarolik jamiyati loyihalarini moliyalashtirish tartibi berilgan. Yiliga bir marta ikkita tanlov e'lon qilinadi: biri Fransiya tashkilotlari, biri hamkor mamlakatlarning mahalliy tashkilotlari uchun.
+AFD Fransiyaning davlat taraqqiyot agentligi. Uning O'zbekiston saytida fuqarolik jamiyati loyihalarini moliyalashtirish tartibi berilgan. Tanlov yiliga bir marta o'tadi. 2026-yildan Fransiya tashkilotlari va hamkor mamlakatlarning mahalliy tashkilotlari bitta umumiy tanlovda qatnashadi: qabul 29-iyul – 9-oktabrda bo'lgan, pul 2027-yilda beriladi ([2026-yilgi e'lon](https://www.afd.fr/fr/appels-a-projets/appel-manifestation-intention-projet-osc-2026)).
 
 ## Kim ariza bera oladi
 
-Fransiyaning kamida 3 yillik assotsiatsiyalari, kasaba uyushmalari va jamg'armalari ariza beradi. Mahalliy tashkilot rasmiy taraqqiyot yordami oluvchi mamlakatda bo'lishi kerak. U AFD guruhi moliyalashtirgan va tugagan loyihada kamida bir marta, bevosita yoki fransuz tashkiloti orqali, qatnashgan bo'lishi ham shart.
+Fransiyaning kamida 3 yillik assotsiatsiyalari, kasaba uyushmalari va jamg'armalari ariza beradi. Mahalliy tashkilot rasmiy taraqqiyot yordami oluvchi mamlakatda bo'lishi kerak. U tugagan loyiha uchun kamida bir marta AFD guruhidan pul olgan bo'lishi ham shart: bevosita yoki boshqa tashkilot orqali. [Fransiya innovatsiya jamg'armasi (FID)](fransiya-fid-innovatsiya-jamgarmasi.md) ham shu guruhga kiradi, eng kam summa yo'q. Fransiya elchixonasining yiliga 100 000 yevrodan ortiq yordami ham o'tadi ([2026-yilgi e'lon](https://www.afd.fr/fr/appels-a-projets/appel-manifestation-intention-projet-osc-2026)).
 
 **Mahalliy NNT uchun xulosa: sherik bilan.** UZTIRAda bunday tajriba borligi haqida ma'lumot yo'q, shuning uchun bevosita ariza hozir berolmaydi deb hisoblanadi.
 
@@ -44,7 +45,7 @@ Mahalliy tashkilotlar salohiyatini oshirish, uyushmalar tizimini mustahkamlash, 
 
 ## Qanday ariza beriladi
 
-Tanlov har yili mart o'rtasidan may o'rtasigacha, ikki oy ochiq turadi. Saralanganlar to'liq loyihani oktabr va may oralig'ida topshiradi. Mahalliy tashkilotlar uchun yo'riqnomalar ingliz tilida berilgan; ariza tili aytilmagan. 2027-yil sanalari alohida e'lon qilinganini ko'rmadim.
+Agentlikning O'zbekiston sahifasida qabul mart o'rtasidan may o'rtasigacha deyilgan, lekin 2026-yilda u 29-iyul – 9-oktabrda bo'lgan. Ariza Oscar platformasida beriladi; hisob oldindan, 2026-yilda 15-sentabrgacha so'ralgan ([2026-yilgi e'lon](https://www.afd.fr/fr/appels-a-projets/appel-manifestation-intention-projet-osc-2026)). Mahalliy tashkilotlar uchun yo'riqnomalar ingliz tilida berilgan; ariza tili aytilmagan. 2027-yil sanalari alohida e'lon qilinganini ko'rmadim.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -52,7 +53,7 @@ Topilmadi: ochilgan sahifada mintaqadagi grant oluvchilar ko'rsatilmagan.
 
 ## UZTIRA uchun
 
-Eng yaqin yo'l: AFD bilan ishlagan fransuz tashkilotining loyihasida kichik sherik bo'lish. Bu kelajakdagi bevosita ariza uchun tajriba beradi. Tayyor konsepsiyalar hajmi bu dasturga kichik.
+Eng yaqin yo'l: AFD bilan ishlagan fransuz tashkilotining loyihasida kichik sherik bo'lish. Ikkinchi yo'l: FID granti yutilib, loyiha tugatilsa, bevosita ariza berish huquqi ochiladi ([FID to'plami](../arizalar/fransiya-fid-tayyorlov-granti/00-xulosa-uz.md)). Tayyor konsepsiyalar hajmi bu dasturga kichik.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
@@ -69,4 +70,4 @@ Eng yaqin yo'l: AFD bilan ishlagan fransuz tashkilotining loyihasida kichik sher
 
 Byudjet hajmi assotsiatsiya imkoniyatidan ancha katta. O'z hissa manbasi va fransuz sherik kerak. Xorijiy mablag' olish tartibi yurist bilan tekshiriladi.
 
-Aniqlash kerak: 2027-yilgi tanlov sanalari; sahifa qaysi yilga tegishli; ariza tili; O'zbekiston tashkilotlari oldin olganmi.
+Aniqlash kerak: 2027-yilgi tanlov sanalari; eng kam loyiha hajmi 2026-yilda ham shundaymi; ariza tili; O'zbekiston tashkilotlari oldin olganmi.

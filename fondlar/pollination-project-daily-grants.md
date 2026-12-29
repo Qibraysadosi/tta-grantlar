@@ -19,9 +19,9 @@ ariza_usuli: "onlayn shakl; e-mail orqali yuborilgan ariza qabul qilinmaydi"
 royxatdan_otish: null
 manbalar:
   - "https://thepollinationproject.org/apply/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 51
+moslik_bali: 52
 mehnat_hajmi: past
 holat: tekshirildi
 birinchi_tekshiruv: 2026-12-22
@@ -48,7 +48,7 @@ Mamlakat bo'yicha cheklov yo'q, O'zbekiston nomma-nom aytilmagan.
 
 ## Nimani moliyalashtiradi va qancha
 
-Xayriya maqsadidagi jamoa loyihalari. Mavzular ro'yxati, grant summasi va davomiyligi yozilmagan. Pul dollarda, bank o'tkazmasi yoki PayPal orqali keladi.
+Xayriya maqsadidagi jamoa loyihalari. Mavzular ro'yxati, grant summasi va davomiyligi rasmiy sahifada yozilmagan. Grantlar kataloglarida summa 500 dollargacha deyilgan ([fundsforNGOs](https://www2.fundsforngos.org/volunteerism/our-daily-grant-program-supporting-grassroots-initiatives/), [IDA](https://intdevalliance.scot/membership/funding-update/the-pollination-project-daily-grants/)), bu rasmiy tasdiq emas. Pul dollarda, bank o'tkazmasi yoki PayPal orqali keladi.
 
 Pul berilmaydi ([ariza sahifasi](https://thepollinationproject.org/apply/)):
 
@@ -83,11 +83,11 @@ UZTIRA shartga tushmasa, «Hamkorlik maydoni»dagi mustaqil ko'ngillilar guruhi 
 | Mavzu mosligi (30) | 13 | Xayriya maqsadi yetarli; bizning mavzular nomma-nom aytilmagan |
 | Ariza beruvchi mosligi (20) | 6 | Haq to'lanadigan xodimi yo'q tashkilot kerak; bizda bu noma'lum |
 | Geografiya (15) | 12 | Dunyoning istalgan joyidan; O'zbekiston nomma-nom aytilmagan |
-| Grant hajmi (10) | 5 | Summa yozilmagan, faqat loyiha byudjeti chegarasi bor |
+| Grant hajmi (10) | 6 | Rasmiy summa yo'q; kataloglarda 500 dollargacha |
 | Muddat qulayligi (10) | 9 | Doimiy qabul, 2027-yil 1-yanvarda qayta ochiladi |
 | Yutish ehtimoli (10) | 2 | Butun dunyo bo'yicha raqobat |
 | Ariza mehnati (5) | 4 | Onlayn shakl, ingliz tilida, bitta tavsiyachi |
-| **Jami** | **51** | |
+| **Jami** | **52** | |
 
 ## Xavf va cheklovlar
 
@@ -95,4 +95,4 @@ UZTIRA shartga tushmasa, «Hamkorlik maydoni»dagi mustaqil ko'ngillilar guruhi 
 - **Byudjet sharti.** Yuqoridagi buyurtma (oluvchi — viloyat bo'linmasi) UZTIRA byudjetiga qo'shilsa, 50 000 dollarlik chegaraning yarmidan ko'pi band bo'ladi.
 - **Bog'liq markazlar.** Rais bilan bog'liq o'quv markaziga to'lov «o'ziga haq» deb qaralishi mumkin.
 
-Aniqlash kerak: grant summasi va davomiyligi; UZTIRA da maoshli xodim bormi, yillik byudjeti qancha; 2027-yilgi qabul qachon yopiladi; xorijiy mablag' olish tartibi (yurist).
+Aniqlash kerak: rasmiy grant summasi va davomiyligi; UZTIRA da maoshli xodim bormi, yillik byudjeti qancha; 2027-yilgi qabul qachon yopiladi; xorijiy mablag' olish tartibi (yurist).

@@ -18,8 +18,9 @@ ariza_tili: [noaniq]
 ariza_usuli: "tegishli Slovakiya elchixonasi orqali; shartlar va chaqiriq elchixona saytida chiqadi"
 royxatdan_otish: null
 manbalar:
+  - "https://slovakaid.sk/en/"
   - "https://slovakaid.sk/en/microgrants/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 52
 mehnat_hajmi: orta
@@ -42,7 +43,7 @@ Shartlar ([dastur sahifasi](https://slovakaid.sk/en/microgrants/)):
 
 Tajriba yili va slovak sherik haqida talab yozilmagan.
 
-Dastur «asosan» shu joylarda ishlaydi: Albaniya, Belarus, Bosniya va Gersegovina, Chernogoriya, Livan, Iroq, Serbiya va Kosovo, Gruziya, Moldova, Shimoliy Makedoniya, Ukraina, Keniya. Ro'yxat butunlay yopiq emas: oldingi loyihalar orasida unda bo'lmagan Butan ham bor.
+Dastur «asosan» shu joylarda ishlaydi: Albaniya, Belarus, Bosniya va Gersegovina, Chernogoriya, Livan, Iroq, Serbiya va Kosovo, Gruziya, Moldova, Shimoliy Makedoniya, Ukraina, Keniya. Ro'yxat butunlay yopiq emas: oldingi loyihalar orasida unda bo'lmagan Butan ham bor, bosh sahifada esa 16 davlatda 76 mikrogrant deyilgan ([bosh sahifa](https://slovakaid.sk/en/), 2026-yil oktabr). O'zbekiston uchun chaqiriq 2026-yil 29-dekabrdagi qidiruvda ham chiqmadi.
 
 **Mahalliy NNT uchun xulosa: noaniq.** O'zbekiston uchun chaqiriq chiqsa, yuqoridagi shartlarga ko'ra NNT bevosita ariza bera oladi. Bunday chaqiriq borligi tasdiqlanmagan.
 

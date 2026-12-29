@@ -24,7 +24,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 30
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -38,7 +39,7 @@ Ochiq grant tanlovi yoki ariza tartibi ikki sahifada ham ko'rinmadi. Yangilikda 
 Jamg'arma o'z maktab va muassasalarini yuritadi. Boshqa tashkilotlarga grant berishi haqida ma'lumot yo'q. Uchrashuvda NNT vakillari ta'lim, yoshlar, oilani himoya qilish va xalqaro talaba almashinuvi bo'yicha qo'shma loyihalar taklif qilgan; bu takliflar, tasdiqlangan moliyalashtirish emas. Summa va o'z hissasi talabi e'lon qilinmagan.
 
 ## Qanday ariza beriladi
-Ariza shakli, tili, hujjatlar va muddat topilmadi. Yangilikdan ko'rinishicha hamkorlik bayonnoma orqali yo'lga qo'yiladi, lekin uni tuzish tartibi yozilmagan. Rais qaroridan oldin hech kimga murojaat qilinmaydi.
+Ariza shakli, tili, hujjatlar va muddat topilmadi. Yangilikdan ko'rinishicha hamkorlik bayonnoma orqali yo'lga qo'yiladi, lekin uni tuzish tartibi yozilmagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 Topilmadi. Ochilgan sahifalarda O'zbekiston yoki qo'shni mamlakatlar nomi keltirilmagan.

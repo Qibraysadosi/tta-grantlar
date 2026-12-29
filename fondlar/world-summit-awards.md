@@ -18,10 +18,11 @@ ariza_tili: [en]
 ariza_usuli: "WSA onlayn shakli, lekin faqat mahalliy Milliy ekspert orqali; xalqaro bosqichga 8 ta yechimni u tanlaydi"
 royxatdan_otish: "WSA onlayn ariza bazasida"
 manbalar:
+  - "https://wsa-austria.org/apply.html"
   - "https://wsa-global.org/contest-global-award/participate-submission-guide/"
   - "https://wsa-global.org/timeline/"
   - "https://wsa-global.org/network/experts/national-experts/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 56
 mehnat_hajmi: orta
@@ -32,7 +33,7 @@ konsepsiyalar: [K08]
 
 ## Qisqacha
 
-World Summit Awards (WSA) — jamiyatga foydali raqamli yechimlar uchun xalqaro mukofot: ilova, sayt, platforma va boshqalar. Yechim Birlashgan Millatlar Tashkilotining (BMT) barqaror rivojlanish maqsadlariga mos bo'lishi kerak. Avval har mamlakatda Milliy ekspert eng yaxshi 8 ta yechimni tanlaydi ([ariza yo'riqnomasi](https://wsa-global.org/contest-global-award/participate-submission-guide/)), keyin xalqaro hay'at g'oliblarni belgilaydi. Saytdagi jadval 2025-yil davriga tegishli ([jadval](https://wsa-global.org/timeline/)); yo'riqnoma 2026-yil iyunda yangilangan, lekin unda 2026- va 2027-yil davrlari sanasi yo'q.
+World Summit Awards (WSA) — jamiyatga foydali raqamli yechimlar uchun xalqaro mukofot: ilova, sayt, platforma va boshqalar. Yechim Birlashgan Millatlar Tashkilotining (BMT) barqaror rivojlanish maqsadlariga mos bo'lishi kerak. Avval har mamlakatda Milliy ekspert eng yaxshi 8 ta yechimni tanlaydi ([ariza yo'riqnomasi](https://wsa-global.org/contest-global-award/participate-submission-guide/)), keyin xalqaro hay'at g'oliblarni belgilaydi. Saytdagi jadval 2025-yil davriga tegishli ([jadval](https://wsa-global.org/timeline/)); yo'riqnoma 2026-yil iyunda yangilangan, lekin unda sana yo'q. Avstriya bo'limining sahifasiga ko'ra 2026-yil qabuli yopilgan, 40 g'olib 2027-yil yanvarda e'lon qilinadi, keyingi qabul 2027-yilda ochiladi ([WSA Austria](https://wsa-austria.org/apply.html)).
 
 ## Kim ariza bera oladi
 
@@ -52,7 +53,7 @@ Pul mukofoti aytilmagan. G'oliblar WSA Global Congress anjumaniga va WSA tarmog'
 
 ## Qanday ariza beriladi
 
-Ariza ingliz tilida, onlayn. To'rt qismi bor: muammo va sharoit; yechim va undan foydalanish; ta'sir va muvaffaqiyat ko'rsatkichlari; baholash va qo'shimcha materiallar ([ariza yo'riqnomasi](https://wsa-global.org/contest-global-award/participate-submission-guide/)). Milliy muddatni ekspert o'zgartirishi mumkin.
+Ariza ingliz tilida, onlayn. To'rt qismi bor: muammo va sharoit; yechim va undan foydalanish; ta'sir va muvaffaqiyat ko'rsatkichlari; baholash va qo'shimcha materiallar ([ariza yo'riqnomasi](https://wsa-global.org/contest-global-award/participate-submission-guide/)). Milliy muddatni ekspert o'zgartirishi mumkin. 2026-yilda xalqaro muddat 15-oktabr deb ko'rsatilgan ([fundsforNGOs](https://www2.fundsforngos.org/innovation/applications-open-for-wsa-global-award/)).
 
 2025-yil (tugagan) davri ([jadval](https://wsa-global.org/timeline/)):
 
@@ -89,4 +90,4 @@ K08 mos: o'zbek tilidagi onlayn kurslar platformasi ishga tushsa va O'zbekistond
 - **Natijamiz noma'lum.** UZTIRAning o'z raqamli mahsuloti va o'lchangan natijasi hozir ma'lum emas.
 - **Pul mukofoti ko'rinmaydi.** Foydasi — tanilish va aloqalar; anjumanga borish esa xarajat talab qilishi mumkin.
 
-Aniqlash kerak: O'zbekistonga yangi ekspert tayinlanganmi; 2026- va 2027-yil davrlari sanalari; ariza yoki qatnashish to'lovi ([qoidalar](https://wsa-global.org/contest-global-award/wsa-rules-condition/)); toifalar ro'yxati; vakansiyalar portali qachon ishga tushgan.
+Aniqlash kerak: O'zbekistonga yangi ekspert tayinlanganmi; 2027-yil davri sanalari; ariza yoki qatnashish to'lovi ([qoidalar](https://wsa-global.org/contest-global-award/wsa-rules-condition/)); toifalar ro'yxati; vakansiyalar portali qachon ishga tushgan.
