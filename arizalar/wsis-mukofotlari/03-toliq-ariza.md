@@ -44,9 +44,9 @@
 |---|---|
 | WSIS Action Line C7, e-employment | The portal moves job search online for people who have just learned an occupation; the measure is how many of them start work (R7). We count women and people with disabilities separately and plan filters for remote jobs and for jobs open to people with disabilities. |
 | Second action line, if the form allows one: C3, access to information and knowledge | A state database becomes a service that one group in one city can search. |
-| Goal 8, target 8.5 [TEKSHIRILSIN] | Work for all women and men, including young people and people with disabilities. Measure: graduates who started a job (R7); the breakdown by sex, age and disability is given where a group has five people or more. |
-| Goal 10, target 10.2 [TEKSHIRILSIN] | Inclusion. The courses are for unemployed people and people on the Social Registry; the portal carries that support on into the job search. |
-| Global Digital Compact, objective 2 [TEKSHIRILSIN] | A digital economy that includes everyone. The portal is a digital service made for people who were out of work. |
+| Goal 8, target 8.5 | Work for all women and men, including young people and people with disabilities. Measure: graduates who started a job (R7); the breakdown by sex, age and disability is given where a group has five people or more. |
+| Goal 10, target 10.2 | Inclusion. The courses are for unemployed people and people on the Social Registry; the portal carries that support on into the job search. |
+| Global Digital Compact, objective 2 | A digital economy that includes everyone. The portal is a digital service made for people who were out of work. |
 | WSIS values | Openness and respect for people. UZTIRA will publish the figures even if they are modest. Graduates' names will not be published, and a graduate's phone number goes to UZTIRA only if the graduate agrees. |
 
 ## 4. Impact in numbers
@@ -120,7 +120,7 @@ The entry does not claim that:
 | Impact | Different people, organisations, visits, seminars and people at them are counted. Places for 20 people and seminars for more than 40 institutions are what the order asked for, not a result. |
 | Partnerships | The Tashkent region administration commissioned the centre. Agreements with the administration and with the NGO and Friendship House have been signed. About ten proposals have come from NGOs. |
 | Challenges and future | State money covers four months, but the need for a workplace does not end with it. [EGASI TO'LDIRADI: when the order ended, was the final report accepted, who runs the centre now and who pays] |
-| Development goals | Goal 17, target 17.17: partnership between the state and civil society. Goal 4, target 4.4, if digital skills were taught [TEKSHIRILSIN]. |
+| Development goals | Goal 17, target 17.17: partnership between the state and civil society. Goal 4, target 4.4, if digital skills were taught. |
 | Replicability | In 2026 the Fergana administration announced a similar state order (UZS 400 million); it drew nine applications. |
 
 Short description.

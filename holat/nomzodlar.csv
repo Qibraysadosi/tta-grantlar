@@ -24,12 +24,12 @@ F01-22,F01,2,"Oliy ta'lim, fan va innovatsiyalar vazirligi: innovatsion va ijtim
 F01-23,F01,1,IT Park Uzbekistan: ta'lim va hamkorlik dasturlari,yozildi,fondlar/it-park-dasturlari.md,,
 F01-24,F01,1,«Besh million sun'iy intellekt yetakchisi» loyihasi: hamkor o'quv markazlari,yozildi,besh-million-suniy-intellekt-yetakchilari,,gov.uz va president.uz ochilmadi; tanlov 31-dekabrda tugashi mumkin — tekshirilsin
 F01-25,F01,2,Raqamli texnologiyalar vazirligi: «Raqamli avlod» va kompyuter savodxonligi dasturlari,navbatda,,,21-sikl: tasdiq yo'q; iz: gov.uz/oz/digital/contest
-F01-26,F01,2,«Yuksalish» umummilliy harakati: loyihalar va NNTlar uchun tanlovlar,navbatda,,,21-sikl: rasmiy sahifa ochilmadi
+F01-26,F01,2,«Yuksalish» umummilliy harakati: loyihalar va NNTlar uchun tanlovlar,yozildi,yuksalish-harakati-azolik,,21-sikl: rasmiy sahifa ochilmadi
 F01-27,F01,2,O'zbekiston NNTlar milliy assotsiatsiyasi (O'zNNTMA): NNTlar uchun dasturlar,yozildi,oznntma-azolik-va-dasturlar,,21-sikl: rasmiy sahifa topilmadi
 F01-28,F01,2,«Taraqqiyot strategiyasi» markazi: NNTlar bilan hamkorlik,navbatda,,,"29-dekabr: markaz tahlil va monitoring bilan shug'ullanadi (strategy.uz), NNTga tanlov ko'rinmadi"
 F01-29,F01,3,«Vaqf» xayriya jamoat fondi,yozildi,vaqf-xayriya-fondi,,
 F01-30,F01,3,«Mahalla» tizimi: O'zbekiston mahallalari uyushmasi mablag'lari,yozildi,pf-206-yashil-grantlar-nnt,,
-F01-31,F01,2,Zamin xalqaro jamoat fondi,navbatda,,,21-sikl: rasmiy sahifa topilmadi (zamin.uz yangiliklar sayti)
+F01-31,F01,2,Zamin xalqaro jamoat fondi,yozildi,zamin-jamoat-fondi,,21-sikl: rasmiy sahifa topilmadi (zamin.uz yangiliklar sayti)
 F01-32,F01,3,«Nuroniy» jamg'armasi,navbatda,,,
 F01-33,F01,2,Savdo-sanoat palatasi: kasb-hunar va tadbirkorlik dasturlari,navbatda,,,29-dekabr: grant dasturi chiqmadi; palata faqat davlat dasturlarida ijrochi sifatida tilga olingan
 F01-34,F01,2,Uzum: ijtimoiy va ta'lim dasturlari,yozildi,uzum-taraqqiyot-dasturi-hamkorligi,,
@@ -325,7 +325,7 @@ F08-08,F08,3,Cisco Global Impact Cash Grants,yozildi,cisco-global-impact-grantla
 F08-09,F08,2,Meta: ta'lim va notijorat dasturlari,navbatda,,,
 F08-10,F08,2,Intel Skills for Innovation / AI for Youth,yozildi,intel-ai-for-youth,,
 F08-11,F08,1,HP LIFE va HP Foundation,yozildi,hp-life,https://www.life-global.org/,
-F08-12,F08,1,TechSoup: O'zbekiston uchun hamkor va mahsulotlar,navbatda,,,"techsoup.global ruxsat so'radi, ochilmadi (2026-12-22)"
+F08-12,F08,1,TechSoup: O'zbekiston uchun hamkor va mahsulotlar,navbatda,,,"techsoup.global ruxsat so'radi, ochilmadi (2026-12-22); 29-dekabr: TechSoup O'zbekistonda ishlashi tasdiqlanmadi; Goodstack yo'li bepul-raqamli-vositalar to'plamida"
 F08-13,F08,1,Canva for Nonprofits,yozildi,canva-nonprofits,https://www.canva.com/canva-for-nonprofits/eligibility-guidelines/,
 F08-14,F08,2,GitHub for Nonprofits,yozildi,github-nonprofits,,
 F08-15,F08,2,Notion for Nonprofits,yozildi,notion-nonprofits,,
@@ -593,7 +593,7 @@ F03-53,F03,1,"EBRD: kichik biznesga maslahat dasturi, O'zbekiston (Advice for Sm
 F03-54,F03,2,"Solutions for Youth Employment (S4YE, Jahon banki): ta'sir portfeli",navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 24-sikl: qidiruvda rasmiy sahifa chiqmadi"
 F03-55,F03,2,UNCTAD Empretec: O'zbekiston markazi,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 24-sikl: qidiruvda rasmiy sahifa chiqmadi"
 F03-56,F03,2,ITC SheTrades: Markaziy Osiyo,yozildi,itc-shetrades-markaziy-osiyo,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F03-57,F03,2,UNESCO Global Youth Grant Scheme,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 23-sikl: faqat yig'uvchi portallar chiqdi"
+F03-57,F03,2,UNESCO Global Youth Grant Scheme,yozildi,unesco-yoshlar-grant-dasturi,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 23-sikl: faqat yig'uvchi portallar chiqdi"
 F03-58,F03,3,OSCE Academy in Bishkek,yozildi,yxht-akademiyasi-bishkek,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F03-59,F03,3,OSCE HCNM: Markaziy Osiyo ta'lim dasturi,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F03-60,F03,3,UNESCAP: ayollar tadbirkorligi va innovatsiya jamg'armasi,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
@@ -696,7 +696,7 @@ F10-51,F10,2,Diana Award,yozildi,diana-award,,"22-siklda qo'shildi (nomi bo'yich
 F10-52,F10,3,Gulbenkian Prize for Humanity,yozildi,gulbenkian-mukofoti,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F10-53,F10,3,UN Tourism mukofot va tanlovlari,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F10-54,F10,3,WIPO Global Awards,yozildi,wipo-global-awards,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F11-52,F11,1,Change the Game Academy: mahalliy mablag' yig'ish bo'yicha bepul kurslar,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 23-sikl: qidiruvda rasmiy sayt chiqmadi (Wilde Ganzen bilan bog'liq)"
+F11-52,F11,1,Change the Game Academy: mahalliy mablag' yig'ish bo'yicha bepul kurslar,yozildi,change-the-game-academy,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 23-sikl: qidiruvda rasmiy sayt chiqmadi (Wilde Ganzen bilan bog'liq)"
 F11-53,F11,2,Acumen Academy bepul kurslari,yozildi,acumen-academy,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F11-54,F11,2,BMT Global Shartnomasi: O'zbekiston tarmog'i,yozildi,bmt-global-shartnomasi-ozbekiston,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F11-55,F11,2,Swisscontact Senior Expert Contact,yozildi,swisscontact-senior-expert,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"

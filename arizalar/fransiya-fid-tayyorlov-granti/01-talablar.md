@@ -126,6 +126,8 @@ Bir qismi 2026-yil 29-dekabrda qilindi ([ko'rik](../../konsepsiyalar/dalillar/on
 
 ## Ichki eslatmalar
 
+- 03 muammo bo'limi: Osiyo taraqqiyot banki hisobotidagi (2022) markazlar soni (16, 138, 28, 1 000) asl hujjatdan qayta tekshiriladi.
+- 03 dalillar bo'limi: masofadan o'qiganlarga yordam haqidagi besh tadqiqot faqat qisqa bayonidan o'qilgan. Topshirishdan oldin har raqam to'liq matndan tekshiriladi, tekshirilmagani olib tashlanadi.
 - 02, 03, 04, 10 boshidagi DRAFT sarlavhasi: yuborishdan oldin olinadi.
 - 02, 03 sarlavhasi: tayyorlov bosqichi hozir yopiq, FID ariza platformasida «Reopening in 2027» (aniq sanasiz); bu faqat qidiruv natijasida ko'rilgan — sahifaning o'zidan tekshiriladi. Ariza shakli (Word) va byudjet shabloni (Excel) ochilmagan. 04 bizning shablonimizda, faoliyat raqamlari 03, 05, 06 bilan bir xil.
 - 10: faqat tashkilot rahbari ko'rib, imzolab yuboradi; bosqich yopiq ekan yuborib bo'lmaydi; ariza FID onlayn shakli orqali topshiriladi, xat faqat shakl ilovaga ruxsat bersa yoki FID so'rasa kerak; aloqa ma'lumoti faqat yuboriladigan nusxaga yoziladi.

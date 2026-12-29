@@ -6,7 +6,7 @@ Only in the copy that is sent: [EGASI TO'LDIRADI: date, official e-mail and phon
 
 ## Letter A. Questions before we submit (by 15 January 2027)
 
-To: HundrED, Global Collection team, at the address given on the official website [TEKSHIRILSIN]
+To: HundrED, Global Collection team, at the address given on the official website
 Subject: HundrED Global Collection 2028: questions before submission
 
 Dear Sir or Madam,

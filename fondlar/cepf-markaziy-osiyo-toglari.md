@@ -33,7 +33,7 @@ konsepsiyalar: [K11]
 
 ## Qisqacha
 
-CEPF tabiatni asrashda fuqarolik jamiyatini qo'llaydi. Markaziy Osiyo tog'lari bo'yicha yangi besh yillik dastur boshlandi, uni mintaqada Fauna & Flora tashkiloti yuritadi. Yirik grantlar uchun qisqa so'rovnoma (letter of inquiry) qabuli 2026-yil 31-dekabrda yopiladi ([Yevropa Ittifoqi vakolatxonasidagi e'lon](https://www.eeas.europa.eu/delegations/kyrgyz-republic/call-proposals-mountains-central-asia_en)). **Bizga foydalirog'i — kichik grantlar tanlovi: u taxminan olti oydan keyin, ya'ni 2027-yil may oyida kutiladi.** Ishonch past, chunki uning aniq sanasi va summasi hali yo'q.
+CEPF tabiatni asrashda fuqarolik jamiyatini qo'llaydi. Markaziy Osiyo tog'lari bo'yicha yangi besh yillik dastur boshlandi, uni mintaqada Fauna & Flora tashkiloti yuritadi, O'zbekistonda EkoMaktab qatnashadi ([Fauna & Flora](https://www.fauna-flora.org/projects/mountains-of-central-asia/)). Yirik grantlar uchun qisqa so'rovnoma (letter of inquiry) qabuli 2026-yil 31-dekabrda yopiladi ([Yevropa Ittifoqi vakolatxonasidagi e'lon](https://www.eeas.europa.eu/delegations/kyrgyz-republic/call-proposals-mountains-central-asia_en)). **Bizga foydalirog'i — kichik grantlar tanlovi: u taxminan olti oydan keyin, ya'ni 2027-yil may oyida kutiladi.** Ishonch past, chunki uning aniq sanasi va summasi hali yo'q.
 
 ## Kim ariza bera oladi
 
@@ -45,7 +45,7 @@ Mahalliy va xalqaro fuqarolik jamiyati tashkilotlari; davlatlar ro'yxatida O'zbe
 
 - **Yirik grant:** 50 000–175 000 dollar, 12–36 oy, boshlanishi 2027-yil 1-iyundan erta emas.
 - **Kichik grant:** summasi hali e'lon qilinmagan.
-- **Joy:** faqat tog' hududidagi muhim tabiat hududlari va yo'laklari ([e'lon](https://www.eeas.europa.eu/delegations/kyrgyz-republic/call-proposals-mountains-central-asia_en)). O'zbekistondagi aniq joylar to'liq hujjatda.
+- **Joy:** faqat dastur belgilagan tog' hududi chegarasi ichida ([e'lon](https://www.eeas.europa.eu/delegations/kyrgyz-republic/call-proposals-mountains-central-asia_en)). O'zbekistondagi aniq joylar to'liq hujjatda.
 - **Mavzu:** 2.1–2.3, 3.1–3.3, 4.1–4.3 va 5.1-ustuvorliklar; mazmuni to'liq hujjatda, u ochilmadi.
 
 ## Qanday ariza beriladi

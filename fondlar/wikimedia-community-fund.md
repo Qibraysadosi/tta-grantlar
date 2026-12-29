@@ -12,16 +12,17 @@ grant_min: 10000
 grant_max: 300000
 valyuta: USD
 hamkor_moliya: null
-muddat_turi: noaniq
-keyingi_muddat: null
+muddat_turi: yillik
+keyingi_muddat: 2027-03-01
 ariza_tili: [uz, ru, en]
 ariza_usuli: "avval mintaqa dastur xodimi bilan suhbat, keyin onlayn portal (Fluxx)"
 royxatdan_otish: "Wikimedia grantlar portalida (Fluxx) hisob"
 manbalar:
   - "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/General_Support_Fund"
-tekshirilgan: 2026-12-22
+  - "https://meta.wikimedia.org/wiki/Grants:Regions/CEE_and_Central_Asia"
+tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 48
+moslik_bali: 54
 mehnat_hajmi: orta
 holat: tekshirildi
 birinchi_tekshiruv: 2026-12-22
@@ -30,7 +31,7 @@ konsepsiyalar: [K08]
 
 ## Qisqacha
 
-Wikimedia Foundation — Vikipediya ortidagi tashkilot. General Support Fund orqali u ochiq bilim yo'lidagi ishlarga yillik grant beradi: ta'lim, madaniy meros, gender xilma-xilligi, hamjamiyatni qo'llash. **Hozir qabul ochiqligi tasdiqlanmadi.** O'qilgan [dastur sahifasida](https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/General_Support_Fund) faqat 2023–24 moliya yili jadvali bor. Shuning uchun pastdagi shartlar o'tgan yilgi (2023–24) deb olinsin.
+Wikimedia Foundation — Vikipediya ortidagi tashkilot. General Support Fund orqali u ochiq bilim yo'lidagi ishlarga yillik grant beradi: ta'lim, madaniy meros, gender xilma-xilligi, hamjamiyatni qo'llash. **Markaziy Osiyo uchun keyingi muddat — 2027-yil 1-mart**, qaror 3-mayda ([mintaqa taqvimi](https://meta.wikimedia.org/wiki/Grants:Regions/CEE_and_Central_Asia)). Shartlar esa 2023–24-yilgi [dastur sahifasidan](https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/General_Support_Fund) o'qilgan: topshirishdan oldin yangisi bilan solishtiring.
 
 ## Kim ariza bera oladi
 
@@ -58,7 +59,7 @@ Jismoniy shaxslar, guruhlar, Wikimedia'ning rasmiy a'zo tashkilotlari va shu har
 3. Ariza ikki kun ichida Meta-Wiki saytida ochiq e'lon qilinadi va hamjamiyat uni muhokama qiladi.
 4. Mintaqaviy qo'mita fikr bildiradi, ariza beruvchi javob beradi, keyin qaror chiqadi. Jami to'rt oycha.
 
-2023–24-yilda Markaziy Osiyo uchun ikki tur bo'lgan: 2023-yil 8-sentabr va 2024-yil 8-mart ([jadval](https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/General_Support_Fund)). Keyingi muddat ko'rsatilmagan.
+2023–24-yilda Markaziy Osiyo uchun ikki tur bo'lgan: 2023-yil 8-sentabr va 2024-yil 8-mart ([jadval](https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/General_Support_Fund)). 2026–27-yilda ham ikki tur: birinchisi 2026-yil 1-sentabrda yopilgan, ikkinchisi 2027-yil 1-martda yopiladi; maslahat va moslik tekshiruvi 1–28-fevralda ([mintaqa taqvimi](https://meta.wikimedia.org/wiki/Grants:Regions/CEE_and_Central_Asia)).
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -74,15 +75,15 @@ Eng yaqini — K08 (o'zbek tilida ochiq onlayn kurslar). Buning uchun materialla
 | Ariza beruvchi mosligi (20) | 6 | A'zo tashkilot yoki asosiy ishi shu missiyaga oid tashkilot kerak |
 | Geografiya (15) | 12 | Jadvalda Markaziy Osiyo bor, O'zbekiston nomma-nom aytilmagan |
 | Grant hajmi (10) | 9 | Odatdagi quyi hajm 10 000 dollar (2023–24) |
-| Muddat qulayligi (10) | 3 | Faqat 2023–24 turlari ko'rinadi, hozirgisi noma'lum |
+| Muddat qulayligi (10) | 9 | 2027-yil 1-martgacha 60 kundan ko'p bor |
 | Yutish ehtimoli (10) | 3 | Mintaqaviy qo'mita tanlaydi, shu sohada tajriba so'raladi |
 | Ariza mehnati (5) | 2 | Suhbat, shakl, byudjet va ochiq muhokama |
-| **Jami** | **48** | |
+| **Jami** | **54** | |
 
 ## Xavf va cheklovlar
 
-- **Ma'lumot eski.** 2023–24 dan keyin summa, turlar va qoidalar o'zgargan bo'lishi mumkin.
+- **Shartlar eski.** Muddat yangi, lekin summa va qoidalar 2023–24-yilgi sahifadan: o'zgargan bo'lishi mumkin.
 - **Ariza hammaga ko'rinadi.** Unga ichki yoki shaxsiy ma'lumot yozib bo'lmaydi.
 - **Missiya sharti.** Wikimedia bo'yicha ishi va tarixi bo'lmagan tashkilot 2023–24-yilgi shartdan o'tmaydi.
 
-Aniqlash kerak: 2026–27-yilgi turlar va muddatlar; O'zbekiston uchun cheklov bormi; missiya sharti hozir ham shundaymi va UZTIRA unga tushadimi; Rapid Fund summasi va muddati; mahalliy Wikimedia guruhi bilan sheriklik mumkinmi; xorijiy mablag' olish tartibi (yurist).
+Aniqlash kerak: O'zbekiston uchun cheklov bormi; missiya sharti hozir ham shundaymi va UZTIRA unga tushadimi; Rapid Fund summasi va muddati; mahalliy Wikimedia guruhi bilan sheriklik mumkinmi; xorijiy mablag' olish tartibi (yurist).

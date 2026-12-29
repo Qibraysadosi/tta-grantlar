@@ -48,7 +48,7 @@ Mahallada: [EGASI TO'LDIRADI: ishsiz ayollar va «Ayollar daftari»ga kiritilgan
 | Asbobni yangilash | — | 150 000 | 150 000 |
 | **Qoladi, soliqdan oldin** | **1 560 000** | **1 762 000** | **1 058 000** |
 
-Uch ayol o'rtachasi, xona bepul. Soliq, badal va eng kam ish haqi bilan farqi: [TEKSHIRILSIN: buxgalterdan]. Ayol rozilikdan oldin biladi: 1–2-oylarda daromad bo'lmaydi, keyin oila nafaqasi o'zgarishi mumkin.
+Uch ayol o'rtachasi, xona bepul. Soliq, badal va eng kam ish haqi bilan farqini buxgalter topshirishdan oldin hisoblab beradi. Ayol rozilikdan oldin biladi: 1–2-oylarda daromad bo'lmaydi, keyin oila nafaqasi o'zgarishi mumkin.
 
 **Mijoz yetadimi.** Oyiga 198 tashrif kerak: 3 ayol × 3 mijoz × 22 kun. 30 xonadon so'rovi natijasi: [EGASI TO'LDIRADI: xonadonlar soni; nechtasi hozir oyiga bir marta salonga boradi; nechtasi «kelaman» degani; kutilgan tashrif]. Zaxira bilan 238 tashrif chiqmasa, salon ochilmaydi (hisobi ilovada).
 
@@ -92,7 +92,7 @@ Oxirida har ayol usta oldida uch kishiga xizmat ko'rsatadi. Kasbi yo'q ayol salo
 
 **Pul tugagach.** Xarajat tushumdan to'lanadi. Assotsiatsiya 6-oygacha har oy keladi, 12-oyda komissiyaga xat beradi. 13-oydan xona egasi oyiga 900 000 so'm ijara so'rasa, bir ayolda o'rtacha 1,46 mln so'm qoladi (TAXMINIY, soliqdan oldin).
 
-**Jihoz kimniki.** 12 oy assotsiatsiya balansida turadi, ayollar undan bepul foydalanadi, keyin o'sha paytda ishlayotgan ayollarga o'tkaziladi [TEKSHIRILSIN: yurist va buxgalterdan]. Sotilmaydi, mahalladan olib chiqilmaydi.
+**Jihoz kimniki.** 12 oy assotsiatsiya balansida turadi, ayollar undan bepul foydalanadi, keyin o'sha paytda ishlayotgan ayollarga o'tkaziladi (tartibini yurist va buxgalter tasdiqlaydi). Sotilmaydi, mahalladan olib chiqilmaydi.
 
 Assotsiatsiya raisi: ____________ Sh. Yerjanov. Sana: ____________
 

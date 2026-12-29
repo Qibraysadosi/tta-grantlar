@@ -21,7 +21,7 @@ Har konsepsiyaga ko'pi bilan 12 ta, 45 balldan yuqori yozuv. **Ball** — moslik
 | [HP LIFE: tadbirkorlik va raqamli ko'nikmalar bo'yicha bepul onlayn kurslar](../fondlar/hp-life.md) | pulsiz resurs | pul emas | noma'lum | 71 |
 | [Mahalladagi xotin-qizlar markazi: ishsiz ayolni o'qitib ishga olgan tadbirkorga davlat granti (650-son qaror)](../fondlar/xotin-qizlar-markazlari-granti-650.md) | grant, hamkor orqali | 60 mln so'mgacha | noma'lum | 71 |
 
-Yana 54 ta yozuv bazada bor.
+Yana 56 ta yozuv bazada bor.
 
 ## [K02](../konsepsiyalar/K02-nogironligi-bor-yoshlar-raqamli-kasb.md). Nogironligi bor yoshlar uchun raqamli ko'nikmalar, ingliz tili va masofaviy ish
 
@@ -40,7 +40,7 @@ Yana 54 ta yozuv bazada bor.
 | [Nogironligi bor odamni ishga joylashtirgani uchun davlat to'lovi (405-son qaror)](../fondlar/vm-405-nogironlik-bandligi-ragbati.md) | davlat to'lovi, hamkor orqali | yozilmagan | doimiy | 72 |
 | [Samsung Innovation Campus: O'zbekistonda raqamli kasb kurslari](../fondlar/samsung-innovation-campus.md) | pulsiz resurs | pul emas | noma'lum | 70 |
 
-Yana 32 ta yozuv bazada bor.
+Yana 33 ta yozuv bazada bor.
 
 ## [K03](../konsepsiyalar/K03-ayollar-kasb-va-ozini-ozi-band-qilish.md). Kam ta'minlangan ayollar uchun kasb va o'zini o'zi band qilish
 
@@ -71,14 +71,14 @@ Yana 34 ta yozuv bazada bor.
 | [Yevropa Ittifoqi va UNOPS: Markaziy Osiyo fuqarolik jamiyatiga 15 000 dollargacha mini-grantlar](../fondlar/yevropa-ittifoqi-unops-mini-grantlar.md) | grant | 15 000 dollargacha | noma'lum | 74 |
 | [Anthropic: notijorat tashkilotlar uchun arzon Claude tarifi va bepul kurslar](../fondlar/anthropic-notijorat.md) | pulsiz resurs | pul emas | doimiy | 73 |
 | [Microsoft: notijorat tashkilotlarga bepul litsenziya va bulut krediti](../fondlar/microsoft-nonprofits.md) | pulsiz resurs | pul emas | doimiy | 73 |
+| [«Yuksalish» umummilliy harakatiga a'zolik](../fondlar/yuksalish-harakati-azolik.md) | o'qish, tarmoq | — | doimiy | 73 |
 | [Tech To The Rescue: notijorat tashkilotlarga bepul IT yordam](../fondlar/tech-to-the-rescue.md) | pulsiz resurs | pul emas | noma'lum | 72 |
 | [WSIS mukofotlari 2027: jamiyatga foyda bergan raqamli loyihalar](../fondlar/wsis-mukofotlari.md) | mukofot | yozilmagan | 2027-03-12 | 70 |
 | [Zoom: notijorat tashkilotlarga 50 foiz chegirma](../fondlar/zoom-nonprofits.md) | pulsiz resurs | pul emas | doimiy | 70 |
+| [Change the Game Academy: mahalliy mablag' yig'ish bo'yicha bepul kurslar](../fondlar/change-the-game-academy.md) | o'qish, tarmoq | — | doimiy | 69 |
 | [Jamoat fondi: davlat subsidiyasi](../fondlar/jamoat-fondi-subsidiya.md) | davlat to'lovi | yozilmagan | 2027-05-15 | 69 |
-| [Notion: notijorat tashkilotlarga Business tarifida 50 foiz chegirma](../fondlar/notion-nonprofits.md) | pulsiz resurs | pul emas | noma'lum | 69 |
-| [Miro: notijorat tashkilotlarga 30 foiz chegirma](../fondlar/miro-nonprofit.md) | pulsiz resurs | pul emas | doimiy | 68 |
 
-Yana 30 ta yozuv bazada bor.
+Yana 32 ta yozuv bazada bor.
 
 ## [K05](../konsepsiyalar/K05-malakani-baholash-va-tan-olish.md). Norasmiy tajribaga ega ishchilar malakasini baholash va tan olish
 
@@ -137,11 +137,11 @@ Yana 31 ta yozuv bazada bor.
 | [Fransiya: rivojlanish uchun innovatsiyalar jamg'armasi (FID)](../fondlar/fransiya-fid-innovatsiya-jamgarmasi.md) | grant | 4 000 000 yevrogacha | doimiy | 72 |
 | [Zoom: notijorat tashkilotlarga 50 foiz chegirma](../fondlar/zoom-nonprofits.md) | pulsiz resurs | pul emas | doimiy | 70 |
 | [MIT Solve: global tanlovlar (2027-yil davri, ta'lim yo'nalishi)](../fondlar/mit-solve-global-challenges.md) | mukofot | yozilmagan | har yili, sana e'lon qilinmagan | 67 |
+| [Palo Alto Networks: bepul kiberxavfsizlik kurslari](../fondlar/palo-alto-cybersecurity-academy.md) | pulsiz resurs, hamkor orqali | pul emas | noma'lum | 67 |
 | [ElevenLabs: ijtimoiy ta'sir dasturi (ovoz texnologiyasi)](../fondlar/elevenlabs-impact-program.md) | pulsiz resurs | pul emas | noma'lum | 66 |
 | [UNESCOning Qirol Hamad mukofoti: ta'limda axborot texnologiyalari](../fondlar/unesco-king-hamad-mukofoti.md) | mukofot, hamkor orqali | 25 000 dollargacha | har yili, sana e'lon qilinmagan | 65 |
 | [GitHub: notijorat tashkilotlarga bepul Team tarifi](../fondlar/github-nonprofits.md) | pulsiz resurs | pul emas | doimiy | 64 |
 | [Oracle Academy: muassasa va o'qituvchilarga bepul IT ta'lim resurslari](../fondlar/oracle-academy.md) | pulsiz resurs | pul emas | noma'lum | 64 |
-| [Palo Alto Networks: bepul kiberxavfsizlik kurslari](../fondlar/palo-alto-cybersecurity-academy.md) | pulsiz resurs | pul emas | noma'lum | 64* |
 | [AWS: notijorat tashkilotlar uchun bulut krediti](../fondlar/aws-nonprofit-kredit.md) | pulsiz resurs | pul emas | doimiy | 63 |
 | [Adobe: notijorat tashkilotlar uchun dastur (Express, Acrobat, Creative Cloud)](../fondlar/adobe-nonprofits.md) | pulsiz resurs | pul emas | noma'lum | 61 |
 
@@ -190,7 +190,7 @@ Yana 1 ta yozuv bazada bor.
 | [Orol bo'yi uchun ko'p sherikli inson xavfsizligi trast jamg'armasi (MPHSTF)](../fondlar/orol-boyi-inson-xavfsizligi-jamgarmasi.md) | grant, hamkor orqali | 10 000 dollargacha | noma'lum | 62 |
 | [DARYA: Markaziy Osiyoda yoshlar ko'nikmalari bo'yicha muloqot (Yevropa Ittifoqi, ETF)](../fondlar/darya-yoshlar-konikmalari.md) | sheriklik | — | bir martalik | 59 |
 
-Yana 14 ta yozuv bazada bor.
+Yana 15 ta yozuv bazada bor.
 
 ## [K12](../konsepsiyalar/K12-yoshlar-bandligi-va-tadbirkorligi.md). Yoshlar bandligi va tadbirkorligi: kasb, birinchi mijoz, mentor
 
@@ -209,4 +209,4 @@ Yana 14 ta yozuv bazada bor.
 | [Yoshlar uchun kasb vaucheri va bepul vaucher (2026-yil 30-iyundagi e'lon)](../fondlar/yoshlar-bepul-kasb-vaucheri.md) | davlat to'lovi, hamkor orqali | yozilmagan | noma'lum | 68 |
 | [Hirschmann jamg'armasi](../fondlar/hirschmann-stiftung.md) | grant | yozilmagan | doimiy | 67 |
 
-Yana 36 ta yozuv bazada bor.
+Yana 39 ta yozuv bazada bor.

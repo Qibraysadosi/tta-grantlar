@@ -10,7 +10,7 @@ ariza_beruvchi_mos: yoq
 muddat_turi: noaniq
 manbalar:
   - "https://www.globalfundforwomen.org/faqs/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 holat: mos-emas
 birinchi_tekshiruv: 2026-12-22

@@ -17,7 +17,7 @@ konsepsiyalar: [K11]
 ---
 
 ## Shartlar
-Mahalliy va xalqaro fuqarolik jamiyati tashkilotlari; Afg'oniston va besh Markaziy Osiyo davlati. Loyiha tog' hududidagi muhim tabiat joylarida, 12–36 oy, 2027-yil 1-iyundan keyin boshlanadi.
+Mahalliy va xalqaro fuqarolik jamiyati tashkilotlari; Afg'oniston va besh Markaziy Osiyo davlati. Loyiha dastur belgilagan tog' hududi ichida, 12–36 oy, 2027-yil 1-iyundan keyin boshlanadi.
 
 ## Talab qilinadigan hujjatlar
 Qisqa so'rovnoma (letter of inquiry); qolganlari to'liq hujjatda, u ochilmadi.

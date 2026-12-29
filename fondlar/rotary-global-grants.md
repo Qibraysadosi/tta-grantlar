@@ -18,13 +18,16 @@ ariza_tili: [noaniq]
 ariza_usuli: "Rotary klubi yoki okrugi beradi, NNT o'zi bera olmaydi"
 royxatdan_otish: null
 manbalar:
+  - "https://my-cms.rotary.org/en/document/terms-and-conditions-rotary-foundation-district-grants-and-global-grants"
   - "https://my-cms.rotary.org/en/take-action/apply-grants/global-grants?embed=true"
+  - "https://rotary.org/en/our-programs/grants"
   - "https://www.rotary.org/en/articles/2024/02/classic-car-repair-program-opens-path-risk-youth"
 tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 42
 mehnat_hajmi: yuqori
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K12]
 ---
 
@@ -34,7 +37,7 @@ Rotary jamg'armasi klublar birgalikda olib boradigan yirik loyihalarga «global 
 
 ## Kim ariza bera oladi
 
-Ikki tomon: loyiha o'tadigan mamlakatdagi klub yoki okrug va xorijiy hamkor klub yoki okrug. Ikkalasi ham oldindan jamg'arma malakasidan o'tgan bo'lishi shart ([rasmiy sahifa](https://my-cms.rotary.org/en/take-action/apply-grants/global-grants?embed=true)). Notijorat tashkilot — joyda ishlaydigan hamkor.
+Ikki tomon: loyiha o'tadigan mamlakatdagi klub yoki okrug va xorijiy hamkor klub yoki okrug. Ikkalasi ham oldindan jamg'arma malakasidan o'tgan bo'lishi shart ([rasmiy sahifa](https://my-cms.rotary.org/en/take-action/apply-grants/global-grants?embed=true)). [Grantlar sahifasiga](https://rotary.org/en/our-programs/grants) ko'ra, grant olish huquqi uchun Rotary yoki Rotaract klubi a'zosi bo'lish kerak. Notijorat tashkilot — joyda ishlaydigan hamkor. [Grant shartlarida](https://my-cms.rotary.org/en/document/terms-and-conditions-rotary-foundation-district-grants-and-global-grants) istisno bor: Rotary klubi yo'q, lekin tarmoq kengaytirilayotgan mamlakatdagi loyihaga ruxsat berilishi mumkin; O'zbekiston shunga kiradimi, noma'lum.
 
 **Mahalliy nodavlat notijorat tashkilot (NNT) uchun xulosa: faqat klub orqali, sherik sifatida.**
 

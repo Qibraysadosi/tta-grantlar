@@ -9,7 +9,7 @@ grant_max: null
 valyuta: null
 ariza_tili: [en, ru, uz]
 elon: "https://www.ned.org/apply-for-grant/en/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 tayyorlik: hujjat-yetishmaydi
 holat: ochiq
 moslik_bali: 57

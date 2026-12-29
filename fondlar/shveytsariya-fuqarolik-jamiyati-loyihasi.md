@@ -35,7 +35,7 @@ konsepsiyalar: [K04, K02]
 
 Shveytsariya taraqqiyot va hamkorlik agentligi (SDC) 2024–2028-yillarda O'zbekistondagi nodavlat notijorat tashkilotlari (NNT) koalitsiyalarini kuchaytirmoqda. Loyiha byudjeti 1,2 mln Shveytsariya franki, uni agentlikning o'zi yuritadi ([loyiha bayoni](https://www.eda.admin.ch/content/dam/countries/countries-content/uzbekistan/en/CSO.pdf), 2026-yil mart nashri). To'rt hududdan biri — Toshkent viloyati.
 
-**Pul yo'li bir marta ochilgan.** 2025-yilda agentlik «O'zbekistonda mahalliy fuqarolik jamiyatini kuchaytirish» tanlovini o'tkazgan: kamida uchta mahalliy NNT ittifoqiga 150 000 dollargacha, 2–3 yilga; qisqa g'oya 16-iyungacha qabul qilingan ([tanlov sahifasi](https://www.eda.admin.ch/countries/uzbekistan/en/home/international-cooperation/local-initiatives.html)). Bu sahifa endi umumiy sahifaga yo'naltiradi, matni qidiruv tizimidagi nusxadan o'qildi. Yangi tanlov e'lon qilinmagan, shu sababli ishonch past.
+**Pul yo'li bir marta ochilgan.** 2025-yilda agentlik «O'zbekistonda mahalliy fuqarolik jamiyatini kuchaytirish» tanlovini o'tkazgan: kamida uchta mahalliy NNT ittifoqiga 150 000 dollargacha, 2–3 yilga; qisqa g'oya 16-iyungacha qabul qilingan ([tanlov sahifasi](https://www.eda.admin.ch/countries/uzbekistan/en/home/international-cooperation/local-initiatives.html)). Bu sahifa endi umumiy sahifaga yo'naltiradi, matni qidiruv tizimidagi nusxadan ikki marta o'qib solishtirildi. Yangi tanlov e'lon qilinmagan, shu sababli ishonch past.
 
 ## Kim ariza bera oladi
 

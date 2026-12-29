@@ -11,7 +11,7 @@ ariza_beruvchi_mos: noaniq
 grant_min: null
 grant_max: null
 valyuta: null
-hamkor_moliya: "ko'ngilliga yashash joyi yoki ovqat so'ralishi mumkin; shart ko'rilmadi"
+hamkor_moliya: "ko'ngilliga yashash joyi yoki ovqat so'ralishi mumkin (taxmin); shart ko'rilmadi"
 muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [noaniq]
@@ -24,7 +24,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 48
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K12]
 ---
 

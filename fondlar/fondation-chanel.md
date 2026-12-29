@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 50
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K03]
 ---
 
@@ -39,7 +40,7 @@ Ko'rilgan sahifada ariza beruvchiga shartlar yozilmagan. So'ralmagan ariza qabul
 
 ## Nimani moliyalashtiradi va qancha
 
-Yo'nalish: ayollar va qizlarning iqtisodiy va ijtimoiy sharoiti. Grant hajmi, muddati, o'z hissa talabi va ruxsat etilmagan xarajatlar topilmadi.
+Yo'nalish: ayollar va qizlarning iqtisodiy va ijtimoiy sharoiti. Yordam ko'p yillik moliyaviy va texnik ko'mak shaklida. Grant hajmi, o'z hissa talabi va ruxsat etilmagan xarajatlar topilmadi.
 
 ## Qanday ariza beriladi
 
@@ -60,13 +61,13 @@ K03 (ayollar) konsepsiyasi mavzuga mos: ayollarni kasbga o'qitish ularning darom
 | Geografiya (15) | 8 | «Butun dunyo» deyilgan, mamlakatlar ro'yxati yo'q |
 | Grant hajmi (10) | 5 | Hajm e'lon qilinmagan |
 | Muddat qulayligi (10) | 3 | Muddat noaniq |
-| Yutish ehtimoli (10) | 2 | Jahon miqyosidagi jamg'arma, raqobat kuchli bo'lishi kutiladi |
+| Yutish ehtimoli (10) | 2 | Jahon miqyosidagi jamg'arma, raqobat kuchli (taxmin) |
 | Ariza mehnati (5) | 2 | Shakl noma'lum, to'liq ariza deb olindi |
 | **Jami** | **50** | |
 
 ## Xavf va cheklovlar
 
-- Jamg'arma faqat o'zi tanlagan hamkorlar bilan ishlashi mumkin; bu hali tekshirilmagan.
+- Jamg'arma faqat o'zi tanlagan hamkorlar bilan ishlashi mumkin (taxmin).
 - Tajriba va moliyaviy hisobot talabi noma'lum.
 
 Aniqlash kerak: so'ralmagan ariza olinadimi; O'zbekiston yoki Markaziy Osiyo kiradimi; grant hajmi; keyingi tanlov; ariza tili va hujjatlari.

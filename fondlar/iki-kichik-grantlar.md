@@ -44,7 +44,7 @@ Shartlar ([ariza sahifasi](https://iki-small-grants.de/application/)):
 - buxgalteri va hisob dasturi bor;
 - konsorsium emas: pulni sheriklarga o'tkazib bo'lmaydi.
 
-Davlat idoralari, xorijiy tashkilot filiallari va jismoniy shaxslar qatnasha olmaydi.
+Davlat idoralari, ODA olmaydigan mamlakat tashkilotlarining filiallari, jismoniy shaxslar va bir kishilik tashkilotlar qatnasha olmaydi.
 
 **Mahalliy nodavlat notijorat tashkiloti (NNT) uchun xulosa: noaniq.** Hammasi daromadga bog'liq: [EGASI TO'LDIRADI: assotsiatsiyaning oxirgi uch yildagi o'rtacha yillik daromadi].
 
@@ -70,7 +70,7 @@ Markaziy Osiyo bo'yicha ma'lumot topilmadi. 2019-yildan beri 200 dan ortiq tashk
 
 ## UZTIRA uchun
 
-K11 (yashil ko'nikmalar) qisman mos: o'qitishning o'zi yetmaydi, loyiha tabiatga aniq natija berishi kerak (masalan, daraxt ekish yoki suvni tejash bilan birga). Tanlov har yili noyabrda ochiladi, shuning uchun 2027-yil noyabriga tayyorlanish mumkin.
+K11 (yashil ko'nikmalar) qisman mos: o'qitishning o'zi yetmaydi, loyiha tabiatga aniq natija berishi kerak (masalan, daraxt ekish yoki suvni tejash bilan birga). Tanlov har yili noyabrda ochiladi (taxmin), shuning uchun 2027-yil noyabriga tayyorlanish mumkin.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
@@ -78,7 +78,7 @@ K11 (yashil ko'nikmalar) qisman mos: o'qitishning o'zi yetmaydi, loyiha tabiatga
 | Ariza beruvchi mosligi (20) | 8 | Mahalliy NNT mumkin, lekin daromad sharti noma'lum |
 | Geografiya (15) | 12 | ODA mamlakatlari, O'zbekiston OECD ro'yxatida |
 | Grant hajmi (10) | 6 | Eng kami 60 000 yevro |
-| Muddat qulayligi (10) | 6 | Har yili takrorlanadi, keyingisi noyabrda |
+| Muddat qulayligi (10) | 6 | Har yili takrorlanadi, keyingisi noyabrda (taxmin) |
 | Yutish ehtimoli (10) | 1 | Jahon tanlovi: o'tgan turga 2418 ariza tushgan |
 | Ariza mehnati (5) | 3 | Birinchi bosqich qisqa, keyin to'liq taklif |
 | **Jami** | **50** | |

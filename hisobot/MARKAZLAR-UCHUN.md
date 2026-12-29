@@ -36,6 +36,8 @@ Ish beruvchi bilan gaplashganda shu ikki yo'lni ayting: ular ham davlatdan.
 
 Tartib chiqmaguncha subsidiyaga suyanib jihoz olmang: oldingi xarajat qaytarilishi noma'lum.
 
+**Yangi, 28-dekabr: texnikum ochmoqchi bo'lganlar uchun.** Prezident ma'qullagan [takliflar](../fondlar/nodavlat-texnikum-takliflari.md): 2027-yil maydan ayrim davlat texnikumlari elektron auksion orqali 5 yilgacha boshqaruvga beriladi; nodavlat texnikumning ustuvor yo'nalishdagi o'quvchilariga davlat granti, ijara va kommunal xarajatiga yordam. Qaror hali chiqmagan, qisqa kurs beradigan markazlar tilga olinmagan. Mart–aprelda lex.uz ni kuzating, hozircha pul sarflamang.
+
 **Pulsiz qo'shimcha:** kompyuter savodxonligi yoki SMM kursiga xalqaro bepul modul qo'shsa bo'ladi (HP LIFE va boshqalar), tinglovchi tugatganlik sertifikati oladi. Bu davlat hujjati emas. 10 haftalik sinov rejasi: [tayyor to'plam](../arizalar/bepul-oquv-dasturlari/00-xulosa-uz.md).
 
 ## 4. Oldindan tayyorlab qo'yiladigan narsalar
@@ -57,6 +59,7 @@ Har yo'lda hammasi ham so'ralmaydi:
 - **8-yanvargacha:** har o'qituvchining diplomi yoki malaka pasportini bitta ro'yxatga yozing, yetishmaganini belgilang.
 - **10-yanvar, yakshanba:** 341-son qaror bo'yicha yoshlar arizasi (qabul ochiladi).
 - **2027-yil fevral o'rtasidan:** PQ-418 reyestri tartibi tasdiqlandimi, lex.uz dan qarang.
+- **Mart–aprel:** texnikumlar bo'yicha 28-dekabr takliflari qaror bo'lib chiqdimi.
 
 ## Ehtiyot bo'ling
 

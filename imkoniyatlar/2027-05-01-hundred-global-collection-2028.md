@@ -9,7 +9,7 @@ grant_max: null
 valyuta: null
 ariza_tili: [noaniq]
 elon: "https://hundred.org/en/collections/hundred-global-collection-2028"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 tayyorlik: hujjat-yetishmaydi
 holat: ochiq
 moslik_bali: 64

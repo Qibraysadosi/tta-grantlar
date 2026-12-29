@@ -9,7 +9,7 @@ grant_max: null
 valyuta: null
 ariza_tili: [en]
 elon: "https://www.itu.int/net4/wsis/stocktaking/Prizes/Prizes/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 tayyorlik: hujjat-yetishmaydi
 holat: ochiq
 moslik_bali: 70

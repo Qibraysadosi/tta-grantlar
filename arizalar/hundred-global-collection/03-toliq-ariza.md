@@ -126,7 +126,7 @@ If gate 4 fails, the name, the one-line text and all **Link** paragraphs are dro
 
 > **Link.** The subject, the trade and the hours can change. Three things must stay: free choice for the family, separate rooms for children and adults, and child protection rules. We aim for two centres not linked to our chair to try it by April 2028; none has agreed yet.
 
-*If STATE is 0, delete the second sentence. "Two working days" is our planning estimate (TAXMINIY). Keep the sentence about two centres only if the governing body agrees to this plan. Before pasting, check in which regions vouchers are issued today [TEKSHIRILSIN].*
+*If STATE is 0, delete the second sentence. "Two working days" is our planning estimate (TAXMINIY). Keep the sentence about two centres only if the governing body agrees to this plan. Before pasting, check in which regions vouchers are issued today.*
 
 ### 6. How has it been changed or improved?
 
@@ -167,7 +167,7 @@ If gate 4 fails, the name, the one-line text and all **Link** paragraphs are dro
 ## 5. What we do not claim
 
 - That after-school IT or language clubs are new, or that the 80% state share is our idea: it comes from a government resolution.
-- That teaching parents and children side by side is new in the world. Whether another centre in Uzbekistan already does it has not been checked [TEKSHIRILSIN], so the words "first" and "only" are not used.
+- That teaching parents and children side by side is new in the world. Whether another centre in Uzbekistan already does it has not been checked, so the words "first" and "only" are not used.
 - That the clubs are UZTIRA's work.
 - That attendance improved because of the joint timetable: only a comparison over time can show this (`07`).
 

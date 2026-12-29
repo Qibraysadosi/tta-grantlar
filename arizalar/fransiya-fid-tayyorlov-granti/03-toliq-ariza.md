@@ -24,7 +24,7 @@ A centre course offers practice, but is no help to a person who cannot get there
 - In a 2022 survey about 75% of working-age women without a job gave housework and care as the reason (same report).
 - In 2025, 5.8% of people lived below the national poverty line ([World Bank, April 2026](https://thedocs.worldbank.org/en/doc/d5f32ef28464d01f195827b7e020a3e8-0500022021/related/mpo-uzb.pdf)). Our survey will show results separately for families in the Social Registry, the state list of those who need support.
 
-We have found no figure by district, neither for unemployment nor for the distance to a course. One source speaks against us: presidential decisions provided for 16 "monocentres", 138 and later 28 more vocational centres, and 1,000 training points in 864 mahallas (neighbourhoods) ([Asian Development Bank, 2022](https://www.adb.org/sites/default/files/institutional-document/859636/skills-development-uzbekistan-sector-assessment.pdf)) [TEKSHIRILSIN: check the original]. We do not know how many work today or who can reach them. So our problem statement is a hypothesis, which the survey in months 2–3 can reject.
+We have found no figure by district, neither for unemployment nor for the distance to a course. One source speaks against us: presidential decisions provided for 16 "monocentres", 138 and later 28 more vocational centres, and 1,000 training points in 864 mahallas (neighbourhoods) ([Asian Development Bank, 2022](https://www.adb.org/sites/default/files/institutional-document/859636/skills-development-uzbekistan-sector-assessment.pdf)). We do not know how many work today or who can reach them. So our problem statement is a hypothesis, which the survey in months 2–3 can reject.
 
 **The question behind this project:** if a mentor and a practice day in the district are added to the same free lessons, how many more people will finish?
 
@@ -75,7 +75,7 @@ Online lessons are not new, and each other part is known on its own. What we wan
 
 On vocational courses in general, J-PAL, an international research centre, reviewed 28 randomised studies ([J-PAL, 2023](https://www.povertyactionlab.org/policy-insight/vocational-and-skills-training-programs-improve-labor-market-outcomes)). Results are mixed: many courses raised employment or income a little, and some effects faded. Of five studies that added career advice or a referral to an employer, three found better employment. This shows a gap in our own chain: nothing yet links a learner to an employer. So the workshops and small employers from the survey will be invited to the independent test to see the work.
 
-On support for people who learn at a distance we found five sources, read so far only as summaries in search results [TEKSHIRILSIN: check every figure in the full texts before applying]:
+On support for people who learn at a distance we found five sources, read so far only as summaries:
 
 - 39 professionals in three East African countries: those who got personal reminders were 14 percentage points more likely to do an online lesson on time than those who got general ones ([randomised trial, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10611998/)).
 - Scholarship students in South Africa: a WhatsApp reminder raised the use of study support by 6.6 points ([randomised trial](https://www.bhub.org/project/exams-are-coming/)).

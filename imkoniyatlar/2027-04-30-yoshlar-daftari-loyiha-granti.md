@@ -9,7 +9,7 @@ grant_max: 26400000
 valyuta: UZS
 ariza_tili: [noaniq]
 elon: "https://lex.uz/docs/-7645251"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 tayyorlik: hujjat-yetishmaydi
 holat: noaniq
 moslik_bali: 81

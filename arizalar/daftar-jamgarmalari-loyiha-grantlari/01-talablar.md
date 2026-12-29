@@ -81,3 +81,7 @@ Javoblar: [EGASI TO'LDIRADI: yurist javobi, sanasi]; [EGASI TO'LDIRADI: buxgalte
 - Elektron platforma maydonlari va belgi chegarasi ko'rilmagan.
 - Bitta tashkilot bir nechta mahallada qatnasha oladimi, 60 BHM bitta loyihagami, 2026-yil g'oliblari orasida NNT bormi — topilmadi.
 - Salon uchun sanitariya talabi va tibbiy ko'rik: [TEKSHIRILSIN: tuman sanitariya xizmatidan, 13-yanvarda, smetadan oldin].
+
+## Ichki eslatmalar
+
+- 03: daromadning soliq, badal va eng kam ish haqi bilan farqini buxgalter hisoblaydi; jihozni 12 oydan keyin ayollarga o'tkazish tartibini yurist va buxgalter tasdiqlaydi. Ikkalasi topshirishdan oldin.

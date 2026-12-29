@@ -9,7 +9,7 @@ grant_max: null
 valyuta: UZS
 ariza_tili: [uz]
 elon: "https://ngo.gov.uz/contests/subsidy"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 tayyorlik: hujjat-yetishmaydi
 holat: noaniq
 moslik_bali: 69

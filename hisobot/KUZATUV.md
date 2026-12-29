@@ -50,6 +50,7 @@ Yangi e'londa oltita narsani tekshiring:
 | [Kanada (CFLI)](../fondlar/kanada-cfli.md) | [sahifa](https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/kazakhstan-kyrgyzstan-tajikistan-turkmenistan-uzbekistan.aspx?lang=eng) | taxmin (yanvardagidek) | [to'plam](../arizalar/kanada-cfli/00-xulosa-uz.md) |
 | [«Yashil tashabbuslar»](../fondlar/yashil-tashabbuslar-jamgarmasi.md) | [sahifa](https://yashiltashabbus.uz/competitions) | taxmin: 2026-yilda qabul 20-fevralda yopilgan | ochiq bo'lsa, 20-fevralgacha; [to'plam](../arizalar/yashil-tashabbuslar-ekologik-loyiha/00-xulosa-uz.md) |
 | [PQ-418 reyestri (markaz uchun)](../fondlar/pq-418-nodavlat-oquv-markazlari.md) | [qaror](https://lex.uz/docs/8661965) | taxmin: tartib loyihasi fevral o'rtasida kutiladi | tartib chiqdimi, markazga ayting |
+| [Wikimedia jamg'armasi](../fondlar/wikimedia-community-fund.md) | [sahifa](https://meta.wikimedia.org/wiki/Grants:Regions/CEE_and_Central_Asia) | maslahat 1–28-fevral, muddat 1-mart | faqat o'zbek Vikipediyasi ko'ngillilari bilan sheriklik bo'lsa |
 
 ## Mart 2027
 
@@ -74,6 +75,7 @@ Yangi e'londa oltita narsani tekshiring:
 | [Davlat subsidiyasi](../fondlar/jamoat-fondi-subsidiya.md) | [sahifa](https://ngo.gov.uz/contests/subsidy) | muddat 15-may; platformani apreldan kuzating | shakl va hujjatlarni so'rang; [to'plam](../arizalar/jamoat-fondi-subsidiya/00-xulosa-uz.md) |
 | [AQSh AEIF](../fondlar/aqsh-aeif-bitiruvchilar-fondi.md) | [sahifa](https://simpler.grants.gov/opportunity/56b7b6cb-46a0-4f3a-924d-bf6839674dfc) | taxmin: 2026-yilda 8-aprel – 6-may | ikki almashinuv bitiruvchisi bormi, tekshiring |
 | [HundrED to'plami (pul mukofoti aytilmagan)](../fondlar/hundred-global-collection.md) | [sahifa](https://hundred.org/en/collections/hundred-global-collection-2028) | oxirgi kun 2027-yil 1-may (shanba) | faqat bolalar to'garagi sharti bajarilsa, 30-aprelgacha topshiring |
+| [Texnikumlar bo'yicha takliflar (markaz uchun)](../fondlar/nodavlat-texnikum-takliflari.md) | [xabar](https://yuz.uz/uz/news/olii-va-kasbii-taielim-sifatini-osiris-cora-tadbirlari-krib) | 2027-yil maydan auksion taklif qilingan, qaror hali yo'q | qaror chiqqan bo'lsa, markazga ayting |
 
 ## May 2027
 

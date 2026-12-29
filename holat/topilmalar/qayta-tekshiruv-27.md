@@ -44,3 +44,23 @@ Hisob: o'zgarmagan — 12, qayta ochib ko'rish kerak — 4, aniqlanmadi — 11.
 2. **aqsh-english-access-dasturi** — boshqa Access e'loni (kimga ochiq, qaysi yil): https://simpler.grants.gov/opportunity/da9ea956-a099-4ac0-ae24-3f9b001ee9a0 (shu nomli yana biri: https://simpler.grants.gov/opportunity/363256)
 3. **frida-yosh-feministlar-fondi** — qabul tartibi o'zgargan bo'lishi mumkin; ariza beruvchi sharti o'zgargani ko'rinmadi: https://youngfeministfund.org/15-years-of-innovation-and-imagination-fridas-reverse-call-for-applications/
 4. **fondation-botnar** — ochiq imkoniyatlar sahifasi: https://www.fondationbotnar.org/funding-opportunities/
+
+## Ikkinchi ko'rik (2026-12-29)
+
+11 ta «aniqlanmadi» yozuv uchun yana bittadan qidiruv qilindi va natijada rasmiy sayt chiqqan joyda bitta sahifa ochildi. Jami 15 so'rov (11 qidiruv, 4 sahifa). Ochilgan sahifalarning ba'zilari saqlangan nusxa (olingan sanasi 2026-12-28 yoki noma'lum).
+
+| Yozuv | Ochilgan sahifa | Xulosa | Sabab |
+|---|---|---|---|
+| usaid-aqsh-tashqi-yordami | rasmiy sahifa chiqmadi | aniqlanmadi | Natijalarda USAID saytining sahifasi yo'q (grants.gov va yangiliklar). |
+| porticus | rasmiy sahifa chiqmadi | aniqlanmadi | porticus.com natijalarda ko'rinmadi. |
+| people-in-need-subgrantlar | rasmiy sahifa chiqmadi | aniqlanmadi | peopleinneed.net natijalarda ko'rinmadi. |
+| oga-xon-jamgarmasi | rasmiy sahifa chiqmadi | aniqlanmadi | Jamg'armaning akdn sahifasi natijalarda yo'q. |
+| isfd-tadamon-birinchi-bosqich | [bank bukleti](https://www.isdb.org/sites/default/files/media/documents/2021-01/Civil%20Society%20Grant.pdf) | aniqlanmadi | Eski buklet faqat 2019-yilda boshlangan besh yillik dasturni tasvirlaydi; ikkinchi bosqich va hozirgi qabul haqida hech narsa yo'q. |
+| hududiy-jamoat-fondlari | [ngo.gov.uz: jamoat fondlari](https://ngo.gov.uz/oz/about-us/public-funds) | aniqlanmadi | Sahifada Kengashlar fond tuzishi mumkinligi yozilgan, birlashtirish haqida gap yo'q; matn eski bo'lishi mumkin (taxmin). |
+| global-fund-for-women | [savol-javoblar](https://www.globalfundforwomen.org/faqs/) | o'zgarmagan | So'ralmagan ariza hali ham qabul qilinmaydi, ochiq tanlov ko'rinmadi. |
+| giz-developpp | rasmiy sahifa chiqmadi | aniqlanmadi | developpp.de natijalarda ko'rinmadi. |
+| estdev-estoniya | rasmiy sahifa chiqmadi | aniqlanmadi | estdev.ee natijalarda yo'q; 2027-yil tanlovlari haqida belgi ko'rinmadi. |
+| addax-oryx-foundation | rasmiy sahifa chiqmadi | aniqlanmadi | Faqat vositachi saytlar chiqdi. |
+| abilis-fondi | [ariza sahifasi](https://www.abilis.fi/hae-rahoitusta?lang=en) | o'zgarmagan | O'zbekiston hali ham o'nta dastur mamlakati orasida yo'q, ariza faqat nogironligi bor shaxslar tashkilotlaridan. |
+
+Hisob: o'zgarmagan — 2, o'zgargan — 0, aniqlanmadi — 9.

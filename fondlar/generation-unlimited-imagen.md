@@ -4,13 +4,13 @@ nomi_asl: "Generation Unlimited imaGen Ventures"
 toifa: F09
 turi: mukofot
 mamlakat: "Xalqaro"
-sayt: "https://www.generationunlimited.org/global-programmes"
+sayt: "https://www.generationunlimited.org/stories/imagen-ventures-marks-third-edition-competition-footprint-more-60-countries"
 yonalishlar: [yoshlar]
 geografiya_mos: noaniq
 ariza_beruvchi_mos: noaniq
 grant_min: null
-grant_max: null
-valyuta: null
+grant_max: 20000
+valyuta: USD
 hamkor_moliya: null
 muddat_turi: noaniq
 keyingi_muddat: null
@@ -18,54 +18,55 @@ ariza_tili: [noaniq]
 ariza_usuli: null
 royxatdan_otish: null
 manbalar:
-  - "https://www.generationunlimited.org/global-programmes"
+  - "https://www.generationunlimited.org/stories/imagen-ventures-marks-third-edition-competition-footprint-more-60-countries"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 40
+moslik_bali: 45
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K12]
 ---
 
 ## Qisqacha
 
-Generation Unlimited yoshlar mavzusidagi xalqaro tashabbus. Uning [global dasturlar sahifasida](https://www.generationunlimited.org/global-programmes) imaGen Ventures dasturlardan biri sifatida nomlangan. Sahifada dastur haqida boshqa tafsilot, joriy yil va muddat yo'q. Shuning uchun bu yozuv faqat keyin aniqlash uchun iz hisoblanadi, ariza tayyorlashga asos emas.
+Generation Unlimited — yoshlar mavzusidagi xalqaro tashabbus. imaGen Ventures — yoshlar jamoalari uchun tanlov ([uchinchi mavsum haqidagi maqola](https://www.generationunlimited.org/stories/imagen-ventures-marks-third-edition-competition-footprint-more-60-countries)). Maqola joriy mavsum va muddatni bermaydi. **To'siq: qatnashuvchilar yoshlar jamoalari; tashkilot ariza berishi ko'rilmadi.**
 
 ## Kim ariza bera oladi
 
-Ochilgan sahifada yosh chegarasi ham, ariza beruvchi turi (shaxs, jamoa yoki tashkilot) ham ko'rsatilmagan. Mamlakatlar ro'yxati yo'q, O'zbekiston tilga olinmagan.
+Jamoa bo'lib ishlaydigan yoshlar, ayniqsa eng imkoniyati cheklanganlari. Armaniston misolida yosh 14–24; bu barcha mamlakatlarga tegishli ekani noaniq. O'sha mavsumda 40 ga yaqin mamlakat qatnashgan, umumiy dastur 60 mamlakatni qamragan. O'zbekiston tilga olinmagan.
 
-**Mahalliy nodavlat notijorat tashkiloti (NNT) uchun xulosa: noaniq.**
+**Mahalliy nodavlat notijorat tashkiloti (NNT) uchun xulosa: noaniq, ehtimol o'zi ariza bera olmaydi (taxmin).**
 
 ## Nimani moliyalashtiradi va qancha
 
-Summa, moliyalashtiriladigan xarajatlar va o'z hissa talabi sahifada topilmadi.
+Mahalliy bosqich g'oliblari boshlang'ich mablag' oladi (summa aytilmagan). 10 tagacha global g'olib 20 000 dollargacha mablag' va global tezlashtirish bosqichiga yo'l oladi.
 
 ## Qanday ariza beriladi
 
-Ariza shakli, tili, hujjatlari va muddati topilmadi. Mamlakatdagi qaysi tashkilot qabul o'tkazishi ham yozilmagan.
+Yo'l mahalliy yoshlar tanlovidan boshlanadi, keyin mahalliy o'quv yig'ini va inkubatsiya bo'ladi; har mezbon mamlakatdan ikki yakuniy jamoa tanlanadi. Ariza shakli, tili va muddati yozilmagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Topilmadi.
+Markaziy Osiyo bo'yicha maqolada ma'lumot ko'rilmadi.
 
 ## UZTIRA uchun
 
-Taxminan K12 (yoshlar bandligi va tadbirkorligi) konsepsiyasiga yaqin bo'lishi mumkin, lekin buni dastur shartlari bilan tekshirish kerak. Assotsiatsiya o'zi ariza bera oladimi yoki yoshlar jamoalarini tayyorlovchi sherik bo'ladimi, noma'lum.
+K12 (yoshlar bandligi va tadbirkorligi) mavzusiga yaqin. Assotsiatsiya faqat yoshlarga tanlov haqida aytishi yoki tayyorlashi mumkin (taxmin); bu assotsiatsiyaga grant bermaydi.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 15 | Tashabbus yoshlarga qaratilgan; dastur mazmuni sahifada yo'q |
-| Ariza beruvchi mosligi (20) | 7 | Shart noaniq |
-| Geografiya (15) | 6 | Mamlakatlar ro'yxati topilmadi |
-| Grant hajmi (10) | 5 | Hajm e'lon qilinmagan |
+| Mavzu mosligi (30) | 18 | Yoshlar tadbirkorligi |
+| Ariza beruvchi mosligi (20) | 5 | Yoshlar jamoalari aytilgan, tashkilot yo'li ko'rilmadi |
+| Geografiya (15) | 6 | O'zbekiston tilga olinmagan |
+| Grant hajmi (10) | 9 | Global g'olibga 20 000 dollargacha |
 | Muddat qulayligi (10) | 3 | Muddat noaniq |
-| Yutish ehtimoli (10) | 2 | Xalqaro dastur, raqobat kuchli deb taxmin qilindi |
-| Ariza mehnati (5) | 2 | Shakl noma'lum, o'rtacha deb olindi |
-| **Jami** | **40** | |
+| Yutish ehtimoli (10) | 2 | Ko'p mamlakat, 10 tagacha global g'olib |
+| Ariza mehnati (5) | 2 | Shakl noma'lum (taxmin) |
+| **Jami** | **45** | |
 
 ## Xavf va cheklovlar
 
-Dastur faqat yoshlar jamoalari uchun bo'lib, tashkilotga mablag' bermasligi mumkin (taxmin).
+Maqola o'tgan mavsumga oid bo'lishi mumkin.
 
-Aniqlash kerak: dastur shartlari va yosh chegarasi; O'zbekiston qatnashishi; mamlakatdagi qabul qiluvchi tashkilot; summa; joriy tur muddati.
+Aniqlash kerak: joriy mavsum va muddat; O'zbekiston qatnashishi; mamlakatda tanlovni kim o'tkazadi; yosh chegarasi.

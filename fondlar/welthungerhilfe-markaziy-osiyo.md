@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 31
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-Welthungerhilfe - Germaniyaning ochlik va qashshoqlikka qarshi ishlaydigan nodavlat tashkiloti. Ochilgan yagona rasmiy sahifa uning Tojikistondagi 20 yilligiga bag'ishlangan va 2014-yil 2-noyabrda chiqqan ([maqola](https://welthungerhilfe.org/news/latest-articles/20-years-of-welthungerhilfe-in-tajikistan)). Sahifa eski, shuning uchun tashkilot bugun mintaqada qanday ishlayotgani bu ishda tasdiqlanmadi.
+Welthungerhilfe - Germaniyaning xalqaro yordam tashkiloti; sahifaga ko'ra Tojikistonda oziq-ovqat xavfsizligi va barqaror qishloq xo'jaligi bilan shug'ullangan. Ochilgan yagona rasmiy sahifa uning Tojikistondagi 20 yilligiga bag'ishlangan va 2014-yil 2-noyabrda chiqqan ([maqola](https://welthungerhilfe.org/news/latest-articles/20-years-of-welthungerhilfe-in-tajikistan)). Sahifa eski, shuning uchun tashkilot bugun mintaqada qanday ishlayotgani bu ishda tasdiqlanmadi.
 
 ## Kim ariza bera oladi
 
