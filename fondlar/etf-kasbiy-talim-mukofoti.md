@@ -23,12 +23,13 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 44
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K10]
 ---
 
 ## Qisqacha
-Yevropa ta'lim fondi (ETF) 2025-yil mart oyida Turinda kasbiy ta'limdagi mukammallikni birinchi marta taqdirlash marosimini o'tkazgan. Bu sinov bosqichi bo'lgan. Keyingi tur haqida ochilgan sahifada ma'lumot yo'q. Yevropa kasbiy ko'nikmalar haftasi mukofotining alohida ETF toifasi bo'yicha joriy rasmiy sahifa topilmadi.
+Yevropa ta'lim fondi (ETF) 2025-yil mart oyida Turinda kasbiy ta'limdagi mukammallikni birinchi marta taqdirlash marosimini o'tkazgan. Bu sinov bosqichi bo'lgan. Keyingi tur haqida ochilgan sahifada ma'lumot yo'q.
 
 ## Kim ariza bera oladi
 2025-yilda g'oliblar kasbiy mukammallik markazlari orasidan tanlangan (130 ta markaz). Qatnashish shartlari sahifada yozilmagan. ETF 28 ta hamkor davlat bilan ishlashini aytadi, lekin O'zbekiston nomi tilga olinmagan.
@@ -61,4 +62,4 @@ K10 (hamkorlik markazi) bilan bog'lanishi mumkin: hamkor o'quv markazi mukammall
 ## Xavf va cheklovlar
 Dastur takrorlanishi noma'lum. Hozir ariza tayyorlashga asos yo'q.
 
-Aniqlash kerak: keyingi tur bormi; kim qatnasha oladi; O'zbekiston kiradimi; muddat va hujjatlar; Ko'nikmalar haftasi mukofotining 2027-yilgi toifalari.
+Aniqlash kerak: keyingi tur bormi; kim qatnasha oladi; O'zbekiston kiradimi; muddat va hujjatlar.

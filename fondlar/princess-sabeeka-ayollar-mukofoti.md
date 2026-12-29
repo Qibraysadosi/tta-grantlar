@@ -14,16 +14,17 @@ valyuta: null
 hamkor_moliya: null
 muddat_turi: noaniq
 keyingi_muddat: null
-ariza_tili: [en, ar]
+ariza_tili: [noaniq]
 ariza_usuli: null
 royxatdan_otish: null
 manbalar:
   - "https://womenglobalaward.org/"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 56
+moslik_bali: 55
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K03]
 ---
 
@@ -42,7 +43,7 @@ Saytda pul mukofoti miqdori aytilmagan. Loyiha moliyalashtirish haqida ma'lumot 
 Tartib, muddat va hujjatlar bosh sahifada yozilmagan. Sayt ingliz va arab tillarida ishlaydi; ariza tili ham shulardan biri bo'lishi taxmin qilinadi. Savol-javob bo'limini keyingi tur ochilganda tekshirish kerak.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
-Markaziy Osiyodan g'olib sahifada ko'rinmadi. Uchinchi turda fuqarolik jamiyati toifasida AQSh va Afg'onistonda ishlaydigan Sahar Education tashkiloti qayd etilgan.
+Markaziy Osiyodan g'olib sahifada ko'rinmadi. Uchinchi turda fuqarolik jamiyati toifasida AQSh va Afg'onistonda ishlaydigan Sahar Education tashkiloti g'olib deb ko'rsatilgan.
 
 ## UZTIRA uchun
 K03 (ayollar) mos. Mukofot bajarilgan ishga beriladi, shuning uchun ayollar bilan o'lchangan natija to'planganidan keyin ko'rish mantiqli.
@@ -53,10 +54,10 @@ K03 (ayollar) mos. Mukofot bajarilgan ishga beriladi, shuning uchun ayollar bila
 | Ariza beruvchi mosligi (20) | 14 | Fuqarolik jamiyati toifasi bor, tajriba sharti noaniq |
 | Geografiya (15) | 8 | Mamlakat sharti ko'rsatilmagan |
 | Grant hajmi (10) | 5 | Pul miqdori e'lon qilinmagan |
-| Muddat qulayligi (10) | 3 | Uchinchi tur tugagan, keyingisi noaniq |
+| Muddat qulayligi (10) | 2 | Uchinchi tur tugagan, keyingisi noaniq |
 | Yutish ehtimoli (10) | 2 | Jahon miqyosidagi raqobat |
 | Ariza mehnati (5) | 2 | Taxmin: natija dalillari bilan to'liq ariza |
-| **Jami** | **56** | |
+| **Jami** | **55** | |
 
 ## Xavf va cheklovlar
 UZTIRAning ayollar bo'yicha o'z natijasi hujjatlashtirilishi kerak: [EGASI TO'LDIRADI: ayollar bilan bajarilgan ish va raqamlar]. Hamkor o'quv markazi ishi assotsiatsiyaniki deb ko'rsatilmaydi.

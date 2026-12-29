@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 49
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01]
 ---
 
@@ -74,6 +75,7 @@ K01 (kasbga o'qitish va ishga joylashtirish) doirasida kiberxavfsizlik yo'nalish
 
 ## Xavf va cheklovlar
 
+- Ko'rilgan yordam maqolasi 2024-yil mart oyida yangilangan, shartlar o'zgargan bo'lishi mumkin.
 - Education Outreach shartlari assotsiatsiyaga to'g'ri kelmasligi mumkin.
 - Malakali instruktor topish qiyin bo'lishi mumkin.
 

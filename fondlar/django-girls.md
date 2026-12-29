@@ -6,7 +6,7 @@ turi: grant
 mamlakat: "Xalqaro"
 sayt: "https://djangogirls.org/en/organize/event_funding/"
 yonalishlar: [raqamli, ayollar]
-geografiya_mos: noaniq
+geografiya_mos: ha
 ariza_beruvchi_mos: noaniq
 grant_min: 300
 grant_max: 500
@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 72
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K03]
 ---
 
@@ -35,7 +36,7 @@ Django Girls seminari ayollarga dasturlashni o'rgatadi. Seminar uchun Django das
 
 Homiylik faqat Django Girls seminarini tashkil qilayotganlarga beriladi. NNT yoki jismoniy shaxs bo'lishi shartligi haqida sahifada gap yo'q. Mamlakatlar ro'yxati ham yo'q. Bir shaharda 12 oy ichida faqat bitta seminar DSF homiyligini oladi.
 
-**Mahalliy NNT uchun xulosa: noaniq; seminarni ro'yxatdan o'tkazgan jamoa orqali qatnashish mumkin ko'rinadi.**
+**Mahalliy NNT uchun xulosa: noaniq; seminar tashkil qilayotgan jamoa orqali qatnashish mumkin (taxmin).**
 
 ## Nimani moliyalashtiradi va qancha
 
@@ -61,7 +62,7 @@ K03 (ayollar) mos: bir kunlik yoki qisqa seminar ayol tinglovchilarni dasturlash
 |---|---|---|
 | Mavzu mosligi (30) | 26 | Raqamli ko'nikma va ayollar |
 | Ariza beruvchi mosligi (20) | 9 | Faqat tadbir tashkilotchilari; maqom sharti yozilmagan |
-| Geografiya (15) | 11 | AQSh va G'arbiy Yevropadan tashqari tadbirga yuqori summa |
+| Geografiya (15) | 11 | AQSh va G'arbiy Yevropadan tashqaridagi tadbirga yuqori summa nazarda tutilgan |
 | Grant hajmi (10) | 6 | 500 dollargacha |
 | Muddat qulayligi (10) | 9 | Muddat yo'q |
 | Yutish ehtimoli (10) | 6 | Kichik summa, audit talabi ko'rinmaydi |
@@ -73,4 +74,4 @@ K03 (ayollar) mos: bir kunlik yoki qisqa seminar ayol tinglovchilarni dasturlash
 - Summa xarajatning bir qismini yopishi mumkin.
 - Murabbiy dasturchilar topish kerak.
 
-Aniqlash kerak: seminarni ro'yxatdan o'tkazish tartibi; NNT nomidan ariza berish mumkinligi; pulni O'zbekistonga o'tkazish yo'li; ariza tili; boshqa global homiylar shartlari.
+Aniqlash kerak: seminarni tashkil etish tartibi; NNT nomidan ariza berish mumkinligi; pulni O'zbekistonga o'tkazish yo'li; ariza tili; boshqa global homiylar shartlari.

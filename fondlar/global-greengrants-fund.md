@@ -21,9 +21,10 @@ manbalar:
   - "https://www.greengrants.org/2024/05/14/a-new-central-asia-advisory-board/"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 58
+moslik_bali: 57
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K11]
 ---
 
@@ -33,19 +34,19 @@ Jamg'arma ekologik adolat guruhlariga kichik grant beradi. 2024-yilgi [e'longa](
 
 ## Kim ariza bera oladi
 
-Sahifada mintaqadagi ekologik adolat guruhlari tilga olingan. Kengash ayollar, yoshlar va nogironligi bor shaxslarni ko'proq qo'llashni rejalagan. Ariza o'zi topshiriladimi yoki faqat taklif bilanmi, yozilmagan.
+Sahifada mintaqadagi ekologik adolat guruhlari tilga olingan. Kengash ayollar, yoshlar va nogironligi bor shaxslar yetakchiligini ko'proq qo'llashni rejalagan. Ariza o'zi topshiriladimi yoki faqat taklif bilanmi, yozilmagan.
 
 **Mahalliy NNT (nodavlat notijorat tashkilot) uchun xulosa: noaniq.**
 
 ## Nimani moliyalashtiradi va qancha
 
-Mavzular: ekologik va iqlim ta'limi, biologik xilma-xillik, agroekologiya, chiqindini yig'ish, atrof-muhit himoyachilarini qo'llash.
+Mavzular: ekologik va iqlim ta'limi, biologik xilma-xillik, agroekologiya, chiqindini yig'ish, jamoatchilikning ekologik manfaatlarini himoya qiluvchi guruhlar.
 
-Sinov bosqichida (o'tgan davr ma'lumoti) 35 guruhga jami 250 000 dollar berilgan, o'rtacha taxminan 7 000 dollardan. Joriy eng kam va eng ko'p summa e'lon qilinmagan.
+Sinov bosqichida (o'tgan davr ma'lumoti) 35 guruhga jami 250 000 dollar berilgan, bo'lib hisoblaganda bir guruhga taxminan 7 000 dollar (o'z hisobimiz). Joriy eng kam va eng ko'p summa e'lon qilinmagan.
 
 ## Qanday ariza beriladi
 
-Sinov bosqichida ochiq tanlov bo'lib, 155 ariza kelgan. Hozir tanlov bor-yo'qligi, shakl, til va muddat yozilmagan. Kengash ariza jarayonini soddalashtirishga ishlayotganini bildirgan.
+Sinov bosqichida ochiq tanlov bo'lib, 155 ariza kelgan. Hozir tanlov bor-yo'qligi, shakl, til va muddat yozilmagan. Kengash ariza shakli va ko'rib chiqish jarayonini osonlashtirishni rejalagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -62,13 +63,13 @@ K11 (yashil ko'nikmalar) mos: ekologik ta'lim va chiqindi mavzusida yoshlar, ayo
 | Geografiya (15) | 15 | O'zbekiston nomma-nom aytilgan |
 | Grant hajmi (10) | 5 | Joriy hajm e'lon qilinmagan |
 | Muddat qulayligi (10) | 3 | Muddat noaniq |
-| Yutish ehtimoli (10) | 5 | Kichik grant, mintaqaviy kengash (baho) |
+| Yutish ehtimoli (10) | 4 | Mintaqaviy tanlov: sinovda 155 arizaga 35 guruh |
 | Ariza mehnati (5) | 3 | Kichik grant arizasi (baho) |
-| **Jami** | **58** | |
+| **Jami** | **57** | |
 
 ## Xavf va cheklovlar
 
-- Ma'lumot 2024-yilgi.
-- Ustavda ekologiya bo'lishi kerak bo'lishi mumkin.
+- Ma'lumot 2024-yilgi e'londan (sahifa 2025-yil sentabrda yangilangan).
+- Ustavda ekologiya yo'nalishi talab qilinishi mumkin (taxmin).
 
 Aniqlash kerak: joriy tanlov bormi; arizani o'zi topshirish mumkinmi; summa; til.

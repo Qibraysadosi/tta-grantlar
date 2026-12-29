@@ -20,13 +20,13 @@ Bo'limlarning telefon raqami bizda yo'q: hokimlik qabulxonasidan yoki «NNT va d
 
 **Maqsad: hisobot 30-dekabr kechgacha topshirilsin.** Chorak va yil hisobotining oxirgi kuni 5-yanvar. Lekin yakuniy hisobot 3-yanvar (yakshanba), ortgan pulni qaytarish 4-yanvar bo'lishi mumkin (taxmin). Aniq sana shartnomada.
 
-> **Bo'linma rahbariga:** «Hamkorlik maydoni» shartnomasini bugun yuboring: loyiha tugashi, yakuniy hisobot va ortgan pulni qaytarish sanalari kerak. ngo.gov.uz kabinetiga kirib ko'ring va elektron imzo ishlayaptimi, tekshiring. Iyul–sentabr (uchinchi chorak) hisoboti topshirilganmi? 31-dekabrdan dam olish kunlari, shuning uchun hisobotni 30-dekabr kechgacha imzolab topshiramiz.
+> **Bo'linma rahbariga:** «Hamkorlik maydoni» shartnomasini bugun yuboring: raqami, loyiha tugashi, yakuniy hisobot va pulni qaytarish sanalari, hisobotni kim imzolashi, qanday ilova kerakligi. ngo.gov.uz kabineti va elektron imzo ishlashini tekshiring. Iyul–sentabr (uchinchi chorak) hisoboti topshirilganmi? Ish tugamagan bo'lsa, ayting: muddatni uzaytirish xati tayyor. 31-dekabrdan dam olish kunlari, shuning uchun hisobotni 30-dekabr kechgacha imzolab topshiramiz.
 
-> **Hisobchiga:** «Hamkorlik maydoni» bo'yicha smeta, bank ko'chirmasi, to'lov hujjatlari va dalolatnomalarni 30-dekabr tushgacha yig'ib bering. Ortgan pul bormi, qancha? Uni qaytarish muddati 4-yanvar bo'lishi mumkin, banklar esa 31-dekabrdan dam oladi.
+> **Hisobchiga:** «Hamkorlik maydoni» bo'yicha 30-dekabr tushgacha smeta, bank ko'chirmasi, to'lov hujjatlari va dalolatnomalarni yig'ing. Sarfni smeta satri bo'yicha ikki davrga ajrating (sentabr oxirigacha va oktabr–dekabr), har to'lovni ro'yxatga yozing. Ortgan pul va hali to'lanmagan majburiyat bormi, qancha? Qaytarish muddati 4-yanvar bo'lishi mumkin, banklar esa 31-dekabrdan dam oladi. Jadvallari Word faylda.
 
-> **Kovorking koordinatoriga:** «Hamkorlik maydoni» hisoboti uchun tashrif daftari bo'yicha 30-dekabr tushgacha sanab bering: nechta odam, nechta tashkilot, nechta tashrif, nechta seminar. Takror kelgan odam va tashkilot bir marta sanaladi. Imzo varaqlari va suratlarni ham yig'ing. Daftar yuritilmagan bo'lsa, shunday deb yozing, yoddan son yozmang.
+> **Kovorking koordinatoriga:** «Hamkorlik maydoni» hisoboti uchun 30-dekabr tushgacha tashrif daftaridan sanab bering: odam, tashkilot, tashrif, seminar — ikki ustunda (oktabr–dekabr va boshidan jami). Takror kelgan odam va tashkilot bir marta sanaladi. Imzo varaqlari va suratlarni ham yig'ing. Daftar yo'q yoki chala bo'lsa, yoddan son yozmang: Word faylda buning tayyor matni bor.
 
-[Hisobot qoralamasi](../tashkilot/namunalar/07-buyurtma-hisoboti.md) tayyor. Unga faqat daftar va hujjatdagi son yoziladi: arizalardagi `TAXMIN` sonlar o'ylab topilgan, ularni ko'chirmang.
+**Shu xabarlarga «Hisobot-qoralamasi» Word faylini qo'shib yuboring** (chatda berilgan; asli: [qoralama](../tashkilot/namunalar/07-buyurtma-hisoboti.md), [sanash varag'i](../tashkilot/namunalar/04-kovorking-natijalari.md)). Unga faqat daftar va hujjatdagi son yoziladi: arizalardagi `TAXMIN` sonlar o'ylab topilgan, ularni ko'chirmang.
 
 **Ulgurmasangiz:** 30-dekabrda ish vaqti tugaguncha jamoat fondining viloyat bo'linmasidan yakuniy hisobot sanasini so'rab oling. Qolganini 4-yanvarda tugatib, eng kechi 5-yanvarda topshirasiz. Yakuniy hisobot sanasi 3-yanvar bo'lsa, uni dam olish kunlarida platformaga kiritish kerak bo'ladi.
 

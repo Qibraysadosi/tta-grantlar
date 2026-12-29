@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 45
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K11]
 ---
 
 ## Qisqacha
 
-CEPF tabiatni asrashda fuqarolik jamiyatini qo'llaydi. Markaziy Osiyo tog'lari hududiga Sharqiy O'zbekiston ham kiradi. Ochilgan [sahifa](https://cepf.net/node/39293) 2025–2030-yillar investitsiyasiga asos bo'ladigan ekotizim tavsifini yangilash bo'yicha yopilgan tanlov haqida. NNTlar uchun hozir ochiq grant tanlovi bor-yo'qligi tekshirilmadi.
+CEPF tabiatni asrashda fuqarolik jamiyatini qo'llaydi. Markaziy Osiyo tog'lari hududiga Sharqiy O'zbekiston ham kiradi. Ochilgan [sahifa](https://cepf.net/node/39293) 2025–2030-yillar investitsiyasiga asos bo'ladigan ekotizim tavsifini yangilash bo'yicha yopilgan tanlov haqida. Sahifaga ko'ra grantlar yangi tavsif jamg'armaning donorlar kengashida tasdiqlangandan keyin beriladi; u 2025-yil oxirida kengashga taqdim etilishi rejalangan edi. Hozir ochiq grant tanlovi bor-yo'qligi noma'lum.
 
 ## Kim ariza bera oladi
 
@@ -47,7 +48,7 @@ Joriy tartib topilmadi. O'tgan tanlovda (muddati 2025-yil 3-mart) taklif ingliz 
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Sahifada dastur grantlari O'zbekistonni ham qamragani aytilgan; tashkilot nomlari topilmadi.
+Topilmadi.
 
 ## UZTIRA uchun
 

@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 65
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K09]
 ---
 
@@ -43,7 +44,7 @@ To'garaklar bepul deb ta'riflangan. Tashkilotchi uchun to'lov bor-yo'qligi alohi
 
 ## Qanday ariza beriladi
 
-Saytda «to'garak yuritish» va yordam bo'limlari hamda global hamkorlar sahifasi bor; ulardagi shartlar hali o'rganilmagan. Shakl, til, hujjatlar va muddat noma'lum.
+Saytda «to'garak yuritish» va yordam bo'limlari hamda «hamkor bo'lish» sahifasi bor; ulardagi shartlar hali o'rganilmagan. Shakl, til, hujjatlar va muddat noma'lum.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 

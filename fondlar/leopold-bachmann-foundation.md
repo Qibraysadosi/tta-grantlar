@@ -21,7 +21,7 @@ manbalar:
   - "https://lb-foundation.ch/en/funding-guidelines"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 34
+moslik_bali: 44
 mehnat_hajmi: orta
 holat: yangi
 konsepsiyalar: [K01]
@@ -29,7 +29,7 @@ konsepsiyalar: [K01]
 
 ## Qisqacha
 
-Shveytsariyadagi grant beruvchi jamg'arma. Ochib o'qilgan sahifa faqat grant tasdiqlangandan keyingi majburiyatlarni tushuntiradi ([moliyalashtirish qoidalari](https://lb-foundation.ch/en/funding-guidelines)). Kim ariza bera olishi, mamlakatlar, mavzu va summa unda yo'q, shuning uchun bu yozuv dastlabki.
+Shveytsariyadagi grant beruvchi jamg'arma. Ochib o'qilgan sahifa faqat grant tasdiqlangandan keyingi majburiyatlarni tushuntiradi ([moliyalashtirish qoidalari](https://lb-foundation.ch/en/funding-guidelines)). Sayt menyusida to'rt yo'nalish turibdi, ulardan biri xalqaro ta'lim va kasbiy o'qitish, yana biri xalqaro tadbirkorlik. Kim ariza bera olishi, mamlakatlar va summa sahifada yo'q, shuning uchun bu yozuv dastlabki.
 
 ## Kim ariza bera oladi
 
@@ -39,7 +39,7 @@ Ariza beruvchiga shartlar o'qilgan sahifada yozilmagan.
 
 ## Nimani moliyalashtiradi va qancha
 
-Mavzu, summa va o'z hissa talabi o'qilgan sahifada ko'rsatilmagan. Grant olgan tashkilot uchun qoidalar ([manba](https://lb-foundation.ch/en/funding-guidelines)):
+Yo'nalishlar: xalqaro ta'lim va kasbiy o'qitish, xalqaro tadbirkorlik, agroekologiya (xalqaro va Shveytsariya). Ularning shartlari, summa va o'z hissa talabi sahifada ko'rsatilmagan. Grant olgan tashkilot uchun qoidalar ([manba](https://lb-foundation.ch/en/funding-guidelines)):
 
 - shartnomani ikki ish haftasi ichida imzolab qaytarish;
 - pul faqat tashkilot bank hisobiga o'tkaziladi, shaxsiy hisobga emas;
@@ -59,18 +59,18 @@ Topilmadi.
 
 ## UZTIRA uchun
 
-Nomzod kasbiy ta'lim bo'yicha ko'riladigan jamg'armalar ro'yxatida, mos konsepsiya K01 bo'lishi mumkin. Keyingi tekshiruvda jamg'armaning mezonlar va ariza tartibi sahifalari o'qilishi kerak.
+Kasbiy o'qitish yo'nalishi borligi sababli mos konsepsiya K01 bo'lishi mumkin. Keyingi tekshiruvda jamg'armaning mezonlar va ariza tartibi sahifalari o'qilishi kerak.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 8 | Kasbiy ta'lim ustuvorligi o'qilgan sahifada tasdiqlanmadi |
+| Mavzu mosligi (30) | 18 | Sayt menyusida kasbiy o'qitish yo'nalishi bor, shartlari o'qilmadi |
 | Ariza beruvchi mosligi (20) | 7 | Shart noaniq |
 | Geografiya (15) | 5 | Mamlakatlar ko'rinmadi |
 | Grant hajmi (10) | 5 | Summa e'lon qilinmagan |
 | Muddat qulayligi (10) | 4 | Muddat noaniq |
 | Yutish ehtimoli (10) | 3 | Yillik moliyaviy hisobot talabi bor |
 | Ariza mehnati (5) | 2 | Ariza hajmi noma'lum, hisobot talablari jiddiy |
-| **Jami** | **34** | |
+| **Jami** | **44** | |
 
 ## Xavf va cheklovlar
 

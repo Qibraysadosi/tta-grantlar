@@ -21,15 +21,16 @@ manbalar:
   - "https://fulbrightspecialist.worldlearning.org/eligibility-host-institutions/"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 50
+moslik_bali: 60
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K06]
 ---
 
 ## Qisqacha
 
-Dastur AQShlik mutaxassisni qisqa loyiha uchun xorijdagi tashkilotga yuboradi. Bu pul granti emas. Mezbonlar uchun sahifa ishlab turibdi.
+Dastur AQShlik mutaxassisni qisqa loyiha uchun xorijdagi tashkilotga yuboradi. Bu pul granti emas. Loyiha ta'lim yoki o'qitishga qaratilishi shart, masalan seminar, o'quv dasturi tuzish, xodimlar malakasini oshirish yoki ehtiyojni baholash. Ingliz tilini o'rgatishga qaratilgan loyiha qabul qilinmaydi. Mezbonlar uchun sahifa ishlab turibdi.
 
 ## Kim ariza bera oladi
 
@@ -40,7 +41,7 @@ Nodavlat tashkilotlar, jumladan partiyasiz tahlil markazlari mezbon bo'la oladi 
 ## Nimani moliyalashtiradi va qancha
 
 - Loyiha 14 kundan 42 kungacha davom etadi, yo'l va dam olish kunlari ham shunga kiradi.
-- Bir necha tashrif faqat kuchli asos bilan mumkin: ko'pi bilan uchta, jami 42 kun.
+- Bir necha tashrif cheklangan hollarda mumkin: ko'pi bilan uchta, har biri kamida 14 kun, jami 42 kun.
 - Mezbon turar joy, ovqat va mamlakat ichidagi transportni ta'minlaydi (pul yoki natura).
 - Ayrim mamlakatlarda mablag' cheklangan bo'lishi mumkin.
 
@@ -60,14 +61,14 @@ K01 va K06 uchun mos bo'lishi mumkin: mutaxassis kasbga o'qitish dasturi yoki su
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 12 | O'qilgan sahifada yo'nalishlar sanalmagan |
+| Mavzu mosligi (30) | 22 | Ta'lim va o'qitish loyihalari shart; o'quv dasturi tuzish misol qilingan |
 | Ariza beruvchi mosligi (20) | 15 | NNT nomma-nom aytilgan; mamlakat sharti ochiq |
 | Geografiya (15) | 7 | O'zbekiston bo'yicha ma'lumot yo'q |
 | Grant hajmi (10) | 5 | Summa e'lon qilinmagan |
 | Muddat qulayligi (10) | 5 | Muddat mamlakatga bog'liq |
 | Yutish ehtimoli (10) | 4 | Kelishuv elchixonaga bog'liq; mablag' cheklanishi mumkin |
 | Ariza mehnati (5) | 2 | Loyiha taklifi va oldindan maslahat |
-| **Jami** | **50** | |
+| **Jami** | **60** | |
 
 ## Xavf va cheklovlar
 

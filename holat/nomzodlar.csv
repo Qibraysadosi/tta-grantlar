@@ -321,7 +321,7 @@ F08-04,F08,2,Microsoft AI Skills / Elevate,yozildi,microsoft-elevate,,
 F08-05,F08,1,AWS: notijorat tashkilotlar uchun kredit va AWS Educate / Academy,yozildi,aws-nonprofit-kredit,https://aws.amazon.com/government-education/nonprofits/nonprofit-credit-program/,AWS Educate va Academy alohida qoldi
 F08-06,F08,1,IBM SkillsBuild: hamkor tashkilotlar,yozildi,ibm-skillsbuild,https://skillsbuild.org/organizations-supporting-adult-learners/application-form,
 F08-07,F08,1,Cisco Networking Academy,yozildi,cisco-networking-academy,,
-F08-08,F08,3,Cisco Global Impact Cash Grants,navbatda,,,
+F08-08,F08,3,Cisco Global Impact Cash Grants,yozildi,cisco-global-impact-grantlari,,
 F08-09,F08,2,Meta: ta'lim va notijorat dasturlari,navbatda,,,
 F08-10,F08,2,Intel Skills for Innovation / AI for Youth,yozildi,intel-ai-for-youth,,
 F08-11,F08,1,HP LIFE va HP Foundation,yozildi,hp-life,https://www.life-global.org/,
@@ -338,15 +338,15 @@ F08-21,F08,2,Miro: notijorat tarifi,yozildi,miro-nonprofit,,
 F08-22,F08,3,Salesforce Power of Us,yozildi,salesforce-power-of-us,,
 F08-23,F08,3,HubSpot for Nonprofits,yozildi,hubspot-nonprofits,https://www.hubspot.com/nonprofits,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F08-24,F08,2,Zoho for Nonprofits,yozildi,zoho-nonprofits,,
-F08-25,F08,3,JetBrains: notijorat va ta'lim litsenziyalari,navbatda,,,
+F08-25,F08,3,JetBrains: notijorat va ta'lim litsenziyalari,yozildi,jetbrains-talim-litsenziyalari,,
 F08-26,F08,1,Coursera for Social Impact,yozildi,fondlar/coursera-ijtimoiy-dastur.md,,
 F08-27,F08,1,DataCamp Donates,yozildi,datacamp-donates,https://www.datacamp.com/donates,
-F08-28,F08,2,Khan Academy: hamkorlik (o'zbekcha),navbatda,,,
+F08-28,F08,2,Khan Academy: hamkorlik (o'zbekcha),yozildi,khan-academy-ozbekcha,,
 F08-29,F08,1,OpenAI for Nonprofits va OpenAI Academy,yozildi,fondlar/openai-notijorat.md,,
 F08-30,F08,1,Anthropic: Claude for Nonprofits,yozildi,fondlar/anthropic-notijorat.md,,
 F08-31,F08,2,Cloudflare Project Galileo,yozildi,cloudflare-project-galileo,,
-F08-32,F08,2,Twilio.org Impact Access,navbatda,,,
-F08-33,F08,3,Okta for Good,navbatda,,,
+F08-32,F08,2,Twilio.org Impact Access,yozildi,twilio-impact-access,,
+F08-33,F08,3,Okta for Good,yozildi,okta-for-good,,
 F08-34,F08,2,Oracle Academy,yozildi,oracle-academy,,
 F08-35,F08,2,Huawei ICT Academy (O'zbekiston),yozildi,huawei-ict-academy,,
 F08-36,F08,1,Samsung Innovation Campus (O'zbekiston),yozildi,fondlar/samsung-innovation-campus.md,,
@@ -370,7 +370,7 @@ F08-53,F08,3,1Password for Nonprofits,yozildi,1password-nonprofit,,
 F08-54,F08,3,Mailchimp: notijorat chegirmasi,navbatda,,,22-sikl: qidiruvda notijorat sahifasi chiqmadi
 F08-55,F08,2,Nestle Needs YOUth,navbatda,,,
 F08-56,F08,3,Accenture: Skills to Succeed,navbatda,,,
-F08-57,F08,2,Wikipedia Education Program va ochiq ta'lim vositalari,navbatda,,,
+F08-57,F08,2,Wikipedia Education Program va ochiq ta'lim vositalari,navbatda,,,24-sikl: rasmiy sahifa ochilmadi
 F09-01,F09,1,Disability Rights Fund / Disability Rights Advocacy Fund,yozildi,disability-rights-fund,https://www.disabilityrightsfund.org/for-grantseekers/,
 F09-02,F09,1,Abilis Foundation,yozildi,abilis-fondi,https://www.abilis.fi/hae-rahoitusta?lang=en,
 F09-03,F09,2,CBM Global,yozildi,cbm-global-hamkorligi,https://cbm-global.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
@@ -391,19 +391,19 @@ F09-17,F09,1,FRIDA Young Feminist Fund,yozildi,frida-yosh-feministlar-fondi,http
 F09-18,F09,2,Urgent Action Fund (Asia and Pacific),yozildi,urgent-action-fund-asia-pacific,,
 F09-19,F09,2,Women's International League / WECF,navbatda,,,
 F09-20,F09,3,Cartier Women's Initiative,yozildi,cartier-womens-initiative,,
-F09-21,F09,2,Women Win,navbatda,,https://www.womenwin.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
+F09-21,F09,2,Women Win,navbatda,,https://www.womenwin.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 24-sikl: rasmiy sahifa chiqmadi"
 F09-22,F09,2,Equality Fund,yozildi,equality-fund-connect,,
 F09-23,F09,2,Cherie Blair Foundation for Women,yozildi,cherie-blair-ayollar-jamgarmasi,https://cherieblairfoundation.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F09-24,F09,2,Soroptimist International: loyihalar,yozildi,soroptimist-international-loyiha-jamgarmasi,https://www.soroptimistinternational.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F09-25,F09,2,We-Fi va EBRD Women in Business,navbatda,,https://we-fi.org/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F09-26,F09,2,"Goldman Sachs 10,000 Women",yozildi,goldman-sachs-10000-women,,
 F09-27,F09,1,Youth Business International,yozildi,youth-business-international,,
-F09-28,F09,1,Generation Unlimited (UNICEF),navbatda,,https://www.generationunlimited.org/,"imaGen Ventures 2026: 14 yoshlar tashabbusi; NNT sharti ko'rinmadi; havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
-F09-29,F09,2,International Youth Foundation,navbatda,,https://iyfglobal.org/partner-with-us,"iz: iyfglobal.org/partner-with-us; havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
+F09-28,F09,1,Generation Unlimited (UNICEF),yozildi,generation-unlimited-imagen,https://www.generationunlimited.org/,"imaGen Ventures 2026: 14 yoshlar tashabbusi; NNT sharti ko'rinmadi; havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
+F09-29,F09,2,International Youth Foundation,navbatda,,https://iyfglobal.org/partner-with-us,"iz: iyfglobal.org/partner-with-us; havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 24-sikl: faqat eski PDF hujjatlar chiqdi"
 F09-30,F09,1,Global Youth Mobilization,yozildi,global-youth-mobilization,https://globalyouthmobilization.org/youth-led-solutions-open-call/,
 F09-31,F09,2,Global Changemakers,yozildi,global-changemakers-grantlari,,
 F09-32,F09,2,Peace First,navbatda,,https://www.peacefirst.org/,"«Grants» bo'limi bor; havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 19-siklda rasmiy havola chiqmadi"
-F09-33,F09,1,Junior Achievement: O'zbekiston,navbatda,,,
+F09-33,F09,1,Junior Achievement: O'zbekiston,navbatda,,,24-sikl: rasmiy sahifa chiqmadi
 F09-34,F09,3,European Youth Foundation,yozildi,yevropa-yoshlar-jamgarmasi,https://www.coe.int/en/web/european-youth-foundation/who-can-apply,"EYF Regulations (2025-12-24) qaralsin; mamlakatlar ro'yxati; havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F09-35,F09,1,SOS Children's Villages Uzbekistan / YouthCan!,yozildi,sos-bolalar-mahallalari-ozbekiston,https://www.sos-childrensvillages.org/where-we-help/asia/uzbekistan,"iz: sos-kd.uz; grant tanlovi ko'rinmadi; havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F09-36,F09,2,Plan International,navbatda,,,
@@ -411,8 +411,8 @@ F09-37,F09,2,Restless Development,yozildi,restless-development,,
 F09-38,F09,2,Global Fund to End Modern Slavery,navbatda,,,
 F09-39,F09,2,Freedom Fund,yozildi,freedom-fund,,
 F09-40,F09,2,World Scout / Commonwealth yoshlar jamg'armalari,navbatda,,,
-F09-41,F09,2,Learning Planet Institute: Youth Fellowship,navbatda,,,
-F09-42,F09,2,MasterPeace / yoshlar tashabbuslari mikrograntlari,navbatda,,,
+F09-41,F09,2,Learning Planet Institute: Youth Fellowship,yozildi,learning-planet-youth-fellowship,,
+F09-42,F09,2,MasterPeace / yoshlar tashabbuslari mikrograntlari,navbatda,,,24-sikl: rasmiy sahifa chiqmadi
 F10-01,F10,1,UNESCO King Hamad Bin Isa Al-Khalifa Prize (ta'limda AKT),yozildi,unesco-king-hamad-mukofoti,https://www.unesco.org/en/prizes/ict-education,
 F10-02,F10,1,"UNESCO savodxonlik mukofotlari (King Sejong, Confucius)",yozildi,unesco-savodxonlik-mukofotlari,https://www.unesco.org/en/prizes/literacy,
 F10-03,F10,1,UNESCO Prize for Girls' and Women's Education,yozildi,unesco-qizlar-va-ayollar-talimi-mukofoti,,
@@ -505,7 +505,7 @@ F11-37,F11,1,GCERF: O'zbekistondagi dasturi (gcerf.org),yozildi,caritas-ozbekist
 F02-48,F02,2,Fransiya: I-OSC mexanizmi (rivojlanish yordami oladigan davlatlar tashkilotlariga),yozildi,fransiya-afd-fuqarolik-jamiyati,,
 F08-59,F08,2,Google.org Impact Challenge: AI for Science,yozildi,google-org-tanlovlari,,qamralgan (23-sikl saralashi)
 F02-49,F02,2,Shveytsariya elchixonasi: madaniyat tanlovi (2023-yilgi yo'riqnoma),yozildi,shveytsariya-kichik-loyihalar,,qamralgan (23-sikl saralashi)
-F03-47,F03,1,"UNDP «Borderlands» grantlari (2026-09, UNDP O'zbekiston hujjatlarida)",navbatda,,,
+F03-47,F03,1,"UNDP «Borderlands» grantlari (2026-09, UNDP O'zbekiston hujjatlarida)",yozildi,undp-borderlands-grantlari,,
 F03-48,F03,1,UNGM 320903: mintaqaviy subgrantlar (FSTP) e'loni,yozildi,yevropa-ittifoqi-unops-mini-grantlar,,
 F04-47,F04,1,GIZ: ayollarni o'qitish va bandlik orqali iqtisodiy qo'llash tanlovi (call for proposals),yozildi,giz-ayollar-tanlovi-kosovo,,
 F04-48,F04,1,GIZ: Professional and Green Skills in Central Asia loyihasi,yozildi,giz-yashil-konikmalar-markaziy-osiyo,,
@@ -536,7 +536,7 @@ F01-60,F01,1,"O'quv markazlariga yengilliklar: ehtiyojmand oila farzandini bepul
 F01-61,F01,2,"O'quv markazlari uyushmasi (PQ-148, 20-band): a'zolik nima beradi https://lex.uz/docs/-8154679",yozildi,oquv-markazlari-uyushmasi-pq-148,,
 F01-62,F01,2,Ekologiya jamg'armasi 2027: umummilliy va ijtimoiy ekologik loyihalarga pul (budjetnoma 2027-2029) https://api-portal.gov.uz/uploads/3/2026/12/09/868a6243-2ac8-3d66-3083-8df5e25521bb_media_.pdf,yozildi,umummilliy-ekologik-jamgarma,,
 F01-63,F01,1,"PQ-49 (2026-02-05), 33-band: reyestrdagi oilalarning 36 ming farzandini bepul IT, til, marketing kurslarida o'qitish, 5 mingiga 6 oylik intensiv kurs; ijrochi markazlar qanday tanlanadi? https://lex.uz/ru/docs/-8038302",mos-emas,,,"21-sikl: PQ-49 matni ochildi: kurslar masofaviy (2026-yil mart-aprel), ijrochi - Raqamli texnologiyalar vazirligi, xarajat ijrochilar mablag'idan; nodavlat markazga pul yo'q"
-F11-38,F11,1,UNESCO-UNEVOC: kasb ta'limi markazlari tarmog'i,navbatda,,https://unevoc.unesco.org/home/UNEVOC+Network,12-siklda qo'shildi; 2026-12-29: manzil o'zgargan (connect.unevoc.unesco.org/home/UNEVOC+Network)
+F11-38,F11,1,UNESCO-UNEVOC: kasb ta'limi markazlari tarmog'i,yozildi,unesco-unevoc-tarmogi-azoligi,https://unevoc.unesco.org/home/UNEVOC+Network,12-siklda qo'shildi; 2026-12-29: manzil o'zgargan (connect.unevoc.unesco.org/home/UNEVOC+Network)
 F11-39,F11,2,EAEA: kattalar ta'limi Yevropa uyushmasi,yozildi,eaea-kattalar-talimi-uyushmasi,https://eaea.org/,12-siklda qo'shildi
 F11-40,F11,2,EfVET: kasb ta'limi Yevropa forumi,yozildi,efvet-kasbiy-talim-forumi,https://efvet.org/membership/,12-siklda qo'shildi
 F11-41,F11,2,WFCP: kollej va politexnikumlar jahon federatsiyasi,yozildi,wfcp-jahon-federatsiyasi,https://wfcp.org/,12-siklda qo'shildi
@@ -589,12 +589,12 @@ F03-51,F03,2,UN Women ECA: zo'ravonlikdan omon qolganlarga yordam beradigan tash
 F01-71,F01,2,Uchinchi davlat granti tanlovi (6 milliard 969 million so'm): kim uchun,yozildi,jamoat-fondi-davlat-granti,https://uza.uz/oz/posts/uchinchi-davlat-granti-tanlovi-6-milliard-969-million-som-mablag-ajratiladi_959253,"21-sikl: qidiruvda chiqdi, ochilmagan; qamralgan (23-sikl saralashi)"
 F01-72,F01,2,617-son qaror (2026-11-11): madaniyat tanlovlari ishtirokini qo'llash,navbatda,,http://lex.uz/uz/docs/-8584243,"21-sikl: qidiruvda chiqdi, ochilmagan"
 F03-52,F03,1,UNESCO Global Skills Academy (kasb ta'limi muassasalariga bepul ko'nikma dasturlari),navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 23-sikl: rasmiy sahifa qidiruvda ochilmadi"
-F03-53,F03,1,"EBRD: kichik biznesga maslahat dasturi, O'zbekiston (Advice for Small Businesses)",navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 23-sikl: qo'shma qidiruvda mos sahifa chiqmadi, alohida qidirilsin"
-F03-54,F03,2,"Solutions for Youth Employment (S4YE, Jahon banki): ta'sir portfeli",navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F03-55,F03,2,UNCTAD Empretec: O'zbekiston markazi,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F03-56,F03,2,ITC SheTrades: Markaziy Osiyo,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
+F03-53,F03,1,"EBRD: kichik biznesga maslahat dasturi, O'zbekiston (Advice for Small Businesses)",yozildi,ebrd-kichik-biznes-maslahati,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 23-sikl: qo'shma qidiruvda mos sahifa chiqmadi, alohida qidirilsin"
+F03-54,F03,2,"Solutions for Youth Employment (S4YE, Jahon banki): ta'sir portfeli",navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 24-sikl: qidiruvda rasmiy sahifa chiqmadi"
+F03-55,F03,2,UNCTAD Empretec: O'zbekiston markazi,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 24-sikl: qidiruvda rasmiy sahifa chiqmadi"
+F03-56,F03,2,ITC SheTrades: Markaziy Osiyo,yozildi,itc-shetrades-markaziy-osiyo,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F03-57,F03,2,UNESCO Global Youth Grant Scheme,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 23-sikl: faqat yig'uvchi portallar chiqdi"
-F03-58,F03,3,OSCE Academy in Bishkek,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
+F03-58,F03,3,OSCE Academy in Bishkek,yozildi,yxht-akademiyasi-bishkek,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F03-59,F03,3,OSCE HCNM: Markaziy Osiyo ta'lim dasturi,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F03-60,F03,3,UNESCAP: ayollar tadbirkorligi va innovatsiya jamg'armasi,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F04-56,F04,1,SES (Senior Experten Service): nemis faxriy mutaxassislari o'quv markazlariga,yozildi,ses-nemis-mutaxassislari,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
@@ -654,24 +654,24 @@ F08-61,F08,1,Tech To The Rescue (bepul IT yordam),yozildi,tech-to-the-rescue,,"2
 F08-62,F08,2,monday.com for nonprofits,yozildi,monday-com-nonprofits,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F08-63,F08,2,Jotform: notijorat chegirmasi,yozildi,jotform-nonprofit,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F08-64,F08,2,"Adobe: notijorat dasturlari (Express, Creative Cloud)",yozildi,adobe-nonprofits,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F08-65,F08,2,Moodle: ochiq o'quv platformasi,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
+F08-65,F08,2,Moodle: ochiq o'quv platformasi,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 24-sikl: qidiruvda MoodleCloud rasmiy havolasi chiqmadi"
 F08-66,F08,2,Microsoft AI for Accessibility,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F08-67,F08,2,Ericsson Educate / Connect to Learn,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F08-68,F08,2,Fortinet: akademik hamkorlik va bepul kurslar,yozildi,fortinet-education-outreach,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F08-69,F08,2,Palo Alto Networks Cybersecurity Academy,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F08-70,F08,2,ISC2: One Million Certified in Cybersecurity,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
+F08-69,F08,2,Palo Alto Networks Cybersecurity Academy,yozildi,palo-alto-cybersecurity-academy,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
+F08-70,F08,2,ISC2: One Million Certified in Cybersecurity,yozildi,isc2-bepul-kiberxavfsizlik,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F08-71,F08,2,Red Hat Academy,yozildi,red-hat-academy,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F08-72,F08,2,UiPath Academic Alliance,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 23-sikl: qo'shilish sahifasi boshqa manzilga yo'naltirdi; iz: uipath.com/academicalliance"
 F08-73,F08,2,Code.org: xalqaro hamkorlik,yozildi,code-org-hamkorlik,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F08-74,F08,2,Raspberry Pi Foundation: Code Club,yozildi,raspberry-pi-code-club,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F08-75,F08,2,SAP: ta'lim va ijtimoiy dasturlar,yozildi,sap-talim-dasturlari,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F08-76,F08,2,NVIDIA: o'quv to'plamlari va Deep Learning Institute,yozildi,nvidia-dli,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F08-77,F08,3,ClickUp / Zapier: notijorat chegirmalari,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F08-78,F08,3,LinkedIn for Nonprofits,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F08-79,F08,3,Hootsuite / Buffer: notijorat chegirmalari,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F08-80,F08,3,Vimeo va Descript: notijorat chegirmalari,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F08-81,F08,3,Linux Professional Institute: akademik hamkor,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F08-82,F08,3,ICDL: raqamli savodxonlik sertifikati,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
+F08-77,F08,3,ClickUp / Zapier: notijorat chegirmalari,yozildi,clickup-zapier-nonprofit,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
+F08-78,F08,3,LinkedIn for Nonprofits,yozildi,linkedin-nonprofits,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
+F08-79,F08,3,Hootsuite / Buffer: notijorat chegirmalari,yozildi,smm-vositalar-nonprofit,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
+F08-80,F08,3,Vimeo va Descript: notijorat chegirmalari,yozildi,video-vositalar-nonprofit,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
+F08-81,F08,3,Linux Professional Institute: akademik hamkor,yozildi,lpi-akademik-hamkor,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
+F08-82,F08,3,ICDL: raqamli savodxonlik sertifikati,yozildi,icdl-raqamli-savodxonlik,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F08-83,F08,3,PepsiCo Foundation,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F09-47,F09,1,International Women's Club of Tashkent (xayriya),navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 23-sikl: qidiruvda rasmiy sahifa chiqmadi"
 F09-48,F09,1,Technovation Girls,yozildi,technovation-girls,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
@@ -680,13 +680,13 @@ F09-50,F09,2,Zonta International,yozildi,zonta-international,,"22-siklda qo'shil
 F09-51,F09,2,Vital Voices,yozildi,vital-voices,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F09-52,F09,2,WomenStrong International,yozildi,womenstrong-international,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F09-53,F09,2,Django Girls (kichik seminar grantlari),yozildi,django-girls,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F09-54,F09,2,One Young World: stipendiyalar,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F09-55,F09,2,Westerwelle Foundation: Young Founders,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F09-56,F09,2,Enactus (Markaziy Osiyo),navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
+F09-54,F09,2,One Young World: stipendiyalar,yozildi,one-young-world-stipendiya,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
+F09-55,F09,2,Westerwelle Foundation: Young Founders,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 24-sikl: faqat yig'uvchi portallar chiqdi"
+F09-56,F09,2,Enactus (Markaziy Osiyo),navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 24-sikl: rasmiy sahifa chiqmadi"
 F09-57,F09,2,Perkins School for the Blind: xalqaro dastur,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F09-58,F09,2,International Disability Alliance,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F09-59,F09,3,Obama Foundation Leaders,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F09-60,F09,3,G20 GLI Youth Ecopreneur Programme,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
+F09-59,F09,3,Obama Foundation Leaders,yozildi,obama-foundation-leaders,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
+F09-60,F09,3,G20 GLI Youth Ecopreneur Programme,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 24-sikl: rasmiy sahifa chiqmadi"
 F10-46,F10,1,ETF Green Skills Award,yozildi,etf-yashil-konikmalar-mukofoti,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F10-47,F10,1,"Yevropa kasbiy ko'nikmalar haftasi mukofoti (VET Excellence, ETF toifasi)",yozildi,etf-kasbiy-talim-mukofoti,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F10-48,F10,2,Princess Sabeeka Global Award (ayollar imkoniyatlari),yozildi,princess-sabeeka-ayollar-mukofoti,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
@@ -704,5 +704,5 @@ F11-56,F11,2,OpenStreetMap Humanitarian Team (HOT) mikrograntlari,navbatda,,,"22
 F11-57,F11,3,Peace Corps (Tinchlik korpusi): O'zbekiston,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F04-63,F04,2,ifa (Germaniya): zivik jamg'armasi va CrossCulture dasturi,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
 F04-64,F04,3,AGIR abcd va ECTI: fransuz faxriy mutaxassislari,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
-F03-61,F03,3,UNESCO UIL: kattalar ta'limi va o'rganuvchi shaharlar,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"
+F03-61,F03,3,UNESCO UIL: kattalar ta'limi va o'rganuvchi shaharlar,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 24-sikl: joriy dastur sahifasi ko'rinmadi"
 F03-62,F03,3,IFC: O'zbekistonda ko'nikma va bandlikka tayyorlik dasturlari,navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan)"

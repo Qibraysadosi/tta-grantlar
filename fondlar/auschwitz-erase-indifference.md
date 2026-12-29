@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 50
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -39,7 +40,7 @@ Butun dunyodagi nodavlat notijorat tashkilotlari (NNT), startaplar, kompaniyalar
 
 ## Nimani moliyalashtiradi va qancha
 
-Asosiy yo'nalishlar: irqchilik, yahudiylarga nafrat, muhojirlarga qarshilik, ayollarga nafrat, jinsiy ozchiliklarni kamsitish. Nogironlik yoki yosh bo'yicha kamsitish ham qabul qilinadi. Jabrlanganlarga bevosita xizmat ko'rsatish moliyalashtirilmaydi.
+Asosiy yo'nalishlar: irqchilik, yahudiylarga nafrat, muhojirlarga qarshilik, ayollarga nafrat, jinsiy ozchiliklarni kamsitish. Nogironlik yoki yosh bo'yicha kamsitish ham qabul qilinadi. Faqat foyda ko'zlovchi, amaliy qo'llanmasiz ilmiy tadqiqot yoki diniy targ'ibot bilan shug'ullanadiganlar qabul qilinmaydi.
 
 Jami 90 000 yevro: bitta 20 000 yevrolik bosh mukofot va yettita 10 000 yevrolik mukofot.
 

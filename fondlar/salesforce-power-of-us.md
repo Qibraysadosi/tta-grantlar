@@ -21,9 +21,10 @@ manbalar:
   - "https://www.salesforce.com/company/power-of-us/?bc=WA"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 70
+moslik_bali: 71
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -67,13 +68,13 @@ Alohida konsepsiya talab qilmaydi: tinglovchilar, ishga joylashtirish va hamkorl
 | Geografiya (15) | 9 | Boshqa mamlakat hujjati nazarda tutilgan, O'zbekiston aytilmagan |
 | Grant hajmi (10) | 9 | Pulsiz litsenziya |
 | Muddat qulayligi (10) | 5 | Muddat yozilmagan |
-| Yutish ehtimoli (10) | 7 | Tanlov yo'q, moslik tekshiruvi bor |
+| Yutish ehtimoli (10) | 8 | Notijorat litsenziya: shart bajarilsa beriladi, tanlov tilga olinmagan |
 | Ariza mehnati (5) | 5 | Onlayn, bir necha soat |
-| **Jami** | **70** | |
+| **Jami** | **71** | |
 
 ## Xavf va cheklovlar
 
 - Sozlash murakkab, pulli maslahatchi kerak bo'lishi mumkin.
-- Shaxsiy ma'lumot xorijiy serverda saqlanadi: mahalliy qonun bo'yicha yurist fikri kerak.
+- Shaxsiy ma'lumot xorijiy serverda saqlanishi mumkin (taxmin): mahalliy qonun bo'yicha yurist fikri kerak.
 
 Aniqlash kerak: O'zbekiston moslik ro'yxatidami; qaysi hujjat qabul qilinadi; o'zbekcha interfeys.

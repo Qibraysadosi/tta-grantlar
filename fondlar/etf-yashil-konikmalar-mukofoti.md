@@ -23,20 +23,21 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 66
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K11]
 ---
 
 ## Qisqacha
-Yevropa ta'lim fondi (ETF, Yevropa Ittifoqi agentligi) yashil ko'nikmalarni rivojlantirgan tashabbuslarni taqdirlaydi. Pul berilmaydi, mukofot tanilishdan iborat. Fond uni har yili o'tkazishini yozgan. 2026-yilgi qabul 27-martda yopilgan, 2027-yilgi e'lon sahifada yo'q.
+Yevropa ta'lim fondi (ETF, Yevropa Ittifoqi agentligi) yashil ko'nikmalarni rivojlantirgan tashabbuslarni taqdirlaydi. Sahifada pul mukofoti ko'rsatilmagan, mukofot tanilishdan iborat. Fond uni har yili o'tkazishini yozgan. 2026-yilgi qabul 27-martda yopilgan, 2027-yilgi e'lon sahifada yo'q.
 
 ## Kim ariza bera oladi
-O'tgan yilgi shartlarda ijtimoiy sheriklar va nodavlat notijorat tashkilotlari (NNT) uchun alohida toifa bor. Kasbiy ta'lim muassasalari, maktablar, ish beruvchilar, bandlik xizmatlari va blogerlar uchun ham toifalar ochilgan. Mamlakatlar ro'yxati sahifada ko'rsatilmagan. Faqat yakunlangan va natijasi bor tashabbus qabul qilinadi.
+O'tgan yilgi shartlarda ijtimoiy sheriklar va zaif guruhlarni yashil o'tishda qo'llaydigan nodavlat notijorat tashkilotlari (NNT) uchun alohida toifa bor. Kasbiy ta'lim muassasalari, maktablar, ish beruvchilar, bandlik xizmatlari va blogerlar uchun ham toifalar ochilgan. Mamlakatlar ro'yxati sahifada ko'rsatilmagan. Faqat yakunlangan va natijasi bor tashabbus qabul qilinadi.
 
 **Mahalliy NNT uchun xulosa: toifa bo'yicha bera oladi; O'zbekiston qatnashishi shu sahifadan tasdiqlanmadi.**
 
 ## Nimani moliyalashtiradi va qancha
-Hech narsani moliyalashtirmaydi. G'olib Yevropa Ittifoqi kanallarida yoritiladi, u haqida film tayyorlanadi, u Yashil hafta va ETF sammitida targ'ib qilinadi hamda mutaxassislar bilan aloqa o'rnatadi. Tabiatni tiklash ishlari uchun qo'shimcha sovrin ham bor.
+Pul ajratilishi yozilmagan. G'olib Yevropa Ittifoqi kanallarida yoritiladi, u haqida film tayyorlanadi, u Yashil hafta va ETF sammitida targ'ib qilinadi hamda mutaxassislar bilan aloqa o'rnatadi. 2026-yilda tabiatni tiklash ishlari uchun qo'shimcha sovrin ham bo'lgan.
 
 ## Qanday ariza beriladi
 1. Onlayn shaklda toifa tanlanadi.
@@ -56,7 +57,7 @@ K11 (yashil ko'nikmalar) mos, lekin hozircha faqat g'oya bo'lsa, ariza berib bo'
 | Mavzu mosligi (30) | 26 | Yashil ko'nikmalar va kasbiy ta'lim |
 | Ariza beruvchi mosligi (20) | 14 | NNT toifasi bor, lekin yakunlangan tashabbus talab qilinadi |
 | Geografiya (15) | 8 | Mamlakatlar ro'yxati ko'rsatilmagan |
-| Grant hajmi (10) | 5 | Pul bermaydigan mukofot |
+| Grant hajmi (10) | 5 | Pul mukofoti ko'rsatilmagan |
 | Muddat qulayligi (10) | 7 | Har yillik, keyingi tur kutiladi |
 | Yutish ehtimoli (10) | 2 | Xalqaro raqobat, natija talab qilinadi |
 | Ariza mehnati (5) | 4 | Qisqa onlayn shakl |

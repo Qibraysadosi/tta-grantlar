@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 46
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K03]
 ---
 
@@ -39,7 +40,7 @@ Vital Voices — yetakchi ayollarni qo'llab-quvvatlovchi AQSh tashkiloti. O'qilg
 
 ## Nimani moliyalashtiradi va qancha
 
-Grant qatnashchining o'z jamoasidagi loyihasini amalga oshirishga berilgan. Summa e'londa yo'q.
+Grant qatnashchining jamoat loyihasini amalga oshirishga berilgan. Summa e'londa yo'q.
 
 ## Qanday ariza beriladi
 

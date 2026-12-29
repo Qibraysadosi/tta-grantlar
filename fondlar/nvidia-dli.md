@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 54
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K06]
 ---
 
 ## Qisqacha
 
-NVIDIA sun'iy intellekt va tezkor hisoblash bo'yicha o'qituvchilarga tayyor o'quv to'plamlari beradi. To'plamlar bepul va o'qituvchiga NVIDIA institutining onlayn materiallari hamda sertifikatidan bepul foydalanish imkonini beradi ([savol-javob sahifasi](https://developer.nvidia.com/educators-faq)). Dastur ishlayapti.
+NVIDIA sun'iy intellekt va tezkor hisoblash bo'yicha o'qituvchilarga tayyor o'quv to'plamlari beradi. To'plamlar bepul va o'qituvchiga NVIDIA institutining onlayn materiallari hamda sertifikatidan bepul foydalanish imkonini beradi ([savol-javob sahifasi](https://developer.nvidia.com/educators-faq)). Sahifa 2023-yil sentabrda chop etilgan; dastur hozir ishlayotgani alohida yozilmagan.
 
 ## Kim ariza bera oladi
 

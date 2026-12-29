@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 66
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K02, K08]
 ---
 
 ## Qisqacha
 
-ElevenLabs sun'iy intellekt yordamida ovoz yaratadigan kompaniya. Dasturi orqali notijorat tashkilotlarga, imkoniyati cheklangan ehtiyojlari bor shaxslarga hamda professor va talabalarga texnologiyasidan bepul foydalanish beradi. Rasmiy sahifada ariza tugmasi turibdi, ammo qabul holati alohida yozilmagan.
+ElevenLabs sun'iy intellekt yordamida ovoz yaratadigan kompaniya. Dasturi orqali notijorat tashkilotlarga, imkoniyati cheklangan ehtiyojlari bor shaxslarga hamda professor va talabalarga texnologiyasidan bepul foydalanish beradi. Dastur yo'nalishlari: ta'lim, sog'liqni saqlash va madaniyat. Rasmiy sahifada ariza tugmasi turibdi, ammo qabul holati alohida yozilmagan.
 
 ## Kim ariza bera oladi
 

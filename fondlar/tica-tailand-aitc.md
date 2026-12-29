@@ -13,11 +13,12 @@ manbalar:
 tekshirilgan: 2026-12-29
 ishonch: orta
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: null
 ---
 
 ## Qisqacha
-Bu Tailand hukumatining qisqa o'quv kurslari: tinglovchilarga o'qish va yashash xarajati qoplanadi, tashkilotga grant berilmaydi.
+Bu Tailand hukumatining qisqa o'quv kurslari: tinglovchilarga o'qish haqi, ayrim mamlakatlar fuqarolariga yo'l va yashash xarajati ham qoplanadi, tashkilotga grant berilmaydi.
 
 ## Kim ariza bera oladi
 2026-yil yo'riqnomasiga ko'ra nomzodni markaziy davlat idorasi ko'rsatadi va kurslar asosan davlat xizmatchilari uchun mo'ljallangan; NNT xodimi yoki mustaqil ariza beruvchi tilga olinmagan. Mahalliy NNT bera olmaydi. O'zbekiston kirishi shu hujjatdan aniqlanmadi (mamlakatlar ro'yxati alohida).

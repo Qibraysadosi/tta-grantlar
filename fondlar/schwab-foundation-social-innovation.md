@@ -14,9 +14,10 @@ manbalar:
 tekshirilgan: 2026-12-29
 ishonch: orta
 holat: mos-emas
+birinchi_tekshiruv: 2026-12-29
 qayta_korish: null
 ---
 
 ## Qisqacha
 
-Bu mukofot tashkilotga emas, yetakchi shaxslarga beriladi (masalan, ijtimoiy korxona yoki notijorat tashkilot asoschisi, rahbari). Buni 2024-yilgi [shartlar hujjati](https://www3.weforum.org/docs/WEF_Schwab_Foundation_Awards_%202024_Definitions_Eligibility.pdf) ko'rsatadi; unda pul mukofoti aytilmagan, g'oliblar uch yillik tarmoq va o'qish dasturiga qo'shiladi. O'zini o'zi ko'rsatish mumkinligi va muddat ochilgan sahifalarda topilmadi; tashkilot rahbari shaxs sifatida nomzod bo'lishi mumkin, lekin sinovdan o'tgan, yetuk yechim talab qilinadi.
+Bu pul granti emas, ijtimoiy innovatsiya uchun tan olish mukofoti. [Tanlov sahifasi](https://www.schwabfound.org:443/selection-process) bo'yicha besh toifaning aksariyati yetakchi shaxslarga mo'ljallangan, jamoaviy toifa esa tashkilotlarni birlashtirgan tuzilmalarga ham beriladi. 2024-yilgi [shartlar hujjati](https://www3.weforum.org/docs/WEF_Schwab_Foundation_Awards_%202024_Definitions_Eligibility.pdf) (bu tekshiruvda qayta ochilmadi) bo'yicha yetuk, sinovdan o'tgan yechim talab qilinadi; assotsiatsiyada bunday yechim borligi ma'lum emas. Nomzodlar qabuli yanvarda ochiladi, saralash martda; o'zini o'zi ko'rsatish mumkinligi sahifada aytilmagan.

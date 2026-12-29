@@ -21,9 +21,10 @@ manbalar:
   - "https://technovationchallenge.org/?p=44835"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 73
+moslik_bali: 72
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K06, K09]
 ---
 
@@ -43,7 +44,7 @@ Hamkorlar yil davomidagi tadbirlar uchun kichik grantga (mini grants) ariza beri
 
 ## Qanday ariza beriladi
 
-1. Saytdagi qiziqish shakli to'ldiriladi. Muddat ko'rsatilmagan.
+1. Saytdagi qiziqish shakli to'ldiriladi. Muddat ko'rsatilmagan. Hamkor o'qitishdan o'tib, kelishuv imzolaydi va jamoalarga kamida 15 o'quvchi yig'ib, ularni nazorat qiladi.
 2. Avgust–noyabrda hamkor va jamoalar tayyorlanadi.
 3. O'quv bosqichi avgustdan aprelgacha davom etadi.
 4. Ishlar may oyida topshiriladi, may–iyunda baholanadi.
@@ -62,12 +63,12 @@ K06 (sun'iy intellekt savodxonligi) va K09 (bolalar to'garaklari) mos: qizlar uc
 |---|---|---|
 | Mavzu mosligi (30) | 26 | Raqamli ko'nikma, qizlar va yoshlar |
 | Ariza beruvchi mosligi (20) | 14 | Ta'lim notijorat tashkilotlari aytilgan; UZTIRA ustavi mosligi ko'rsatiladi |
-| Geografiya (15) | 10 | Mamlakat cheklovi yozilmagan |
+| Geografiya (15) | 9 | Mamlakatlar yozilmagan, O'zbekiston uchun noaniq |
 | Grant hajmi (10) | 5 | Mini grant summasi e'lon qilinmagan |
 | Muddat qulayligi (10) | 7 | Har yili takrorlanadi |
 | Yutish ehtimoli (10) | 6 | Raqobatli grant emas, hamkorlikka qabul |
 | Ariza mehnati (5) | 5 | Qisqa onlayn shakl |
-| **Jami** | **73** | |
+| **Jami** | **72** | |
 
 ## Xavf va cheklovlar
 

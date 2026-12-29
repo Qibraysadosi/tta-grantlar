@@ -21,9 +21,10 @@ manbalar:
   - "https://monday.com/nonprofits/eligibility"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 64
+moslik_bali: 62
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -33,7 +34,7 @@ monday.com vazifa va loyihalarni boshqarish platformasi. Notijorat tashkilotlarg
 
 ## Kim ariza bera oladi
 
-O'z mamlakatida xayriya, notijorat yoki nodavlat tashkilot deb tan olingan va hujjati bor tashkilotlar. Quyidagilar kirmaydi: ta'lim tashkilotlari va ularga aloqador tuzilmalar; savdo va biznes uyushmalari; a'zolariga foyda keltiradigan jamiyatlar; kasalxonalar; siyosiy faoliyat bilan shug'ullanuvchilar; kamsituvchi tashkilotlar; mustaqil boshqaruvi yo'q davlat tuzilmalari. Yakuniy qarorni kompaniyaning o'zi qabul qiladi.
+O'z mamlakatida xayriya, notijorat yoki nodavlat tashkilot deb tan olingan va hujjati bor tashkilotlar. Quyidagilar kirmaydi: ta'lim tashkilotlari va ularga aloqador tuzilmalar; savdo va biznes uyushmalari; a'zolariga foyda keltiradigan jamiyatlar; kasalxonalar; iqtisodiy rivojlanish tashkilotlari; sport tashkilotlari; siyosiy faoliyat bilan shug'ullanuvchilar; kamsituvchi tashkilotlar; mustaqil boshqaruvi yo'q davlat tuzilmalari.
 
 **Mahalliy NNT uchun xulosa: noaniq. Assotsiatsiya ta'limga aloqador tashkilot deb baholanishi mumkin. Hamkor o'quv markazi ta'lim tashkiloti sifatida ariza bera olmaydi.**
 
@@ -65,12 +66,12 @@ Alohida konsepsiyaga bog'lanmaydi: bu ichki boshqaruv vositasi. 10 ta bepul o'ri
 |---|---|---|
 | Mavzu mosligi (30) | 18 | NNT boshqaruvini kuchaytirish — bitta yo'nalish |
 | Ariza beruvchi mosligi (20) | 8 | Ta'limga aloqador tashkilotlar chiqarilgan |
-| Geografiya (15) | 11 | Qat'iy mamlakat ro'yxati yo'q |
+| Geografiya (15) | 9 | Mamlakatlar ro'yxati sahifada yo'q, O'zbekiston uchun noaniq |
 | Grant hajmi (10) | 9 | Pulsiz litsenziya |
 | Muddat qulayligi (10) | 9 | Muddat ko'rsatilmagan, ariza istalgan payt |
 | Yutish ehtimoli (10) | 4 | Istisno qoidasi tufayli rad etilishi mumkin |
 | Ariza mehnati (5) | 5 | Onlayn shakl |
-| **Jami** | **64** | |
+| **Jami** | **62** | |
 
 ## Xavf va cheklovlar
 

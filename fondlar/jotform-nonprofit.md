@@ -21,15 +21,16 @@ manbalar:
   - "https://www.jotform.com/nonprofit/nonprofit-discount/"
 tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 55
+moslik_bali: 57
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
 ## Qisqacha
 
-Jotform onlayn shakl (anketa) yaratish xizmati. Kompaniyaning rasmiy blogida notijorat tashkilotlarga pullik tariflarga 50% chegirma borligi yozilgan. Batafsil shartlar beriladigan narx sahifasi ochilmadi.
+Jotform onlayn shakl (anketa) yaratish xizmati. Kompaniyaning rasmiy blogida notijorat tashkilotlarga pullik tariflarga 50% chegirma borligi yozilgan (maqola 2026-yil 28-iyunda yangilangan). Batafsil shartlar beriladigan narx sahifasi ochilmadi.
 
 ## Kim ariza bera oladi
 
@@ -59,7 +60,7 @@ Topilmadi.
 
 ## UZTIRA uchun
 
-Alohida konsepsiyaga bog'lanmaydi, yordamchi vosita. Ro'yxatga olish shakllari uchun bepul muqobillar ham bor, shuning uchun pullik tarif kerakligini avval baholash kerak.
+Alohida konsepsiyaga bog'lanmaydi, yordamchi vosita. Ro'yxatga olish shakllari uchun bepul muqobillar ham bor (taxmin), shuning uchun pullik tarif kerakligini avval baholash kerak.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
@@ -68,14 +69,14 @@ Alohida konsepsiyaga bog'lanmaydi, yordamchi vosita. Ro'yxatga olish shakllari u
 | Geografiya (15) | 7 | Mamlakatlar haqida ma'lumot yo'q |
 | Grant hajmi (10) | 7 | Faqat chegirma, to'lov talab qilinadi |
 | Muddat qulayligi (10) | 5 | Muddat ko'rsatilmagan |
-| Yutish ehtimoli (10) | 6 | Odatiy tijoriy chegirma, tanlov ko'rinmaydi |
+| Yutish ehtimoli (10) | 8 | Notijorat chegirmasi, tanlov tilga olinmagan |
 | Ariza mehnati (5) | 5 | Onlayn ariza |
-| **Jami** | **55** | |
+| **Jami** | **57** | |
 
 ## Xavf va cheklovlar
 
 - Manba blog maqolasi, rasmiy shartlar hujjati emas.
 - O'zbekistondan to'lov qilish imkoni tekshirilmagan.
-- Shaxsiy ma'lumot yig'ilsa, saqlash joyi bo'yicha qonun talablari bor.
+- Shaxsiy ma'lumot yig'ilsa, saqlash joyi bo'yicha qonun talablari bo'lishi mumkin (yurist bilan tekshirilsin).
 
 Aniqlash kerak: kim qatnasha oladi; tariflar va narx; hujjatlar; tekshiruv tartibi; muddat.

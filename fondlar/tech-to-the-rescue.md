@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 72
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K04]
 ---
 
@@ -41,15 +42,15 @@ Har qanday hajmdagi, faoliyat sohasidagi va istalgan mamlakatda qonuniy ro'yxatd
 
 Pul berilmaydi, dasturlash va texnik yordam beriladi. Ko'p loyihalar butunlay bepul. Juda murakkab loyihada kompaniya boshlang'ich ishlaydigan versiyani bepul qilib, keyingi imkoniyatlarni chegirma bilan taklif qilishi mumkin; byudjet boshida kelishiladi.
 
-Hamkor odatda buyurtma asosida dastur yozadigan kompaniya bo'ladi. Tayyor yechim yetarli bo'lsa, undan foydalanilishi mumkin. Loyihada aniq maqsad, kutilayotgan natija va texnik talablar bo'lishi kerak.
+Hamkor odatda buyurtma asosida dastur yozadigan kompaniya bo'ladi. Tayyor yechim yetarli bo'lsa, undan foydalanilishi mumkin. Shaklda loyiha tafsiloti, texnik talablar, kutilayotgan ta'sir va keyingi texnik xizmat ehtiyoji so'raladi.
 
 ## Qanday ariza beriladi
 
 1. Saytda ro'yxatdan o'tiladi.
 2. Elektron pochtaga kelgan havola orqali loyiha shakli to'ldiriladi.
-3. Tashkilot va loyiha tekshiriladi (5 ish kunigacha).
+3. Tashkilot tekshiriladi (5 ish kunigacha), so'ng texnik guruh loyihani ko'rib chiqadi.
 4. Mos kompaniya topiladi.
-5. Kompaniya bilan uchrashuv; xohlansa kelishuv imzolanadi.
+5. Kompaniya bilan uchrashuv; kelishuv imzolash tavsiya etiladi, majburiy emas.
 
 Shakl ingliz tilida to'ldiriladi va texnik hamkor bilan ishlaydigan inglizcha biladigan xodim kerak. Hamkor topish o'rtacha 2 dan 10 haftagacha davom etadi. Muddat (deadline) ko'rsatilmagan.
 
@@ -75,7 +76,8 @@ K01 (kasbga o'qitish va ishga joylashtirish) va K04 («Hamkorlik maydoni») uchu
 ## Xavf va cheklovlar
 
 - Mos kompaniya topilmasligi mumkin.
-- Tizimni keyin yuritish va server xarajati tashkilot zimmasida qolishi mumkin (taxmin).
+- Uzoq muddatli texnik xizmat hamkorga bog'liq, hamma kompaniya ham bermaydi; server xarajati tashkilotda qolishi mumkin (taxmin).
+- Kodga egalik kelishuvda belgilanadi.
 - Qatnashchilarning shaxsiy ma'lumotlari bo'yicha qonun talablari hisobga olinishi kerak.
 
-Aniqlash kerak: hozir yangi ariza qabul qilinayotgani; dasturlar to'lqinlar bo'yicha o'tkazilishi; kod egaligi va keyingi texnik xizmat shartlari.
+Aniqlash kerak: hozir yangi ariza qabul qilinayotgani; dasturlar to'lqinlar bo'yicha o'tkazilishi.

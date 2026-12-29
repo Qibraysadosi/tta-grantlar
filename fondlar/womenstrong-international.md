@@ -24,17 +24,18 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 52
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K03]
 ---
 
 ## Qisqacha
 
-WomenStrong International ayollar boshqaradigan tashkilotlarni moliyalaydi va ularga salohiyat bo'yicha ko'mak beradi. Sahifaga ko'ra, hozir 17 mamlakatda 19 hamkori bor va geografik cheklov qo'ymaydi ([savol-javob](https://www.womenstrong.org/about/faq/)).
+WomenStrong International ayollar boshqaradigan tashkilotlarni moliyalaydi va ularga salohiyat bo'yicha ko'mak beradi. 2024-yil oktabrda yangilangan sahifaga ko'ra, 17 mamlakatda 19 hamkori bor va geografik cheklov qo'ymaydi ([savol-javob](https://www.womenstrong.org/about/faq/)).
 
 ## Kim ariza bera oladi
 
-Hamkorlar asosan taklif bilan tanlanadi: tashkilot vaqti-vaqti bilan ayollar boshqaradigan tashkilotlardan o'zi haqida ma'lumot so'raydi, mos kelsa bog'lanadi. Ochiq so'rov bo'lganda ijtimoiy tarmoqlarda e'lon qiladi va saytga qisqa shakl qo'yadi; uni istalgan qiziqqan tashkilot to'ldirishi mumkin. Hamkorlar sahifasida ular shahar sharoitidagi, quyidan o'sib chiqqan, ayollar boshqaradigan tashkilotlar deb ta'riflangan ([hamkorlar](https://www.womenstrong.org/?p=4566)).
+Hamkorlar asosan taklif bilan tanlanadi: tashkilot vaqti-vaqti bilan ayollar boshqaradigan tashkilotlardan o'zi haqida ma'lumot so'raydi, mos kelsa bog'lanadi. Ariza talab qilinmaydi, lekin qiziqqan tashkilot uchun saytda qisqa shakl borligi aytilgan; ma'lumot so'rovlari ijtimoiy tarmoqlarda e'lon qilinadi. Hamkorlar sahifasida ular shahar sharoitidagi, quyidan o'sib chiqqan, ayollar boshqaradigan tashkilotlar deb ta'riflangan ([hamkorlar](https://www.womenstrong.org/?p=4566)).
 
 **Mahalliy NNT uchun xulosa: noaniq; rahbariyati ayollardan iborat bo'lmasa, mos kelmasligi mumkin.**
 
@@ -44,7 +45,7 @@ Yo'nalishlar: ayollarning iqtisodiy xavfsizligi, qizlar ta'limi, ayollar salomat
 
 ## Qanday ariza beriladi
 
-Hozir ochiq shakl borligi ko'rinmadi. Loyiha taklifi talab qilinmaydi: moslik suhbat orqali aniqlanadi. Kuzatish uchun tashkilotning e'lonlariga qarash kerak.
+Qisqa shakl hozir ochiqligi tekshirilmadi. Loyiha taklifi talab qilinmaydi: moslik suhbat orqali aniqlanadi. Kuzatish uchun tashkilotning e'lonlariga qarash kerak.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 

@@ -14,7 +14,7 @@ valyuta: null
 hamkor_moliya: "so'rovchi xarajatlarni moliyaviy imkoniyatiga qarab ko'taradi"
 muddat_turi: noaniq
 keyingi_muddat: null
-ariza_tili: [en, ru]
+ariza_tili: [en, ru, fr, es, pt]
 ariza_usuli: "onlayn shakl yoki qog'oz shakl"
 royxatdan_otish: null
 manbalar:
@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 46
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01]
 ---
 

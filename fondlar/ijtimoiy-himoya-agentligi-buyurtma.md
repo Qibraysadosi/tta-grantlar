@@ -1,77 +1,85 @@
 ---
-nomi: "Ijtimoiy himoya milliy agentligi: ijtimoiy xizmat uchun buyurtma"
-nomi_asl: "Ijtimoiy himoya milliy agentligi, ijtimoiy xizmatlar («Ijtimoiy ish to'g'risida»gi O'RQ-1159-son Qonun)"
+nomi: "Ijtimoiy himoya milliy agentligi: NNTlarga ijtimoiy buyurtma"
+nomi_asl: "Ijtimoiy himoya milliy agentligi, davlat ijtimoiy buyurtmasi tanlovlari («Inson» ijtimoiy xizmatlar markazlari)"
 toifa: F01
 turi: ijtimoiy-buyurtma
 mamlakat: "O'zbekiston"
-sayt: "https://www.lex.uz/uz/docs/-8346774"
-yonalishlar: [nogironlik, fuqarolik-jamiyati]
+sayt: "https://ihma.uz/uz/news-category/ijtimoiy-himoya-milliy-agentligi-xususiy-sektor-vakillari-uchun-davlat-buyurtmasini-elon-qiladi/"
+yonalishlar: [nogironlik, raqamli, yoshlar, fuqarolik-jamiyati]
 geografiya_mos: ha
-ariza_beruvchi_mos: noaniq
+ariza_beruvchi_mos: ha
 grant_min: null
-grant_max: null
-valyuta: null
+grant_max: 1728000000
+valyuta: UZS
 hamkor_moliya: null
 muddat_turi: noaniq
 keyingi_muddat: null
-ariza_tili: [noaniq]
-ariza_usuli: null
-royxatdan_otish: "vakolatli organ akkreditatsiyasi va ijtimoiy xizmat ko'rsatuvchilar reyestri (Qonun, 21–22-moddalar)"
+ariza_tili: [uz]
+ariza_usuli: "davlat xaridlari elektron tizimidagi lot orqali (e'londa ko'rsatilgan); tashabbusli loyiha — bevosita organga"
+royxatdan_otish: "davlat xaridlari elektron tizimida; ijtimoiy xizmat ko'rsatilsa, akkreditatsiya va reyestr ham (Qonun, 21–22-moddalar)"
 manbalar:
+  - "https://ihma.uz/uz/news-category/ijtimoiy-himoya-milliy-agentligi-xususiy-sektor-vakillari-uchun-davlat-buyurtmasini-elon-qiladi/"
+  - "https://ihma.uz/uz/news/eng-faol-ijtimoiy-xodim-korik-tanlovi-tashkil-etiladi-copy-49/"
   - "https://www.lex.uz/uz/docs/-8346774"
+  - "https://lex.uz/uz/docs/-7215989"
   - "https://lex.uz/docs/-8491822"
   - "https://lex.uz/uz/docs/-7083841"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
-moslik_bali: 49
-mehnat_hajmi: yuqori
-holat: tekshirildi
-birinchi_tekshiruv: 2026-12-22
-konsepsiyalar: [K02]
+moslik_bali: 71
+mehnat_hajmi: orta
+holat: yangi
+konsepsiyalar: [K02, K09, K06]
 ---
 
 ## Qisqacha
 
-[«Ijtimoiy ish to'g'risida»gi Qonun](https://www.lex.uz/uz/docs/-8346774) (O'RQ-1159, 2026-yil 23-iyuldan kuchda) ijtimoiy xizmatni nodavlat notijorat tashkiloti (NNT) ham ko'rsatishini nazarda tutadi. Lekin Ijtimoiy himoya milliy agentligining NNTlar uchun buyurtmasi, narxi yoki tanlovi topilmadi.
+Ijtimoiy himoya milliy agentligi nodavlat notijorat tashkilotlariga (NNT) aynan biz qiladigan ishni buyurtma qilgan: Samarqand viloyatidagi «Inson» ijtimoiy xizmatlar markazlarida axborot texnologiyalari (IT) kurslari, bir yilga 1 mlrd 728 mln so'm ([e'lon](https://ihma.uz/uz/news-category/ijtimoiy-himoya-milliy-agentligi-xususiy-sektor-vakillari-uchun-davlat-buyurtmasini-elon-qiladi/)). Sanasi ko'rinmadi, sahifa hozir ochilmaydi, demak eski e'lon. 2027-yil uchun yangi tanlov topilmadi.
 
 ## Kim ariza bera oladi
 
-- NNT qonunning 11-, 17- va 21-moddalarida nomma-nom aytilgan. 17-modda NNT davlat ijtimoiy buyurtmasi, subsidiyasi va grantini olishini tilga oladi.
-- Shart ikkita: vakolatli organ akkreditatsiyasi va ijtimoiy xizmat ko'rsatuvchilar reyestri (21–22-moddalar). Tartibni Vazirlar Mahkamasi belgilaydi.
+- E'londagi ustuvor yo'nalish: NNT va fuqarolik jamiyatining boshqa institutlari bilan hamkorlik, imkoniyati cheklangan bolalarni qo'llab-quvvatlash. So'ralgan hujjatlar: namunaviy ariza, buyurtmani bajarish tavsifi va smetasi, ro'yxatdan o'tganlik guvohnomasi nusxasi.
+- [«Ijtimoiy ish to'g'risida»gi Qonun](https://www.lex.uz/uz/docs/-8346774) (O'RQ-1159, 2026-yil 23-iyuldan kuchda) NNT davlat ijtimoiy buyurtmasi, subsidiyasi va grantini olishini tilga oladi (17-modda). Ijtimoiy xizmat ko'rsatish uchun akkreditatsiya va reyestr kerak (21–22-moddalar): o'quv kursi bunday xizmatga kiradimi, noma'lum.
 
-**Mahalliy NNT uchun xulosa: noaniq.** Qonunda NNT bor, akkreditatsiya tartibi va e'lon esa topilmadi.
+**Mahalliy NNT uchun xulosa: ha, tanlov e'lon qilinsa.**
 
 ## Nimani moliyalashtiradi va qancha
 
-- **Summa:** ko'rsatilmagan. Manbalar ro'yxatida davlat byudjeti, byudjetdan tashqari mablag', xizmat daromadi va xayriya bor (31-modda).
-- **Yillik buyurtma:** ijtimoiy xizmatlar vazirlik va idoralar har yili NNTlar uchun tanlov o'tkazadigan sohalar qatorida ([PF-124, 7-band](https://lex.uz/uz/docs/-7083841)).
-- **2026-yil 17-sentabrdagi 493-son qaror NNTga mablag' ajratmaydi.** U agentlik muassasalariga pullik xizmat ko'rsatish, mahsulot sotish va binoni ijaraga berish yo'lini kengaytiradi ([matn](https://lex.uz/docs/-8491822)). Unda bo'sh binoni kasbga o'qitish uchun ijaraga berish va nodavlat yuridik shaxsga 0,25 koeffitsiyent ham bor (nizom, 18–19-bandlar; bir marta o'qilgan): hamkor markazga foydali bo'lishi mumkin.
+| Buyurtma | Summa | Muddat |
+|---|---|---|
+| Samarqand viloyati «Inson» markazlarida IT kurslari ([e'lon](https://ihma.uz/uz/news-category/ijtimoiy-himoya-milliy-agentligi-xususiy-sektor-vakillari-uchun-davlat-buyurtmasini-elon-qiladi/)) | 1 mlrd 728 mln so'm | 1 yil |
+| Ijtimoiy himoya tizimiga zamonaviy xizmatlarni joriy etish ([e'lon](https://ihma.uz/uz/news/eng-faol-ijtimoiy-xodim-korik-tanlovi-tashkil-etiladi-copy-49/)), Ijtimoiy himoya davlat jamg'armasidan | 1 253,68 mln so'm | 2024-yil 25-avgust – 31-dekabr |
+
+- **Hamrohlik xizmati:** [PQ-389](https://lex.uz/uz/docs/-7215989) (2024-yil 8-noyabr, 2026-yil aprelda o'zgartirilgan) 3-bandi nogironligi bor odamni sport joyiga olib borib-kelishni NNT va ko'ngillilarga ijtimoiy buyurtma bilan topshirishni nazarda tutadi.
+- Ijtimoiy xizmatlar vazirlik va idoralar har yili NNTlar uchun tanlov o'tkazadigan sohalar qatorida ([PF-124, 7-band](https://lex.uz/uz/docs/-7083841)).
+- 2026-yil 17-sentabrdagi 493-son qaror NNTga pul ajratmaydi, lekin agentlikning bo'sh binosini kasbga o'qitish uchun ijaraga berishni nazarda tutadi ([matn](https://lex.uz/docs/-8491822), nizom, 18–19-bandlar).
 
 ## Qanday ariza beriladi
 
-Agentlik e'loni topilmadi. Umumiy yo'l ikkita: davlat xaridlari elektron tizimidagi buyurtma tanlovi ([tartib](../huquqiy/davlat-grantlari-tartibi.md)) yoki [tashabbusli loyiha](tashabbusli-loyiha-davlat-organi.md).
+Ikki yo'l: davlat xaridlari elektron tizimidagi lot ([tartib](../huquqiy/davlat-grantlari-tartibi.md)) yoki e'lon kutmasdan [tashabbusli loyiha](tashabbusli-loyiha-davlat-organi.md), 440 mln so'mgacha.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-Topilmadi.
+G'oliblar topilmadi.
 
 ## UZTIRA uchun
 
-Moslik kuchsiz. Eng yaqini — K02 (nogironligi bor yoshlar), lekin u o'qitish loyihasi. O'qilgan hujjatlarda kasbga o'qitish NNT ko'rsatadigan ijtimoiy xizmat sifatida belgilanmagan. Xizmat turlarini qonun emas, Vazirlar Mahkamasi belgilaydi (29-modda): kasbga o'qitish bor-yo'qligi o'sha ro'yxatdan ko'rinadi. Arizani assotsiatsiyaning o'zi beradi, demak akkreditatsiyadan ham u o'tishi kerak bo'ladi.
+«Inson» markazi har tumanda bor, demak xona va odamlar tayyor. Taklif: Toshkent viloyatining bir nechta markazida nogironligi bor bolalar va yoshlarga IT va sun'iy intellekt darslari (K02, K09, K06). Darsni hamkor markaz o'tsa, rais bilan bog'liqlik ochiq yoziladi.
 
 | Mezon | Ball | Dalil |
 |---|---|---|
-| Mavzu mosligi (30) | 13 | Nogironlik va bandlik qonunda bor, kasbga o'qitish NNT xizmati sifatida yo'q |
-| Ariza beruvchi mosligi (20) | 8 | NNT aytilgan, akkreditatsiya tartibi noma'lum |
-| Geografiya (15) | 15 | O'zbekiston qonuni |
-| Grant hajmi (10) | 5 | Hajm e'lon qilinmagan |
-| Muddat qulayligi (10) | 3 | Muddat noaniq |
-| Yutish ehtimoli (10) | 4 | Avval akkreditatsiya va reyestr kerak |
-| Ariza mehnati (5) | 1 | Akkreditatsiya va to'liq loyiha |
-| **Jami** | **49** | |
+| Mavzu mosligi (30) | 26 | «Inson» markazlarida IT kurslari, nogironligi bor bolalar |
+| Ariza beruvchi mosligi (20) | 16 | NNT ustuvor yo'nalishda aytilgan; akkreditatsiya kerakligi noma'lum |
+| Geografiya (15) | 15 | O'zbekiston |
+| Grant hajmi (10) | 5 | bitta buyurtma 1,2–1,7 mlrd so'm: tajribamizga katta |
+| Muddat qulayligi (10) | 3 | yangi e'lon topilmadi |
+| Yutish ehtimoli (10) | 4 | tajriba kam, birinchi buyurtma hisoboti qabul qilinmagan |
+| Ariza mehnati (5) | 2 | tavsif, smeta va elektron xarid tizimi |
+| **Jami** | **71** | |
 
 ## Xavf va cheklovlar
 
-Hozir topshiradigan ariza yo'q. Akkreditatsiyaga vaqt sarflashdan oldin agentlikda NNTlar uchun buyurtma borligini bilish kerak.
+- Ikkala e'lonning faqat qidiruvda chiqqan matni ko'rildi, sahifalar ochilmaydi: shartlar hozir boshqacha bo'lishi mumkin.
+- Davlat buyurtmasi hisoboti yopilmagan tashkilotga yangi buyurtma berilishi noaniq.
 
-Aniqlash kerak: akkreditatsiya shartlari va narxi; reyestr qayerda yuritiladi; agentlikning NNTlar uchun buyurtmalari, summasi va muddati; xizmat turlari ro'yxati; 2027-yil 1-yanvar sanali tahrirda nima o'zgarishi (qonunning 46–48-moddalari o'qilmagan).
+Aniqlash kerak: 2027-yilda buyurtma bormi va qayerda e'lon qilinadi; Toshkent viloyati boshqarmasida mablag' bormi; o'quv kursi uchun akkreditatsiya kerakmi; Samarqanddagi buyurtmani kim yutgan.

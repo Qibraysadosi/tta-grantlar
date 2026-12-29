@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 70
 mehnat_hajmi: past
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -31,12 +32,12 @@ konsepsiyalar: []
 Acumen Academy ijtimoiy tashabbuskorlar uchun o'zi mustaqil o'qiladigan onlayn kurslar beradi. Bu grant emas, bilim resursi. Platforma ishlayapti, lekin ayrim kurslar yopilayotgani yozilgan.
 
 ## Kim ariza bera oladi
-Kurslarga shaxslar o'zi yoziladi. Mamlakat cheklovi savol-javob sahifasida ko'rinmaydi. Alohida stipendiya dasturi (Fellowship) kamida 5 yillik ish tajribasini va mintaqaga qarab ingliz yoki ispan tilini talab qiladi.
+Kurslarga shaxslar o'zi yoziladi. Mamlakat cheklovi savol-javob sahifasida ko'rinmaydi. Alohida yetakchilik dasturi (Fellowship) ijtimoiy korxona (notijorat ham) rahbarlariga mo'ljallangan, kamida 5 yillik ish tajribasini va mintaqaga qarab ingliz yoki ispan tilini talab qiladi.
 
 **Mahalliy NNT uchun xulosa: xodimlar shaxsan o'qiy oladi.**
 
 ## Nimani moliyalashtiradi va qancha
-Pul bermaydi. Kursga yozilishda to'lov summasini o'zingiz kiritasiz va nol yozish mumkin. Tezlashtirish (akselerator) dasturlari to'liq moliyalashtirilgan va bepul. Fellowship xarajatlari ko'rsatilmagan.
+Pul bermaydi. Kursga yozilishda to'lov summasini o'zingiz kiritasiz va nol yozish mumkin. Notijorat tashkilot va ijtimoiy korxonalardagi tashabbuskorlar uchun tezlashtirish (akselerator) dasturlari to'liq moliyalashtirilgan va bepul. Fellowship xarajatlari ko'rsatilmagan.
 
 ## Qanday ariza beriladi
 1. Saytda hisob ochiladi va kurs tanlanadi.
