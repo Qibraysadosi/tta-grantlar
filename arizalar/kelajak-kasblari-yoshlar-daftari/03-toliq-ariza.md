@@ -60,7 +60,7 @@ Aynan 18–30 yosh bo'yicha rasmiy raqam topilmadi, eng yaqin yosh oralig'i olin
 
 Eng ko'p tanlangan kurs birinchi ochiladi. Zaxira yo'nalish — buxgalteriya: tuman shuni so'rasa, pasporti alohida yoziladi.
 
-**Narx qanday chiqdi.** Bitta guruh markazga taxminan 34,4 mln so'mga tushadi. 15 o'rindan 12 tasiga to'lansa ham xarajat qoplanadigan, soliq va kechikish uchun 10 foiz qoladigan narx olindi. Rejadagi 80 foiz davomatda tushum 39,6 mln, markazda soliqdan oldin 5,2 mln so'm qoladi; hamma har kuni kelsa (eng yaxshi holat) — 15,1 mln ([hisob](05-byudjet.md)). Shu kursning oddiy pullik narxidan ko'p so'ralmaydi. Dasturda bir yoshga o'rtacha 2,3 mln so'm sarflangan (56,7 mlrd so'm ÷ 25 ming yosh, 2025-yil marti holati; kurslar necha oylik bo'lgani bizga ma'lum emas). Bizda bir yoshga xarajat ham 2,3 mln so'm, narx esa 3,3 mln: oradagi 1 mln — qoldirilgan darslar, soliq, kechikkan to'lov zaxirasi va markaz foydasi. Haq faqat kelgan kunga yozilgani uchun rejadagi 80 foiz davomatda bir yoshga amalda 2,64 mln so'm chiqadi (TAXMINIY).
+**Narx qanday chiqdi.** Bitta guruh markazga taxminan 34,4 mln so'mga tushadi. 15 o'rindan 12 tasiga to'lansa ham xarajat qoplanadigan, soliq va kechikish uchun 10 foiz qoladigan narx olindi. Rejadagi 80 foiz davomatda tushum 39,6 mln, markazda soliqdan oldin 5,2 mln so'm qoladi; hamma har kuni kelsa (eng yaxshi holat) — 15,1 mln ([hisob](05-byudjet.md)). Tayyorgarlik va kursdan keyingi oylarda hisobga kirmagan ish vaqti ham shu farqdan qoplanadi. Shu kursning oddiy pullik narxidan ko'p so'ralmaydi. Dasturda bir yoshga o'rtacha 2,3 mln so'm sarflangan (56,7 mlrd so'm ÷ 25 ming yosh, 2025-yil marti holati; kurslar necha oylik bo'lgani bizga ma'lum emas). Bizda bir yoshga xarajat ham 2,3 mln so'm, narx esa 3,3 mln: oradagi 1 mln — qoldirilgan darslar, soliq, kechikkan to'lov zaxirasi va markaz foydasi. Haq faqat kelgan kunga yozilgani uchun rejadagi 80 foiz davomatda bir yoshga amalda 2,64 mln so'm chiqadi (TAXMINIY).
 
 [EGASI TO'LDIRADI: markaz rahbari guruhdan ortib qoladigan pulga chegara qo'yishga rozimi. Rozi bo'lsagina shu yerga gap qo'shiladi (matni 06, 6-bo'limda), rozi bo'lmasa, bu belgi o'chiriladi]
 
@@ -73,7 +73,7 @@ Eng ko'p tanlangan kurs birinchi ochiladi. Zaxira yo'nalish — buxgalteriya: tu
 
 ## 7. Kursdan keyin
 
-- Kurs boshlanguncha beshta kichik biznes yoki tashkilotdan yozma rozilik olinadi. Yoshlar uch kishidan bo'lib, yakuniy ishni shular uchun qiladi. Rozilik xatida biznes ikki narsani belgilaydi: yaxshi chiqqan ishga haq to'lashni ko'rib chiqadimi va keyingi oyda yana buyurtma berishi mumkinmi. Bu majburiyat emas; «ha» deganlar soni 30-iyundagi hisobotga yoziladi.
+- Kurs boshlanguncha beshta kichik biznes yoki tashkilotdan yozma rozilik olinadi. Yoshlar uch kishidan bo'lib, yakuniy ishni shular uchun qiladi. Jamoa bitta buyurtmachi bilan ishlaydi, lekin har yosh o'z qismini (bittadan video, hujjat yoki postlar to'plami) alohida topshiradi va tushuntiradi; 71 ball shu qismga qo'yiladi. Rozilik xatida biznes ikki narsani belgilaydi: yaxshi chiqqan ishga haq to'lashni ko'rib chiqadimi va keyingi oyda yana buyurtma berishi mumkinmi. Bu majburiyat emas; «ha» deganlar soni 30-iyundagi hisobotga yoziladi.
 - Kursdan keyin sakkiz hafta, haftada ikki soat ochiq ustaxona: yosh o'z buyurtmasi bilan keladi, o'qituvchi yordam beradi.
 - Yollanib ishlamoqchi bo'lganlar rezyume tayyorlaydi va vakansiyalar portalidan foydalanadi.
 - 3 va 6 oydan keyin har bitiruvchiga qo'ng'iroq qilinadi.
@@ -138,7 +138,7 @@ Uchala kurs bir xil tuzilgan: haftada uch kun, uch soatdan. 84 soat — kasbning
 
 *Slaydda:* o'qituvchilar «M7» · xona «M8» · jihoz «M9»
 
-Darsni shu kasbda pul topayotgan odam o'tadi. Har o'qituvchidan uch narsa talab qilinadi: kamida ikki yillik ish tajribasi, uchta tayyor ishi va ochiq sinov darsi. Bizning o'qituvchilar: «M7». Xonalarimiz: «M8». Jihozimiz: «M9». Guruhda 15 kishidan ko'p bo'lmaydi: o'qituvchi har darsda har bir yoshning ishini ko'rib, xatosini aytib ulguradi. Telefoni mos kelmagan yoshga mashg'ulot vaqtida telefon beramiz. Ikki o'rin nogironligi bor yoshlarga ajratilgan: dars zinasiz kiriladigan xonada yoki ko'chma rampa bilan o'tadi, yordamchi vositaga hisobda pul ajratilgan. O'qituvchi kasal bo'lsa, dars qolib ketmaydi: har kursga o'rnini bosadigan ikkinchi o'qituvchi oldindan kelishiladi. Kengash a'zolari istagan dars kuni, ogohlantirmasdan kelib ko'rishi mumkin.
+Darsni shu kasbda pul topayotgan odam o'tadi. Har o'qituvchidan uch narsa talab qilinadi: kamida ikki yillik ish tajribasi, uchta tayyor ishi va ochiq sinov darsi. Bizning o'qituvchilar: «M7». Xonalarimiz: «M8». Jihozimiz: «M9». Taklifimiz — 15 kishilik guruh: o'qituvchi har darsda har bir yoshning ishini ko'rib, xatosini aytib ulguradi. Telefoni mos kelmagan yoshga mashg'ulot vaqtida telefon beramiz. Ikki o'rin nogironligi bor yoshlarga ajratilgan: dars zinasiz kiriladigan xonada yoki ko'chma rampa bilan o'tadi, yordamchi vositaga hisobda pul ajratilgan. O'qituvchi kasal bo'lsa, dars qolib ketmaydi: har kursga o'rnini bosadigan ikkinchi o'qituvchi oldindan kelishiladi. Kengash a'zolari istagan dars kuni, ogohlantirmasdan kelib ko'rishi mumkin.
 
 ### 5-slayd. Kursdan keyin
 
@@ -156,7 +156,7 @@ Bu yerda gap davlat puli haqida, shuning uchun davomatni alohida aytaman. Har da
 
 *Slaydda:* chegara 1 760 000 · biz so'raymiz 1 100 000 · haq faqat kelgan kunga · guruh xarajati 34,4 mln so'm (TAXMINIY)
 
-Endi narx. Qaror bir yoshga oyiga 1 million 760 ming so'mgacha ruxsat beradi. Biz 1 million 100 ming so'rayapmiz, uch oyga 3 million 300 ming. Lekin haq faqat yosh kelgan kunga yoziladi: rejadagi 80 foiz davomatda bir yoshga 2 million 640 ming so'm chiqadi. Dasturda 2025-yil martigacha o'rtacha 2 million 300 ming ketgan. Bizda bir yoshga xarajat ham shuncha, ustidagisi soliq, kechikkan to'lov zaxirasi va markaz foydasi. Guruh markazga 34 million 400 ming so'm atrofida tushadi, reja bo'yicha soliqdan oldin 5 million qoladi. Hamma har kuni kelsa, 15 million qoladi, davomat 70 foizdan tushsa, zarar qilamiz. Shu kursni pullik o'qiydigan odamdan olinadigan narxdan ko'p so'ramaymiz. Arzonroq kerak bo'lsa, guruhni 20 kishilik qilamiz: narx oyiga 850 mingga tushadi, lekin har yoshga mashq vaqti kamayadi.
+Endi narx. Qaror bir yoshga oyiga 1 million 760 ming so'mgacha ruxsat beradi. Biz 1 million 100 ming so'rayapmiz, uch oyga 3 million 300 ming. Lekin haq faqat yosh kelgan kunga yoziladi: rejadagi 80 foiz davomatda bir yoshga 2 million 640 ming so'm chiqadi. Dasturda 2025-yil martigacha o'rtacha 2 million 300 ming ketgan. Bizda bir yoshga xarajat ham shuncha, ustidagisi soliq, kechikkan to'lov zaxirasi va markaz foydasi. Guruh markazga 34 million 400 ming so'm atrofida tushadi, reja bo'yicha soliqdan oldin 5 million qoladi. Hamma har kuni kelsa, 15 million qoladi, davomat 70 foizdan tushsa, zarar qilamiz. Shu kursni pullik o'qiydigan odamdan olinadigan narxdan ko'p so'ramaymiz. Arzonroq kerak bo'lsa, xonada 20 o'rin va 20 ishlaydigan kompyuter borligini tekshirib, qayta taklif beramiz; bo'lmasa, guruh 15 kishilik qoladi.
 
 ### 8-slayd. Natija va so'rovimiz
 
@@ -169,7 +169,7 @@ Xulosa qilaman. 15 yosh boshlaydi, 12 nafari tugatadi, 5 nafari bir oyda birinch
 | Savol | Javob |
 |---|---|
 | Nega aynan sizning markazingiz? | Davlat to'laydigan kurslarni o'tganmiz («M10»), nogironligi bor yoshlar bilan ishlaymiz, vakansiyalar portali tayyor. Natijamiz: «M5», «M6». |
-| Dasturda bir yoshga o'rtacha 2,3 mln so'm ketgan, sizda nega 3,3 mln? | 3,3 mln — yosh hamma darsga kelsa. Haq kelgan kunga yoziladi: 80 foiz davomatda 2,64 mln so'm chiqadi. Xarajatimiz 2,3 mln, qolgani soliq, kechikish zaxirasi va markaz foydasi. 20 kishilik guruhda eng ko'pi 2,55 mln so'm. |
+| Dasturda bir yoshga o'rtacha 2,3 mln so'm ketgan, sizda nega 3,3 mln? | 3,3 mln — yosh hamma darsga kelsa. Haq kelgan kunga yoziladi: 80 foiz davomatda 2,64 mln so'm chiqadi. Xarajatimiz 2,3 mln, qolgani soliq, kechikish zaxirasi va markaz foydasi. Xonada 20 o'rin va 20 ishlaydigan kompyuter borligi tasdiqlansa, 20 kishilik guruh taklif qilamiz: bir yoshga uch oyda ko'pi bilan 2,55 mln so'm; bo'lmasa, guruh 15 kishilik qoladi. |
 | Yosh yarmida ketsa-chi? | Birinchi haftada zaxiradagi yosh olinadi. Keyin ketsa, keyingi oydan hisob yozilmaydi. |
 | Bitiruvchi ish topmasa-chi? | Ustaxona va vakansiyalar portali qoladi. Olti oydan keyin bitiruvchilarning uchdan biridan kami ishlayotgan bo'lsa, dasturi o'zgarmaguncha shu kursga yangi guruh so'ramaymiz. |
 | Vaucheringiz bor, yana nega davlat puli? | Vaucher ishsiz odamga, bu dastur kambag'al oiladagi yoshga. Bitta yoshga ikkalasidan bitta kurs uchun olinmaydi. |
@@ -182,6 +182,7 @@ Uchala kursda umumiy narsalar:
 
 - **Hajmi:** 12 hafta, 36 dars kuni, 108 akademik soat; guruhda 15 yosh.
 - **Kimga:** 18–30 yosh; maktab ma'lumoti yetadi, tajriba so'ralmaydi. Dars tili — o'zbek.
+- **Yakuniy ish tartibi:** uch kishilik jamoa bitta buyurtmachi bilan ishlaydi, har yosh o'z qismini alohida topshiradi va tushuntiradi.
 - **Tugatish sharti:** kamida 29 kun qatnashish va yakuniy ishdan 100 balldan 71 ball.
 - **Narxi (TAXMINIY):** oyiga 1 100 000 so'm, uch oyga 3 300 000 so'm. Asosi — [05](05-byudjet.md).
 - **Yakuniy modul, 24 soat:** narx hisoblash, mijoz yoki ish beruvchi bilan suhbat, yozma kelishuv, kirim-chiqim daftari, o'zini o'zi band qilgan sifatida ro'yxatdan o'tish, rezyume.
@@ -198,7 +199,7 @@ Ingliz tili kursi hozircha taklif qilinmaydi: uch oyda uni ishga aylantirish qiy
 | Kurs oxirida | hujjat va jadvalni mustaqil tuzadi; sun'iy intellekt javobini tekshirmasdan ishlatmaydi, unga birovning shaxsiy ma'lumotini kiritmaydi |
 | Qayerda ishlashi mumkin (va'da emas) | ofis yordamchisi, ma'lumot kirituvchi, do'kon yoki omborda hisob yurituvchi |
 | Kerakli jihoz | har yoshga bitta kompyuter, internet; sun'iy intellektning bepul vositalari |
-| O'qituvchi | kompyuter savodxonligi o'qituvchisi (48 soat) va sun'iy intellekt treneri (36 soat) |
+| O'qituvchi | kompyuter savodxonligi o'qituvchisi (48 soat), sun'iy intellekt treneri (36 soat) va yakuniy modul treneri (24 soat) |
 
 Davlatning sun'iy intellekt bo'yicha bepul onlayn dasturi bor ([aileaders.uz, vazirlik xabari][ai]). Kurs uni takrorlamaydi: bu yerda qurilmasi yo'q yosh sinf kompyuterida, o'qituvchi yonida mashq qiladi.
 

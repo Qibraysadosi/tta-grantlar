@@ -7,15 +7,15 @@ F01-05,F01,1,Toshkent viloyati Kengashi huzuridagi NNTlarni qo'llab-quvvatlash j
 F01-06,F01,2,Boshqa viloyatlar va Qoraqalpog'istondagi shunday fondlar (umumiy yozuv),yozildi,fondlar/hududiy-jamoat-fondlari.md,,
 F01-07,F01,1,Yoshlar ishlari agentligi: yoshlar loyihalari tanlovlari va ijtimoiy buyurtma,yozildi,fondlar/yoshlar-ishlari-agentligi-tanlovlari.md,,
 F01-08,F01,1,Kambag'allikni qisqartirish va bandlik vazirligi: kasbga o'qitish vaucheri va subsidiyalari,yozildi,fondlar/kasbga-oqitish-vaucheri.md,,
-F01-09,F01,1,Bandlikka ko'maklashish davlat jamg'armasi: nodavlat o'quv markazlari uchun mablag',navbatda,,,
+F01-09,F01,1,Bandlikka ko'maklashish davlat jamg'armasi: nodavlat o'quv markazlari uchun mablag',yozildi,kasbga-oqitish-vaucheri,,qamralgan (23-sikl saralashi)
 F01-10,F01,1,Ijtimoiy himoya milliy agentligi: ijtimoiy xizmatlar uchun ijtimoiy buyurtma,yozildi,fondlar/ijtimoiy-himoya-agentligi-buyurtma.md,,
 F01-11,F01,1,VM 341-son qarori dasturi: nogironligi bor yoshlarni IT va chet tiliga o'qitish,yozildi,fondlar/vm-341-nogironligi-bor-yoshlar.md,,
 F01-12,F01,1,VM 365-son qarori: ayrim toifadagi o'quvchilar uchun to'garaklar (kelajak.uzedu.uz),yozildi,fondlar/vm-365-togaraklar.md,,
 F01-13,F01,2,Oila va xotin-qizlar bo'yicha davlat organi: ijtimoiy buyurtma va jamg'arma,navbatda,,,
 F01-14,F01,2,Xotin-qizlarni qo'llab-quvvatlash jamg'armasi («Ayollar daftari» mablag'lari),otkazildi,,,daftar-jamgarmalari-loyiha-grantlari yozuvida qamralgan
-F01-15,F01,2,Migratsiya agentligi: mehnat migrantlarini tayyorlash va qo'llab-quvvatlash jamg'armasi,navbatda,,,
+F01-15,F01,2,Migratsiya agentligi: mehnat migrantlarini tayyorlash va qo'llab-quvvatlash jamg'armasi,yozildi,migratsiya-jamgarmasi,,qamralgan (23-sikl saralashi)
 F01-16,F01,2,Korrupsiyaga qarshi kurashish agentligi: NNTlar uchun tanlov va hamkorlik,yozildi,korrupsiyaga-qarshi-nnt-grantlari,,
-F01-17,F01,2,Ekologiya sohasidagi davlat organi: ekologiya bo'yicha ijtimoiy buyurtma,navbatda,,,
+F01-17,F01,2,Ekologiya sohasidagi davlat organi: ekologiya bo'yicha ijtimoiy buyurtma,yozildi,ekologiya-nnt-buyurtmasi,,qamralgan (23-sikl saralashi)
 F01-18,F01,2,Sog'liqni saqlash vazirligi: NNTlar uchun ijtimoiy buyurtma,navbatda,,,21-sikl: gov.uz/oz/ssv/contest faqat menyu beradi; iz: gov.uz/oz/ssv/sections/tenderlar
 F01-19,F01,2,Madaniyat va san'atni rivojlantirish jamg'armasi (ACDF): tanlovlar,navbatda,,,
 F01-20,F01,2,Millatlararo munosabatlar va do'stlik aloqalari bo'yicha davlat organi: ijtimoiy buyurtma,navbatda,,,21-sikl: rasmiy shart topilmadi
@@ -92,7 +92,7 @@ F02-45,F02,3,Pokiston: PTAP texnik yordam,navbatda,,,
 F03-01,F03,1,UNDP Uzbekistan: NNTlar uchun kichik grantlar va joriy tanlovlar,yozildi,fondlar/undp-ozbekiston-kichik-grantlar.md,,
 F03-02,F03,1,GEF Small Grants Programme (O'zbekiston),yozildi,fondlar/gef-kichik-grantlar-dasturi.md,,
 F03-03,F03,1,UNICEF Uzbekistan: NNTlar bilan hamkorlik (UN Partner Portal orqali),yozildi,fondlar/unicef-ozbekiston-hamkorlik.md,,
-F03-04,F03,2,UNICEF Venture Fund va innovatsiya dasturlari,navbatda,,,
+F03-04,F03,2,UNICEF Venture Fund va innovatsiya dasturlari,yozildi,unicef-venture-fund,,qamralgan (23-sikl saralashi)
 F03-05,F03,1,UNESCO Participation Programme,yozildi,fondlar/unesco-ishtirok-dasturi.md,,
 F03-06,F03,2,UNESCO International Fund for Cultural Diversity,yozildi,unesco-madaniy-xilma-xillik-jamgarmasi,,
 F03-07,F03,3,UNESCO IPDC (kommunikatsiya rivoji),navbatda,,,
@@ -138,7 +138,7 @@ F04-04,F04,1,Erasmus+ Capacity Building in Youth,yozildi,erasmus-cb-youth-yoshla
 F04-05,F04,2,Erasmus+ Capacity Building in Higher Education,yozildi,erasmus-cbhe-oliy-talim-sherik,,
 F04-06,F04,2,Erasmus+ Virtual Exchanges,yozildi,erasmus-virtual-almashinuv,https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/virtual-exchanges-higher-education-youth,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F04-07,F04,3,European Solidarity Corps,yozildi,yevropa-birdamlik-korpusi,https://youth.europa.eu/solidarity/organisations_en,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
-F04-08,F04,2,Horizon Europe: O'zbekiston tashkilotlari ishtiroki,navbatda,,,
+F04-08,F04,2,Horizon Europe: O'zbekiston tashkilotlari ishtiroki,yozildi,horizon-europe-uchinchi-davlatlar,,qamralgan (23-sikl saralashi)
 F04-09,F04,2,SWITCH-Asia,navbatda,,https://www.switch-asia.eu/grants/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 13-sikl: qidiruvda rasmiy havola chiqmadi"
 F04-10,F04,1,European Endowment for Democracy,yozildi,yevropa-demokratiya-jamgarmasi-eed,https://democracyendowment.eu/support,
 F04-11,F04,1,GIZ Uzbekistan: mahalliy grantlar va hamkorlar,yozildi,giz-ozbekiston-grant-shartnomalari,,
@@ -164,7 +164,7 @@ F04-30,F04,2,Agence Francaise de Developpement: O'zbekiston,yozildi,fransiya-afd
 F04-31,F04,1,People in Need: Markaziy Osiyo,yozildi,people-in-need-subgrantlar,,
 F04-32,F04,2,ACTED: O'zbekiston,yozildi,acted-ozbekiston,,
 F04-33,F04,1,Hilfswerk International: O'zbekiston,yozildi,hilfswerk-international-markaziy-osiyo,,
-F04-34,F04,2,Save the Children: Markaziy Osiyo,navbatda,,,
+F04-34,F04,2,Save the Children: Markaziy Osiyo,yozildi,save-the-children-hamkorlik,,qamralgan (23-sikl saralashi)
 F04-35,F04,2,Mercy Corps: Markaziy Osiyo,navbatda,,https://ap9.mercycorps.org/where-we-work/uzbekistan,2026-12-29: sahifa ochilmadi
 F04-36,F04,2,Swisscontact: O'zbekiston,navbatda,,https://www.swisscontact.org/en/countries/uzbekistan,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin; 13-sikl: qidiruvda rasmiy havola chiqmadi; 18-siklda rasmiy sahifa topilmadi"
 F04-37,F04,2,European Training Foundation: Network for Excellence va boshqa tashabbuslar,yozildi,etf-tarmoqlari,https://www.etf.europa.eu/hu/media-centre/newsroom/3-reasons-become-member-etf-networks,
@@ -289,7 +289,7 @@ F07-29,F07,3,Open Philanthropy / Coefficient Giving,navbatda,,,
 F07-30,F07,2,Rockefeller Foundation,navbatda,,https://www.rockefellerfoundation.org/grants/,"havola yoddan: ruxsat so'raydi, avval qidiruv bilan topilsin"
 F07-31,F07,3,Hewlett Foundation,yozildi,hewlett-foundation,,
 F07-32,F07,2,MetLife Foundation,yozildi,metlife-foundation,,
-F07-33,F07,2,Citi Foundation,navbatda,,,
+F07-33,F07,2,Citi Foundation,yozildi,citi-foundation-innovatsiya-tanlovi,,qamralgan (23-sikl saralashi)
 F07-34,F07,1,The Pollination Project,yozildi,pollination-project-daily-grants,https://thepollinationproject.org/apply/,
 F07-35,F07,1,Awesome Foundation,yozildi,awesome-foundation,,
 F07-36,F07,1,Rotary Foundation: Global Grants,yozildi,rotary-global-grants,https://www.rotary.org/en/who-we-are/the-rotary-foundation,dastur shartlari ochilmagan; rotary.org shartlar sahifasi o'qilgach tekshiriladi
@@ -458,7 +458,7 @@ F11-02,F11,1,Erasmus+ CB Youth: sherik sifatida qatnashish,yozildi,erasmus-cb-yo
 F11-03,F11,2,Erasmus+ CBHE: universitetlar bilan sherik,yozildi,erasmus-cbhe-oliy-talim-sherik,,
 F11-04,F11,1,YI tanlovlarida yirik xalqaro NNT bilan sheriklik (O'zbekiston),navbatda,,,
 F11-05,F11,2,Horizon Europe: ijtimoiy fanlar bo'yicha konsorsium,yozildi,horizon-europe-uchinchi-davlatlar,https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/list-3rd-country-participation_horizon-euratom_en.pdf,
-F11-06,F11,1,BMT agentliklari ijrochi hamkorlari tanlovi (UNPP),navbatda,,,
+F11-06,F11,1,BMT agentliklari ijrochi hamkorlari tanlovi (UNPP),yozildi,bmt-hamkorlar-portali,,qamralgan (23-sikl saralashi)
 F11-07,F11,1,AQSh hukumati tashqi yordam dasturlari: bugungi holat,yozildi,usaid-aqsh-tashqi-yordami,https://oig.usaid.gov/sites/default/files/2026-11/Top%20Management%20Challenges%20Facing%20U.S.%20Foreign%20Assistance%20in%20Fiscal%20Year%202027.pdf,
 F11-08,F11,2,AQSh Davlat departamenti J/TIP va DRL tanlovlari,navbatda,,,
 F11-09,F11,1,American Councils: O'zbekiston dasturlari,yozildi,american-councils-ozbekiston,https://uzbekistan.americancouncils.org/programs,
@@ -474,10 +474,10 @@ F11-18,F11,1,Czech Development Agency: chex NNT bilan sheriklik,navbatda,,,elchi
 F11-19,F11,1,Polish Aid: polyak NNT bilan sheriklik,navbatda,,,yordam dasturi yozilgan (polsha-polska-pomoc); polyak tashkiloti yetakchi bo'ladigan tanlov hali o'rganilmagan
 F11-20,F11,1,ESTDEV: eston NNT bilan sheriklik,yozildi,estdev-estoniya,https://estdev.ee/en/funding-and-procurements,F02-22 bilan bitta yozuv
 F11-21,F11,1,Latviya: latviyalik NNT bilan sheriklik,yozildi,latviya-taraqqiyot-hamkorligi-grantlari,,
-F11-22,F11,2,Litva: litvalik NNT bilan sheriklik,navbatda,,,
+F11-22,F11,2,Litva: litvalik NNT bilan sheriklik,yozildi,litva-taraqqiyot-hamkorligi-tanlovlari,,qamralgan (23-sikl saralashi)
 F11-23,F11,2,Germaniya BMZ/Engagement Global (bengo): nemis NNT bilan sheriklik,yozildi,germaniya-bengo-nemis-nnt-sherikligi,,
 F11-24,F11,2,Avstriya va Shveytsariya NNTlari bilan sheriklik,yozildi,heks-eper-mahalliylashtirish,https://en.heks.ch/localisation,
-F11-25,F11,1,DVV International va mahalliy kattalar ta'limi markazlari,navbatda,,,
+F11-25,F11,1,DVV International va mahalliy kattalar ta'limi markazlari,yozildi,dvv-international-ozbekiston,,qamralgan (23-sikl saralashi)
 F11-26,F11,2,CIPE: Markaziy Osiyo,yozildi,cipe-markaziy-osiyo,https://www.cipe.org/projects/central-asia/,
 F11-27,F11,2,ICNL: fuqarolik jamiyati dasturlari,yozildi,icnl-yevrosiyo-dasturi,https://www.icnl.org/our-work/eurasian-program,
 F11-28,F11,2,PeaceNexus Foundation,yozildi,peacenexus-tashkiliy-rivojlanish,https://peacenexus.org/wp-content/uploads/2025/10/IPOD-2025-Call-Full-Concept-Note-FINAL.pdf,
@@ -503,20 +503,20 @@ F03-45,F03,2,GEF SGP CSO Challenge Program (IUCN),yozildi,gef-iucn-cso-challenge
 F03-46,F03,1,"UNGM 315237: ochiq ma'lumotlar islohoti uchun ijrochi hamkor (O'zbekiston), muddati tekshirilsin",yozildi,yxht-ochiq-malumotlar-ijrochi-hamkor,,
 F11-37,F11,1,GCERF: O'zbekistondagi dasturi (gcerf.org),yozildi,caritas-ozbekiston,,
 F02-48,F02,2,Fransiya: I-OSC mexanizmi (rivojlanish yordami oladigan davlatlar tashkilotlariga),yozildi,fransiya-afd-fuqarolik-jamiyati,,
-F08-59,F08,2,Google.org Impact Challenge: AI for Science,navbatda,,,
-F02-49,F02,2,Shveytsariya elchixonasi: madaniyat tanlovi (2023-yilgi yo'riqnoma),navbatda,,,
+F08-59,F08,2,Google.org Impact Challenge: AI for Science,yozildi,google-org-tanlovlari,,qamralgan (23-sikl saralashi)
+F02-49,F02,2,Shveytsariya elchixonasi: madaniyat tanlovi (2023-yilgi yo'riqnoma),yozildi,shveytsariya-kichik-loyihalar,,qamralgan (23-sikl saralashi)
 F03-47,F03,1,"UNDP «Borderlands» grantlari (2026-09, UNDP O'zbekiston hujjatlarida)",navbatda,,,
 F03-48,F03,1,UNGM 320903: mintaqaviy subgrantlar (FSTP) e'loni,yozildi,yevropa-ittifoqi-unops-mini-grantlar,,
 F04-47,F04,1,GIZ: ayollarni o'qitish va bandlik orqali iqtisodiy qo'llash tanlovi (call for proposals),yozildi,giz-ayollar-tanlovi-kosovo,,
 F04-48,F04,1,GIZ: Professional and Green Skills in Central Asia loyihasi,yozildi,giz-yashil-konikmalar-markaziy-osiyo,,
 F04-49,F04,1,GIZ: O'zbekiston kasb ta'limi islohotini qo'llash II,yozildi,giz-ozbekiston-kasb-talimi-islohoti-2,,
-F07-58,F07,1,"Awesome Foundation: Toshkent bo'limi (rasmiy ro'yxatda bor, sahifasi ochilmadi)",navbatda,,,
-F07-59,F07,2,Awesome Foundation: iqlim va tabiat bo'limi (K11),navbatda,,,
-F07-60,F07,2,Oak jamg'armasi: Issues Affecting Women dasturi,navbatda,,,
+F07-58,F07,1,"Awesome Foundation: Toshkent bo'limi (rasmiy ro'yxatda bor, sahifasi ochilmadi)",yozildi,awesome-foundation,,qamralgan (23-sikl saralashi)
+F07-59,F07,2,Awesome Foundation: iqlim va tabiat bo'limi (K11),yozildi,awesome-foundation,,qamralgan (23-sikl saralashi)
+F07-60,F07,2,Oak jamg'armasi: Issues Affecting Women dasturi,yozildi,oak-foundation,,qamralgan (23-sikl saralashi)
 F02-50,F02,2,AQSh elchixonasi: Democracy Commission Small Grants (O'zbekiston; eski muddat 2025-02-28),otkazildi,,,F02-51 bilan bir xil dastur
-F02-51,F02,1,"AQSh elchixonasi: O'zbekiston fuqarolik jamiyati uchun grantlar TASHKENT-PDS-FY25-002 (10-50 ming dollar, 12 grant, faqat O'zbekiston tashkilotlari; 2024-12 – 2025-02; 2026-27 davomi bormi) https://simpler.grants.gov/opportunity/357864",navbatda,,,
-F02-52,F02,1,"AQSh elchixonasi: bitiruvchilar bilan kichik grantlar (AOG) TASHKENT-PDS-FY24-002, 1-10 ming dollar, NNT ham bera olgan; 2026-27 davomi bormi",navbatda,,,
-F02-53,F02,2,AQSh elchixonasi: madaniyat tanlovi TASHKENT-PDS-FY26-002 (muddat 2026-06-29) https://apply07.grants.gov/grantsws/rest/opportunity/att/download/352320,navbatda,,,
+F02-51,F02,1,"AQSh elchixonasi: O'zbekiston fuqarolik jamiyati uchun grantlar TASHKENT-PDS-FY25-002 (10-50 ming dollar, 12 grant, faqat O'zbekiston tashkilotlari; 2024-12 – 2025-02; 2026-27 davomi bormi) https://simpler.grants.gov/opportunity/357864",yozildi,aqsh-elchixonasi-ommaviy-diplomatiya-grantlari,,qamralgan (23-sikl saralashi)
+F02-52,F02,1,"AQSh elchixonasi: bitiruvchilar bilan kichik grantlar (AOG) TASHKENT-PDS-FY24-002, 1-10 ming dollar, NNT ham bera olgan; 2026-27 davomi bormi",yozildi,aqsh-aeif-bitiruvchilar-fondi,,qamralgan (23-sikl saralashi)
+F02-53,F02,2,AQSh elchixonasi: madaniyat tanlovi TASHKENT-PDS-FY26-002 (muddat 2026-06-29) https://apply07.grants.gov/grantsws/rest/opportunity/att/download/352320,yozildi,aqsh-elchixonasi-ommaviy-diplomatiya-grantlari,,qamralgan (23-sikl saralashi)
 F03-49,F03,2,"UNDP, YXHT va Yevropa Ittifoqi: pilot mahallalarda biznes-g'oyalar tanlovi (2026-01-29; tinglovchilar uchun) https://www.undp.org/uzbekistan/news/undp-uzbekistan-announces-call-business-ideas-support-entrepreneurship-pilot-communities",navbatda,,,
 F01-47,F01,1,"Bandlik jamg'armasi: nogironligi bor shaxslarni qo'llaydigan NNTlarga ijtimoiy buyurtma (203-son qaror, 2022; 200 BHM) https://lex.uz/docs/-5972535",yozildi,bandlik-jamgarmasi-nogironlik-buyurtmasi,,
 F01-48,F01,1,"Raqobat qo'mitasi jamg'armasi: iste'molchilar huquqlari bo'yicha NNTlarga ijtimoiy buyurtma (PQ-296, 2025) https://www.lex.uz/uz/docs/-7757479",yozildi,raqobat-qomitasi-istemolchilar-buyurtmasi,,
@@ -579,14 +579,14 @@ F09-46,F09,2,"Youth4Climate (Italiya, UNDP)",yozildi,youth4climate-yechimlar-tan
 F05-47,F05,2,Unconditional Trust: Markaziy Osiyo san'at granti,yozildi,unconditional-trust-markaziy-osiyo,https://aaa.org.hk/en/programmes/programmes/open-call-for-unconditional-trust-impact-grant-for-central-asia,13-siklda topildi
 F06-48,F06,2,Islom taraqqiyot banki: ko'nikma va ta'lim bo'yicha qo'shma tanlov (STEP),yozildi,islom-taraqqiyot-banki-step,https://www.isdb.org/events/joint-call-for-proposals-skills-training-and-education-program-step,"13-siklda topildi, sanasi noma'lum"
 F11-49,F11,1,SKILL UP: Shveytsariyaning ko'nikma va mehnat bozori loyihasi,yozildi,shveytsariya-skill-up,https://www.eda.admin.ch/content/countries/uzbekistan/en/home/international-cooperation/projects.html,20-siklda topildi: 2025-04 – 2031-02; ijrochisi va sherik bo'lish yo'li aniqlansin
-F11-50,F11,1,"VET4UZ: Shveytsariyaning kasb ta'limi loyihasi, 2026–2029",navbatda,,https://www.eda.admin.ch/content/countries/uzbekistan/en/home/international-cooperation/projects.html,20-siklda topildi; helvetas-ozbekiston yozuvida ham bor
+F11-50,F11,1,"VET4UZ: Shveytsariyaning kasb ta'limi loyihasi, 2026–2029",yozildi,helvetas-ozbekiston,https://www.eda.admin.ch/content/countries/uzbekistan/en/home/international-cooperation/projects.html,20-siklda topildi; helvetas-ozbekiston yozuvida ham bor; qamralgan (23-sikl saralashi)
 F11-51,F11,1,Markaziy Osiyoda mehnat migratsiyasini boshqarish (Shveytsariya; IOM va ACTED),navbatda,,https://www.eda.admin.ch/content/countries/uzbekistan/en/home/international-cooperation/projects.html,20-siklda topildi: 2026-09 – 2030-08; mahalliy ayollar tashabbuslari tilga olingan
 F10-43,F10,3,President Tech Award: raqamli startaplar tanlovi,yozildi,president-tech-award,https://awards.gov.uz/uz,21-sikl
 F10-44,F10,3,President AI Award (288-son qaror),yozildi,president-ai-award,https://lex.uz/docs/-8253911,21-sikl
 F10-45,F10,3,«Startaplar makoni» (593-son qaror),yozildi,startaplar-makoni-land-of-startups,https://gov.uz/oz/digital/news/view/241589,21-sikl
 F01-70,F01,3,Raqamli startaplarga grant (303-son qaror),yozildi,vm-303-it-startap-grantlari,https://lex.uz/docs/-6947651,21-sikl
 F03-51,F03,2,UN Women ECA: zo'ravonlikdan omon qolganlarga yordam beradigan tashkilotlarga kichik grant (UNW-ECA-RO-SG-2026-1),navbatda,,https://eca.unwomen.org/en/programme-implementation/2026/07/call-for-applications-for-small-grants-for-civil-society-organizations-csos-working-on-support-for-survivors-of-violence-and-legislative-advocacy-unw-eca-ro-sg-2026-1,"21-sikl: qidiruvda chiqdi, ochilmagan; un-women-hamkorlar yozuvi bilan solishtirilsin"
-F01-71,F01,2,Uchinchi davlat granti tanlovi (6 milliard 969 million so'm): kim uchun,navbatda,,https://uza.uz/oz/posts/uchinchi-davlat-granti-tanlovi-6-milliard-969-million-som-mablag-ajratiladi_959253,"21-sikl: qidiruvda chiqdi, ochilmagan"
+F01-71,F01,2,Uchinchi davlat granti tanlovi (6 milliard 969 million so'm): kim uchun,yozildi,jamoat-fondi-davlat-granti,https://uza.uz/oz/posts/uchinchi-davlat-granti-tanlovi-6-milliard-969-million-som-mablag-ajratiladi_959253,"21-sikl: qidiruvda chiqdi, ochilmagan; qamralgan (23-sikl saralashi)"
 F01-72,F01,2,617-son qaror (2026-11-11): madaniyat tanlovlari ishtirokini qo'llash,navbatda,,http://lex.uz/uz/docs/-8584243,"21-sikl: qidiruvda chiqdi, ochilmagan"
 F03-52,F03,1,UNESCO Global Skills Academy (kasb ta'limi muassasalariga bepul ko'nikma dasturlari),navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 23-sikl: rasmiy sahifa qidiruvda ochilmadi"
 F03-53,F03,1,"EBRD: kichik biznesga maslahat dasturi, O'zbekiston (Advice for Small Businesses)",navbatda,,,"22-siklda qo'shildi (nomi bo'yicha, hali tekshirilmagan); 23-sikl: qo'shma qidiruvda mos sahifa chiqmadi, alohida qidirilsin"

@@ -1,6 +1,6 @@
 # Kuzatuv xati va qo'ng'iroq varag'i
 
-> LOYIHA — YUBORILMAGAN. Xatni faqat markaz rahbari o'zi yuboradi. Qo'ng'iroqni ham rahbar qiladi.
+> LOYIHA — YUBORILMAGAN. Xatni faqat markaz rahbari o'zi yuboradi. Qo'ng'iroqni ham rahbar qiladi: 4–8-yanvarda.
 
 ## 1. Agentlikka xat
 
@@ -26,6 +26,8 @@ Hurmat bilan,
 «M1» rahbari
 
 ## 2. Qo'ng'iroq varag'i: 1093, keyin tuman yoshlar ishlari bo'limi
+
+**Kim, qachon:** markaz rahbari, 4–8-yanvar. Tuman savollari tanlangan markaz joylashgan tuman bo'limiga beriladi.
 
 **Boshlanishi:** Assalomu alaykum, nodavlat o'quv markazidanman. «Kelajak kasblari» dasturida hamkor bo'lmoqchimiz, bir necha savolim bor.
 

@@ -35,7 +35,7 @@ Markaz to'ldiradi, imzodan oldin yoshga beriladi. Ikki namuna bor: sun'iy intell
 | Soat | 40 dars × 3 = 120 akademik soat, oyiga 40 | 40 dars × 3 = 120, oyiga 40 |
 | Boshlanishi | 2027-yil 8-fevral, dushanba (taxmin), subsidiya tayinlangach | shunday |
 | Jadval | haftasiga 3 dars, ayrim haftalarda 4; vaqti tinglovchilar bilan kelishiladi | shunday |
-| Guruh | aralash (subsidiyali va oddiy tinglovchilar), ko'pi bilan 15; subsidiyali 11 va undan ko'p bo'lsa, alohida guruh | 12 kishi, ko'pi bilan 15 |
+| Guruh | aralash (subsidiyali va oddiy tinglovchilar), ko'pi bilan 15; subsidiyali 12 va undan ko'p bo'lsa, alohida guruh | aralash, ko'pi bilan 15; subsidiyali 13 va undan ko'p bo'lsa, alohida guruh (12 kishida xarajat qoplanmaydi, 05) |
 | Shakl | xonada; uydan ulanish — faqat bo'lim ruxsat bersa (10, 7-savol) | shunday |
 | Oylik narx, so'm | [MARKAZ TO'LDIRADI: ko'pi bilan 2 200 000] | [MARKAZ TO'LDIRADI: ko'pi bilan 1 320 000] |
 | Uch oylik narx, so'm | oylik × 3, ko'pi bilan 6 600 000 | oylik × 3, ko'pi bilan 3 960 000 |
@@ -70,7 +70,7 @@ Topshiriq odamga moslanadi: ko'rmaydigan tinglovchi 4-modulda rasm o'rniga ovozl
 
 ### A4. Narx qoidalari
 
-1. Narx xarajatdan chiqariladi: 12 kishilik IT guruhida bir kishining bir oyi tarjimon bilan 1,92 mln, tarjimonsiz 1,39 mln so'mga tushadi ([05](05-byudjet.md)).
+1. Narx xarajatdan chiqariladi: 12 kishilik IT guruhida bir kishining bir oyi tarjimon bilan 2,02 mln, tarjimonsiz 1,49 mln so'mga tushadi ([05](05-byudjet.md)).
 2. Oddiy tinglovchi to'laydigan narxdan yuqori bo'lsa, farqi yozma asoslanadi: tarjimon, kichik guruh, moslashtirilgan material.
 3. Bir guruhdagi hamma yoshga bir xil narx yoziladi. Tarjimon kerak bo'lgan yoshning narxi oshirilmaydi.
 4. Chegara imzo kuni qayta tekshiriladi: bazaviy hisoblash miqdori (BHM) o'zgargan bo'lishi mumkin.
@@ -182,7 +182,7 @@ Boshqa markazlar: [EGASI TO'LDIRADI: shu shaharda IT yoki til o'qitadigan kamida
 
 7.1. Tinglovchi o'qishni istagan payt to'xtatishi mumkin, jarima to'lamaydi. Subsidiya bir marta berilishi unga imzodan oldin aytiladi.
 
-7.2. O'qish to'xtasa, o'tilmagan darslar uchun olingan davlat pulini 10 ish kunida Markaz qaytaradi. Tinglovchidan bu pul talab qilinmaydi. *(yurist tasdig'iga)*
+7.2. O'qish to'xtasa, o'tilmagan darslar uchun olingan davlat pulini 10 ish kunida Markaz qaytaradi. Pul tuman yoshlar ishlari bo'limi yozma ko'rsatgan hisobga o'tkaziladi, hujjat nusxasi Tinglovchiga beriladi. Tinglovchidan bu pul talab qilinmaydi. *(yurist tasdig'iga)*
 
 7.3. Vaqtincha davolanish o'qishni to'xtatish hisoblanmaydi: joy saqlanadi, qoldirilgan mavzular keyin o'tiladi.
 
@@ -229,7 +229,22 @@ Boshqa markazlar: [EGASI TO'LDIRADI: shu shaharda IT yoki til o'qitadigan kamida
 
 > Nogironligi bor 14–30 yoshli yoshlarga: kurs pulini davlat to'lashi mumkin. Kompyuter, kasb, chet tili yoki maktab fani. Arizalar 10-yanvardan olinadi, butun mamlakatga 500 ta o'rin bor. Shartlarni tushuntiramiz, ariza topshirishda bepul yordam beramiz. Eng kechi 6-yanvargacha shaxsiy xabar yozing: [EGASI TO'LDIRADI: aloqa]. Sog'lig'ingiz haqida yozmang. Kechiksangiz ham yozing: o'rin qolgan bo'lsa, 10-yanvardan keyin ham ariza beriladi.
 
- Suhbatni markaz xodimi emas, koordinator o'tkazadi.
+Suhbatni markaz xodimi emas, koordinator o'tkazadi. Varag'i — [12, A-ilova](12-shakllar.md).
+
+**Javob matnlari.**
+
+> **Birinchi xabarga:** Assalomu alaykum! Xabaringiz olindi. 4-yanvardan qo'ng'iroq qilamiz yoki yozamiz. Qaysi biri qulay? Sog'lig'ingiz haqida yozmang.
+
+> **O'rin tugasa:** Afsuski, bu yilgi o'rinlar tugagani ma'lum bo'ldi. Siz hech kimga qarzdor emassiz. Boshqa bepul yo'llarni aytib beramiz. Keyingi qabul 2028-yil 10-yanvarda kutiladi.
+
+> **Rad javobi:** Sababini aytishingiz shart emas. Xohlasangiz, javobni birga o'qiymiz va yoshlar bo'limidan qayta topshirish mumkinligini so'raymiz. Siz hech kimga qarzdor emassiz.
+
+**Tarjimon va qulay usul.** Tarjimon vaqti 4-yanvarda kelishiladi: 5 va 6-yanvarda bittadan oraliq, 7–8-yanvarda imzo vaqti.
+
+- **Eshitmaydigan yosh:** qaysi usul qulayligini yozma so'raymiz: imo-ishora tarjimoni (yuzma-yuz yoki video) yoki yozishma. Telefon qilinmaydi. Qarindoshi faqat yoshning o'zi xohlasa tarjima qiladi.
+- **Ko'zi ojiz yosh:** telefon yoki yuzma-yuz. Rozilik varag'i, 02 va shartnoma matni imzodan kamida bir kun oldin matnli fayl qilib yuboriladi (rasm yoki skan emas). Imzo joyini yoshning ruxsati bilan ko'rsatamiz. Imzo qo'yolmasa, kim imzolashi — yuristdan (09, 3-savol).
+
+**18 yoshga to'lmagan bo'lsa** (avval yoshi so'raladi), suhbat ota-ona yoki vasiy ishtirokida o'tadi. U bo'lmasa, suhbat to'xtatiladi, ism va telefon ham yozilmaydi: yoshdan ota-onasi bilan qayta yozishi so'raladi. Rozilik varag'i (2-ilova) ota-onaniki. 16 ga to'lmagan bo'lsa, arizani qonuniy vakil beradi. 16–17 yoshda shartnoma va arizani kim imzolashi yuristdan va yoshlar bo'limidan so'raladi; javobgacha ota-ona ham qatnashadi.
 
 **Qoidalar** ([06-siyosat loyihasi](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md) asosida):
 
@@ -249,7 +264,7 @@ Har suhbat boshida hammaga aytiladi: istalgan savolga javob bermasangiz yoki suh
 2. Nogironligingizni tasdiqlaydigan amaldagi hujjat bormi?
 3. Shu dasturdan o'qish yoki asbob-uskuna puli, «Yoshlar daftari» jamg'armasidan kurs puli olganmisiz?
 4. Hozir vaucher yoki boshqa davlat puliga o'qiyapsizmi? Til yoki maktab fanini tanlasangiz: «Yoshlar daftari»da turasizmi?
-5. Hozir haq to'lanadigan ishingiz yoki buyurtmangiz bormi? (Javob qabulga ta'sir qilmaydi, natijani keyin solishtirish uchun kerak.)
+5. Hozir haq to'lanadigan ishingiz yoki buyurtmangiz bormi? (Ixtiyoriy: javob qabulga ta'sir qilmaydi, natijani keyin solishtirish uchun kerak.)
 6. Qatnashishingiz uchun qanday sharoit kerak? (Tashxis so'ralmaydi.)
 7. Davlat xizmatlari portalida hisobingiz bormi, unga hozir kira olasizmi, kod keladigan telefon o'zingizdami? (Parol so'ralmaydi.)
 
@@ -280,7 +295,7 @@ Qatorlar N-15 gacha davom etadi. Yosh guruhi: 14–15, 16–17 yoki 18–30.
 | Yordamchi, ko'ngilli | 4 | bitta yoshga bittadan: so'rasa, o'qib beradi, keyingi qadamni ko'rsatadi |
 | Imo-ishora tili tarjimoni | 1 | 09:00–12:00; eshitmaydigan yoshlar birinchi ikki navbatga yoziladi |
 
-Har yordamchi oldin xulq-atvor qoidalariga imzo qo'yadi ([05-siyosat loyihasi](../../tashkilot/siyosatlar/05-bolalar-va-zaif-guruhlar-himoyasi.md), 1-ilova). 18 yoshga to'lmagan nomzod ota-onasi yoki vakili bilan keladi.
+4–8-yanvarda ko'ngillilar qisqa suhbat va 1 soatlik treningdan o'tib, xulq-atvor qoidalariga imzo qo'yadi ([05-siyosat loyihasi](../../tashkilot/siyosatlar/05-bolalar-va-zaif-guruhlar-himoyasi.md), 1-ilova). O'tmagani yosh bilan yakka qolmaydi. 18 yoshga to'lmagan nomzod ota-onasi yoki vakili bilan keladi.
 
 ### D2. Nima bilan
 
@@ -308,6 +323,8 @@ Natija: [EGASI TO'LDIRADI: to'rttadan qaysi biri bor].
 | 11:00 | N-13 – N-15 | bitta ish joyi bo'sh |
 | 11:40–13:00 | zaxira | xato chiqqan arizalar |
 
+Navbat suhbatga birinchi yozgan vaqt bo'yicha tuziladi: kodlar (N-01, N-02…) shu tartibda beriladi. Markaz tanlovi navbatga ta'sir qilmaydi. Tarjimon kerak bo'lganlar 09:00 va 09:40 ga qo'yiladi. Kim uyidan, portal ochilishi bilan topshira olsa, kutmaydi: parol va kodni o'zi teradi. Kelganlar — [12, B-ilova](12-shakllar.md).
+
 Bitta arizaga 40 daqiqa ajratilgan (taxmin). Har kim o'z vaqtiga keladi, uzoq kutmaydi. Uyidan topshiradigan yoshga koordinator telefonda yordam beradi.
 
 ### D5. Bitta ariza qanday o'tadi
@@ -324,7 +341,7 @@ Bitta arizaga 40 daqiqa ajratilgan (taxmin). Har kim o'z vaqtiga keladi, uzoq ku
 
 - **Portal ochilmasa:** har 15 daqiqada qayta uriniladi. 13:00 da yoshlar uyiga qaytadi, koordinator kechgacha kuzatib, ochilganini aytadi. 11-yanvar, dushanba kuni kelishilgan davlat xizmatlari markaziga boriladi.
 - **Qabul 09:00 dan oldin ochilsa** (10, 1-savol): uyidan topshira oladigan va istagan yosh o'sha soatda boshlaydi. 8-yanvargacha soati ma'lum bo'lmasa, koordinator portalni 10-yanvarga o'tar kechasi 00:00 da ko'radi: o'rin kelgan tartibda beriladi.
-- **Uyida yordamchisi yo'q yoshlar** 8-yanvarda aniqlanadi. Portal tunda ochilsa, ikki yordamchi ular bilan 00:00 dan telefonda turadi.
+- **Tungi yordam** faqat yoshning o'zi so'rasa, ish raqamidan, 18 yoshga to'lmagan bo'lsa ota-onasi yonida. Video yozilmaydi. Qo'ng'iroq vaqti qayd etiladi. Boshqalar ertalab topshiradi; tungi topshirish o'rinni kafolatlamaydi.
 - **Yosh kela olmasa:** telefon yoki video orqali yordam beriladi, boshqa birov uning o'rniga topshirmaydi.
 
 ### D7. Taqiqlanadi

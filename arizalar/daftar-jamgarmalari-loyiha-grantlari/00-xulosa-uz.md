@@ -1,47 +1,43 @@
 # «Ayollar daftari» granti: egasi uchun xulosa
 
+**Birinchi ish:** 30-dekabr (hisobot va subsidiyadan keyin; ulgurmasangiz 4-yanvar) — Nurafshon shahar xotin-qizlar bo'limiga qo'ng'iroq ([savollar](10-kuzatuv-xati.md)).
+
 ## Ikki yo'l
 
 | | B — tavsiya | A |
 |---|---|---|
 | Kim beradi | ayolning o'zi (nizomda bor) | assotsiatsiya; bo'lim, yurist, buxgalter «mumkin» desa |
 | Nima olinadi | jihoz, xomashyo, xizmat | pul |
-| Qaysi qog'oz kimga | **siz ayolga:** [uch shakl](09-ilovalar-royxati.md), kelishuv qog'ozi, namuna (03, B qism); **ayol faolga:** to'ldirilgan shakllar | **mas'ul faolga:** 03 (A qism), 05, 06 (3-bo'lim), xat (10) |
+| Qog'ozlar | [ayolga shakllar](09-ilovalar-royxati.md), namuna (03, B); ayol faolga beradi | mas'ul faolga: 03 (A), 05, 06, 10 |
 
 | | |
 |---|---|
 | Loyiha | uch ayolga bitta salon ([shartlar](../../imkoniyatlar/2027-01-31-ayollar-daftari-loyiha-granti.md)) |
-| Summa | 26 268 000 so'm — TAXMINIY (chegara 26 400 000) |
+| Summa | 26 268 000 so'm — TAXMINIY |
 | Muddat | 2027-yil 29-yanvar, juma |
-| Yutish ehtimoli | o'rta, raqobat bitta mahallada |
 | Tayyorlik | yuborilmagan; mahalla, xona, ayollar yo'q |
-| Baho | ikkinchi baho: 68 ball (75 kerak); matn tuzatildi; egasi ma'lumoti to'ldirilsa ≈ 85 (baholovchi hisobi) |
+| Baho | uchinchi baho: 71 ball (75 kerak); qolgan ball asosan mahalla, ayollar va ustalar haqidagi ma'lumotga bog'liq (to'ldirilsa ≈ 88); keyin oxirgi kamchiliklar ham tuzatildi |
 
-**Taxminiy sonlar:** matnda 1 ta `TAXMIN` belgili son bor, u o'ylab topilgan. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqini yozasiz.
+1 ta `TAXMIN` son o'ylab topilgan: aniqini [jadvalga](../../tashkilot/aniq-malumotlar.md) yozing.
 
-## Ertaga, 30-dekabr
+## Qo'ng'iroqdan keyin ([kunma-kun](06-ish-rejasi.md))
 
-1. **Qo'ng'iroq:** Nurafshon shahar xotin-qizlar bo'limi, [to'rt savol](10-kuzatuv-xati.md): tashkilot bera oladimi; ayolning o'zi uch kishiga kiradimi; 2027-yilga pul bormi; shakl qanday. Javob — [22-savolga](../../SAVOLLAR.md), ismsiz.
-2. **Odam:** B maslahatchisi, A mas'uli.
-
-Ulanib bo'lmasa: 31-dekabr bo'lim ishlasa — shu kuni, bo'lmasa 4-yanvar.
-
-## Keyin ([kunma-kun](06-ish-rejasi.md))
-
-- 4–5-yanvar: A — yurist, buxgalterga savol; B — o'nta mahallada o'nta ayol.
-- 6-yanvar: qaror, A ham bo'ladimi.
-- 8–14-yanvar: so'rov, xona, narx.
-- 22-yanvar: yurist, buxgalter javob bermasa, A to'xtaydi.
-- 26–28-yanvar: faolga topshirish, qabul belgisi.
+- Javob [22-savolga](../../SAVOLLAR.md) yoziladi.
+- «Pul bor» yoki «hali aniq emas» bo'lsa, 4-yanvargacha B va A uchun ikki odam (bitta topilsa — faqat B, 5 ayol).
+- 6-yanvar: qaror; 8-yanvar: javobsiz A uchun oxirgi so'rov; B ayollari tanlanadi.
+- 12–19-yanvar so'rov; 20–22 shakllar; 26–28 topshirish.
+- Ayol hech qachon ish beruvchi sifatida qarzdor qolmaydi.
 
 ## Sizdan kerak (A uchun)
 
-1. Mahalla nomi, ixtisosi, yaqin salonlar, 30 xonadon so'rovi — 03, jadval, 3-bo'lim: +6 ball.
-2. Kovorking hisoboti; ustalar; mas'ul tajribasi (jadvalning 9-qatori) — 03, 4-bo'lim: +4.
-3. Bo'lim javobi, ustav bandi — 01, 1- va 7-qator: +3.
-4. Ishsiz ayollar soni; uch ayol, ismisiz — 03, 1-bo'lim: +2.
-5. Xona — 03, 2-bo'lim: +1.
-6. Uch do'kon narxi — 05, 1-izoh: +1.
+1. Mahalla nomi va ixtisosi, ayollar hozir salonga qayerga borishi — 03, A qism jadvali va 3-bo'lim: +2 ball.
+2. Yaqin salonlar soni, soch va qosh narxi — 03, 3-bo'lim: +2.
+3. 30 xonadon so'rovi — 03, 3-bo'lim va 02: +2.
+4. Bo'lim javobi (01, 1-qator), ish hujjati turi (03, 1-bo'lim): +2.
+5. Kovorking hisoboti qabul qilinganmi — 03, 4-bo'lim: +2.
+6. Mas'ul va ikki usta tajribasi (03, 4-bo'lim), ustav bandi (01, 7-qator): +3.
+7. Uch ayol (ismisiz), ishsizlar soni — 03, 1-bo'lim; xona — 2-bo'lim: +3.
+8. Uch do'kon narxi — 05, 1-izoh: +1.
 
 ## Zaif joylari
 
@@ -50,4 +46,4 @@ Ulanib bo'lmasa: 31-dekabr bo'lim ishlasa — shu kuni, bo'lmasa 4-yanvar.
 - Kasbi yo'q ayolga 0,6–1,1 mln so'm qoladi (soliqdan oldin).
 - Salon ixtisosga mos kelmasligi mumkin.
 - A da 2,4 mln so'mcha xarajat assotsiatsiyadan.
-- B da grant UZTIRA nomiga yozilmaydi.
+- B grant UZTIRA nomiga yozilmaydi.

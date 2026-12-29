@@ -52,7 +52,7 @@
 
 Yosh ketsa ham xarajat kamaymaydi deb olindi: xona va o'qituvchi haqi baribir to'lanadi. «12» qatori ikki holatga to'g'ri keladi: uch yosh kursni boshlamay qolsa yoki 15 yosh o'rtacha 80 foiz kunga kelib, to'lov kelgan kunga qarab hisoblansa. O'rtacha davomat 70 foizdan tushsa, guruh zarar qiladi.
 
-**Farq nimaga ketadi.** Avval soliqqa, keyin kechikkan to'lov va bo'sh qolgan o'rin zaxirasiga. Qolgani — markaz foydasi. Markaz assotsiatsiya raisi bilan bog'liq, shuning uchun bu summa ochiq yozildi.
+**Farq nimaga ketadi.** Avval soliqqa va jadvalga kirmagan ish vaqtiga (6-izoh), keyin kechikkan to'lov va bo'sh qolgan o'rin zaxirasiga. Qolgani — markaz foydasi. Markaz assotsiatsiya raisi bilan bog'liq, shuning uchun bu summa ochiq yozildi.
 
 [EGASI TO'LDIRADI: markaz rahbari bu summaga chegara qo'yishga rozimi — ochiq savol, [06](06-ish-rejasi.md), 6-bo'lim]
 
@@ -82,11 +82,11 @@ Xarajatlar bir-biridan 3 foizdan kam farq qiladi, ma'muriy 7 foiz har birida qay
 ## Izohlar
 
 1. **Narx qoidasi.** 15 o'rindan 12 tasiga to'lansa ham xarajat qoplansin va soliq bilan kechikish uchun 10 foiz qolsin: 34 427 250 ÷ 12 ÷ 3 ÷ 0,9 = 1 062 569, yuqoriga yaxlitlab 1 100 000 so'm.
-2. **Oddiy narxdan ko'p so'ralmaydi.** [EGASI TO'LDIRADI: shu kurslarning pullik guruhdagi oylik narxi; pullik guruh bo'lmasa, mustaqil ikki markaz narxi]. U 1 100 000 so'mdan past bo'lsa, davlatdan ham o'sha past narx so'raladi va guruh 20 kishilik qilinadi (4-izoh); 850 000 dan ham past bo'lsa, guruh ochishdan oldin hisob qaytadan qilinadi.
+2. **Oddiy narxdan ko'p so'ralmaydi.** [EGASI TO'LDIRADI: shu kurslarning pullik guruhdagi oylik narxi; pullik guruh bo'lmasa, mustaqil ikki markaz narxi]. U 1 100 000 so'mdan past bo'lsa, davlatdan ham o'sha past narx so'raladi va 4-izoh sharti bajarilsa, guruh 20 kishilik qilinadi; 850 000 dan ham past bo'lsa, guruh ochishdan oldin hisob qaytadan qilinadi.
 3. **Xona eng nozik taxmin.** B1 da xonada uch guruh navbat bilan o'qiydi deb olindi. Xonani faqat shu guruh ishlatsa, jami xarajat 47 267 250 so'mga chiqadi, rejadagi 80 foiz davomatda 7 667 250 so'm zarar chiqadi, 15 yosh to'liq to'langanda ham atigi 2 232 750 so'm qoladi. Boshlashdan oldin xona jadvali tekshiriladi.
-4. **Agentlik arzonroq so'rasa.** 20 kishilik guruhda jami xarajat 36 166 000 so'm (material 20 yoshga, telefon to'rtta). 16 yoshga to'lansa ham qoplanadigan narx — oyiga 837 176, yaxlitlab 850 000 so'm; bir yoshga uch oyda 2 550 000 so'm. Mashq uchun vaqt kamayadi, shuning uchun bu — ikkinchi taklif.
+4. **Agentlik arzonroq so'rasa.** Shart: xonada 20 o'rin va 20 ishlaydigan kompyuter borligi tekshiriladi, bo'lmasa guruh 15 kishilik qoladi. 20 kishilik guruhda jami xarajat 36 166 000 so'm (material 20 yoshga, telefon to'rtta). 16 yoshga to'lansa ham qoplanadigan narx — oyiga 837 176, yaxlitlab 850 000 so'm; bir yoshga uch oyda 2 550 000 so'm. Mashq uchun vaqt kamayadi, shuning uchun bu — ikkinchi taklif.
 5. **Soliq hisobga kirmagan** [TEKSHIRILSIN: hisobchidan — markaz qaysi soliq tartibida ishlaydi, bu to'lovdan qancha soliq chiqadi]. Ehtiyojmand yoshlarni bepul o'qitadigan markazlarga 2026-yil fevralda aytilgan yengillik ham qo'shilmagan: hujjati topilmagan ([yozuv](../../fondlar/bepul-oqitadigan-markazlarga-yengilliklar.md)).
-6. **Odam haqi** (A1–A4, C1, C2) — markaz uchun to'liq xarajat, ijtimoiy soliq ichida. C1 ga qabul va kursdan keyingi qo'ng'iroqlar ham kiradi.
+6. **Odam haqi** (A1–A4, C1, C2) — markaz uchun to'liq xarajat, ijtimoiy soliq ichida. C1 ga qabul va kursdan keyingi qo'ng'iroqlar ham kiradi. Fevral–martdagi uchrashuv va sinov kuni, iyuldan keyingi so'rovlar va sinov kunidagi o'qituvchilar vaqti alohida satr emas: markaz o'z hisobidan, ya'ni jadvaldagi farqdan qoplaydi. Koordinator uchun ikki oy qo'shilsa (2 × 1 750 000 = 3 500 000 so'm, 7 foiz ma'muriy bilan 3 745 000 so'm, TAXMINIY), rejadagi 5 172 750 so'm farq 1 427 750 so'mga (taxminan 1,4 mln) tushadi va guruh davomat 77 foizdan pasayganda zarar qiladi.
 7. **Asosiy satrlar markazning o'z raqami bilan almashtiriladi:** [EGASI TO'LDIRADI: o'qituvchining bir soatlik haqi, xonaning oylik xarajati, koordinator oyligi].
 8. **Zinasiz kirish.** Shunday xona tanlanadi, alohida satr yo'q. Boshqa xona bo'lmasa, ko'chma rampa olinadi: bir martalik, 1 000 000 so'm atrofida (taxmin).
 9. **Yo'l puli, ovqat, bola qarovi** hisobda yo'q: dastur ularni qoplashi haqida ma'lumot ko'rinmadi. Yoshga ham va'da qilinmaydi.

@@ -20,11 +20,11 @@
 
 Mahallada: [EGASI TO'LDIRADI: ishsiz ayollar va «Ayollar daftari»ga kiritilganlar soni, faoldan, sanasi bilan]. Mamlakatda mehnatga layoqatli yoshdagi, lekin ishlamayotgan ayollarning taxminan 75 foizi sabab qilib uy ishi va parvarishni aytgan ([Jahon banki, 2024][gender]; 2022-yilgi so'rov). Shuning uchun ish uyga yaqin, soati bog'cha va maktab vaqtiga moslanadi.
 
-**Kimlar ishlaydi.** Loyiha uch ayolga mo'ljallangan: ikkitasi sartaroshlikni biladigan, bittasi kasbi yo'q. [EGASI TO'LDIRADI: har biri haqida bitta qator, ismisiz — oilasining ahvoli, bolalari, kasbi, tajribasi].
+**Kimlar ishlaydi.** Uch ayoldan ikkitasi sartaroshlikni biladi, bittasi kasbi yo'q. [EGASI TO'LDIRADI: har biri haqida bitta qator, ismisiz — oilasining ahvoli, bolalari, kasbi, tajribasi].
 
 **Qanday tanlanadi.** Ayollarni xotin-qizlar faoli va assotsiatsiya vakili birga tanlaydi [EGASI TO'LDIRADI: tanlov sanasi, nechta ayol xohlagani]. Shart: shu mahallada yashaydi, oilasi kambag'al (faol tasdiqlaydi), doimiy ishi yo'q, haftasiga 25 soat ishlashga rozi. Birinchi navbat — bola qarayotgan, chet eldan qaytgan va nogironligi bor ayollarga. Ikki ayol zaxirada turadi. Qarindoshlik bo'lsa, ochiq aytiladi.
 
-**Ish rasmiy bo'ladi:** mehnat shartnomasi yoki o'zini o'zi band qilgan shaxs yozuvi bilan [EGASI TO'LDIRADI: bo'lim tan oladigan bittasi qoldiriladi]. Ish joylari kamida 12 oy saqlanadi.
+**Ish rasmiy bo'ladi:** mehnat shartnomasi yoki o'zini o'zi band qilgan shaxs yozuvi bilan [EGASI TO'LDIRADI: bo'lim tan oladigan bittasi qoldiriladi]. Mehnat shartnomasi faqat assotsiatsiyaning 12 oylik ish haqi, soliq va badal manbai boshqaruv organi qarorida yozilsa tanlanadi; ayollarning hech biri ish beruvchi bo'lmaydi, qarz olmaydi. Ish joylari kamida 12 oy saqlanadi.
 
 ### 2. Bor jihoz va mablag'
 
@@ -32,7 +32,7 @@ Mahallada: [EGASI TO'LDIRADI: ishsiz ayollar va «Ayollar daftari»ga kiritilgan
 - **Ayollarning o'z jihozi:** [EGASI TO'LDIRADI: kimda nima bor]. Bor narsa smetadan chiqariladi.
 - **Assotsiatsiya hissasi:** xarid, hisobot va 12 oylik kuzatuv haqsiz. Olti oylik aloqa va bank xarajatini, 2 400 000 so'mni (TAXMINIY), o'zi to'laydi [EGASI TO'LDIRADI: rozimisiz; bo'lmasa, shu gap o'chiriladi].
 
-**Grantga olinadi:** jihoz va o'rnatish, xavfsizlik va zinasiz kirish, uch oylik xomashyo, ikki usta bilan amaliyot, lavha va varaqalar. **Jami 26 268 000 so'm (TAXMINIY).** Ijara va ish haqi so'ralmaydi. To'liq smeta ilovada.
+**Grantdan:** 26 268 000 so'm (TAXMINIY); ijara va ish haqi so'ralmaydi, smeta ilovada.
 
 ### 3. Mahalla ixtisosi va daromad
 
@@ -48,7 +48,7 @@ Mahallada: [EGASI TO'LDIRADI: ishsiz ayollar va «Ayollar daftari»ga kiritilgan
 | Asbobni yangilash | — | 150 000 | 150 000 |
 | **Qoladi, soliqdan oldin** | **1 560 000** | **1 762 000** | **1 058 000** |
 
-Bu — uch ayolning o'rtachasi, xona bepul deb olingan. Soliq, badal va eng kam ish haqi bilan farqi: [TEKSHIRILSIN: buxgalterdan]. Ayol rozilikdan oldin biladi: 1–2-oylarda daromad bo'lmaydi, keyin oila nafaqasi o'zgarishi mumkin.
+Uch ayol o'rtachasi, xona bepul. Soliq, badal va eng kam ish haqi bilan farqi: [TEKSHIRILSIN: buxgalterdan]. Ayol rozilikdan oldin biladi: 1–2-oylarda daromad bo'lmaydi, keyin oila nafaqasi o'zgarishi mumkin.
 
 **Mijoz yetadimi.** Oyiga 198 tashrif kerak: 3 ayol × 3 mijoz × 22 kun. 30 xonadon so'rovi natijasi: [EGASI TO'LDIRADI: xonadonlar soni; nechtasi hozir oyiga bir marta salonga boradi; nechtasi «kelaman» degani; kutilgan tashrif]. Zaxira bilan 238 tashrif chiqmasa, salon ochilmaydi (hisobi ilovada).
 
@@ -108,9 +108,9 @@ Bo'sh shakllar 09-faylda. Quyida — ularni qanday to'ldirish namunasi.
 
 **Loyiha nomi:** Uyimdagi ayollar saloni: uch ayolga ish
 
-1. **Kimga ish beraman.** 31 yoshdaman, ikki bolam bor, doimiy ishim yo'q, oilamiz kambag'al oilalar ro'yxatida. Yonimga shu mahalladan ikki ayol olaman. Biri uch yil uyida sartaroshlik qilgan. Ikkinchisi chet eldan qaytgan, kasbi yo'q. Haftasiga besh kun, kuniga besh soat ishlaymiz. Ishimiz rasmiy bo'ladi, hujjatini tuman bo'limi aytganidek qilamiz.
+1. **Kimga ish beraman.** 31 yoshdaman, ikki bolam bor, doimiy ishim yo'q, oilamiz kambag'al oilalar ro'yxatida. Yonimga shu mahalladan ikki ayol olaman. Biri uch yil uyida sartaroshlik qilgan. Ikkinchisi chet eldan qaytgan, kasbi yo'q. Haftasiga besh kun, kuniga besh soat ishlaymiz. Har birimiz o'zimizni o'zimiz band qilgan shaxs sifatida rasmiylashamiz: hech birimiz boshqasiga ish beruvchi bo'lmaymiz, qarz olmaymiz, garov qo'ymaymiz.
 2. **Nimam bor.** Uyimda eshigi alohida, 18 kvadrat metrli xona bor. Suv va elektr ulangan, suv isitgichim ham bor.
-3. **Mijoz va daromad.** Mahallamiz xizmat ko'rsatishga ixtisoslashgan, 1 000 xonadon bor. Eng yaqin ayollar saloni 2 km narida. 10 qo'shnidan so'radim: 6 tasi hozir ham oyiga bir marta salonga boradi, 5 tasi «shu yerga kelaman» dedi. Kichik sonning yarmini oldim: oyiga 250 tashrif, bizga 198 tasi kerak. Har birimizga o'rtacha kuniga uchtadan mijoz kelsa, soliqdan oldin oyiga o'rtacha 1,76 mln so'm qoladi.
+3. **Mijoz va daromad.** Mahallamiz xizmat ko'rsatishga ixtisoslashgan, 1 000 xonadon bor. Eng yaqin ayollar saloni 2 km narida. 10 qo'shnidan so'radim: 6 tasi hozir ham oyiga bir marta salonga boradi, 5 tasi «shu yerga kelaman» dedi. Kichik sonning yarmini oldim: oyiga 250 tashrif, bizga 198 tasi kerak. Oyiga 198 mijoz kelsa, sartaroshlarga 77 tadan, kasbi yo'q ayolga 44 mijoz to'g'ri keladi: soliqdan oldin taxminan 2,11 mln va 1,06 mln so'm qoladi.
 4. **Tajribam.** Sartaroshlik kursini 2026-yilda davlat vaucheri bilan bitirganman, guvohnomam bor. Olti oydan beri qo'shnilarga xizmat qilaman.
 5. **Sharoit va haq.** Har kim o'z mijozining pulini o'zi oladi, elektr va suv haqini uchga bo'lamiz. Jihozdan uchalamiz 12 oy bepul foydalanamiz, buni yozib, imzo qo'yganmiz. Asbobni har mijozdan keyin zararsizlantiramiz. Eshik oldiga rampa qo'yamiz.
 6. **Kimni o'rgataman.** Uchalamiz rasmiylashganimizdan keyin kasbi yo'q ayol qosh-vizaj ustasi bilan 24 soat mashq qiladi, so'ng yonimizda qosh xizmatidan boshlaydi.

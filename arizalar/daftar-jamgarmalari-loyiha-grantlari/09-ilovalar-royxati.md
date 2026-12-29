@@ -20,13 +20,18 @@ Nizom faqat ikki hujjatni so'raydi: loyiha tavsifi va smeta (1- va 2-qator). Qol
 
 > **Maslahatchiga.** Ayolga pastdagi hamma narsa (uch shakl va kelishuv qog'ozi) va 03 dagi namuna chop etib beriladi, u qo'lda to'ldiradi. Yurist kelishuv qog'ozini o'qigach, undagi «TEKSHIRILSIN» belgisi o'chiriladi. To'ldirilgan nusxa repoga qo'yilmaydi: unda ism va manzil bor.
 
+**Chop etishdan oldin (maslahatchiga).** Bo'lim «ayolning o'zi hisobga kirmaydi» desa yoki javobni bilmasa: «uch ayol» → «to'rt ayol»; imzo 4 ta; kerakli tashrif 264, so'rovda kamida 317; jihoz 3 ish joyiga, navbat bilan; xomashyo ikki oydan sal ko'proqqa yetadi. 02 dagi B matni va 3-shakldagi 198/238 ham shunga o'zgaradi. To'rt ayol bo'lsa: oyiga 317 tashrif kerak, kichik son kamida 634 xonadonga to'g'ri kelsin: 1 000 xonadonda 30 tadan 20 ta yoki 10 tadan 7 ta; 800 xonadonda 30 tadan 24 ta yoki 10 tadan 8 ta.
+
 **Boshlashdan oldin bilib qo'ying**
 
+- Siz boshqa ayolga ish beruvchi bo'lmaysiz, qarz olmaysiz, garov qo'ymaysiz. Bo'lim faqat mehnat shartnomasini talab qilsa, ish haqi, soliq va badal qayerdan to'lanishi yozma hisoblanib, sizga tushuntirilmaguncha ariza topshirilmaydi.
 - Loyiha sizniki. Assotsiatsiya bepul maslahat beradi, haq va ulush olmaydi, yutishni va'da qilmaydi.
 - Yutsangiz, pul emas, jihoz, xomashyo yoki xizmat olib beriladi.
-- Rasmiy ro'yxatdan o'tishdan oldin uch narsani so'rang: qancha soliq to'laysiz (tuman soliq idorasi); bu oila nafaqasiga ta'sir qiladimi (mahalla ijtimoiy xodimi); jihoz tekin berilgani uchun soliq yoki hisobot bormi (tuman soliq idorasi).
+- Rasmiy ro'yxatdan o'tishdan oldin so'rang: qancha soliq va badal to'layman, daromad bo'lmagan oyda ham to'lanadimi (tuman soliq idorasi); bu oila nafaqasi, boshqa yordam yoki «Ayollar daftari» va ijtimoiy reyestrdagi o'rnimga ta'sir qiladimi (mahalla ijtimoiy xodimi); jihoz tekin berilgani uchun soliq yoki hisobot bormi (tuman soliq idorasi). Javobni eshitib, o'zingiz qaror qilasiz.
 - Yutsangiz, avval ish hujjatingiz rasmiylashadi, keyin ustalar bilan mashq boshlanadi. Birinchi ikki oyda daromad bo'lmaydi.
 - Jihoz loyiha bergan ayolniki bo'ladi. Shuning uchun uchalangiz oldindan kelishuv qog'ozini imzolang (matni oxirida): hamma 12 oy jihozdan bepul foydalanadi; kim ketsa, o'rniga shu mahalladan boshqa ayol olinadi.
+- Har kim o'z mijozining pulini o'zi oladi, shuning uchun daromad bir xil bo'lmaydi. Kasbi yo'q ayolga 6-oyda oyiga 44 mijoz mo'ljallangan: xizmat 40 000 so'mdan bo'lsa 1,06 mln, 30 000 so'mdan bo'lsa 0,62 mln so'm qoladi (TAXMINIY, soliqdan oldin). Bu unga imzo qo'yishdan oldin aytiladi.
+- Topshirishdan oldin yuristdan so'raymiz: salon yopilsa yoki va'da qilingan natija chiqmasa, men jihozni yoki uning pulini qaytarishim shartmi? Men ishlamay qo'ysam, jihoz qolgan ikki ayolda qoladimi? [TEKSHIRILSIN: yuristdan, 14-yanvargacha]. Sarfni davlat inspeksiyasi tekshirishi mumkin: olingan narsalar hujjatini saqlang.
 - Assotsiatsiya raisi ayrim o'quv markazlari bilan bog'liq. Siz u yerda o'qigan bo'lsangiz ham, loyihadan markazga pul o'tmaydi va sizdan evaziga hech narsa so'ralmaydi.
 
 **Qanday topshirasiz**
@@ -77,7 +82,7 @@ Narxlar TAXMINIY: ikki do'kondan so'rab, o'z narxingizni yozing. O'zingizda bor 
 | 17 | Mashq uchun xomashyo, uch ayolga | 3 | 250 000 | 750 000 | ____ | ____ |
 | 18 | Xizmat: jihozni olib kelish va o'rnatish | 1 | 1 000 000 | 1 000 000 | ____ | ____ |
 | 19 | Xizmat: ikki usta bilan amaliyot, akademik soat | 40 | 60 000 | 2 400 000 | ____ | ____ |
-| | **Jami** | | | **26 268 000** | ____ | ____ |
+| | **Jami** (misol narxlarda 26 268 000) | | | **____** | ____ | ____ |
 
 ## 3-shakl. 10 qo'shni so'rovi va daromad hisobi
 

@@ -53,7 +53,7 @@ To'siq: pul organning byudjetdan tashqari mablag'idan beriladi, borligini avval 
 
 Vazirlikda ikkinchi, kichikroq yo'l ham bor. 203-son qaror nogironligi bor odamlar bilan ishlaydigan NNTlarga 88 mln so'mgacha buyurtmani nazarda tutadi. Amalda ishlayotgani tekshirilmagan, [to'plami](../arizalar/bandlik-jamgarmasi-nogironlik-buyurtmasi/00-xulosa-uz.md) tayyor (68 ball). Vazirlikka ikkalasidan bittasi beriladi ([yozuv](../fondlar/bandlik-jamgarmasi-nogironlik-buyurtmasi.md)).
 
-**2. «Ayollar daftari» va «Yoshlar daftari» grantlari.** Loyiha bitta mahallada kamida uch ayol yoki uch yoshga ish berishi kerak. Pul kichik, lekin har mahallada alohida g'olib bo'ladi. Ayollar tanlovi 2026-yilda o'tgan va 25 mingdan ortiq loyiha yig'gan. 2027-yil e'loni hali yo'q, muddat nizomdan: ayollarga yanvar oxiri (31-yanvar — yakshanba, amalda 29-yanvar), yoshlarga aprel oxiri. To'siq: qarorda «nodavlat tashkilotlar» deyilgan, NNT alohida aytilmagan. Buni tuman xotin-qizlar bo'limi tasdiqlashi kerak. Shuning uchun to'plam ayolning o'zi ariza berishini tavsiya qiladi: unga pul emas, jihoz beriladi, assotsiatsiya maslahat beradi. To'plam bahosi 68 ball. Kerak: mahalla, uch rozi odam, smeta. [Yozuv](../fondlar/daftar-jamgarmalari-loyiha-grantlari.md)
+**2. «Ayollar daftari» va «Yoshlar daftari» grantlari.** Loyiha bitta mahallada kamida uch ayol yoki uch yoshga ish berishi kerak. Pul kichik, lekin har mahallada alohida g'olib bo'ladi. Ayollar tanlovi 2026-yilda o'tgan va 25 mingdan ortiq loyiha yig'gan. 2027-yil e'loni hali yo'q, muddat nizomdan: ayollarga yanvar oxiri (31-yanvar — yakshanba, amalda 29-yanvar), yoshlarga aprel oxiri. To'siq: qarorda «nodavlat tashkilotlar» deyilgan, NNT alohida aytilmagan. Buni tuman xotin-qizlar bo'limi tasdiqlashi kerak. Shuning uchun to'plam ayolning o'zi ariza berishini tavsiya qiladi: unga pul emas, jihoz beriladi, assotsiatsiya maslahat beradi. To'plam bahosi 71 ball. Kerak: mahalla, uch rozi odam, smeta. [Yozuv](../fondlar/daftar-jamgarmalari-loyiha-grantlari.md)
 
 Uchinchi shunday jamg'arma — «Saxovat va ko'mak»: uch muhtoj odamga ish, muddati ham o'sha. 2027-yilda tanlov o'tishi tasdiqlanmagan ([yozuv](../imkoniyatlar/2027-01-31-saxovat-va-komak-loyiha-granti.md)).
 
@@ -137,6 +137,6 @@ Hammasida bitta savol ochiq: bular xorijiy mablag'ni kelishish tartibiga tushadi
 
 ## Arizalarimiz qanchalik tayyor
 
-36 ariza to'plamining hammasi mustaqil baholangan: 32 tasi 61–74 ball, to'rttasi 53–59 ball (HundrED, UNESCO-UNEVOC, Toshkent viloyati granti, «Yashil tashabbuslar»). 75 — bizning ichki chegaramiz, donorniki emas. [Hammasi bitta jadvalda](../arizalar/README.md).
+36 ariza to'plamining hammasi mustaqil baholangan: 32 tasi 61–75 ball, to'rttasi 53–59 ball (HundrED, UNESCO-UNEVOC, Toshkent viloyati granti, «Yashil tashabbuslar»). 75 — bizning ichki chegaramiz, donorniki emas. [Hammasi bitta jadvalda](../arizalar/README.md).
 
 Qolgan ball ikki narsaga bog'liq: tashkilot haqidagi [sakkizta javob](../SAVOLLAR.md) va har arizaning o'z hujjatlari (markaz majburiyati, hamkor xati, narx takliflari). Nima qilish kerakligi — [15 ta harakat](EGASI-UCHUN.md).

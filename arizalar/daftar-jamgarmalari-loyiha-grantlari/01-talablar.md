@@ -5,7 +5,7 @@ Ariza shakli: tayyor shakl ko'rinmadi, matn erkin. Ariza tili yozilmagan, matnla
 
 **2027-yil uchun alohida e'lon hali ko'rilmadi.** Sanalar nizomdan: loyiha yanvar oxirigacha beriladi, «mahalla yettiligi» 20-fevralgacha uchta loyihani ajratadi, tuman komissiyasi 8-martgacha har mahalladan bitta g'olibni tanlaydi. 31-yanvar — yakshanba, shuning uchun amaldagi muddat — **29-yanvar, juma**.
 
-**Avval tuman bo'limidan to'rt narsa aniqlanadi, 30-dekabrda:** NNT qatnasha oladimi, loyiha bergan ayolning o'zi uch kishiga kiradimi, 2027-yilga pul bormi, shakl va ish hujjati qanday. Savollar matni — 10 da, keyingi kunlar — 06 da.
+**Avval tuman bo'limidan to'rt narsa aniqlanadi, 30-dekabrda:** 2027-yilga pul bormi va qaysi kungacha, NNT qatnasha oladimi, loyiha bergan ayolning o'zi uch kishiga kiradimi, shakl va ish hujjati qanday. Savollar matni — 10 da, keyingi kunlar — 06 da.
 
 ## Kim ariza bera oladi va biz mosmizmi
 
@@ -14,7 +14,7 @@ Hamma talab nizomdan; 7-qator — o'z tekshiruvimiz.
 | № | Talab | A: assotsiatsiya | B: ayolning o'zi | Izoh |
 |---|---|---|---|---|
 | 1 | Loyihani jismoniy shaxs yoki nodavlat tashkilot beradi | noaniq; «ha» ehtimoli yuqoriroq ko'rinadi | bajarilgan | rasmiy matnda «jismoniy shaxslar va nodavlat tashkilotlar» deyilgan: nodavlat notijorat tashkiloti (NNT) alohida aytilmagan, taqiq ham ko'rinmadi. Qaror haqidagi yangilikda «nodavlat-notijorat tashkilotlar» deb yozilgan ([Oyina.uz](https://oyina.uz/uz/posts/29030), 2025-yil iyul), lekin u rasmiy matn emas. Shuning uchun savol ochiq: [EGASI TO'LDIRADI: tuman bo'limining to'rt savolga javobi, aytgan odamning lavozimi, sanasi] |
-| 2 | Mahallada kamida uch ayolga ish beradi | egasidan kerak | ayoldan kerak | tashabbuskorning o'zi uch kishiga kiradimi, yozilmagan (10, 2-savol) |
+| 2 | Mahallada kamida uch ayolga ish beradi | egasidan kerak | ayoldan kerak | tashabbuskorning o'zi uch kishiga kiradimi, yozilmagan (10, 3-savol) |
 | 3 | Loyiha va kutilgan natija tavsifi | matni tayyor, bo'sh joylari bor | shakli tayyor | 03; 09, 1-shakl |
 | 4 | Smeta, 60 BHMgacha | tayyor, narxlar tasdiqlanadi | shakli tayyor | hozir 26 400 000 so'm; 05; 09, 2-shakl |
 | 5 | Mahalladagi xotin-qizlar faoliga topshirish | egasidan kerak | ayoldan kerak | 29-yanvargacha, qabul belgisi bilan |
@@ -57,7 +57,7 @@ Nizomda «ish bilan ta'minlash» qaysi hujjat bilan tasdiqlanishi aytilmagan.
 
 | | Mehnat shartnomasi | O'zini o'zi band qilish |
 |---|---|---|
-| Ayol kimga ishlaydi | A da assotsiatsiyaga, B da tashabbuskor ayolga | o'ziga |
+| Ayol kimga ishlaydi | A da assotsiatsiyaga; B da bu yo'l qo'llanmaydi: ayol ish beruvchi bo'lmaydi | o'ziga |
 | Mijoz puli | ish beruvchiga tushadi, u har oy ish haqi to'laydi | ayolning o'zida qoladi |
 | Qiyin joyi | amaliyot oyida ham, mijoz kam oyda ham ish haqi kerak, smetada bunga pul yo'q | bo'lim buni «ish bilan ta'minlash» deb tan oladimi, noma'lum |
 | Kimdan so'raladi | yurist, buxgalter | tuman bo'limi, buxgalter |
@@ -74,7 +74,7 @@ Smeta ikkinchi yo'lga tuzilgan (taxmin): unda ish haqi puli kerak emas.
 
 Javoblar: [EGASI TO'LDIRADI: yurist javobi, sanasi]; [EGASI TO'LDIRADI: buxgalter javobi, sanasi]. 22-yanvargacha javob bo'lmasa, A topshirilmaydi.
 
-**B yo'l uchun:** 09 dagi kelishuv qog'ozi 4-yanvarda yuristga beriladi, javob 14-yanvargacha kerak: ayollar uni shu kuni imzolaydi. Tekin olingan jihozning solig'ini ayol tuman soliq idorasidan so'raydi (09).
+**B yo'l uchun:** 09 dagi kelishuv qog'ozi 4-yanvarda yuristga beriladi, javob 14-yanvargacha kerak: ayollar uni 19-yanvarda imzolaydi. Yuristdan yana: salon yopilsa yoki natija chiqmasa, ayol jihozni yoki uning pulini qaytarishi shartmi; loyiha bergan ayol ishlamay qo'ysa, jihoz qolgan ikki ayolda qoladimi (09). Tekin olingan jihozning solig'ini ayol tuman soliq idorasidan so'raydi (09).
 
 ## Shakl ko'rinmagan joylar
 

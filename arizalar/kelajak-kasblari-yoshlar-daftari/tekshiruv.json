@@ -1,12 +1,12 @@
 {
-  "ball": 72,
+  "ball": 73,
   "hukm": "otmadi",
   "mezonlar": {
     "moslik": 17,
     "muammo": 6,
     "yondashuv": 18,
     "salohiyat": 4,
-    "tasir": 11,
+    "tasir": 12,
     "byudjet": 8,
     "monitoring": 4,
     "shakl": 4
@@ -18,58 +18,74 @@
     "shakl": true
   },
   "kuchli_tomonlar": [
-    "1-urinishdagi 10 kamchilikning hammasi bajarilgan. «Faktlar» endi o'tadi: zinasiz kirish va dasturdagi tajriba bor narsadek yozilmagan.",
-    "Byudjet skript bilan tekshirildi: satrlar, guruh jamlari (34 427 250) va 7 foiz ma'muriy xarajat to'g'ri, md va csv bir xil, hamma satrda TAXMINIY belgisi bor.",
-    "Haq faqat kelgan kunga yozilishi, uch yozuvli davomat va yoshning takror to'lov bo'yicha yozma tasdig'i davlat pulini aniq himoya qiladi.",
-    "Sinov kuniga 40 yosh, ikkinchi tanlov va qur'a: guruh to'lishi endi ishonarli. Shartnoma, qarorlar va to'lov tartibisiz pul sarflanmaydi.",
-    "Dasturdagi o'rtacha (2,3 mln) bilan farq, markaz foydasi va rais bilan bog'liqlik ochiq aytilgan.",
-    "Shakl ko'rilmagani ochiq yozilgan; 500 belgilik javoblar chegarada (305–385 belgi, kodlar o'rniga javobsiz)."
+    "Pul tasdiqlanmaguncha yoshlarga chiqilmaydi va «bilmaymiz» javobiga aniq qoida bor: yolg'on umid va behuda xarajat xavfi kamaydi.",
+    "Byudjet skript bilan tekshirildi: satrlar, guruh jamlari (34 427 250), 7 foiz, md/csv va uch kurs varianti to'g'ri.",
+    "06 da hafta kuni yozilgan sanalarning hammasi to'g'ri; ariza 15-yanvar, juma; 36 dars kuni chiqadi.",
+    "Haq faqat kelgan kunga yozilishi, uch yozuvli davomat, takror to'lov tasdig'i va rais bilan bog'liqlikning ochiq aytilishi ishonch beradi.",
+    "Shakl va talab ko'rilmagani ochiq yozilgan; 500 belgilik javoblar chegarada (305–385 belgi, kodlarga javobsiz)."
   ],
   "zaif_tomonlar": [
     {
       "fayl": "02-konsept-nota.md",
-      "joy": "M1–M12 jadvali; 03, A, 2- va 6-bo'lim; B, 4-slayd",
-      "muammo": "Ballni eng ko'p tushiradigan joy: markaz haqida birorta raqam yo'q (o'qiganlar, ishga kirganlar, o'qituvchi, xona, kompyuter). Uch faoliyat tavsifidan boshqa salohiyat dalili ko'rsatilmagan. Buni matn bilan yopib bo'lmaydi.",
-      "tavsiya": "Avval bitta markaz tanlansin va shu tartibda to'ldirilsin: M5–M6, M7, M8–M9, M10. Faqat shu markazning o'z soni yoziladi. Javob yo'q qatorga taxmin qo'yilmaydi."
+      "joy": "M1–M12 jadvali; 03, A, 2- va 6-bo'lim; B, 1- va 4-slayd",
+      "muammo": "Markaz haqida birorta raqam yo'q (o'qiganlar, ishga kirganlar, o'qituvchi, xona, kompyuter). Ballni eng ko'p shu tushiradi, matn bilan yopilmaydi.",
+      "tavsiya": "Avval bitta markaz tanlansin va M5–M6, M7, M8–M9, M10 faqat shu markazning o'z soni bilan to'ldirilsin. Javob yo'q qatorga taxmin qo'yilmaydi."
+    },
+    {
+      "fayl": "05-byudjet.md",
+      "joy": "6-izoh oxiri (va 06, 3-bo'lim)",
+      "muammo": "Koordinatorga faqat 3 oy chorak stavka yozilgan, lekin reja bo'yicha fevral–martda mahalla uchrashuvi va sinov kuni, sentabr va dekabrda qo'ng'iroq bor. Sinov kunidagi o'qituvchilar haqi ham hisobda yo'q. 5,2 mln so'm farq oshirib ko'rsatilgan bo'lishi mumkin.",
+      "tavsiya": "Qo'shilsin: «Fevral–martdagi uchrashuv va sinov kuni, iyuldan keyingi so'rovlar va sinov kunidagi o'qituvchilar vaqti alohida satr emas: markaz o'z hisobidan qoplaydi. Koordinator uchun ikki oy qo'shilsa (2 × 1 750 000 = 3 500 000 so'm, TAXMINIY), rejadagi farq taxminan 1,7 mln so'mga tushadi.»"
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "A, 3-bo'lim jadvali, «Tumanimizda … «M12»» qatoridan keyin",
-      "muammo": "Uch kasbga ish yoki buyurtma talabi haqida birorta dalil ham, bo'sh joy ham yo'q: hamma raqam umumiy ishsizlik haqida. 00-xulosa (5-band) «uch kasb vakansiyalari soni (03, A, 3-bo'lim)» deydi, lekin bunday qator matnda yo'q. Kengash «nega aynan shu uch kurs» deb so'raydi.",
-      "tavsiya": "Yangi qator: «| Uch kasbga talab, [EGASI TO'LDIRADI: sana] holati: ofis yordamchisi va operator — [EGASI TO'LDIRADI: soni], marketing — [EGASI TO'LDIRADI: soni], surat va video — [EGASI TO'LDIRADI: soni] ta vakansiya ([EGASI TO'LDIRADI: hudud va manba]) | kurs tanlashda yoshlarga shu son ko'rsatiladi; yakuniy ish shu vakansiyalardagi vazifaga o'xshatiladi |»."
+      "joy": "A, 7-bo'lim, 1-band (uch kishilik jamoa); C, uch pasport «Yakuniy ish»",
+      "muammo": "Yakuniy ishni uch kishi birga qiladi, tugatish sharti va «12 ta qabul qilingan ish» (04, 2.1) esa har yoshga alohida. Jamoa ishida kim 71 ball olgani qanday baholanishi yozilmagan.",
+      "tavsiya": "«Yoshlar uch kishidan bo'lib» gapidan keyin: «Jamoa bitta buyurtmachi bilan ishlaydi, lekin har yosh o'z qismini (bittadan video, hujjat yoki postlar to'plami) alohida topshiradi va tushuntiradi; 71 ball shu qismga qo'yiladi.»"
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "A, 7-bo'lim, 1-band (beshta biznes)",
-      "muammo": "Ish natijasi kamtar (boshlagan 15 yoshdan 4 nafari olti oydan keyin), buyurtmachidan esa faqat yakuniy ish uchun rozilik olinadi: haq to'lash yoki davom ettirish so'ralmaydi. «12 dan 5 birinchi haq» maqsadi nimaga tayanishi ko'rinmaydi.",
-      "tavsiya": "Band oxiriga: «Rozilik xatida biznes ikki narsani belgilaydi: yaxshi chiqqan ishga haq to'lashni ko'rib chiqadimi va keyingi oyda yana buyurtma berishi mumkinmi. Bu majburiyat emas; «ha» deganlar soni 30-iyundagi hisobotga yoziladi.»"
+      "joy": "B, «Kutiladigan savollar», 3,3 mln savoli; B, 4-slayd; 05, 2-izoh",
+      "muammo": "B-4 qisman: 7-slayd va 05, 4-izohda shart to'liq, savol-javobda esa faqat «xona sig'sa» (20 kompyuter yo'q); 4-slayd «15 kishidan ko'p bo'lmaydi» deydi.",
+      "tavsiya": "Savol-javob: «Xonada 20 o'rin va 20 ishlaydigan kompyuter borligi tasdiqlansa, 20 kishilik guruh taklif qilamiz: bir yoshga uch oyda ko'pi bilan 2,55 mln so'm; bo'lmasa, guruh 15 kishilik qoladi.» 4-slayd: «Taklifimiz — 15 kishilik guruh.» 05, 2-izoh: «xona sig'sa» o'rniga «4-izoh sharti bajarilsa»."
     },
     {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "A, 5-bo'lim, «Narx qanday chiqdi» oxiri; 05-byudjet.md, «Farq nimaga ketadi»",
-      "muammo": "Hamma kelsa 15,1 mln so'm (tushumning 30 foizi) rais bilan bog'liq markazda qoladi va bunga chegara qo'yilmagan. Kengashda eng oson e'tiroz shu. Pullik guruh narxi ham hali yo'q.",
-      "tavsiya": "Markaz rahbari rozi bo'lsagina qo'shiladi: «Guruhdan soliqdan keyin 5,2 mln so'mdan ortiq qolsa (TAXMINIY), ortig'i shu yoshlar uchun ustaxonani uzaytirishga va asbobga sarflanadi; sarfi dekabrdagi hisobotda ko'rsatiladi.» Rozi bo'lmasa, gap qo'shilmaydi."
+      "fayl": "06-ish-rejasi.md",
+      "joy": "6-bo'lim, «Nutq (B)»",
+      "muammo": "Faqat 9,5 daqiqalik nutq bor (8 slayd, og'zaki taxminan 890–900 so'z). Kengash 5 daqiqa bersa, tayyor qisqa variant yo'q.",
+      "tavsiya": "Qo'shilsin: «Besh daqiqa berilsa: 1-, 2-, 6- va 8-slayd to'liq, 7-slayddan birinchi to'rt gap aytiladi (taxminan 5–5,5 daqiqa). 2-slayddan keyin bitta gap qo'shiladi: \"Uch kurs taklif qilamiz: ofis yordamchisi, mobilografiya va ijtimoiy tarmoqlarda marketing; qaysi biri birinchi ochilishini yoshlar tanlaydi.\"»"
     },
     {
-      "fayl": "03-toliq-ariza.md",
-      "joy": "A, 2- va 7-bo'lim (vakansiyalar portali); B, 5-slayd va savol-javob",
-      "muammo": "Portal faqat Toshkent bo'yicha, markaz va beshta mahalla qayerdaligi (M2) noma'lum. Markaz boshqa hududda bo'lsa, portal ish topishga dalil bo'lolmaydi; matnda bu shart aytilmagan.",
-      "tavsiya": "06, 6-bo'limga: «Markaz Toshkentdan tashqarida bo'lsa, portal haqidagi gaplar A (2- va 7-bo'lim), B (5-slayd, savol-javob) va 02 dan olinadi, o'rniga: «Yollanib ishlamoqchi bo'lganlar rezyume tayyorlaydi va tuman bandlik bo'limidagi vakansiyalar bilan tanishtiriladi» (reja).»"
+      "fayl": "06-ish-rejasi.md",
+      "joy": "1-bo'lim jadvali, 11–12-yanvar qatori",
+      "muammo": "O'qituvchilar pasportni ko'radi, 3-bo'lim esa o'qituvchi bilan kelishuvni tuman tasdig'idan keyinga qo'yadi. Pul yo'q bo'lsa nima qilinishi shu qatorda ko'rinmaydi.",
+      "tavsiya": "Qatorga: «tuman tasdig'i bo'lmasa, faqat markazning o'z o'qituvchisi ko'radi; yangi o'qituvchi bilan gaplashilmaydi»."
+    },
+    {
+      "fayl": "06-ish-rejasi.md",
+      "joy": "1-bo'lim jadvali va 2-bo'lim",
+      "muammo": "11-yanvardagi qayta qo'ng'iroq jadvalda yo'q va kim qilishi yozilmagan; «7–14-yanvarda hujjat yig'iladi» jadvaldagi 7–12-yanvar bilan bir xil emas.",
+      "tavsiya": "Yangi qator: «11-yanvar, dushanba | javob bo'lmagan bo'lsa, 1093 va tuman bo'limiga qayta qo'ng'iroq | rahbar | javob varaqqa yozilgan». 2-bo'limda «7–14-yanvarda» o'rniga «7–12-yanvarda»."
+    },
+    {
+      "fayl": "hisobot/30-DEKABR.md (tegilmadi)",
+      "joy": "5-bo'lim, markaz rahbariga xabar",
+      "muammo": "10-fayldagi eng zarur savollardan qismlari tushib qolgan: uch kursimiz ro'yxatda bormi va eng kam soat; to'lov davomatga qarabmi; Vasiylik qarori necha kunda. «Ulgursangiz, 4-yanvar» 06 dagi 30- va 31-dekabr qadamlarini suradi.",
+      "tavsiya": "4-savol: «Qaysi kurslarga pul to'lanadi, eng kam soati bormi, ofis yordamchisi, mobilografiya va marketing kiradimi? To'lov har oymi yoki kurs oxiridami, davomatga qarabmi?» Tuman savoliga: «Vasiylik kengashi qarori necha kunda chiqadi?»"
     }
   ],
   "egasidan_kerak": [
-    "M5 va M6 (02): shu markazda 2025–2026-yillarda boshlagan, tugatgan, ishga joylashganlar, qachon va qanday sanalgani. salohiyat +3, tasir +1. aniq-malumotlar.md dagi jami sonlar emas, faqat shu markazniki.",
+    "M5 va M6 (02): shu markazning 2025–2026-yillarda boshlagan, tugatgan, ishga joylashganlar soni va sanash usuli. salohiyat +3, tasir +1.",
     "M7 (02): uch kurs o'qituvchilari, ish va dars tajribasi, ismsiz. salohiyat +2.",
-    "M8 va M9 (02): sinf va o'rinlar, zinasiz kirish, ishlaydigan kompyuterlar, asboblar. salohiyat +2.",
-    "M1–M4 va M10 (02): qaysi markaz, joyi, litsenziya yoki xabarnoma, yili, vaucher reyestri, 341-son qaror, dasturda oldin qatnashgani. salohiyat +1.",
-    "1093 va tuman bo'limi javobi (10, 2-bo'lim): qabul, yangi tartib, talablar, to'lanadigan kurslar, 2027-yil puli. moslik +1, shakl +1. «Qabul yopiq» yoki «pul yo'q» bo'lsa, guruh ochilmaydi.",
-    "M12 (02): tumandagi «Yoshlar daftari»dagi ishsiz yoshlar soni va sanasi. muammo +1.",
-    "Uch kasb bo'yicha vakansiyalar yoki buyurtma talabi: soni, hududi, sanasi (03, A, 3-bo'lim). muammo +1.",
-    "Shu kurslarning oddiy pullik narxi va markazning o'z xarajati (05, 2- va 7-izoh). byudjet +1. Oddiy narx 1 100 000 dan past chiqsa, so'raladigan narx ham tushadi.",
-    "M11 (02): rais markazda kim. Ball qo'shmaydi, lekin yuboriladigan nusxada ochiq yozilishi shart.",
-    "Markaz oldindan 30–41 mln so'm ajrata oladimi (05); mas'ul xodim, beshta mahalla (06). Ball qo'shmaydi, lekin ularsiz guruh boshlanmaydi.",
-    "Umumiy hisob: hozir 72 → faqat matn tuzatilsa 74 → faqat egasi ma'lumoti to'ldirilsa 86 → ikkalasi 87. Matnning o'zi 75 ga yetkazmaydi. Egasi bo'yicha hisob sonlar yaxshi chiqsa o'rinli."
+    "M8 va M9 (02): sinf, o'rin, zinasiz kirish, kompyuter, asboblar. salohiyat +2.",
+    "M1–M4 va M10 (02): markaz, joyi, hujjati, yili, davlat dasturlari. salohiyat +1.",
+    "1093 va tuman bo'limi javobi (10, 2-bo'lim). moslik +1, shakl +1. «Qabul yopiq» yoki «pul yo'q» bo'lsa, guruh ochilmaydi.",
+    "M12 (02): tumandagi ishsiz yoshlar soni va sanasi. muammo +1.",
+    "Uch kasb vakansiyalari: soni, hududi, sanasi (03, A, 3-bo'lim). muammo +1.",
+    "Kurslarning oddiy pullik narxi va markazning o'z xarajati (05, 2- va 7-izoh). byudjet +1.",
+    "M11 (02) va ortgan pulga chegara (06, 6-bo'lim): ball hisoblanmadi, lekin yuborishdan oldin hal qilinishi kerak.",
+    "Umumiy hisob: hozir 73 → faqat matn tuzatilsa 74 → faqat egasi ma'lumoti to'ldirilsa 87 → ikkalasi 88. Matnning o'zi 75 ga yetkazmaydi. Egasi bo'yicha hisob sonlar yaxshi chiqsa o'rinli."
   ],
   "tekshirilgan": "2026-12-29",
-  "urinish": 2
+  "urinish": 3
 }

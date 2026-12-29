@@ -1,13 +1,13 @@
 {
-  "ball": 70,
-  "hukm": "otmadi",
+  "ball": 75,
+  "hukm": "otdi",
   "mezonlar": {
     "moslik": 16,
     "muammo": 7,
-    "yondashuv": 15,
+    "yondashuv": 17,
     "salohiyat": 6,
-    "tasir": 10,
-    "byudjet": 8,
+    "tasir": 12,
+    "byudjet": 9,
     "monitoring": 4,
     "shakl": 4
   },
@@ -18,70 +18,86 @@
     "shakl": true
   },
   "kuchli_tomonlar": [
-    "1-urinishdagi 10 kamchilik matnda bajarilgan: erta e'lon, shartnomaning 2.2, 3.1, 3.4, 5.2, 7.2, 7.5, 9.1-bandlari, aralash guruh, 16-xavf, varaqaning yetishmagan javoblari, 3/6/10 oylik jadval, ikki bino, portal sinovi, ma'lumot qoidalari.",
-    "Sanalar hamma faylda bir xil: 30-dekabr e'lon, 4-yanvar varaqa, 6-yanvar javob, 7–8-yanvar imzo, 10-yanvar (yakshanba) ariza; 29-yanvar va 1-fevral 15 ish kuniga to'g'ri.",
-    "Byudjet: 15 satr md va csv bir xil, arifmetika va sharoit jadvalining tekshirilgan qatorlari to'g'ri; 3, 6, 10 oylik davlat to'lovi (6,6/13,2/22,0 va 3,96/7,92/13,2) va 22 mln chegara to'g'ri.",
-    "Statistika (1 063,1 ming, 170,4 ming) raqamlar bankiga mos, 70 foiz K02 ga mos; taqiqlangan raqam ko'rinmadi.",
-    "Tashxis so'ralmaydi, shartnomada sog'liq haqida aytish majburiyati yo'q (6.3, 8.3); rais bilan bog'liqlik ochiq; shartnoma yoshdan pul olmaydi."
+    "Quruq mashqning 16 topilmasi va 3 shakli matnga kiritilgan; 2-urinishdagi 7 kamchilik ham bajarilgan.",
+    "Byudjet: 15 satr md va csv da son bo'yicha bir xil, arifmetika to'g'ri; «Sharoit o'zgarsa» jadvalining 10 qatori, 36,9 va 54,8 mln zaxira, eng kichik guruh sonlari qayta hisobda mos.",
+    "Yurist javobsiz qolishi, markaz zaxirasi, tarjimon, 18 yoshgacha bo'lganlar, kech murojaat qilganlar uchun aniq tartib bor.",
+    "Statistika (1 063,1 ming, 170,4 ming, 70 foiz) raqamlar banki va K02 ga mos.",
+    "Tashxis so'ralmaydi, yoshdan pul olinmaydi, rais bilan bog'liqlik ochiq, portal shakli ko'rilmagani aytilgan."
   ],
   "zaif_tomonlar": [
     {
-      "fayl": "02-konsept-nota.md; 03-toliq-ariza.md",
-      "joy": "02, «Kimga berilmaydi» ostidagi xatboshi; 03, C, suhbat savollari oldi",
-      "muammo": "Sir bilvosita ochiladi. Suhbatda yosh (1-savol) va oldin olingan pul (3-savol) so'raladi, so'ralmaydigan yagona taqiq — ruhiy yoki narkologik hisob. «Birortasi to'g'ri kelmasa, qaysi biri ekanini aytmang» degan yoshning sababi istisno yo'li bilan ma'lum bo'ladi.",
-      "tavsiya": "02, xatboshi: «Bu shartlarni davlat qarori belgilagan, ular odamga baho emas. Ro'yxatni o'zingiz o'qib chiqing. Istagan odam istagan paytda, sababini aytmasdan, to'xtashi mumkin. Sababini so'ramaymiz va yozib qo'ymaymiz. Boshqa bepul kurslar ro'yxatini hammaga beramiz, sizga ham.» 03, C, savollar oldiga: «Har suhbat boshida hammaga aytiladi: istalgan savolga javob bermasangiz yoki suhbatni to'xtatsangiz, sababi so'ralmaydi. To'xtagan odamning qatoriga «mos emas» yozilmaydi, qator o'chiriladi.»"
-    },
-    {
-      "fayl": "03-toliq-ariza.md; 04-mantiqiy-ramka.md",
-      "joy": "03, A4 solishtirish jadvali; 04, «Kurs uzunligi» jadvali, «shunda yo'l va ijaraga qoladi» qatorlari",
-      "muammo": "«Qoladi 15,4 mln» yosh shu pulni olishi mumkindek o'qiladi. Ijara kuniga 44 000 so'mgacha: 90 kunda ko'pi bilan ≈ 4 mln so'm. Qolgani shunchaki ishlatilmaydi. Uch va olti oyni tanlash shu noto'g'ri tasavvurga tayanib qoladi.",
-      "tavsiya": "Ikkala jadvalda qator nomi: «22 mln so'mlik chegaradan ishlatilmaydi yoki yo'l va ijaraga joy». Jadval ostiga: «Bu qo'lga tegadigan pul emas. Yo'l va ijara puli faqat haqiqiy qatnov va ijara uchun, alohida ariza bilan beriladi. Masalan, ijara kuniga 44 000 so'mgacha: 3 oyda (90 kun) ko'pi bilan ≈ 4 mln so'm. Hisoblash tartibini yurist tasdiqlaydi.»"
+      "fayl": "02-konsept-nota.md",
+      "joy": "«Bu qanday yordam», 1-xatboshi",
+      "muammo": "Varaqa shartsiz va'da beradi: «Davlat ... to'laydi», «Siz markazga pul to'lamaysiz». O'rin 500 ta, ariza rad etilishi mumkin.",
+      "tavsiya": "«Davlat nogironligi bor yoshning kurs pulini to'lashi mumkin: shartlarga mos kelsangiz va o'rin qolgan bo'lsa. Kompyuter va dasturlash, kasb, chet tili yoki maktab fani kursini tanlash mumkin. Pulni o'quv markazi oladi. Davlat rozi bo'lsa, siz kurs uchun markazga pul to'lamaysiz.»"
     },
     {
       "fayl": "02-konsept-nota.md",
-      "joy": "«Nima qilasiz», 1- va 2-qadam",
-      "muammo": "2-qadam 11 gaplik zich xatboshi, unda 3 va 6 oyning puli yo'q: oila «uzunroq» nimani berishini ko'rmaydi. «6-yanvargacha qo'ng'iroq qiling» kechikkan odamga yo'l yopiqdek tuyuladi, holbuki 06 da 13–15-yanvarda ham ariza beriladi.",
-      "tavsiya": "1-qadam oxiriga: «Kechiksangiz ham yozing: o'rin qolgan bo'lsa, 10-yanvardan keyin ham ariza beriladi.» 2-qadam: «2. Kurs va markazni o'zingiz tanlang. Bu yordam bir marta beriladi.\n- Uch oylik kurs olsangiz, keyin qolgan oylar uchun pul so'rab bo'lmaydi.\n- Kompyuter kursi eng yuqori narxda: 3 oyga 6,6 million, 6 oyga 13,2 million so'm. Pulni davlat to'laydi.\n- Shuning uchun 6 oylik kursni ham so'rang.\n- Kompyuter yoki kasb kursi oyiga 2 million 200 ming so'mdan, til yoki maktab fani 1 million 320 ming so'mdan oshmasin. Oshsa, ariza rad etiladi.»"
+      "joy": "«Bilib qo'ying», nafaqa bandi",
+      "muammo": "«yuristdan so'radik»: 29-dekabr holatida savol hali yuristga berilmagan (06, 30-dekabr ishi).",
+      "tavsiya": "«Bu pul nafaqa yoki pensiyangizga ta'sir qiladimi, hozircha bilmaymiz: yuristdan so'raymiz. Javob imzogacha kelmasa, buni sizga aytamiz: kutish yoki davom etishni o'zingiz tanlaysiz.»"
     },
     {
-      "fayl": "06-ish-rejasi.md; 05-byudjet.md",
-      "joy": "06, 4- va 6-yanvar qatorlari; 05, 1-xulosa",
-      "muammo": "Asosiy reja — aralash guruh, lekin oddiy tinglovchilar borligi tekshirilmagan va ularni yig'ish hech kimga topshirilmagan. 7 subsidiyali yosh 1,6 mln so'mda 5 pullik tinglovchisiz −14,0 mln beradi. Ular 0,93 mln to'lasa, davlat bitta o'rin uchun ancha qimmat to'laydi, A4 2-qoida buni asoslashni talab qiladi.",
-      "tavsiya": "06, 4-yanvarga: «Markaz yozma aytadi: aralash guruhga nechta oddiy tinglovchi bor, ular oyiga qancha to'laydi, subsidiyali narx nega yuqori.» 6-yanvar, boshqaruv organi qaroriga: «Pullik tinglovchi yetmasa, markaz zararni ko'tarishini yozma tasdiqlaydi; tasdiqlamasa, shu markaz bilan shartnoma imzolanmaydi va boshqa markaz ko'rsatiladi.» 05, 1-xulosaga: «Aralash guruhdagi oddiy tinglovchilar soni hali noma'lum [EGASI TO'LDIRADI: nechta].»"
+      "fayl": "02-konsept-nota.md",
+      "joy": "«Nima qilasiz», 2-qadam, «6 oylik kursni ham so'rang» dan keyin",
+      "muammo": "Faqat uzun kurs foydasi aytilgan. 03, A4 dagi ogohlantirish (yo'l va ijara, markaz manfaati) yosh va ota-onaga yetmaydi.",
+      "tavsiya": "«Uzun kurs hammaga ham qulay emas: unga uzoqroq qatnaysiz, 22 million so'mdan yo'l va ijaraga esa kamroq joy qoladi. O'qishni to'xtatsangiz ham, yordam qayta berilmaydi. Uzun kurs markazga ko'proq pul keltiradi, buni ham bilib tanlang.»"
     },
     {
-      "fayl": "07-monitoring.md; 03-toliq-ariza.md; 04-mantiqiy-ramka.md",
-      "joy": "07, oxirgi qator; 03, C, qog'ozni yo'q qilish muddati; 04, 6- va 7-qator",
-      "muammo": "Matn 6 oylik kursni tavsiya qiladi, kuzatuv esa faqat 3 oylikka mos. 6 oylik kurs avgustda tugaydi: undan 6 oy keyin — 2028-yil fevral, ism va telefon esa 2027-yil 30-noyabrgacha yo'q qilinadi.",
-      "tavsiya": "07: «kurs tugagandan 3 va 6 oy keyin (3 oylikda avgust va noyabr; 6 oylikda 2027-yil noyabr va 2028-yil fevral)». 03, C: «Qog'oz oxirgi qo'ng'iroqdan keyin yo'q qilinadi: 3 oylik kursda 2027-yil 30-noyabrgacha, 6 oylikda 2028-yil 29-fevralgacha.» 04, 6-qator ostiga: «6 oylik kursni tanlaganlar alohida sanaladi, tugatish — 2027-yil avgust.» Uzunroq kurs tanlansa, rozilik varag'idagi muddat ham shunga mos yoziladi."
+      "fayl": "03-toliq-ariza.md; 12-shakllar.md",
+      "joy": "03, C, «18 yoshga to'lmagan bo'lsa»; 12, A, 2–3-band",
+      "muammo": "03 da ota-onasiz bolaning ismi va telefoni yoziladi, 12 da esa 2-banddayoq to'xtaladi (ism so'ralmaydi). Rozilik ota-onaniki.",
+      "tavsiya": "03, C: «18 yoshga to'lmagan bo'lsa (avval yoshi so'raladi), suhbat ota-ona yoki vasiy ishtirokida o'tadi. U bo'lmasa, suhbat to'xtatiladi, ism va telefon ham yozilmaydi: yoshdan ota-onasi bilan qayta yozishi so'raladi. Rozilik varag'i (2-ilova) ota-onaniki.»"
+    },
+    {
+      "fayl": "02-konsept-nota.md",
+      "joy": "«Nima qilasiz», 4-qadam",
+      "muammo": "Uydan topshirish ikki marta aytilgan, gaplar chalkash (mashq matni qo'shib qo'yilgan).",
+      "tavsiya": "«4. 10-yanvarda arizani o'zingiz topshiring. Uyingizdan davlat xizmatlari portalida topshira olsangiz, portal ochilishi bilan topshiring, bizni kutmang. Yordam kerak bo'lsa, xonamizga keling. Parol va telefonga kelgan kodni o'zingiz tering, hech kimga aytmang, bizga ham.»"
+    },
+    {
+      "fayl": "hisobot/30-DEKABR.md",
+      "joy": "2-bo'lim: mas'ullarga, a'zolarga va markaz haqidagi matnlar",
+      "muammo": "06 dan farq: mas'ul xabarida 4-yanvar, 4–8 va 11–15-yanvar ishlari yo'q; a'zolar xabarida «mas'ullarni tayinlaymiz» (06 da ular 30-dekabrda tayinlanadi), ma'lumot kelishuvi, yurist va tarjimon yo'q; markazdan oldingi hujjatlar so'ralmaydi.",
+      "tavsiya": "Mas'ullarga: «4-yanvarda yozganlarga javob beriladi, markazlarga qo'ng'iroq qilinadi, bino ko'riladi; 4–8-yanvarda to'rt ko'ngilli topiladi; 11–15-yanvarda kech kelganlarga yordam beriladi.» A'zolarga: «Himoya va ma'lumot mas'ulini tayinlaymiz, ma'lumot kelishuvi, yurist va tarjimonni ham hal qilamiz; markaz va narx bo'yicha ikki a'zoga vakolat beramiz.» Markazga: «Shu qaror bo'yicha oldingi shartnoma va to'lov hujjatlarini ismlarini yopib ko'rsating.»"
+    },
+    {
+      "fayl": "06-ish-rejasi.md",
+      "joy": "6-yanvar, markaz qatori",
+      "muammo": "Markaz javobiga soat qo'yilmagan, ikki a'zo shu kuni undan keyin tasdiqlashi kerak.",
+      "tavsiya": "«markaz | 12:00 gacha zarar, ikki oylik kechikish va zaxira bo'yicha yozma javob»."
+    },
+    {
+      "fayl": "05-byudjet.md; 05-byudjet.csv",
+      "joy": "T3 asosi",
+      "muammo": "Tarjimon soati 9-yanvar va 11–15-yanvardagi kech murojaatlarni qamramaydi.",
+      "tavsiya": "«N08; suhbat 2, imzo 2, 10-yanvar 3 soat; 9 va 11–15-yanvarda kerak bo'lsa, qo'shimcha»."
     },
     {
       "fayl": "03-toliq-ariza.md",
-      "joy": "B, shartnoma 3.4 va 9.1",
-      "muammo": "3.4 ikki oydan keyin nima bo'lishini aytmaydi: dars to'xtaydimi, yosh boshqa markazga o'ta oladimi noma'lum. 9.1 dagi «____ kunda» kim to'ldirishi belgilanmagan, bo'sh qolsa javob muddati yo'q.",
-      "tavsiya": "3.4 oxiriga: «Shundan keyin Markaz darsni to'xtatsa, 7.5-band qo'llanadi. Tinglovchida qarz qolmaydi. (yurist tasdig'iga)». 9.1: «unga 5 ish kunida javob qaytariladi» (muddat — taklif, yurist tasdig'iga)."
+      "joy": "D4, navbat tartibi",
+      "muammo": "Navbat birinchi yozgan vaqtga bog'langan, jadval esa kod bo'yicha; kod qanday berilishi yozilmagan.",
+      "tavsiya": "«Kodlar (N-01, N-02…) birinchi yozgan vaqt tartibida beriladi.»"
     },
     {
-      "fayl": "02-konsept-nota.md",
-      "joy": "«Murojaat» qatori",
-      "muammo": "Aloqa «faqat bosma nusxada», 06 esa varaqani Telegramda matn qilib yuborishni aytadi: ekran o'qigich bilan o'qiydigan yoshda telefon raqami bo'lmaydi.",
-      "tavsiya": "«**Murojaat:** [EGASI TO'LDIRADI: telefon va yozish uchun manzil — bosma nusxada va yoshga yuboriladigan matnda; repoga yozilmaydi]»."
+      "fayl": "00-xulosa-uz.md",
+      "joy": "«Baho» qatori",
+      "muammo": "Uchinchi bahodan keyin eskirdi.",
+      "tavsiya": "«uchinchi baho: 75 ball (75 kerak, chegarada); qolgan ball markaz va egasi ma'lumotiga bog'liq»"
     }
   ],
   "egasidan_kerak": [
-    "Markazning o'qitish huquqi hujjati: turi, raqami, sanasi, unda IT, til va taklif qilinadigan kasb yozilganmi (01, 12–13-qator; 03, B, 1.2). Moslik +2. 6-yanvargacha bo'lmasa, shartnoma imzolanmaydi.",
-    "Hamkor markazning 341-son qaror bo'yicha natijasi: qaysi yildan, necha kishi o'qigan, nechtasi tugatgan va ish topgan (03, 18-qator); ismlari yopilgan bitta shartnoma, hisob-faktura va to'lov. Salohiyat +3, tasir +1. [TAXMIN …] belgili namuna son ball qo'shmaydi.",
+    "Markazning o'qitish huquqi hujjati: turi, raqami, sanasi, yo'nalishlari (01, 12–13-qator; 03, B, 1.2). Moslik +2. 6-yanvargacha bo'lmasa, shartnoma imzolanmaydi.",
+    "Hamkor markazning 341-son qaror bo'yicha natijasi va ismlari yopilgan bitta shartnoma, hisob-faktura (03, «Kim nimaga qodir»). Salohiyat +3, tasir +1.",
     "Hozir nechta nomzod bor (04, 1-qator). Yondashuv +1.",
-    "Koordinator va o'rinbosari: lavozimi, markazda ishlamasligi (03, D1). Yondashuv +1, salohiyat +1. 30-dekabrda hal bo'lishi kerak.",
-    "Joy va jihoz: shahar, tuman, xona; kurs binosi va ariza xonasida to'rt kirish shartidan qaysi biri bor; 5 kompyuter, ikki internet, skaner (03, D, D2, D3). Salohiyat +1.",
-    "Markazning haqiqiy narx hisobi va oddiy tinglovchi to'laydigan narx, 3 va 6 oylik kurs uchun (03, A1; 05). Byudjet +1.",
-    "Markazda 33–51 mln so'm zaxira bormi (05, 5-xulosa); raisning markazdagi vazifasi va daromadi, markazga aloqasi yo'q a'zolar soni (09, 19–20-hujjat). Birga salohiyat +1.",
-    "5,9 mln so'm tayyorgarlikni kim to'laydi: markaz yoki assotsiatsiya (05, 6-xulosa). Ball qo'shmaydi, lekin javobsiz yurist va tarjimon chaqirib bo'lmaydi.",
-    "Shu shahardagi kamida ikki boshqa markaz (03, A5). Ball qo'shmaydi, lekin ularsiz «erkin tanlov» va'dasi bajarilmaydi.",
-    "Himoya va ma'lumot mas'uli, qulflanadigan javon joyi (09, 23-hujjat; 03, C), varaqa va e'lon uchun aloqa (02), xat rekvizitlari (10). Ball qo'shmaydi, aloqa 30-dekabrda, qolgani 4-yanvargacha kerak.",
-    "Egasi qiladigan ikki ish, 30-dekabr: tuman yoshlar ishlari bo'limiga qo'ng'iroq (10, avval 1–4-savol) va shartnomani yuristga berish (03, B; 09). Javoblar 01 dagi yetti [TEKSHIRILSIN] ni yopadi; ball hisobiga qo'shilmagan.",
-    "Umumiy hisob (taxmin): hozir 70 → faqat matn tuzatilsa 75 → faqat egasi ma'lumoti to'ldirilsa 82 → ikkalasi 86. Matn: tasir +2, yondashuv +1, byudjet +1, shakl +1. Egasi: salohiyat +6, moslik +2, yondashuv +2, tasir +1, byudjet +1. Davlat arizani ball bilan baholamaydi: bu son to'plam tayyorligini ko'rsatadi, subsidiya ehtimolini emas."
+    "Koordinator va o'rinbosari: lavozimi, haqi ≈ 7 mln so'm (03, D1; 05, T1). Yondashuv +1, salohiyat +1.",
+    "Xona, jihoz, to'rt kirish sharti (03, D–D3; 02, «Kurs joyi»). Salohiyat +1.",
+    "Markazning haqiqiy narx hisobi, pullik tinglovchilar soni va narxi (03, A1; 05). Byudjet +1.",
+    "Markazda 37–55 mln so'm zaxira bormi; raisning markazdagi vazifasi va daromadi; markazga aloqasi yo'q ikki a'zo (05; 09, 19–20). Salohiyat +1.",
+    "Ball qo'shmaydi, lekin kerak: 9,6 mln so'm tayyorgarlikni kim to'laydi; ikki boshqa markaz; aloqa; yo'lkirani kim beradi; Himoya va ma'lumot mas'uli; javon joyi; xat imzosi.",
+    "30-dekabr: yoshlar bo'limiga qo'ng'iroq (10, 1–4-savol) va shartnomani yuristga berish (02 dagi «so'radik» shundan keyin rost bo'ladi).",
+    "Umumiy hisob (taxmin): hozir 75 → faqat matn tuzatilsa 76 → faqat egasi ma'lumoti to'ldirilsa 87 → ikkalasi 88. 75 chegarada turibdi. Davlat arizani ball bilan baholamaydi: bu to'plam tayyorligi, subsidiya ehtimoli emas."
   ],
   "tekshirilgan": "2026-12-29",
-  "urinish": 2
+  "urinish": 3
 }

@@ -196,3 +196,11 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Yangi ochiq tanlov: Right Livelihood mukofoti, 24-yanvar (o'zini ko'rsatib bo'lmaydi, bizga mos emas). Skaner (kasbiy ta'lim, nogironlik, sun'iy intellekt, 2027-yil muddatlari) O'zbekiston NNTi uchun boshqa yangi ochiq pullik tanlov topmadi.
 - 118 yangi nomzod qo'shildi (`holat/nomzodlar.csv`, 313 tasi navbatda): faxriy mutaxassislar dasturlari, kichik xususiy fondlar, bepul texnologik dasturlar. Bo'sh joylar ro'yxati va to'ldirish varag'i 36 to'plamga moslandi (758 ta joy).
 - Veb-so'rovlar: 98.
+
+## 2026-12-29 00:03–00:25 UTC · asosiy (23-sikl)
+- **Muhim topilma:** 2026-yil 31-dekabr hamma uchun dam olish kuni ([gazeta.uz](https://www.gazeta.uz/oz/2026/12/02/dekabr/)). «Hamkorlik maydoni» hisoboti uchun oxirgi ish kuni 30-dekabr, keyingisi 4-yanvar. Egasi varaqasi qayta yozildi: [29–30-dekabr: tayyor matnlar](hisobot/30-DEKABR.md); HOLAT, 15 harakat, TOP-20, strategiya va to'rt to'plamdagi sanalar moslandi.
+- **Quruq mashq:** uchta to'plamni yordamchilar «egasi va xodimi bo'lib» kunma-kun bajarib ko'rdi, 48 kamchilik topildi (17 — egasi varaqasida, 16 — 341-son subsidiya, 15 — «Ayollar daftari» va «Kelajak kasblari»). Hammasi tuzatilib, mustaqil qayta baholandi: 341-son 70 → **75** (ichki chegaradan o'tgan birinchi to'plam, G6-21 yopildi), «Ayollar daftari» 68 → 71, «Kelajak kasblari» 72 → 73. Yurist uchun Word fayl yangilandi (7.2-band).
+- Yangi: [12 oylik kuzatuv jadvali](hisobot/KUZATUV.md) va telefon taqvimi fayli (39 eslatma, `tools/kalendar.py` yasaydi), [pulsiz yordam varag'i](hisobot/PULSIZ-YORDAM.md). Ikkalasini mustaqil tekshiruvchi yozuvlar bilan solishtirib, 7 noaniqlikni tuzatdi.
+- Baza: 38 yangi yozuv (F02 — 1, F04 — 3, F07 — 11, F08 — 12, F09 — 6, F10 — 4, F11 — 1), jami 420. 11 yozuv birinchi tekshiruvdan o'tdi (jami 378); 42 tasi tekshirilmagan. 22-dekabrda ko'rilgan 9 yozuv qayta tekshirildi: Fransiya taraqqiyot agentligi (AFD) tanlovi 2026-yilda 29-iyul – 9-oktabrda bo'lgan.
+- Navbatdagi 275 nomzod saralandi: 110 tasi 10 guruhga bo'lindi, 20 tasi mavjud yozuvda qamralgan ([ro'yxat](holat/topilmalar/nomzod-saralash-23.md)).
+- Veb-so'rovlar: 98.

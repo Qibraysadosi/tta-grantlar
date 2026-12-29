@@ -9,8 +9,8 @@ X6,X,Aloqa va bank,oy,3,400000,1200000,UZS,N42,TAXMINIY
 M1,M,"Imo-ishora tili tarjimoni, darsda",soat,120,150000,18000000,UZS,N08; eshitmaydigan tinglovchi bo'lsa,TAXMINIY
 M2,M,"Yordamchi vosita: quloqchin, klaviatura, dastur",kishi,12,500000,6000000,UZS,N29,TAXMINIY
 M3,M,Material sinovchisi,2 soat,4,100000,400000,UZS,N43; 2 kishi × 2 marta,TAXMINIY
-T1,T,"Koordinator, 30-dekabr – 2-fevral",oy,0.5,7000000,3500000,UZS,N02; ≈ 10 ish kuni,TAXMINIY
-T2,T,Yurist: shartnoma va savollar,kun,1,900000,900000,UZS,N25,TAXMINIY
-T3,T,Imo-ishora tili tarjimoni,soat,6,150000,900000,UZS,"N08; suhbat va imzo 3 soat, 10-yanvar 3 soat",TAXMINIY
-T4,T,Yo'lkira: imzo kuni va ariza kuni,kishi-kun,30,15000,450000,UZS,N15; 15 nomzod × 2 kun,TAXMINIY
+T1,T,"Koordinator va o'rinbosari, 30-dekabr – 2-fevral",oy,1,7000000,7000000,UZS,"N02; ≈ 20 kishi-kun, har biriga ≈ 10",TAXMINIY
+T2,T,Yurist: shartnoma va savollar,kun,1,900000,900000,UZS,N25; ikkinchi yurist kerak bo'lsa qo'shimcha,TAXMINIY
+T3,T,Imo-ishora tili tarjimoni,soat,7,150000,1050000,UZS,"N08; suhbat 2, imzo 2, 10-yanvar 3 soat; 9- va 11–15-yanvarda kerak bo'lsa, qo'shimcha",TAXMINIY
+T4,T,"Yo'lkira: imzo kuni, ariza kuni, 9-yanvar zaxirasi",kishi-kun,35,15000,525000,UZS,N15; 15 nomzod × 2 kun + 5,TAXMINIY
 T5,T,"Suv va tarqatma, 10-yanvar",kishi,30,5000,150000,UZS,N48; 15 nomzod va hamrohlari,TAXMINIY

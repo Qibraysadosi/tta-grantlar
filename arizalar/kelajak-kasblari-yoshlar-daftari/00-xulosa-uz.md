@@ -1,5 +1,9 @@
 # «Kelajak kasblari»: egasi uchun xulosa
 
+**Birinchi ish — 30-dekabr, ulgurmasa 4-yanvar:** bitta markazni tanlang ([mezoni](06-ish-rejasi.md)) va rahbariga topshiriq bering: 4–8-yanvarda 1093 va tuman bo'limiga qo'ng'iroq ([savollar](10-kuzatuv-xati.md)).
+
+**To'xtash qoidasi:** tuman pul va o'rin sonini tasdiqlamaguncha yoshlar bilan uchrashuv, sinov kuni, o'qituvchi kelishuvi va biznes xatlari boshlanmaydi.
+
 | | |
 |----------|------------------------------|
 | Nima | davlat kambag'al oiladagi yosh kursiga oyiga 1,76 mln so'mgacha markazga to'laydi ([yozuv](../../fondlar/kelajak-kasblari-yoshlar-daftari.md)) |
@@ -8,22 +12,11 @@
 | Eng yaxshi holat | hamma har kuni kelsa: tushum 49,5 mln, farqi 15,1 mln |
 | Muddat | e'londa yo'q; o'zimizniki — 15-yanvar |
 | Ehtimoli | o'rta: bugungi shart noma'lum |
-| Baho | ikkinchi baho: 72 ball (75 kerak); qolgan ball markaz ma'lumotiga bog'liq (to'ldirilsa ≈ 87) |
-
-## Birinchi qadam: 30-dekabr
-
-Bitta markazni tanlang ([mezoni](06-ish-rejasi.md)) va 1093 ga qo'ng'iroq qiling:
-
-1. Qabul davom etyaptimi?
-2. Yangi tartib chiqdimi?
-3. Qanday talab va hujjat kerak, taqdimot bormi?
-4. Qaysi kurslarga pul to'lanadi?
-5. To'lov har oymi yoki kurs oxiridami?
-6. Tuman yoshlar ishlari bo'limidan: 2027-yilga pul bormi? ([to'liq varaq](10-kuzatuv-xati.md))
+| Baho | uchinchi baho: 73 ball (75 kerak); qolgan ball markaz sonlariga bog'liq (to'ldirilsa ≈ 87); keyin oxirgi kamchiliklar ham tuzatildi |
 
 ## Sizdan kerak
 
-Avval bitta markaz. Taxmin yozilmaydi.
+Taxmin yozilmaydi.
 
 1. M5, M6: o'qigan, tugatgan, ishga kirganlar, faqat shu markazniki (02, jadval).
 2. M7: o'qituvchilar (02).
@@ -38,6 +31,7 @@ Avval bitta markaz. Taxmin yozilmaydi.
 
 - Talab va shakl ko'rilmagan, markaz natijasi hali raqamsiz.
 - Ortgan pulga chegara yo'q (ochiq savol).
+- 5,2 mln farqda koordinatorning ikki qo'shimcha oyi yo'q: qo'shilsa ≈ 1,4 mln (05, 6-izoh).
 - Portal faqat Toshkent bo'yicha.
 - Davomat 70 foizdan tushsa, guruh zarar qiladi.
 - 80 foiz davomatda bir yoshga 2,64 mln, dasturda o'rtacha 2,3 mln so'm.

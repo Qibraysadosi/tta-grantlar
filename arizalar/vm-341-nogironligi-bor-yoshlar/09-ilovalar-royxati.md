@@ -12,8 +12,8 @@ Hujjatlar yoshning o'zida turadi: assotsiatsiya faqat ko'radi, nusxa olmaydi.
 | 2 | Nogironlikni tasdiqlaydigan amaldagi hujjat | majburiy; turi bo'lim javobidan keyin (10, 2-savol) | asli va skani | noma'lum | o'zida |
 | 3 | Markaz bilan shartnoma: kurs muddati, oylik va umumiy to'lov | majburiy | o'zbekcha, ikki nusxa | namuna tayyor (03, B) | markazda, 7–8-yanvar |
 | 4 | Vakillik hujjati, ariza vakil nomidan berilsa | vakil bo'lsa | asli va skani | noma'lum | ota-ona yoki vakilda |
-| 5 | Davlat xizmatlari portalida o'z hisobi va ishlaydigan telefon raqami | texnik shart (taxmin) | elektron | noma'lum | 7–8-yanvarda sinaladi, 9-yanvarda takror |
-| 6 | Shaxsiy ma'lumotga rozilik varag'i | ichki | qog'oz, katta shrift | shakl tayyor, tasdiqlanmagan ([06-siyosat](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), 1- va 2-ilova) | koordinatorda |
+| 5 | Davlat xizmatlari portalida o'z hisobi va ishlaydigan telefon raqami | texnik shart (taxmin) | elektron | noma'lum | 7–8-yanvarda sinaladi, 9-yanvarda uydan takror |
+| 6 | Shaxsiy ma'lumotga rozilik varag'i | ichki | qog'oz, katta shrift | shakl tayyor, 4-yanvar yig'ilishida tasdiqlanadi ([06-siyosat](../../tashkilot/siyosatlar/06-shaxsiy-malumotlar-himoyasi.md), 1- va 2-ilova) | koordinatorda |
 | 7 | Qulay sharoit varag'i, tashxissiz | ixtiyoriy | qog'oz yoki og'zaki | shakl tayyor, tasdiqlanmagan ([07-siyosat](../../tashkilot/siyosatlar/07-gender-tengligi-va-inklyuziya.md), 3-ilova) | koordinatorda |
 | 8 | Ijara shartnomasi yoki yo'l masofasi — keyingi alohida ariza uchun | ixtiyoriy; ro'yxati ko'rilmagan | — | noma'lum | yoshda, 3–5-fevral |
 
@@ -36,14 +36,16 @@ Hujjatlar yoshning o'zida turadi: assotsiatsiya faqat ko'radi, nusxa olmaydi.
 
 | № | Hujjat | Talab | Til va shakl | Holat | Qayerdan olinadi |
 |---|---|---|---|---|---|
-| 19 | Boshqaruv organining raissiz qarori: markaz, narx hisobi, tayyorgarlik xarajati | ichki, 6-yanvargacha | o'zbekcha | [namuna bor](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md); [EGASI TO'LDIRADI: uni qabul qiladigan, markazga aloqasi yo'q a'zolar soni] | sizda |
-| 20 | Raisning markazdagi manfaati haqida yozma bayonot | ichki, qarordan oldin | o'zbekcha | [EGASI TO'LDIRADI: raisning markazdagi vazifasi, undan daromad oladimi] | sizda |
-| 21 | Markaz bilan ma'lumot kelishuvi | ichki | o'zbekcha | shakl tayyor (06-siyosat, 7-ilova) | koordinatorda |
-| 22 | Yordamchilar imzolagan xulq-atvor qoidalari | ichki, 9-yanvargacha | o'zbekcha | shakl tayyor ([05-siyosat](../../tashkilot/siyosatlar/05-bolalar-va-zaif-guruhlar-himoyasi.md), 1-ilova) | koordinatorda |
-| 23 | Himoya va ma'lumot mas'uli | ichki | — | [EGASI TO'LDIRADI: lavozimi, telefoni qayerda osiladi] | sizda |
+| 19 | Boshqaruv organining 4-yanvar yig'ilishi bayoni: rozilik varag'i, xulq-atvor qoidasi, ma'lumot kelishuvi, mas'ul, tayyorgarlik xarajati, yurist va tarjimon; markaz va narx bo'yicha ikki a'zoga vakolat | ichki, 4-yanvar | o'zbekcha | [namuna bor](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md); [EGASI TO'LDIRADI: markazga aloqasi yo'q ikki a'zo kim (lavozimi)] | sizda |
+| 20 | Raisning markazdagi manfaati haqida yozma bayonot | ichki, 4-yanvargacha | o'zbekcha | [EGASI TO'LDIRADI: raisning markazdagi vazifasi, undan daromad oladimi] | sizda |
+| 21 | Markaz bilan ma'lumot kelishuvi | ichki | o'zbekcha | shakl tayyor (06-siyosat, 7-ilova), 4-yanvarda tasdiqlanadi | koordinatorda |
+| 22 | Yordamchilar imzolagan xulq-atvor qoidalari | ichki, 4–8-yanvar | o'zbekcha | shakl tayyor ([05-siyosat](../../tashkilot/siyosatlar/05-bolalar-va-zaif-guruhlar-himoyasi.md), 1-ilova) | koordinatorda |
+| 23 | Himoya va ma'lumot mas'uli | ichki, 4-yanvar | — | [EGASI TO'LDIRADI: lavozimi, telefoni qayerda osiladi] | sizda |
 | 24 | Yuristning yozma javobi | imzodan oldin | o'zbekcha | noma'lum | yuristdan, 6-yanvargacha |
+| 25 | Ikki a'zoning markaz va narx bo'yicha yozma tasdig'i (markazning yozma javobi ilovasi bilan) | ichki, shartnomadan oldin | o'zbekcha | noma'lum | ikki a'zo, 6-yanvar |
+| 26 | [Suhbat varag'i, kelganlar jadvali, 12-yanvar hisoboti](12-shakllar.md) | ichki | qog'oz | shakl tayyor | koordinatorda |
 
-Siyosatlar hali loyiha. Ularni boshqaruv organi to'liq tasdiqlashga ulgurmasa, 10-yanvar uchun xulq-atvor qoidasi, rozilik varag'i va ma'lumot kelishuvi alohida tasdiqlanadi.
+Siyosatlar hali loyiha. 4-yanvar yig'ilishida ularning to'lig'i tasdiqlanmasa ham, rozilik varag'i, xulq-atvor qoidasi va ma'lumot kelishuvi alohida tasdiqlanadi.
 
 ## Yuristga savollar
 

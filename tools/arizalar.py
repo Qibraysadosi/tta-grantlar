@@ -40,6 +40,8 @@ def main() -> int:
         b = json.loads(f.read_text(encoding="utf-8")).get("ball")
         return str(b) if b is not None else "—"
 
+    otganlar = [x["nom"] for x in qatorlar if ball(x["papka"]).isdigit() and int(ball(x["papka"])) >= 75]
+    otgan_gap = "Hozircha hech biri undan o'tmagan." if not otganlar else f"Undan o'tgani: {len(otganlar)} ta ({'; '.join(otganlar)})."
     m = [
         "# Tayyor ariza to'plamlari",
         "",
@@ -47,7 +49,7 @@ def main() -> int:
         "",
         f"Jami **{len(qatorlar)}** to'plam. Hech biri yuborilmagan. Har birida o'zbekcha bir betlik xulosa bor: jadvaldagi nomni bosing.",
         "",
-        "**Ball** — mustaqil o'quvchi qo'ygan baho, 100 dan. Ichki chegaramiz 75. Hozircha hech biri undan o'tmagan: qolgan ball asosan sizdagi ma'lumotga bog'liq "
+        f"**Ball** — mustaqil o'quvchi qo'ygan baho, 100 dan. Ichki chegaramiz 75. {otgan_gap} Qolgan ball asosan sizdagi ma'lumotga bog'liq "
         "([aniq sonlar jadvali](../tashkilot/aniq-malumotlar.md), [savollar](../SAVOLLAR.md)). Summalar TAXMINIY.",
         "",
         "**Ingliz tilini bilmasangiz ham bo'ladi:** inglizcha yozilgan har arizaning yonida «o'zbekcha matni» havolasi bor. Boshida nimani va'da qilayotganingiz jadvalda, keyin konsept-notaning to'liq tarjimasi. "

@@ -15,7 +15,7 @@
 
 6 oylik kursni tanlaganlar (6-qator) alohida sanaladi, tugatish — 2027-yil avgust.
 
-**Guruh.** Asosiy reja — aralash guruh: subsidiyali yoshlar va oddiy tinglovchilar birga. Alohida guruh 11 va undan ko'p tasdiqda ochiladi: tarjimonsiz 1,6 mln so'mda ham, tarjimon bilan 2,2 mln so'mda ham ([05](05-byudjet.md)).
+**Guruh.** Asosiy reja — aralash guruh: subsidiyali yoshlar va oddiy tinglovchilar birga. Alohida guruh 12 va undan ko'p tasdiqda ochiladi: tarjimonsiz 1,6 mln so'mda ham, tarjimon bilan 2,2 mln so'mda ham ([05](05-byudjet.md)).
 
 **Kurs uzunligi** (bir yoshga, chegara narxida, mln so'm, TAXMINIY):
 
@@ -32,4 +32,4 @@ Bu qo'lga tegadigan pul emas. Yo'l va ijara puli faqat haqiqiy qatnov va ijara u
 
 **Kimning natijasi.** Assotsiatsiyaniki — 1–4-qatorlar. 5–6-qatorlar markazniki, kurs haqini esa davlat to'laydi. Odamlar soni ayol va erkak bo'yicha alohida ham yoziladi.
 
-**Keyingi yil.** Qabul 2028-yil 10-yanvarda yana ochiladi, shu shakllar o'shanda ham yaraydi. Tayyorgarlik xarajati (≈ 5,9 mln so'm) yana kerak bo'ladi, uni davlat to'lamaydi.
+**Keyingi yil.** Qabul 2028-yil 10-yanvarda yana ochiladi, shu shakllar o'shanda ham yaraydi. Tayyorgarlik xarajati (≈ 9,6 mln so'm) yana kerak bo'ladi, uni davlat to'lamaydi.
