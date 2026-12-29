@@ -19,7 +19,7 @@ ariza_usuli: "AGFUND saytidagi onlayn shakl; uni nomzodning o'zi emas, uchinchi 
 royxatdan_otish: "nomzod ko'rsatuvchi AGFUND saytiga kirib to'ldiradi"
 manbalar:
   - "https://agfund.org/en/thePrize/nomination"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 36
 mehnat_hajmi: yuqori

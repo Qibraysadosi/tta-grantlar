@@ -19,7 +19,7 @@ ariza_usuli: "loyiha taklifini Yaponiyadagi tashkilot JICAga beradi"
 royxatdan_otish: null
 manbalar:
   - "https://www.jica.go.jp/english/activities/schemes/partner/partner.html"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 36
 mehnat_hajmi: yuqori

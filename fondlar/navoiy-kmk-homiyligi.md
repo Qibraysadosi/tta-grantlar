@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 48
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K12, K03]
 ---
 
@@ -43,7 +44,7 @@ Sanab o'tilgan yo'nalishlar: hududlar infratuzilmasi, yangi ish o'rinlari va ijt
 
 ## Qanday ariza beriladi
 
-Ochiq tartib ko'rinmadi. Odatda bunday murojaat rahbar nomiga xat bilan boshlanadi (taxmin); xat yuborishni egasi hal qiladi.
+Ochiq tartib ko'rinmadi; homiylik uchun alohida aloqa yo'q, umumiy pochta info@ngmk.uz. Odatda bunday murojaat rahbar nomiga xat bilan boshlanadi (taxmin); xat yuborishni egasi hal qiladi.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -57,7 +58,7 @@ Loyiha Navoiy viloyatida bo'lsa va kombinatga kerakli kasblarni o'rgatsa, K12 (y
 |---|---|---|
 | Mavzu mosligi (30) | 20 | Yoshlar va kadrlar tayyorlash alohida aytilgan |
 | Ariza beruvchi mosligi (20) | 6 | NNT haqida hech narsa yo'q |
-| Geografiya (15) | 9 | O'zbekiston, lekin asosan kombinat hududlari (taxmin) |
+| Geografiya (15) | 9 | Navoiy, Uchquduq, Zarafshon, Nurobod hududlari tilga olingan; homiylik asosan shu yerda (taxmin) |
 | Grant hajmi (10) | 5 | Summa e'lon qilinmagan |
 | Muddat qulayligi (10) | 3 | Muddat yo'q |
 | Yutish ehtimoli (10) | 2 | Ochiq tanlov yo'q, aloqa kerak |

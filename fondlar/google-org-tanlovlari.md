@@ -20,7 +20,8 @@ royxatdan_otish: null
 manbalar:
   - "https://services.google.com/fh/files/misc/gic_aigov_faqs.pdf"
   - "https://docs.google.com/forms/d/e/1FAIpQLSd4CEXhiwnqPvzPynNNx2Mf6SdeycPbERklo_OowHhMx2Hg0w/viewform"
-tekshirilgan: 2026-12-22
+  - "https://google.org/impact-challenges/ai-science"
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 37
 mehnat_hajmi: yuqori
@@ -31,7 +32,7 @@ konsepsiyalar: []
 
 ## Qisqacha
 
-Google.org — Google kompaniyasining xayriya tarmog'i. «Impact Challenge» nomli ochiq tanlovlar orqali sun'iy intellekt yechimlariga grant beradi. 2026-yilgi tanlovlardan biri davlat xizmatlariga bag'ishlangan: qabul 19-fevralda ochilib, 3-aprelda yopilgan ([savol-javoblar](https://services.google.com/fh/files/misc/gic_aigov_faqs.pdf)). Bugun ochiq tanlov borligi tasdiqlanmadi.
+Google.org — Google kompaniyasining xayriya tarmog'i. «Impact Challenge» nomli ochiq tanlovlar orqali sun'iy intellekt yechimlariga grant beradi. 2026-yilgi tanlovlardan biri davlat xizmatlariga bag'ishlangan: qabul 19-fevralda ochilib, 3-aprelda yopilgan ([savol-javoblar](https://services.google.com/fh/files/misc/gic_aigov_faqs.pdf)). Ilm-fanga bag'ishlangan alohida tanlov ham yopilgan, g'oliblari e'lon qilingan ([AI for Science](https://google.org/impact-challenges/ai-science)). Bugun ochiq tanlov borligi tasdiqlanmadi.
 
 ## Kim ariza bera oladi
 
@@ -84,4 +85,4 @@ Hozirgi konsepsiyalarning birortasi bevosita mos emas. Eng yaqini — K06, lekin
 - **Shartlar o'tgan turniki.** Har tanlovning mavzusi va talabi alohida e'lon qilinadi.
 - **Vaqt.** Qabul olti hafta davom etgan: sherik va g'oya oldindan tayyor bo'lishi kerak.
 
-Aniqlash kerak: hozir ochiq tanlov bormi ([Google.org imkoniyatlar sahifasi](https://google.org/intl/en_uk/opportunities)); ilm-fanga bag'ishlangan alohida tanlov ([AI for Science](https://www.google.org/impact-challenges/ai-science/)) qabuli ochiqmi; chetlatilgan mamlakatlar ro'yxati; 2027-yilgi mavzular; ko'nikmalar bo'yicha mintaqaviy dasturlar O'zbekistonni qamraydimi.
+Aniqlash kerak: hozir ochiq tanlov bormi ([Google.org imkoniyatlar sahifasi](https://google.org/intl/en_uk/opportunities)); chetlatilgan mamlakatlar ro'yxati; 2027-yilgi mavzular; ko'nikmalar bo'yicha mintaqaviy dasturlar O'zbekistonni qamraydimi.

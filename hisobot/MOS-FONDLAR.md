@@ -21,7 +21,7 @@ Har konsepsiyaga ko'pi bilan 12 ta, 45 balldan yuqori yozuv. **Ball** — moslik
 | [HP LIFE: tadbirkorlik va raqamli ko'nikmalar bo'yicha bepul onlayn kurslar](../fondlar/hp-life.md) | pulsiz resurs | pul emas | noma'lum | 71 |
 | [Mahalladagi xotin-qizlar markazi: ishsiz ayolni o'qitib ishga olgan tadbirkorga davlat granti (650-son qaror)](../fondlar/xotin-qizlar-markazlari-granti-650.md) | grant, hamkor orqali | 60 mln so'mgacha | noma'lum | 71 |
 
-Yana 53 ta yozuv bazada bor.
+Yana 54 ta yozuv bazada bor.
 
 ## [K02](../konsepsiyalar/K02-nogironligi-bor-yoshlar-raqamli-kasb.md). Nogironligi bor yoshlar uchun raqamli ko'nikmalar, ingliz tili va masofaviy ish
 
@@ -40,7 +40,7 @@ Yana 53 ta yozuv bazada bor.
 | [Nogironligi bor odamni ishga joylashtirgani uchun davlat to'lovi (405-son qaror)](../fondlar/vm-405-nogironlik-bandligi-ragbati.md) | davlat to'lovi, hamkor orqali | yozilmagan | doimiy | 72 |
 | [Samsung Innovation Campus: O'zbekistonda raqamli kasb kurslari](../fondlar/samsung-innovation-campus.md) | pulsiz resurs | pul emas | noma'lum | 70 |
 
-Yana 29 ta yozuv bazada bor.
+Yana 31 ta yozuv bazada bor.
 
 ## [K03](../konsepsiyalar/K03-ayollar-kasb-va-ozini-ozi-band-qilish.md). Kam ta'minlangan ayollar uchun kasb va o'zini o'zi band qilish
 
@@ -59,7 +59,7 @@ Yana 29 ta yozuv bazada bor.
 | [BMT Taraqqiyot dasturi (UNDP) O'zbekiston: nodavlat tashkilotlar uchun kichik grantlar](../fondlar/undp-ozbekiston-kichik-grantlar.md) | grant | 8 000 dollargacha | noma'lum | 69 |
 | [Coursera: muhtoj tinglovchilar uchun ijtimoiy ta'sir dasturi](../fondlar/coursera-ijtimoiy-dastur.md) | pulsiz resurs | pul emas | noma'lum | 68 |
 
-Yana 31 ta yozuv bazada bor.
+Yana 33 ta yozuv bazada bor.
 
 ## [K04](../konsepsiyalar/K04-hamkorlik-maydonini-kengaytirish.md). «Hamkorlik maydoni»ni kengaytirish: NNTlar va yoshlar tashabbuslari uchun kovorking va salohiyat markazi
 
@@ -78,7 +78,7 @@ Yana 31 ta yozuv bazada bor.
 | [Notion: notijorat tashkilotlarga Business tarifida 50 foiz chegirma](../fondlar/notion-nonprofits.md) | pulsiz resurs | pul emas | noma'lum | 69 |
 | [Miro: notijorat tashkilotlarga 30 foiz chegirma](../fondlar/miro-nonprofit.md) | pulsiz resurs | pul emas | doimiy | 68 |
 
-Yana 27 ta yozuv bazada bor.
+Yana 29 ta yozuv bazada bor.
 
 ## [K05](../konsepsiyalar/K05-malakani-baholash-va-tan-olish.md). Norasmiy tajribaga ega ishchilar malakasini baholash va tan olish
 
@@ -113,7 +113,7 @@ Yana 27 ta yozuv bazada bor.
 | [Samsung Innovation Campus: O'zbekistonda raqamli kasb kurslari](../fondlar/samsung-innovation-campus.md) | pulsiz resurs | pul emas | noma'lum | 70 |
 | [Yaponiya xalqaro hamkorlik agentligi (JICA): ko'ngillilar dasturi, O'zbekiston](../fondlar/jica-kongillilar-ozbekiston.md) | pulsiz resurs | pul emas | noma'lum | 69 |
 
-Yana 29 ta yozuv bazada bor.
+Yana 31 ta yozuv bazada bor.
 
 ## [K07](../konsepsiyalar/K07-qaytgan-migrantlarni-qayta-kasbga-oqitish.md). Qaytgan mehnat migrantlarini qayta kasbga o'qitish va ishga joylashtirish
 
@@ -190,7 +190,7 @@ Yana 1 ta yozuv bazada bor.
 | [Orol bo'yi uchun ko'p sherikli inson xavfsizligi trast jamg'armasi (MPHSTF)](../fondlar/orol-boyi-inson-xavfsizligi-jamgarmasi.md) | grant, hamkor orqali | 10 000 dollargacha | noma'lum | 62 |
 | [DARYA: Markaziy Osiyoda yoshlar ko'nikmalari bo'yicha muloqot (Yevropa Ittifoqi, ETF)](../fondlar/darya-yoshlar-konikmalari.md) | sheriklik | — | bir martalik | 59 |
 
-Yana 13 ta yozuv bazada bor.
+Yana 14 ta yozuv bazada bor.
 
 ## [K12](../konsepsiyalar/K12-yoshlar-bandligi-va-tadbirkorligi.md). Yoshlar bandligi va tadbirkorligi: kasb, birinchi mijoz, mentor
 
@@ -206,7 +206,7 @@ Yana 13 ta yozuv bazada bor.
 | [Schneider Electric jamg'armasi: elektr va energetika kasblariga o'qitish loyihalari](../fondlar/schneider-electric-foundation.md) | grant | yozilmagan | noma'lum | 69 |
 | [Cisco Networking Academy: tarmoq, kiberxavfsizlik va sun'iy intellekt kurslari](../fondlar/cisco-networking-academy.md) | pulsiz resurs | pul emas | noma'lum | 68 |
 | [Coursera: muhtoj tinglovchilar uchun ijtimoiy ta'sir dasturi](../fondlar/coursera-ijtimoiy-dastur.md) | pulsiz resurs | pul emas | noma'lum | 68 |
-| [Yoshlar uchun kasb vaucheri va bepul vaucher (2026-yil 30-iyundagi e'lon)](../fondlar/yoshlar-bepul-kasb-vaucheri.md) | davlat to'lovi, hamkor orqali | yozilmagan | noma'lum | 68* |
+| [Yoshlar uchun kasb vaucheri va bepul vaucher (2026-yil 30-iyundagi e'lon)](../fondlar/yoshlar-bepul-kasb-vaucheri.md) | davlat to'lovi, hamkor orqali | yozilmagan | noma'lum | 68 |
 | [Hirschmann jamg'armasi](../fondlar/hirschmann-stiftung.md) | grant | yozilmagan | doimiy | 67 |
 
-Yana 33 ta yozuv bazada bor.
+Yana 35 ta yozuv bazada bor.

@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 62
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K06, K01]
 ---
 
 ## Qisqacha
 
-Koreyaning Milliy axborot jamiyati agentligi xorijga IT ko'ngillilarini yuboradi. Sahifada 2001-yildan 78 mamlakatga 9000 dan ortiq ko'ngilli borgani va 2026-yil uchun ham yuborish rejasi ko'rsatilgan.
+Koreyaning Milliy axborot jamiyati agentligi xorijga IT ko'ngillilarini yuboradi. Sahifada 2001-yildan 78 mamlakatga 9000 dan ortiq ko'ngilli borgani va jadvalda 2026-yil bo'yicha 11 mamlakat, 298 ko'ngilli ko'rsatilgan (reja yoki amalda ekani aytilmagan).
 
 ## Kim ariza bera oladi
 
@@ -48,11 +49,11 @@ Qabul qiluvchi tomonning xarajatlari ko'rsatilmagan.
 
 ## Qanday ariza beriladi
 
-Ariza tartibi, til, mavsum va muddat sahifada yo'q. Ularni Koreyaning Milliy axborot jamiyati agentligi (NIA) koreyscha saytidan yoki rasmiy aloqa orqali aniqlash kerak.
+Ariza tartibi, til, mavsum va muddat sahifada yo'q. Ularni Koreyaning Milliy axborot jamiyati agentligi (NIA) rasmiy aloqa orqali aniqlash kerak.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-2001-yildan beri O'zbekistonga 452 nafar ko'ngilli yuborilgan; bu MDH va Yevropa guruhida eng ko'p. Qabul qilgan tashkilotlar nomi topilmadi.
+2001-yildan beri O'zbekistonga 452 nafar ko'ngilli yuborilgan. Qabul qilgan tashkilotlar nomi topilmadi.
 
 ## UZTIRA uchun
 
@@ -61,7 +62,7 @@ K06 (sun'iy intellekt savodxonligi) va K01 (kasbga o'qitish) doirasida raqamli k
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 24 | Raqamli ko'nikma o'qitishga bevosita |
-| Ariza beruvchi mosligi (20) | 8 | Maktab, kompaniya va davlat muassasasi aytilgan, NNT yo'q |
+| Ariza beruvchi mosligi (20) | 8 | Maktab, universitet, kompaniya va davlat muassasasi aytilgan, NNT yo'q |
 | Geografiya (15) | 14 | O'zbekiston nomma-nom ko'rsatilgan |
 | Grant hajmi (10) | 5 | Pul emas; qiymati e'lon qilinmagan |
 | Muddat qulayligi (10) | 5 | Muddat yozilmagan |
@@ -71,7 +72,7 @@ K06 (sun'iy intellekt savodxonligi) va K01 (kasbga o'qitish) doirasida raqamli k
 
 ## Xavf va cheklovlar
 
-- Sahifa eskirgan bo'lishi mumkin: pastida 2020-yil yozuvi bor, jadvalida esa 2026-yil uchun 11 mamlakat, 298 ko'ngilli ko'rsatilgan.
+- Sahifa eskirgan bo'lishi mumkin: pastida 2020-yil yozuvi bor, jadvalida esa 2026-yil ustuni bor.
 - Bu sahifa World Friends Korea'ning faqat IT yo'nalishini yoritadi.
 - Qisqa muddatli guruhlar talabalardan iborat.
 

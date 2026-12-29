@@ -19,7 +19,7 @@ ariza_usuli: "arizani Italiya ro'yxatidagi tashkilot topshiradi; tanlov bir yoki
 royxatdan_otish: null
 manbalar:
   - "https://www.aics.gov.it/wp-content/uploads/2026/09/Procedure-Iniziative-Promosse-e-Affidate_Del.-87-2026_mod-Del.-98-2026.pdf"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 37
 mehnat_hajmi: yuqori

@@ -19,7 +19,8 @@ ariza_usuli: null
 royxatdan_otish: null
 manbalar:
   - "https://meacms.mea.gov.in/Portal/ForeignRelation/Brief_on_India_Uzbekistan_Bilateral_Relations_27_January_2023.pdf"
-tekshirilgan: 2026-12-22
+  - "https://www.mea.gov.in/Portal/ForeignRelation/India-Uzbekistan-April-2026.pdf"
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 40
 mehnat_hajmi: orta
@@ -30,7 +31,7 @@ konsepsiyalar: []
 
 ## Qisqacha
 
-HICDP (High Impact Community Development Projects) — Hindiston hukumatining jamoalarni rivojlantirish loyihalariga grant yordami. O'zbekiston uchun 2021-yil 11-dekabrda Toshkentda ikkita memorandum imzolangan, umumiy summa taxminan 2,5 mln dollar ([Hindiston Tashqi ishlar vazirligi ma'lumotnomasi](https://meacms.mea.gov.in/Portal/ForeignRelation/Brief_on_India_Uzbekistan_Bilateral_Relations_27_January_2023.pdf), fayl nomida 2023-yil 27-yanvar). **Dastur bugun ishlayotgani va ariza qabul qilinishi tasdiqlanmadi.**
+HICDP (High Impact Community Development Projects) — Hindiston hukumatining jamoalarni rivojlantirish loyihalariga grant yordami. O'zbekiston uchun 2021-yil 11-dekabrda Toshkentda ikkita memorandum imzolangan, umumiy summa taxminan 2,5 mln dollar ([Hindiston Tashqi ishlar vazirligi ma'lumotnomasi](https://meacms.mea.gov.in/Portal/ForeignRelation/Brief_on_India_Uzbekistan_Bilateral_Relations_27_January_2023.pdf), fayl nomida 2023-yil 27-yanvar). Vazirlikning 2026-yil aprel holatidagi [yangi ma'lumotnomasida](https://www.mea.gov.in/Portal/ForeignRelation/India-Uzbekistan-April-2026.pdf) ham dastur loyihalari tilga olingan. **NNTlardan ariza qabul qilinishi tasdiqlanmadi.**
 
 ## Kim ariza bera oladi
 
@@ -50,7 +51,13 @@ Ochiq tanlov, ariza shakli, tili, hujjatlari va muddati haqida ma'lumot yo'q.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
-O'zbekistondagi loyihalar ro'yxati berilmagan. Shunday memorandumlar Markaziy Osiyoning boshqa davlatlari bilan ham tuzilgan: 2022-yil 27-yanvardagi Hindiston – Markaziy Osiyo sammiti ularni ma'qullagan ([ma'lumotnoma](https://meacms.mea.gov.in/Portal/ForeignRelation/Brief_on_India_Uzbekistan_Bilateral_Relations_27_January_2023.pdf)).
+O'zbekistondagi HICDP loyihalari ([2026-yil aprel ma'lumotnomasi](https://www.mea.gov.in/Portal/ForeignRelation/India-Uzbekistan-April-2026.pdf), summalar Hindiston rupiyasida):
+
+- Toshkentdagi allergologiya markazi: qariyb 103 mln;
+- Qurolli Kuchlar akademiyasidagi axborot texnologiyalari laboratoriyasi: qariyb 85 mln;
+- Sirdaryo viloyati maktablaridagi 125 ta axborot-kommunikatsiya markazi uchun kompyuterlar: qariyb 67 mln.
+
+Reja va davom etayotgan ishlar sifatida Toshkentdagi kriket stadionini ta'mirlash, Qoraqalpog'istonda sog'liqni saqlash va Qashqadaryoda qishloq xo'jaligi uchun quyosh energiyasi ham aytilgan. NNT loyihasi ko'rinmadi.
 
 ## UZTIRA uchun
 
@@ -69,7 +76,7 @@ Konsepsiya tanlashga hali asos yo'q: sohalar noma'lum. Avval ikki narsa aniqlana
 
 ## Xavf va cheklovlar
 
-- **Ma'lumot eski.** Hujjatdagi eng so'nggi voqea mazmuniga ko'ra 2022-yil avgustga tegishli (yili matnda yozilmagan); mablag' taqsimlab bo'lingan bo'lishi mumkin.
+- **NNT uchun joy ko'rinmaydi.** Nomlangan loyihalar muassasa va davlat obyektlariga tegishli; memorandum mablag'i taqsimlab bo'lingan bo'lishi mumkin (taxmin).
 - **Xorijiy mablag' tartibi.** Yiliga 44 mln so'mdan ko'p olish adliya organi bilan oldindan kelishiladi. O'zbekistonning xalqaro shartnomasida aniq ko'rsatilgan mablag' uchun esa xabarnoma yetadi ([tartib](../huquqiy/xorijiy-mablag-tartibi.md)). Bu memorandumlar shu istisnoga kiradimi — yurist aniqlaydi.
 
-Aniqlash kerak: dastur hozir ochiqmi; kim ariza bera oladi; sohalar va bitta loyiha summasi; O'zbekistonda bajarilgan loyihalar; tanlash tartibi va muddati.
+Aniqlash kerak: dastur hozir ochiqmi; kim ariza bera oladi; sohalar va NNT so'ray oladigan summa; tanlash tartibi va muddati.

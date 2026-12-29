@@ -71,7 +71,7 @@ Eng mosi — K04 («Hamkorlik maydoni»ni kengaytirish). Lot fuqarolik jamiyati 
 | Ariza beruvchi mosligi (20) | 10 | Shart e'londa yozilmagan, sherik kerak bo'lishi mumkin |
 | Geografiya (15) | 15 | Tanlov aynan O'zbekiston uchun |
 | Grant hajmi (10) | 3 | E'londa yo'q; norasmiy eng kami 311 500 yevro (≈ 333 ming dollar) |
-| Muddat qulayligi (10) | 4 | 22-dekabrdan muddatgacha 38 kun |
+| Muddat qulayligi (10) | 4 | 29-dekabrdan muddatgacha 31 kun |
 | Yutish ehtimoli (10) | 2 | 2025-yilgi besh loyihadan to'rttasini xalqaro tashkilotlar boshqargan; bizda bitta davlat buyurtmasi tajribasi bor |
 | Ariza mehnati (5) | 1 | Alohida ariza hujjatlari to'plami bor, tarkibi noma'lum; ehtiyot bahosi |
 | **Jami** | **58** | |
@@ -79,7 +79,7 @@ Eng mosi — K04 («Hamkorlik maydoni»ni kengaytirish). Lot fuqarolik jamiyati 
 ## Xavf va cheklovlar
 
 - **Asosiy shartlar rasman tasdiqlanmagan.** Yo'riqnoma o'qilmaguncha ariza yozish erta.
-- **Vaqt kam.** 38 kunning bir qismi yangi yil bayramiga to'g'ri keladi.
+- **Vaqt kam.** 31 kunning bir qismi yangi yil bayramiga to'g'ri keladi.
 - **Tajriba kam.** Ma'lum tajriba — 340 mln so'mlik bitta davlat ijtimoiy buyurtmasi, uni assotsiatsiyaning Toshkent viloyati bo'linmasi olgan. Norasmiy eng kam grant shu summadan qariyb 12 baravar katta.
 - **Chet el mablag'i.** Bitta manbadan yiliga 44 mln so'mdan ko'p pul oldindan adliya organi bilan kelishiladi ([tartib](../huquqiy/xorijiy-mablag-tartibi.md)).
 - **Muddat yoki shart o'zgargan bo'lishi mumkin.** 2026-yil 29-dekabrda jonli e'londa muddat o'sha — 29-yanvar; uzaytirish haqida yozuv yo'q. Norasmiy portal yozuvi 11-dekabrda yangilangan, unda nomi «corr» bilan boshlanadigan fayl bor: tuzatish (corrigendum) bo'lishi mumkin.

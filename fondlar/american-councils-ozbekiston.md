@@ -20,7 +20,8 @@ royxatdan_otish: null
 manbalar:
   - "https://uzbekistan.americancouncils.org/programs"
   - "https://uzbekistan.americancouncils.org/ypi-en"
-tekshirilgan: 2026-12-22
+  - "https://uzbekistan.americancouncils.org/"
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 43
 mehnat_hajmi: orta
@@ -74,6 +75,6 @@ Aniq mos konsepsiya yo'q. Ikki dastur mavzuga yaqinroq: Young Professional Inter
 ## Xavf va cheklovlar
 
 - **Pul manbai ko'rinmaydi.** Dasturlar kimning mablag'iga ishlashi ro'yxatda ham, amaliyot sahifasida ham yozilmagan; qancha davom etishini aytib bo'lmaydi.
-- **Ro'yxat sanasiz.** «Our Programs» ostida turgan dastur bugun qabul qilayotgani tasdiqlanmagan: masalan, amaliyot dasturining oxirgi qabuli bir yil oldin tugagan.
+- **Ro'yxat sanasiz.** «Our Programs» ostida turgan dastur bugun qabul qilayotgani tasdiqlanmagan: masalan, amaliyot dasturining oxirgi qabuli bir yil oldin tugagan. [Bosh sahifada](https://uzbekistan.americancouncils.org/) faqat FLEX va Young Professional Internships nomi turibdi, FLEX esa ro'yxatda o'tganlar qatorida.
 
 Aniqlash kerak: mahalliy tashkilotlarga kichik grant yoki sheriklik beriladimi, sherikdan nima so'raladi va pul unga o'tadimi; NNT amaliyotchi talaba qabul qila oladimi; qolgan dasturlarning shartlari (qarash joyi — [U.S.–Central Asia Education Foundation](https://uzbekistan.americancouncils.org/us-caef-en) va [American Corners](https://uzbekistan.americancouncils.org/american-windows-en) sahifalari).

@@ -19,7 +19,7 @@ ariza_usuli: null
 royxatdan_otish: null
 manbalar:
   - "https://www.it-park.uz/index.php/uz/itpark/news/it-park-uzbekistan-va-aws-hamkorligida-10-ta-universitetda-aws-academy-dasturlari-joriy-etiladi"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 51
 mehnat_hajmi: orta

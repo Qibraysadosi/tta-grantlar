@@ -19,7 +19,7 @@ ariza_usuli: null
 royxatdan_otish: null
 manbalar:
   - "https://taschkent.diplo.de/uz-de/service"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 34
 mehnat_hajmi: orta

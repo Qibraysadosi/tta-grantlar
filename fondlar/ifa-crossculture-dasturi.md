@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 45
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -39,11 +40,11 @@ Ochilgan ifa [maqolasi](https://www.ifa.de/en/blog/article/unwanted-girls/) dast
 
 ## Nimani moliyalashtiradi va qancha
 
-Maqoladan ko'ringani: ishtirokchi uch oy mezbon tashkilotda (Inside Out) hikoya qilish va foto-video kursida qatnashgan. Qaysi xarajatlar qoplanishi, stipendiya miqdori va joriy davomiylik yozilmagan. zivik jamg'armasi bu sahifada tilga olinmagan va o'rganilmadi.
+Maqoladan ko'ringani: ishtirokchi uch oy mezbon tashkilotda (Inside Out) hikoya qilish va foto-video kursida qatnashgan. Qaysi xarajatlar qoplanishi, stipendiya miqdori va joriy davomiylik yozilmagan.
 
 ## Qanday ariza beriladi
 
-Shakl, til, muddat va hujjatlar topilmadi. Keyingi tekshiruvda ifa'ning CrossCulture dasturi uchun ariza va mamlakatlar ro'yxati sahifasini ochish kerak.
+Shakl, til, muddat va hujjatlar topilmadi.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 

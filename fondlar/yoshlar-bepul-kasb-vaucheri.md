@@ -25,7 +25,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 68
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K01, K12]
 ---
 

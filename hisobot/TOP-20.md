@@ -89,7 +89,7 @@ Bu pul assotsiatsiyaga emas, o'quv markaziga yoki ish beruvchiga mo'ljallangan. 
 
 **16. Kasbga o'qitish vaucheri (527-son qaror).** Yarmi shartnomadan keyin, yarmi imtihondan so'ng to'lanadi; o'tish bali 71. Pul dars boshlangandan keyin tushishi mumkin: birinchi kunlar xarajatini markaz o'zi ko'taradi. [Yozuv](../fondlar/kasbga-oqitish-vaucheri.md)
 
-**17. To'garaklar (365-son qaror).** Ijtimoiy reyestrdagi oilalar farzandlariga; IT va xorijiy tilga faqat 15–18 yoshda. Qabul doimiy. Pul nodavlat markazning o'z hisobiga tushishi hali aniqlanmagan. [Yozuv](../fondlar/vm-365-togaraklar.md)
+**17. To'garaklar (365-son qaror).** Ijtimoiy reyestrdagi oilalar farzandlariga; IT va xorijiy tilga faqat 15–18 yoshda. Qabul doimiy. **2027-yil 1-yanvardan bola vaucher bilan keladi** (PF-193-son farmon), nodavlat markaz ham qabul qila oladi; haqning qancha qismi va qanday to'lanishi hali aniqlanmagan. [Yozuv](../fondlar/vm-365-togaraklar.md)
 
 **9. Nogironligi bor odamni ishga joylashtirgani uchun to'lov (405-son qaror).** 15-raqamdagi kursdan keyingi tabiiy qadam. Shart: odam 3 oy uzluksiz rasmiy ishlaydi, oyligi eng kam oylikning kamida ikki baravari. Shunda ish beruvchi yoki xususiy bandlik tashkiloti bir marta eng kam oylikning uch baravarini oladi. Assotsiatsiyaga foydasi: bitiruvchiga joy so'raganda ish beruvchiga ko'rsatadigan dalil. Qaysi hududlarda ishlayotgani aniqlanmagan. [Yozuv](../fondlar/vm-405-nogironlik-bandligi-ragbati.md)
 

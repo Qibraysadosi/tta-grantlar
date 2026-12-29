@@ -19,7 +19,7 @@ ariza_usuli: null
 royxatdan_otish: null
 manbalar:
   - "https://finlandabroad.fi/web/kgz/current-affairs/-/asset_publisher/h5w4iTUJhNne/content/call-for-flc-project-proposals-2024-2025-in-kyrgyzstan/384951"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 41
 mehnat_hajmi: yuqori

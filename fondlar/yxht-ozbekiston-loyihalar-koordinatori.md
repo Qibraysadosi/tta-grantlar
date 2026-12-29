@@ -20,7 +20,7 @@ royxatdan_otish: null
 manbalar:
   - "https://procurement.osce.org/tenders"
   - "https://procurement.osce.org/node/316344"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 43
 mehnat_hajmi: orta

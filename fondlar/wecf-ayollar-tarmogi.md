@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 56
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K03, K11]
 ---
 
 ## Qisqacha
 
-WECF — ayollar va barqaror rivojlanish bo'yicha tashkilot. Uning «Yashil qishloqlar, Markaziy Osiyo» dasturi Qirg'iziston va Tojikistonda qishloq ayol fermerlari tashkilotlari, suv ta'minotchilari, qayta tiklanuvchi energiya kooperativlari va ekoturizm bilan ishlaydi ([dastur sahifasi](https://www.wecf.org/?p=78801)). Sahifada sana ko'rinmadi, dastur bugun davom etayotgani tasdiqlanmagan.
+WECF — ayollar va barqaror rivojlanish bo'yicha tashkilot. Uning «Yashil qishloqlar, Markaziy Osiyo» dasturi Qirg'iziston va Tojikistonda qishloq ayol fermerlari tashkilotlari, suv ta'minotchilari, qayta tiklanuvchi energiya kooperativlari va ekoturizm bilan ishlaydi ([dastur sahifasi](https://www.wecf.org/?p=78801)). Sahifada dasturga oid sana va tugash muddati yo'q; hozirgi zamonda yozilgan, lekin davom etayotgani aniq tasdiqlanmagan.
 
 ## Kim ariza bera oladi
 
@@ -45,7 +46,7 @@ Mavzular ([dastur sahifasi](https://www.wecf.org/?p=78801)):
 - ichimlik suvi va sanitariya;
 - qayta tiklanuvchi energiya va energiya tejash;
 - maktablarda qizlar gigiyenasi;
-- Issiqko'l atrofida ekoturizm.
+- ekoturizm.
 
 Mahalliy tashkilotlarga grant yoki subgrant berilishi haqida ma'lumot yo'q. Summa va muddat ko'rsatilmagan.
 

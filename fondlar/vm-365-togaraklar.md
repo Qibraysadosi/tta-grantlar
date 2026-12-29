@@ -60,14 +60,17 @@ Bir bola bir vaqtda ko'pi bilan ikkita to'garakka boradi, muddati 9 oygacha (3-b
 
 ## Vaucher: 2027-yil 1-yanvardan
 
-Prezidentning 2026-yil 11-sentabrdagi [PF-193-son farmoni](https://lex.uz/docs/8472526), 2-ilova, 2-band. Boshlanish sanasi [Anhor.uz](https://anhor.uz/uzl/jamiyat/talaba-ijarasi-vaucher-orqali-qoplanadi) xabaridan olindi.
+Prezidentning 2026-yil 11-sentabrdagi [PF-193-son farmoni](https://lex.uz/docs/8472526): 15-bandning «b» kichik bandi bo'yicha 2-ilovadagi ijtimoiy yordam 2027-yil 1-yanvardan vaucher orqali beriladi (sanani [Anhor.uz](https://anhor.uz/uzl/jamiyat/talaba-ijarasi-vaucher-orqali-qoplanadi) ham yozgan). To'garak — 2-ilovaning 2-bandida.
 
-- Vaucher «mahalla yettiligi» tasdiqlagan individual reja yoki bolaning qonuniy vakili murojaati asosida beriladi.
-- Bola **mulkchilik shaklidan qat'i nazar** qo'shimcha ta'lim beradigan tashkilotga qabul qilinadi, demak nodavlat markazga ham.
-- Vaucher 12 oy amal qiladi, oila reyestrdan chiqsa ham.
-- Yo'lkira uchun bazaviy hisoblash miqdorining bir baravarigacha (440 000 so'm), ota-ona nomidagi ijtimoiy kartaga. Bu oyigami yoki yiligami, ko'rinmadi.
+- **Kimga:** Ijtimoiy reyestrdagi oila farzandiga (umumta'lim maktabi o'quvchisiga).
+- **Asos:** vaucher «mahalla yettiligi» tasdiqlagan individual reja yoki bolaning qonuniy vakili murojaati asosida shakllantiriladi. Uni qaysi idora rasmiylashtirishi ko'rinmadi.
+- **Qayerda:** **mulkchilik shaklidan qat'i nazar** qo'shimcha ta'lim beradigan tashkilotda, demak nodavlat markazda ham.
+- **Kurs haqi:** foiz yoki summa chegarasi yozilmagan. Pul davlat byudjetidan xizmat ko'rsatgan tashkilotga to'lanishi aytiladi, lekin bu gap faqat bog'cha qismiga tegishli bo'lishi ham mumkin [TEKSHIRILSIN].
+- **Yo'lkira:** bazaviy hisoblash miqdorining bir baravarigacha (440 000 so'm), qonuniy vakil nomidagi ijtimoiy kartaga. Davri (oyiga yoki yiliga) ko'rsatilmagan.
+- **Muddat:** 12 oy, oila reyestrdan chiqsa ham saqlanadi.
+- **Mas'ul:** Maktabgacha va maktab ta'limi vazirligi.
 
-**Hali ma'lum emas:** kurs haqining qancha qismi qoplanadi (80 foiz saqlanadimi), markaz qayerda ro'yxatdan o'tadi, hozirgi platforma va shartnomalar nima bo'ladi. 365-son qaror shunga moslab o'zgartirilgani ko'rinmadi. Yanvarda yangi guruh ochishdan oldin tuman (shahar) maktab ta'limi bo'limidan yozma javob oling.
+**Hali ma'lum emas:** kurs haqi to'liq qoplanadimi yoki hozirgi 80 foiz va chegaralar saqlanadimi, markaz qayerda ro'yxatdan o'tadi, hozirgi platforma va shartnomalar nima bo'ladi. 365-son qaror shunga moslab o'zgartirilgani ko'rinmadi. Yanvarda yangi guruh ochishdan oldin tuman (shahar) maktab ta'limi bo'limidan yozma javob oling.
 
 ## Qanday ariza beriladi
 
@@ -104,4 +107,4 @@ Platformada hamkor o'quv markazi ro'yxatdan o'tadi. Pul to'g'ridan-to'g'ri uning
 - To'lov haqiqiy davomatga qarab hisoblanadi (30-band).
 - Bolani to'garakka majburlab yozish taqiqlangan (38-band).
 
-Aniqlash kerak: davlat ulushi nodavlat markazning o'z hisobiga o'tadimi yoki maktab hisobigami; platforma manzili (kelajak.uzedu.uz deb aytiladi, qarorda yozilmagan); guruh hajmi va soat soni; vaucher tartibini belgilaydigan hujjat; 20 foizlik ulushni ota-ona o'rniga donor to'lashi mumkinmi.
+Aniqlash kerak: davlat ulushi nodavlat markazning o'z hisobiga o'tadimi yoki maktab hisobigami; platforma manzili (kelajak.uzedu.uz deb aytiladi, qarorda yozilmagan); guruh hajmi va soat soni; vaucher bo'yicha batafsil tartib (farmondan tashqari) chiqdimi; 20 foizlik ulushni ota-ona o'rniga donor to'lashi mumkinmi.

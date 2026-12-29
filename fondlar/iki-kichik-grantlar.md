@@ -15,7 +15,7 @@ hamkor_moliya: null
 muddat_turi: noaniq
 keyingi_muddat: null
 ariza_tili: [noaniq]
-ariza_usuli: "IKI Small Grants sayti orqali"
+ariza_usuli: null
 royxatdan_otish: null
 manbalar:
   - "https://www.international-climate-initiative.com/en/find-funding/small-grants/small-grants-2025/"
@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 52
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K11]
 ---
 
@@ -33,9 +34,9 @@ Xalqaro iqlim tashabbusining (IKI) bu yo'nalishi kichik tashkilotlarning mahalli
 
 ## Kim ariza bera oladi
 
-Rasmiy taraqqiyot yordami (ODA) olishga haqli mamlakatda joylashgan kichik mintaqaviy, milliy va mahalliy tashkilotlar ariza beradi; nodavlat tashkilotlarga ustunlik bor ([dastur sahifasi](https://www.international-climate-initiative.com/en/find-funding/small-grants/small-grants-2025/)). Mamlakatlar ro'yxati bu sahifada yo'q, O'zbekiston nomma-nom aytilmagan. Tashkilot necha yil ishlagan bo'lishi kerakligi ham yozilmagan.
+Rasmiy taraqqiyot yordami (ODA) olishga haqli mamlakatda joylashgan kichik mintaqaviy, milliy va mahalliy tashkilotlar ariza beradi ([dastur sahifasi](https://www.international-climate-initiative.com/en/find-funding/small-grants/small-grants-2025/)). Mamlakatlar ro'yxati bu sahifada yo'q, O'zbekiston nomma-nom aytilmagan. Tashkilot necha yil ishlagan bo'lishi kerakligi ham yozilmagan.
 
-**Mahalliy nodavlat notijorat tashkiloti (NNT) uchun xulosa: bera oladi**, agar O'zbekiston dastur ro'yxatida bo'lsa (hali tasdiqlanmagan).
+**Mahalliy nodavlat notijorat tashkiloti (NNT) uchun xulosa: bera oladi**, agar O'zbekiston bu tanlovga kiruvchi ODA mamlakati bo'lsa (sahifada tasdiqlanmagan).
 
 ## Nimani moliyalashtiradi va qancha
 
@@ -45,7 +46,7 @@ Rasmiy taraqqiyot yordami (ODA) olishga haqli mamlakatda joylashgan kichik minta
 
 ## Qanday ariza beriladi
 
-Ariza IKI Small Grants saytida topshiriladi ([dastur sahifasi](https://www.international-climate-initiative.com/en/find-funding/small-grants/small-grants-2025/)). Avval arizalar dastur talablariga mosligi tekshiriladi, mos kelganlar to'liq loyiha taklifini yuborishga chaqiriladi. Ariza tili va hujjatlar ro'yxati ko'rsatilmagan.
+Ariza topshirish usuli aniq emas ([dastur sahifasi](https://www.international-climate-initiative.com/en/find-funding/small-grants/small-grants-2025/)). Avval arizalar dastur talablariga mosligi tekshiriladi, mos kelganlar to'liq loyiha taklifini yuborishga chaqiriladi. Ariza tili va hujjatlar ro'yxati ko'rsatilmagan.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -58,7 +59,7 @@ K11 (yashil ko'nikmalar) qisman mos: o'qitishning o'zi yetmaydi, loyiha iqlim yo
 | Mezon | Ball | Dalil |
 |---|---|---|
 | Mavzu mosligi (30) | 16 | Iqlim va biologik xilma-xillik; ko'nikma bizga ikkinchi darajali |
-| Ariza beruvchi mosligi (20) | 13 | Mahalliy nodavlat tashkilotlarga ustunlik; tajriba sharti noma'lum |
+| Ariza beruvchi mosligi (20) | 13 | Kichik mahalliy tashkilotlar ariza bera oladi; tajriba sharti noma'lum |
 | Geografiya (15) | 8 | ODA mamlakatlari; O'zbekiston sahifada aytilmagan |
 | Grant hajmi (10) | 6 | Eng kami 60 000 yevro |
 | Muddat qulayligi (10) | 6 | Bir necha tur o'tgan, keyingisi sanasiz |

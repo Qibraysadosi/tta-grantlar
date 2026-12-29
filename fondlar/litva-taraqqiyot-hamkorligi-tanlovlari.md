@@ -20,7 +20,7 @@ royxatdan_otish: null
 manbalar:
   - "https://ltaid.urm.lt/en/projects/calls-for-proposals/178"
   - "https://ltaid.urm.lt/en/projects/projects-map/182/uzbekistan-48"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 42
 mehnat_hajmi: orta

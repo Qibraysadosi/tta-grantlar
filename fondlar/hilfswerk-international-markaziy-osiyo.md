@@ -19,7 +19,8 @@ ariza_usuli: null
 royxatdan_otish: null
 manbalar:
   - "https://www.hilfswerk.tj/en/network-en/"
-tekshirilgan: 2026-12-22
+  - "https://www.hilfswerk.at/international/en/where-we-work/central-asia"
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 42
 mehnat_hajmi: orta
@@ -78,6 +79,6 @@ Bevosita mos konsepsiya yo'q. Uzoqroq bog'liqlik K12 (yoshlar bandligi va tadbir
 ## Xavf va cheklovlar
 
 - **Mavzu boshqa.** Agrobiznes assotsiatsiyaning ma'lum ishlari orasida yo'q.
-- **O'zbekistonda bugun ish ko'rinmaydi.** Sahifada bu yerdagi ofis ham, joriy loyiha ham ko'rsatilmagan.
+- **O'zbekistonda bugun ish ko'rinmaydi.** Hamkorlar sahifasida bu yerdagi ofis ham, joriy loyiha ham ko'rsatilmagan. Tashkilotning [Markaziy Osiyo sahifasida](https://www.hilfswerk.at/international/en/where-we-work/central-asia) faqat Tojikiston va Qirg'iziston tilga olingan.
 
 Aniqlash kerak: O'zbekistonda ofis va joriy loyiha bormi; EMPATY O'zbekistonni qamraydimi; mahalliy hamkorlarga pul o'tkaziladimi; Vena bosh ofisining O'zbekiston bo'yicha rejalari.

@@ -23,13 +23,14 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 50
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: [K12]
 ---
 
 ## Qisqacha
 
-Bu 1979-yilda Yaponiya xalqaro almashinuv markazi (JCIE) tashabbusi bilan tuzilgan xayriya trasti. U Osiyodagi quyi darajadagi nodavlat notijorat tashkilotlarining (NNT) o'z-o'ziga yordam loyihalarini qo'llaydi ([JCIE sahifasi](https://jcie.org/programs/facilitating-philanthropy-program/asian-community-trust/)). Sahifadagi tarix 2001-yilgacha yozilgan, shuning uchun bugungi shartlar tasdiqlanmadi.
+Bu 1979-yilda Yaponiya xalqaro almashinuv markazi (JCIE) tashabbusi bilan tuzilgan xayriya trasti. U Osiyodagi quyi darajadagi nodavlat notijorat tashkilotlarining (NNT) o'z-o'ziga yordam loyihalarini qo'llaydi ([JCIE sahifasi](https://jcie.org/programs/facilitating-philanthropy-program/asian-community-trust/)). JCIE bu sahifani o'tgan dasturlar qatoriga qo'ygan (sarlavhada 1979–2001), shuning uchun trast bugun ishlayotgani va shartlari tasdiqlanmadi.
 
 ## Kim ariza bera oladi
 
@@ -43,7 +44,7 @@ To'rt yo'nalish: qishloq taraqqiyoti; atrof-muhitni asrash; ta'lim va yoshlarni 
 
 ## Qanday ariza beriladi
 
-Shakl, til, hujjatlar va muddat sahifada ko'rsatilmagan. Sahifa yangi ma'lumot uchun trastning o'z saytiga yo'naltiradi. Avval shu saytdan joriy tanlov va davlatlar ro'yxatini topish kerak.
+Shakl, til, hujjatlar va muddat sahifada ko'rsatilmagan. Sahifada trastning o'z sayti ko'rsatilgan (act-trust.org). Avval shu saytdan joriy tanlov va davlatlar ro'yxatini topish kerak.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 
@@ -66,6 +67,6 @@ K12 (yoshlar bandligi va tadbirkorligi) «ta'lim va yoshlarni rivojlantirish» y
 
 ## Xavf va cheklovlar
 
-Sahifa eski ma'lumotga tayanadi, dastur shartlari o'zgargan bo'lishi mumkin.
+Sahifa arxiv ma'lumoti: 2005-yilda trast kotibiyati boshqa tashkilotga (Asian Community Center 21) o'tgan. Dastur yopilgan yoki shartlari o'zgargan bo'lishi mumkin.
 
 Aniqlash kerak: O'zbekiston kiradimi; joriy tanlov bormi; xorijiy NNT bevosita ariza beradimi yoki yapon sherik kerakmi; summa, muddat, til va hujjatlar.

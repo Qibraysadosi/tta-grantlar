@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 38
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -35,7 +36,7 @@ ATscale yordamchi texnologiyalarni (ko'zoynak, eshitish, harakatlanish va muloqo
 
 Ochiq ariza tartibi yo'q yoki e'lon qilinmagan. Ijrochilar muayyan vazifalarga tanlangan: Keniyada Klinton sog'liqni saqlash tashabbusi, mintaqaviy rejada Jahon sog'liqni saqlash tashkilotining Yevropa byurosi, Kambodjada xalqaro tashkilotlar va mahalliy nogironlar tashkilotidan iborat konsorsium ([mamlakatlar sahifasi](https://www.atscalepartnership.org/country-engagement)).
 
-Nomlangan mamlakatlar: Keniya, Kambodja, Tojikiston, Gruziya, Ozarbayjon, Senegal (rejasi tasdiqlanmagan), Ukraina. O'zbekiston yo'q. Yana 12 mamlakat o'rganilmoqda, nomlari berilmagan. Faqat rasmiy taraqqiyot yordami oladigan mamlakatlar kiradi.
+Nomlangan mamlakatlar: Keniya, Kambodja, Tojikiston, Gruziya, Ozarbayjon, Senegal, Ukraina. O'zbekiston yo'q. Sahifaga ko'ra yana 12 mamlakat o'rganilgan, nomlari berilmagan. Faqat rasmiy taraqqiyot yordami oladigan mamlakatlar kiradi.
 
 **Mahalliy nodavlat notijorat tashkiloti (NNT) uchun xulosa: noaniq**, hozir ariza beradigan joy topilmadi.
 
@@ -69,5 +70,6 @@ Tayyor konsepsiyalarga mos kelmaydi: dastur sog'liqni saqlash tizimi va vositala
 ## Xavf va cheklovlar
 
 - Kichik tashkilotga bevosita mablag' berilishi ehtimoli past.
+- Sahifa eskirgan bo'lishi mumkin: unda sana yo'q, voqealar 2023-yil boshiga oid, summasi aytilgan dasturlar davri 2023–2025-yillar.
 
 Aniqlash kerak: O'zbekiston o'rganilayotgan 12 mamlakat orasidami; NNT uchun tanlov bo'ladimi.

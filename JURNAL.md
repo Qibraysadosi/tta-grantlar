@@ -221,3 +221,10 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - 85 ming ishsiz yoshga xususiy markazda bepul vaucher e'lon qilingani (2026-yil 30-iyun) yozuvga kiritildi; tartib hujjati topilmadi.
 - Bo'sh joylar jadvali va to'ldirish varag'i 37 to'plamga moslandi (783 ta joy).
 - Veb-so'rovlar: 98.
+
+## 2026-12-29 00:51–01:02 UTC · asosiy (26-sikl)
+- **To'garak vaucheri mustaqil tekshirildi:** 2027-yil 1-yanvar sanasi PF-193-son farmonning o'zida (15-band, «b»). Kurs haqining foizi ham, summasi ham farmonda yozilmagan. Pul markaz hisobiga o'tishi haqidagi gap bog'cha qismiga tegishli bo'lishi mumkin, shuning uchun `[TEKSHIRILSIN]` belgisi bilan qoldi.
+- Baza: 22 yangi yozuv (F01 — 4, F02 — 3, F03 — 2, F04 — 1, F07 — 9, F10 — 1, F11 — 2), jami 481. 15 yozuv birinchi tekshiruvdan o'tdi (jami 452). O'zbekiston ichidan foydalilari: O'zNNTMA ning grant yozish seminarlari va loyiha ofisi; PF-206 bo'yicha yashil loyihalarga xalqaro grant topishda davlat ko'magi; mahalla loyihalariga 10 mln so'm; OpenStreetMap mikrograntlari (500 yevrogacha).
+- 22-dekabrda ko'rilgan 19 amaldagi yozuvdan 15 tasi qayta ko'rildi, yangi ochiq tanlov topilmadi. YXHT ning ijrochi hamkor tanlovi 14-oktabrda yopilgan. Yevropa Ittifoqi tanlovigacha 31 kun qoldi.
+- Tuzatish: Conservation, Food and Health jamg'armasini portallar «Osiyo uchun ochiq» deydi, rasmiy qo'llanma esa sobiq sovet davlatlarini chetda qoldiradi.
+- Veb-so'rovlar: 98.

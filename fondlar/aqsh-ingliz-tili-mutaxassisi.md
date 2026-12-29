@@ -23,7 +23,8 @@ tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 44
 mehnat_hajmi: orta
-holat: yangi
+holat: tekshirildi
+birinchi_tekshiruv: 2026-12-29
 konsepsiyalar: []
 ---
 
@@ -67,6 +68,6 @@ Hozircha mos konsepsiya yo'q. Ingliz tili kasbga o'qitishda yordamchi ko'nikma b
 ## Xavf va cheklovlar
 
 - Ochilgan sahifa bitta mutaxassis haqidagi profil, qoidalar sahifasi emas.
-- AQSh xalqaro dasturlarining moliyalashtirilishi o'zgarishi mumkin; joriy holat tasdiqlanmadi.
+- AQSh xalqaro dasturlarining moliyalashtirilishi o'zgarishi mumkin (taxmin); joriy holat tasdiqlanmadi.
 
 Aniqlash kerak: NNT qabul qiluvchi bo'la oladimi; so'rov tartibi va muddati; qabul qiluvchi xarajati; dastur 2027-yilda davom etadimi.

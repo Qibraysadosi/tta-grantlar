@@ -20,7 +20,7 @@ royxatdan_otish: null
 manbalar:
   - "https://austria.embassy.gov.au/vien/DAP_EOI_2026-27.html"
   - "https://russia.embassy.gov.au/"
-tekshirilgan: 2026-12-22
+tekshirilgan: 2026-12-29
 ishonch: past
 moslik_bali: 45
 mehnat_hajmi: orta
