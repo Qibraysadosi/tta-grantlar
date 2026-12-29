@@ -1,17 +1,18 @@
 # TOP-20: eng istiqbolli imkoniyatlar
 
-**4-nusxa, 2026-yil 29-dekabr.** Bazadagi 337 yozuv asosida. Tartib faqat [moslik bali](../fondlar/_INDEKS.md) (100 dan, bizning hisobimiz) bo'yicha emas: qabul vaqti va bugungi tayyorligimiz ham hisobga olingan.
+**5-nusxa, 2026-yil 29-dekabr.** [Fondlar bazasi](../fondlar/_INDEKS.md) asosida. Tartib faqat [moslik bali](../fondlar/_INDEKS.md) (100 dan, bizning hisobimiz) bo'yicha emas: qabul vaqti va bugungi tayyorligimiz ham hisobga olingan.
 
 Summa va sanalar fond yozuvlaridan, 2026-yil 22–29-dekabr holati; taxmin bo'lsa, shunday deyilgan. Yigirmatasining hammasi ikki marta mustaqil tekshirilgan. 10-, 11-, 12- va 20-raqamda rasmiy ma'lumot kam: ishonch past.
 
 **Hozir harakat kerak:**
 
-- **2-raqam** — bitta qo'ng'iroq, 30-dekabr, chorshanba;
+- **Avval** — «Hamkorlik maydoni» hisoboti, 31-dekabr, payshanba: 1-, 4-, 5- va 6-raqamlar shunga bog'liq;
+- **15-raqam** — mas'ul, yurist va e'lon 30-dekabr, chorshanba; qabul 10-yanvarda, yakshanba kuni ochiladi;
+- **2-raqam** — bitta qo'ng'iroq, 30-dekabr yoki 4-yanvar;
 - **12-raqam** — qaror, 5-yanvar, seshanba; ehtimoli endi past;
 - **1-raqam** — bitta savol, 8-yanvar, juma;
-- **15-raqam** — qabul 10-yanvarda, yakshanba kuni ochiladi;
 - **13-raqam** — taklif xatlari, 11-yanvar, dushanba;
-- **«Kelajak kasblari»** (B bo'lim) — markazning arizasi, 15-yanvar, juma.
+- **«Kelajak kasblari»** (B bo'lim) — markazning arizasi, 15-yanvar, juma (o'zimiz qo'ygan sana).
 
 Qolganlari fevraldan boshlanadi yoki istalgan payt mumkin.
 
@@ -72,7 +73,7 @@ Uchinchi shunday jamg'arma — «Saxovat va ko'mak»: uch muhtoj odamga ish, mud
 
 **11. Yaponiya elchixonasi, «Kusanone».** Jihoz va sharoitga beradi. Dastur ishlayapti: oxirgi shartnoma 2026-yil martda imzolangan. Birinchi qadam — ariza emas, elchixona bilan maslahat. To'siq: ikki yillik tajriba va audit so'ralishi mumkin. [Yozuv](../fondlar/yaponiya-elchixonasi-kusanone.md)
 
-**12. Yevropa Ittifoqi, fuqarolik jamiyati tanlovi.** Hozir ochiq eng katta tanlov, muddati 29-yanvar, juma. Yetakchi emas, sherik bo'lish tavsiya etiladi: bitta grant hajmi tajribamizdan ancha katta. **Ishchi fikri: endi ehtimoli past.** Sherik izlash qarori 24-dekabrga rejalangan edi, u kun o'tdi. Bir oy qoldi, orada yangi yil bayrami; kuchli yetakchilar jamoasini tuzib bo'lgan bo'lishi mumkin (taxmin). Qarorni 5-yanvargacha qiling: yo 2–3 tashkilotga xat ketadi, yo tayyor matn keyingi tanlovga qoladi. Xat ketsa, yozma rozilikni 12-yanvargacha kutamiz. Keyingi tanlov sanasi noma'lum. [Tanlov yozuvi](../imkoniyatlar/2027-01-29-yevropa-ittifoqi-fuqarolik-jamiyati.md)
+**12. Yevropa Ittifoqi, fuqarolik jamiyati tanlovi.** Hozir ochiq eng katta tanlov, muddati 29-yanvar, juma. Yetakchi emas, sherik bo'lish tavsiya etiladi: bitta grant hajmi tajribamizdan ancha katta. **Bizning tavsiya: endi ehtimoli past.** Sherik izlash qarori 24-dekabrga rejalangan edi, u kun o'tdi. Bir oy qoldi, orada yangi yil bayrami; kuchli yetakchilar jamoasini tuzib bo'lgan bo'lishi mumkin (taxmin). Qarorni 5-yanvargacha qiling: yo 2–3 tashkilotga xat ketadi, yo tayyor matn keyingi tanlovga qoladi. Xat ketsa, yozma rozilikni 12-yanvargacha kutamiz. Keyingi tanlov sanasi noma'lum. [Tanlov yozuvi](../imkoniyatlar/2027-01-29-yevropa-ittifoqi-fuqarolik-jamiyati.md)
 
 **13. Latviya taraqqiyot hamkorligi tanlovi.** Arizani Latviya tashkiloti beradi, lekin loyiha davlatidan sherik bo'lishi shart; O'zbekiston 2026-yilgi ro'yxatda bor edi. Birinchi qadam — 11-yanvarda taklif xatlari. Birinchisi Baltic Education and Development Centre uyushmasiga: 2026-yilda u O'zbekistondagi loyihasiga shu tanlovdan pul olgan. 5-fevralgacha yozma rozilik bo'lmasa, 2027-yil o'tkazib yuboriladi. Pul O'zbekistonga o'tkazilishi mumkinligi noma'lum. To'plam bahosi 67 ball. [Yozuv](../fondlar/latviya-taraqqiyot-hamkorligi-grantlari.md)
 

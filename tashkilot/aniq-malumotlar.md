@@ -4,10 +4,12 @@
 
 **Aniq son qo'yilmaguncha birorta ariza yuborilmaydi.** Donorga noto'g'ri son berilsa, grant bekor qilinishi yoki qaytarib olinishi mumkin.
 
+**«Hamkorlik maydoni» hisobotiga bu jadvaldan birorta son ko'chirmang** (13–17-qatorlar ham). U yerga faqat tashrif daftari va hujjatdagi son yoziladi.
+
 ## Qanday ishlatiladi
 
-1. Oxirgi ustunga aniq sonni yozing yoki chatga raqami bilan yuboring: «1: 6, 2: 20, 13: 210».
-2. Ishchi `python3 tools/aniqlash.py --almashtir` ni ishga tushiradi: son hamma arizada bir yo'la almashadi, yonidagi belgi yo'qoladi.
+1. Oxirgi ustunga aniq sonni yozing yoki chatga raqami bilan yuboring: «Son 1: 6, Son 2: 20, Son 13: 210».
+2. Keyin `python3 tools/aniqlash.py --almashtir` ishga tushiriladi (buni sun'iy intellekt yordamchi qiladi): son hamma arizada bir yo'la almashadi, yonidagi belgi yo'qoladi.
 3. Bilmasangiz, bo'sh qoldiring: arizada `[TAXMIN …]` belgisi turaveradi va u yuborishga tayyor hisoblanmaydi.
 
 Faqat son yoziladi, birligi (kishi, yil, mln so'm) matnda turadi. Ism, STIR, hisob raqami, hujjat raqami va sanasi bu yerga yozilmaydi: repo ochiq.

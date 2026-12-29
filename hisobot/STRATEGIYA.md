@@ -29,7 +29,7 @@ Maqsad: hujjatlar tayyor, bepul vositalar ishlayapti. Hokimlik yoki vazirlikda p
 
 **Latviya bo'yicha tartib:** arizani Latviya tashkiloti beradi, O'zbekistondan sherik bo'lishi shart. O'tgani 2026-yil 12-fevral – 15-martda bo'lgan. Xatlar 11-yanvarda ketadi, birinchisi O'zbekistondagi loyihaga pul olgan Baltic Education and Development Centre uyushmasiga. To'plam bahosi 67 ball.
 
-**Yevropa Ittifoqi bo'yicha ishchi fikri:** sherik izlash qarori 24-dekabrga rejalangan edi, u kun o'tdi. Bir oy qoldi, orada bayram bor. Yo 5-yanvargacha qaror qilinadi, yo tayyor matn keyingi tanlovga saqlanadi. U qachon bo'lishi noma'lum; oldingisi 2026-yil 11-noyabrda e'lon qilingan.
+**Yevropa Ittifoqi bo'yicha bizning tavsiya:** sherik izlash qarori 24-dekabrga rejalangan edi, u kun o'tdi. Bir oy qoldi, orada bayram bor. Yo 5-yanvargacha qaror qilinadi, yo tayyor matn keyingi tanlovga saqlanadi. U qachon bo'lishi noma'lum; oldingisi 2026-yil 11-noyabrda e'lon qilingan.
 
 ## 2-bosqich. Kichik grantlar: aprel–sentabr
 
@@ -39,7 +39,7 @@ Maqsad: birinchi xorijiy grant yoki birinchi davlat granti.
 |---|---|---|---|
 | [Kanada jamg'armasi](../arizalar/kanada-cfli/00-xulosa-uz.md) | 42 761 Kanada dollari | aprel (taxmin) | matn tayyor; markaz xati, hamkor va yurist javobi mart oxirigacha kerak |
 | [Yevropa Ittifoqi va BMT Taraqqiyot dasturi (UNDP): korrupsiyaga qarshi](../arizalar/yevropa-ittifoqi-korrupsiyaga-qarshi-grantlar/00-xulosa-uz.md) | 6 000 dollargacha | aprel–may (taxmin) | matn tayyor (70 ball) |
-| [«Yoshlar daftari» granti](../arizalar/yoshlar-daftari-loyiha-granti/00-xulosa-uz.md) | 26,4 mln so'mgacha | 30-aprelgacha (nizom), rejamiz 28-aprel | matn tayyor (71 ball); uch yosh va mahalla kerak |
+| [«Yoshlar daftari» granti](../arizalar/yoshlar-daftari-loyiha-granti/00-xulosa-uz.md) | 25,4 mln so'm (chegara 26,4 mln) | 30-aprelgacha (nizom), rejamiz 28-aprel | matn tayyor (71 ball); uch yosh va mahalla kerak |
 | [Davlat subsidiyasi](../arizalar/jamoat-fondi-subsidiya/00-xulosa-uz.md) | hajmi e'lon qilinmagan | 15-maygacha, har yili (nizom); 2027-yilda shanba, rejamiz 7-may | matn tayyor (68 ball); markazni ushlab turish uchun |
 | [Davlat granti](../arizalar/jamoat-fondi-davlat-granti/00-xulosa-uz.md) | 167 mln so'm, ustiga o'z hissamiz 26,3 mln | may–iyun, avgust–sentabr, oktabr–noyabr (taxmin) | matn bor, hujjatlar va o'z hissaga rozilik kerak |
 | Shu fondning [Toshkent viloyati tanlovi](../arizalar/jamoat-fondi-viloyat-bandlik/00-xulosa-uz.md) | 98,3 mln so'm (chegara 100 mln), o'z hissamiz 14 mln | respublika bilan bir vaqtda (taxmin) | matn bor; mos yo'nalish chiqsagina topshiriladi, yanvarda bo'linmadan so'raladi |
@@ -78,7 +78,7 @@ Maqsad: tajribali tashkilotga sherik bo'lish. Yetakchi bo'lish hali erta. Ma'lum
 
 | Oy | Topshirish | Tayyorlash va kuzatish |
 |---|---|---|
-| Dekabr oxiri (29–31) | — | buyurtma hisobotini tayyorlash, foydalanganlarni sanash; 30-dekabrda: «Ayollar daftari» bo'yicha bitta qo'ng'iroq; 341-son shartnoma qolipi yuristga; [«Kelajak kasblari»](../arizalar/kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md) uchun markaz tanlash va 1093 ga qo'ng'iroq |
+| Dekabr oxiri (29–31) | — | buyurtma hisobotini tayyorlab, 31-dekabrda topshirish, foydalanganlarni sanash; 30-dekabrda: 341-son bo'yicha mas'ullar, yurist va yoshlar bo'limi, ulgursa «Ayollar daftari» qo'ng'irog'i ([varaqa](30-DEKABR.md)) |
 | Yanvar | buyurtmaning chorak va yil hisoboti (5-yanvargacha); 341-son qabul (10-yanvardan); **«Ayollar daftari» granti (29-yanvargacha)**; Yevropa Ittifoqi, yetakchi topilsa (29-yanvar); adliyaga yillik hisobot ([1-fevralgacha](../huquqiy/soliq-va-hisobot.md)) | Yevropa Ittifoqi bo'yicha qaror (5-yanvar); hokimlik va vazirlikdan pul haqida so'rash, sakkizta javob (8-yanvar); Latviya: o'n tadbirkor bilan so'rov (4–8-yanvar), xatlar (11-yanvar); «Yoshlar daftari» bo'yicha besh savol (11–15-yanvar); yurist (15-yanvar); Fransiya jamg'armasining onlayn savol-javobi (20-yanvar); boshqaruv organi yig'ilishi (22-yanvar); Kanada sahifasini har hafta, Fransiya, [Coursera](../fondlar/coursera-ijtimoiy-dastur.md) va [UNOPS mini-grantlari](../fondlar/yevropa-ittifoqi-unops-mini-grantlar.md) sahifalarini har oy ko'rish; [«Yashil tashabbuslar»](../arizalar/yashil-tashabbuslar-ekologik-loyiha/00-xulosa-uz.md) yangi tanlovi chiqdimi (20-yanvar; ariza tayyor) |
 | Fevral | Awesome Foundation (1–10-fevral); «Yashil tashabbuslar», qabul ochilsa (20-fevralgacha, taxmin); DataCamp; hokimlikka yoki vazirlikka tashabbusli loyiha, buyurtma hisoboti qabul qilingan bo'lsa | foyda solig'i hisoboti (1-martgacha); Latviya sherigi 5-fevralgacha rozi bo'lsa, o'z qismimiz; «Yoshlar daftari» bo'yicha qaror (15-fevral); WSIS bo'yicha qaror (26-fevral); hamkor markaz natijalari sanalgan bo'lsa, u [UNESCOning kasb ta'limi mukofotiga](../imkoniyatlar/2027-02-28-unesco-unevoc-tvet-mukofoti.md) topshiradi (26-fevralgacha, pul berilishi yozilmagan) |
 | Mart | WSIS (12-martgacha, rejamiz 1-mart); Latviya, sherik bo'lsa (2026-yilda 15-martgacha edi); Microsoft va Google | tarjimalar, SAM.gov; hokimlik va vazirlikka 2028-yil buyurtmasi, jamoat fondining viloyat bo'linmasiga 2028-yil granti uchun mavzu taklifi ([tayyor xat](../arizalar/jamoat-fondi-viloyat-bandlik/10-kuzatuv-xati.md)); Yaponiya elchixonasi bilan maslahat; Kanada shartlarini yopish (31-mart) |

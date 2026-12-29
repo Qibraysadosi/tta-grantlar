@@ -49,7 +49,8 @@ Har yo'lda hammasi ham so'ralmaydi:
 
 ## 5. Shu haftaning ishi
 
-- **30-dekabr:** 341-son qaror uchun mas'ul va e'lon ([varaqa](30-DEKABR.md)); 1093 raqamidan «Kelajak kasblari» talablari.
+- **30-dekabr:** 341-son qaror uchun mas'ul va e'lon ([varaqa](30-DEKABR.md)).
+- **4–8-yanvar:** markaz rahbari 1093 raqamidan (Yoshlar ishlari agentligi) «Kelajak kasblari» talablarini so'raydi.
 - **8-yanvargacha:** har o'qituvchining diplomi yoki malaka pasportini bitta ro'yxatga yozing, yetishmaganini belgilang.
 - **10-yanvar, yakshanba:** 341-son qaror bo'yicha yoshlar arizasi (qabul ochiladi).
 - **2027-yil fevral o'rtasidan:** PQ-418 reyestri tartibi tasdiqlandimi, lex.uz dan qarang.

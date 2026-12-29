@@ -10,9 +10,10 @@
 
 | Qachongacha | Qaysi band |
 |---|---|
-| 30-dekabr, chorshanba | 7 (bitta qo'ng'iroq), 6 (koordinator, qisqa e'lon, shartnoma yuristga; «Kelajak kasblari» uchun markaz tanlash) |
-| 31-dekabr, payshanba | 1 (tayyor bo'lsin), 4 |
-| 5-yanvar, seshanba | 1 (oxirgi kun), 13 (qaror) |
+| 30-dekabr, chorshanba | 1 (uch xabar), 6 (mas'ullar, yurist, e'lon); ulgursangiz 7. Hammasi [varaqada](30-DEKABR.md) |
+| 31-dekabr, payshanba | 1 (topshiriladi), 4 |
+| 4-yanvar, dushanba | 6 (boshqaruv organining qisqa yig'ilishi), 7 (qo'ng'iroq, oldin ulgurilmagan bo'lsa) |
+| 5-yanvar, seshanba | 1 (chorak va yil hisobotining oxirgi kuni), 13 (qaror) |
 | 6-yanvar, chorshanba | 7 (qaror), 6 (shartnoma bo'yicha yurist javobi) |
 | 8-yanvar, juma | 2, 3, 6 (ro'yxat), 12 (xat), 14 |
 | 15-yanvar, juma | 6 (ikkinchi ish), 8, 10 |
@@ -24,7 +25,7 @@
 
 ## 1. «Hamkorlik maydoni» hisobotini topshiring
 
-- **Qachongacha:** 31-dekabr, payshanba — tayyor. Chorak va yil hisobotining oxirgi kuni — 5-yanvar, seshanba. Yakuniy hisobotniki shartnomada: 3-yanvar bo'lishi mumkin.
+- **Qachongacha:** 31-dekabr, payshanba kuni topshiring. Chorak va yil hisobotining oxirgi kuni — 5-yanvar, lekin yakuniy hisobotniki shartnomada: 3-yanvar, yakshanba bo'lishi mumkin.
 - **Vaqt:** shartnomani ko'rish — 30 daqiqa, hisobotning o'zi — hisobchi bilan 1–2 kun.
 - **Nima ochadi:** davlat granti, davlat subsidiyasi va tashabbusli loyiha yo'lini. Hisobot qabul qilinmasa, uchalasi ham to'silishi mumkin.
 
@@ -48,11 +49,11 @@ Shart: 1-banddagi hisobot qabul qilingan bo'lsin. Hozir topshirsak, o'tmaymiz: h
 
 ## 3. Sakkizta savolga javob bering
 
-- **Qachongacha:** beshtasiga — iloji bo'lsa bugun, 8-yanvardan kechikmasin.
+- **Qachongacha:** 8-yanvar, juma. 30–31-dekabrda bunga vaqt sarflamang, hisobot muhimroq.
 - **Vaqt:** 30 daqiqa. Chatga yozsangiz ham bo'ladi.
 - **Nima ochadi:** ko'p arizani taxminan 4–8 ballga kuchaytiradi. Qolgani har arizaning o'z hujjatlariga bog'liq.
 
-[Savollar](../SAVOLLAR.md). Hozir javob berasiz: ustavdagi maqsad, byudjet va xodimlar, jamoa tajribasi, boshqaruv organi, tumanlar. Qolgan uchtasi 4- va 8-banddan hamda markazlardan keladi.
+[Savollar](../SAVOLLAR.md). O'zingiz javob berasiz: ustavdagi maqsad, byudjet va xodimlar, jamoa tajribasi, boshqaruv organi, tumanlar. Qolgan uchtasi 4- va 8-banddan hamda markazlardan keladi.
 
 Markazlardan ikki sonni so'rang: nechta odam o'qitgan, to'garaklarida nechta bola bor. Ism va hisob raqamini yozmang.
 
@@ -78,13 +79,13 @@ Elektron imzo bilan topshirsa bo'ladi. Shu imzo davlat granti platformasiga ham 
 
 Markaz rahbariga bitta varaq bering: [qaysi tinglovchiga davlat qancha to'laydi](MARKAZLAR-UCHUN.md).
 
-- **Qachongacha:** mas'ul, e'lon va markaz tanlash — 30-dekabr, chorshanba. Shartnomalar — 8-yanvar, juma. Ikkinchi ish — 15-yanvar, juma.
+- **Qachongacha:** mas'ul, yurist va e'lon — 30-dekabr, chorshanba. Boshqaruv organining qisqa yig'ilishi — 4-yanvar, dushanba. Shartnomalar — 8-yanvar, juma. Ikkinchi ish — 15-yanvar, juma.
 - **Vaqt:** markaz xodimlariga 2–3 kun.
 - **Nima ochadi:** o'qish haqini davlat to'laydi. Nogironligi bor bir yoshga 22 mln so'mgacha.
 
-**Nogironligi bor yoshlar (341-son qaror).** Qabul 10-yanvarda, yakshanba kuni ochiladi. Butun mamlakatga yiliga 500 o'rin, kelgan tartibda. Arizani yoshning o'zi topshiradi, unga markaz bilan shartnoma kerak. **30-dekabrda** markazda ishlamaydigan ikki odamni mas'ul qiling, qisqa e'lonni joylang va shartnoma qolipini yuristga bering: javob 6-yanvargacha kerak, yurist ko'rmaguncha imzolanmaydi. [Kunma-kun reja, e'lon, varaqa va shartnoma tayyor](../arizalar/vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md)
+**Nogironligi bor yoshlar (341-son qaror).** Qabul 10-yanvarda, yakshanba kuni ochiladi. Butun mamlakatga yiliga 500 o'rin, kelgan tartibda. Arizani yoshning o'zi topshiradi, unga markaz bilan shartnoma kerak. **30-dekabrda** markazda ishlamaydigan ikki odamni mas'ul qiling, qisqa e'lonni joylang va shartnoma qolipini yuristga bering: javob 6-yanvargacha kerak, yurist ko'rmaguncha imzolanmaydi. Yana bir shart: 4-yanvarda boshqaruv organi rozilik varag'i va mas'ullarni tasdiqlaydi, 6-yanvarda markazga aloqasi yo'q ikki a'zo markaz va narxni sizsiz tasdiqlaydi. [Kunma-kun reja, e'lon, varaqa va shartnoma tayyor](../arizalar/vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md)
 
-**«Kelajak kasblari».** Davlat kambag'al oiladagi yoshning kursiga oyiga 1,76 mln so'mgacha to'laydi. Yoshlar ishlari agentligi 2026-yil sentabrda markazlarni hamkorlikka chaqirgan, tugash sanasi yozilmagan. Arizani markaz elektron imzo bilan beradi. **30-dekabrda** bitta markazni tanlang va 1093 raqamidan bugungi talablarni so'rang. [Matni tayyor](../arizalar/kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md)
+**«Kelajak kasblari».** Davlat kambag'al oiladagi yoshning kursiga oyiga 1,76 mln so'mgacha to'laydi. Yoshlar ishlari agentligi 2026-yil sentabrda markazlarni hamkorlikka chaqirgan, tugash sanasi yozilmagan. Arizani markaz elektron imzo bilan beradi. Bitta markazni tanlang, uning rahbari 4–8-yanvarda 1093 raqamidan (Yoshlar ishlari agentligi) bugungi talablarni so'raydi. [Matni tayyor](../arizalar/kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md)
 
 **Yangi: PQ-418-son qaror (2026-yil 10-dekabr).** Reyestrga kirgan nodavlat o'quv markaziga davlat xarajatining bir qismini qaytaradi. Malakani baholash vositalarining 30 foizi, har yo'nalishga 88 mln so'mgacha; xorijiy trener ish haqining 50 foizi. Reyestr tartibi hali ko'rinmadi: loyihasi taxminan fevral o'rtasida Vazirlar Mahkamasiga kiritiladi. Tartib chiqmaguncha subsidiyaga suyanib jihoz olmang. Markaz hozir uch dalilni tayyorlaydi: o'quv dasturi, baza, o'qituvchilar malakasi. [Batafsil](../fondlar/pq-418-nodavlat-oquv-markazlari.md)
 
@@ -92,13 +93,13 @@ Markaz rahbariga bitta varaq bering: [qaysi tinglovchiga davlat qancha to'laydi]
 
 ## 7. «Ayollar daftari» granti: avval bitta qo'ng'iroq
 
-- **Qachongacha:** qo'ng'iroq — 30-dekabr, chorshanba. Qaror — 6-yanvar, chorshanba. Topshirish — 29-yanvar, juma.
+- **Qachongacha:** qo'ng'iroq — 30-dekabr, ulgurmasangiz 4-yanvar, dushanba. Qaror — 6-yanvar, chorshanba (javob bo'lmasa, 8-yanvar). Topshirish — 29-yanvar, juma.
 - **Vaqt:** hozir 15 daqiqa. Davom etsak, yanvar bo'yi har kuni ish bor.
 - **Nima ochadi:** bitta mahalladagi uch ayolga ish, 26,4 mln so'mgacha. Ayol o'z nomidan bersa, pul assotsiatsiyaga tushmaydi.
 
 Tuman xotin-qizlar bo'limidan so'rang: 2027-yilga pul bormi, nodavlat notijorat tashkilot qatnasha oladimi, shakl qanday ([tayyor savollar](../arizalar/daftar-jamgarmalari-loyiha-grantlari/10-kuzatuv-xati.md)). 2027-yil tanlovi hali e'lon qilinmagan, sana nizomdan.
 
-Pul yo'q bo'lsa, to'xtaymiz. Pul bo'lsa, ikki yo'l bor:
+Butun tanlovda pul yo'q bo'lsa, to'xtaymiz. Pul bo'lsa, ikki yo'l bor, har biriga alohida mas'ul kerak:
 
 - **Ayol o'z nomidan beradi** — tavsiya shu. Assotsiatsiya bepul maslahat beradi. Yutgan ayolga pul emas, jihoz beriladi.
 - **Assotsiatsiya beradi** — faqat tuman bo'limi, yurist va hisobchi «mumkin» desa. Yurist va hisobchiga 4–5-yanvarda alohida savol beriladi; 22-yanvargacha javob bo'lmasa, bu yo'l to'xtaydi.
@@ -129,7 +130,7 @@ Uchrashuv savollari:
 - **Vaqt:** hujjatlarni o'qish — 3 soatcha, yig'ilish — 1,5 soat.
 - **Nima ochadi:** markazlar qatnashadigan arizalarni: Chexiya, Kanada, Yaponiya, DataCamp.
 
-Uch qaror kerak: to'qqiz [ichki siyosat](../tashkilot/siyosatlar/README.md) tasdiqlanadi; markazlarga aloqasi yo'q kamida ikki a'zo aniqlanadi; loyiha rahbari va hisobchi tayinlanadi. Markaz haqidagi qarorda siz qatnashmaysiz. [Bayonnoma namunasi](../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md)
+Bu — ikkinchi yig'ilish: birinchisi 4-yanvarda, subsidiya uchun (6-band). Uch qaror kerak: to'qqiz [ichki siyosat](../tashkilot/siyosatlar/README.md) tasdiqlanadi; markazlarga aloqasi yo'q kamida ikki a'zo aniqlanadi; loyiha rahbari va hisobchi tayinlanadi. Markaz haqidagi qarorda siz qatnashmaysiz. [Bayonnoma namunasi](../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md)
 
 ## 10. To'rt hujjatni bitta papkaga yig'ing
 
@@ -167,7 +168,7 @@ Birga qilinadigan birinchi ish — [1 000 dollarlik ariza](../arizalar/awesome-f
 - **Vaqt:** 1 soat.
 - **Nima ochadi:** yetakchi topilib, ariza yutsa, bizga 35–80 ming yevro (taxmin).
 
-**Ishchi fikri, qaror sizniki:** vaqt boy berildi. Yetakchi tashkilotni 24-dekabrdan izlash rejalangan edi, u kun o'tdi. Muddatgacha bir oy qoldi, orada yangi yil bayrami. Endi sherik bo'lib qolish ehtimoli past.
+**Bizning tavsiya, qaror sizniki:** vaqt boy berildi. Yetakchi tashkilotni 24-dekabrdan izlash rejalangan edi, u kun o'tdi. Muddatgacha bir oy qoldi, orada yangi yil bayrami. Endi sherik bo'lib qolish ehtimoli past.
 
 - **«Ha» desangiz:** 5-yanvargacha [portaldan](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/prospect-details/187607PROSPECTSEN) yo'riqnomani yuklab, chatga yuborasiz. Shu kuni [tayyor xat](../arizalar/yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/10-kuzatuv-xati.md) 2–3 tashkilotga ketadi, uni o'zingiz jo'natasiz. 12-yanvargacha yozma rozilik kelmasa, to'xtaymiz; xatdagi javob sanasini ham shunga to'g'rilang.
 - **«Yo'q» desangiz:** tayyor matn keyingi tanlovga qoladi. Uning sanasi hali noma'lum.
@@ -182,11 +183,13 @@ Vaqtingiz faqat bittasiga yetsa, 1-band muhimroq. [Xulosa](../arizalar/yevropa-i
 
 Sanalgan son bo'lmasa, mukofotga topshirmaymiz.
 
-## 15. Shu sanalarni kalendarga yozib qo'ying
+## 15. Shu sanalarni kalendarga qo'shing
 
-- **Qachongacha:** bugun.
-- **Vaqt:** 10 daqiqa.
+- **Qachongacha:** shu hafta.
+- **Vaqt:** 5 daqiqa.
 - **Nima ochadi:** keyingi tanlovlarga ulgurasiz.
+
+Telefon taqvimiga birdan qo'shsa bo'ladi: [taqvim fayli](kuzatuv.ics). Har oy qaysi sahifalarni ochish kerakligi: [kuzatuv jadvali](KUZATUV.md).
 
 **Yanvar:**
 

@@ -1,6 +1,6 @@
 # SAVOLLAR — egasiga
 
-Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz, ishchi keyingi siklda o'qib qo'llaydi. Javob bo'lmaguncha arizalarda o'rnida `[EGASI TO'LDIRADI]` turadi.
+Shohrux, javobni savol ostidagi `Javob:` qatoriga yozsangiz yoki chatga yuborsangiz, arizalarga o'zimiz ko'chiramiz. Chatda shunday boshlang: «Savol 3: ...» (pastdagi 1–24 raqam) yoki «Son 13: 210» ([aniq ma'lumotlar jadvali](tashkilot/aniq-malumotlar.md)). Javob bo'lmaguncha arizalarda o'rnida `[EGASI TO'LDIRADI]` turadi.
 
 Repo ochiq turgan paytda bank rekvizitlari va shaxsiy hujjatlarni bu yerga yozmang.
 
@@ -127,12 +127,13 @@ Tayyor shakllar bor: kovorking natijalari, jamoa ma'lumoti, markaz xati, bayonno
 ### 22. «Ayollar daftari» granti uchun qaysi mahallani tanlaymiz va ishlashga rozi uch ayol bormi?
 - Nega kerak: davlat jamg'armasi bitta mahallada kamida uch ayolga ish beradigan loyihaga 26,4 mln so'mgacha beradi, muddat amalda 29-yanvar ([shartlar](imkoniyatlar/2027-01-31-ayollar-daftari-loyiha-granti.md)). Mahalla nomini ariza matniga qo'yish kerak; ayollarning ismini bu yerga yozmang.
 - Hozirgi taxmin: hamkor markazlarning sartaroshlik yoki vizaj kursini bitirgan ayollar, mahalla nomi `[EGASI TO'LDIRADI]`.
-- Bo'limdan so'raladigan to'rt narsa: tashkilot ham bera oladimi; ayol o'zi bersa, u uch kishiga kiradimi; 2027-yilga pul bormi va qaysi kungacha; shakl va ish hujjati qanday.
+- Bo'limdan so'raladigan narsalar: tashkilot ham bera oladimi; ayol o'zi bersa, u uch kishiga kiradimi; 2027-yilga pul bormi va qaysi kungacha; shakl va ish hujjati qanday.
 - Shu tartibda yoshlar uchun ham grant bor (muddat 30-aprel, [to'plam](arizalar/yoshlar-daftari-loyiha-granti/00-xulosa-uz.md)): kambag'al oiladagi uch yosh va 12 oyga bepul xona topiladimi? Shoshilinch emas, qaror 15-fevralda.
 - Javob (pul bormi, qaysi kungacha):
 - Javob (tashkilot ham bera oladimi):
 - Javob (ayol o'zi bersa, uch kishiga kiradimi):
 - Javob (shakl va ish hujjati):
+- Javob (650-son qaror, xotin-qizlar markazi granti: 2027-yilda bormi, qaysi jamg'armadan):
 - Javob (qaysi kuni so'raldi va bo'limning qaysi lavozimidagi xodim aytdi; ism yozilmaydi):
 - Javob (qaysi mahalla):
 

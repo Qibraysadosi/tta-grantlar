@@ -1,0 +1,663 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//UZTIRA//Grantlar kuzatuvi//UZ
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UZTIRA grantlar
+BEGIN:VEVENT
+UID:4be0fdc1f2091f0106e6@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20261230T040000Z
+DTEND:20261230T053000Z
+SUMMARY:Hisobot xabarlari\, subsidiya mas'ullari\, yoshlar bo'limi
+DESCRIPTION:Hammasining matni tayyor\, varaqa bo'yicha yuring.\nhttps://git
+ hub.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/30-DEKABR.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/30-DEKAB
+ R.md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Hisobot xabarlari\, subsidiya mas'ullari\, yoshlar bo'limi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:90b30024de16f2a9fced@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20261231T040000Z
+DTEND:20261231T053000Z
+SUMMARY:Topshirish: «Hamkorlik maydoni» hisoboti
+DESCRIPTION:Chorak va yil hisobotining oxirgi kuni 5-yanvar\, lekin yakuniy
+  hisobot 3-yanvar\, ortgan pul 4-yanvar bo'lishi mumkin (taxmin): aniq san
+ a shartnomada.\nhttps://ngo.gov.uz/contests/social-orders
+URL:https://ngo.gov.uz/contests/social-orders
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Topshirish: «Hamkorlik maydoni» hisoboti
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:71f7f0f0ddd61b7ca3c7@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270104T040000Z
+DTEND:20270104T050000Z
+SUMMARY:Boshqaruv organining qisqa yig'ilishi (341) va qo'ng'iroqlar
+DESCRIPTION:Rozilik varag'i\, xulq-atvor qoidasi\, mas'ullar\, xarajatni ki
+ m to'laydi. 30-dekabrda ulgurilmagan qo'ng'iroqlar ham bugun.\nhttps://git
+ hub.com/Qibraysadosi/tta-grantlar/blob/main/arizalar/vm-341-nogironligi-bo
+ r-yoshlar/06-ish-rejasi.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/arizalar/vm-341-
+ nogironligi-bor-yoshlar/06-ish-rejasi.md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Boshqaruv organining qisqa yig'ilishi (341) va qo'ng'iroqlar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:257b10c7ad292fd9e869@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270104T040000Z
+DTEND:20270104T043000Z
+SUMMARY:Grantlar: yanvar ko'rigi
+DESCRIPTION:Har oy: ngo.gov.uz\, madaniyatgrant.uz\, Fransiya FID. Shu oy: 
+ «Ayollar daftari» granti\, Kanada (CFLI)\, «Yashil tashabbuslar»\, Fra
+ nsiya FID\, UNOPS mini-grantlari\, Coursera litsenziyalari. Sahifalar ro'y
+ xati havolada.\nhttps://github.com/Qibraysadosi/tta-grantlar/blob/main/his
+ obot/KUZATUV.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
+ md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Grantlar: yanvar ko'rigi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5845d061c56732ab26e3@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270105T040000Z
+DTEND:20270105T050000Z
+SUMMARY:Oxirgi kun: chorak va yil hisoboti\; Yevropa Ittifoqi qarori
+DESCRIPTION:Hisobot 31-dekabrda topshirilmagan bo'lsa\, bugun oxirgi kun. Y
+ evropa Ittifoqi tanlovi: sherik izlaymizmi\, ha yoki yo'q.\nhttps://ngo.go
+ v.uz/contests/social-orders
+URL:https://ngo.gov.uz/contests/social-orders
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Oxirgi kun: chorak va yil hisoboti\; Yevropa Ittifoqi qarori
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:428b7bc5f83464eead07@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270106T040000Z
+DTEND:20270106T043000Z
+SUMMARY:Yurist javobi\, ikki a'zoning tasdig'i (341)\, «Ayollar daftari» 
+ qarori
+DESCRIPTION:Shartnoma qolipi yurist ko'rmaguncha imzolanmaydi. Markaz va na
+ rxni markazga aloqasi yo'q ikki a'zo tasdiqlaydi.\nhttps://github.com/Qibr
+ aysadosi/tta-grantlar/blob/main/arizalar/vm-341-nogironligi-bor-yoshlar/06
+ -ish-rejasi.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/arizalar/vm-341-
+ nogironligi-bor-yoshlar/06-ish-rejasi.md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Yurist javobi\, ikki a'zoning tasdig'i (341)\, «Ayollar daftar
+ i» qarori
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d504f1a6b0af8861322e@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270108T040000Z
+DTEND:20270108T050000Z
+SUMMARY:Javoblar\, 341 shartnomalari\, xatlar
+DESCRIPTION:Uch idoradan mablag' savoli\; sakkiz savol\; 341 ro'yxati va sh
+ artnomalar\; nogironlik tashkilotlariga xat\; portal hisoblagichi\; UNEVOC
+  hujjati.\nhttps://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/
+ EGASI-UCHUN.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/EGASI-UC
+ HUN.md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Javoblar\, 341 shartnomalari\, xatlar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b045cbbd88a21cdbb56c@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270110T040000Z
+DTEND:20270110T120000Z
+SUMMARY:Nogironligi bor yoshlar subsidiyasi: qabul ochiladi
+DESCRIPTION:Yakshanba\, ish kuni. Butun mamlakatga 500 o'rin\, kelgan tarti
+ bda: arizani yoshning o'zi topshiradi\, koordinator yordam beradi.\nhttps:
+ //github.com/Qibraysadosi/tta-grantlar/blob/main/arizalar/vm-341-nogironli
+ gi-bor-yoshlar/06-ish-rejasi.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/arizalar/vm-341-
+ nogironligi-bor-yoshlar/06-ish-rejasi.md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Nogironligi bor yoshlar subsidiyasi: qabul ochiladi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:66a5e46479e9a737324c@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270111T040000Z
+DTEND:20270111T043000Z
+SUMMARY:Latviya: taklif xatlari
+DESCRIPTION:Xatni o'zingiz yuborasiz\, matni havolada.\nhttps://github.com/
+ Qibraysadosi/tta-grantlar/blob/main/arizalar/latviya-taraqqiyot-hamkorligi
+ -grantlari/10-kuzatuv-xati.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/arizalar/latviya
+ -taraqqiyot-hamkorligi-grantlari/10-kuzatuv-xati.md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Latviya: taklif xatlari
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:42c2c0497654308c7dd3@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270112T040000Z
+DTEND:20270112T041500Z
+SUMMARY:Yevropa Ittifoqi: sherik roziligi
+DESCRIPTION:Faqat qaror «ha» bo'lsa: yozma rozilik kelmasa\, to'xtaymiz.\
+ nhttps://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launched
+ -support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_en
+URL:https://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launch
+ ed-support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_e
+ n
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Yevropa Ittifoqi: sherik roziligi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0d044f86b6e284e3c6cd@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270115T040000Z
+DTEND:20270115T050000Z
+SUMMARY:Yurist uchrashuvi\, hujjatlar\, «Kelajak kasblari»
+DESCRIPTION:Yetti savol\; to'rt hujjat bitta papkaga\; markaz «Kelajak kas
+ blari»ga ariza beradi.\nhttps://lex.uz/uz/docs/-3568990
+URL:https://lex.uz/uz/docs/-3568990
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Yurist uchrashuvi\, hujjatlar\, «Kelajak kasblari»
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:411131884a252650d189@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270120T040000Z
+DTEND:20270120T043000Z
+SUMMARY:FID savol-javobi va «Yashil tashabbuslar» tekshiruvi
+DESCRIPTION:FIDga bitta savol: tayyorlov granti qachon ochiladi. «Yashil t
+ ashabbuslar» qabuli ochildimi (taxmin).\nhttps://fundinnovation.dev/en/la
+ unch-project
+URL:https://fundinnovation.dev/en/launch-project
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:FID savol-javobi va «Yashil tashabbuslar» tekshiruvi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1c2aec2d628381a1c33d@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270122T040000Z
+DTEND:20270122T053000Z
+SUMMARY:Boshqaruv organi yig'ilishi\; 7 kun qoldi: «Ayollar daftari»
+DESCRIPTION:Ichki siyosatlar\, loyiha rahbari va hisobchi. Ayollar granti 2
+ 9-yanvargacha\; assotsiatsiya nomidan berish uchun yurist javobi bo'lmasa\
+ , bu yo'l to'xtaydi.\nhttps://lex.uz/docs/-7645251
+URL:https://lex.uz/docs/-7645251
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Boshqaruv organi yig'ilishi\; 7 kun qoldi: «Ayollar daftari»
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:796662dd6bee23565183@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270125T040000Z
+DTEND:20270125T060000Z
+SUMMARY:Nogironligi bor odamlar tashkilotlari bilan uchrashuv
+DESCRIPTION:Awesome Foundation arizasi (1–10-fevral) shu uchrashuvda tayy
+ orlanadi.\nhttps://github.com/Qibraysadosi/tta-grantlar/blob/main/arizalar
+ /awesome-foundation/00-xulosa-uz.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/arizalar/awesome
+ -foundation/00-xulosa-uz.md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Nogironligi bor odamlar tashkilotlari bilan uchrashuv
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:63190dd09b16ea3685bf@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270129T040000Z
+DTEND:20270129T050000Z
+SUMMARY:Muddat: «Ayollar daftari»\, adliya hisoboti\, Yevropa Ittifoqi
+DESCRIPTION:Ayollar granti (nizomdan\, 31-yanvar yakshanba)\; adliyaga yill
+ ik hisobot (rasmiy muddat 1-fevralgacha)\; Yevropa Ittifoqi\, yetakchi top
+ ilgan bo'lsa.\nhttps://lex.uz/docs/-7645251
+URL:https://lex.uz/docs/-7645251
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Muddat: «Ayollar daftari»\, adliya hisoboti\, Yevropa Ittifoq
+ i
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:85acc646ca7a4e4014f0@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270201T040000Z
+DTEND:20270201T043000Z
+SUMMARY:Grantlar: fevral ko'rigi
+DESCRIPTION:Har oy: ngo.gov.uz\, madaniyatgrant.uz\, Fransiya FID. Shu oy: 
+ Awesome Foundation (1 000 dollar)\, Latviya tanlovi\, UNESCO-UNEVOC mukofo
+ ti (pul berilishi yozilmagan)\, Kanada (CFLI)\, «Yashil tashabbuslar»\, 
+ PQ-418 reyestri (markaz uchun). Sahifalar ro'yxati havolada.\nhttps://gith
+ ub.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
+ md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Grantlar: fevral ko'rigi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:edf6c0b8e3c42662571a@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270205T040000Z
+DTEND:20270205T042000Z
+SUMMARY:Latviya va UNEVOC: tekshiruv
+DESCRIPTION:Latviya sherigining yozma roziligi bormi\; UNEVOC uchun natija 
+ sanaldimi.\nhttps://www.mfa.gov.lv/en/article/foreign-ministry-announces-g
+ rant-project-competition-support-development-cooperation-recipient-countri
+ es-selected-republic-latvia-2026
+URL:https://www.mfa.gov.lv/en/article/foreign-ministry-announces-grant-proj
+ ect-competition-support-development-cooperation-recipient-countries-select
+ ed-republic-latvia-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Latviya va UNEVOC: tekshiruv
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bcdcd34b6938596a8e21@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270210T040000Z
+DTEND:20270210T042000Z
+SUMMARY:Oxirgi kun: Awesome Foundation
+DESCRIPTION:Qabul 1–10-fevral.\nhttps://www.awesomefoundation.org/en/chap
+ ters/disability
+URL:https://www.awesomefoundation.org/en/chapters/disability
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Oxirgi kun: Awesome Foundation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6a679d5017b77f4faa20@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270212T040000Z
+DTEND:20270212T043000Z
+SUMMARY:DataCamp: markazning yozma majburiyati
+DESCRIPTION:Xatsiz ariza berilmaydi.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:DataCamp: markazning yozma majburiyati
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9befa38b347421cee74f@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270215T040000Z
+DTEND:20270215T043000Z
+SUMMARY:«Yoshlar daftari» qarori va PQ-418 tekshiruvi
+DESCRIPTION:Uch yosh va xona bormi\; reyestr tartibi chiqdimi (taxmin).\nht
+ tps://lex.uz/docs/8661965
+URL:https://lex.uz/docs/8661965
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:«Yoshlar daftari» qarori va PQ-418 tekshiruvi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1c6861d6b10b14a96949@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270226T040000Z
+DTEND:20270226T043000Z
+SUMMARY:UNESCO-UNEVOC topshirish\; WSIS qarori
+DESCRIPTION:Rasmiy muddat 28-fevral\, yakshanba.\nhttps://www.unevoc.unesco
+ .org/en/global-awards-innovation-tvet
+URL:https://www.unevoc.unesco.org/en/global-awards-innovation-tvet
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:UNESCO-UNEVOC topshirish\; WSIS qarori
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:41959ea1783469e30cf0@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270301T040000Z
+DTEND:20270301T043000Z
+SUMMARY:Foyda solig'i hisoboti va WSIS rejasi
+DESCRIPTION:Hisobot 1-martgacha\; WSIS ni natija bo'lsa topshiring (rasmiy 
+ muddat 12-mart).\nhttps://www.itu.int/net4/wsis/stocktaking/Prizes/Prizes/
+URL:https://www.itu.int/net4/wsis/stocktaking/Prizes/Prizes/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Foyda solig'i hisoboti va WSIS rejasi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9c02c47f2f5fea56348c@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270301T040000Z
+DTEND:20270301T043000Z
+SUMMARY:Grantlar: mart ko'rigi
+DESCRIPTION:Har oy: ngo.gov.uz\, madaniyatgrant.uz\, Fransiya FID. Shu oy: 
+ WSIS mukofoti (pul bermaydi)\, Latviya tanlovi\, Kanada (CFLI)\, Hokimlik/
+ vazirlikka 2028-yil mavzusi\, UNESCOning Qirol Hamad mukofoti\, Youth4Clim
+ ate. Sahifalar ro'yxati havolada.\nhttps://github.com/Qibraysadosi/tta-gra
+ ntlar/blob/main/hisobot/KUZATUV.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
+ md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Grantlar: mart ko'rigi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4fb43160b0ed91fd0237@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270312T040000Z
+DTEND:20270312T042000Z
+SUMMARY:Oxirgi kun: WSIS
+DESCRIPTION:Sanalgan natija bo'lmasa\, topshirilmaydi.\nhttps://www.itu.int
+ /net4/wsis/stocktaking/Prizes/Prizes/
+URL:https://www.itu.int/net4/wsis/stocktaking/Prizes/Prizes/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Oxirgi kun: WSIS
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c79a8e5b38b9fecd88f@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270331T040000Z
+DTEND:20270331T043000Z
+SUMMARY:Kanada: shartlarni yopish
+DESCRIPTION:Markazning yozma majburiyati\, hamkor\, yurist javobi.\nhttps:/
+ /www.international.gc.ca/world-monde/funding-financement/cfli-fcil/kazakhs
+ tan-kyrgyzstan-tajikistan-turkmenistan-uzbekistan.aspx?lang=eng
+URL:https://www.international.gc.ca/world-monde/funding-financement/cfli-fc
+ il/kazakhstan-kyrgyzstan-tajikistan-turkmenistan-uzbekistan.aspx?lang=eng
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Kanada: shartlarni yopish
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3537a9501e6427967d02@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270401T040000Z
+DTEND:20270401T043000Z
+SUMMARY:Grantlar: aprel ko'rigi
+DESCRIPTION:Har oy: ngo.gov.uz\, madaniyatgrant.uz\, Fransiya FID. Shu oy: 
+ «Yoshlar daftari» granti\, Kanada (CFLI)\, Korrupsiyaga qarshi kichik gr
+ ant\, Davlat subsidiyasi\, AQSh AEIF. Sahifalar ro'yxati havolada.\nhttps:
+ //github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
+ md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Grantlar: aprel ko'rigi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2a3f3725179fc75216f1@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270421T040000Z
+DTEND:20270421T043000Z
+SUMMARY:7 kun qoldi: «Yoshlar daftari»
+DESCRIPTION:Topshirish 28-aprel.\nhttps://lex.uz/docs/-7645251
+URL:https://lex.uz/docs/-7645251
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:7 kun qoldi: «Yoshlar daftari»
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ef3109b3adb71ed7fe1d@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270428T040000Z
+DTEND:20270428T043000Z
+SUMMARY:Topshirish: «Yoshlar daftari» granti
+DESCRIPTION:Rasmiy muddat 30-aprel.\nhttps://lex.uz/docs/-7645251
+URL:https://lex.uz/docs/-7645251
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Topshirish: «Yoshlar daftari» granti
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e95180befac77235cb17@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270430T040000Z
+DTEND:20270430T043000Z
+SUMMARY:7 kun qoldi: davlat subsidiyasi\; HundrED
+DESCRIPTION:Subsidiya 7-mayda topshiriladi. HundrED (muddat 1-may\, shanba)
+  faqat sharti bajarilgan bo'lsa.\nhttps://ngo.gov.uz/contests/subsidy
+URL:https://ngo.gov.uz/contests/subsidy
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:7 kun qoldi: davlat subsidiyasi\; HundrED
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa10115671d724061f4d@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270503T040000Z
+DTEND:20270503T043000Z
+SUMMARY:Grantlar: may ko'rigi
+DESCRIPTION:Har oy: ngo.gov.uz\, madaniyatgrant.uz\, Fransiya FID. Shu oy: 
+ Davlat subsidiyasi\, Davlat granti\, 1-tur\, GEF kichik grantlari\, Zero P
+ roject (pul bermaydi). Sahifalar ro'yxati havolada.\nhttps://github.com/Qi
+ braysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
+ md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Grantlar: may ko'rigi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8e9945c27a1b16ba108b@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270507T040000Z
+DTEND:20270507T050000Z
+SUMMARY:Topshirish: davlat subsidiyasi
+DESCRIPTION:Oxirgi kun 15-may\, shanba.\nhttps://ngo.gov.uz/contests/subsid
+ y
+URL:https://ngo.gov.uz/contests/subsidy
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Topshirish: davlat subsidiyasi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c72d813c25431c32d20c@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270520T040000Z
+DTEND:20270520T042000Z
+SUMMARY:GEF va davlat granti: qabul ochildimi
+DESCRIPTION:Taxmin: 2026-yilda GEF 20-mayda atigi 16 kunga ochilgan\, davla
+ t granti 22-mayda.\nhttps://github.com/Qibraysadosi/tta-grantlar/blob/main
+ /hisobot/KUZATUV.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
+ md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:GEF va davlat granti: qabul ochildimi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c704d460fbfb8ed9fac8@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270601T040000Z
+DTEND:20270601T043000Z
+SUMMARY:Grantlar: iyun ko'rigi
+DESCRIPTION:Har oy: ngo.gov.uz\, madaniyatgrant.uz\, Fransiya FID. Shu oy: 
+ Davlat ijtimoiy buyurtmasi\, Davlat granti\, 1-tur\, Xalqaro migratsiya ta
+ shkiloti. Sahifalar ro'yxati havolada.\nhttps://github.com/Qibraysadosi/tt
+ a-grantlar/blob/main/hisobot/KUZATUV.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
+ md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Grantlar: iyun ko'rigi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a941ac9df9946ab1cfa9@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270701T040000Z
+DTEND:20270701T043000Z
+SUMMARY:Grantlar: iyul ko'rigi
+DESCRIPTION:Har oy: ngo.gov.uz\, madaniyatgrant.uz\, Fransiya FID. Shu oy: 
+ Davlat ijtimoiy buyurtmasi\, UN Women kichik grantlari\, Britaniya kengash
+ i (nogironlik). Sahifalar ro'yxati havolada.\nhttps://github.com/Qibraysad
+ osi/tta-grantlar/blob/main/hisobot/KUZATUV.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
+ md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Grantlar: iyul ko'rigi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1996ab35f6d14ee73f49@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270802T040000Z
+DTEND:20270802T043000Z
+SUMMARY:Grantlar: avgust ko'rigi
+DESCRIPTION:Har oy: ngo.gov.uz\, madaniyatgrant.uz\, Fransiya FID. Shu oy: 
+ Davlat granti\, 2-tur\, UNDP kichik grantlari. Sahifalar ro'yxati havolada
+ .\nhttps://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
+ md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
+ md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Grantlar: avgust ko'rigi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3d42d9be6b9ffd2a736b@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270902T040000Z
+DTEND:20270902T043000Z
+SUMMARY:Grantlar: sentabr ko'rigi
+DESCRIPTION:Har oy: ngo.gov.uz\, madaniyatgrant.uz\, Fransiya FID. Shu oy: 
+ Davlat granti\, 2-tur\, Chexiya elchixonasi\, MIT Solve. Sahifalar ro'yxat
+ i havolada.\nhttps://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobo
+ t/KUZATUV.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
+ md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Grantlar: sentabr ko'rigi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:19706cf3703093dfa0b4@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20271004T040000Z
+DTEND:20271004T043000Z
+SUMMARY:Grantlar: oktabr ko'rigi
+DESCRIPTION:Har oy: ngo.gov.uz\, madaniyatgrant.uz\, Fransiya FID. Shu oy: 
+ Chexiya elchixonasi\, Davlat granti\, 3-tur\, UNOPS mini-grantlari. Sahifa
+ lar ro'yxati havolada.\nhttps://github.com/Qibraysadosi/tta-grantlar/blob/
+ main/hisobot/KUZATUV.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
+ md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Grantlar: oktabr ko'rigi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0a83de4322789648f3b2@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20271101T040000Z
+DTEND:20271101T043000Z
+SUMMARY:Grantlar: noyabr ko'rigi
+DESCRIPTION:Har oy: ngo.gov.uz\, madaniyatgrant.uz\, Fransiya FID. Shu oy: 
+ Yevropa Ittifoqi\, fuqarolik jamiyati\, Chexiya elchixonasi\, Davlat grant
+ i\, 3-tur\, UNOPS mini-grantlari. Sahifalar ro'yxati havolada.\nhttps://gi
+ thub.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
+ md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Grantlar: noyabr ko'rigi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0646a77db68632afe75d@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20271201T040000Z
+DTEND:20271201T043000Z
+SUMMARY:Grantlar: dekabr ko'rigi
+DESCRIPTION:Har oy: ngo.gov.uz\, madaniyatgrant.uz\, Fransiya FID. Shu oy: 
+ Nogironligi bor yoshlar subsidiyasi (341)\, «Ayollar daftari» granti\, K
+ anada (CFLI). Sahifalar ro'yxati havolada.\nhttps://github.com/Qibraysados
+ i/tta-grantlar/blob/main/hisobot/KUZATUV.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
+ md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Grantlar: dekabr ko'rigi
+END:VALARM
+END:VEVENT
+END:VCALENDAR
