@@ -1,5 +1,5 @@
 # HOLAT — UZTIRA grant va donorlar
-Yangilandi: 2026-12-29 06:29 (Toshkent) · Ishchi: asosiy
+Yangilandi: 2026-12-29 06:31 (Toshkent) · Ishchi: asosiy
 
 ## Bir qarashda
 - Bajarildi: 49 / 78 band (63%); yana 29 tasining matni tayyor, sizdagi ma'lumot kutilyapti (jami 100%)
@@ -24,10 +24,10 @@ Yangilandi: 2026-12-29 06:29 (Toshkent) · Ishchi: asosiy
 ## Muammolar
 - 37 to'plamdan faqat bittasi 75 ballik ichki chegaradan o'tdi, qolgani 53–74 ball (taqqoslash uchun: haqiqiy grant tanlovlarida 9 va undan ko'p arizadan bittasi yutadi). Matn tuzatilgan, qolgan ball tashkilot ma'lumoti va hamkorlarga bog'liq ([26-qaror](QARORLAR.md))
 - **Repo hammaga ochiq:** ariza matnlarini istagan odam o'qiy oladi, ba'zi tanlovlarda esa ariza nomsiz ko'riladi. GitHub sozlamasida yopiq (private) qilish tavsiya etiladi; buni faqat siz qila olasiz
-- 502 yozuvdan 24 tasi 29-dekabrda faqat qidiruv orqali ko'rildi, sahifasi ochilmadi: ularda 22-dekabrdagi holat turibdi. 22 tasi baribir mos emas yoki yopiq ([ro'yxat](holat/topilmalar/qayta-tekshiruv-27.md))
+- 502 yozuvdan 24 tasi 29-dekabrda rasmiy sahifasidan qayta tasdiqlanmadi: ularda 22-dekabrdagi holat turibdi. 22 tasi baribir mos emas yoki yopiq ([ro'yxat](holat/topilmalar/qayta-tekshiruv-27.md))
 
 ## Yakuniy hisobot (2026-yil 29-dekabr)
-- **Baza:** 502 fond. 363 tasi amalda va baholangan: 11 tasi 75 ball va undan yuqori, 106 tasi 60–74. 139 tasi mos emas yoki yopiq, sababi yozilgan. Ochiq tanlov: 19 ta
+- **Baza:** 502 fond. 363 tasi amalda va baholangan: 11 tasi 75 ball va undan yuqori, 106 tasi 60–74. 139 tasi mos emas yoki yopiq, sababi yozilgan. Muddati oldinda turgan tanlov: 19 ta (14 tasi ochiq, 5 tasi hali noaniq; ayrimlari bizga mos emas)
 - **Arizalar:** 37 to'plam va 12 loyiha g'oyasi, hammasi mustaqil baholangan. Endi ballni faqat sizning ma'lumotingiz ko'taradi
 - **Tashkilot hujjatlari:** uch tildagi profil, 9 ichki siyosat loyihasi, tayyor shakllar, uch huquqiy qo'llanma
 - **Eng real pul yo'llari, sanasi bo'yicha:** nogironligi bor yoshlar subsidiyasi (10-yanvar) → tashabbusli loyiha (12-yanvardagi qo'ng'iroqdan keyin) → «Ayollar daftari» (29-yanvar) → «Yoshlar daftari» (28-aprel) → Kanada (bahor, taxmin) → davlat granti (may–iyun, taxmin)

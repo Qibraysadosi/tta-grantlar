@@ -56,7 +56,7 @@ Shart: 1-banddagi hisobot qabul qilingan bo'lsin. Hozir topshirsak, o'tmaymiz. M
 - **Vaqt:** 30 daqiqa. Chatga yozsangiz ham bo'ladi.
 - **Nima ochadi:** ko'p arizani taxminan 4–8 ballga kuchaytiradi. Qolgani har arizaning o'z hujjatlariga bog'liq.
 
-[Savollar](../SAVOLLAR.md). O'zingiz javob berasiz: ustavdagi maqsad, byudjet va xodimlar, jamoa tajribasi, boshqaruv organi, tumanlar. Qolgan uchtasi 4- va 8-banddan hamda markazlardan keladi.
+[Savollar](../SAVOLLAR.md). O'zingiz javob berasiz: ustavdagi maqsad, byudjet va xodimlar, jamoa tajribasi, boshqaruv organi, tumanlar. Qolgan uchtasi 4- va 8-banddan hamda markazlardan keladi (yurist javobi 15-yanvargacha cho'zilishi mumkin: qolganini kutmasdan yuboring).
 
 Markazlardan ikki sonni so'rang: nechta odam o'qitgan, to'garaklarida nechta bola bor. Ism va hisob raqamini yozmang.
 

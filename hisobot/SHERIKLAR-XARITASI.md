@@ -83,7 +83,7 @@ Mos yo'l topilmagan: [HEKS/EPER](../fondlar/heks-eper-mahalliylashtirish.md), [H
 | Kim kerak | Qaysi arizada | Bazada nomi bor nomzod |
 |---|---|---|
 | Nogironligi bor shaxslar tashkiloti | Yaponiya elchixonasi, Bandlik vazirligi, Awesome, ijtimoiy buyurtma | O'zbekiston nogironlar assotsiatsiyasi (Kanada granti, 2024; UNICEF bilan o'qitish, 2022–2023); [Toshkent viloyati nogironligi bor tadbirkor ayollar assotsiatsiyasi](../fondlar/shveytsariya-fuqarolik-jamiyati-loyihasi.md); ["Sharoit Plus"](../fondlar/eurasia-foundation.md); eshitmaydiganlar uchun — Karlar jamiyati (Qashqadaryo bo'limi 2026-yilda davlat granti olgan) |
-| Eshitishida nuqsoni bor yoshlar bilan ishlaydigan fond | Yaponiya elchixonasi, Bandlik vazirligi, 341-son subsidiya | [«Zamin» jamoat fondi](../fondlar/zamin-jamoat-fondi.md): 18 ixtisoslashgan maktabda kompyuter sinflari va IT darslari; bitiruvchilar bilan ishlash uchun taklif qilsa bo'ladi |
+| Eshitishida nuqsoni bor yoshlar bilan ishlaydigan fond | Yaponiya elchixonasi, Bandlik vazirligi, 341-son subsidiya | [«Zamin» jamoat fondi](../fondlar/zamin-jamoat-fondi.md): 18 ixtisoslashgan maktabda kompyuter sinflari va IT darslari ochgan (yili ko'rsatilmagan, hozir davom etayotgani tasdiqlanmagan); bitiruvchilar bilan ishlash uchun taklif qilsa bo'ladi |
 | Uch NNT ittifoqi | Shveytsariya kabi donorlar | nomi yo'q; [«Yuksalish» harakati](../fondlar/yuksalish-harakati-azolik.md) tarmog'idan izlash mumkin (a'zolik ochiq) |
 | Migratsiya bo'yicha tashkilot | Xalqaro migratsiya tashkiloti (IOM) | nomi yo'q |
 | Zo'ravonlikdan himoya hamkori | Kanada, UNDP, Chexiya | «Istiqbolli avlod» va «Yuksak salohiyat»: ikkalasi 2024-yilda shu mavzuda Kanada granti olgan |

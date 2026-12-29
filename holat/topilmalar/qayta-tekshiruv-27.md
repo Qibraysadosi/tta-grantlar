@@ -64,3 +64,12 @@ Hisob: o'zgarmagan — 12, qayta ochib ko'rish kerak — 4, aniqlanmadi — 11.
 | abilis-fondi | [ariza sahifasi](https://www.abilis.fi/hae-rahoitusta?lang=en) | o'zgarmagan | O'zbekiston hali ham o'nta dastur mamlakati orasida yo'q, ariza faqat nogironligi bor shaxslar tashkilotlaridan. |
 
 Hisob: o'zgarmagan — 2, o'zgargan — 0, aniqlanmadi — 9.
+
+## Amalda turgan ikki yozuv (2026-12-29)
+
+| Yozuv | Natija | Hozirgi holat |
+|---|---|---|
+| icesco-hamkorlik | rasmiy sahifa ikki qidiruvda ham chiqmadi | 22-dekabrdagi holat, 43 ball: pul manbai emas, hamkorlik aloqasi |
+| koica-fuqarolik-jamiyati-hamkorligi | dasturning rasmiy sahifasi va 2027-yil e'loni chiqmadi | 22-dekabrdagi holat, 41 ball: arizani Koreya tashkiloti beradi |
+
+Jami 24 yozuv shu sababli 22-dekabr sanasi bilan qoldi: yuqoridagi jadvallardagi 22 tasi va shu ikkitasi.

@@ -30,7 +30,7 @@ Ish beruvchi bilan gaplashganda shu ikki yo'lni ayting: ular ham davlatdan.
 |---|---|---|
 | O'qituvchining malaka sertifikati | 50 foiz, 8,8 mln so'mgacha | 2026-yil 1-iyuldan 2028-yil 1-yanvargacha ([PQ-49](https://www.lex.uz/uz/docs/-8038302?ONDATE=09.02.2026), 24-band) |
 | Malakani baholash vositalari (baholash markazi ochsangiz) | 30 foiz, har yo'nalishga 88 mln so'mgacha | shu band |
-| Xorijiy trener, franshiza, litsenziyali dastur, jihoz krediti foizi | 30–50 foiz; kredit foizida Markaziy bank asosiy stavkasining yarmigacha | [PQ-418](../fondlar/pq-418-nodavlat-oquv-markazlari.md): reyestr tartibi hali yo'q: loyihasi taxminan 2027-yil fevral o'rtasida Vazirlar Mahkamasiga kiritiladi |
+| Xorijiy trener, franshiza, litsenziyali dastur, jihoz krediti foizi | 30–50 foiz; kredit foizida Markaziy bank asosiy stavkasining yarmigacha | [PQ-418](../fondlar/pq-418-nodavlat-oquv-markazlari.md): reyestr tartibi hali yo'q (loyihasi taxminan 2027-yil fevral o'rtasida Vazirlar Mahkamasiga kiritiladi) |
 | Olis qishloqdagi markazga ijara yoki jihoz | 22 mln so'mgacha | 462-son qaror, 11-ilova ([yozuv](../fondlar/kelajak-kasblari-yoshlar-daftari.md)) |
 | Kasb ustaxonasi | qaytarilmaydigan pul emas, foizsiz qarz: tumanga jami 528 mln so'mgacha, 3 yilga | [598-son qaror](../fondlar/vm-598-ustaxona-foizsiz-qarz.md) |
 

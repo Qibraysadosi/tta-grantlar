@@ -2,7 +2,7 @@
 
 2026-yil 29-dekabr. UZTIRA assotsiatsiyasi (nodavlat notijorat tashkilot, NNT) va hamkor o'quv markazlari uchun. Hech kimga hech narsa yuborilmagan, hech qayerda ro'yxatdan o'tilmagan.
 
-**Ertaga shundan boshlang:** ingliz yoki rus tilini biladigan mas'ul tayinlang; u [HP LIFE](../fondlar/hp-life.md), [IBM SkillsBuild](../fondlar/ibm-skillsbuild.md) va [aileaders.uz](../fondlar/besh-million-suniy-intellekt-yetakchilari.md) da o'z hisobini ochib, tili, yosh sharti va foydalanish qoidalarini tekshirsin ([10 haftalik sinov rejasi](../arizalar/bepul-oquv-dasturlari/00-xulosa-uz.md)).
+**4-yanvarda shundan boshlang (30-dekabr hisobotga qolsin):** ingliz yoki rus tilini biladigan mas'ul tayinlang; u [HP LIFE](../fondlar/hp-life.md), [IBM SkillsBuild](../fondlar/ibm-skillsbuild.md) va [aileaders.uz](../fondlar/besh-million-suniy-intellekt-yetakchilari.md) da o'z hisobini ochib, tili, yosh sharti va foydalanish qoidalarini tekshirsin ([10 haftalik sinov rejasi](../arizalar/bepul-oquv-dasturlari/00-xulosa-uz.md)).
 
 \* belgisi: yozuvdagi ma'lumot to'liq tasdiqlanmagan, tayanishdan oldin tekshiring.
 
@@ -15,7 +15,7 @@
 | [IBM SkillsBuild](../fondlar/ibm-skillsbuild.md)\*: kurs, raqamli sertifikat | yakka tinglovchi; O'zbekiston tasdiqlanmagan | aniqlanmagan | mas'ul o'zi sinaydi |
 | [OpenAI Academy](../fondlar/openai-notijorat.md): sun'iy intellekt kurslari | ChatGPT hisobi bor har kim | aniqlanmagan | O'zbekistondan ochilishini sinash |
 | [Acumen Academy](../fondlar/acumen-academy.md)\*: ijtimoiy loyiha kurslari (to'lovga 0 yoziladi) | jamoa a'zolari | aniqlanmagan | bitta kurs tanlash |
-| [Change the Game Academy](../fondlar/change-the-game-academy.md): o'z shahridan homiy topish kursi | loyiha rahbari, hisobchi | ingliz, ispan, fransuz, portugal | «Mahalliy mablag' yig'ish» kursini ko'rish |
+| [Change the Game Academy](../fondlar/change-the-game-academy.md): o'z shahridan homiy topish kursi | loyiha rahbari, hisobchi | sayt inglizcha, ispancha, fransuzcha, portugalcha; kurs tili aniqlanmagan | «Mahalliy mablag' yig'ish» kursini ko'rish |
 
 ## 2. Assotsiatsiya nomidan ariza bilan
 
@@ -28,7 +28,7 @@ Jadval tartibi bizning taklifimiz: avval bepullari.
 | 3. [Microsoft](../fondlar/microsoft-nonprofits.md)\* | pochta va hujjat vositalari, bulut krediti; faqat xodim va rahbarlarga | maqom tekshiruvi; O'zbekiston tasdiqlanmagan | [to'plam](../arizalar/microsoft-nonprofits/00-xulosa-uz.md) |
 | 4. [Code.org](../fondlar/code-org-hamkorlik.md)\* | informatika o'quv dasturi (markazlar ham foydalanishi mumkin) | hamjamiyatga qo'shilish; o'zbekcha yoki ruscha nusxa noma'lum | to'plam yo'q |
 | 5. [Technovation Girls](../fondlar/technovation-girls.md)\* | qizlar uchun texnologiya dasturi | qiziqish shakli; 2027-yil avgust davrini mo'ljallang | to'plam yo'q |
-| 6. [«Yuksalish» harakati](../fondlar/yuksalish-harakati-azolik.md) | seminar, grantlar xabari, hamkor topish | 10 daqiqalik onlayn shakl; avval a'zolik shartini o'qing | to'plam kerak emas |
+| 6. [«Yuksalish» harakati](../fondlar/yuksalish-harakati-azolik.md)\* | seminar, grantlar xabari, hamkor topish | 10 daqiqalik onlayn shakl; avval a'zolik shartini o'qing | to'plam kerak emas |
 
 **Osonlashtiradigani:** Google, [Anthropic](../fondlar/anthropic-notijorat.md), [Zoom](../fondlar/zoom-nonprofits.md) va [Canva](../fondlar/canva-nonprofits.md) maqomni Goodstack xizmatida tekshiradi, hujjatlar bir marta tayyorlanadi. Ad Grants Google'ning notijorat hisobi ochilgach so'raladi.
 

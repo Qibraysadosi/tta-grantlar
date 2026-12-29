@@ -1,6 +1,6 @@
-# Ertaga (30-dekabr): mas'ul tayinlang
+# 4-yanvar: mas'ul tayinlang (30-dekabrda faqat hisobotdan keyin vaqt qolsa)
 
-**Siz (30-dekabr), 10 daqiqa:** 1) mas'ul tayinlang (ingliz yoki rus tilini biladigan); 2) kompyuter savodxonligi va SMM guruhlari 4-yanvarda bor-yo'qligini va 28-fevralgacha o'qish-o'qimasligini yozing; 3) markaz nomi va shahrini yozing.  
+**Siz (4-yanvar yoki undan oldin), 10 daqiqa:** 1) mas'ul tayinlang (ingliz yoki rus tilini biladigan); 2) kompyuter savodxonligi va SMM guruhlari 4-yanvarda bor-yo'qligini va 28-fevralgacha o'qish-o'qimasligini yozing; 3) markaz nomi va shahrini yozing.  
 **Mas'ul (30-dekabr yoki 4-yanvar):** HP LIFE, IBM SkillsBuild va aileaders.uz'da o'z hisobini ochib, til, yosh sharti va foydalanish shartlarini tekshiradi.  
 **Keyin:** 4-yanvargacha 7-band (to'lov manbai); Cisco arizasidan oldin 3–6-bandlar.
 
