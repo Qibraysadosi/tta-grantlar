@@ -238,3 +238,12 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - **Yakuniy ko'rikning birinchi qismi:** mustaqil o'quvchi egasi varaqalarini rahbar ko'zi bilan o'qib 20 kamchilik topdi, 19 tasi darhol tuzatildi (qaysi bo'linma, qaysi kun, qaysi xat). Boshqa tekshiruvchi yetti hisobotdagi 432 havolani bazaga solishtirdi: 11 nomuvofiqlik, hammasi tuzatildi. Shaxsiy ma'lumot va uzilgan havola topilmadi.
 - Yangi dalil: FAO ga ko'ra yosh qishloq ayollarining qariyb to'rtdan uchi ishlamaydi va o'qimaydi (S67).
 - Veb-so'rovlar: 98.
+
+## 2026-12-29 01:17–01:50 UTC · asosiy (28-sikl, yakuniy)
+- **Baza maqsadga yetdi:** 7 yangi yozuv (F01 — 4, F03 — 1, F04 — 1, F10 — 1), jami 502. Tekshirilmagan yozuv qolmadi: 28 tasi birinchi tekshiruvdan o'tdi (jami 502). G8-06 va G8-07 yopildi, 24 istisno 35-qarorda.
+- **Kechagi yangilik:** 28-dekabrda Prezident ma'qullagan takliflar — davlat texnikumlarini 2027-yil maydan auksion orqali boshqaruvga berish, nodavlat texnikumga davlat granti va xarajat qoplash. Qaror hali yo'q ([yozuv](fondlar/nodavlat-texnikum-takliflari.md)).
+- Boshqa foydalilari: «Zamin» fondi (eshitishida nuqsoni bor yoshlarga IT), «Yuksalish» harakatiga bepul a'zolik, nodavlat tashkilotdagi xorijiy oliygoh bitiruvchisiga maosh ustamasi, mahalliy homiy topish bo'yicha bepul kurs.
+- Muddat aniqlandi: Wikimedia fondining Markaziy Osiyo uchun turi 1-martda yopiladi (bizga faqat sherik bilan). BMT Taraqqiyot dasturi va Tencent tanlovi (31-dekabr) O'zbekistonni qamramaydi (bizning xulosa).
+- Shveytsariyaning 2025-yilgi tanlovi shartlari rasmiy sahifa matnidan ikkinchi marta solishtirildi, mos keldi. «Startaplar makoni» qarorining o'zi o'qildi: faqat xorijdagi jamoalar uchun.
+- Donorga ketadigan matnlardan (02, 03, 04, 10) qolgan ichki belgilar olib tashlandi, izohlari 01-fayllarga ko'chdi.
+- Veb-so'rovlar: 98.

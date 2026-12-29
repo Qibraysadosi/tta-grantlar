@@ -105,8 +105,8 @@ TZ.md 6.9-band bo'yicha. Bular — qo'shimcha ish: asosiy hisobga kirmaydi, `HOL
 - [x] G8-03 — potensial sheriklar xaritasi: hisobot/SHERIKLAR-XARITASI.md (6.9, 5)
 - [x] G8-04 — har inglizcha arizaning o'zbekcha matni (6.9, 7)
 - [x] G8-05 — ko'rsatkichlar banki: har konsepsiya uchun donorlar qabul qiladigan natija ko'rsatkichlari (6.9, 6)
-- [ ] G8-06 — bazani 500 yozuvga yetkazish (6.9, 1)
-- [ ] G8-07 — butun bazani qayta tekshirish: muddat va havolalar (6.9, 8)
+- [x] G8-06 — bazani 500 yozuvga yetkazish (6.9, 1): 502 yozuv, hammasi birinchi mustaqil tekshiruvdan o'tgan
+- [x] G8-07 — butun bazani qayta tekshirish: muddat va havolalar (6.9, 8): 478 yozuv 29-dekabrda ochib ko'rildi, 24 tasi faqat qidiruv orqali ko'rildi (holat/topilmalar/qayta-tekshiruv-27.md)
 
 ## G9 — ikkinchi o'ttizlik ariza to'plamlari
 TZ.md 6.9, 2-band. Bu ham qo'shimcha ish. Fond tanlangach, band oxiriga nomi yoziladi.

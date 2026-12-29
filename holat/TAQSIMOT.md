@@ -4,8 +4,8 @@ Ikki sessiya bitta faylni ikki marta yozib qo'ymasligi uchun. Har kim faqat o'z 
 
 ## asosiy
 
-- **Oladi:** hamma ochiq bandlar (hozir bitta ishchi ishlayapti). Soatlik ishchi ijarani olsa, quyidagi rejadan davom etadi.
-- **Holat:** 2026-12-29 01:15 UTC — 27-sikl tugadi. Muddat 2027-01-05 01:00 UTC. Baza 495, birinchi tekshiruvdan 474 tasi o'tgan, to'plamlar 37 (hammasi mustaqil baholangan, bittasi 75 ball; G9 dagi yettita to'plam ham tugadi).
+- **Ish tugadi (36-qaror).** Yangi band boshlanmaydi. Quyidagi reja — tarix. Egasi javob bersa: 9-band bo'yicha.
+- **Holat:** 2026-12-29 01:45 UTC — 28-sikl tugadi, G8 va G9 yopildi. Baza 502, hammasi birinchi tekshiruvdan o'tgan, to'plamlar 37.
 
 ### Keyingi sikllar rejasi (bir siklda veb jami 100 dan oshmaydi)
 
