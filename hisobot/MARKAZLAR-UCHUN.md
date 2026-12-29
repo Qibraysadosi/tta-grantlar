@@ -9,13 +9,13 @@
 | Nogironligi bor yosh, 14–30 yosh | [341-son qaror](../fondlar/vm-341-nogironligi-bor-yoshlar.md) | IT va kasb: oyiga 2,2 mln so'mgacha; til va fan: 1,32 mln («Yoshlar daftari»dagilarga til va fan bo'yicha tatbiq etilmasligi mumkin, aniqlanadi). Bir odamga jami 22 mln | **10-yanvar 2027 dan**, yiliga 500 o'rin, kelgan tartibda |
 | Ishsiz odam yoki rasmiy daromadi yo'q ish qidiruvchi | [vaucher, 527-son qaror](../fondlar/kasbga-oqitish-vaucheri.md) | kurs narxi; chegarasini vazirlik belgilaydi | muddat ko'rsatilmagan |
 | Kambag'al oiladagi yosh, 14–30 yosh | [«Kelajak kasblari»](../fondlar/kelajak-kasblari-yoshlar-daftari.md) | oyiga 1,76 mln so'mgacha, ko'pi bilan 6 oy | markaz avval hamkor bo'ladi; oxirgi kun e'londa yozilmagan |
-| Ijtimoiy reyestrdagi maktab o'quvchisi | [to'garak, 365-son qaror](../fondlar/vm-365-togaraklar.md) | 15–18 yosh, IT yoki kasb: oyiga 1,41 mln; til: 704 ming. Yana 20 foizini ota-ona to'laydi. **1-yanvardan vaucher** (3-izoh) | doim |
+| Ijtimoiy reyestrdagi maktab o'quvchisi | [to'garak, 365-son qaror](../fondlar/vm-365-togaraklar.md) | 15–18 yosh, IT yoki kasb: oyiga 1,41 mln; til: 704 ming. Yana 20 foizini ota-ona to'laydi. **1-yanvardan vaucher** keladi, yangi summa hali noma'lum (jadval ostidagi vaucher izohi) | doim |
 | Til sertifikati bor yosh (kamida B2), 14–30 yosh | [«2+6» dasturi](../fondlar/ikki-plus-olti-til-subsidiyasi.md) | oyiga 440–880 ming so'm, 6 oygacha; birinchi ikki oyni yosh o'zi to'laydi | yiliga 20 ming o'rin to'lguncha |
 | Xorijga ishlashga ketayotgan odam | [Migratsiya jamg'armasi](../fondlar/migratsiya-jamgarmasi.md) | oyiga 2,2 mln so'mgacha (bitta o'quvchigami — aniqlanmagan) | ochiq tartib ko'rinmadi: agentlikdan so'raladi |
 
 **Bitta kurs uchun ikki joydan pul so'ramang.** Aniq taqiqlar har yo'lda har xil. Masalan, «Yoshlar daftari»dan kurs puli olgan yosh 341-son qaror bo'yicha ola olmaydi (oliygoh kontrakti bundan mustasno). Qabulda bitta savol bering: «Oldin davlat hisobidan qayerda o'qigansiz?»
 
-**Vaucher haqida 3-izoh.** [PF-193-son farmon](https://lex.uz/docs/8472526) (2026-yil 11-sentabr) bo'yicha reyestrdagi oilaning maktab o'quvchisi 2027-yil 1-yanvardan to'garakka vaucher bilan boradi. Nodavlat markaz ham qabul qiladi, vaucher 12 oyga beriladi, yo'lkira alohida to'lanadi. Kurs haqining qancha qismi qoplanishi va markaz qayerda ro'yxatdan o'tishi hali ko'rinmadi: [yozuv](../fondlar/vm-365-togaraklar.md).
+**Vaucher izohi.** [PF-193-son farmon](https://lex.uz/docs/8472526) (2026-yil 11-sentabr) bo'yicha reyestrdagi oilaning maktab o'quvchisi 2027-yil 1-yanvardan to'garakka vaucher bilan boradi. Nodavlat markaz ham qabul qiladi, vaucher 12 oyga beriladi, yo'lkira alohida to'lanadi. Kurs haqi davlat byudjetidan markazga qoplanadi, lekin qancha qismi va markaz qayerda ro'yxatdan o'tishi yozilmagan: [yozuv](../fondlar/vm-365-togaraklar.md).
 
 ## 2. Bitiruvchini ishga olgan korxona nima oladi
 
@@ -51,7 +51,7 @@ Har yo'lda hammasi ham so'ralmaydi:
 
 ## 5. Shu haftaning ishi
 
-- **29–30-dekabr:** 341-son qaror uchun mas'ul va e'lon ([varaqa](30-DEKABR.md)).
+- **29–30-dekabr:** 341-son qaror bo'yicha mas'ullarni assotsiatsiya tayinlaydi, ular markazda ishlamaydi ([varaqa](30-DEKABR.md)). Markaz o'qitish huquqi hujjatini va oldingi shartnomalarni (ismlari yopilgan holda) beradi.
 - **4–8-yanvar:** markaz rahbari 1093 raqamidan (Yoshlar ishlari agentligi) «Kelajak kasblari» talablarini so'raydi.
 - **4–8-yanvar:** tuman (shahar) maktab ta'limi bo'limidan to'garak vaucheri bo'yicha to'rt savol: tartib qaysi hujjatda; markaz qayerda ro'yxatdan o'tadi; haqning qancha qismi qoplanadi; eski shartnomalar qanday davom etadi.
 - **8-yanvargacha:** har o'qituvchining diplomi yoki malaka pasportini bitta ro'yxatga yozing, yetishmaganini belgilang.

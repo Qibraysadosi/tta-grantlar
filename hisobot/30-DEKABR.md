@@ -20,15 +20,15 @@ Bo'limlarning telefon raqami bizda yo'q: hokimlik qabulxonasidan yoki «NNT va d
 
 **Maqsad: hisobot 30-dekabr kechgacha topshirilsin.** Chorak va yil hisobotining oxirgi kuni 5-yanvar. Lekin yakuniy hisobot 3-yanvar (yakshanba), ortgan pulni qaytarish 4-yanvar bo'lishi mumkin (taxmin). Aniq sana shartnomada.
 
-> **Bo'linma rahbariga:** «Hamkorlik maydoni» shartnomasini bugun yuboring: raqami, loyiha tugashi, yakuniy hisobot va pulni qaytarish sanalari, hisobotni kim imzolashi, qanday ilova kerakligi. ngo.gov.uz kabineti va elektron imzo ishlashini tekshiring. Iyul–sentabr (uchinchi chorak) hisoboti topshirilganmi? Ish tugamagan bo'lsa, ayting: muddatni uzaytirish xati tayyor. 31-dekabrdan dam olish kunlari, shuning uchun hisobotni 30-dekabr kechgacha imzolab topshiramiz.
+> **Assotsiatsiyaning Toshkent viloyati bo'linmasi rahbariga:** «Hamkorlik maydoni» shartnomasini bugun yuboring: raqami, loyiha tugashi, yakuniy hisobot va pulni qaytarish sanalari, hisobotni kim imzolashi, qanday ilova kerakligi. ngo.gov.uz kabineti va elektron imzo ishlashini tekshiring. Iyul–sentabr (uchinchi chorak) hisoboti topshirilganmi? Ish tugamagan bo'lsa, ayting: muddatni uzaytirish xati tayyor. 31-dekabrdan dam olish kunlari, shuning uchun hisobotni 30-dekabr kechgacha imzolab topshiramiz.
 
 > **Hisobchiga:** «Hamkorlik maydoni» bo'yicha 30-dekabr tushgacha smeta, bank ko'chirmasi, to'lov hujjatlari va dalolatnomalarni yig'ing. Sarfni smeta satri bo'yicha ikki davrga ajrating (sentabr oxirigacha va oktabr–dekabr), har to'lovni ro'yxatga yozing. Ortgan pul va hali to'lanmagan majburiyat bormi, qancha? Qaytarish muddati 4-yanvar bo'lishi mumkin, banklar esa 31-dekabrdan dam oladi. Jadvallari Word faylda.
 
 > **Kovorking koordinatoriga:** «Hamkorlik maydoni» hisoboti uchun 30-dekabr tushgacha tashrif daftaridan sanab bering: odam, tashkilot, tashrif, seminar — ikki ustunda (oktabr–dekabr va boshidan jami). Takror kelgan odam va tashkilot bir marta sanaladi. Imzo varaqlari va suratlarni ham yig'ing. Daftar yo'q yoki chala bo'lsa, yoddan son yozmang: Word faylda buning tayyor matni bor.
 
-**Shu xabarlarga «Hisobot-qoralamasi» Word faylini qo'shib yuboring** (chatda berilgan; asli: [qoralama](../tashkilot/namunalar/07-buyurtma-hisoboti.md), [sanash varag'i](../tashkilot/namunalar/04-kovorking-natijalari.md)). Unga faqat daftar va hujjatdagi son yoziladi: arizalardagi `TAXMIN` sonlar o'ylab topilgan, ularni ko'chirmang.
+**Shu xabarlarga «Hisobot-qoralamasi» Word faylini qo'shib yuboring** (chatda berilgan; asli: [qoralama](../tashkilot/namunalar/07-buyurtma-hisoboti.md), [sanash varag'i](../tashkilot/namunalar/04-kovorking-natijalari.md)). Topolmasangiz, chatga «hisobot Word faylini qayta yubor» deb yozing. Unga faqat daftar va hujjatdagi son yoziladi: arizalardagi `TAXMIN` sonlar o'ylab topilgan, ularni ko'chirmang.
 
-**Ulgurmasangiz:** 30-dekabrda ish vaqti tugaguncha jamoat fondining viloyat bo'linmasidan yakuniy hisobot sanasini so'rab oling. Qolganini 4-yanvarda tugatib, eng kechi 5-yanvarda topshirasiz. Yakuniy hisobot sanasi 3-yanvar bo'lsa, uni dam olish kunlarida platformaga kiritish kerak bo'ladi.
+**Ulgurmasangiz:** 30-dekabrda ish vaqti tugaguncha jamoat fondining viloyat bo'linmasidan yakuniy hisobot sanasini so'rab oling. Sana 3-yanvar bo'lsa, hisobotni dam olish kunlarida o'zingiz platformaga kiritasiz. 5-yanvar bo'lsa, 4-yanvarda hisobchi bilan tugatib, topshirasiz.
 
 ## 2. Nogironligi bor yoshlar subsidiyasi
 
@@ -44,7 +44,7 @@ Rozi bo'lganlarga reja havolasi: https://github.com/Qibraysadosi/tta-grantlar/bl
 
 **Yuristga.** Word fayl (shartnoma va savollar birga) chatda berilgan. Topolmasangiz, chatga «yurist uchun Word faylni qayta yubor» deb yozing.
 
-> Assalomu alaykum! UZTIRA assotsiatsiyasidan yozyapman. Nogironligi bor yoshlarni davlat subsidiyasi hisobidan o'qitish bo'yicha shartnoma qolipini ko'rib bersangiz. Asosi — Vazirlar Mahkamasining 2022-yil 21-iyundagi 341-son qarori. Yurist tasdig'i kerak bo'lgan bandlar matnda belgilangan, savollar ro'yxati ham shu faylda. Shartnomalar 7–8-yanvarda imzolanadi, shuning uchun yozma javob 6-yanvar tushgacha kerak.
+> Assalomu alaykum! UZTIRA assotsiatsiyasidan yozyapman. Nogironligi bor yoshlarni davlat subsidiyasi hisobidan o'qitish bo'yicha shartnoma qolipini ko'rib bersangiz. Asosi — Vazirlar Mahkamasining 2022-yil 21-iyundagi 341-son qarori. Yurist tasdig'i kerak bo'lgan bandlar matnda belgilangan, savollar ro'yxati ham shu faylda. Yana bir savol: markaz assotsiatsiya raisiga aloqador, unda markaz bilan kelishuvni rais o'rniga kim imzolaydi? Shartnomalar 7–8-yanvarda imzolanadi, shuning uchun yozma javob 6-yanvar tushgacha kerak.
 
 **Boshqaruv organi a'zolariga** (busiz shartnoma imzolanmaydi):
 
@@ -66,7 +66,7 @@ Aloqa o'rniga koordinatorning ish raqami yoki akkaunti qo'yiladi. Markaz rahbari
 >
 > Javob 6-yanvargacha kerak, og'zaki bo'lsa ham.
 
-Qolgan savollar yozma beriladi, sana va imzoni qo'yasiz: [tayyor xat](../arizalar/vm-341-nogironligi-bor-yoshlar/10-kuzatuv-xati.md).
+Qolgan savollar yozma: [tayyor xatga](../arizalar/vm-341-nogironligi-bor-yoshlar/10-kuzatuv-xati.md) sana va imzo qo'yib, shu kuni bo'limga topshiring (ulgurmasangiz, 4-yanvarda).
 
 ## 4. Ikkinchi qo'ng'iroq: Nurafshon shahar xotin-qizlar bo'limi
 
@@ -87,7 +87,7 @@ Qolgan savollar yozma beriladi, sana va imzoni qo'yasiz: [tayyor xat](../arizala
 
 ## 5. «Kelajak kasblari»: markaz rahbariga topshiriq
 
-Muddatini (15-yanvar) o'zimiz qo'yganmiz. Siz faqat bitta markazni tanlaysiz. Mezoni: litsenziya yoki xabarnomasi amalda; vaucher reyestrida bor; 15 o'rinli, kompyuterli, zinasiz kiriladigan xonasi bor; oldindan 30–41 mln so'm topa oladi (TAXMINIY).
+Markaz arizasini 15-yanvargacha berishni o'zimiz rejalaganmiz: rasmiy oxirgi kun e'londa yo'q. Siz faqat bitta markazni tanlaysiz. Mezoni: litsenziya yoki xabarnomasi amalda; vaucher reyestrida bor; 15 o'rinli, kompyuterli, zinasiz kiriladigan xonasi bor; oldindan 30–41 mln so'm topa oladi (TAXMINIY).
 
 > **Markaz rahbariga:** Assalomu alaykum! 4–8-yanvarda 1093 raqamiga (Yoshlar ishlari agentligi) qo'ng'iroq qilib, to'rt savolni so'rang va javobini menga yozing. To'liq ro'yxat: https://github.com/Qibraysadosi/tta-grantlar/blob/main/arizalar/kelajak-kasblari-yoshlar-daftari/10-kuzatuv-xati.md
 > 1. «Kelajak kasblari» dasturiga markazlarni qabul qilish hozir davom etyaptimi, qaysi kuni yopiladi?
@@ -105,7 +105,7 @@ Ism yozmang, lavozimi yetadi. Hammasini kutmang, bilganingizni yozavering.
 - Subsidiya: mas'ullar rozi bo'ldimi; xarajatni kim to'laydi; yurist qachon javob beradi; yig'ilish 4-yanvarda bo'ladimi.
 - Yoshlar bo'limi: 10-yanvar tartibi, hujjatlar, qolgan ikki savol javobi.
 - Xotin-qizlar bo'limi: pul bormi va qaysi kungacha; tashkilot bera oladimi; ayol o'zi bersa, uch kishiga kiradimi; shakl va ish hujjati; markazlar uchun grant (650-son) bormi.
-- «Kelajak kasblari»: qaysi markaz («birinchi» yoki «ikkinchi»).
+- «Kelajak kasblari»: qaysi markazni tanladingiz (nomini chatga yozsangiz bo'ladi, ochiq papkaga yozmaymiz).
 - Yevropa Ittifoqi tanlovi (29-yanvar): sherik izlaymizmi, ha yoki yo'q. Bunga 5-yanvargacha vaqt bor.
 
 Shundan keyin arizalar va rejalar javobingizga moslanadi. Qolgan ishlar — [15 ta harakat](EGASI-UCHUN.md).

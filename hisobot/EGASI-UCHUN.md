@@ -12,10 +12,10 @@
 |---|---|
 | 29-dekabr, seshanba | 1 (uch xabar), 6 (mas'ullar, yurist, e'lon). Matnlari [varaqada](30-DEKABR.md) |
 | 30-dekabr, chorshanba | 1 (topshiriladi), 4, 6 (yoshlar bo'limiga qo'ng'iroq); ulgursangiz 7 |
-| 4-yanvar, dushanba | 6 (boshqaruv organining qisqa yig'ilishi), 7 (qo'ng'iroq, oldin ulgurilmagan bo'lsa) |
+| 4-yanvar, dushanba | 6 (boshqaruv organining qisqa yig'ilishi), 7 (qo'ng'iroq, oldin ulgurilmagan bo'lsa), 12 (aloqani so'rash) |
 | 5-yanvar, seshanba | 1 (chorak va yil hisobotining oxirgi kuni), 13 (qaror) |
 | 6-yanvar, chorshanba | 7 (qaror), 6 (shartnoma bo'yicha yurist javobi) |
-| 8-yanvar, juma | 3, 6 (ro'yxat), 12 (xat), 14 |
+| 8-yanvar, juma | 3, 6 (shartnomalar; o'qituvchilar ro'yxati), 12 (xat), 14 |
 | 12-yanvar, seshanba | 2 ([beshta qo'ng'iroq](YANVAR-QONGIROQLARI.md)) |
 | 15-yanvar, juma | 6 (ikkinchi ish), 8, 10 |
 | 22-yanvar, juma | 9 |
@@ -38,7 +38,7 @@ Buyurtma «yopilgan» degani — yakuniy hisobot qabul qilinib, fond loyihani ya
 
 ## 2. Beshta idoraga bitta qo'ng'iroq matni
 
-- **Qachongacha:** 12-yanvar, seshanba. Javob bo'lmasa, 15-yanvarda yozma so'rov, 19-fevralda to'xtaymiz.
+- **Qachongacha:** 12-yanvar, seshanba. «Yozma murojaat qiling» yoki «bilmaymiz» deyishsa, 15-yanvarda xat; javob bo'lmasa, 29-yanvarda qayta qo'ng'iroq; 19-fevralda to'xtaymiz.
 - **Vaqt:** beshta qo'ng'iroq, bir soat. Bitta mas'ul topshirsangiz bo'ladi.
 - **Nima ochadi:** tanlov kutmasdan beriladigan loyihani, 440 mln so'mgacha.
 
@@ -46,7 +46,7 @@ Savol bitta: «2027-yilda nodavlat tashkilot loyihasiga mablag' bormi?» [Tayyor
 
 **Yangi yo'l — Ijtimoiy himoya milliy agentligi.** U Samarqand viloyatidagi «Inson» markazlarida IT kurslari uchun nodavlat tashkilotlarga buyurtma e'lon qilgan, bir yilga 1 mlrd 728 mln so'm. E'lon sanasi va kim yutgani noma'lum, 2027-yil uchun yangisi hali topilmadi ([yozuv](../fondlar/ijtimoiy-himoya-agentligi-buyurtma.md)). [Loyiha matni tayyor](../arizalar/ijtimoiy-himoya-inson-markazlari-it/00-xulosa-uz.md).
 
-Shart: 1-banddagi hisobot qabul qilingan bo'lsin. Hozir topshirsak, o'tmaymiz: hokimlikka taklifimiz 25 balldan 16 (o'z hisobimiz), 21 kerak. 28-fevralgacha faqat bitta loyiha topshiriladi, bir xil loyiha ikki idoraga berilmaydi.
+Shart: 1-banddagi hisobot qabul qilingan bo'lsin. Hozir topshirsak, o'tmaymiz. Masalan, hokimlikka kovorking taklifimizga o'zimiz 25 balldan 16 qo'ydik, qoida bo'yicha kamida 21 kerak. 28-fevralgacha faqat bitta loyiha topshiriladi, bir xil loyiha ikki idoraga berilmaydi.
 
 **Jamoat fondiga alohida savol:** 2027-yil grant yo'nalishlari tuzildimi, taklif bera olamizmi? 2026-yilda viloyat tanlovining yo'nalishlari tuman, mahalla va odamlar soni bilan yozilgan edi. O'z tumaningiz muammosi ro'yxatga kirsa, ariza ancha aniq bo'ladi. [Tayyor xat va ariza](../arizalar/jamoat-fondi-viloyat-bandlik/00-xulosa-uz.md): ishsizlarga usta yonida kasb, 98,3 mln so'm.
 
@@ -86,11 +86,11 @@ Markaz rahbariga bitta varaq bering: [qaysi tinglovchiga davlat qancha to'laydi]
 - **Vaqt:** markaz xodimlariga 2–3 kun.
 - **Nima ochadi:** o'qish haqini davlat to'laydi. Nogironligi bor bir yoshga 22 mln so'mgacha.
 
-**Nogironligi bor yoshlar (341-son qaror).** Qabul 10-yanvarda, yakshanba kuni ochiladi. Butun mamlakatga yiliga 500 o'rin, kelgan tartibda. Arizani yoshning o'zi topshiradi, unga markaz bilan shartnoma kerak. **30-dekabrda** markazda ishlamaydigan ikki odamni mas'ul qiling, qisqa e'lonni joylang va shartnoma qolipini yuristga bering: javob 6-yanvargacha kerak, yurist ko'rmaguncha imzolanmaydi. Yana bir shart: 4-yanvarda boshqaruv organi rozilik varag'i va mas'ullarni tasdiqlaydi, 6-yanvarda markazga aloqasi yo'q ikki a'zo markaz va narxni sizsiz tasdiqlaydi. [Kunma-kun reja, e'lon, varaqa va shartnoma tayyor](../arizalar/vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md)
+**Nogironligi bor yoshlar (341-son qaror).** Qabul 10-yanvarda, yakshanba kuni ochiladi. Butun mamlakatga yiliga 500 o'rin, kelgan tartibda. Arizani yoshning o'zi topshiradi, unga markaz bilan shartnoma kerak. **Bugun, 29-dekabrda (eng kechi ertaga)** markazda ishlamaydigan ikki odamni mas'ul qiling, qisqa e'lonni joylang va shartnoma qolipini yuristga bering: javob 6-yanvargacha kerak, yurist ko'rmaguncha imzolanmaydi. Yana bir shart: 4-yanvarda boshqaruv organi rozilik varag'i va mas'ullarni tasdiqlaydi, 6-yanvarda markazga aloqasi yo'q ikki a'zo markaz va narxni sizsiz tasdiqlaydi. [Kunma-kun reja, e'lon, varaqa va shartnoma tayyor](../arizalar/vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md)
 
 **«Kelajak kasblari».** Davlat kambag'al oiladagi yoshning kursiga oyiga 1,76 mln so'mgacha to'laydi. Yoshlar ishlari agentligi 2026-yil sentabrda markazlarni hamkorlikka chaqirgan, tugash sanasi yozilmagan. Arizani markaz elektron imzo bilan beradi. Bitta markazni tanlang, uning rahbari 4–8-yanvarda 1093 raqamidan (Yoshlar ishlari agentligi) bugungi talablarni so'raydi. [Matni tayyor](../arizalar/kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md)
 
-**Yangi: PQ-418-son qaror (2026-yil 10-dekabr).** Reyestrga kirgan nodavlat o'quv markaziga davlat xarajatining bir qismini qaytaradi. Malakani baholash vositalarining 30 foizi, har yo'nalishga 88 mln so'mgacha; xorijiy trener ish haqining 50 foizi. Reyestr tartibi hali ko'rinmadi: loyihasi taxminan fevral o'rtasida Vazirlar Mahkamasiga kiritiladi. Tartib chiqmaguncha subsidiyaga suyanib jihoz olmang. Markaz hozir uch dalilni tayyorlaydi: o'quv dasturi, baza, o'qituvchilar malakasi. [Batafsil](../fondlar/pq-418-nodavlat-oquv-markazlari.md)
+**Yangi: PQ-418-son qaror (2026-yil 10-dekabr).** Reyestrga kirgan nodavlat o'quv markaziga davlat xarajatining bir qismini qaytaradi. Malakani baholash vositalarining 30 foizi, har yo'nalishga 88 mln so'mgacha; xorijiy trener ish haqining 50 foizi. Reyestr tartibi hali ko'rinmadi: loyihasi taxminan fevral o'rtasida Vazirlar Mahkamasiga kiritiladi. Tartib chiqmaguncha subsidiyaga suyanib jihoz olmang. Faqat baholash vositalarining 30 foizi oldinroq, PQ-49-son qarorda ham bor (2026-yil 1-iyuldan): buni reyestrni kutmasdan bandlik bo'limidan so'rasa bo'ladi. Markaz hozir uch dalilni tayyorlaydi: o'quv dasturi, baza, o'qituvchilar malakasi. [Batafsil](../fondlar/pq-418-nodavlat-oquv-markazlari.md)
 
 **Vaucher bilan o'qitadigan markazlar: o'qituvchi hujjatlarini tekshiring.** PQ-49-son qarorga ko'ra, 2026-yil 1-iyuldan bosqichma-bosqich har o'qituvchi va ustada o'z yo'nalishi bo'yicha diplom yoki malaka pasporti bo'lishi kerak. Bosqichlar sanasi va bajarilmasa nima bo'lishi biz o'qigan qismda yo'q: bandlik bo'limidan so'rang. 2026-yil 1-iyuldan 2028-yil 1-yanvargacha o'qituvchi sertifikati xarajatining yarmi, 8,8 mln so'mgacha, qaytariladi. [Batafsil](../fondlar/kasbga-oqitish-vaucheri.md)
 
@@ -115,7 +115,7 @@ Butun tanlovda pul yo'q bo'lsa, to'xtaymiz. Pul bo'lsa, ikki yo'l bor, har birig
 - **Vaqt:** 1–2 soat.
 - **Nima ochadi:** DataCamp, Google va Microsoft arizalarini, davlat puliga yo'lni.
 
-Ikki narsa uchrashuvni kutmaydi: 341-son qaror bo'yicha shartnoma qolipi (30-dekabr, 6-band) va «Ayollar daftari» savollari (4–5-yanvar, 7-band).
+Uch narsa uchrashuvni kutmaydi: 341-son qaror bo'yicha shartnoma qolipi (6-band) va pastdagi 7-savol — ikkalasiga 6-yanvargacha javob kerak, yuristga xabarda bor; «Ayollar daftari» savollari (4–5-yanvar, 7-band).
 
 Uchrashuv savollari:
 
@@ -133,7 +133,7 @@ Uchrashuv savollari:
 - **Vaqt:** hujjatlarni o'qish — 3 soatcha, yig'ilish — 1,5 soat.
 - **Nima ochadi:** markazlar qatnashadigan arizalarni: Chexiya, Kanada, Yaponiya, DataCamp.
 
-Bu — ikkinchi yig'ilish: birinchisi 4-yanvarda, subsidiya uchun (6-band). Uch qaror kerak: to'qqiz [ichki siyosat](../tashkilot/siyosatlar/README.md) tasdiqlanadi; markazlarga aloqasi yo'q kamida ikki a'zo aniqlanadi; loyiha rahbari va hisobchi tayinlanadi. Markaz haqidagi qarorda siz qatnashmaysiz. [Bayonnoma namunasi](../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md)
+Bu — ikkinchi yig'ilish: birinchisi 4-yanvarda, subsidiya uchun (6-band). Uch qaror kerak: to'qqiz [ichki siyosat](../tashkilot/siyosatlar/README.md) tasdiqlanadi; 4-yanvarda vakolat olgan, markazlarga aloqasi yo'q ikki a'zo boshqa arizalar uchun ham tasdiqlanadi; loyiha rahbari va hisobchi tayinlanadi. Markaz haqidagi qarorda siz qatnashmaysiz. [Bayonnoma namunasi](../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md)
 
 ## 10. To'rt hujjatni bitta papkaga yig'ing
 
@@ -196,7 +196,7 @@ Telefon taqvimiga birdan qo'shsa bo'ladi: [taqvim fayli](kuzatuv.ics). Har oy qa
 
 **Yanvar:**
 
-- 5–6-yanvar — Latviya arizasi uchun o'n tadbirkorga besh savol. 8-yanvargacha ingliz yoki rus tilida yozishadigan xodimni tayinlang: busiz xat yubormaymiz.
+- 5–6-yanvar — Latviya arizasi uchun bitta xodim o'zi biladigan o'n kichik tadbirkorga qo'ng'iroq qiladi, har biriga 7 daqiqa ([besh savol](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/09-ilovalar-royxati.md), sahifa oxirida). 8-yanvargacha ingliz yoki rus tilida yozishadigan xodimni tayinlang: busiz xat yubormaymiz.
 - 8-yanvar, juma — [UNESCOning kasb ta'limi mukofoti](../arizalar/unesco-unevoc-tvet-innovatsiya-mukofoti/00-xulosa-uz.md) uchun markaz bitta hujjatni topadi: nogironligi bor yoshlarga sun'iy intellekt darslari 2026-yil 28-fevraldan oldin boshlanganmi. Boshlangan bo'lsa, 5-fevralgacha natija sanaladi, markaz 26-fevralda topshiradi. Bo'lmasa, to'xtaymiz.
 - 11-yanvar, dushanba — Latviya tashkilotlariga [taklif xati](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/10-kuzatuv-xati.md). Birinchisi — Baltic Education and Development Centre: u O'zbekistondagi loyihaga pul olgan. Eslatma — 20-yanvar, suhbatning oxirgi kuni — 29-yanvar. 5-fevralgacha (juma) rozilik bo'lmasa, to'xtaymiz.
 - 11–15-yanvar — «Yoshlar daftari» granti: shahar yoshlar ishlari bo'limiga [besh savol](../arizalar/yoshlar-daftari-loyiha-granti/10-kuzatuv-xati.md), bitta qo'ng'iroq.

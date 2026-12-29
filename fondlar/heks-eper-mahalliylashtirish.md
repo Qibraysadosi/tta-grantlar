@@ -40,7 +40,7 @@ Tashkilot asosan mahalliy va milliy tuzilmalar, jumladan NNTlar va jamoa tashkil
 Summa, muddat va o'z hissa talabi ko'rsatilmagan. Sahifadagi mavzular: iqlim adolati, yer va oziq-ovqat huquqi, qochqinlik va migratsiya, inklyuziya. Ularning tafsiloti sahifada yo'q.
 
 ## Qanday ariza beriladi
-Ariza shakli ham, tanlov ham yo'q. Sahifada aloqa uchun mahalliylashtirish bo'yicha aloqa uchun Manuel Gysler (manuel.gysler@eper.ch) ko'rsatilgan. Egasi ruxsatisiz hech kimga yozilmaydi.
+Ariza shakli ham, tanlov ham yo'q. Mahalliylashtirish bo'yicha mas'ul xodimning ismi va e-pochtasi sahifaning o'zida bor. Egasi ruxsatisiz hech kimga yozilmaydi.
 
 ## Mintaqada oldin kimni qo'llab-quvvatlagan
 Topilmadi. Faqat Ukrainada 2022-yildan jamoalar o'zi boshqaradigan favqulodda yordam usuli qo'llanayotgani tilga olingan.
