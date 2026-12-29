@@ -235,5 +235,6 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - To'garak vaucheri: farmonning 2-bandi «d» kichik bandiga ko'ra ta'lim xarajati davlat byudjetidan xizmat ko'rsatgan tashkilotga qoplanadi, foizi yozilmagan.
 - Baza: 14 yangi yozuv (F02 — 2, F03 — 1, F04 — 3, F06 — 1, F07 — 2, F08 — 1, F09 — 1, F10 — 3), jami 495. 22 yozuv birinchi tekshiruvdan o'tdi (jami 474). Tekshiruvchi bitta xatoni tutdi: O'zbekiston islohotlari bo'yicha CAP stipendiyasining qabuli 20-oktabrda yopilgan ekan.
 - 27 ta «mos emas» yoki «yopiq» yozuv qidiruv orqali qayta ko'rildi: 12 tasi o'zgarmagan, 4 tasini ochib ko'rish kerak, 11 tasi aniqlanmadi ([hisobot](holat/topilmalar/qayta-tekshiruv-27.md)).
+- **Yakuniy ko'rikning birinchi qismi:** mustaqil o'quvchi egasi varaqalarini rahbar ko'zi bilan o'qib 20 kamchilik topdi, 19 tasi darhol tuzatildi (qaysi bo'linma, qaysi kun, qaysi xat). Boshqa tekshiruvchi yetti hisobotdagi 432 havolani bazaga solishtirdi: 11 nomuvofiqlik, hammasi tuzatildi. Shaxsiy ma'lumot va uzilgan havola topilmadi.
 - Yangi dalil: FAO ga ko'ra yosh qishloq ayollarining qariyb to'rtdan uchi ishlamaydi va o'qimaydi (S67).
 - Veb-so'rovlar: 98.
