@@ -6,7 +6,7 @@
 |---|---|
 | Applicant | you: in 2026 only organisations registered in Latvia could apply [1] |
 | Partner in Uzbekistan | Uzbekistan Education and Innovation Development Association (UZTIRA), a non-profit association registered in 2021 and re-registered in 2022; uztira.uz |
-| Contact | [EGASI TO'LDIRADI: post and name; English or Russian] |
+| Contact | a colleague who works in English or Russian, appointed by 8 January 2027: [EGASI TO'LDIRADI: post and name] |
 | Call | 2027 dates not announced; we assume about 12 February – 15 March, as in 2026 [1] |
 | Place and time | Nurafshon and one district centre of Tashkent region; seven months, planned for June–December 2027 |
 | Our part of the budget | €20,801 in a project of about €60,000: ESTIMATE (TAXMINIY) |
@@ -74,11 +74,11 @@ ESTIMATE (TAXMINIY): personnel €6,171; training and support €9,106; inclusio
 
 ## 7. What you should know about us
 
-- **What we can show.** In August 2026 our Tashkent region branch won a four-month state social order of UZS 340 million (about €26,300); on 29 September it opened a coworking centre for NGOs and young people in Nurafshon [7]. Use of the centre since it opened: [TAXMIN 150 · kovorking_odam] people, [TAXMIN 12 · kovorking_tashkilot] organisations, [TAXMIN 6 · kovorking_seminar] seminars.
+- **What we can show.** In August 2026 our Tashkent region branch won a four-month state social order of UZS 340 million (about €26,300); on 29 September it opened a coworking centre for NGOs and young people in Nurafshon [7]. Figures on the use of the centre will be sent once they have been checked against our records.
 - **What we cannot document today:** a project for small businesses, an AI course of our own, a foreign grant. That is why your expert's part matters.
 - **A link we disclose.** UZTIRA's chair, Shohrux Yerjanov, runs or is linked to vocational training centres. They have no role in this project and receive no money from it. The chair is not paid.
 - **A rule that costs time.** Foreign funding above UZS 44 million (about €3,400) a year from one source must be agreed with the justice authority beforehand [8]. We allow 45 days, so classes start in September.
-- **Costs the Ministry rejects.** You may see any invoice, and the second payment would come only after you accept our interim report. Would UZTIRA repay a rejected cost: [EGASI TO'LDIRADI: decision of the governing body].
+- **Costs the Ministry rejects.** You may see any invoice, and the second payment would come only after you accept our interim report. Whether UZTIRA would repay a rejected cost is to be confirmed by our governing body.
 
 ## 8. After December 2027
 

@@ -7,25 +7,26 @@
 | Ehtimol | past: 54 arizadan 9 tasi to'liq, bittasi qisman yutgan |
 | Baho | ikkinchi baho: 67 ball (75 kerak); matn tuzatildi; egasi ma'lumoti va yetakchi roziligi bilan ≈ 81–85 (baholovchi hisobi) |
 
-**Taxminiy sonlar:** matnda 19 ta TAXMIN belgili son bor, ular o'ylab topilgan namuna. Yuborishdan oldin [jadvalga](../../tashkilot/aniq-malumotlar.md) aniqlarini yozasiz.
+**Sonlar:** tekshirilmaganlari matndan olindi; aniqlarini [jadvalga](../../tashkilot/aniq-malumotlar.md) yozing.
 
-**Loyiha:** 7 oyda Toshkent viloyatidagi 90 kichik tadbirkor (kamida 45 ayol) sun'iy intellektni tekshirib ishlatishni o'rganadi, 60 biznesda vosita ishlaydi.
+**Loyiha:** 7 oyda viloyatdagi 90 kichik tadbirkor (45+ ayol) sun'iy intellektni o'rganadi.
 
-**Arizachi — Latviya tashkiloti, u hali yo'q.** Birinchi nomzod: Baltic Education and Development Centre (O'zbekistonda loyihasi bor). Kelishuv yo'q.
+**Arizachi Latviyadan bo'ladi, hali yo'q.** Birinchi nomzod: Baltic Education and Development Centre. Kelishuv yo'q.
 
-**Arizaning o'zbekcha matni:** [o'qish nusxasi](11-ozbekcha-nusxa.md). Imzo qo'yishdan oldin shuni o'qing: boshida nimani va'da qilayotganingiz jadvalda.
+**Arizaning o'zbekcha matni:** [o'qish nusxasi](11-ozbekcha-nusxa.md).
 
 ## 11-yanvargacha
 
 - Sizdan: kovorking sonlari, jadvalning 13–15-qatorlari (+2 ball), ustavdagi inglizcha nom (03, 3-bo'lim); kim, qaysi tilda gaplashadi (03, 8-bo'lim); 2028-yil apreldagi so'rovga rozilik (07, +0,5).
-- 4–8-yanvar: siz yoki xodimingiz o'n tadbirkorga besh savol beradi (09), javobi 03, 4.1 ga (+1).
-- **11-yanvar:** to'rt nomzodga [xat](10-kuzatuv-xati.md) va [taklif](02-konsept-nota.md) (PDF), manzil rasmiy saytidan. Yuborilmagan.
+- 5–6-yanvar: xodim o'n tadbirkorga besh savol beradi (09), javobi 03, 4.1 ga (+1).
+- 8-yanvargacha: ingliz yoki rus tilida aloqa qiladigan xodim tayinlanadi; nizom va oldingi g'oliblar o'qiladi; PDF va to'rt rasmiy manzil.
+- **11-yanvar:** to'rt nomzodga [xat](10-kuzatuv-xati.md) va [taklif](02-konsept-nota.md) (PDF). Yuborilmagan.
 
 ## Keyin
 
-- **29-yanvar:** suhbat. **5-fevral:** yozma rozilik.
+- **20-yanvar:** eslatma. **29-yanvar:** suhbatning oxirgi kuni. **5-fevral:** yozma rozilik, bo'lmasa to'xtaymiz.
 - **E'lon chiqsa:** 14 kunda tayyormiz ([reja](06-ish-rejasi.md)).
-- **Zaxira** (sherik topilmasa yoki tanlov chiqmasa): yozgi tayyorgarlik safari granti, arizachi yana Latviyadan, loyiha 2028-yilga; 2027-yilgisi taxmin.
+- **Zaxira** (sherik yoki tanlov bo'lmasa): yozgi safar granti, loyiha 2028-yilga (taxmin).
 
 ## Sizdan kerak, 5-fevralgacha
 
@@ -34,11 +35,10 @@
 3. 03, 5-bo'lim: maslahatchi beradigan tashkilotlar (+0,5).
 4. 03, 10-bo'lim: Nurafshondagi xona (+0,5).
 5. 03, 12-bo'lim: yurist javobi (+0,5), rad etilgan xarajat qarori.
-6. Qolgan bo'sh joylar, ball qo'shmaydi: 03, 10–12 va 15-bo'lim; 05; 10.
 
 ## Zaif joylari
 
 - Yetakchi yo'q; roziligi va eksperti +4 ball.
-- Nizom o'qilmagan: sherikka pul o'tkazish noma'lum. Adliya kelishuvi 45 kun.
+- Nizom o'qilmagan. Adliya kelishuvi 45 kun.
 - «Ijtimoiy va iqtisodiy rivojlanish» mavzusi — taxminimiz.
-- Kichik biznes, xorijiy grant tajribasi hujjatlashtirilmagan.
+- Kichik biznes va xorijiy grant tajribasi yo'q (hujjatda).

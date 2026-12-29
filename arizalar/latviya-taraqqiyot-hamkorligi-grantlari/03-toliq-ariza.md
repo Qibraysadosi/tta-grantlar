@@ -47,14 +47,14 @@ The 2026 announcement named no separate themes for Uzbekistan. That year 54 appl
 | Holder | UZTIRA's Tashkent region branch; one of eight applications was supported [7] |
 | Decision | No. 01-10/90 of 19 August 2026, Parliamentary Commission managing the Public Fund for Support of Civil Society Institutions |
 | Done so far | agreements signed with the local administration (hokimlik) and the NGO and Friendship House; opening ceremony on 29 September 2026; about ten proposals received from NGOs |
-| Results | [TAXMIN 150 · kovorking_odam] people and [TAXMIN 12 · kovorking_tashkilot] organisations have used the centre; seminars held: [TAXMIN 6 · kovorking_seminar]. [EGASI TO'LDIRADI: end date, whether the final report has been accepted, whether the centre is open today] |
+| Results | Figures on the use of the centre will be sent once they have been checked against our records. [EGASI TO'LDIRADI: end date, whether the final report has been accepted, whether the centre is open today] |
 
 **What a lead should know before choosing us**
 
 - *No record in this field.* We cannot document a project for small businesses or an AI course run by UZTIRA itself. The lead's expert and the trainers have to bring that experience. Nor can we document a foreign grant, so the lead should check our results and expenses every month.
 - *The order went to the branch.* Is the branch a separate legal entity: [EGASI TO'LDIRADI: yes or no]. If it is, the order may count as the branch's experience and not the association's.
 - *Earlier grants:* [EGASI TO'LDIRADI: donor, year, amount; or "none"].
-- *Size:* UZS [TAXMIN 60 · byudjet_2024] million in 2024, UZS [TAXMIN 90 · byudjet_2025] million in 2025 and UZS [TAXMIN 430 · byudjet_2026] million in 2026 (including the state order); paid staff: [TAXMIN 3 · xodimlar_soni].
+- *Size:* annual income for 2024–2026 (2026 includes the state order) and the number of paid staff will be sent once they have been checked against our records.
 - *Our nine internal policies are drafts* (among them finance, procurement, conflict of interest, safeguarding and personal data). None had been approved by 22 December 2026. Approval date: [EGASI TO'LDIRADI: date, before the application].
 
 **Is our part in proportion?** The state order came to about €6,580 a month over four months. Our part would average about €3,780 a month over 5.5 paid months, and its total is smaller than the order's. This shows scale only. It does not prove that we can report by the Ministry's rules, so we ask the lead for its templates before the first payment.
@@ -192,7 +192,7 @@ The targets are assumptions, and the 24 in R6 is the weakest of them. We found n
 | Ten advisers | 378 hours together: 108 in class, 270 at businesses | practical help | section 5 |
 | Independent expert | 12 days | marks tests, visits nine businesses, checks records | no link to UZTIRA, its chair or the trainers |
 
-Posts will be filled through an open notice. People already identified: [EGASI TO'LDIRADI: role and current post of each; or "to be recruited"]. Years of experience: component manager [TAXMIN 4 · rahbar_tajriba] (managing projects), coordinator [TAXMIN 3 · koordinator_tajriba], accountant [TAXMIN 6 · hisobchi_tajriba], lead trainer [TAXMIN 4 · trener_tajriba] (teaching). The chair has no paid role.
+Posts will be filled through an open notice. People already identified: [EGASI TO'LDIRADI: role and current post of each; or "to be recruited"]. Years of experience of the component manager, coordinator, accountant and lead trainer will be sent once they have been checked against our records. The chair has no paid role.
 
 ## 10. Inclusion, safety and data
 
@@ -212,7 +212,7 @@ UZTIRA's chair, Shohrux Yerjanov, runs or is linked to vocational training centr
 - the grant will pay no rent to UZTIRA, its branch or a linked centre;
 - a person who works for a linked centre may be hired only if the link is declared and the lead agrees in writing.
 
-Board members: [TAXMIN 5 · boshqaruv_soni]; with no link to the centres: [TAXMIN 2 · mustaqil_azolar].
+The number of board members, and how many of them have no link to the centres, will be sent once checked against our records.
 
 ## 12. How our part can be paid
 
@@ -293,7 +293,7 @@ Every line, its price and the split by payment route are in the enclosed budget.
 
 Written so that the lead can paste them into the Ministry's form and shorten them. Figures carry their sources in brackets.
 
-**A. The partner.** UZTIRA is a non-profit association in Uzbekistan, registered in 2021 and re-registered in 2022, with a branch in Tashkent region. In August 2026 the branch won a four-month state social order of UZS 340 million (about €26,300), one of eight applications (Public Fund record, ngo.gov.uz, 2026), and on 29 September 2026 it opened a coworking centre for NGOs and young people in Nurafshon. In this project UZTIRA will be responsible for choosing participants, for the courses and the help at businesses, and for data. It has no documented project for small businesses, no AI course of its own and no documented foreign grant. The applicant's expert will therefore review the course and train the advisers, and the applicant will check the partner's results and expenses every month. Use of the coworking centre since it opened: [TAXMIN 150 · kovorking_odam] people, [TAXMIN 12 · kovorking_tashkilot] organisations, [TAXMIN 6 · kovorking_seminar] seminars.
+**A. The partner.** UZTIRA is a non-profit association in Uzbekistan, registered in 2021 and re-registered in 2022, with a branch in Tashkent region. In August 2026 the branch won a four-month state social order of UZS 340 million (about €26,300), one of eight applications (Public Fund record, ngo.gov.uz, 2026), and on 29 September 2026 it opened a coworking centre for NGOs and young people in Nurafshon. In this project UZTIRA will be responsible for choosing participants, for the courses and the help at businesses, and for data. It has no documented project for small businesses, no AI course of its own and no documented foreign grant. Figures on the use of the centre will be sent once they have been checked against our records.
 
 **B. The need in the partner country.** Small firms in Uzbekistan seldom train: 14.2% of those surveyed in 2024 offered formal training, against 19.3% of all firms surveyed and 36.2% in Europe and Central Asia. A woman was the top manager in 12.3% of the firms surveyed (World Bank Enterprise Surveys, 2025; registered private firms with at least five employees). As 90% of the population used the internet in 2024 (World Bank, 2026), we see the gap less in access than in checking and using what an AI tool returns. Uzbekistan's AI strategy to 2030 includes raising people's AI skills (President's Resolution No. PQ-358, 2024), and a free state programme works online (Ministry of Digital Technologies, 2026). The project will add what an online course cannot give: a trainer in the room and help at the workplace.
 

@@ -84,14 +84,14 @@ Eng ko'p summa — 88 mln so'm (203-son qaror); o'z hissa va ma'muriy ulush cheg
 | [Vazirlikka K01](../tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md) | Toshkent shahrida vaucher olgan 80 ishsizga hamrohlik, 245 886 000 so'm; ichida nogironligi bor 8 kishiga tarjimon va vosita ham bor | organ va shahar bitta: **ikkalasidan faqat bittasi topshiriladi** |
 | [Yaponiya «Kusanone»](../yaponiya-elchixonasi-kusanone/00-xulosa-uz.md) | 10 o'rinli xona jihozi, pandus, hojatxona, 26 587 dollar; ish haqi, tarjimon, yo'lkira yo'q | bu yerda xona, jihoz va ta'mir yo'q; yordamchi vosita satri ham shu sababli olinmadi |
 | [Awesome Foundation](../awesome-foundation/00-xulosa-uz.md) | imo-ishora tilida to'rtta sun'iy intellekt darsi, 1 000 dollar | bu yerdagi uch video nafaqa va mehnat huquqi haqida |
-| [Hokimlikka K04](../tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) | Nurafshondagi kovorking | mavzu va hudud boshqa; bir xodim ikkalasida ishlasa, jami bir stavkadan oshmaydi |
+| [Hokimlikka K04](../tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) | Nurafshondagi kovorking | mavzu va hudud boshqa; 28-fevralgacha faqat bittasi topshiriladi; bir xodim ikkalasida ishlasa, jami bir stavkadan oshmaydi |
 | 341-son qaror va vaucher | markazga kurs puli | kurs, sinf, o'qituvchi bu byudjetda yo'q |
 
 Shtat soni, koordinator va buxgalter nomzodlari tajribasi, kovorking natijalari va mustaqil a'zolar soni (03, 11-maydon, 5.1, 5.3, 5.4): taxminiy, aniqlanadi.
 
 ## Vazirlikdan so'raladi
 
-Olti savol 10-fayldagi 1-xatda. Shartnoma oldidan yana: imzo va muhr tartibi; oldindan to'lovga chegara; loyihaning davom etgani (3-ilova, 5-mezon) qaysi hujjat bilan tasdiqlanadi; video va ochiq hisob «tadbir» deb sanaladimi.
+Mablag' savoli K01 ning 10-faylidagi umumiy 1-xatda, shu taklifga xos besh savol 10-faylda. Shartnoma oldidan yana: imzo va muhr tartibi; oldindan to'lovga chegara; loyihaning davom etgani (3-ilova, 5-mezon) qaysi hujjat bilan tasdiqlanadi; video va ochiq hisob «tadbir» deb sanaladimi.
 
 ## Yuristga savollar
 
@@ -133,15 +133,15 @@ Quyidagi fayllardan 2026-12-29 da ko'chirildi. Birinchi qatordagi «LOYIHA / DRA
 - 05, 1-izoh: vaucher narxiga yo'lkira kirishi va yo'lkira, hamroh xarajati buyurtmaga to'g'ri kelishi tasdiqlanmagan. Vazirlikdan.
 - 05, 5-izoh: hamroh va yo'lkira pulidan daromad solig'i ushlanishi tasdiqlanmagan. Buxgalter va soliq organidan.
 - 10, boshi: faqat tashkilot rahbari o'zi yuboradi; aloqa ma'lumoti faqat topshiriladigan nusxaga.
-- 10, egasi uchun: vazirlikka bitta so'rov xati yetadi. 1-xat yuborilsa, tashabbusli-loyiha-davlat-organi-k01 to'plamidagi so'rov xati alohida yuborilmaydi (6-savol uning pul savolini ham so'raydi). Javobga qarab ikki taklifdan bittasi topshiriladi.
+- 10, egasi uchun: vazirlikka bitta so'rov xati yuboriladi — tashabbusli-loyiha-davlat-organi-k01 to'plamidagi 1-xat (ikkala mavzu birga). Javobga qarab ikki taklifdan bittasi topshiriladi.
 - 10, egasi uchun: xatdagi «yo'llanma ham bermaydi» degan gap sizning qaroringizga bog'liq (00, «Sizdan kerak», 6-band); rozi bo'lmasangiz, yuborishdan oldin o'zgartiring.
-- 10: 1-xat birinchi yuboriladi, 2-xat faqat mablag' tasdiqlangach.
+- 10: avval umumiy so'rov, «bor» javobidan keyin qo'shimcha savollar, so'ng 2-xat.
 
 ## Yozuvchining taxminlari
 
 - **Hudud — Toshkent shahri:** vaucher shu yerda sinalgan, viloyatda ishlayotgani o'qilgan matnda ko'rinmadi. Hamkor tashkilot viloyatda bo'lsa, 2.1- va 2.2-bandlar o'zgaradi.
 - **Rais bilan bog'liq markazlarga yo'llanma berilmaydi.** Bu — yozuvchining tanlovi: yo'naltirish loyihasida eng katta shubha shu. Muqobili — ularni uchinchi, bog'liqligi yozilgan variant sifatida ko'rsatish; unda uch markaz va ulush nazorati kerak. Egasi hal qiladi.
-- **Boshlanish — 2027-yil may:** xat yanvarda, javob fevralda, taklif martda, shartnoma aprelda.
+- **Boshlanish — 2027-yil may:** xat 15-yanvarda, javob 19-fevralgacha, taklif 28-fevralgacha, shartnoma aprelda.
 - **Sonlar:** 30 → 24 → 15 → 10 → 8. [K02 konsepsiyasidagi](../../konsepsiyalar/K02-nogironligi-bor-yoshlar-raqamli-kasb.md) ulushlarga yaqin (tugatish uchdan ikki, daromad uchdan bir); kurs uch oy, 40 kun, 120 soat.
 - **Narx:** hamroh (kuniga 45 000 so'm) va tengdosh maslahatchi (soatiga 42 000 so'm) [narxlar jadvalida](../../shablonlar/narxlar.md) yo'q, hisobi 05 da.
 

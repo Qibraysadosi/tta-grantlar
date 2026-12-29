@@ -31,7 +31,8 @@ Our own dates, set on 29 December 2026. The dates of the 2027 call are assumptio
 
 | Date (2027) | What must be done | Who |
 |---|---|---|
-| 4–8 January | five questions to ten owners; the 2026 regulations and questions and answers read by 4 January | UZTIRA |
+| 5–6 January | five questions to ten owners | staff member |
+| by 8 January | the contact person in English or Russian is appointed; the 2026 regulations, questions and answers and the earlier winners are read (a one-page note in Uzbek); the PDF of the offer and the four official addresses are ready | UZTIRA |
 | 11 January | letters to four Latvian organisations; reminder on 20 January | UZTIRA's chair |
 | 29 January; 5 February | first call; written yes | lead, UZTIRA |
 | about 12 February (assumption) | the call opens; its terms are checked within three days | lead, UZTIRA |
@@ -39,6 +40,8 @@ Our own dates, set on 29 December 2026. The dates of the 2027 call are assumptio
 | about 10 March (assumption) | the lead submits, five days before the deadline | lead |
 | about 22 May (assumption) | results; the agreement is signed by 1 June | lead, UZTIRA |
 | summer (assumption) | **reserve route,** if there is no written yes by 5 February or no main call opens: a Latvian organisation applies for the Ministry's grant for a preparatory visit, announced on 4 August in 2025 [4]; UZTIRA hosts the visit and the application is planned for 2028 | lead, UZTIRA |
+
+**4–8 January is a full week.** One staff member does the groundwork for both this application and the Awesome one: 4 January contacts there; 5–6 January ten interviews; 7 January the chair's decisions there; 8 January the PDF and addresses.
 
 ## Key dates
 

@@ -4,12 +4,20 @@
 
 ## Shartnomagacha
 
+**Sanalar (to'rt to'plamda bir xil, o'z rejamiz):** 12-yanvar, seshanba — qo'ng'iroq ([qo'ng'iroq matni](../../hisobot/YANVAR-QONGIROQLARI.md)); 15-yanvar, juma — yozma so'rov; 29-yanvar, juma — javob bo'lmasa qayta qo'ng'iroq; 19-fevral, juma — to'xtash: yozma «mablag' bor» javobi yoki qabul qilingan «Hamkorlik maydoni» hisoboti bo'lmasa, taklif topshirilmaydi, mavzu mart oyida 2028-yil ijtimoiy buyurtmasiga beriladi.
+
+28-fevralgacha faqat bitta taklif topshiriladi. Bir mazmundagi loyiha ikki organga berilmaydi. Organ «boshqasiga o'tkazing» desa, avvalgisini yozma qaytarib olib, keyin yuboramiz. Har xatda boshqa topshirilgan taklif aytiladi.
+
+Yanvar–fevraldagi qo'ng'iroq va xatlarga to'rt to'plam bo'yicha bitta mas'ul: [EGASI TO'LDIRADI: kim]; 341-son subsidiya koordinatori emas.
+
+Bu to'plamda 15-yanvarda faqat so'rov xati yuborilishi mumkin. Taklif, sinov, hamkor va narx ishlari K04 yoki K01 bo'yicha qarordan keyin boshlanadi.
+
 | Qadam | Kim | Muddat |
 |---|---|---|
-| So'rov xati | assotsiatsiya rahbari | 2027-yil yanvar |
-| 6 o'qituvchi bilan sinov, hamkor, narx takliflari, boshqaruv qarori | assotsiatsiya | yanvar |
-| Taklif (mablag' tasdiqlansa) | assotsiatsiya rahbari | fevral boshi |
-| Kengash bahosi: 10 ish kuni | vazirlik | fevral–mart |
+| So'rov xati | assotsiatsiya rahbari | 2027-yil 15-yanvar |
+| 6 o'qituvchi bilan sinov, hamkor, narx takliflari, boshqaruv qarori | assotsiatsiya | K04 yoki K01 bo'yicha qarordan keyin; fevral oxiri – mart |
+| Taklif (mablag' tasdiqlansa) | assotsiatsiya rahbari | qarordan keyin, mart (taxmin) |
+| Kengash bahosi: 10 ish kuni | vazirlik | mart–aprel |
 | Shartnoma: 10 ish kuni | ikki tomon | aprel oxirigacha |
 
 Texnikumlar ro'yxati shartnomagacha vazirlik bilan kelishiladi, may oyida faqat o'qituvchi arizalari va trener tanlovi qoladi. Bu davr xarajati byudjetga kirmaydi.

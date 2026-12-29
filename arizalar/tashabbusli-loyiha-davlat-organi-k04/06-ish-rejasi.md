@@ -4,13 +4,19 @@ Taklifga 3-ilova. 1-oy — shartnoma kuchga kirgandan keyingi birinchi oy; misol
 
 ## Shartnomagacha
 
+**Sanalar (to'rt to'plamda bir xil, o'z rejamiz):** 12-yanvar, seshanba — qo'ng'iroq ([qo'ng'iroq matni](../../hisobot/YANVAR-QONGIROQLARI.md)); 15-yanvar, juma — yozma so'rov; 29-yanvar, juma — javob bo'lmasa qayta qo'ng'iroq; 19-fevral, juma — to'xtash: yozma «mablag' bor» javobi yoki qabul qilingan «Hamkorlik maydoni» hisoboti bo'lmasa, taklif topshirilmaydi, mavzu mart oyida 2028-yil ijtimoiy buyurtmasiga beriladi.
+
+28-fevralgacha faqat bitta taklif topshiriladi. Bir mazmundagi loyiha ikki organga berilmaydi. Organ «boshqasiga o'tkazing» desa, avvalgisini yozma qaytarib olib, keyin yuboramiz. Har xatda boshqa topshirilgan taklif aytiladi.
+
+Yanvar–fevraldagi qo'ng'iroq va xatlarga to'rt to'plam bo'yicha bitta mas'ul: [EGASI TO'LDIRADI: kim]; 341-son subsidiya koordinatori emas.
+
 | Qadam | Muddat | Kim |
 |---|---|---|
 | Birinchi buyurtma hisoboti topshiriladi va qabul qilinadi | taklifdan oldin | viloyat bo'linmasi, hokimlik |
-| Hokimlikda byudjetdan tashqari mablag' borligi aniqlanadi | og'zaki — taklifdan oldin, yozma — shartnomagacha | assotsiatsiya raisi |
+| Hokimlikda byudjetdan tashqari mablag' borligi aniqlanadi | qo'ng'iroq 12-yanvar; yozma so'rov 15-yanvar; yozma javob 19-fevralgacha | assotsiatsiya raisi |
 | Viloyatda ro'yxatdan o'tgan NNTlar soni adliya organidan so'raladi | taklifdan oldin | assotsiatsiya |
 | Boshqaruv organi taklifni ma'qullaydi | taklifdan oldin | boshqaruv organi |
-| Taklif va ilovalar topshiriladi | muddat ko'rsatilmagan | assotsiatsiya raisi |
+| Taklif va ilovalar topshiriladi | 28-fevralgacha (o'z rejamiz; nizomda muddat ko'rsatilmagan) | assotsiatsiya raisi |
 | Jamoatchilik kengashi baholaydi | 10 ish kuni (30⁴-band) | kengash |
 | Mutaxassislar tanlanadi: koordinator — ochiq e'lon va komissiya orqali, qolganlari — kamida uch nomzoddan | shartnomagacha | assotsiatsiya |
 | Pul qaytarish manbasi tasdiqlanadi | shartnomagacha | boshqaruv organi |

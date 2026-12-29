@@ -10,7 +10,7 @@ Taklifga 6-ilova. 1–6-qatorlar nizomning 30³-bandidan, qolgani taklifni kucha
 | 4 | Ustav, hamma o'zgartirishlari bilan | majburiy | nusxa | noma'lum | egasida; nogironlik yoki ijtimoiy himoya maqsadi va hudud tekshiriladi |
 | 5 | Soliq qarzi yo'qligi haqida ma'lumotnoma | majburiy | topshirish oldidan yangisi | noma'lum | soliq organi |
 | 6 | Ishga joylashtirish xizmatiga litsenziya yoki ruxsatnoma | kerak bo'lsa | nusxa | noma'lum | kerakligini yurist aytadi (01) |
-| 7 | Vazirlikning mablag' va miqdor haqidagi yozma javobi | o'zimiz qo'ygan shart | xat | hali olinmagan | so'rov xati — 10-fayl |
+| 7 | Vazirlikning mablag' va miqdor haqidagi yozma javobi | o'zimiz qo'ygan shart | xat | hali olinmagan | umumiy so'rov xati — K01 to'plami, 10-fayl |
 | 8 | Hamkor tashkilotning xati: Loyiha kengashiga a'zo, maslahatchiga nomzod, e'lon | o'zimiz qo'ygan shart | blankda, imzolangan | hali olinmagan | [xat namunasi](../../tashkilot/namunalar/02-qollab-quvvatlash-xati.md), 2- va 4-bandlar |
 | 9 | Raisning bayonoti: qaysi markazlar bilan bog'liqligi, ularga yo'llanma berilmasligiga roziligi | ixtiyoriy | imzolangan | hali olinmagan | [siyosat loyihasi](../../tashkilot/siyosatlar/02-manfaatlar-toqnashuvi.md), 5-ilova |
 | 10 | Boshqaruv organi bayonnomasi: taklif, qaytarish manbasi, mustaqil mutaxassis bo'yicha raissiz qaror | ixtiyoriy | imzolangan | hali olinmagan | [bayonnoma namunasi](../../tashkilot/namunalar/03-boshqaruv-organi-bayonnomasi.md) |

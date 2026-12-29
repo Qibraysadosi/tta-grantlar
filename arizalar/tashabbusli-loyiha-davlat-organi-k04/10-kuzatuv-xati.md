@@ -1,6 +1,21 @@
-# Toshkent viloyati hokimligiga xat
+# Toshkent viloyati hokimligiga xatlar: avval so'rov, keyin taklif
 
 > **LOYIHA — YUBORILMAGAN.**
+
+> Sanalar (o'z rejamiz): 12-yanvar qo'ng'iroq ([qo'ng'iroq matni](../../hisobot/YANVAR-QONGIROQLARI.md)), 15-yanvar yozma so'rov, 29-yanvar javobsiz bo'lsa qayta qo'ng'iroq, 19-fevral to'xtash: yozma «mablag' bor» javobi yoki qabul qilingan «Hamkorlik maydoni» hisoboti bo'lmasa, taklif topshirilmaydi, mavzu mart oyida 2028-yil ijtimoiy buyurtmasiga beriladi.
+
+## 1-xat. So'rov
+
+**Kimga:** Toshkent viloyati hokimligiga
+**Mavzu:** tashabbusli loyiha uchun mablag' va kengash haqida
+
+UZTIRA 135-son nizom bo'yicha «Hamkorlik maydoni» mavzusida tashabbusli loyiha tayyorlamoqda. Yozma bildirishingizni so'raymiz: 2027-yilda buning uchun byudjetdan tashqari mablag' bormi; jamoatchilik kengashi takliflarni qachon va qaysi shaklda qabul qiladi; mas'ul qaysi bo'lim?
+
+Bu xat ariza emas.
+
+Sana, raqam, imzo: [EGASI TO'LDIRADI: yuborish kuni, chiquvchi raqam, rais imzosi]
+
+## 2-xat. Taklifni topshirish (mablag' yozma tasdiqlangach)
 
 [EGASI TO'LDIRADI: sana va chiquvchi raqam]
 
@@ -20,9 +35,11 @@ So'ralgan summa — 240 964 000 so'm (TAXMINIY). Pul to'rt bosqichda, har chorak
 
 Uch holatni ochiq ma'lum qilamiz. Birinchi buyurtmani assotsiatsiyaning Toshkent viloyati bo'linmasi olgan; yangi shartnomani assotsiatsiyaning o'zi imzolaydi va hokimlik oldida o'zi javob beradi (taklif). Birinchi buyurtmaning yakuniy hisoboti qabul qilingan sana: [EGASI TO'LDIRADI: sana]; yangi shartnoma faqat shundan keyin boshlanadi. Assotsiatsiya raisi bir nechta o'quv markazi bilan bog'liq, bu markazlar loyihadan pul olmaydi.
 
-Nizomning 30⁵-bandida bunday shartnoma uchun pul manbasi sifatida davlat organining byudjetdan tashqari mablag'i aytilgan, boshqa manba ko'rsatilmagan. Hokimlikda shunday mablag' bor-yo'qligini yozma bildirishingizni so'raymiz. Yakuniy natija past baholansa, nizom bo'yicha pulning 50 foizi qaytarilishini bilamiz.
+Nizomning 30⁵-bandida bunday shartnoma uchun pul manbasi sifatida davlat organining byudjetdan tashqari mablag'i aytilgan, boshqa manba ko'rsatilmagan. Bunday mablag' borligi haqidagi yozma javobingizga asosan murojaat qilyapmiz: [EGASI TO'LDIRADI: javob xatining sanasi va raqami]. Yakuniy natija past baholansa, nizom bo'yicha pulning 50 foizi qaytarilishini bilamiz.
 
-Kengash yig'ilishi kuni va hokimlikdagi mas'ul xodim haqida ham xabar berishingizni so'raymiz. Savollarga yig'ilishda javob berishga tayyormiz.
+Assotsiatsiyaning boshqa organga bergan taklifi: [EGASI TO'LDIRADI: organ, mavzu, sana yoki «yo'q»]. Bitta xarajat ikki shartnomaga yozilmaydi.
+
+Kengash yig'ilishi kuni va hokimlikdagi mas'ul xodim haqida xabar berishingizni so'raymiz. Savollarga yig'ilishda javob berishga tayyormiz.
 
 **Ilovalar:**
 

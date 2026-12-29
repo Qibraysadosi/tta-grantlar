@@ -56,7 +56,13 @@ Mavzu, yangi atamalar uchun qaysi imo-ishora ishlatilishi, yollash va byudjet o'
 Donordan pulni yuborishdan oldin bizga yozishi so'raladi. Kim, qancha va nima uchun berayotgani haqida qisqa yozma tasdiq ham kerak bo'ladi.
 
 ### Kichik maydonlar uchun qisqa javoblar
-Har savolga 280 belgigacha qisqa variant tayyor.
+Har savolga 280 belgigacha qisqa variant tayyor:
+
+1. [Rahbarning o'z gapi.] Karlar tayyorlaydigan 4 ta uch daqiqalik imo-ishora videosi: nutqdan matn, SI yordamchisi, onlayn xavfsizlik, mijozga birinchi xabar. Bepul, subtitrli.
+2. Toshkent va atrofidagi 18–30 yoshli kar va zaif eshituvchilar, boshqa viloyatlar karlari. 11 kar haq oladi. 3 oyda 300 ko'rish va sinab ko'rgan 20 tomoshabinga umid qilamiz.
+3. Haq oladigan kar rahbar ikki kar boshlovchini tanlaydi. Tashkilotimiz shartnoma va pulni yuritadi. Ta'lim assotsiatsiyasi UZTIRA hujjat va fayllarda yordam beradi, boshqarmaydi, grantdan pul olmaydi.
+4. Mavzu, imo-ishora, yollash, byudjet o'zgarishi va tayyorlikni uch kar hal qiladi (3 dan 2 ovoz). Roziligisiz hech narsa chiqmaydi. Eshituvchilar maslahat beradi, ovoz bermaydi. Kanal ularniki.
+5. 11 karga haq $473; tarjimon $174; video, montaj, subtitr $149; fakt tekshiruvi $33; yo'l $29; ijtimoiy soliq $82; bank, kurs, qayta sinov $60. Bu taxmin. Pul yuborishdan oldin bizga yozing.
 
 ### Kar yetakchi o'z nomidan ariza bersa
 3 va 4-javob almashtiriladi: yetakchi shartnomalarni o'zi imzolaydi va sarfni ko'rsatadi; UZTIRA'ning ovozi yo'q. Pulni jismoniy shaxs qanday olishi va soliq tekshiriladi.

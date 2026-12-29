@@ -56,7 +56,17 @@ Bu fayl yanvar–aprel oylariga mo'ljallangan 10 ta inglizcha xatning o'zbekcha 
 | «Laiks Jauniešiem» (yoshlar) | 2026-yilda Latviya Tashqi ishlar vazirligi sizning Gruziyada yoshlar va raqamli ta'lim bo'yicha loyihangizni moliyalashtirdi; bizning rejamizda 90 o'rindan kamida 30 tasi 18–30 yoshli biznes egalari uchun. |
 | «Centrs MARTA» (ayollar) | 2026-yilda Latviya Tashqi ishlar vazirligi sizning Ukrainada ayollar va bolalar uchun loyihangizni moliyalashtirdi; bizning rejamizda o'rinlarning kamida yarmi kichik biznes yuritayotgan ayollar uchun. |
 
-**Faylda yana:** javob bermaganlarga 20-yanvardagi eslatma va zaxira xat bor (nomzod «bu yil emas» desa yoki asosiy tanlov ochilmasa, 2027-yil yozida tayyorgarlik safarini taklif qiladi). Ular bu yerda tarjima qilinmagan.
+**20-yanvar, javob bermaganlarga eslatma:**
+
+> Hurmatli janob yoki xonim, 11-yanvarda 2027-yilgi taraqqiyot hamkorligi granti tanloviga qo'shma ariza haqida yozgan edim. Qiziq bo'lmasa, bir qator yetadi, boshqa yozmayman. Qiziq bo'lsa, 29-yanvargacha 30 daqiqa gaplashsak, birga rejalashga ulguramiz. Shohrux Yerjanov, UZTIRA
+
+**Zaxira xat (nomzod «bu yil emas» desa yoki asosiy tanlov ochilmasa):**
+
+> Javobingiz uchun rahmat. Kichikroq birinchi qadam bo'lishi mumkin. 2025-yil avgustda vazirlik Latviya tashkilotlari hamkor davlatga borib, keyingi yil arizasini tayyorlashi uchun tanlov ochgan, O'zbekiston ustuvorlar qatorida edi. 2027-yil yozida takrorlansa, shunday safarni ko'rib chiqasizmi? Sizni Toshkent viloyatida qabul qilib, 2028-yil arizasini birga tayyorlaymiz. Shohrux Yerjanov, UZTIRA
+
+**Javob kelsa** (ingliz yoki rus tilida aloqa qiladigan xodim 8-yanvargacha tayinlanadi; inglizchasi [10-faylda](latviya-taraqqiyot-hamkorligi-grantlari/10-kuzatuv-xati.md)):
+- «Ha»: «Rahmat. Shu vaqtda gaplashamizmi? Hamkasbim tarjimada yordam beradi. To'rt tashkilotga yozganmiz, tanlovimizni aytamiz.»
+- «Yo'q»: «Javobingiz uchun rahmat, omad tilaymiz.»
 
 **Yuborishdan oldin:**
 - Sana, e-mail va telefonni yozing; o'zgaradigan gapni to'g'ri tashkilotga qo'ying.

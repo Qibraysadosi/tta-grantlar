@@ -1,6 +1,6 @@
 # Application answers: In Our Hands
 
-> Status: DRAFT, not submitted. The name of the sign language is still to be confirmed with the deaf lead [TEKSHIRILSIN].
+> Status: DRAFT, not submitted. The deaf lead still confirms the name of the sign language.
 
 | Field | Text to paste |
 |---|---|

@@ -50,7 +50,7 @@ The component manager, the trainers, the independent expert and the lead's exper
 
 Owners will sign a consent form that says what is collected, why and for how long. Tests will carry codes, not names. Lists, tests and photographs will never be loaded into an AI service. Names and phone numbers will stay with UZTIRA for as long as the grant contract requires and will then be deleted; those of applicants who get no place will be deleted after six months. The lead will receive totals and only those stories for which there is written consent; original lists will be shown only to the project's auditor, the Ministry or an authority entitled to see them by law.
 
-## Annex: five questions for ten owners, 4–8 January 2027
+## Annex: five questions for ten owners, 5–6 January 2027
 
 Purpose: to see whether owners would come before anyone writes an application. By phone or in person, about seven minutes each. At least five women and five owners from outside Nurafshon; nobody linked to UZTIRA. Names are not written down: only sex, age group, town and number of workers.
 

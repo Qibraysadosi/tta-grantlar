@@ -6,18 +6,24 @@ Rejada dars, sinf va imtihon yo'q: ularni markaz davlat puliga qiladi. Vaucher b
 
 ## Shartnomagacha
 
+**Sanalar (to'rt to'plamda bir xil, o'z rejamiz):** 12-yanvar, seshanba — qo'ng'iroq ([qo'ng'iroq matni](../../hisobot/YANVAR-QONGIROQLARI.md)); 15-yanvar, juma — yozma so'rov; 29-yanvar, juma — javob bo'lmasa qayta qo'ng'iroq; 19-fevral, juma — to'xtash: yozma «mablag' bor» javobi yoki qabul qilingan «Hamkorlik maydoni» hisoboti bo'lmasa, taklif topshirilmaydi, mavzu mart oyida 2028-yil ijtimoiy buyurtmasiga beriladi.
+
+28-fevralgacha faqat bitta taklif topshiriladi. Bir mazmundagi loyiha ikki organga berilmaydi. Organ «boshqasiga o'tkazing» desa, avvalgisini yozma qaytarib olib, keyin yuboramiz. Har xatda boshqa topshirilgan taklif aytiladi.
+
+Yanvar–fevraldagi qo'ng'iroq va xatlarga to'rt to'plam bo'yicha bitta mas'ul: [EGASI TO'LDIRADI: kim]; 341-son subsidiya koordinatori emas.
+
 | Qadam | Kim | Qachon (taxmin) |
 |---|---|---|
-| Vazirlikdan mablag', miqdor, sonlar va vaucher sharti so'raladi | assotsiatsiya rahbari | 2027-yil 15-yanvargacha |
-| Hamkor tashkilot bilan uchrashuv, yozma rozilik | assotsiatsiya rahbari | yanvar–fevral |
-| Vazirlik javobi | vazirlik | fevral o'rtasigacha kutiladi, aniq muddati noma'lum |
+| Umumiy so'rov xati ([K01, 1-xat](../tashabbusli-loyiha-davlat-organi-k01/10-kuzatuv-xati.md)); miqdor, sonlar va vaucher sharti «bor» javobidan keyin | assotsiatsiya rahbari | 2027-yil 15-yanvar |
+| Hamkor tashkilot bilan uchrashuv, yozma rozilik | assotsiatsiya rahbari | «mablag' bor» javobidan keyin, 19-fevralgacha |
+| Vazirlik javobi | vazirlik | 19-fevralgacha kutiladi, aniq muddati noma'lum |
 | Narx takliflari, nomzodlar, qaytarish manbasi, yurist javobi, boshqaruv organi qarori | assotsiatsiya | fevral |
-| Taklif topshiriladi | assotsiatsiya rahbari | mart boshi, faqat mablag' tasdiqlangan bo'lsa |
-| Jamoatchilik kengashi baholaydi | vazirlik | 10 ish kuni (nizom, 30⁴-band): bayramlar bilan mart oxirigacha |
+| Taklif topshiriladi | assotsiatsiya rahbari | 28-fevralgacha, faqat mablag' yozma tasdiqlangan bo'lsa |
+| Jamoatchilik kengashi baholaydi | vazirlik | 10 ish kuni (nizom, 30⁴-band): bayramlar bilan mart o'rtasigacha (taxmin) |
 | Shartnoma tuziladi | vazirlik va assotsiatsiya | 10 ish kuni (31-band): aprel o'rtasigacha |
 | Birinchi to'lov, 1-oy boshlanadi | vazirlik, assotsiatsiya | 3-may |
 
-Bu davr xarajati loyihaga yozilmaydi. Vazirlik javobi martga qolsa, boshlanish iyunga suriladi. Loyiha iyulda yoki undan keyin boshlansa, uchinchi to'lov 2028-yilga o'tishi mumkin: bu holda to'lov tartibi shartnomada qayta kelishiladi.
+Bu davr xarajati loyihaga yozilmaydi. 19-fevralgacha yozma javob kelmasa, taklif topshirilmaydi. Loyiha iyulda yoki undan keyin boshlansa, uchinchi to'lov 2028-yilga o'tishi mumkin: bu holda to'lov tartibi shartnomada qayta kelishiladi.
 
 ## Oylar bo'yicha
 

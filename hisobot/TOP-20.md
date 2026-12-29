@@ -10,7 +10,7 @@ Summa va sanalar fond yozuvlaridan, 2026-yil 22–29-dekabr holati; taxmin bo'ls
 - **15-raqam** — mas'ul, yurist va e'lon 29–30-dekabr; qabul 10-yanvarda, yakshanba kuni ochiladi;
 - **2-raqam** — bitta qo'ng'iroq, 30-dekabr yoki 4-yanvar;
 - **12-raqam** — qaror, 5-yanvar, seshanba; ehtimoli endi past;
-- **1-raqam** — bitta savol, 8-yanvar, juma;
+- **1-raqam** — [beshta idoraga bitta matn](YANVAR-QONGIROQLARI.md), 12-yanvar, seshanba;
 - **13-raqam** — taklif xatlari, 11-yanvar, dushanba;
 - **«Kelajak kasblari»** (B bo'lim) — markazning arizasi, 15-yanvar, juma (o'zimiz qo'ygan sana).
 
@@ -52,6 +52,8 @@ Pastda NNT — nodavlat notijorat tashkilot. Buyurtma «yopilgan» degani: yakun
 To'siq: pul organning byudjetdan tashqari mablag'idan beriladi, borligini avval og'zaki bilish kerak. «Hamkorlik maydoni» hisoboti qabul qilinmaguncha topshirilmaydi. Yakuniy baho past chiqsa, pulning yarmi qaytariladi: hokimlik loyihasida 120 mln so'mcha (TAXMINIY). Kerak: kovorking natijalari, buyurtma yopilgani haqida hujjat, ustav, guvohnoma, soliq ma'lumotnomasi. [Yozuv](../fondlar/tashabbusli-loyiha-davlat-organi.md)
 
 Vazirlikda ikkinchi, kichikroq yo'l ham bor. 203-son qaror nogironligi bor odamlar bilan ishlaydigan NNTlarga 88 mln so'mgacha buyurtmani nazarda tutadi. Amalda ishlayotgani tekshirilmagan, [to'plami](../arizalar/bandlik-jamgarmasi-nogironlik-buyurtmasi/00-xulosa-uz.md) tayyor (68 ball). Vazirlikka ikkalasidan bittasi beriladi ([yozuv](../fondlar/bandlik-jamgarmasi-nogironlik-buyurtmasi.md)).
+
+**Yangi, eng yaqin yo'l: Ijtimoiy himoya milliy agentligi (moslik 71 ball).** Agentlik Samarqand viloyatidagi «Inson» ijtimoiy xizmatlar markazlarida IT kurslari uchun nodavlat tashkilotlarga buyurtma e'lon qilgan, bir yilga 1 mlrd 728 mln so'm. E'lonning sanasi va kim yutgani noma'lum, 2027-yil uchun yangisi topilmadi. Shuning uchun tashabbusli loyiha yozildi: Toshkent viloyatining uch markazida nogironligi bor 60 bola va yoshga kompyuter darslari, 297,8 mln so'm (TAXMINIY), [to'plam](../arizalar/ijtimoiy-himoya-inson-markazlari-it/00-xulosa-uz.md), [yozuv](../fondlar/ijtimoiy-himoya-agentligi-buyurtma.md).
 
 **2. «Ayollar daftari» va «Yoshlar daftari» grantlari.** Loyiha bitta mahallada kamida uch ayol yoki uch yoshga ish berishi kerak. Pul kichik, lekin har mahallada alohida g'olib bo'ladi. Ayollar tanlovi 2026-yilda o'tgan va 25 mingdan ortiq loyiha yig'gan. 2027-yil e'loni hali yo'q, muddat nizomdan: ayollarga yanvar oxiri (31-yanvar — yakshanba, amalda 29-yanvar), yoshlarga aprel oxiri. To'siq: qarorda «nodavlat tashkilotlar» deyilgan, NNT alohida aytilmagan. Buni tuman xotin-qizlar bo'limi tasdiqlashi kerak. Shuning uchun to'plam ayolning o'zi ariza berishini tavsiya qiladi: unga pul emas, jihoz beriladi, assotsiatsiya maslahat beradi. To'plam bahosi 71 ball. Kerak: mahalla, uch rozi odam, smeta. [Yozuv](../fondlar/daftar-jamgarmalari-loyiha-grantlari.md)
 
@@ -137,6 +139,6 @@ Hammasida bitta savol ochiq: bular xorijiy mablag'ni kelishish tartibiga tushadi
 
 ## Arizalarimiz qanchalik tayyor
 
-36 ariza to'plamining hammasi mustaqil baholangan: 32 tasi 61–75 ball, to'rttasi 53–59 ball (HundrED, UNESCO-UNEVOC, Toshkent viloyati granti, «Yashil tashabbuslar»). 75 — bizning ichki chegaramiz, donorniki emas. [Hammasi bitta jadvalda](../arizalar/README.md).
+37 ariza to'plamining hammasi mustaqil baholangan: 32 tasi 61–75 ball, beshtasi 53–59 ball (HundrED, UNESCO-UNEVOC, Toshkent viloyati granti, «Yashil tashabbuslar», Ijtimoiy himoya agentligi). 75 — bizning ichki chegaramiz, donorniki emas. [Hammasi bitta jadvalda](../arizalar/README.md).
 
 Qolgan ball ikki narsaga bog'liq: tashkilot haqidagi [sakkizta javob](../SAVOLLAR.md) va har arizaning o'z hujjatlari (markaz majburiyati, hamkor xati, narx takliflari). Nima qilish kerakligi — [15 ta harakat](EGASI-UCHUN.md).

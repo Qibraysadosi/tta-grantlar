@@ -32,7 +32,7 @@ NNT o'z xohishi bilan boshqa hujjat ham qo'shishi mumkin.
 | 17 | «Nurafshon TV» ko'rsatuvi havolasi, 2026-yil 22-sentabr | ixtiyoriy | 5 | chiqqan, havolasi noma'lum | egasida |
 | 18 | Tavsiya xatlari: markazdan foydalangan 2–3 NNTdan | ixtiyoriy | 2, 5 | noma'lum | NNTlar |
 | 19 | Mantiqiy ramka, ish rejasi, monitoring rejasi, xavflar | ixtiyoriy | 3, 4 | tayyor | 04, 06, 07, 08 |
-| 20 | Hokimlikning byudjetdan tashqari mablag' borligi haqidagi javobi | og'zaki — taklifdan oldin, yozma — shartnomagacha | 1 | noma'lum | hokimlik |
+| 20 | Hokimlikning byudjetdan tashqari mablag' borligi haqidagi javobi | yozma, taklifdan oldin (19-fevralgacha) | 1 | noma'lum | hokimlik |
 | 21 | Viloyatda ro'yxatdan o'tgan NNTlar soni haqida ma'lumot | taklifdan oldin kerak | 2 | noma'lum | adliya organi |
 
 Umumiy hujjatlar ro'yxati: [hujjatlar-royxati.md](../../tashkilot/hujjatlar-royxati.md).

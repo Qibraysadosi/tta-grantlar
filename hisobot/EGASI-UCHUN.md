@@ -15,10 +15,11 @@
 | 4-yanvar, dushanba | 6 (boshqaruv organining qisqa yig'ilishi), 7 (qo'ng'iroq, oldin ulgurilmagan bo'lsa) |
 | 5-yanvar, seshanba | 1 (chorak va yil hisobotining oxirgi kuni), 13 (qaror) |
 | 6-yanvar, chorshanba | 7 (qaror), 6 (shartnoma bo'yicha yurist javobi) |
-| 8-yanvar, juma | 2, 3, 6 (ro'yxat), 12 (xat), 14 |
+| 8-yanvar, juma | 3, 6 (ro'yxat), 12 (xat), 14 |
+| 12-yanvar, seshanba | 2 ([beshta qo'ng'iroq](YANVAR-QONGIROQLARI.md)) |
 | 15-yanvar, juma | 6 (ikkinchi ish), 8, 10 |
 | 22-yanvar, juma | 9 |
-| 25-yanvar, dushanba | 12 (uchrashuv) |
+| 25-yanvar, dushanba | 12 (uchrashuv va yozma rozilikning oxirgi kuni) |
 | 29-yanvar, juma | 5, 7 (topshirish) |
 | 12-fevral, juma | 11 (DataCamp uchun) |
 | 31-mart, chorshanba | 11 (Kanada uchun) |
@@ -35,17 +36,19 @@ Loyiha 19-dekabrda tugagan bo'lishi mumkin. Davlat granti qoidasi bilan hisoblas
 
 Buyurtma «yopilgan» degani — yakuniy hisobot qabul qilinib, fond loyihani yakunlangan deb topgan.
 
-## 2. Hokimlik, Bandlik vazirligi va jamoat fondidan bittadan savol so'rang
+## 2. Beshta idoraga bitta qo'ng'iroq matni
 
-- **Qachongacha:** 8-yanvar, juma.
-- **Vaqt:** uchta qo'ng'iroq, 40 daqiqa.
+- **Qachongacha:** 12-yanvar, seshanba. Javob bo'lmasa, 15-yanvarda yozma so'rov, 19-fevralda to'xtaymiz.
+- **Vaqt:** beshta qo'ng'iroq, bir soat. Bitta mas'ul topshirsangiz bo'ladi.
 - **Nima ochadi:** tanlov kutmasdan beriladigan loyihani, 440 mln so'mgacha.
 
-Savol: «2027-yilda nodavlat tashkilot loyihasiga byudjetdan tashqari mablag' bormi?» «Yo'q» bo'lsa, ariza yozmaymiz. «Ha» bo'lsa, loyihani bittasiga berasiz: [hokimlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) yoki [vazirlikka](../arizalar/tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md). Ikkalasi ham «yo'q» desa, uchinchi yo'l bor: [Ta'lim va ilm-fan vazirligi](../arizalar/tashabbusli-loyiha-davlat-organi-k06/00-xulosa-uz.md), texnikum o'qituvchilari uchun sun'iy intellekt loyihasi ([so'rov xati](../arizalar/tashabbusli-loyiha-davlat-organi-k06/10-kuzatuv-xati.md) tayyor). Yozma so'rash uchun [tayyor xat](../arizalar/tashabbusli-loyiha-davlat-organi-k01/10-kuzatuv-xati.md) bor.
+Savol bitta: «2027-yilda nodavlat tashkilot loyihasiga mablag' bormi?» [Tayyor matn, kimga va javobdan keyin nima qilish](YANVAR-QONGIROQLARI.md). Idoralar: viloyat hokimligi, Bandlik vazirligi, Ijtimoiy himoya milliy agentligi, Ta'lim va ilm-fan vazirligi, jamoat fondining viloyat bo'linmasi.
 
-Shart: 1-banddagi hisobot qabul qilingan bo'lsin. Hozir topshirsak, o'tmaymiz: hokimlikka taklifimiz 25 balldan 16 (o'z hisobimiz), 21 kerak.
+**Yangi yo'l — Ijtimoiy himoya milliy agentligi.** U Samarqand viloyatidagi «Inson» markazlarida IT kurslari uchun nodavlat tashkilotlarga buyurtma e'lon qilgan, bir yilga 1 mlrd 728 mln so'm. E'lon sanasi va kim yutgani noma'lum, 2027-yil uchun yangisi hali topilmadi ([yozuv](../fondlar/ijtimoiy-himoya-agentligi-buyurtma.md)). [Loyiha matni tayyor](../arizalar/ijtimoiy-himoya-inson-markazlari-it/00-xulosa-uz.md).
 
-**Uchinchi savol — jamoat fondining Toshkent viloyati bo'linmasiga:** «2027-yilgi grant yo'nalishlari tuzildimi, taklif bera olamizmi?» Nega kerak: 2026-yilda viloyat tanlovining yo'nalishlari tuman, mahalla va odamlar soni bilan yozilgan edi. O'z tumaningiz muammosi ro'yxatga kirsa, ariza ancha aniq bo'ladi. [Tayyor xat va ariza](../arizalar/jamoat-fondi-viloyat-bandlik/00-xulosa-uz.md): ishsizlarga usta yonida kasb, 98,3 mln so'm.
+Shart: 1-banddagi hisobot qabul qilingan bo'lsin. Hozir topshirsak, o'tmaymiz: hokimlikka taklifimiz 25 balldan 16 (o'z hisobimiz), 21 kerak. 28-fevralgacha faqat bitta loyiha topshiriladi, bir xil loyiha ikki idoraga berilmaydi.
+
+**Jamoat fondiga alohida savol:** 2027-yil grant yo'nalishlari tuzildimi, taklif bera olamizmi? 2026-yilda viloyat tanlovining yo'nalishlari tuman, mahalla va odamlar soni bilan yozilgan edi. O'z tumaningiz muammosi ro'yxatga kirsa, ariza ancha aniq bo'ladi. [Tayyor xat va ariza](../arizalar/jamoat-fondi-viloyat-bandlik/00-xulosa-uz.md): ishsizlarga usta yonida kasb, 98,3 mln so'm.
 
 ## 3. Sakkizta savolga javob bering
 
@@ -154,11 +157,11 @@ Xatda o'rinlar, xona, trener vaqti va zinasiz kirish yoziladi ([namuna](../tashk
 
 ## 12. Nogironligi bor odamlar tashkilotlari bilan tanishing
 
-- **Qachongacha:** xat — 8-yanvar, juma. Uchrashuv — 25-yanvar, dushanba.
+- **Qachongacha:** aloqasini so'rash — 4-yanvar, dushanba. Xat — 8-yanvar, juma. Uchrashuv — 11–25-yanvar, joyi va vaqtini ular tanlaydi.
 - **Vaqt:** xatga 1 soat, uchrashuvga 2 soat.
 - **Nima ochadi:** Yaponiya elchixonasi va Bandlik vazirligi arizalariga kerakli hamkorni.
 
-Ikkitasidan boshlang: eshitmaydiganlar tashkiloti va nogironligi bor tadbirkor ayollarning viloyat assotsiatsiyasi. Aniq nomi va aloqasini Nurafshondagi «NNT va do'stlik uyi»dan so'rang. [Tayyor xatni](../arizalar/awesome-foundation/10-kuzatuv-xati.md) ikkalasiga bir kunda yuboring. Oldin ikki narsani hal qiling: necha soat haqsiz yordam berasiz (hisobimizcha 30 soatcha) va eshitmaydigan rahbarning arizaga ketadigan 4 soatiga haq to'laysizmi (400 ming so'mcha, TAXMINIY).
+Ikkitasidan boshlang: eshitmaydiganlar tashkiloti va nogironligi bor tadbirkor ayollarning viloyat assotsiatsiyasi. Aniq nomi va aloqasini Nurafshondagi «NNT va do'stlik uyi»dan so'rang. [Tayyor xatni](../arizalar/awesome-foundation/10-kuzatuv-xati.md) ikkalasiga bir kunda yuboring. Oldin, 7-yanvargacha ikki narsani hal qiling: necha soat haqsiz yordam berasiz (hisobimizcha 30 soatcha) va eshitmaydigan rahbarning arizaga ketadigan 4 soatiga haq to'laysizmi (400 ming so'mcha, TAXMINIY; tavsiyamiz: ha). 25-yanvargacha yozma rozilik bo'lmasa, fevralda topshirmaymiz: qabul har oy ochiladi.
 
 Birga qilinadigan birinchi ish — [1 000 dollarlik ariza](../arizalar/awesome-foundation/00-xulosa-uz.md), 1–10-fevral. 120 tadan bittasi yutadi: asosiy foydasi pul emas, tanishuv.
 
@@ -193,9 +196,9 @@ Telefon taqvimiga birdan qo'shsa bo'ladi: [taqvim fayli](kuzatuv.ics). Har oy qa
 
 **Yanvar:**
 
-- 4–8-yanvar — Latviya arizasi uchun o'n tadbirkorga besh savol.
+- 5–6-yanvar — Latviya arizasi uchun o'n tadbirkorga besh savol. 8-yanvargacha ingliz yoki rus tilida yozishadigan xodimni tayinlang: busiz xat yubormaymiz.
 - 8-yanvar, juma — [UNESCOning kasb ta'limi mukofoti](../arizalar/unesco-unevoc-tvet-innovatsiya-mukofoti/00-xulosa-uz.md) uchun markaz bitta hujjatni topadi: nogironligi bor yoshlarga sun'iy intellekt darslari 2026-yil 28-fevraldan oldin boshlanganmi. Boshlangan bo'lsa, 5-fevralgacha natija sanaladi, markaz 26-fevralda topshiradi. Bo'lmasa, to'xtaymiz.
-- 11-yanvar, dushanba — Latviya tashkilotlariga [taklif xati](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/10-kuzatuv-xati.md). Birinchisi — Baltic Education and Development Centre: u O'zbekistondagi loyihaga pul olgan. 5-fevralgacha (juma) rozilik bo'lmasa, to'xtaymiz.
+- 11-yanvar, dushanba — Latviya tashkilotlariga [taklif xati](../arizalar/latviya-taraqqiyot-hamkorligi-grantlari/10-kuzatuv-xati.md). Birinchisi — Baltic Education and Development Centre: u O'zbekistondagi loyihaga pul olgan. Eslatma — 20-yanvar, suhbatning oxirgi kuni — 29-yanvar. 5-fevralgacha (juma) rozilik bo'lmasa, to'xtaymiz.
 - 11–15-yanvar — «Yoshlar daftari» granti: shahar yoshlar ishlari bo'limiga [besh savol](../arizalar/yoshlar-daftari-loyiha-granti/10-kuzatuv-xati.md), bitta qo'ng'iroq.
 - 20-yanvar, chorshanba — [Fransiya jamg'armasining](../fondlar/fransiya-fid-innovatsiya-jamgarmasi.md) inglizcha onlayn savol-javobi. Bitta savol: tayyorlov granti qachon ochiladi. O'zbekiston ro'yxatda bor, bu 29-dekabrda tasdiqlandi ([manba](../konsepsiyalar/dalillar/onlayn-kurslar-korigi.md)).
 - 20-yanvar, chorshanba — [«Yashil tashabbuslar» jamg'armasi](../fondlar/yashil-tashabbuslar-jamgarmasi.md) sahifasi: ekologik loyihalar tanlovi 2026-yilda 20-yanvarda ochilib, 20-fevralda yopilgan edi (norasmiy manba). [Ariza tayyor](../arizalar/yashil-tashabbuslar-ekologik-loyiha/00-xulosa-uz.md): mahallada bepul ta'mir kunlari, 21,6 mln so'm. Qabul ochilsa, avval ikki usta va batareyani qabul qiladigan tashkilot topiladi.

@@ -204,3 +204,11 @@ Har bir sikl uchun 2–5 qator: vaqt (UTC), ishchi, nima qilindi. Yangi yozuv pa
 - Baza: 38 yangi yozuv (F02 — 1, F04 — 3, F07 — 11, F08 — 12, F09 — 6, F10 — 4, F11 — 1), jami 420. 11 yozuv birinchi tekshiruvdan o'tdi (jami 378); 42 tasi tekshirilmagan. 22-dekabrda ko'rilgan 9 yozuv qayta tekshirildi: Fransiya taraqqiyot agentligi (AFD) tanlovi 2026-yilda 29-iyul – 9-oktabrda bo'lgan.
 - Navbatdagi 275 nomzod saralandi: 110 tasi 10 guruhga bo'lindi, 20 tasi mavjud yozuvda qamralgan ([ro'yxat](holat/topilmalar/nomzod-saralash-23.md)).
 - Veb-so'rovlar: 98.
+
+## 2026-12-29 00:23–00:45 UTC · asosiy (24-sikl)
+- **Yangi yo'l topildi: Ijtimoiy himoya milliy agentligi.** U Samarqand viloyatidagi «Inson» markazlarida IT kurslari uchun nodavlat tashkilotlarga 1 mlrd 728 mln so'mlik buyurtma e'lon qilgan (sanasi va kim yutgani noma'lum, sahifa ochilmaydi). Fond yozuvi qayta yozildi (49 → 71 ball), tashabbusli loyiha to'plami tayyorlandi (G9-07: uch markaz, 60 bola va yosh, 297,8 mln so'm, TAXMINIY); birinchi mustaqil baho 58, 12 kamchilik tuzatildi.
+- **Hisobot qoralamasi to'liq qayta tuzildi:** chorak, yil va yakuniy hisobot alohida ustunlarda, moliyaviy jadval, to'lovlar ro'yxati, «daftar yo'q bo'lsa» matni, ikki xat. Egasiga Word faylda berildi: uch xabarga qo'shib yuboradi.
+- **[12-yanvar varaqasi](hisobot/YANVAR-QONGIROQLARI.md):** beshta idoraga bitta qo'ng'iroq matni, javobdan keyingi qadamlar, to'xtash sanasi 19-fevral. Ikki yangi quruq mashq (24 topilma) bo'yicha oltita to'plam tuzatildi: to'rt davlat organi, Awesome Foundation, Latviya.
+- Baza: 24 yangi yozuv (F01 — 1, F03 — 4, F08 — 13, F09 — 5, F11 — 1), jami 444. 39 yozuv birinchi tekshiruvdan o'tdi. Bittasi chala (leopold-bachmann-foundation), ikkitasining rasmiy sahifasi o'qilmadi (rotary-global-grants, startaplar-makoni-land-of-startups).
+- Yangi ochiq tanlovlar skaneri: Digital Spark 2.0 (18-yanvar, 4 000 dollar) Markaziy Osiyo uchun, lekin O'zbekiston ro'yxatda yo'q. O'zbekiston NNTi uchun boshqa yangi ochiq tanlov ko'rinmadi, Yevropa Ittifoqi tanlovining muddati qayta tasdiqlandi: 29-yanvar 2027.
+- Veb-so'rovlar: 99.

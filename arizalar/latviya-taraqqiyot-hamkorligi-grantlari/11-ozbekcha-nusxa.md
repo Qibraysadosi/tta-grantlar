@@ -27,7 +27,7 @@
 |---|---|
 | Arizachi | siz: 2026-yilda faqat Latviyada ro'yxatdan o'tgan tashkilotlar ariza bera olgan |
 | O'zbekistondagi hamkor | O'zbekiston ta'lim va innovatsiyalarni rivojlantirish assotsiatsiyasi (UZTIRA), 2021-yilda ro'yxatdan o'tgan, 2022-yilda qayta ro'yxatdan o'tgan notijorat assotsiatsiya; uztira.uz |
-| Aloqa | [EGASI TO'LDIRADI: lavozim va ism; ingliz yoki rus tili] |
+| Aloqa | ingliz yoki rus tilida ishlaydigan xodim, 8-yanvargacha tayinlanadi: [EGASI TO'LDIRADI: lavozim va ism] |
 | Tanlov | 2027-yil sanalari e'lon qilinmagan; 2026-yildagidek taxminan 12-fevral – 15-mart deb olamiz |
 | Joy va vaqt | Nurafshon va Toshkent viloyatining bitta tuman markazi; yetti oy, 2027-yil iyun–dekabrga rejalangan |
 | Byudjetdagi ulushimiz | taxminan €60 000 lik loyihada €20 801: TAXMINIY |
@@ -95,11 +95,11 @@ TAXMINIY: xodimlar €6 171; o'qitish va yordam €9 106; inklyuziya €1 796; a
 
 ### 7. Biz haqimizda bilishingiz kerak
 
-- **Ko'rsata oladigan narsamiz.** 2026-yil avgustda Toshkent viloyati bo'linmamiz to'rt oylik davlat ijtimoiy buyurtmasini yutdi: 340 million so'm (taxminan €26 300); 29-sentabrda Nurafshonda NNT va yoshlar uchun kovorking markazi ochdi (manba: Jamoat fondi). Ochilgandan beri foydalanish: [TAXMIN 150 · kovorking_odam] kishi, [TAXMIN 12 · kovorking_tashkilot] tashkilot, [TAXMIN 6 · kovorking_seminar] seminar.
+- **Ko'rsata oladigan narsamiz.** 2026-yil avgustda Toshkent viloyati bo'linmamiz to'rt oylik davlat ijtimoiy buyurtmasini yutdi: 340 million so'm (taxminan €26 300); 29-sentabrda Nurafshonda NNT va yoshlar uchun kovorking markazi ochdi (manba: Jamoat fondi). Markazdan foydalanish sonlari yozuvlarimiz bilan solishtirilgach yuboriladi.
 - **Hozircha hujjat bilan ko'rsata olmaydiganimiz:** kichik bizneslar uchun loyiha, o'z SI kursimiz, xorijiy grant. Shuning uchun ekspertingiz ishtiroki muhim.
 - **Ochiq aytadigan bog'liqlik.** UZTIRA raisi Shohrux Yerjanov kasbga o'qitish markazlarini boshqaradi yoki ularga aloqador. Ularning bu loyihada roli yo'q va undan pul olmaydi. Raisga haq to'lanmaydi.
 - **Vaqt oladigan qoida.** Bitta manbadan yiliga 44 million so'mdan (taxminan €3 400) ortiq xorijiy mablag' oldindan adliya organi bilan kelishilishi kerak (manba: VM 527-son qarori, 2023). 45 kun ajratamiz, shuning uchun darslar sentabrda boshlanadi.
-- **Vazirlik rad etadigan xarajatlar.** Istalgan hisob-fakturani ko'rishingiz mumkin, ikkinchi to'lov faqat oraliq hisobotimizni qabul qilganingizdan keyin bo'ladi. UZTIRA rad etilgan xarajatni qaytaradimi: [EGASI TO'LDIRADI: boshqaruv organi qarori].
+- **Vazirlik rad etadigan xarajatlar.** Istalgan hisob-fakturani ko'rishingiz mumkin, ikkinchi to'lov faqat oraliq hisobotimizni qabul qilganingizdan keyin bo'ladi. UZTIRA rad etilgan xarajatni qaytaradimi, boshqaruv organimiz tasdiqlaydi.
 
 ### 8. 2027-yil dekabrdan keyin
 
@@ -184,7 +184,7 @@ Hamkor, ehtiyoj, vazifalar, tamoyillar, barqarorlik va xavflar matni. Hamkorlik 
 ## O'qiyotganda tekshiring
 
 - Buyurtma tugash sanasi, hisobot qabul qilingani va markaz hozir ochiqligi (03, 3-bo'lim).
-- Tashkilot hajmi, xodimlar va jamoa tajribasi: hammasi TAXMIN (03, 3 va 9-bo'lim).
+- Tashkilot hajmi, xodimlar va jamoa tajribasi, markazdan foydalanish: matnda son yo'q, «solishtirilgach yuboriladi» deyilgan (03, 3 va 9-bo'lim).
 - Vazirlik rad etgan xarajatni UZTIRA qaytaradimi (03, 12-bo'lim). Bu pul majburiyati.
 - Bog'liq markazlar ro'yxati va ularga aloqasi yo'q boshqaruv a'zolari (03, 11-bo'lim).
 - Yanvarda o'nta tadbirkorga beshta savol berishni bajara olasizmi (02, 1-bo'lim).

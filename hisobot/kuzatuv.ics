@@ -5,6 +5,23 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:UZTIRA grantlar
 BEGIN:VEVENT
+UID:a3420390996a517087d7@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20261230T040000Z
+DTEND:20261230T050000Z
+SUMMARY:Qo'ng'iroqlar: yoshlar bo'limi\, xotin-qizlar bo'limi
+DESCRIPTION:Savollar matni tayyor. Subsidiya mas'ullari\, yurist va e'lon h
+ am bugundan kechikmasin.\nhttps://github.com/Qibraysadosi/tta-grantlar/blo
+ b/main/hisobot/30-DEKABR.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/30-DEKAB
+ R.md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Qo'ng'iroqlar: yoshlar bo'limi\, xotin-qizlar bo'limi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:3fa34d8676c234071b6b@uztira-grantlar
 DTSTAMP:20261229T000000Z
 DTSTART:20261230T040000Z
@@ -20,23 +37,6 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT30M
 DESCRIPTION:Topshirish: «Hamkorlik maydoni» hisoboti
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:a3420390996a517087d7@uztira-grantlar
-DTSTAMP:20261229T000000Z
-DTSTART:20261230T040000Z
-DTEND:20261230T050000Z
-SUMMARY:Qo'ng'iroqlar: yoshlar bo'limi\, xotin-qizlar bo'limi
-DESCRIPTION:Savollar matni tayyor. Subsidiya mas'ullari\, yurist va e'lon h
- am bugundan kechikmasin.\nhttps://github.com/Qibraysadosi/tta-grantlar/blo
- b/main/hisobot/30-DEKABR.md
-URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/30-DEKAB
- R.md
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT30M
-DESCRIPTION:Qo'ng'iroqlar: yoshlar bo'limi\, xotin-qizlar bo'limi
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -120,10 +120,10 @@ DTSTAMP:20261229T000000Z
 DTSTART:20270108T040000Z
 DTEND:20270108T050000Z
 SUMMARY:Javoblar\, 341 shartnomalari\, xatlar
-DESCRIPTION:Uch idoradan mablag' savoli\; sakkiz savol\; 341 ro'yxati va sh
- artnomalar\; nogironlik tashkilotlariga xat\; portal hisoblagichi\; UNEVOC
-  hujjati.\nhttps://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/
- EGASI-UCHUN.md
+DESCRIPTION:Sakkiz savol\; 341 ro'yxati va shartnomalar\; nogironlik tashki
+ lotlariga xat\; Latviya uchun aloqa xodimi va manzillar\; portal hisoblagi
+ chi\; UNEVOC hujjati.\nhttps://github.com/Qibraysadosi/tta-grantlar/blob/m
+ ain/hisobot/EGASI-UCHUN.md
 URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/EGASI-UC
  HUN.md
 BEGIN:VALARM
@@ -165,6 +165,22 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT30M
 DESCRIPTION:Latviya: taklif xatlari
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5e6c944babbdc5f6aea6@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270112T040000Z
+DTEND:20270112T050000Z
+SUMMARY:Beshta idoraga qo'ng'iroq: 2027-yilda mablag' bormi
+DESCRIPTION:Bitta tayyor matn\; bitta mas'ul qilsa bo'ladi.\nhttps://github
+ .com/Qibraysadosi/tta-grantlar/blob/main/hisobot/YANVAR-QONGIROQLARI.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/YANVAR-Q
+ ONGIROQLARI.md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Beshta idoraga qo'ng'iroq: 2027-yilda mablag' bormi
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -214,6 +230,23 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT30M
 DESCRIPTION:FID savol-javobi va «Yashil tashabbuslar» tekshiruvi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:75284e7d0b79bc55c8d5@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270120T040000Z
+DTEND:20270120T041500Z
+SUMMARY:Latviya: eslatma xati
+DESCRIPTION:Javob bermagan tashkilotlarga\, matni havolada.\nhttps://github
+ .com/Qibraysadosi/tta-grantlar/blob/main/arizalar/latviya-taraqqiyot-hamko
+ rligi-grantlari/10-kuzatuv-xati.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/arizalar/latviya
+ -taraqqiyot-hamkorligi-grantlari/10-kuzatuv-xati.md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Latviya: eslatma xati
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -345,6 +378,23 @@ BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT30M
 DESCRIPTION:«Yoshlar daftari» qarori va PQ-418 tekshiruvi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:187f2f496437ea4c6035@uztira-grantlar
+DTSTAMP:20261229T000000Z
+DTSTART:20270219T040000Z
+DTEND:20270219T042000Z
+SUMMARY:Tashabbusli loyihalar: davom yoki to'xtash
+DESCRIPTION:Yozma «mablag' bor» javobi yoki qabul qilingan hisobot bo'lma
+ sa\, topshirilmaydi.\nhttps://github.com/Qibraysadosi/tta-grantlar/blob/ma
+ in/hisobot/YANVAR-QONGIROQLARI.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/YANVAR-Q
+ ONGIROQLARI.md
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:Tashabbusli loyihalar: davom yoki to'xtash
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT

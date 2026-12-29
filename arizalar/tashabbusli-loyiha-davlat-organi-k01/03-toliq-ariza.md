@@ -397,7 +397,7 @@ Bandlik tajribasidagi bo'shliq to'rt yo'l bilan yopiladi: maslahatchi shu sohada
 
 Assotsiatsiyaning «Hamkorlik markazi» degan alohida taklifi ham bor: hamkorlikdagi kasbga o'qitish markazi, yiliga 500 kishini bepul o'qitish majburiyati bilan. U taklif bosqichida, bu loyihaga bog'liq emas: [EGASI TO'LDIRADI: shu vazirlikka yuborilganmi, sanasi].
 
-Assotsiatsiya Toshkent viloyati hokimligiga ham alohida tashabbusli loyiha tayyorlagan: Nurafshondagi kovorking markazini yana 12 oy yuritish, 240 964 000 so'm (TAXMINIY). Hududi va qatnashchilari boshqa. Holati: [EGASI TO'LDIRADI: topshirilganmi, sanasi]. Ikkalasi ham qo'llansa (taklif): koordinatorlar — ikki boshqa odam; bitta buxgalter jami 0,75 stavka ishlaydi; bitta xarajat ikki shartnomaga yozilmaydi; qaytarish manbasi ikkala shartnoma uchun tasdiqlanadi.
+Assotsiatsiya Toshkent viloyati hokimligiga ham alohida tashabbusli loyiha tayyorlagan: Nurafshondagi kovorking markazini yana 12 oy yuritish, 240 964 000 so'm (TAXMINIY). Hududi va qatnashchilari boshqa. Holati: [EGASI TO'LDIRADI: topshirilganmi, sanasi]. 28-fevralgacha faqat bitta taklif topshiriladi. Bir mazmundagi loyiha ikki organga berilmaydi. Organ «boshqasiga o'tkazing» desa, avvalgisini yozma qaytarib olib, keyin yuboramiz. Har xatda boshqa topshirilgan taklif aytiladi. Keyinroq ikkala boshqa mavzudagi taklif ham qo'llansa (taklif): koordinatorlar — ikki boshqa odam; bitta buxgalter jami 0,75 stavka ishlaydi; bitta xarajat ikki shartnomaga yozilmaydi; qaytarish manbasi ikkala shartnoma uchun tasdiqlanadi.
 
 ### 5.3. Jamoa
 

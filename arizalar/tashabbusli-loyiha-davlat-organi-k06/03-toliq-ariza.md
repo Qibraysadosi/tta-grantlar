@@ -208,7 +208,7 @@ Kurs 4 haftaga, o'quv yili boshiga tushadi: haftasiga 2 kundan ko'p emas, darsda
 | noyabr | ikkinchi oqim o'quvchi mashg'ulotlari |
 | dekabr – 2028-yil yanvar | 3 oylik so'rov, o'lchov, hisobot |
 
-Taklif 2027-yil fevral–martda javob olinadi degan rejaga qurilgan (taxmin). Javob kechiksa, kurs keyingi yarim yilga suriladi.
+Taklif 2027-yil martda topshirilib, mart–aprelda javob olinadi degan rejaga qurilgan (taxmin). Javob kechiksa, kurs keyingi yarim yilga suriladi.
 
 ## 4. Xarajat asosi
 

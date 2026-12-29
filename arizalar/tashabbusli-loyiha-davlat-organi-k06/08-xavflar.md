@@ -21,7 +21,7 @@
 | 15 | Ta'lim faoliyatiga litsenziya kerak bo'lib chiqadi | o'rta | yuqori | yurist javobi topshirishdan oldin; kerak bo'lsa, litsenziyasi bor bog'liq bo'lmagan tashkilot bilan | rahbar |
 | 16 | Kurs o'lchovni yaxshilamaydi | o'rta | o'rta | natija ochiq e'lon qilinadi, kengaytirish taklif qilinmaydi | rahbar |
 | 17 | Javob kechikadi, o'quv yili o'tib ketadi | yuqori | yuqori | jadval yarim yilga suriladi, summa qayta tekshiriladi | koordinator |
-| 18 | Vazirlikka boshqa taklif ham berilgan yoki bir xodim ikki shartnomada | past | o'rta | ikkalasi haqida ochiq aytiladi, xodim yuklamasi bir stavkadan oshmaydi | boshqaruv organi |
+| 18 | Vazirlikka boshqa taklif ham berilgan yoki bir xodim ikki shartnomada | past | o'rta | 28-fevralgacha faqat bitta taklif topshiriladi; har xatda boshqa topshirilgan taklif aytiladi; xodim yuklamasi bir stavkadan oshmaydi | boshqaruv organi |
 | 19 | 12 texnikum yoki 120 o'qituvchi to'liq yig'ilmaydi | o'rta | yuqori | quyidagi chegara va qaytarish qoidasi | koordinator |
 
 ## To'lov sharti, to'xtash chegarasi, qaytarish

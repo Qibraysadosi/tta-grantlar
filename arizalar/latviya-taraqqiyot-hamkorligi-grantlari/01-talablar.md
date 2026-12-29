@@ -47,7 +47,7 @@ Usul [K06](../../konsepsiyalar/K06-suniy-intellekt-savodxonligi.md) dan olindi (
 
 Loyihaning umumiy qiymati 440 mln so'mdan (34 000 yevrocha) oshadi. Shuning uchun adliya organi ko'maklashuvchi davlat tashkilotini ham belgilaydi.
 
-**Javob qayerda bo'lishi mumkin.** To'rt hujjat hali ochilmagan: nizom, savol-javoblar (havolalari yuqorida), e'lonning 1.1-ilovasi (xarajatlar) va 1.7-ilovasi (shartnoma namunasi). Ularni ishchi xat ketishidan oldin, 2027-yil 4-yanvargacha o'qiydi; egasidan hech narsa so'ralmaydi. Natijaga qarab 02-fayl, 5-bo'limning uchinchi bandi («ask the Ministry whether…») shu uch matndan biriga almashadi. Hujjat o'qilmaguncha birortasi qo'yilmaydi, band raqami hujjatdan yoziladi.
+**Javob qayerda bo'lishi mumkin.** To'rt hujjat hali ochilmagan: nizom, savol-javoblar (havolalari yuqorida), e'lonning 1.1-ilovasi (xarajatlar) va 1.7-ilovasi (shartnoma namunasi). Ularni ishchi xat ketishidan oldin, 2027-yil 8-yanvargacha o'qib, o'zbekcha 1 bet beradi; egasidan hech narsa so'ralmaydi. Natijaga qarab 02-fayl, 5-bo'limning uchinchi bandi («ask the Ministry whether…») shu uch matndan biriga almashadi. Hujjat o'qilmaguncha birortasi qo'yilmaydi, band raqami hujjatdan yoziladi.
 
 | Hujjatda | 02 ga qo'yiladigan matn |
 |---|---|
@@ -138,8 +138,8 @@ Ikki holatda kerak bo'ladi: 5-fevralgacha hech kim yozma rozilik bermasa yoki as
 ### Xatni yuborish tartibi (10-fayldan ko'chirildi)
 
 - Har nomzodga alohida xat. «[SENTENCE FOR THIS RECIPIENT…]» qatori o'rniga pastdagi jadvaldan bitta gap qo'yiladi, qolgani o'zgarmaydi. Yuborishdan oldin xatda kvadrat qavs qolmaganini tekshiring.
-- Elektron manzil tashkilotning o'z rasmiy saytidan olinadi va bu faylga yozilmaydi: repo ochiq.
-- Ilova: [taklif](02-konsept-nota.md), PDF. Taklifning PDF nusxasini 4-yanvargacha ishchi tayyorlaydi; unda telefon va pochta bo'lmaydi, ular faqat xatda turadi. PDF da «DRAFT, not sent…» xatboshisi o'rniga «Offer from UZTIRA, January 2027. The 2027 call has not been announced; every condition quoted here is from 2026 [1].» yoziladi, «ESTIMATE (TAXMINIY)» o'rniga «ESTIMATE». Siz javob bermagan joy «to be confirmed» deb ochiq qoladi; aloqa uchun odam esa shart.
+- Elektron manzil tashkilotning o'z rasmiy saytidan olinadi va bu faylga yozilmaydi: repo ochiq. To'rttasining rasmiy nomi va e-maili 8-yanvargacha topiladi; topilmasa, taxminiy manzilga yuborilmaydi, raisga aytiladi.
+- Ilova: [taklif](02-konsept-nota.md), PDF. Taklifning PDF nusxasini 8-yanvargacha yordamchi tayyorlaydi («Ichki eslatmalar» va kvadrat qavslar qolmaydi); unda telefon va pochta bo'lmaydi, ular faqat xatda turadi. PDF da «DRAFT, not sent…» xatboshisi o'rniga «Offer from UZTIRA, January 2027. The 2027 call has not been announced; every condition quoted here is from 2026 [1].» yoziladi, «ESTIMATE (TAXMINIY)» o'rniga «ESTIMATE». Siz javob bermagan joy «to be confirmed» deb ochiq qoladi; aloqa uchun odam esa shart.
 - Byudjet (05) va ish rejasi (06) — so'ralsa. Rais bilan bog'liqlik va 44 mln so'm chegarasi taklifning 7-bo'limida yozilgan.
 - Xatdagi summa TAXMINIY, yaxlitlangan (byudjetda 20 801 yevro).
 - Yuborish kuni — 11-yanvar, eslatma — 20-yanvar. Vaqt kam, shuning uchun to'rttasiga bir kunda yoziladi. Bir nechta nomzod rozi bo'lsa, pastdagi tartib bo'yicha bittasi tanlanadi, qolganlariga shu haftada javob yoziladi.
@@ -152,6 +152,6 @@ Bular faqat nomzodlar: hech biriga hali yozilmagan, hech biri bilan kelishuv yo'
 2. **Axborot texnologiyalari klasteri.** 2026-yilda Tojikistonda kichik va o'rta biznesni raqamlashtirish loyihasiga pul olgan: mavzu ham, mintaqa ham yaqin.
 3. **«Laiks Jauniešiem».** Yoshlar va raqamli o'qitish (Gruziya); kichik biznes tajribasi bizga noma'lum.
 4. **«Centrs MARTA».** Ayollar va bolalar bilan ishlaydi (Ukraina); raqamli yoki biznes eksperti borligi noma'lum.
-5. **2025-yil g'oliblari — 4-yanvargacha tekshiriladi.** O'sha yili shu tanlovda O'zbekistonga oid ikki loyiha pul olgan: oziq-ovqat xavfsizligi va sog'liqni saqlash ([natijalar](https://www.mfa.gov.lv/en/article/foreign-ministry-awards-grants-development-cooperation-projects-2025-2026)). Tashkilotlar nomi shu sahifadan olinadi. O'zbekistonda ishlagani — ustunlik, mavzusi boshqa bo'lgani — kamchilik: kattalarni o'qitish yoki kichik biznes bo'yicha eksperti ko'rinsa, unga ham xat yoziladi va u ikkinchi o'ringa qo'yiladi.
+5. **2025-yil g'oliblari — 8-yanvargacha tekshiriladi.** O'sha yili shu tanlovda O'zbekistonga oid ikki loyiha pul olgan: oziq-ovqat xavfsizligi va sog'liqni saqlash ([natijalar](https://www.mfa.gov.lv/en/article/foreign-ministry-awards-grants-development-cooperation-projects-2025-2026)). Tashkilotlar nomi shu sahifadan olinadi. O'zbekistonda ishlagani — ustunlik, mavzusi boshqa bo'lgani — kamchilik: kattalarni o'qitish yoki kichik biznes bo'yicha eksperti ko'rinsa, unga ham xat yoziladi va u ikkinchi o'ringa qo'yiladi.
 
-To'rttasi ham 2026-yilda shu tanlovda pul olgan: tartibni biladi, lekin «yangi arizachi» qo'shimcha balini olmasligi mumkin (ta'rifi nizomdan tekshiriladi). 2026-yilning qolgan g'oliblari hali solishtirilmagan; buni ham ishchi 4-yanvargacha [natijalar sahifasidan](https://lvportals.lv/dienaskartiba/390084-arlietu-ministrija-granta-projektu-konkursa-pieskir-finansejumu-attistibas-sadarbibas-projektiem-2026-gada-2026) ko'rishi kerak.
+To'rttasi ham 2026-yilda shu tanlovda pul olgan: tartibni biladi, lekin «yangi arizachi» qo'shimcha balini olmasligi mumkin (ta'rifi nizomdan tekshiriladi). 2026-yilning qolgan g'oliblari hali solishtirilmagan; buni ham yordamchi 8-yanvargacha [natijalar sahifasidan](https://lvportals.lv/dienaskartiba/390084-arlietu-ministrija-granta-projektu-konkursa-pieskir-finansejumu-attistibas-sadarbibas-projektiem-2026-gada-2026) ko'rishi kerak.

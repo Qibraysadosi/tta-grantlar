@@ -1,0 +1,18 @@
+kod,guruh,satr,birlik,miqdor,birlik_narxi,jami,valyuta,asos,belgi
+A1,A,"Koordinator, yarim stavka",oy,8,3500000,28000000,UZS,N02 ÷ 2,TAXMINIY
+A2,A,"Buxgalter, chorak stavka",oy,8,2000000,16000000,UZS,N03 ÷ 2,TAXMINIY
+B1,B,Ikki yosh guruhi uchun dastur va topshiriqlar,soat,60,100000,6000000,UZS,N06 narxida,TAXMINIY
+B2,B,O'qituvchi: 6 guruh × 80 akademik soat,akad. soat,480,100000,48000000,UZS,N06,TAXMINIY
+B3,B,O'qituvchi yordamchisi: har darsda ikkinchi katta odam,akad. soat,480,60000,28800000,UZS,N05 narxida,TAXMINIY
+B4,B,Bolalar himoyasi va inklyuziv dars bo'yicha mashg'ulot (psixolog),soat,12,150000,1800000,UZS,N30,TAXMINIY
+C1,C,Noutbuk ijarasi: 3 markaz × 10 dona × 6 oy,noutbuk-oy,180,400000,72000000,UZS,"taxmin, narx jadvalida yo'q",TAXMINIY
+C2,C,Markazlar uchun zaxira mobil internet,markaz-oy,18,200000,3600000,UZS,"taxmin, narx jadvalida yo'q",TAXMINIY
+C3,C,"O'quv materiali va sarf, bosma varaqlar bilan",qatnashchi,60,250000,15000000,UZS,N14,TAXMINIY
+C4,C,Ochiq qo'llanmani sahifalash,dona,1,2000000,2000000,UZS,N45,TAXMINIY
+C5,C,Videoqo'llanma: taglavha va imo-ishora tarjimasi bilan,10 daqiqa,3,1500000,4500000,UZS,N18,TAXMINIY
+D1,D,Imo-ishora tili tarjimoni,soat,80,150000,12000000,UZS,N08,TAXMINIY
+D2,D,"Yordamchi vosita (quloqchin, klaviatura, dastur)",qatnashchi,14,500000,7000000,UZS,N29,TAXMINIY
+D3,D,Materialni nogironligi bor sinovchilar tekshiradi,2 soat,24,100000,2400000,UZS,N43,TAXMINIY
+D4,D,Yo'lkira: qatnashchi va hamroh (20 juft × 40 dars),kishi-kun,1600,15000,24000000,UZS,N15,TAXMINIY
+E1,E,Mustaqil monitoring mutaxassisi,kun,8,900000,7200000,UZS,N04,TAXMINIY
+F1,F,Ma'muriy xarajat: to'g'ridan-to'g'ri xarajatning 7 foizi,foiz,7,2783000,19481000,UZS,"umumiy qoida, taklif",TAXMINIY

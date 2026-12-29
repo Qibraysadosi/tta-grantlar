@@ -2,6 +2,9 @@
 
 > **YUBORILMAGAN.** Ikkala xatning sanasi va raqami: [EGASI TO'LDIRADI: yuborish kuni]. Faqat tashkilot rahbari yuboradi.
 
+> Sanalar (o'z rejamiz): 12-yanvar qo'ng'iroq ([qo'ng'iroq matni](../../hisobot/YANVAR-QONGIROQLARI.md)), 15-yanvar yozma so'rov, 29-yanvar javobsiz bo'lsa qayta qo'ng'iroq, 19-fevral to'xtash: yozma «mablag' bor» javobi yoki qabul qilingan «Hamkorlik maydoni» hisoboti bo'lmasa, taklif topshirilmaydi, mavzu mart oyida 2028-yil ijtimoiy buyurtmasiga beriladi.
+> 2-xat faqat K04 yoki K01 bo'yicha qarordan keyin.
+
 ## 1-xat. So'rov
 
 **Kimga:** Ta'lim va ilm-fan vazirligi
@@ -33,6 +36,8 @@ Shohrux Yerjanov, assotsiatsiya raisi
 Ikki holatni ochiq aytamiz: o'qituvchi o'qitish assotsiatsiya uchun yangi yo'nalish, bunday kurslar samarasi o'lchangan tadqiqot esa topilmadi. Shuning uchun natija begona baholovchi bilan o'lchanadi va har qanday chiqsa ham e'lon qilinadi.
 
 Assotsiatsiya raisi bir nechta o'quv markazi bilan bog'liq; bu loyihada ularga pul o'tmaydi va ular ijrochi emas.
+
+Assotsiatsiyaning boshqa organga bergan taklifi: [EGASI TO'LDIRADI: organ, mavzu, sana yoki «yo'q»].
 
 Ilovalar: taklif shakli va asoslash, byudjet, ko'rsatkichlar, ish rejasi, monitoring, xavflar, majburiy hujjatlar.
 

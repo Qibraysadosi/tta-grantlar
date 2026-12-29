@@ -2,7 +2,7 @@
 
 Bu jadvalni skript yaratadi (`python3 tools/arizalar.py`), qo'lda tahrirlamang: manbasi — `royxat.csv`.
 
-Jami **36** to'plam. Hech biri yuborilmagan. Har birida o'zbekcha bir betlik xulosa bor: jadvaldagi nomni bosing.
+Jami **37** to'plam. Hech biri yuborilmagan. Har birida o'zbekcha bir betlik xulosa bor: jadvaldagi nomni bosing.
 
 **Ball** — mustaqil o'quvchi qo'ygan baho, 100 dan. Ichki chegaramiz 75. Undan o'tgani: 1 ta (Nogironligi bor yoshlar subsidiyasi (341-son qaror), hamkor markaz orqali). Qolgan ball asosan sizdagi ma'lumotga bog'liq ([aniq sonlar jadvali](../tashkilot/aniq-malumotlar.md), [savollar](../SAVOLLAR.md)). Summalar TAXMINIY.
 
@@ -16,12 +16,13 @@ Sanasi eng yaqinlari. Avval «Birinchi ish» ustunini bajaring.
 |---|---|---|---|---|
 | qabul 10-yanvar, yakshanba | [Nogironligi bor yoshlar subsidiyasi (341-son qaror), hamkor markaz orqali](vm-341-nogironligi-bor-yoshlar/00-xulosa-uz.md) | bir yoshga 22 mln so'mgacha | 75 | 29–30-dekabr: ikki mas'ulni tayinlang, shartnomani yuristga bering, e'lonni joylang |
 | o'zimiz qo'ygan sana: 15-yanvar | [«Kelajak kasblari»: hamkor markaz Yoshlar ishlari agentligiga qo'shiladi](kelajak-kasblari-yoshlar-daftari/00-xulosa-uz.md) | bir yoshga oyiga 1,76 mln so'mgacha | 73 | bitta markazni tanlang va uning o'n ikki ma'lumotini yig'ing |
-| xat 15-yanvargacha, taklif martda | [Bandlik vazirligiga nogironligi bor yoshlar loyihasi (203-son qaror)](bandlik-jamgarmasi-nogironlik-buyurtmasi/00-xulosa-uz.md) | 87,4 mln so'm | 68 | vazirlikka bitta savol: buyurtma amalda bormi |
+| xat 15-yanvargacha, taklif martda | [Bandlik vazirligiga nogironligi bor yoshlar loyihasi (203-son qaror)](bandlik-jamgarmasi-nogironlik-buyurtmasi/00-xulosa-uz.md) | 87,4 mln so'm | 68 | 12-yanvar: vazirlikka savol, buyurtma amalda bormi |
 | 29-yanvar, juma | [«Ayollar daftari» granti: uch ayolga ish o'rni](daftar-jamgarmalari-loyiha-grantlari/00-xulosa-uz.md) | 26,3 mln so'm | 71 | 30-dekabr yoki 4-yanvar: Nurafshon xotin-qizlar bo'limiga qo'ng'iroq |
 | 29-yanvar, juma | [Yevropa Ittifoqi tanlovi, sherik sifatida](yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/00-xulosa-uz.md) · [o'zbekcha matni](yevropa-ittifoqi-fuqarolik-jamiyati-ozbekiston/11-ozbekcha-nusxa.md) | 34,6–80,1 ming yevro | 73 | 5-yanvargacha qaror: yetakchi tashkilot izlaymizmi |
-| sanasi yo'q; hisobot qabul qilingach | [Hokimlikka tashabbusli loyiha: «Hamkorlik maydoni»ni kengaytirish](tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) | 241 mln so'm | 69 | 8-yanvargacha savol: 2027-yilda mablag' bormi |
-| sanasi yo'q; hisobot qabul qilingach | [Bandlik vazirligiga tashabbusli loyiha: kasb va ishga joylashtirish](tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md) | 245,9 mln so'm | 69 | 8-yanvargacha savol: 2027-yilda mablag' bormi |
-| sanasi yo'q; kurs 2027-yil kuzida | [Ta'lim va ilm-fan vazirligiga tashabbusli loyiha: sun'iy intellekt javobini tekshirish](tashabbusli-loyiha-davlat-organi-k06/00-xulosa-uz.md) | 213,7 mln so'm | 63 | vazirlikka uch savolli xat |
+| sanasi yo'q; hisobot qabul qilingach | [Hokimlikka tashabbusli loyiha: «Hamkorlik maydoni»ni kengaytirish](tashabbusli-loyiha-davlat-organi-k04/00-xulosa-uz.md) | 241 mln so'm | 69 | 12-yanvar: 2027-yilda mablag' bormi, deb so'rash |
+| sanasi yo'q; hisobot qabul qilingach | [Bandlik vazirligiga tashabbusli loyiha: kasb va ishga joylashtirish](tashabbusli-loyiha-davlat-organi-k01/00-xulosa-uz.md) | 245,9 mln so'm | 69 | 12-yanvar: 2027-yilda mablag' bormi, deb so'rash |
+| sanasi yo'q; hisobot qabul qilingach | [Ijtimoiy himoya agentligiga tashabbusli loyiha: «Inson» markazlarida nogironligi bor yoshlarga kompyuter darslari](ijtimoiy-himoya-inson-markazlari-it/00-xulosa-uz.md) | 297,8 mln so'm | 58 | 12-yanvar: viloyat boshqarmasiga qo'ng'iroq |
+| sanasi yo'q; kurs 2027-yil kuzida | [Ta'lim va ilm-fan vazirligiga tashabbusli loyiha: sun'iy intellekt javobini tekshirish](tashabbusli-loyiha-davlat-organi-k06/00-xulosa-uz.md) | 213,7 mln so'm | 63 | 12-yanvar: vazirlikka qo'ng'iroq, keyin uch savolli xat |
 | 20-yanvar – 20-fevral (taxmin) | [«Yashil tashabbuslar» jamg'armasi: mahallada bepul ta'mir kunlari](yashil-tashabbuslar-ekologik-loyiha/00-xulosa-uz.md) | 21,6 mln so'm | 59 | 20-yanvarda yashiltashabbus.uz ni oching: qabul boshlandimi |
 
 ## Fevral–may

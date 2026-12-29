@@ -34,7 +34,7 @@ konsepsiyalar: [K02, K09, K06]
 
 ## Qisqacha
 
-Ijtimoiy himoya milliy agentligi nodavlat notijorat tashkilotlariga (NNT) aynan biz qiladigan ishni buyurtma qilgan: Samarqand viloyatidagi «Inson» ijtimoiy xizmatlar markazlarida axborot texnologiyalari (IT) kurslari, bir yilga 1 mlrd 728 mln so'm ([e'lon](https://ihma.uz/uz/news-category/ijtimoiy-himoya-milliy-agentligi-xususiy-sektor-vakillari-uchun-davlat-buyurtmasini-elon-qiladi/)). Sanasi ko'rinmadi, sahifa hozir ochilmaydi, demak eski e'lon. 2027-yil uchun yangi tanlov topilmadi.
+Ijtimoiy himoya milliy agentligi nodavlat notijorat tashkilotlariga (NNT) aynan biz qiladigan ish uchun buyurtma e'lon qilgan: Samarqand viloyatidagi «Inson» ijtimoiy xizmatlar markazlarida axborot texnologiyalari (IT) kurslari, bir yilga 1 mlrd 728 mln so'm ([e'lon](https://ihma.uz/uz/news-category/ijtimoiy-himoya-milliy-agentligi-xususiy-sektor-vakillari-uchun-davlat-buyurtmasini-elon-qiladi/)). Sanasi va kim yutgani ko'rinmadi, sahifa hozir ochilmaydi (ehtimol, eski e'lon). 2027-yil uchun yangi tanlov topilmadi.
 
 ## Kim ariza bera oladi
 

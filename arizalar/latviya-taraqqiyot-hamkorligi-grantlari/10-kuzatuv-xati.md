@@ -44,3 +44,17 @@ Dear Sir or Madam, on 11 January I wrote to you about a possible joint applicati
 ## Reserve route: if a candidate says "not this year", or no main call opens
 
 Thank you for your reply. There may be a smaller first step. In August 2025 the Ministry opened a call for Latvian organisations to visit a partner country and prepare the next year's application, and Uzbekistan was among the priority countries. If it is repeated in summer 2027, would you consider such a visit? We would host you in Tashkent region and prepare a 2028 application together. Shohrux Yerjanov, UZTIRA
+
+## When an answer comes
+
+The contact person in English or Russian is appointed by 8 January. Do not send these before a reply arrives.
+
+**If yes:** Thank you. Could we talk on [EGASI TO'LDIRADI: date and time, Tashkent time]? A colleague will help with translation. We have written to four organisations and will tell you our choice.
+*(Rahmat. Shu vaqtda gaplashamizmi? Hamkasbim tarjimada yordam beradi. To'rt tashkilotga yozganmiz, tanlovimizni aytamiz.)*
+
+**If no:** Thank you for your reply. We wish you success.
+*(Javobingiz uchun rahmat, omad tilaymiz.)* For "not this year", use the reserve letter above instead.
+
+**No answer:** the reminder of 20 January; we stop on 5 February.
+
+**Addresses:** by 8 January take each organisation's name and e-mail from its official website. If one is not found, do not send to a guessed address; tell the chair.

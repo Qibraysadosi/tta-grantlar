@@ -116,3 +116,4 @@ TZ.md 6.9, 2-band. Bu ham qo'shimcha ish. Fond tanlangach, band oxiriga nomi yoz
 - [!] G9-04 — ariza to'plami: Ta'lim va ilm-fan vazirligiga tashabbusli loyiha, o'qituvchilar uchun sun'iy intellekt javobini tekshirish (K06; 63 ball; matn tayyor, vazirlik javobi va metodist kerak)
 - [!] G9-05 — to'plam: bepul xalqaro o'quv dasturlari (HP LIFE, IBM, Cisco), hamkor markaz uchun (73 ball; matn tayyor, markaz va mas'ul xodim kerak)
 - [!] G9-06 — ariza to'plami: Madaniyat vazirligi granti, nogironligi bor yoshlarning qisqa filmlari (K02; 61 ball; matn tayyor, tanlov e'loni, madaniyat markazi va namuna film kerak)
+- [ ] G9-07 — to'plam: Ijtimoiy himoya milliy agentligiga tashabbusli loyiha, «Inson» markazlarida nogironligi bor yoshlarga kompyuter va sun'iy intellekt darslari (K02, K06, K09)

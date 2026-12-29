@@ -6,11 +6,17 @@
 
 ## Shartnomagacha
 
+**Sanalar (to'rt to'plamda bir xil, o'z rejamiz):** 12-yanvar, seshanba — qo'ng'iroq ([qo'ng'iroq matni](../../hisobot/YANVAR-QONGIROQLARI.md)); 15-yanvar, juma — yozma so'rov; 29-yanvar, juma — javob bo'lmasa qayta qo'ng'iroq; 19-fevral, juma — to'xtash: yozma «mablag' bor» javobi yoki qabul qilingan «Hamkorlik maydoni» hisoboti bo'lmasa, taklif topshirilmaydi, mavzu mart oyida 2028-yil ijtimoiy buyurtmasiga beriladi.
+
+28-fevralgacha faqat bitta taklif topshiriladi. Bir mazmundagi loyiha ikki organga berilmaydi. Organ «boshqasiga o'tkazing» desa, avvalgisini yozma qaytarib olib, keyin yuboramiz. Har xatda boshqa topshirilgan taklif aytiladi.
+
+Yanvar–fevraldagi qo'ng'iroq va xatlarga to'rt to'plam bo'yicha bitta mas'ul: [EGASI TO'LDIRADI: kim]; 341-son subsidiya koordinatori emas.
+
 | Qadam | Kim | Qancha vaqt |
 |---|---|---|
-| Vazirlikdan mablag', kengash kuni va vaucher sonlari so'raladi | assotsiatsiya rahbari | javob muddati noma'lum |
+| Vazirlikdan mablag' va kengash kuni so'raladi (umumiy xat); vaucher sonlari «bor» javobidan keyin | assotsiatsiya rahbari | xat 15-yanvar; javob muddati noma'lum |
 | Narx takliflari, nomzodlar, kamida uch ish beruvchining dastlabki xati, qaytarish manbasi, boshqaruv organi qarori | assotsiatsiya | javob kutilayotganda, taxminan 3 hafta (taxmin) |
-| Taklif vazirlikka topshiriladi | assotsiatsiya rahbari | faqat vazirlik mablag' borligini tasdiqlagach |
+| Taklif vazirlikka topshiriladi | assotsiatsiya rahbari | faqat vazirlik mablag' borligini yozma tasdiqlagach, 28-fevralgacha |
 | Jamoatchilik kengashi baholaydi | vazirlik | 10 ish kuni (nizom, 30⁴-band) |
 | Shartnoma tuziladi | vazirlik va assotsiatsiya | 10 ish kuni (31-band) |
 
