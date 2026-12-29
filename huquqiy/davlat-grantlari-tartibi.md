@@ -130,7 +130,7 @@ Keyingi bosqichda chala to'ldirilgan shakl, mavzu yoki ustavga mos kelmaslik va 
 
 «Hamkorlik maydoni» buyurtmasini assotsiatsiyaning Toshkent viloyati bo'linmasi yutgan: 340 mln so'm, 4 oy ([tanlov sahifasi][t118]). Qaror 2026-yil 19-avgustda chiqqan (`tashkilot/faktlar.yaml`).
 
-- **Muddatni hozir tekshiring.** Buyurtma qaror kunidan boshlangan hisoblanadi ([buyurtma nizomi][buyurtma-nizomi]): shartnomada 4 oy yozilgan bo'lsa, u 2026-yil 19-dekabrda tugagan. To'rtinchi chorak va yil hisoboti **2027-yil 5-yanvargacha** topshiriladi (6.1-band). Yakuniy hisobot sanasi shartnomada; davlat grantida u 15 kun, ya'ni 3-yanvarga to'g'ri kelardi. Ehtiyot uchun ikkalasini 3-yanvargacha tayyorlang.
+- **Muddatni hozir tekshiring.** Buyurtma qaror kunidan boshlangan hisoblanadi ([buyurtma nizomi][buyurtma-nizomi]): shartnomada 4 oy yozilgan bo'lsa, u 2026-yil 19-dekabrda tugagan. To'rtinchi chorak va yil hisoboti **2027-yil 5-yanvargacha** topshiriladi (6.1-band). Yakuniy hisobot sanasi shartnomada; davlat grantida u 15 kun, ya'ni 3-yanvarga to'g'ri kelardi. 31-dekabr – 3-yanvar dam olish kunlari ([gazeta.uz](https://www.gazeta.uz/oz/2026/12/02/dekabr/), 2026-12-29): ehtiyot uchun ikkalasini 30-dekabr, chorshanba kuni topshirishga harakat qiling.
 - **Yangi grant.** Buyurtma yakunlangan deb topilmaguncha ariza to'silishi mumkin.
 
 Yuristga savollar:

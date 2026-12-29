@@ -2,7 +2,7 @@
 
 > **LOYIHA — to'ldirib, imzolatish kerak.** **Repo ochiq:** to'ldirilgan nusxa bu papkaga qo'yilmaydi.
 
-Bu — ijtimoiy buyurtma hisoboti uchun bitta umumiy matn. Chorak va yil hisoboti 2027-yil 5-yanvargacha platformaga kiritiladi; yakuniy hisobot sanasi shartnomada, ehtiyot uchun 3-yanvargacha tayyorlang. Chorakka tahliliy va moliyaviy qismlarning oktabr–dekabr ma'lumoti, yilga avgust–dekabrniki; yakuniyga butun loyiha va «Yakuniy hisobotga qo'shiladi» bo'limi kerak (bu bo'linish — taxmin). Rasmiy shaklni ko'rmaganmiz: platformada o'z shakli bo'lsa, matnni o'sha maydonlarga ko'chiring. Oldin topshirilgan hisobot bo'lsa, sonlarini solishtiring.
+Bu — ijtimoiy buyurtma hisoboti uchun bitta umumiy matn. Chorak va yil hisoboti 2027-yil 5-yanvargacha platformaga kiritiladi; yakuniy hisobot sanasi shartnomada (3-yanvar bo'lishi mumkin, taxmin). 31-dekabr – 3-yanvar dam olish kunlari, shuning uchun hammasini 30-dekabr, chorshanba kechgacha topshirishga harakat qiling. Chorakka tahliliy va moliyaviy qismlarning oktabr–dekabr ma'lumoti, yilga avgust–dekabrniki; yakuniyga butun loyiha va «Yakuniy hisobotga qo'shiladi» bo'limi kerak (bu bo'linish — taxmin). Rasmiy shaklni ko'rmaganmiz: platformada o'z shakli bo'lsa, matnni o'sha maydonlarga ko'chiring. Oldin topshirilgan hisobot bo'lsa, sonlarini solishtiring.
 
 ## Avval shu 8 narsani yig'ing
 

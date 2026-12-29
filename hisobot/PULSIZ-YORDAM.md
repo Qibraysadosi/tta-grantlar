@@ -23,7 +23,7 @@ Jadval tartibi bizning taklifimiz: avval bepullari.
 | Nima | Nima beradi | Nima kerak | Holati |
 |---|---|---|---|
 | 1. [Google Ad Grants](../fondlar/google-ad-grants.md) | oyiga 10 000 dollargacha bepul reklama (pul emas) | maqom tekshiruvi, talabga mos sayt; O'zbekistonda reklama qismi yoqilishi tasdiqlanmagan | [to'plam](../arizalar/google-ad-grants/00-xulosa-uz.md) |
-| 2. [DataCamp Donates](../fondlar/datacamp-donates.md) | ma'lumot va sun'iy intellekt kurslari, 1 yil; tinglovchilarga beriladi, ulardan pul olinmaydi | onlayn shakl; avval yurist javobi | [to'plam](../arizalar/datacamp-donates/00-xulosa-uz.md) |
+| 2. [DataCamp Donates](../fondlar/datacamp-donates.md) | ma'lumotlar bilan ishlash kurslari, 1 yil; tinglovchilarga beriladi, ulardan pul olinmaydi | onlayn shakl; avval yurist javobi | [to'plam](../arizalar/datacamp-donates/00-xulosa-uz.md) |
 | 3. [Microsoft](../fondlar/microsoft-nonprofits.md)\* | pochta va hujjat vositalari, bulut krediti; faqat xodim va rahbarlarga | maqom tekshiruvi; O'zbekiston tasdiqlanmagan | [to'plam](../arizalar/microsoft-nonprofits/00-xulosa-uz.md) |
 | 4. [Code.org](../fondlar/code-org-hamkorlik.md)\* | informatika o'quv dasturi (markazlar ham foydalanishi mumkin) | hamjamiyatga qo'shilish; o'zbekcha yoki ruscha nusxa noma'lum | to'plam yo'q |
 | 5. [Technovation Girls](../fondlar/technovation-girls.md)\* | qizlar uchun texnologiya dasturi | qiziqish shakli; 2027-yil avgust davrini mo'ljallang | to'plam yo'q |
@@ -37,7 +37,7 @@ Jadval tartibi bizning taklifimiz: avval bepullari.
 | [Anthropic (Claude)](../fondlar/anthropic-notijorat.md) | bir o'ringa oyiga 3 dollar, kamida 2 o'rin |
 | [OpenAI (ChatGPT)](../fondlar/openai-notijorat.md) | 20 foiz chegirma |
 | [Zoom](../fondlar/zoom-nonprofits.md) | yillik obunaga 50 foiz |
-| [Notion](../fondlar/notion-nonprofits.md)\* / [Miro](../fondlar/miro-nonprofit.md) | 50 / 30 foizdan boshlab chegirma |
+| [Notion](../fondlar/notion-nonprofits.md)\* / [Miro](../fondlar/miro-nonprofit.md) | Notion Business tarifiga 50 foiz / Miro pullik tarifiga 30 foiz (yillik olinsa 44 foizgacha) |
 
 Bular uchun [tayyor to'plam](../arizalar/bepul-raqamli-vositalar/00-xulosa-uz.md) bor (Anthropic, OpenAI, Zoom); undagi taklif: 11-yanvardan.
 
@@ -57,13 +57,13 @@ Bular uchun [tayyor to'plam](../arizalar/bepul-raqamli-vositalar/00-xulosa-uz.md
 | [Cisco akademiyasi](../fondlar/cisco-networking-academy.md)\*, [Code Club](../fondlar/raspberry-pi-code-club.md)\* | qo'shilish sharti aniqlanmagan |
 | [Microsoft Elevate](../fondlar/microsoft-elevate.md)\* | qabul hozir ochiqligi va O'zbekiston noma'lum |
 | [Canva](../fondlar/canva-nonprofits.md)\* | assotsiatsiya shakli yoki davlat buyurtmasi rad sababi bo'lishi mumkin; avval yurist |
-| [GitHub](../fondlar/github-nonprofits.md)\*, [Slack](../fondlar/slack-nonprofits.md)\* | GitHub dasturchisiz foydasiz; Slack uchun maqomimiz o'tishi noaniq |
+| [GitHub](../fondlar/github-nonprofits.md)\*, [Slack](../fondlar/slack-nonprofits.md)\* | GitHub dasturchisiz kam foyda beradi; Slack uchun maqomimiz o'tishi noaniq |
 | [Salesforce](../fondlar/salesforce-power-of-us.md)\*, [Airtable](../fondlar/airtable-nonprofit.md)\* | sozlash yoki to'lov kerak, ma'lumot chet elda saqlanadi |
 | [monday.com](../fondlar/monday-com-nonprofits.md)\*, [Atlassian](../fondlar/atlassian-nonprofits.md)\*, [Adobe](../fondlar/adobe-nonprofits.md)\* | tashkilot turimiz o'tishi noaniq |
 | [ElevenLabs](../fondlar/elevenlabs-impact-program.md)\* (ovozlashtirish), [Cloudflare](../fondlar/cloudflare-project-galileo.md)\* (sayt himoyasi) | qabul sharti noaniq; o'zbekcha ovoz sifati sinalmagan |
 | [Germaniya mutaxassislari (SES)](../fondlar/ses-nemis-mutaxassislari.md)\*, [Fulbright](../fondlar/fulbright-mutaxassis-dasturi.md)\* | pulsiz emas: joydagi xarajatlar bizdan; O'zbekiston noaniq |
 | [EfVET](../fondlar/efvet-kasbiy-talim-forumi.md), [EAEA](../fondlar/eaea-kattalar-talimi-uyushmasi.md)\* (Yevropa tarmoqlari) | pul bermaydi; a'zolik haqi EfVETda toifaga qarab 0 dan 800 yevrogacha bo'lishi mumkin, EAEAda kamida 231 yevro |
-| [BMT hamkorlar portali](../fondlar/bmt-hamkorlar-portali.md)\* | faqat profil; O'zbekiston bo'yicha tanlov ko'rinmadi |
+| [BMT hamkorlar portali](../fondlar/bmt-hamkorlar-portali.md)\* | faqat profil; O'zbekiston bo'yicha tanlovlar yozilmagan |
 
 ## Uch ogohlantirish
 

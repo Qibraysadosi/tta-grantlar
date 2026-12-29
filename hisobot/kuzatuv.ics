@@ -5,35 +5,38 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:UZTIRA grantlar
 BEGIN:VEVENT
-UID:4be0fdc1f2091f0106e6@uztira-grantlar
+UID:3fa34d8676c234071b6b@uztira-grantlar
 DTSTAMP:20261229T000000Z
 DTSTART:20261230T040000Z
-DTEND:20261230T053000Z
-SUMMARY:Hisobot xabarlari\, subsidiya mas'ullari\, yoshlar bo'limi
-DESCRIPTION:Hammasining matni tayyor\, varaqa bo'yicha yuring.\nhttps://git
- hub.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/30-DEKABR.md
+DTEND:20261230T060000Z
+SUMMARY:Topshirish: «Hamkorlik maydoni» hisoboti
+DESCRIPTION:Yilning oxirgi ish kuni: 31-dekabr – 3-yanvar dam olish. Chor
+ ak va yil hisobotining oxirgi kuni 5-yanvar\, yakuniy hisobot 3-yanvar bo'
+ lishi mumkin (taxmin): aniq sana shartnomada.\nhttps://github.com/Qibraysa
+ dosi/tta-grantlar/blob/main/hisobot/30-DEKABR.md
 URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/30-DEKAB
  R.md
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT30M
-DESCRIPTION:Hisobot xabarlari\, subsidiya mas'ullari\, yoshlar bo'limi
+DESCRIPTION:Topshirish: «Hamkorlik maydoni» hisoboti
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:90b30024de16f2a9fced@uztira-grantlar
+UID:a3420390996a517087d7@uztira-grantlar
 DTSTAMP:20261229T000000Z
-DTSTART:20261231T040000Z
-DTEND:20261231T053000Z
-SUMMARY:Topshirish: «Hamkorlik maydoni» hisoboti
-DESCRIPTION:Chorak va yil hisobotining oxirgi kuni 5-yanvar\, lekin yakuniy
-  hisobot 3-yanvar\, ortgan pul 4-yanvar bo'lishi mumkin (taxmin): aniq san
- a shartnomada.\nhttps://ngo.gov.uz/contests/social-orders
-URL:https://ngo.gov.uz/contests/social-orders
+DTSTART:20261230T040000Z
+DTEND:20261230T050000Z
+SUMMARY:Qo'ng'iroqlar: yoshlar bo'limi\, xotin-qizlar bo'limi
+DESCRIPTION:Savollar matni tayyor. Subsidiya mas'ullari\, yurist va e'lon h
+ am bugundan kechikmasin.\nhttps://github.com/Qibraysadosi/tta-grantlar/blo
+ b/main/hisobot/30-DEKABR.md
+URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/30-DEKAB
+ R.md
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT30M
-DESCRIPTION:Topshirish: «Hamkorlik maydoni» hisoboti
+DESCRIPTION:Qo'ng'iroqlar: yoshlar bo'limi\, xotin-qizlar bo'limi
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -43,9 +46,10 @@ DTSTART:20270104T040000Z
 DTEND:20270104T050000Z
 SUMMARY:Boshqaruv organining qisqa yig'ilishi (341) va qo'ng'iroqlar
 DESCRIPTION:Rozilik varag'i\, xulq-atvor qoidasi\, mas'ullar\, xarajatni ki
- m to'laydi. 30-dekabrda ulgurilmagan qo'ng'iroqlar ham bugun.\nhttps://git
- hub.com/Qibraysadosi/tta-grantlar/blob/main/arizalar/vm-341-nogironligi-bo
- r-yoshlar/06-ish-rejasi.md
+ m to'laydi. 30-dekabrda ulgurilmagan qo'ng'iroqlar ham bugun. Buyurtmadan 
+ ortgan pul bo'lsa\, qaytarish muddati bugun bo'lishi mumkin (taxmin).\nhtt
+ ps://github.com/Qibraysadosi/tta-grantlar/blob/main/arizalar/vm-341-nogiro
+ nligi-bor-yoshlar/06-ish-rejasi.md
 URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/arizalar/vm-341-
  nogironligi-bor-yoshlar/06-ish-rejasi.md
 BEGIN:VALARM
@@ -61,10 +65,11 @@ DTSTART:20270104T040000Z
 DTEND:20270104T043000Z
 SUMMARY:Grantlar: yanvar ko'rigi
 DESCRIPTION:Har oy: ngo.gov.uz\, madaniyatgrant.uz\, Fransiya FID. Shu oy: 
- «Ayollar daftari» granti\, Kanada (CFLI)\, «Yashil tashabbuslar»\, Fra
- nsiya FID\, UNOPS mini-grantlari\, Coursera litsenziyalari. Sahifalar ro'y
- xati havolada.\nhttps://github.com/Qibraysadosi/tta-grantlar/blob/main/his
- obot/KUZATUV.md
+ Nogironligi bor yoshlar subsidiyasi (341)\, Yevropa Ittifoqi (fuqarolik ja
+ miyati)\, «Ayollar daftari» granti\, Kanada (CFLI)\, «Yashil tashabbusl
+ ar»\, Fransiya FID\, UNOPS mini-grantlari\, Coursera litsenziyalari. Sahi
+ falar ro'yxati havolada.\nhttps://github.com/Qibraysadosi/tta-grantlar/blo
+ b/main/hisobot/KUZATUV.md
 URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
  md
 BEGIN:VALARM
@@ -79,7 +84,7 @@ DTSTAMP:20261229T000000Z
 DTSTART:20270105T040000Z
 DTEND:20270105T050000Z
 SUMMARY:Oxirgi kun: chorak va yil hisoboti\; Yevropa Ittifoqi qarori
-DESCRIPTION:Hisobot 31-dekabrda topshirilmagan bo'lsa\, bugun oxirgi kun. Y
+DESCRIPTION:Hisobot 30-dekabrda topshirilmagan bo'lsa\, bugun oxirgi kun. Y
  evropa Ittifoqi tanlovi: sherik izlaymizmi\, ha yoki yo'q.\nhttps://ngo.go
  v.uz/contests/social-orders
 URL:https://ngo.gov.uz/contests/social-orders
@@ -381,8 +386,9 @@ SUMMARY:Grantlar: mart ko'rigi
 DESCRIPTION:Har oy: ngo.gov.uz\, madaniyatgrant.uz\, Fransiya FID. Shu oy: 
  WSIS mukofoti (pul bermaydi)\, Latviya tanlovi\, Kanada (CFLI)\, Hokimlik/
  vazirlikka 2028-yil mavzusi\, UNESCOning Qirol Hamad mukofoti\, Youth4Clim
- ate. Sahifalar ro'yxati havolada.\nhttps://github.com/Qibraysadosi/tta-gra
- ntlar/blob/main/hisobot/KUZATUV.md
+ ate\, UNESCOning qizlar va ayollar ta'limi mukofoti\, ETF yashil ko'nikmal
+ ar mukofoti. Sahifalar ro'yxati havolada.\nhttps://github.com/Qibraysadosi
+ /tta-grantlar/blob/main/hisobot/KUZATUV.md
 URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
  md
 BEGIN:VALARM
@@ -431,8 +437,9 @@ DTEND:20270401T043000Z
 SUMMARY:Grantlar: aprel ko'rigi
 DESCRIPTION:Har oy: ngo.gov.uz\, madaniyatgrant.uz\, Fransiya FID. Shu oy: 
  «Yoshlar daftari» granti\, Kanada (CFLI)\, Korrupsiyaga qarshi kichik gr
- ant\, Davlat subsidiyasi\, AQSh AEIF. Sahifalar ro'yxati havolada.\nhttps:
- //github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.md
+ ant\, Davlat subsidiyasi\, AQSh AEIF\, HundrED. Sahifalar ro'yxati havolad
+ a.\nhttps://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV
+ .md
 URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
  md
 BEGIN:VALARM
@@ -577,9 +584,9 @@ DTSTART:20270802T040000Z
 DTEND:20270802T043000Z
 SUMMARY:Grantlar: avgust ko'rigi
 DESCRIPTION:Har oy: ngo.gov.uz\, madaniyatgrant.uz\, Fransiya FID. Shu oy: 
- Davlat granti\, 2-tur\, UNDP kichik grantlari. Sahifalar ro'yxati havolada
- .\nhttps://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
- md
+ Davlat granti\, 2-tur\, UNDP kichik grantlari\, Technovation Girls. Sahifa
+ lar ro'yxati havolada.\nhttps://github.com/Qibraysadosi/tta-grantlar/blob/
+ main/hisobot/KUZATUV.md
 URL:https://github.com/Qibraysadosi/tta-grantlar/blob/main/hisobot/KUZATUV.
  md
 BEGIN:VALARM

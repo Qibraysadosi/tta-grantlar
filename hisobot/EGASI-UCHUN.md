@@ -4,14 +4,14 @@
 
 **Faqat uchtasiga vaqtingiz bo'lsa — birinchi uchtasi.** 1-band davlat puliga yo'lni ochiq saqlaydi. 2-band tanlovsiz pul bor-yo'qligini bildiradi. 3-band ko'p arizani kuchaytiradi.
 
-**Ertangi kun uchun** xabar va qo'ng'iroq matnlari tayyor: [30-dekabr varaqasi](30-DEKABR.md).
+**Bugun va ertaga (29–30-dekabr) — yilning oxirgi ikki ish kuni:** [31-dekabr hammaga dam olish kuni](https://www.gazeta.uz/oz/2026/12/02/dekabr/). Xabar va qo'ng'iroq matnlari tayyor: [varaqa](30-DEKABR.md).
 
 **Sana bo'yicha:**
 
 | Qachongacha | Qaysi band |
 |---|---|
-| 30-dekabr, chorshanba | 1 (uch xabar), 6 (mas'ullar, yurist, e'lon); ulgursangiz 7. Hammasi [varaqada](30-DEKABR.md) |
-| 31-dekabr, payshanba | 1 (topshiriladi), 4 |
+| 29-dekabr, seshanba | 1 (uch xabar), 6 (mas'ullar, yurist, e'lon). Matnlari [varaqada](30-DEKABR.md) |
+| 30-dekabr, chorshanba | 1 (topshiriladi), 4, 6 (yoshlar bo'limiga qo'ng'iroq); ulgursangiz 7 |
 | 4-yanvar, dushanba | 6 (boshqaruv organining qisqa yig'ilishi), 7 (qo'ng'iroq, oldin ulgurilmagan bo'lsa) |
 | 5-yanvar, seshanba | 1 (chorak va yil hisobotining oxirgi kuni), 13 (qaror) |
 | 6-yanvar, chorshanba | 7 (qaror), 6 (shartnoma bo'yicha yurist javobi) |
@@ -25,7 +25,7 @@
 
 ## 1. «Hamkorlik maydoni» hisobotini topshiring
 
-- **Qachongacha:** 31-dekabr, payshanba kuni topshiring. Chorak va yil hisobotining oxirgi kuni — 5-yanvar, lekin yakuniy hisobotniki shartnomada: 3-yanvar, yakshanba bo'lishi mumkin.
+- **Qachongacha:** 30-dekabr, chorshanba kechgacha topshiring: keyingi ish kuni 4-yanvar. Chorak va yil hisobotining oxirgi kuni — 5-yanvar, lekin yakuniy hisobotniki shartnomada: 3-yanvar, yakshanba bo'lishi mumkin.
 - **Vaqt:** shartnomani ko'rish — 30 daqiqa, hisobotning o'zi — hisobchi bilan 1–2 kun.
 - **Nima ochadi:** davlat granti, davlat subsidiyasi va tashabbusli loyiha yo'lini. Hisobot qabul qilinmasa, uchalasi ham to'silishi mumkin.
 
@@ -49,7 +49,7 @@ Shart: 1-banddagi hisobot qabul qilingan bo'lsin. Hozir topshirsak, o'tmaymiz: h
 
 ## 3. Sakkizta savolga javob bering
 
-- **Qachongacha:** 8-yanvar, juma. 30–31-dekabrda bunga vaqt sarflamang, hisobot muhimroq.
+- **Qachongacha:** 8-yanvar, juma. 29–30-dekabrda bunga vaqt sarflamang, hisobot muhimroq.
 - **Vaqt:** 30 daqiqa. Chatga yozsangiz ham bo'ladi.
 - **Nima ochadi:** ko'p arizani taxminan 4–8 ballga kuchaytiradi. Qolgani har arizaning o'z hujjatlariga bog'liq.
 
@@ -61,7 +61,7 @@ Keyin, vaqt bo'lganda, [to'ldirish varag'i](../tashkilot/toldirish-varagi.md): 4
 
 ## 4. Kovorkingdan foydalanganlarni sanang
 
-- **Qachongacha:** 31-dekabr, payshanba.
+- **Qachongacha:** 30-dekabr, chorshanba tushgacha.
 - **Vaqt:** tashrif daftari bor bo'lsa, 1 kun.
 - **Nima ochadi:** yakuniy hisobotga ham, hamma arizaga ham asosiy dalil shu.
 
@@ -79,7 +79,7 @@ Elektron imzo bilan topshirsa bo'ladi. Shu imzo davlat granti platformasiga ham 
 
 Markaz rahbariga bitta varaq bering: [qaysi tinglovchiga davlat qancha to'laydi](MARKAZLAR-UCHUN.md).
 
-- **Qachongacha:** mas'ul, yurist va e'lon — 30-dekabr, chorshanba. Boshqaruv organining qisqa yig'ilishi — 4-yanvar, dushanba. Shartnomalar — 8-yanvar, juma. Ikkinchi ish — 15-yanvar, juma.
+- **Qachongacha:** mas'ul, yurist va e'lon — 29–30-dekabr. Boshqaruv organining qisqa yig'ilishi — 4-yanvar, dushanba. Shartnomalar — 8-yanvar, juma. Ikkinchi ish — 15-yanvar, juma.
 - **Vaqt:** markaz xodimlariga 2–3 kun.
 - **Nima ochadi:** o'qish haqini davlat to'laydi. Nogironligi bor bir yoshga 22 mln so'mgacha.
 

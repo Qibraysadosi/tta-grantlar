@@ -6,8 +6,8 @@ Summa va sanalar fond yozuvlaridan, 2026-yil 22–29-dekabr holati; taxmin bo'ls
 
 **Hozir harakat kerak:**
 
-- **Avval** — «Hamkorlik maydoni» hisoboti, 31-dekabr, payshanba: 1-, 4-, 5- va 6-raqamlar shunga bog'liq;
-- **15-raqam** — mas'ul, yurist va e'lon 30-dekabr, chorshanba; qabul 10-yanvarda, yakshanba kuni ochiladi;
+- **Avval** — «Hamkorlik maydoni» hisoboti, 30-dekabr, chorshanba (31-dekabr dam olish kuni): 1-, 4-, 5- va 6-raqamlar shunga bog'liq;
+- **15-raqam** — mas'ul, yurist va e'lon 29–30-dekabr; qabul 10-yanvarda, yakshanba kuni ochiladi;
 - **2-raqam** — bitta qo'ng'iroq, 30-dekabr yoki 4-yanvar;
 - **12-raqam** — qaror, 5-yanvar, seshanba; ehtimoli endi past;
 - **1-raqam** — bitta savol, 8-yanvar, juma;
